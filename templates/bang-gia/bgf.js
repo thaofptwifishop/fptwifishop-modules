@@ -1,6 +1,7 @@
 (function () {
     /* bgf: price source page. Admin panel only in EditViewLight. */
-    if (window.bgfPrice) { window.bgfPrice.init(); return; }
+    if (window.bgfPrice && window.bgfPrice.set) { window.bgfPrice.init(); return; }
+    if (window.bgfPrice) { window.bgfPrice.destroy(); }
 
     var ROOT = '.bgf';
     var C = {
@@ -713,10 +714,187 @@
         if (base.matches && base.matches(ROOT)) { fn(base); }
         Array.prototype.slice.call(base.querySelectorAll(ROOT)).forEach(fn);
     }
+    function firstRoot() { return document.querySelector(ROOT); }
+    function refresh(root) {
+        var st = store.get(root);
+        if (!st) { return; }
+        render(root, st);
+        if (st.admin) { renderPanel(root, st, true); }
+    }
+    function grpCode(root, g) {
+        var s = String(g === undefined || g === null ? '' : g).trim();
+        if (/^(all|to[aà]n qu[oố]c)$/i.test(s)) { return ALL; }
+        s = s.toUpperCase();
+        return groups(root).some(function (x) { return code(x) === s; }) ? s : null;
+    }
+    function cardBy(root, c) {
+        var cs = cards(root), k = String(c || '').trim(), lk = k.toLowerCase();
+        for (var i = 0; i < cs.length; i++) { if (code(cs[i]) === k) { return cs[i]; } }
+        for (var j = 0; j < cs.length; j++) { if (code(cs[j]).toLowerCase() === lk) { return cs[j]; } }
+        return null;
+    }
+    function provBy(root, slug) {
+        var ps = provs(root), k = String(slug || '').trim().toLowerCase();
+        for (var i = 0; i < ps.length; i++) { if (code(ps[i]) === k) { return ps[i]; } }
+        return null;
+    }
+    function bare(w) { return plain(w).replace(/^(phuong|xa|dac khu|thi tran)\s+/, '').trim(); }
+    function findWard(list, name) {
+        var n = String(name || '').trim();
+        if (list.indexOf(n) >= 0) { return n; }
+        var p = plain(n).trim(), b = bare(n), hit = [];
+        for (var i = 0; i < list.length; i++) { if (plain(list[i]) === p) { return list[i]; } }
+        for (var j = 0; j < list.length; j++) { if (bare(list[j]) === b) { hit.push(list[j]); } }
+        return hit.length === 1 ? hit[0] : null;
+    }
+    function money(v) {
+        if (v === undefined || v === null || String(v).trim() === '') { return 0; }
+        var s = String(v).trim().toLowerCase();
+        var n = digits(s);
+        if (/k$/.test(s)) { n = n * 1000; }
+        return n;
+    }
+    function priceTxt(card, g) { var p = priceItem(card, g); return p ? txt(p) : ''; }
+
+    function apiSet(root, goi, nhom, gia) {
+        var card = cardBy(root, goi);
+        if (!card) { return { err: 'không có gói', goi: goi }; }
+        var g = grpCode(root, nhom);
+        if (!g) { return { err: 'không có nhóm', nhom: nhom }; }
+        var n = money(gia);
+        if (n && n < 1000) { return { err: 'giá quá nhỏ', goi: goi, gia: gia }; }
+        var before = priceTxt(card, g);
+        setPrice(card, g, n ? String(n) : '');
+        return { goi: code(card), nhom: g, truoc: before, sau: priceTxt(card, g) };
+    }
+    function apiGroup(root, c, ten) {
+        var k = String(c || '').trim().toUpperCase();
+        if (!/^N\d+$/.test(k)) { return { err: 'mã nhóm phải dạng N13', nhom: c }; }
+        var label = String(ten || '').trim();
+        if (label.toUpperCase().indexOf(k + ' ') !== 0) { label = k + ' · ' + (label || 'Nhóm mới'); }
+        var gs = groups(root);
+        for (var i = 0; i < gs.length; i++) {
+            if (code(gs[i]) === k) { var b = txt(gs[i]); setTxt(gs[i], label); return { nhom: k, truoc: b, sau: label }; }
+        }
+        var ng = gs[gs.length - 1].cloneNode(true);
+        ng.classList.remove(NO_DEL);
+        ng.setAttribute('data-code', k);
+        setTxt(ng, label);
+        one(root, C.groups).appendChild(ng);
+        normalize(groups(root));
+        return { nhom: k, truoc: '', sau: label };
+    }
+    function provState(p) { return { nhom: p.getAttribute('data-value') || '', duyet: txt(one(p, C.provNote)) === '' }; }
+    function apiProvince(root, slug, nhom, ok) {
+        var p = provBy(root, slug);
+        if (!p) { return { err: 'không có tỉnh', tinh: slug }; }
+        var before = provState(p);
+        if (nhom !== undefined && nhom !== null && nhom !== '') {
+            var g = grpCode(root, nhom);
+            if (!g || g === ALL) { return { err: 'không có nhóm', nhom: nhom }; }
+            p.setAttribute('data-value', g);
+        }
+        if (ok === true || ok === false) { setTxt(one(p, C.provNote), ok ? '' : NOTE_TODO); }
+        return { tinh: code(p), truoc: before, sau: provState(p) };
+    }
+    function overSummary(root, p) {
+        return oversOf(root, p).map(function (o) { return (o.getAttribute('data-value') || '?') + ':' + split(txt(o)).length; }).join(', ');
+    }
+    function apiWards(root, slug, nhom, list, mode) {
+        var p = provBy(root, slug);
+        if (!p) { return { err: 'không có tỉnh', tinh: slug }; }
+        var g = grpCode(root, nhom);
+        if (!g || g === ALL) { return { err: 'không có nhóm', nhom: nhom }; }
+        mode = mode || 'set';
+        if (['set', 'add', 'del'].indexOf(mode) < 0) { return { err: 'mode phải là set / add / del' }; }
+        if (!Array.isArray(list)) { list = split(String(list || '').replace(/\n/g, ';')); }
+        var known = wardsOf(p), want = [], miss = [];
+        list.forEach(function (w) { var f = findWard(known, w); if (f) { if (want.indexOf(f) < 0) { want.push(f); } } else { miss.push(w); } });
+        if (miss.length) { return { err: 'không thấy phường / xã (chưa sửa gì)', khongThay: miss }; }
+        var before = overSummary(root, p);
+        var box = one(root, C.overs);
+        var mine = oversOf(root, p).filter(function (o) { return o.getAttribute('data-value') === g; });
+        var target = mine[0] || null;
+        var cur = target ? split(txt(target)) : [];
+        for (var i = 1; i < mine.length; i++) { cur = cur.concat(split(txt(mine[i]))); box.removeChild(mine[i]); }
+        var moved = [];
+        if (mode !== 'del') {
+            oversOf(root, p).forEach(function (o) {
+                if (o === target) { return; }
+                var ws = split(txt(o)), keep = ws.filter(function (w) { return want.indexOf(w) < 0; });
+                if (keep.length !== ws.length) { moved.push((o.getAttribute('data-value') || '?') + ' → ' + g + ': ' + (ws.length - keep.length)); setTxt(o, keep.join(';')); }
+            });
+        }
+        if (mode === 'set') { cur = want.slice(); }
+        else if (mode === 'add') { want.forEach(function (w) { if (cur.indexOf(w) < 0) { cur.push(w); } }); }
+        else { cur = cur.filter(function (w) { return want.indexOf(w) < 0; }); }
+        cur = known.filter(function (w) { return cur.indexOf(w) >= 0; });
+        if (cur.length && !target) {
+            target = el('li', C.over + ' ws1adsitem');
+            target.setAttribute('data-code', code(p));
+            target.setAttribute('data-value', g);
+            box.appendChild(target);
+        }
+        if (target) { setTxt(target, cur.join(';')); }
+        var empty = 0;
+        oversOf(root, p).forEach(function (o) { if (!split(txt(o)).length) { box.removeChild(o); empty++; } });
+        normalize(kids(box, C.over));
+        var out = { tinh: code(p), nhom: g, truoc: before, sau: overSummary(root, p) };
+        if (moved.length) { out.chuyen = moved; }
+        if (empty) { out.xoaRong = empty; }
+        return out;
+    }
+    function exportProvs(root) {
+        var out = ['Tỉnh\tNhóm\tĐã duyệt\tSố phường / xã'];
+        provs(root).forEach(function (p) { out.push([code(p), p.getAttribute('data-value') || '', txt(one(p, C.provNote)) === '' ? 'x' : '', wardsOf(p).length].join('\t')); });
+        return out.join('\n');
+    }
+    function exportOvers(root, slug) {
+        var out = ['Tỉnh\tNhóm\tSố\tPhường / xã'];
+        kids(one(root, C.overs), C.over).forEach(function (o) {
+            if (slug && code(o) !== slug) { return; }
+            var ws = split(txt(o));
+            out.push([code(o), o.getAttribute('data-value') || '', ws.length, ws.join('; ')].join('\t'));
+        });
+        return out.join('\n');
+    }
+    function exportGroups(root) {
+        return groups(root).map(function (g) {
+            var n = provs(root).filter(function (p) { return p.getAttribute('data-value') === code(g); }).length;
+            return code(g) + '\t' + txt(g) + '\t' + n + ' tỉnh';
+        }).join('\n');
+    }
+    function api(fn) {
+        return function () {
+            var root = firstRoot();
+            if (!root) { return { err: 'không thấy bảng giá .bgf' }; }
+            var args = Array.prototype.slice.call(arguments);
+            var r;
+            if (Array.isArray(args[0]) && Array.isArray(args[0][0])) {
+                r = args[0].map(function (a) { return fn.apply(null, [root].concat(a)); });
+            } else {
+                r = fn.apply(null, [root].concat(args));
+            }
+            refresh(root);
+            return r;
+        };
+    }
     window.bgfPrice = {
         init: function (scope) { each(scope, initOne); },
         destroy: function (scope) { each(scope, destroyOne); },
-        openAdmin: function (scope) { each(scope, function (r) { var s = store.get(r); if (s) { s.forced = true; openAdmin(r); } }); }
+        openAdmin: function (scope) { each(scope, function (r) { var s = store.get(r); if (s) { s.forced = true; openAdmin(r); } }); },
+        export: function (kind, slug) {
+            var root = firstRoot();
+            if (!root) { return ''; }
+            if (kind === 'tinh') { return exportProvs(root); }
+            if (kind === 'rieng') { return exportOvers(root, slug); }
+            if (kind === 'nhom') { return exportGroups(root); }
+            return exportTsv(root);
+        },
+        set: api(apiSet),
+        group: api(apiGroup),
+        province: api(apiProvince),
+        wards: api(apiWards)
     };
     if (document.readyState === 'loading') { document.addEventListener('DOMContentLoaded', function () { window.bgfPrice.init(); }); } else { window.bgfPrice.init(); }
 })();
