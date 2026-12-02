@@ -1,5 +1,10 @@
 import json, html, sys
 D = json.load(open('data/gia-quet-fptisp-02-12.json'))
+WARDS = json.load(open('data/phuong-xa-34-tinh.json'))
+import unicodedata
+def wkey(w):
+    n = w.split(' ', 2)[-1] if w.startswith('Đặc khu') else w.split(' ', 1)[-1]
+    return unicodedata.normalize('NFD', n.lower().replace('đ', 'dz')).encode('ascii', 'ignore')
 E = html.escape
 IMG = {
     'COMBO GIGA V.VIP': ('/Files/224/tin-tuc/Combo_giga_vvip.jpg', 'Combo Giga V.VIP Internet và Truyền hình FPT'),
@@ -110,7 +115,7 @@ def card(i, c, tag):
 
 
 provs = li_list(PROVS, 'bgf__prov', [(' data-code="%s" data-value="%s"' % (s, D['tinh'][s]['nhom']),
-                                      '<span class="bgf__prov-name allowedit">%s</span><span class="bgf__prov-note allowedit">chưa duyệt</span>' % E(n)) for s, n in PROVS])
+                                      '<span class="bgf__prov-name allowedit">%s</span><span class="bgf__prov-note allowedit">chưa duyệt</span><span class="bgf__prov-wards">%s</span>' % (E(n), E(';'.join(sorted(WARDS[s], key=wkey))))) for s, n in PROVS])
 gk = sorted(D['nhom'], key=lambda x: int(x[1:]))
 grps = li_list(gk, 'bgf__group', [(' data-code="%s"' % g, E('%s · %s' % (g, LBL[g]))) for g in gk])
 secs = ''.join('<div class="bgf__sec" data-code="%s"><h2 class="bgf__sec-title ws1Name">%s</h2><ul class="bgf__list">%s</ul></div>' % (
@@ -122,8 +127,10 @@ body = ('<div class="bgf"><div class="bgf__container ws1DefaultWidth">'
         '<p class="bgf__sub ws1Des">Chọn tỉnh / thành để xem giá gói cước áp dụng tại khu vực của bạn.</p></div>'
         '<div class="bgf__bar"><span class="bgf__bar-label allowedit">Bạn đang xem giá tại</span>'
         '<details class="bgf__picker"><summary class="bgf__picker-head"><span class="bgf__picker-cur">TP. Hồ Chí Minh</span><i class="bgf__picker-icon fas fa-chevron-down"></i></summary>'
-        '<ul class="bgf__provs">%s</ul></details></div>'
-        '<ul class="bgf__groups">%s</ul>%s'
+        '<ul class="bgf__provs">%s</ul></details>'
+        '<details class="bgf__wpick"><summary class="bgf__picker-head"><span class="bgf__wpick-cur">Tất cả phường / xã</span><i class="bgf__picker-icon fas fa-chevron-down"></i></summary>'
+        '<div class="bgf__wbox"><input type="text" class="bgf__wsearch" placeholder="Gõ tên phường / xã..." autocomplete="off"><ul class="bgf__wlist"></ul></div></details></div>'
+        '<ul class="bgf__groups">%s</ul><ul class="bgf__overs"></ul>%s'
         '<p class="bgf__note allowedit">Giá có thể thay đổi theo chính sách FPT Telecom. Gọi 0933 000 870 để được báo giá chính xác tại địa chỉ của bạn.</p>'
         '</div></div>') % (provs, grps, secs)
 
