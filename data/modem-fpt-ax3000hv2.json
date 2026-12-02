@@ -1,0 +1,57 @@
+{
+  "template": "modem",
+  "slug": "modem-fpt-ax3000hv2",
+  "model": "AX3000HV2",
+  "name": "Modem WiFi 6 AX3000HV2",
+  "fullName": "Modem WiFi 6 FPT AX3000HV2",
+  "cta": "Modem FPT AX3000HV2",
+  "price": "1.400.000đ",
+  "priceOld": "2.430.000đ",
+  "promo": "Miễn phí công lắp đặt 10m dây LAN và 10m dây điện",
+  "promoNote": "(Chỉ áp dụng cho đến khi hết voucher khuyến mãi)",
+  "hero": { "img": "modem-fpt-ax3000hv2.webp", "alt": "Modem WiFi 6 FPT AX3000HV2", "w": 600, "h": 450 },
+  "description": "Modem WiFi 6 FPT AX3000HV2 chính hãng, 4 cổng LAN 1 Gbps, 2 ăng-ten ngoài 5 dBi, CPU 2 nhân 1000 MHz, dùng được với mọi gói cước WiFi 6 của FPT và hỗ trợ Mesh với thiết bị WiFi 6 FPT như AX3000CV2.",
+  "specTitle": "Thông số chi tiết Modem WiFi 6 AX3000HV2",
+  "specs": [
+    ["Chuẩn Wi-Fi", "WiFi 6, băng tần kép 2.4 GHz và 5 GHz"],
+    ["Bộ xử lý (CPU)", "2 nhân 1000 MHz"],
+    ["Bộ nhớ", "ROM 128 MB – RAM 256 MB"],
+    ["Ăng-ten", "2 ăng-ten ngoài, độ khuếch đại 5 dBi ở cả 2.4 GHz và 5 GHz"],
+    ["Công suất phát (EIRP)", "2.4 GHz: 20 dBm – 5 GHz: 26 dBm"],
+    ["Cổng LAN", "4 cổng LAN 10/100/1000 Mbps"],
+    ["Nguồn điện", "Adapter 12V DC, 1.5A"],
+    ["Kích thước", "190 x 35 x 110 mm (rộng x sâu x cao)"],
+    ["Nhiệt độ hoạt động", "0°C ~ 60°C"]
+  ],
+  "features": [
+    {
+      "title": "Modem WiFi 6 dùng cho tất cả các gói cước FPT",
+      "items": [
+        "Đi kèm các gói cước WiFi 6 của FPT, tốc độ WiFi có thể lên tới 1000 Mbps",
+        "CPU 2 nhân 1000 MHz, RAM 256 MB cho kết nối ổn định khi nhiều người dùng cùng lúc",
+        "Hợp với phòng game, quán net và văn phòng cần mạng mạnh"
+      ],
+      "img": "modem-fpt-ax3000hv2-thiet-ke.webp", "alt": "Mặt dưới Modem WiFi 6 FPT AX3000HV2 với 2 ăng-ten ngoài", "w": 1000, "h": 750
+    },
+    {
+      "title": "AX3000HV2 trang bị 4 cổng LAN 1 Gbps và 2 ăng-ten WiFi 6",
+      "items": [
+        "4 cổng LAN 1 Gbps để cắm dây cho máy bàn, laptop, đầu thu hoặc bộ chia mạng (switch)",
+        "2 ăng-ten ngoài WiFi 6 giúp sóng đi xa và phủ rộng hơn",
+        "Kết nối được hơn 30 thiết bị cùng lúc mà không nghẽn băng thông",
+        "Giảm độ trễ, phù hợp chơi game, gọi video và livestream"
+      ],
+      "img": "modem-fpt-ax3000hv2-cong-ket-noi.webp", "alt": "4 cổng LAN 1 Gbps của Modem FPT AX3000HV2", "w": 1000, "h": 750
+    },
+    {
+      "title": "Hỗ trợ Mesh với các thiết bị WiFi 6 của FPT",
+      "items": [
+        { "html": "Kết nối Mesh với các thiết bị WiFi 6 FPT như <a class=\"mapd-feat__link ws1Link\" href=\"/modem-fpt-ax3000cv2\">Modem WiFi 6 AX3000CV2</a> để thành một hệ thống WiFi chung một tên" },
+        "Có nút MESH ngay trên thân máy để ghép nối thiết bị",
+        "Phù hợp nhà nhiều tầng, nhà phố sâu, văn phòng rộng cần phủ sóng đều mọi phòng"
+      ],
+      "img": "modem-fpt-ax3000hv2-mesh.webp", "alt": "Nút MESH trên Modem FPT AX3000HV2", "w": 1000, "h": 750
+    }
+  ],
+  "related": ["ax3000cv2", "ax3000s", "ax8000c", "ax1500c", "ax3000c"]
+}

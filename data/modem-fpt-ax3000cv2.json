@@ -1,0 +1,59 @@
+{
+  "template": "modem",
+  "slug": "modem-fpt-ax3000cv2",
+  "model": "AX3000CV2",
+  "name": "Modem WiFi 6 AX3000CV2",
+  "fullName": "Modem WiFi 6 FPT AX3000CV2",
+  "cta": "Modem FPT AX3000CV2",
+  "price": "880.000đ",
+  "priceOld": "1.350.000đ",
+  "promo": "Miễn phí công lắp đặt 10m dây LAN và 10m dây điện",
+  "promoNote": "(Chỉ áp dụng cho đến khi hết voucher khuyến mãi)",
+  "hero": { "img": "modem-fpt-ax3000cv2.webp", "alt": "Modem WiFi 6 FPT AX3000CV2", "w": 600, "h": 450 },
+  "description": "Modem WiFi 6 FPT AX3000CV2 chính hãng, tốc độ tới 3000 Mbps, băng tần kép 2.4 GHz và 5 GHz, 1 cổng WAN Gigabit + 3 cổng LAN, hỗ trợ Mesh với Access Point FPT AX1500C, AC1200C, AX3000C.",
+  "specTitle": "Thông số chi tiết Modem WiFi 6 AX3000CV2",
+  "specs": [
+    ["Chuẩn Wi-Fi", "Hỗ trợ chuẩn WiFi 6 – AX3000 (tốc độ có thể lên tới 3000 Mbps)"],
+    ["Ăng-ten", "Hai ăng-ten ẩn có độ khuếch đại 5 dBi, cung cấp tín hiệu đẳng hướng ổn định và vùng phủ sóng tốt hơn"],
+    ["Cổng WAN", "1 cổng WAN Gigabit Ethernet, chuẩn RJ45"],
+    ["Cổng LAN", "3 cổng LAN FE (Fast Ethernet), chuẩn RJ45"],
+    ["Băng tần", "Băng tần kép tốc độ cao 2.4 GHz và 5 GHz, tổng băng thông khả dụng lên đến 3000 Mbps"],
+    ["Bộ nhớ (RAM)", "1 Gb"],
+    ["Bộ xử lý (CPU)", "2 nhân 880 MHz"],
+    ["Nguồn điện & Cân nặng", "Nguồn: 12V, 1A – Cân nặng: 320g"]
+  ],
+  "features": [
+    {
+      "title": "Với thiết kế nhỏ gọn, sang trọng và đẹp mắt nhưng lại sở hữu cấu hình mạnh mẽ",
+      "items": [
+        "Hỗ trợ chuẩn WiFi 6 – AX3000 (tốc độ có thể lên tới 3000 Mbps)",
+        "Hai ăng-ten ẩn có độ khuếch đại 5 dBi, cung cấp tín hiệu đẳng hướng ổn định và vùng phủ sóng tốt hơn",
+        "1 cổng WAN (Gigabit Ethernet) + 3 cổng FE (Fast Ethernet), chuẩn cổng RJ45",
+        "Tích hợp băng tần kép tốc độ cao 2.4 GHz và 5 GHz cho tổng băng thông khả dụng lên đến 3000 Mbps"
+      ],
+      "img": "modem-fpt-ax3000cv2-thiet-ke.webp", "alt": "Thiết kế Modem WiFi 6 FPT AX3000CV2", "w": 1000, "h": 623
+    },
+    {
+      "title": "AX3000CV2 trang bị 3 cổng LAN và 1 cổng WAN 1 Gbps",
+      "items": [
+        "Tích hợp sẵn thoại VoIP, IPTV (FPT Play)",
+        "IPv4/IPv6 Dual Stack",
+        "Nguồn điện: 12V một chiều",
+        "Công suất: 9W",
+        "Cân nặng: 320g",
+        "Nhiệt độ hoạt động: 0°C ~ 40°C"
+      ],
+      "img": "modem-fpt-ax3000cv2-cong-ket-noi.webp", "alt": "Cổng LAN và WAN của Modem FPT AX3000CV2", "w": 1000, "h": 620
+    },
+    {
+      "title": "Hỗ trợ Mesh WiFi với các dòng AX1500C và AC1200C",
+      "items": [
+        { "html": "Tích hợp sẵn Mesh WiFi với các dòng Access Point C của FPT (<a class=\"mapd-feat__link ws1Link\" href=\"/modem-access-point-fpt\">Access Point WiFi 6 AX1500C</a>, <a class=\"mapd-feat__link ws1Link\" href=\"/modem-access-point-fpt\">Access Point AC1200C</a>, <a class=\"mapd-feat__link ws1Link\" href=\"/modem-access-point-fpt\">Access Point AX3000C</a>)" },
+        "Mở rộng diện tích phủ sóng không giới hạn",
+        "Đặc biệt thích hợp với nhà cao tầng, biệt thự, cafe sân vườn và khách sạn có diện tích rộng… những nơi cần phủ sóng rộng mà không phải đổi WiFi khi di chuyển giữa các tầng hoặc các khu vực cách xa nhau"
+      ],
+      "img": "modem-fpt-ax3000cv2-mesh.webp", "alt": "Modem FPT AX3000CV2 kết nối Mesh với Access Point FPT", "w": 1000, "h": 750
+    }
+  ],
+  "related": ["ax3000s", "ax8000c", "ax1500c", "ax3000c", "ac1200c"]
+}

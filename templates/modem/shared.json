@@ -1,0 +1,128 @@
+{
+  "phone": "0933000870",
+  "phoneText": "0933 000 870",
+  "imgDir": "/Files/224/Modemaccesspoint/",
+  "parent": {
+    "name": "Modem & Access Point FPT",
+    "href": "/modem-access-point-fpt"
+  },
+  "heroTag": "Modem WiFi FPT chính hãng",
+  "heroList": [
+    "Sản phẩm chính hãng, phân phối bởi FPT Telecom",
+    "Miễn phí lắp đặt, bảo hành, bảo trì tại nhà",
+    "Giá đã bao gồm thuế VAT"
+  ],
+  "quick": [
+    {
+      "href": "/lap-mang-fpt",
+      "icon": "fa-tags",
+      "text": "Gói cước khuyến mãi kèm modem"
+    },
+    {
+      "href": "/mo-hinh-nha",
+      "icon": "fa-cube",
+      "text": "Hướng dẫn chọn WiFi Mesh FPT"
+    },
+    {
+      "href": "/modem-access-point-fpt",
+      "icon": "fa-th-large",
+      "text": "Tất cả thiết bị mạng"
+    }
+  ],
+  "catalog": {
+    "ax3000cv2": {
+      "name": "Modem FPT AX3000CV2",
+      "tag": "Mesh WiFi 6",
+      "spec": "1 WAN + 3 LAN",
+      "price": "880.000đ",
+      "img": "modem-fpt-ax3000cv2.webp",
+      "href": "/modem-fpt-ax3000cv2"
+    },
+    "ax3000s": {
+      "name": "Modem FPT AX3000S",
+      "tag": "Mesh WiFi 6",
+      "spec": "1 WAN + 4 LAN",
+      "price": "880.000đ",
+      "img": "modem-fpt-ax3000s.webp",
+      "href": "/modem-access-point-fpt"
+    },
+    "ax8000c": {
+      "name": "Access Point FPT AX8000C",
+      "tag": "Mesh WiFi 6",
+      "spec": "1 WAN + 1 LAN",
+      "price": "2.800.000đ",
+      "img": "modem-fpt-ax8000c.webp",
+      "href": "/modem-access-point-fpt"
+    },
+    "ax1500c": {
+      "name": "Access Point FPT AX1500C",
+      "tag": "Mesh WiFi 6",
+      "spec": "1 WAN + 1 LAN",
+      "price": "950.000đ",
+      "img": "modem-fpt-ax1500c.webp",
+      "href": "/modem-access-point-fpt"
+    },
+    "ax3000c": {
+      "name": "Access Point FPT AX3000C",
+      "tag": "Mesh WiFi 6",
+      "spec": "1 WAN + 1 LAN",
+      "price": "880.000đ",
+      "img": "modem-fpt-ax3000c.webp",
+      "href": "/modem-access-point-fpt"
+    },
+    "ac1200c": {
+      "name": "Modem FPT AC1200C",
+      "tag": "Mesh WiFi",
+      "spec": "1 WAN + 2 LAN",
+      "price": "710.000đ",
+      "img": "modem-fpt-ac1200c.webp",
+      "href": "/modem-access-point-fpt"
+    },
+    "ax3000hv2": {
+      "name": "Modem FPT AX3000HV2",
+      "tag": "Modem WiFi 6",
+      "spec": "4 LAN 1 Gbps",
+      "price": "1.400.000đ",
+      "img": "modem-fpt-ax3000hv2.webp",
+      "href": "/modem-fpt-ax3000hv2"
+    }
+  },
+  "faq": [
+    [
+      "Giá modem và Mesh WiFi FPT bao nhiêu?",
+      "Giá thiết bị từ 710.000đ (Mesh WiFi AC1200C) đến 2.800.000đ (Mesh WiFi 6 AX8000C), đã bao gồm VAT. Mesh WiFi 7 có giá 1.999.000đ (BE6500C) và 2.199.000đ (BE12000Z, BE15000Z); Mesh WiFi 6 từ 860.000đ (AX3000AZ H3601P); modem quang AC1000HI và AC1000C giá 990.000đ."
+    ],
+    [
+      "Modem quang khác Mesh WiFi và Access Point thế nào?",
+      "Modem quang nhận tín hiệu cáp quang của FPT và phát WiFi, là thiết bị chính của đường truyền. Mesh WiFi và Access Point là thiết bị phát sóng thêm, kết nối với modem để phủ WiFi tới tầng trên, phòng xa hoặc góc nhà sóng yếu; các thiết bị Mesh tự nối thành một mạng chung một tên WiFi, di chuyển trong nhà không phải đổi mạng."
+    ],
+    [
+      "Nên chọn Mesh WiFi 6 hay Mesh WiFi 7?",
+      "Mesh WiFi 7 (chuẩn 802.11be) cho tốc độ cao hơn, phù hợp gói cước tốc độ cao và nhà có điện thoại, laptop hỗ trợ WiFi 7. Thiết bị đời cũ vẫn kết nối được với WiFi 7 nhưng chạy theo chuẩn của máy. Bấm Xem chi tiết ở từng thiết bị để so cổng LAN, băng tần và tốc độ tối đa."
+    ],
+    [
+      "Nhà nhiều tầng cần mấy thiết bị Mesh WiFi?",
+      "Số thiết bị phụ thuộc diện tích, số tầng và tường ngăn của ngôi nhà. Bạn để lại thông tin ở form phía trên hoặc gọi 0933 000 870, nhân viên FPT tư vấn số lượng và vị trí đặt thiết bị phù hợp."
+    ],
+    [
+      "Mua thiết bị có được lắp đặt và bảo hành bao lâu?",
+      "Có. Thiết bị được miễn phí lắp đặt tại địa chỉ đăng ký và bảo hành chính hãng FPT trên toàn quốc: mua thiết bị được bảo hành 1 năm; thiết bị thuê kèm gói cước được đổi thiết bị tương đương khi bị lỗi."
+    ],
+    [
+      "Đăng ký mua thiết bị như thế nào?",
+      "Bấm Đăng ký thiết bị này ở thẻ sản phẩm, hoặc chọn loại thiết bị ở form tư vấn rồi để lại họ tên, số điện thoại. Bạn cũng có thể gọi hoặc nhắn Zalo 0933 000 870; nhân viên FPT gọi lại xác nhận thiết bị, giá và thời gian lắp."
+    ],
+    [
+      "Chưa dùng mạng FPT có mua thiết bị được không?",
+      "Được. Thiết bị tương thích tốt nhất với mạng FPT, dùng với mạng của nhà mạng khác vẫn được."
+    ],
+    [
+      "Đang dùng mạng FPT muốn thêm Mesh WiFi thì làm thế nào?",
+      "Có hai cách: mua thiết bị Mesh WiFi theo giá niêm yết trên trang, hoặc thuê thiết bị bằng cách nâng lên các gói cước F (thiết bị đi kèm gói). Gọi 0933 000 870 để được tư vấn cách phù hợp với gói đang dùng."
+    ],
+    [
+      "Thanh toán tiền thiết bị như thế nào?",
+      "Mọi khoản thanh toán chỉ thực hiện qua ứng dụng Hi FPT hoặc mã QR có đơn vị nhận là FPT Telecom (Công ty Cổ phần Viễn thông FPT), không chuyển khoản vào tài khoản cá nhân."
+    ]
+  ]
+}
