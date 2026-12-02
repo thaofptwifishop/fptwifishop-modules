@@ -1,0 +1,345 @@
+{
+ "nguon": "fptisp.net quét 02/12/2026 (giá fptisp ghi \"cập nhật tháng 12/2026\") - CHƯA phải giá Thao chốt",
+ "chung_toan_quoc": {
+  "SpeedX1": 350000,
+  "SpeedX1 F1": 380000,
+  "SpeedX2": 999000,
+  "SpeedX2 PRO": 1099000,
+  "SpeedX10": 1599000,
+  "SpeedX10 PRO": 1699000,
+  "Super 300 BIZ": 450000,
+  "Super 300 BIZ Plus": 750000,
+  "LUX 500": 800000,
+  "LUX 800": 1000000,
+  "Super 500 BIZ": 1400000,
+  "Super 500 BIZ Plus": 1700000,
+  "Super 600 BIZ": 2500000,
+  "Super 600 BIZ Plus": 2800000,
+  "Super 800 BIZ": 3400000,
+  "Super 800 BIZ Plus": 3800000
+ },
+ "nhom": {
+  "N1": {
+   "SKY": 195000,
+   "SKY F1": 205000,
+   "FGAME": 235000,
+   "META": 295000,
+   "META F1": 315000,
+   "COMBO GIGA V.VIP": 220000,
+   "COMBO GIGA F1 V.VIP": 240000,
+   "COMBO SKY V.VIP": 239000,
+   "COMBO SKY F1 V.VIP": 259000,
+   "COMBO META V.VIP": 339000,
+   "COMBO META F1 V.VIP": 359000,
+   "COMBO SPEEDX1 V.VIP": 369000,
+   "COMBO SPEEDX1 F1 V.VIP": 399000
+  },
+  "N2": {
+   "GIGA": 195000,
+   "GIGA F1": 205000,
+   "SKY": 195000,
+   "SKY F1": 205000,
+   "FGAME": 235000,
+   "FGAME F1": 255000,
+   "META": 305000,
+   "META F1": 325000,
+   "COMBO GIGA V.VIP": 220000,
+   "COMBO GIGA F1 V.VIP": 240000,
+   "COMBO SKY V.VIP": 239000,
+   "COMBO SKY F1 V.VIP": 259000,
+   "COMBO META V.VIP": 339000,
+   "COMBO META F1 V.VIP": 359000,
+   "COMBO SPEEDX1 V.VIP": 369000,
+   "COMBO SPEEDX1 F1 V.VIP": 399000
+  },
+  "N3": {
+   "GIGA": 195000,
+   "GIGA F1": 205000,
+   "SKY": 200000,
+   "SKY F1": 210000,
+   "FGAME": 240000,
+   "FGAME F1": 250000,
+   "META F1": 330000,
+   "COMBO GIGA V.VIP": 220000,
+   "COMBO GIGA F1 V.VIP": 230000,
+   "COMBO SKY V.VIP": 239000,
+   "COMBO SKY F1 V.VIP": 249000,
+   "COMBO META V.VIP": 339000,
+   "COMBO META F1 V.VIP": 349000,
+   "COMBO SPEEDX1 V.VIP": 369000,
+   "COMBO SPEEDX1 F1 V.VIP": 399000
+  },
+  "N4": {
+   "SKY": 195000,
+   "SKY F1": 225000,
+   "FGAME": 265000,
+   "FGAME F1": 295000,
+   "META F1": 325000,
+   "COMBO GIGA V.VIP": 220000,
+   "COMBO GIGA F1 V.VIP": 250000,
+   "COMBO SKY V.VIP": 239000,
+   "COMBO SKY F1 V.VIP": 269000,
+   "COMBO META V.VIP": 339000,
+   "COMBO META F1 V.VIP": 369000,
+   "COMBO SPEEDX1 V.VIP": 369000,
+   "COMBO SPEEDX1 F1 V.VIP": 399000
+  },
+  "N5": {
+   "GIGA": 195000,
+   "GIGA F1": 205000,
+   "SKY": 190000,
+   "SKY F1": 210000,
+   "FGAME": 240000,
+   "FGAME F1": 250000,
+   "META": 250000,
+   "META F1": 270000,
+   "COMBO GIGA V.VIP": 220000,
+   "COMBO GIGA F1 V.VIP": 230000,
+   "COMBO SKY V.VIP": 239000,
+   "COMBO SKY F1 V.VIP": 249000,
+   "COMBO META V.VIP": 339000,
+   "COMBO META F1 V.VIP": 349000,
+   "COMBO SPEEDX1 V.VIP": 369000,
+   "COMBO SPEEDX1 F1 V.VIP": 399000
+  },
+  "N6": {
+   "SKY": 195000,
+   "SKY F1": 225000,
+   "FGAME": 225000,
+   "FGAME F1": 255000,
+   "META": 300000,
+   "META F1": 330000,
+   "COMBO GIGA V.VIP": 220000,
+   "COMBO GIGA F1 V.VIP": 250000,
+   "COMBO SKY V.VIP": 239000,
+   "COMBO SKY F1 V.VIP": 269000,
+   "COMBO META V.VIP": 339000,
+   "COMBO META F1 V.VIP": 369000,
+   "COMBO SPEEDX1 V.VIP": 369000,
+   "COMBO SPEEDX1 F1 V.VIP": 399000
+  },
+  "N7": {
+   "GIGA": 200000,
+   "GIGA F1": 220000,
+   "SKY": 215000,
+   "SKY F1": 235000,
+   "FGAME": 245000,
+   "FGAME F1": 265000,
+   "META": 350000,
+   "META F1": 370000,
+   "COMBO GIGA V.VIP": 220000,
+   "COMBO GIGA F1 V.VIP": 240000,
+   "COMBO SKY V.VIP": 239000,
+   "COMBO SKY F1 V.VIP": 259000,
+   "COMBO META V.VIP": 339000,
+   "COMBO META F1 V.VIP": 359000,
+   "COMBO SPEEDX1 V.VIP": 369000,
+   "COMBO SPEEDX1 F1 V.VIP": 399000
+  },
+  "N8": {
+   "SKY": 195000,
+   "SKY F1": 215000,
+   "FGAME": 230000,
+   "FGAME F1": 250000,
+   "META F1": 315000,
+   "COMBO GIGA V.VIP": 220000,
+   "COMBO GIGA F1 V.VIP": 240000,
+   "COMBO SKY V.VIP": 239000,
+   "COMBO SKY F1 V.VIP": 259000,
+   "COMBO META V.VIP": 339000,
+   "COMBO META F1 V.VIP": 359000,
+   "COMBO SPEEDX1 V.VIP": 369000,
+   "COMBO SPEEDX1 F1 V.VIP": 399000
+  },
+  "N9": {
+   "GIGA": 200000,
+   "GIGA F1": 220000,
+   "SKY": 195000,
+   "SKY F1": 225000,
+   "FGAME": 225000,
+   "FGAME F1": 259000,
+   "META": 250000,
+   "META F1": 270000,
+   "COMBO GIGA V.VIP": 220000,
+   "COMBO GIGA F1 V.VIP": 240000,
+   "COMBO SKY V.VIP": 239000,
+   "COMBO SKY F1 V.VIP": 259000,
+   "COMBO META V.VIP": 339000,
+   "COMBO META F1 V.VIP": 359000,
+   "COMBO SPEEDX1 V.VIP": 369000,
+   "COMBO SPEEDX1 F1 V.VIP": 399000
+  },
+  "N10": {
+   "GIGA": 195000,
+   "GIGA F1": 215000,
+   "SKY": 195000,
+   "SKY F1": 215000,
+   "FGAME": 235000,
+   "FGAME F1": 265000,
+   "META": 295000,
+   "META F1": 315000,
+   "COMBO GIGA V.VIP": 220000,
+   "COMBO GIGA F1 V.VIP": 240000,
+   "COMBO SKY V.VIP": 239000,
+   "COMBO SKY F1 V.VIP": 259000,
+   "COMBO META V.VIP": 339000,
+   "COMBO META F1 V.VIP": 359000,
+   "COMBO SPEEDX1 V.VIP": 369000,
+   "COMBO SPEEDX1 F1 V.VIP": 399000
+  },
+  "N11": {
+   "SKY": 190000,
+   "SKY F1": 220000,
+   "FGAME": 250000,
+   "FGAME F1": 270000,
+   "META": 250000,
+   "META F1": 270000,
+   "COMBO GIGA V.VIP": 220000,
+   "COMBO GIGA F1 V.VIP": 240000,
+   "COMBO SKY V.VIP": 239000,
+   "COMBO SKY F1 V.VIP": 259000,
+   "COMBO META V.VIP": 339000,
+   "COMBO META F1 V.VIP": 359000,
+   "COMBO SPEEDX1 V.VIP": 369000,
+   "COMBO SPEEDX1 F1 V.VIP": 399000
+  }
+ },
+ "tinh": {
+  "bac-ninh": {
+   "ten": "Bắc Ninh",
+   "nhom": "N1"
+  },
+  "cao-bang": {
+   "ten": "Cao Bằng",
+   "nhom": "N1"
+  },
+  "lai-chau": {
+   "ten": "Lai Châu",
+   "nhom": "N1"
+  },
+  "lang-son": {
+   "ten": "Lạng Sơn",
+   "nhom": "N1"
+  },
+  "lao-cai": {
+   "ten": "Lào Cai",
+   "nhom": "N1"
+  },
+  "phu-tho": {
+   "ten": "Phú Thọ",
+   "nhom": "N1"
+  },
+  "thai-nguyen": {
+   "ten": "Thái Nguyên",
+   "nhom": "N1"
+  },
+  "tuyen-quang": {
+   "ten": "Tuyên Quang",
+   "nhom": "N1"
+  },
+  "dien-bien": {
+   "ten": "Điện Biên",
+   "nhom": "N2"
+  },
+  "ha-tinh": {
+   "ten": "Hà Tĩnh",
+   "nhom": "N2"
+  },
+  "hung-yen": {
+   "ten": "Hưng Yên",
+   "nhom": "N2"
+  },
+  "nghe-an": {
+   "ten": "Nghệ An",
+   "nhom": "N2"
+  },
+  "ninh-binh": {
+   "ten": "Ninh Bình",
+   "nhom": "N2"
+  },
+  "son-la": {
+   "ten": "Sơn La",
+   "nhom": "N2"
+  },
+  "thanh-hoa": {
+   "ten": "Thanh Hóa",
+   "nhom": "N2"
+  },
+  "da-nang": {
+   "ten": "Đà Nẵng",
+   "nhom": "N3"
+  },
+  "dak-lak": {
+   "ten": "Đăk Lăk",
+   "nhom": "N3"
+  },
+  "gia-lai": {
+   "ten": "Gia Lai",
+   "nhom": "N3"
+  },
+  "quang-ngai": {
+   "ten": "Quảng Ngãi",
+   "nhom": "N3"
+  },
+  "quang-tri": {
+   "ten": "Quảng Trị",
+   "nhom": "N3"
+  },
+  "thua-thien-hue": {
+   "ten": "Thừa Thiên Huế",
+   "nhom": "N3"
+  },
+  "an-giang": {
+   "ten": "An Giang",
+   "nhom": "N4"
+  },
+  "ca-mau": {
+   "ten": "Cà Mau",
+   "nhom": "N4"
+  },
+  "can-tho": {
+   "ten": "Cần Thơ",
+   "nhom": "N4"
+  },
+  "dong-thap": {
+   "ten": "Đồng Tháp",
+   "nhom": "N4"
+  },
+  "vinh-long": {
+   "ten": "Vĩnh Long",
+   "nhom": "N4"
+  },
+  "khanh-hoa": {
+   "ten": "Khánh Hòa",
+   "nhom": "N5"
+  },
+  "lam-dong": {
+   "ten": "Lâm Đồng",
+   "nhom": "N5"
+  },
+  "dong-nai": {
+   "ten": "Đồng Nai",
+   "nhom": "N6"
+  },
+  "ha-noi": {
+   "ten": "Hà Nội",
+   "nhom": "N7"
+  },
+  "hai-phong": {
+   "ten": "Hải Phòng",
+   "nhom": "N8"
+  },
+  "ho-chi-minh": {
+   "ten": "Hồ Chí Minh",
+   "nhom": "N9"
+  },
+  "quang-ninh": {
+   "ten": "Quảng Ninh",
+   "nhom": "N10"
+  },
+  "tay-ninh": {
+   "ten": "Tây Ninh",
+   "nhom": "N11"
+  }
+ }
+}

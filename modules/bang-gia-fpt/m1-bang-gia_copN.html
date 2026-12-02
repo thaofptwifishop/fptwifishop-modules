@@ -1,0 +1,620 @@
+<input type="hidden" class="display-none preventedit" data-ws1light1class="w1-freecustom-copN">
+<link href="https://mitmmarketing.com/Styles/fontawesome/all.min.css" class="ws1TempMitmIcon" rel="stylesheet" type="text/css">
+<style>
+.w1-freecustom-copN .bgf { position: relative; width: 100%; padding-top: 5.6rem; padding-bottom: 5.6rem; background: #fff8f3; font-family: "Montserrat", sans-serif; color: #1f2a44; }
+.w1-freecustom-copN .bgf__container { width: 100%; max-width: 120rem; margin-left: auto; margin-right: auto; padding-left: 1.6rem; padding-right: 1.6rem; box-sizing: border-box; }
+.w1-freecustom-copN .bgf__head { max-width: 80rem; margin: 0 auto 2.8rem; text-align: center; }
+.w1-freecustom-copN .bgf__eyebrow { display: inline-block; padding: .6rem 1.4rem; border-radius: 10rem; background: #ffe6d4; color: #d9541a; font-size: 1.3rem; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; }
+.w1-freecustom-copN .bgf__title { display: block; font-size: 3.4rem; line-height: 1.25; font-weight: 800; margin: 1.4rem 0 1.2rem; color: #1f2a44; overflow-wrap: break-word; }
+.w1-freecustom-copN .bgf__sub { font-size: 1.6rem; line-height: 1.7; color: #5a6478; margin: 0; }
+.w1-freecustom-copN .bgf__bar { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; margin: 0 0 3.6rem; }
+.w1-freecustom-copN .bgf__bar-label { font-size: 1.6rem; font-weight: 700; margin: 0 1.2rem .8rem 0; }
+.w1-freecustom-copN .bgf__picker { position: relative; z-index: 2; width: 32rem; max-width: 100%; margin-bottom: .8rem; }
+.w1-freecustom-copN .bgf__picker-head { display: flex; align-items: center; justify-content: space-between; padding: 1.2rem 1.6rem; background: #ffffff; border: .2rem solid rgb(255, 136, 64); border-radius: 1.2rem; font-size: 1.6rem; font-weight: 700; cursor: pointer; list-style: none; }
+.w1-freecustom-copN .bgf__picker-cur { min-width: 0; overflow-wrap: break-word; }
+.w1-freecustom-copN .bgf__picker-icon { margin-left: 1rem; color: rgb(255, 136, 64); }
+.w1-freecustom-copN .bgf__provs { position: absolute; left: 0; right: 0; top: 100%; max-height: 36rem; margin: .6rem 0 0; padding: .6rem 0; list-style: none; overflow-y: auto; background: #ffffff; border: .1rem solid #f0e2d8; border-radius: 1.2rem; box-shadow: 0 1.6rem 4rem rgba(31, 42, 68, .18); }
+.w1-freecustom-copN .bgf__prov { display: flex; align-items: center; justify-content: space-between; padding: 1rem 1.6rem; font-size: 1.5rem; cursor: pointer; }
+.w1-freecustom-copN .bgf__prov:hover { background: #fff1e6; }
+.w1-freecustom-copN .bgf__prov--js-on { background: #ffe6d4; font-weight: 700; }
+.w1-freecustom-copN .bgf__prov-name { min-width: 0; }
+.w1-freecustom-copN .bgf__prov-note { margin-left: 1rem; font-size: 1.2rem; color: #b45309; }
+.w1-freecustom-copN .bgf__groups { display: none; }
+.w1-freecustom-copN .bgf__sec { margin-bottom: 4.8rem; }
+.w1-freecustom-copN .bgf__sec--js-off { display: none; }
+.w1-freecustom-copN .bgf__sec-title { display: block; font-size: 2.6rem; line-height: 1.3; font-weight: 800; margin: 0 0 2rem; color: #1f2a44; overflow-wrap: break-word; }
+.w1-freecustom-copN .bgf__list { width: 100%; margin: 0; padding: 0; list-style: none; display: flex; flex-wrap: wrap; gap: 2rem; align-items: stretch; }
+.w1-freecustom-copN .bgf__card { width: calc((100% - 6rem) / 4); min-width: 0; display: flex; flex-direction: column; background: #ffffff; border: .1rem solid #f0e2d8; border-radius: 2rem; overflow: hidden; box-shadow: 0 1rem 3rem rgba(31, 42, 68, .06); transition: border-color .25s ease, box-shadow .25s ease; }
+.w1-freecustom-copN .bgf__card:hover { border-color: rgb(255, 136, 64); box-shadow: 0 2rem 4.4rem rgba(255, 136, 64, .2); }
+.w1-freecustom-copN .bgf__card--js-off { display: none; }
+.w1-freecustom-copN .bgf__card--js-selected { outline: .3rem dashed #e08a00; outline-offset: .3rem; }
+.w1-freecustom-copN .bgf__visual { position: relative; }
+.w1-freecustom-copN .bgf__figure { display: block; width: 100%; aspect-ratio: 528 / 380; margin: 0; background-size: cover; background-position: center; background-repeat: no-repeat; background-color: #f3f4f6; }
+.w1-freecustom-copN .bgf__img { display: block; width: 100%; height: auto; }
+.w1-freecustom-copN .bgf__body { display: flex; flex-direction: column; padding: 2rem 2rem 2.4rem; height: 100%; }
+.w1-freecustom-copN .bgf__badge { display: none; align-self: flex-start; margin: 0 0 1rem; padding: .5rem 1.2rem; border-radius: 10rem; background: #1f2a44; color: #ffd84d; font-size: 1.2rem; font-weight: 800; letter-spacing: .05em; text-transform: uppercase; }
+.w1-freecustom-copN .bgf__badge--js-show { display: inline-flex; }
+.w1-freecustom-copN .bgf__name { display: block; font-size: 2.1rem; font-weight: 800; line-height: 1.3; margin: 0 0 .4rem; color: #1f2a44; overflow-wrap: break-word; }
+.w1-freecustom-copN .bgf__tagline { display: block; font-size: 1.4rem; line-height: 1.5; color: #718096; margin: 0 0 1.2rem; }
+.w1-freecustom-copN .bgf__cost { display: flex; align-items: baseline; flex-wrap: wrap; margin: 0 0 .6rem; }
+.w1-freecustom-copN .bgf__amount { font-size: 3rem; font-weight: 800; color: rgb(255, 136, 64); line-height: 1.1; }
+.w1-freecustom-copN .bgf__unit { font-size: 1.6rem; font-weight: 700; color: #1f2a44; margin-left: .4rem; }
+.w1-freecustom-copN .bgf__where { display: block; min-height: 1.8rem; font-size: 1.2rem; color: #718096; margin: 0 0 1.6rem; }
+.w1-freecustom-copN .bgf__speed { display: flex; flex-wrap: wrap; align-items: center; padding: 1.2rem 1.4rem; margin: 0 0 1.8rem; background: #f7f8fb; border: .1rem solid #eceef3; border-radius: 1.4rem; }
+.w1-freecustom-copN .bgf__speed-down { display: inline-flex; align-items: center; font-size: 1.6rem; font-weight: 800; margin-right: 1.4rem; }
+.w1-freecustom-copN .bgf__speed-up { display: inline-flex; align-items: center; font-size: 1.6rem; font-weight: 800; }
+.w1-freecustom-copN .bgf__speed-arrow { font-size: 1.4rem; color: #8a94a6; margin-right: .6rem; }
+.w1-freecustom-copN .bgf__features { list-style: none; margin: 0 0 2.4rem; padding: 0; display: flex; flex-direction: column; }
+.w1-freecustom-copN .bgf__feature { display: flex; align-items: flex-start; font-size: 1.4rem; line-height: 1.5; margin-bottom: 1rem; }
+.w1-freecustom-copN .bgf__check { color: #22a55b; font-size: 1.6rem; margin: .3rem 1.2rem 0 0; }
+.w1-freecustom-copN .bgf__feature-text { display: inline-block; min-width: 0; overflow-wrap: break-word; }
+.w1-freecustom-copN .bgf__prices { display: none; }
+.w1-freecustom-copN .bgf__action { display: flex; margin-top: auto; }
+.w1-freecustom-copN .bgf__call { display: flex; align-items: center; justify-content: center; width: calc(60% - .4rem); min-height: 5rem; margin-right: .8rem; border-radius: 1.2rem; background: rgb(255, 136, 64); color: #ffffff; font-size: 1.5rem; font-weight: 800; text-decoration: none; }
+.w1-freecustom-copN .bgf__call:hover { background: rgb(240, 112, 40); }
+.w1-freecustom-copN .bgf__zalo { display: flex; align-items: center; justify-content: center; width: calc(40% - .4rem); min-height: 5rem; border-radius: 1.2rem; background: #0068ff; color: #ffffff; font-size: 1.5rem; font-weight: 800; text-decoration: none; }
+.w1-freecustom-copN .bgf__zalo:hover { background: #0052cc; }
+.w1-freecustom-copN .bgf__call-icon { margin-right: .8rem; }
+.w1-freecustom-copN .bgf__note { font-size: 1.4rem; line-height: 1.6; color: #5a6478; text-align: center; margin: 0; }
+.w1-freecustom-copN .bgf--js-admin { z-index: 3; }
+.w1-freecustom-copN .bgf-admin { display: flex; position: fixed; left: 1.6rem; bottom: 1.6rem; z-index: 4; width: 40rem; max-width: calc(100% - 3.2rem); max-height: calc(100vh - 3.2rem); flex-direction: column; background-color: #ffffff; border-radius: 1.2rem; box-shadow: 0 1rem 3rem rgba(31, 42, 68, .3); font-family: "Montserrat", sans-serif; font-size: 1.4rem; line-height: 1.4; color: #1f2a44; text-align: left; overflow: hidden; box-sizing: border-box; }
+.w1-freecustom-copN .bgf-admin__head { display: flex; align-items: center; justify-content: space-between; padding: 1.2rem 1.6rem; background-color: #1f2a44; color: #ffffff; }
+.w1-freecustom-copN .bgf-admin__head-title { font-size: 1.5rem; font-weight: 700; }
+.w1-freecustom-copN .bgf-admin__head-btn { display: flex; align-items: center; justify-content: center; width: 3rem; height: 3rem; font-size: 1.8rem; background-color: rgba(255, 255, 255, .15); border-radius: .6rem; cursor: pointer; user-select: none; }
+.w1-freecustom-copN .bgf-admin__body { padding: 0 1.6rem 1.6rem; overflow-y: auto; }
+.w1-freecustom-copN .bgf-admin__body--js-hide { display: none; }
+.w1-freecustom-copN .bgf-admin__sec { padding-top: 1.4rem; padding-bottom: 1.2rem; border-bottom: .1rem solid #eef0f5; }
+.w1-freecustom-copN .bgf-admin__title { margin-bottom: .8rem; font-size: 1.2rem; font-weight: 700; color: #5a6478; text-transform: uppercase; }
+.w1-freecustom-copN .bgf-admin__label { margin-top: .8rem; margin-bottom: .4rem; font-size: 1.2rem; font-weight: 600; color: #5a6478; }
+.w1-freecustom-copN .bgf-admin__tabs { display: flex; flex-wrap: wrap; }
+.w1-freecustom-copN .bgf-admin__tab { display: inline-flex; margin: 0 .6rem .6rem 0; padding: .6rem 1rem; font-size: 1.3rem; background-color: #f4f6fa; border: .1rem solid #dfe3ea; border-radius: 10rem; cursor: pointer; user-select: none; }
+.w1-freecustom-copN .bgf-admin__tabon { display: inline-flex; margin: 0 .6rem .6rem 0; padding: .6rem 1rem; font-size: 1.3rem; font-weight: 700; color: #ffffff; background-color: rgb(255, 136, 64); border: .1rem solid rgb(255, 136, 64); border-radius: 10rem; cursor: pointer; user-select: none; }
+.w1-freecustom-copN .bgf-admin__tabgap { width: 100%; margin: .4rem 0 .4rem; font-size: 1.1rem; font-weight: 700; color: #8a94a6; text-transform: uppercase; }
+.w1-freecustom-copN .bgf-admin__line { display: flex; }
+.w1-freecustom-copN .bgf-admin__half { width: calc(50% - .4rem); min-width: 0; margin-right: .8rem; }
+.w1-freecustom-copN .bgf-admin__full { width: 100%; padding: .8rem 1rem; font-family: inherit; font-size: 1.4rem; color: #1f2a44; background-color: #ffffff; border: .1rem solid #dfe3ea; border-radius: .6rem; outline: none; box-sizing: border-box; }
+.w1-freecustom-copN .bgf-admin__full:focus { border-color: rgb(255, 136, 64); }
+.w1-freecustom-copN .bgf-admin__row { display: flex; align-items: center; margin-bottom: .6rem; }
+.w1-freecustom-copN .bgf-admin__rowlabel { width: 45%; min-width: 0; padding-right: .8rem; font-size: 1.2rem; color: #5a6478; overflow-wrap: break-word; box-sizing: border-box; }
+.w1-freecustom-copN .bgf-admin__item { width: 55%; min-width: 0; padding: .7rem 1rem; font-family: inherit; font-size: 1.4rem; color: #1f2a44; background-color: #ffffff; border: .1rem solid #dfe3ea; border-radius: .6rem; outline: none; box-sizing: border-box; }
+.w1-freecustom-copN .bgf-admin__item:focus { border-color: rgb(255, 136, 64); }
+.w1-freecustom-copN .bgf-admin__check { display: flex; align-items: center; margin-top: .8rem; font-size: 1.3rem; cursor: pointer; }
+.w1-freecustom-copN .bgf-admin__checkbox { margin: 0 .8rem 0 0; }
+.w1-freecustom-copN .bgf-admin__btns { display: flex; flex-wrap: wrap; margin-top: .6rem; }
+.w1-freecustom-copN .bgf-admin__btn { display: inline-flex; align-items: center; margin: 0 .6rem .6rem 0; padding: .8rem 1.2rem; font-size: 1.3rem; font-weight: 600; color: #ffffff; background-color: rgb(255, 136, 64); border: .1rem solid rgb(255, 136, 64); border-radius: .6rem; cursor: pointer; user-select: none; }
+.w1-freecustom-copN .bgf-admin__ghost { display: inline-flex; align-items: center; margin: 0 .6rem .6rem 0; padding: .8rem 1.2rem; font-size: 1.3rem; font-weight: 600; color: #1f2a44; background-color: #ffffff; border: .1rem solid #c9cfda; border-radius: .6rem; cursor: pointer; user-select: none; }
+.w1-freecustom-copN .bgf-admin__danger { display: inline-flex; align-items: center; margin: 0 .6rem .6rem 0; padding: .8rem 1.2rem; font-size: 1.3rem; font-weight: 600; color: #d92d20; background-color: #ffffff; border: .1rem solid #d92d20; border-radius: .6rem; cursor: pointer; user-select: none; }
+.w1-freecustom-copN .bgf-admin__area { width: 100%; min-height: 10rem; padding: .8rem 1rem; font-family: Consolas, monospace; font-size: 1.2rem; line-height: 1.5; color: #1f2a44; background-color: #f8f9fc; border: .1rem solid #dfe3ea; border-radius: .6rem; outline: none; resize: vertical; white-space: pre; overflow: auto; box-sizing: border-box; }
+.w1-freecustom-copN .bgf-admin__note { margin-top: .8rem; margin-bottom: .8rem; font-size: 1.2rem; line-height: 1.5; color: #5a6478; overflow-wrap: break-word; }
+.w1-freecustom-copN .bgf-admin__msg { min-height: 1.8rem; margin-top: 1.2rem; font-size: 1.3rem; font-weight: 600; color: #13794a; overflow-wrap: break-word; }
+@media only screen and (max-width: 1199px) {
+.w1-freecustom-copN .bgf__card { width: calc((100% - 2rem) / 2); }
+}
+@media only screen and (max-width: 767px) {
+.w1-freecustom-copN .bgf { padding-top: 4rem; padding-bottom: 4rem; }
+.w1-freecustom-copN .bgf__title { font-size: 2.4rem; }
+.w1-freecustom-copN .bgf__sec-title { font-size: 2.1rem; }
+.w1-freecustom-copN .bgf__card { width: 100%; }
+.w1-freecustom-copN .bgf__picker { width: 100%; }
+.w1-freecustom-copN .bgf__body { padding: 2rem 1.8rem 2.4rem; }
+.w1-freecustom-copN .bgf-admin { left: 1.6rem; right: 1.6rem; width: calc(100% - 3.2rem); max-height: 70vh; }
+.w1-freecustom-copN .bgf-admin__full { font-size: 1.6rem; }
+.w1-freecustom-copN .bgf-admin__item { font-size: 1.6rem; }
+}
+</style>
+<div class="bgf"><div class="bgf__container ws1DefaultWidth"><div class="bgf__head"><span class="bgf__eyebrow allowedit">Bảng giá FPT Telecom</span><h1 class="bgf__title ws1Name">Bảng giá Internet FPT theo tỉnh thành</h1><p class="bgf__sub ws1Des">Chọn tỉnh / thành để xem giá gói cước áp dụng tại khu vực của bạn.</p></div><div class="bgf__bar"><span class="bgf__bar-label allowedit">Bạn đang xem giá tại</span><details class="bgf__picker"><summary class="bgf__picker-head"><span class="bgf__picker-cur">TP. Hồ Chí Minh</span><i class="bgf__picker-icon fas fa-chevron-down"></i></summary><ul class="bgf__provs"><li class="bgf__prov ws1adsitem ws1NoDelete" data-code="ho-chi-minh" data-value="N9"><span class="bgf__prov-name allowedit">TP. Hồ Chí Minh (gồm Bình Dương, Vũng Tàu)</span><span class="bgf__prov-note allowedit">chưa duyệt</span></li><li class="bgf__prov ws1adsitem" data-code="dong-nai" data-value="N6"><span class="bgf__prov-name allowedit">Đồng Nai</span><span class="bgf__prov-note allowedit">chưa duyệt</span></li><li class="bgf__prov ws1adsitem" data-code="tay-ninh" data-value="N11"><span class="bgf__prov-name allowedit">Tây Ninh</span><span class="bgf__prov-note allowedit">chưa duyệt</span></li><li class="bgf__prov ws1adsitem" data-code="an-giang" data-value="N4"><span class="bgf__prov-name allowedit">An Giang</span><span class="bgf__prov-note allowedit">chưa duyệt</span></li><li class="bgf__prov ws1adsitem" data-code="ca-mau" data-value="N4"><span class="bgf__prov-name allowedit">Cà Mau</span><span class="bgf__prov-note allowedit">chưa duyệt</span></li><li class="bgf__prov ws1adsitem" data-code="can-tho" data-value="N4"><span class="bgf__prov-name allowedit">Cần Thơ</span><span class="bgf__prov-note allowedit">chưa duyệt</span></li><li class="bgf__prov ws1adsitem" data-code="dong-thap" data-value="N4"><span class="bgf__prov-name allowedit">Đồng Tháp</span><span class="bgf__prov-note allowedit">chưa duyệt</span></li><li class="bgf__prov ws1adsitem" data-code="vinh-long" data-value="N4"><span class="bgf__prov-name allowedit">Vĩnh Long</span><span class="bgf__prov-note allowedit">chưa duyệt</span></li><li class="bgf__prov ws1adsitem" data-code="da-nang" data-value="N3"><span class="bgf__prov-name allowedit">Đà Nẵng</span><span class="bgf__prov-note allowedit">chưa duyệt</span></li><li class="bgf__prov ws1adsitem" data-code="dak-lak" data-value="N3"><span class="bgf__prov-name allowedit">Đắk Lắk</span><span class="bgf__prov-note allowedit">chưa duyệt</span></li><li class="bgf__prov ws1adsitem" data-code="gia-lai" data-value="N3"><span class="bgf__prov-name allowedit">Gia Lai</span><span class="bgf__prov-note allowedit">chưa duyệt</span></li><li class="bgf__prov ws1adsitem" data-code="ha-tinh" data-value="N2"><span class="bgf__prov-name allowedit">Hà Tĩnh</span><span class="bgf__prov-note allowedit">chưa duyệt</span></li><li class="bgf__prov ws1adsitem" data-code="thua-thien-hue" data-value="N3"><span class="bgf__prov-name allowedit">Huế</span><span class="bgf__prov-note allowedit">chưa duyệt</span></li><li class="bgf__prov ws1adsitem" data-code="khanh-hoa" data-value="N5"><span class="bgf__prov-name allowedit">Khánh Hòa</span><span class="bgf__prov-note allowedit">chưa duyệt</span></li><li class="bgf__prov ws1adsitem" data-code="lam-dong" data-value="N5"><span class="bgf__prov-name allowedit">Lâm Đồng</span><span class="bgf__prov-note allowedit">chưa duyệt</span></li><li class="bgf__prov ws1adsitem" data-code="nghe-an" data-value="N2"><span class="bgf__prov-name allowedit">Nghệ An</span><span class="bgf__prov-note allowedit">chưa duyệt</span></li><li class="bgf__prov ws1adsitem" data-code="quang-ngai" data-value="N3"><span class="bgf__prov-name allowedit">Quảng Ngãi</span><span class="bgf__prov-note allowedit">chưa duyệt</span></li><li class="bgf__prov ws1adsitem" data-code="quang-tri" data-value="N3"><span class="bgf__prov-name allowedit">Quảng Trị</span><span class="bgf__prov-note allowedit">chưa duyệt</span></li><li class="bgf__prov ws1adsitem" data-code="thanh-hoa" data-value="N2"><span class="bgf__prov-name allowedit">Thanh Hóa</span><span class="bgf__prov-note allowedit">chưa duyệt</span></li><li class="bgf__prov ws1adsitem" data-code="ha-noi" data-value="N7"><span class="bgf__prov-name allowedit">Hà Nội</span><span class="bgf__prov-note allowedit">chưa duyệt</span></li><li class="bgf__prov ws1adsitem" data-code="bac-ninh" data-value="N1"><span class="bgf__prov-name allowedit">Bắc Ninh</span><span class="bgf__prov-note allowedit">chưa duyệt</span></li><li class="bgf__prov ws1adsitem" data-code="cao-bang" data-value="N1"><span class="bgf__prov-name allowedit">Cao Bằng</span><span class="bgf__prov-note allowedit">chưa duyệt</span></li><li class="bgf__prov ws1adsitem" data-code="dien-bien" data-value="N2"><span class="bgf__prov-name allowedit">Điện Biên</span><span class="bgf__prov-note allowedit">chưa duyệt</span></li><li class="bgf__prov ws1adsitem" data-code="hai-phong" data-value="N8"><span class="bgf__prov-name allowedit">Hải Phòng</span><span class="bgf__prov-note allowedit">chưa duyệt</span></li><li class="bgf__prov ws1adsitem" data-code="hung-yen" data-value="N2"><span class="bgf__prov-name allowedit">Hưng Yên</span><span class="bgf__prov-note allowedit">chưa duyệt</span></li><li class="bgf__prov ws1adsitem" data-code="lai-chau" data-value="N1"><span class="bgf__prov-name allowedit">Lai Châu</span><span class="bgf__prov-note allowedit">chưa duyệt</span></li><li class="bgf__prov ws1adsitem" data-code="lang-son" data-value="N1"><span class="bgf__prov-name allowedit">Lạng Sơn</span><span class="bgf__prov-note allowedit">chưa duyệt</span></li><li class="bgf__prov ws1adsitem" data-code="lao-cai" data-value="N1"><span class="bgf__prov-name allowedit">Lào Cai</span><span class="bgf__prov-note allowedit">chưa duyệt</span></li><li class="bgf__prov ws1adsitem" data-code="ninh-binh" data-value="N2"><span class="bgf__prov-name allowedit">Ninh Bình</span><span class="bgf__prov-note allowedit">chưa duyệt</span></li><li class="bgf__prov ws1adsitem" data-code="phu-tho" data-value="N1"><span class="bgf__prov-name allowedit">Phú Thọ</span><span class="bgf__prov-note allowedit">chưa duyệt</span></li><li class="bgf__prov ws1adsitem" data-code="quang-ninh" data-value="N10"><span class="bgf__prov-name allowedit">Quảng Ninh</span><span class="bgf__prov-note allowedit">chưa duyệt</span></li><li class="bgf__prov ws1adsitem" data-code="son-la" data-value="N2"><span class="bgf__prov-name allowedit">Sơn La</span><span class="bgf__prov-note allowedit">chưa duyệt</span></li><li class="bgf__prov ws1adsitem" data-code="thai-nguyen" data-value="N1"><span class="bgf__prov-name allowedit">Thái Nguyên</span><span class="bgf__prov-note allowedit">chưa duyệt</span></li><li class="bgf__prov ws1adsitem" data-code="tuyen-quang" data-value="N1"><span class="bgf__prov-name allowedit">Tuyên Quang</span><span class="bgf__prov-note allowedit">chưa duyệt</span></li></ul></details></div><ul class="bgf__groups"><li class="bgf__group ws1adsitem ws1NoDelete" data-code="N1">N1 · 8 tỉnh Bắc (Bắc Ninh, Phú Thọ...)</li><li class="bgf__group ws1adsitem" data-code="N2">N2 · 7 tỉnh (Thanh Hóa, Nghệ An...)</li><li class="bgf__group ws1adsitem" data-code="N3">N3 · 6 tỉnh Trung (Đà Nẵng, Huế...)</li><li class="bgf__group ws1adsitem" data-code="N4">N4 · 5 tỉnh miền Tây (Cần Thơ...)</li><li class="bgf__group ws1adsitem" data-code="N5">N5 · Khánh Hòa, Lâm Đồng</li><li class="bgf__group ws1adsitem" data-code="N6">N6 · Đồng Nai</li><li class="bgf__group ws1adsitem" data-code="N7">N7 · Hà Nội</li><li class="bgf__group ws1adsitem" data-code="N8">N8 · Hải Phòng</li><li class="bgf__group ws1adsitem" data-code="N9">N9 · TP.HCM (gồm Bình Dương, Vũng Tàu)</li><li class="bgf__group ws1adsitem" data-code="N10">N10 · Quảng Ninh</li><li class="bgf__group ws1adsitem" data-code="N11">N11 · Tây Ninh</li></ul><div class="bgf__sec" data-code="ca-nhan"><h2 class="bgf__sec-title ws1Name">Gói Internet cá nhân</h2><ul class="bgf__list"><li class="bgf__card ws1adsitem ws1NoDelete" data-code="GIGA"><div class="bgf__body"><span class="bgf__badge allowedit"></span><h3 class="bgf__name ws1Name">Internet Giga</h3><span class="bgf__tagline ws1Des">Internet cá nhân</span><div class="bgf__cost"><span class="bgf__amount"></span><span class="bgf__unit allowedit">/tháng</span></div><span class="bgf__where"></span><div class="bgf__speed"><span class="bgf__speed-down"><i class="bgf__speed-arrow fas fa-arrow-down"></i><span class="bgf__speed-num allowedit">300 Mbps</span></span><span class="bgf__speed-up"><i class="bgf__speed-arrow fas fa-arrow-up"></i><span class="bgf__speed-num allowedit">300 Mbps</span></span></div><ul class="bgf__features"><li class="bgf__feature ws1adsitem ws1NoDelete"><i class="bgf__check fas fa-check"></i><span class="bgf__feature-text allowedit">Modem WiFi 6 AX3000CV2</span></li><li class="bgf__feature ws1adsitem"><i class="bgf__check fas fa-check"></i><span class="bgf__feature-text allowedit">Phù hợp 3 – 6 thiết bị</span></li></ul><ul class="bgf__prices"><li class="bgf__price ws1adsitem ws1NoDelete" data-code="N2">195000</li><li class="bgf__price ws1adsitem" data-code="N3">195000</li><li class="bgf__price ws1adsitem" data-code="N5">195000</li><li class="bgf__price ws1adsitem" data-code="N7">200000</li><li class="bgf__price ws1adsitem" data-code="N9">200000</li><li class="bgf__price ws1adsitem" data-code="N10">195000</li></ul><div class="bgf__action"><a class="bgf__call ws1Link" href="tel:0933000870"><i class="bgf__call-icon fas fa-phone-alt"></i>0933 000 870</a><a class="bgf__zalo ws1Link" href="https://zalo.me/0933000870" target="_blank" rel="noopener">Zalo</a></div></div></li><li class="bgf__card ws1adsitem" data-code="GIGA F1"><div class="bgf__body"><span class="bgf__badge allowedit"></span><h3 class="bgf__name ws1Name">Internet Giga F1</h3><span class="bgf__tagline ws1Des">Internet cá nhân</span><div class="bgf__cost"><span class="bgf__amount"></span><span class="bgf__unit allowedit">/tháng</span></div><span class="bgf__where"></span><div class="bgf__speed"><span class="bgf__speed-down"><i class="bgf__speed-arrow fas fa-arrow-down"></i><span class="bgf__speed-num allowedit">300 Mbps</span></span><span class="bgf__speed-up"><i class="bgf__speed-arrow fas fa-arrow-up"></i><span class="bgf__speed-num allowedit">300 Mbps</span></span></div><ul class="bgf__features"><li class="bgf__feature ws1adsitem ws1NoDelete"><i class="bgf__check fas fa-check"></i><span class="bgf__feature-text allowedit">Trang bị 2 thiết bị WiFi 6 AX3000CV2</span></li><li class="bgf__feature ws1adsitem"><i class="bgf__check fas fa-check"></i><span class="bgf__feature-text allowedit">Phù hợp 3 – 6 thiết bị</span></li></ul><ul class="bgf__prices"><li class="bgf__price ws1adsitem ws1NoDelete" data-code="N2">205000</li><li class="bgf__price ws1adsitem" data-code="N3">205000</li><li class="bgf__price ws1adsitem" data-code="N5">205000</li><li class="bgf__price ws1adsitem" data-code="N7">220000</li><li class="bgf__price ws1adsitem" data-code="N9">220000</li><li class="bgf__price ws1adsitem" data-code="N10">215000</li></ul><div class="bgf__action"><a class="bgf__call ws1Link" href="tel:0933000870"><i class="bgf__call-icon fas fa-phone-alt"></i>0933 000 870</a><a class="bgf__zalo ws1Link" href="https://zalo.me/0933000870" target="_blank" rel="noopener">Zalo</a></div></div></li><li class="bgf__card ws1adsitem" data-code="SKY"><div class="bgf__body"><span class="bgf__badge allowedit"></span><h3 class="bgf__name ws1Name">Internet Sky</h3><span class="bgf__tagline ws1Des">Internet cá nhân</span><div class="bgf__cost"><span class="bgf__amount"></span><span class="bgf__unit allowedit">/tháng</span></div><span class="bgf__where"></span><div class="bgf__speed"><span class="bgf__speed-down"><i class="bgf__speed-arrow fas fa-arrow-down"></i><span class="bgf__speed-num allowedit">1 Gbps</span></span><span class="bgf__speed-up"><i class="bgf__speed-arrow fas fa-arrow-up"></i><span class="bgf__speed-num allowedit">300 Mbps</span></span></div><ul class="bgf__features"><li class="bgf__feature ws1adsitem ws1NoDelete"><i class="bgf__check fas fa-check"></i><span class="bgf__feature-text allowedit">Modem WiFi 6 AX3000CV2</span></li><li class="bgf__feature ws1adsitem"><i class="bgf__check fas fa-check"></i><span class="bgf__feature-text allowedit">Phù hợp 7 – 14 thiết bị</span></li></ul><ul class="bgf__prices"><li class="bgf__price ws1adsitem ws1NoDelete" data-code="N1">195000</li><li class="bgf__price ws1adsitem" data-code="N2">195000</li><li class="bgf__price ws1adsitem" data-code="N3">200000</li><li class="bgf__price ws1adsitem" data-code="N4">195000</li><li class="bgf__price ws1adsitem" data-code="N5">190000</li><li class="bgf__price ws1adsitem" data-code="N6">195000</li><li class="bgf__price ws1adsitem" data-code="N7">215000</li><li class="bgf__price ws1adsitem" data-code="N8">195000</li><li class="bgf__price ws1adsitem" data-code="N9">195000</li><li class="bgf__price ws1adsitem" data-code="N10">195000</li><li class="bgf__price ws1adsitem" data-code="N11">190000</li></ul><div class="bgf__action"><a class="bgf__call ws1Link" href="tel:0933000870"><i class="bgf__call-icon fas fa-phone-alt"></i>0933 000 870</a><a class="bgf__zalo ws1Link" href="https://zalo.me/0933000870" target="_blank" rel="noopener">Zalo</a></div></div></li><li class="bgf__card ws1adsitem" data-code="SKY F1"><div class="bgf__body"><span class="bgf__badge allowedit"></span><h3 class="bgf__name ws1Name">Internet Sky F1</h3><span class="bgf__tagline ws1Des">Internet cá nhân</span><div class="bgf__cost"><span class="bgf__amount"></span><span class="bgf__unit allowedit">/tháng</span></div><span class="bgf__where"></span><div class="bgf__speed"><span class="bgf__speed-down"><i class="bgf__speed-arrow fas fa-arrow-down"></i><span class="bgf__speed-num allowedit">1 Gbps</span></span><span class="bgf__speed-up"><i class="bgf__speed-arrow fas fa-arrow-up"></i><span class="bgf__speed-num allowedit">300 Mbps</span></span></div><ul class="bgf__features"><li class="bgf__feature ws1adsitem ws1NoDelete"><i class="bgf__check fas fa-check"></i><span class="bgf__feature-text allowedit">Trang bị 2 thiết bị WiFi 6 AX3000CV2</span></li><li class="bgf__feature ws1adsitem"><i class="bgf__check fas fa-check"></i><span class="bgf__feature-text allowedit">Phù hợp 7 – 14 thiết bị</span></li></ul><ul class="bgf__prices"><li class="bgf__price ws1adsitem ws1NoDelete" data-code="N1">205000</li><li class="bgf__price ws1adsitem" data-code="N2">205000</li><li class="bgf__price ws1adsitem" data-code="N3">210000</li><li class="bgf__price ws1adsitem" data-code="N4">225000</li><li class="bgf__price ws1adsitem" data-code="N5">210000</li><li class="bgf__price ws1adsitem" data-code="N6">225000</li><li class="bgf__price ws1adsitem" data-code="N7">235000</li><li class="bgf__price ws1adsitem" data-code="N8">215000</li><li class="bgf__price ws1adsitem" data-code="N9">225000</li><li class="bgf__price ws1adsitem" data-code="N10">215000</li><li class="bgf__price ws1adsitem" data-code="N11">220000</li></ul><div class="bgf__action"><a class="bgf__call ws1Link" href="tel:0933000870"><i class="bgf__call-icon fas fa-phone-alt"></i>0933 000 870</a><a class="bgf__zalo ws1Link" href="https://zalo.me/0933000870" target="_blank" rel="noopener">Zalo</a></div></div></li><li class="bgf__card ws1adsitem" data-code="SKY F2"><div class="bgf__body"><span class="bgf__badge allowedit"></span><h3 class="bgf__name ws1Name">Internet Sky F2</h3><span class="bgf__tagline ws1Des">Internet cá nhân</span><div class="bgf__cost"><span class="bgf__amount"></span><span class="bgf__unit allowedit">/tháng</span></div><span class="bgf__where"></span><div class="bgf__speed"><span class="bgf__speed-down"><i class="bgf__speed-arrow fas fa-arrow-down"></i><span class="bgf__speed-num allowedit">1 Gbps</span></span><span class="bgf__speed-up"><i class="bgf__speed-arrow fas fa-arrow-up"></i><span class="bgf__speed-num allowedit">300 Mbps</span></span></div><ul class="bgf__features"><li class="bgf__feature ws1adsitem ws1NoDelete"><i class="bgf__check fas fa-check"></i><span class="bgf__feature-text allowedit">Phù hợp 7 – 14 thiết bị</span></li></ul><ul class="bgf__prices"></ul><div class="bgf__action"><a class="bgf__call ws1Link" href="tel:0933000870"><i class="bgf__call-icon fas fa-phone-alt"></i>0933 000 870</a><a class="bgf__zalo ws1Link" href="https://zalo.me/0933000870" target="_blank" rel="noopener">Zalo</a></div></div></li><li class="bgf__card ws1adsitem" data-code="FGAME"><div class="bgf__visual"><figure class="bgf__figure ws1Img" data-name="img" style="background-image: url(&quot;/Files/224/tin-tuc/Go%CC%81i%20FGame.jpg&quot;);"><img class="bgf__img" src="/Files/224/tin-tuc/Gói FGame.jpg" alt="Gói Internet F-Game FPT cho game thủ" loading="lazy" width="528" height="380"></figure></div><div class="bgf__body"><span class="bgf__badge allowedit"></span><h3 class="bgf__name ws1Name">Internet F-Game</h3><span class="bgf__tagline ws1Des">Internet cá nhân</span><div class="bgf__cost"><span class="bgf__amount"></span><span class="bgf__unit allowedit">/tháng</span></div><span class="bgf__where"></span><div class="bgf__speed"><span class="bgf__speed-down"><i class="bgf__speed-arrow fas fa-arrow-down"></i><span class="bgf__speed-num allowedit">1 Gbps</span></span><span class="bgf__speed-up"><i class="bgf__speed-arrow fas fa-arrow-up"></i><span class="bgf__speed-num allowedit">300 Mbps</span></span></div><ul class="bgf__features"><li class="bgf__feature ws1adsitem ws1NoDelete"><i class="bgf__check fas fa-check"></i><span class="bgf__feature-text allowedit">Modem WiFi 6 AX3000CV2</span></li><li class="bgf__feature ws1adsitem"><i class="bgf__check fas fa-check"></i><span class="bgf__feature-text allowedit">Tối ưu chơi game, độ trễ thấp</span></li></ul><ul class="bgf__prices"><li class="bgf__price ws1adsitem ws1NoDelete" data-code="N1">235000</li><li class="bgf__price ws1adsitem" data-code="N2">235000</li><li class="bgf__price ws1adsitem" data-code="N3">240000</li><li class="bgf__price ws1adsitem" data-code="N4">265000</li><li class="bgf__price ws1adsitem" data-code="N5">240000</li><li class="bgf__price ws1adsitem" data-code="N6">225000</li><li class="bgf__price ws1adsitem" data-code="N7">245000</li><li class="bgf__price ws1adsitem" data-code="N8">230000</li><li class="bgf__price ws1adsitem" data-code="N9">225000</li><li class="bgf__price ws1adsitem" data-code="N10">235000</li><li class="bgf__price ws1adsitem" data-code="N11">250000</li></ul><div class="bgf__action"><a class="bgf__call ws1Link" href="tel:0933000870"><i class="bgf__call-icon fas fa-phone-alt"></i>0933 000 870</a><a class="bgf__zalo ws1Link" href="https://zalo.me/0933000870" target="_blank" rel="noopener">Zalo</a></div></div></li><li class="bgf__card ws1adsitem" data-code="FGAME F1"><div class="bgf__body"><span class="bgf__badge allowedit"></span><h3 class="bgf__name ws1Name">Internet F-Game F1</h3><span class="bgf__tagline ws1Des">Internet cá nhân</span><div class="bgf__cost"><span class="bgf__amount"></span><span class="bgf__unit allowedit">/tháng</span></div><span class="bgf__where"></span><div class="bgf__speed"><span class="bgf__speed-down"><i class="bgf__speed-arrow fas fa-arrow-down"></i><span class="bgf__speed-num allowedit">1 Gbps</span></span><span class="bgf__speed-up"><i class="bgf__speed-arrow fas fa-arrow-up"></i><span class="bgf__speed-num allowedit">300 Mbps</span></span></div><ul class="bgf__features"><li class="bgf__feature ws1adsitem ws1NoDelete"><i class="bgf__check fas fa-check"></i><span class="bgf__feature-text allowedit">Trang bị 2 thiết bị WiFi 6 AX3000CV2</span></li><li class="bgf__feature ws1adsitem"><i class="bgf__check fas fa-check"></i><span class="bgf__feature-text allowedit">Tối ưu chơi game, độ trễ thấp</span></li></ul><ul class="bgf__prices"><li class="bgf__price ws1adsitem ws1NoDelete" data-code="N2">255000</li><li class="bgf__price ws1adsitem" data-code="N3">250000</li><li class="bgf__price ws1adsitem" data-code="N4">295000</li><li class="bgf__price ws1adsitem" data-code="N5">250000</li><li class="bgf__price ws1adsitem" data-code="N6">255000</li><li class="bgf__price ws1adsitem" data-code="N7">265000</li><li class="bgf__price ws1adsitem" data-code="N8">250000</li><li class="bgf__price ws1adsitem" data-code="N9">259000</li><li class="bgf__price ws1adsitem" data-code="N10">265000</li><li class="bgf__price ws1adsitem" data-code="N11">270000</li></ul><div class="bgf__action"><a class="bgf__call ws1Link" href="tel:0933000870"><i class="bgf__call-icon fas fa-phone-alt"></i>0933 000 870</a><a class="bgf__zalo ws1Link" href="https://zalo.me/0933000870" target="_blank" rel="noopener">Zalo</a></div></div></li><li class="bgf__card ws1adsitem" data-code="META"><div class="bgf__body"><span class="bgf__badge allowedit"></span><h3 class="bgf__name ws1Name">Internet Meta</h3><span class="bgf__tagline ws1Des">Internet cá nhân</span><div class="bgf__cost"><span class="bgf__amount"></span><span class="bgf__unit allowedit">/tháng</span></div><span class="bgf__where"></span><div class="bgf__speed"><span class="bgf__speed-down"><i class="bgf__speed-arrow fas fa-arrow-down"></i><span class="bgf__speed-num allowedit">1 Gbps</span></span><span class="bgf__speed-up"><i class="bgf__speed-arrow fas fa-arrow-up"></i><span class="bgf__speed-num allowedit">1 Gbps</span></span></div><ul class="bgf__features"><li class="bgf__feature ws1adsitem ws1NoDelete"><i class="bgf__check fas fa-check"></i><span class="bgf__feature-text allowedit">Modem WiFi 6 AX3000CV2</span></li><li class="bgf__feature ws1adsitem"><i class="bgf__check fas fa-check"></i><span class="bgf__feature-text allowedit">Phù hợp trên 14 thiết bị</span></li></ul><ul class="bgf__prices"><li class="bgf__price ws1adsitem ws1NoDelete" data-code="N1">295000</li><li class="bgf__price ws1adsitem" data-code="N2">305000</li><li class="bgf__price ws1adsitem" data-code="N5">250000</li><li class="bgf__price ws1adsitem" data-code="N6">300000</li><li class="bgf__price ws1adsitem" data-code="N7">350000</li><li class="bgf__price ws1adsitem" data-code="N9">250000</li><li class="bgf__price ws1adsitem" data-code="N10">295000</li><li class="bgf__price ws1adsitem" data-code="N11">250000</li></ul><div class="bgf__action"><a class="bgf__call ws1Link" href="tel:0933000870"><i class="bgf__call-icon fas fa-phone-alt"></i>0933 000 870</a><a class="bgf__zalo ws1Link" href="https://zalo.me/0933000870" target="_blank" rel="noopener">Zalo</a></div></div></li><li class="bgf__card ws1adsitem" data-code="META F1"><div class="bgf__body"><span class="bgf__badge allowedit"></span><h3 class="bgf__name ws1Name">Internet Meta F1</h3><span class="bgf__tagline ws1Des">Internet cá nhân</span><div class="bgf__cost"><span class="bgf__amount"></span><span class="bgf__unit allowedit">/tháng</span></div><span class="bgf__where"></span><div class="bgf__speed"><span class="bgf__speed-down"><i class="bgf__speed-arrow fas fa-arrow-down"></i><span class="bgf__speed-num allowedit">1 Gbps</span></span><span class="bgf__speed-up"><i class="bgf__speed-arrow fas fa-arrow-up"></i><span class="bgf__speed-num allowedit">1 Gbps</span></span></div><ul class="bgf__features"><li class="bgf__feature ws1adsitem ws1NoDelete"><i class="bgf__check fas fa-check"></i><span class="bgf__feature-text allowedit">Trang bị 2 thiết bị WiFi 6 AX3000CV2</span></li><li class="bgf__feature ws1adsitem"><i class="bgf__check fas fa-check"></i><span class="bgf__feature-text allowedit">Phù hợp trên 14 thiết bị</span></li></ul><ul class="bgf__prices"><li class="bgf__price ws1adsitem ws1NoDelete" data-code="N1">315000</li><li class="bgf__price ws1adsitem" data-code="N2">325000</li><li class="bgf__price ws1adsitem" data-code="N3">330000</li><li class="bgf__price ws1adsitem" data-code="N4">325000</li><li class="bgf__price ws1adsitem" data-code="N5">270000</li><li class="bgf__price ws1adsitem" data-code="N6">330000</li><li class="bgf__price ws1adsitem" data-code="N7">370000</li><li class="bgf__price ws1adsitem" data-code="N8">315000</li><li class="bgf__price ws1adsitem" data-code="N9">270000</li><li class="bgf__price ws1adsitem" data-code="N10">315000</li><li class="bgf__price ws1adsitem" data-code="N11">270000</li></ul><div class="bgf__action"><a class="bgf__call ws1Link" href="tel:0933000870"><i class="bgf__call-icon fas fa-phone-alt"></i>0933 000 870</a><a class="bgf__zalo ws1Link" href="https://zalo.me/0933000870" target="_blank" rel="noopener">Zalo</a></div></div></li></ul></div><div class="bgf__sec" data-code="combo"><h2 class="bgf__sec-title ws1Name">Combo Internet + Truyền hình FPT Play V.VIP</h2><ul class="bgf__list"><li class="bgf__card ws1adsitem ws1NoDelete" data-code="COMBO GIGA V.VIP"><div class="bgf__visual"><figure class="bgf__figure ws1Img" data-name="img" style="background-image: url(&quot;/Files/224/tin-tuc/Combo_giga_vvip.jpg&quot;);"><img class="bgf__img" src="/Files/224/tin-tuc/Combo_giga_vvip.jpg" alt="Combo Giga V.VIP Internet và Truyền hình FPT" loading="lazy" width="528" height="380"></figure></div><div class="bgf__body"><span class="bgf__badge allowedit"></span><h3 class="bgf__name ws1Name">Combo Giga - V.VIP</h3><span class="bgf__tagline ws1Des">Internet + Truyền hình FPT Play V.VIP</span><div class="bgf__cost"><span class="bgf__amount"></span><span class="bgf__unit allowedit">/tháng</span></div><span class="bgf__where"></span><div class="bgf__speed"><span class="bgf__speed-down"><i class="bgf__speed-arrow fas fa-arrow-down"></i><span class="bgf__speed-num allowedit">300 Mbps</span></span><span class="bgf__speed-up"><i class="bgf__speed-arrow fas fa-arrow-up"></i><span class="bgf__speed-num allowedit">300 Mbps</span></span></div><ul class="bgf__features"><li class="bgf__feature ws1adsitem ws1NoDelete"><i class="bgf__check fas fa-check"></i><span class="bgf__feature-text allowedit">Modem WiFi 6 AX3000CV2</span></li><li class="bgf__feature ws1adsitem"><i class="bgf__check fas fa-check"></i><span class="bgf__feature-text allowedit">FPT Play V.VIP gần 120 kênh giải trí, thể thao</span></li><li class="bgf__feature ws1adsitem"><i class="bgf__check fas fa-check"></i><span class="bgf__feature-text allowedit">Xem Ngoại hạng Anh 2026/27</span></li></ul><ul class="bgf__prices"><li class="bgf__price ws1adsitem ws1NoDelete" data-code="N1">220000</li><li class="bgf__price ws1adsitem" data-code="N2">220000</li><li class="bgf__price ws1adsitem" data-code="N3">220000</li><li class="bgf__price ws1adsitem" data-code="N4">220000</li><li class="bgf__price ws1adsitem" data-code="N5">220000</li><li class="bgf__price ws1adsitem" data-code="N6">220000</li><li class="bgf__price ws1adsitem" data-code="N7">220000</li><li class="bgf__price ws1adsitem" data-code="N8">220000</li><li class="bgf__price ws1adsitem" data-code="N9">220000</li><li class="bgf__price ws1adsitem" data-code="N10">220000</li><li class="bgf__price ws1adsitem" data-code="N11">220000</li></ul><div class="bgf__action"><a class="bgf__call ws1Link" href="tel:0933000870"><i class="bgf__call-icon fas fa-phone-alt"></i>0933 000 870</a><a class="bgf__zalo ws1Link" href="https://zalo.me/0933000870" target="_blank" rel="noopener">Zalo</a></div></div></li><li class="bgf__card ws1adsitem" data-code="COMBO GIGA F1 V.VIP"><div class="bgf__body"><span class="bgf__badge allowedit"></span><h3 class="bgf__name ws1Name">Combo Giga F1 - V.VIP</h3><span class="bgf__tagline ws1Des">Internet + Truyền hình FPT Play V.VIP</span><div class="bgf__cost"><span class="bgf__amount"></span><span class="bgf__unit allowedit">/tháng</span></div><span class="bgf__where"></span><div class="bgf__speed"><span class="bgf__speed-down"><i class="bgf__speed-arrow fas fa-arrow-down"></i><span class="bgf__speed-num allowedit">300 Mbps</span></span><span class="bgf__speed-up"><i class="bgf__speed-arrow fas fa-arrow-up"></i><span class="bgf__speed-num allowedit">300 Mbps</span></span></div><ul class="bgf__features"><li class="bgf__feature ws1adsitem ws1NoDelete"><i class="bgf__check fas fa-check"></i><span class="bgf__feature-text allowedit">Trang bị 2 thiết bị WiFi 6 AX3000CV2</span></li><li class="bgf__feature ws1adsitem"><i class="bgf__check fas fa-check"></i><span class="bgf__feature-text allowedit">FPT Play V.VIP gần 120 kênh giải trí, thể thao</span></li><li class="bgf__feature ws1adsitem"><i class="bgf__check fas fa-check"></i><span class="bgf__feature-text allowedit">Xem Ngoại hạng Anh 2026/27</span></li></ul><ul class="bgf__prices"><li class="bgf__price ws1adsitem ws1NoDelete" data-code="N1">240000</li><li class="bgf__price ws1adsitem" data-code="N2">240000</li><li class="bgf__price ws1adsitem" data-code="N3">230000</li><li class="bgf__price ws1adsitem" data-code="N4">250000</li><li class="bgf__price ws1adsitem" data-code="N5">230000</li><li class="bgf__price ws1adsitem" data-code="N6">250000</li><li class="bgf__price ws1adsitem" data-code="N7">240000</li><li class="bgf__price ws1adsitem" data-code="N8">240000</li><li class="bgf__price ws1adsitem" data-code="N9">240000</li><li class="bgf__price ws1adsitem" data-code="N10">240000</li><li class="bgf__price ws1adsitem" data-code="N11">240000</li></ul><div class="bgf__action"><a class="bgf__call ws1Link" href="tel:0933000870"><i class="bgf__call-icon fas fa-phone-alt"></i>0933 000 870</a><a class="bgf__zalo ws1Link" href="https://zalo.me/0933000870" target="_blank" rel="noopener">Zalo</a></div></div></li><li class="bgf__card ws1adsitem" data-code="COMBO SKY V.VIP"><div class="bgf__visual"><figure class="bgf__figure ws1Img" data-name="img" style="background-image: url(&quot;/Files/224/tin-tuc/Combo_sky_vvip.jpg&quot;);"><img class="bgf__img" src="/Files/224/tin-tuc/Combo_sky_vvip.jpg" alt="Combo Sky V.VIP Internet và Truyền hình FPT" loading="lazy" width="528" height="380"></figure></div><div class="bgf__body"><span class="bgf__badge allowedit"></span><h3 class="bgf__name ws1Name">Combo Sky - V.VIP</h3><span class="bgf__tagline ws1Des">Internet + Truyền hình FPT Play V.VIP</span><div class="bgf__cost"><span class="bgf__amount"></span><span class="bgf__unit allowedit">/tháng</span></div><span class="bgf__where"></span><div class="bgf__speed"><span class="bgf__speed-down"><i class="bgf__speed-arrow fas fa-arrow-down"></i><span class="bgf__speed-num allowedit">1 Gbps</span></span><span class="bgf__speed-up"><i class="bgf__speed-arrow fas fa-arrow-up"></i><span class="bgf__speed-num allowedit">300 Mbps</span></span></div><ul class="bgf__features"><li class="bgf__feature ws1adsitem ws1NoDelete"><i class="bgf__check fas fa-check"></i><span class="bgf__feature-text allowedit">Modem WiFi 6 AX3000CV2</span></li><li class="bgf__feature ws1adsitem"><i class="bgf__check fas fa-check"></i><span class="bgf__feature-text allowedit">FPT Play V.VIP gần 120 kênh giải trí, thể thao</span></li><li class="bgf__feature ws1adsitem"><i class="bgf__check fas fa-check"></i><span class="bgf__feature-text allowedit">Xem Ngoại hạng Anh 2026/27</span></li></ul><ul class="bgf__prices"><li class="bgf__price ws1adsitem ws1NoDelete" data-code="N1">239000</li><li class="bgf__price ws1adsitem" data-code="N2">239000</li><li class="bgf__price ws1adsitem" data-code="N3">239000</li><li class="bgf__price ws1adsitem" data-code="N4">239000</li><li class="bgf__price ws1adsitem" data-code="N5">239000</li><li class="bgf__price ws1adsitem" data-code="N6">239000</li><li class="bgf__price ws1adsitem" data-code="N7">239000</li><li class="bgf__price ws1adsitem" data-code="N8">239000</li><li class="bgf__price ws1adsitem" data-code="N9">239000</li><li class="bgf__price ws1adsitem" data-code="N10">239000</li><li class="bgf__price ws1adsitem" data-code="N11">239000</li></ul><div class="bgf__action"><a class="bgf__call ws1Link" href="tel:0933000870"><i class="bgf__call-icon fas fa-phone-alt"></i>0933 000 870</a><a class="bgf__zalo ws1Link" href="https://zalo.me/0933000870" target="_blank" rel="noopener">Zalo</a></div></div></li><li class="bgf__card ws1adsitem" data-code="COMBO SKY F1 V.VIP"><div class="bgf__body"><span class="bgf__badge allowedit"></span><h3 class="bgf__name ws1Name">Combo Sky F1 - V.VIP</h3><span class="bgf__tagline ws1Des">Internet + Truyền hình FPT Play V.VIP</span><div class="bgf__cost"><span class="bgf__amount"></span><span class="bgf__unit allowedit">/tháng</span></div><span class="bgf__where"></span><div class="bgf__speed"><span class="bgf__speed-down"><i class="bgf__speed-arrow fas fa-arrow-down"></i><span class="bgf__speed-num allowedit">1 Gbps</span></span><span class="bgf__speed-up"><i class="bgf__speed-arrow fas fa-arrow-up"></i><span class="bgf__speed-num allowedit">300 Mbps</span></span></div><ul class="bgf__features"><li class="bgf__feature ws1adsitem ws1NoDelete"><i class="bgf__check fas fa-check"></i><span class="bgf__feature-text allowedit">Trang bị 2 thiết bị WiFi 6 AX3000CV2</span></li><li class="bgf__feature ws1adsitem"><i class="bgf__check fas fa-check"></i><span class="bgf__feature-text allowedit">FPT Play V.VIP gần 120 kênh giải trí, thể thao</span></li><li class="bgf__feature ws1adsitem"><i class="bgf__check fas fa-check"></i><span class="bgf__feature-text allowedit">Xem Ngoại hạng Anh 2026/27</span></li></ul><ul class="bgf__prices"><li class="bgf__price ws1adsitem ws1NoDelete" data-code="N1">259000</li><li class="bgf__price ws1adsitem" data-code="N2">259000</li><li class="bgf__price ws1adsitem" data-code="N3">249000</li><li class="bgf__price ws1adsitem" data-code="N4">269000</li><li class="bgf__price ws1adsitem" data-code="N5">249000</li><li class="bgf__price ws1adsitem" data-code="N6">269000</li><li class="bgf__price ws1adsitem" data-code="N7">259000</li><li class="bgf__price ws1adsitem" data-code="N8">259000</li><li class="bgf__price ws1adsitem" data-code="N9">259000</li><li class="bgf__price ws1adsitem" data-code="N10">259000</li><li class="bgf__price ws1adsitem" data-code="N11">259000</li></ul><div class="bgf__action"><a class="bgf__call ws1Link" href="tel:0933000870"><i class="bgf__call-icon fas fa-phone-alt"></i>0933 000 870</a><a class="bgf__zalo ws1Link" href="https://zalo.me/0933000870" target="_blank" rel="noopener">Zalo</a></div></div></li><li class="bgf__card ws1adsitem" data-code="COMBO META V.VIP"><div class="bgf__visual"><figure class="bgf__figure ws1Img" data-name="img" style="background-image: url(&quot;/Files/224/tin-tuc/Combo_meta_vvip.jpg&quot;);"><img class="bgf__img" src="/Files/224/tin-tuc/Combo_meta_vvip.jpg" alt="Combo Meta V.VIP Internet và Truyền hình FPT" loading="lazy" width="528" height="380"></figure></div><div class="bgf__body"><span class="bgf__badge allowedit"></span><h3 class="bgf__name ws1Name">Combo Meta - V.VIP</h3><span class="bgf__tagline ws1Des">Internet + Truyền hình FPT Play V.VIP</span><div class="bgf__cost"><span class="bgf__amount"></span><span class="bgf__unit allowedit">/tháng</span></div><span class="bgf__where"></span><div class="bgf__speed"><span class="bgf__speed-down"><i class="bgf__speed-arrow fas fa-arrow-down"></i><span class="bgf__speed-num allowedit">1 Gbps</span></span><span class="bgf__speed-up"><i class="bgf__speed-arrow fas fa-arrow-up"></i><span class="bgf__speed-num allowedit">1 Gbps</span></span></div><ul class="bgf__features"><li class="bgf__feature ws1adsitem ws1NoDelete"><i class="bgf__check fas fa-check"></i><span class="bgf__feature-text allowedit">Modem WiFi 6 AX3000CV2</span></li><li class="bgf__feature ws1adsitem"><i class="bgf__check fas fa-check"></i><span class="bgf__feature-text allowedit">FPT Play V.VIP gần 120 kênh giải trí, thể thao</span></li><li class="bgf__feature ws1adsitem"><i class="bgf__check fas fa-check"></i><span class="bgf__feature-text allowedit">Xem Ngoại hạng Anh 2026/27</span></li></ul><ul class="bgf__prices"><li class="bgf__price ws1adsitem ws1NoDelete" data-code="N1">339000</li><li class="bgf__price ws1adsitem" data-code="N2">339000</li><li class="bgf__price ws1adsitem" data-code="N3">339000</li><li class="bgf__price ws1adsitem" data-code="N4">339000</li><li class="bgf__price ws1adsitem" data-code="N5">339000</li><li class="bgf__price ws1adsitem" data-code="N6">339000</li><li class="bgf__price ws1adsitem" data-code="N7">339000</li><li class="bgf__price ws1adsitem" data-code="N8">339000</li><li class="bgf__price ws1adsitem" data-code="N9">339000</li><li class="bgf__price ws1adsitem" data-code="N10">339000</li><li class="bgf__price ws1adsitem" data-code="N11">339000</li></ul><div class="bgf__action"><a class="bgf__call ws1Link" href="tel:0933000870"><i class="bgf__call-icon fas fa-phone-alt"></i>0933 000 870</a><a class="bgf__zalo ws1Link" href="https://zalo.me/0933000870" target="_blank" rel="noopener">Zalo</a></div></div></li><li class="bgf__card ws1adsitem" data-code="COMBO META F1 V.VIP"><div class="bgf__body"><span class="bgf__badge allowedit"></span><h3 class="bgf__name ws1Name">Combo Meta F1 - V.VIP</h3><span class="bgf__tagline ws1Des">Internet + Truyền hình FPT Play V.VIP</span><div class="bgf__cost"><span class="bgf__amount"></span><span class="bgf__unit allowedit">/tháng</span></div><span class="bgf__where"></span><div class="bgf__speed"><span class="bgf__speed-down"><i class="bgf__speed-arrow fas fa-arrow-down"></i><span class="bgf__speed-num allowedit">1 Gbps</span></span><span class="bgf__speed-up"><i class="bgf__speed-arrow fas fa-arrow-up"></i><span class="bgf__speed-num allowedit">1 Gbps</span></span></div><ul class="bgf__features"><li class="bgf__feature ws1adsitem ws1NoDelete"><i class="bgf__check fas fa-check"></i><span class="bgf__feature-text allowedit">Trang bị 2 thiết bị WiFi 6 AX3000CV2</span></li><li class="bgf__feature ws1adsitem"><i class="bgf__check fas fa-check"></i><span class="bgf__feature-text allowedit">FPT Play V.VIP gần 120 kênh giải trí, thể thao</span></li><li class="bgf__feature ws1adsitem"><i class="bgf__check fas fa-check"></i><span class="bgf__feature-text allowedit">Xem Ngoại hạng Anh 2026/27</span></li></ul><ul class="bgf__prices"><li class="bgf__price ws1adsitem ws1NoDelete" data-code="N1">359000</li><li class="bgf__price ws1adsitem" data-code="N2">359000</li><li class="bgf__price ws1adsitem" data-code="N3">349000</li><li class="bgf__price ws1adsitem" data-code="N4">369000</li><li class="bgf__price ws1adsitem" data-code="N5">349000</li><li class="bgf__price ws1adsitem" data-code="N6">369000</li><li class="bgf__price ws1adsitem" data-code="N7">359000</li><li class="bgf__price ws1adsitem" data-code="N8">359000</li><li class="bgf__price ws1adsitem" data-code="N9">359000</li><li class="bgf__price ws1adsitem" data-code="N10">359000</li><li class="bgf__price ws1adsitem" data-code="N11">359000</li></ul><div class="bgf__action"><a class="bgf__call ws1Link" href="tel:0933000870"><i class="bgf__call-icon fas fa-phone-alt"></i>0933 000 870</a><a class="bgf__zalo ws1Link" href="https://zalo.me/0933000870" target="_blank" rel="noopener">Zalo</a></div></div></li><li class="bgf__card ws1adsitem" data-code="COMBO SPEEDX1 V.VIP"><div class="bgf__body"><span class="bgf__badge allowedit"></span><h3 class="bgf__name ws1Name">Combo SpeedX1 - V.VIP</h3><span class="bgf__tagline ws1Des">Internet + Truyền hình FPT Play V.VIP</span><div class="bgf__cost"><span class="bgf__amount"></span><span class="bgf__unit allowedit">/tháng</span></div><span class="bgf__where"></span><div class="bgf__speed"><span class="bgf__speed-down"><i class="bgf__speed-arrow fas fa-arrow-down"></i><span class="bgf__speed-num allowedit">1 Gbps</span></span><span class="bgf__speed-up"><i class="bgf__speed-arrow fas fa-arrow-up"></i><span class="bgf__speed-num allowedit">1 Gbps</span></span></div><ul class="bgf__features"><li class="bgf__feature ws1adsitem ws1NoDelete"><i class="bgf__check fas fa-check"></i><span class="bgf__feature-text allowedit">Trang bị Mesh WiFi 7 BE6500C</span></li><li class="bgf__feature ws1adsitem"><i class="bgf__check fas fa-check"></i><span class="bgf__feature-text allowedit">FPT Play V.VIP gần 120 kênh giải trí, thể thao</span></li><li class="bgf__feature ws1adsitem"><i class="bgf__check fas fa-check"></i><span class="bgf__feature-text allowedit">Xem Ngoại hạng Anh 2026/27</span></li></ul><ul class="bgf__prices"><li class="bgf__price ws1adsitem ws1NoDelete" data-code="N1">369000</li><li class="bgf__price ws1adsitem" data-code="N2">369000</li><li class="bgf__price ws1adsitem" data-code="N3">369000</li><li class="bgf__price ws1adsitem" data-code="N4">369000</li><li class="bgf__price ws1adsitem" data-code="N5">369000</li><li class="bgf__price ws1adsitem" data-code="N6">369000</li><li class="bgf__price ws1adsitem" data-code="N7">369000</li><li class="bgf__price ws1adsitem" data-code="N8">369000</li><li class="bgf__price ws1adsitem" data-code="N9">369000</li><li class="bgf__price ws1adsitem" data-code="N10">369000</li><li class="bgf__price ws1adsitem" data-code="N11">369000</li></ul><div class="bgf__action"><a class="bgf__call ws1Link" href="tel:0933000870"><i class="bgf__call-icon fas fa-phone-alt"></i>0933 000 870</a><a class="bgf__zalo ws1Link" href="https://zalo.me/0933000870" target="_blank" rel="noopener">Zalo</a></div></div></li><li class="bgf__card ws1adsitem" data-code="COMBO SPEEDX1 F1 V.VIP"><div class="bgf__body"><span class="bgf__badge allowedit"></span><h3 class="bgf__name ws1Name">Combo SpeedX1 F1 - V.VIP</h3><span class="bgf__tagline ws1Des">Internet + Truyền hình FPT Play V.VIP</span><div class="bgf__cost"><span class="bgf__amount"></span><span class="bgf__unit allowedit">/tháng</span></div><span class="bgf__where"></span><div class="bgf__speed"><span class="bgf__speed-down"><i class="bgf__speed-arrow fas fa-arrow-down"></i><span class="bgf__speed-num allowedit">1 Gbps</span></span><span class="bgf__speed-up"><i class="bgf__speed-arrow fas fa-arrow-up"></i><span class="bgf__speed-num allowedit">1 Gbps</span></span></div><ul class="bgf__features"><li class="bgf__feature ws1adsitem ws1NoDelete"><i class="bgf__check fas fa-check"></i><span class="bgf__feature-text allowedit">Trang bị 2 Mesh WiFi 7 BE6500C</span></li><li class="bgf__feature ws1adsitem"><i class="bgf__check fas fa-check"></i><span class="bgf__feature-text allowedit">FPT Play V.VIP gần 120 kênh giải trí, thể thao</span></li><li class="bgf__feature ws1adsitem"><i class="bgf__check fas fa-check"></i><span class="bgf__feature-text allowedit">Xem Ngoại hạng Anh 2026/27</span></li></ul><ul class="bgf__prices"><li class="bgf__price ws1adsitem ws1NoDelete" data-code="N1">399000</li><li class="bgf__price ws1adsitem" data-code="N2">399000</li><li class="bgf__price ws1adsitem" data-code="N3">399000</li><li class="bgf__price ws1adsitem" data-code="N4">399000</li><li class="bgf__price ws1adsitem" data-code="N5">399000</li><li class="bgf__price ws1adsitem" data-code="N6">399000</li><li class="bgf__price ws1adsitem" data-code="N7">399000</li><li class="bgf__price ws1adsitem" data-code="N8">399000</li><li class="bgf__price ws1adsitem" data-code="N9">399000</li><li class="bgf__price ws1adsitem" data-code="N10">399000</li><li class="bgf__price ws1adsitem" data-code="N11">399000</li></ul><div class="bgf__action"><a class="bgf__call ws1Link" href="tel:0933000870"><i class="bgf__call-icon fas fa-phone-alt"></i>0933 000 870</a><a class="bgf__zalo ws1Link" href="https://zalo.me/0933000870" target="_blank" rel="noopener">Zalo</a></div></div></li></ul></div><div class="bgf__sec" data-code="wifi7"><h2 class="bgf__sec-title ws1Name">Internet WiFi 7 XGS-PON</h2><ul class="bgf__list"><li class="bgf__card ws1adsitem ws1NoDelete" data-code="SpeedX1"><div class="bgf__body"><span class="bgf__badge allowedit"></span><h3 class="bgf__name ws1Name">SpeedX1</h3><span class="bgf__tagline ws1Des">Internet WiFi 7 XGS-PON</span><div class="bgf__cost"><span class="bgf__amount"></span><span class="bgf__unit allowedit">/tháng</span></div><span class="bgf__where"></span><div class="bgf__speed"><span class="bgf__speed-down"><i class="bgf__speed-arrow fas fa-arrow-down"></i><span class="bgf__speed-num allowedit">1 Gbps</span></span><span class="bgf__speed-up"><i class="bgf__speed-arrow fas fa-arrow-up"></i><span class="bgf__speed-num allowedit">1 Gbps</span></span></div><ul class="bgf__features"><li class="bgf__feature ws1adsitem ws1NoDelete"><i class="bgf__check fas fa-check"></i><span class="bgf__feature-text allowedit">Trang bị Mesh WiFi 7 BE6500C</span></li><li class="bgf__feature ws1adsitem"><i class="bgf__check fas fa-check"></i><span class="bgf__feature-text allowedit">Công nghệ XGS-PON tốc độ 1 Gbps</span></li><li class="bgf__feature ws1adsitem"><i class="bgf__check fas fa-check"></i><span class="bgf__feature-text allowedit">Phù hợp dưới 20 thiết bị</span></li></ul><ul class="bgf__prices"><li class="bgf__price ws1adsitem ws1NoDelete" data-code="all">350000</li></ul><div class="bgf__action"><a class="bgf__call ws1Link" href="tel:0933000870"><i class="bgf__call-icon fas fa-phone-alt"></i>0933 000 870</a><a class="bgf__zalo ws1Link" href="https://zalo.me/0933000870" target="_blank" rel="noopener">Zalo</a></div></div></li><li class="bgf__card ws1adsitem" data-code="SpeedX1 F1"><div class="bgf__body"><span class="bgf__badge allowedit"></span><h3 class="bgf__name ws1Name">SpeedX1 F1</h3><span class="bgf__tagline ws1Des">Internet WiFi 7 XGS-PON</span><div class="bgf__cost"><span class="bgf__amount"></span><span class="bgf__unit allowedit">/tháng</span></div><span class="bgf__where"></span><div class="bgf__speed"><span class="bgf__speed-down"><i class="bgf__speed-arrow fas fa-arrow-down"></i><span class="bgf__speed-num allowedit">1 Gbps</span></span><span class="bgf__speed-up"><i class="bgf__speed-arrow fas fa-arrow-up"></i><span class="bgf__speed-num allowedit">1 Gbps</span></span></div><ul class="bgf__features"><li class="bgf__feature ws1adsitem ws1NoDelete"><i class="bgf__check fas fa-check"></i><span class="bgf__feature-text allowedit">Trang bị 2 Mesh WiFi 7 BE6500C</span></li><li class="bgf__feature ws1adsitem"><i class="bgf__check fas fa-check"></i><span class="bgf__feature-text allowedit">Công nghệ XGS-PON tốc độ 1 Gbps</span></li><li class="bgf__feature ws1adsitem"><i class="bgf__check fas fa-check"></i><span class="bgf__feature-text allowedit">Phù hợp dưới 20 thiết bị</span></li></ul><ul class="bgf__prices"><li class="bgf__price ws1adsitem ws1NoDelete" data-code="all">380000</li></ul><div class="bgf__action"><a class="bgf__call ws1Link" href="tel:0933000870"><i class="bgf__call-icon fas fa-phone-alt"></i>0933 000 870</a><a class="bgf__zalo ws1Link" href="https://zalo.me/0933000870" target="_blank" rel="noopener">Zalo</a></div></div></li><li class="bgf__card ws1adsitem" data-code="SpeedX2"><div class="bgf__body"><span class="bgf__badge allowedit"></span><h3 class="bgf__name ws1Name">SpeedX2</h3><span class="bgf__tagline ws1Des">Internet WiFi 7 XGS-PON</span><div class="bgf__cost"><span class="bgf__amount"></span><span class="bgf__unit allowedit">/tháng</span></div><span class="bgf__where"></span><div class="bgf__speed"><span class="bgf__speed-down"><i class="bgf__speed-arrow fas fa-arrow-down"></i><span class="bgf__speed-num allowedit">2 Gbps</span></span><span class="bgf__speed-up"><i class="bgf__speed-arrow fas fa-arrow-up"></i><span class="bgf__speed-num allowedit">2 Gbps</span></span></div><ul class="bgf__features"><li class="bgf__feature ws1adsitem ws1NoDelete"><i class="bgf__check fas fa-check"></i><span class="bgf__feature-text allowedit">Modem + Access Point WiFi 7 BE6500C</span></li><li class="bgf__feature ws1adsitem"><i class="bgf__check fas fa-check"></i><span class="bgf__feature-text allowedit">Băng thông quốc tế 10 Mbps</span></li><li class="bgf__feature ws1adsitem"><i class="bgf__check fas fa-check"></i><span class="bgf__feature-text allowedit">Tài khoản FPT Play xem 3 thiết bị</span></li><li class="bgf__feature ws1adsitem"><i class="bgf__check fas fa-check"></i><span class="bgf__feature-text allowedit">Phù hợp 50 thiết bị</span></li></ul><ul class="bgf__prices"><li class="bgf__price ws1adsitem ws1NoDelete" data-code="all">999000</li></ul><div class="bgf__action"><a class="bgf__call ws1Link" href="tel:0933000870"><i class="bgf__call-icon fas fa-phone-alt"></i>0933 000 870</a><a class="bgf__zalo ws1Link" href="https://zalo.me/0933000870" target="_blank" rel="noopener">Zalo</a></div></div></li><li class="bgf__card ws1adsitem" data-code="SpeedX2 PRO"><div class="bgf__body"><span class="bgf__badge allowedit"></span><h3 class="bgf__name ws1Name">SpeedX2 PRO</h3><span class="bgf__tagline ws1Des">Internet WiFi 7 XGS-PON</span><div class="bgf__cost"><span class="bgf__amount"></span><span class="bgf__unit allowedit">/tháng</span></div><span class="bgf__where"></span><div class="bgf__speed"><span class="bgf__speed-down"><i class="bgf__speed-arrow fas fa-arrow-down"></i><span class="bgf__speed-num allowedit">2 Gbps</span></span><span class="bgf__speed-up"><i class="bgf__speed-arrow fas fa-arrow-up"></i><span class="bgf__speed-num allowedit">2 Gbps</span></span></div><ul class="bgf__features"><li class="bgf__feature ws1adsitem ws1NoDelete"><i class="bgf__check fas fa-check"></i><span class="bgf__feature-text allowedit">Modem + Access Point WiFi 7 BE6500C</span></li><li class="bgf__feature ws1adsitem"><i class="bgf__check fas fa-check"></i><span class="bgf__feature-text allowedit">Băng thông quốc tế 10 Mbps</span></li><li class="bgf__feature ws1adsitem"><i class="bgf__check fas fa-check"></i><span class="bgf__feature-text allowedit">Tặng Box &amp; FPT Play xem 5 thiết bị</span></li><li class="bgf__feature ws1adsitem"><i class="bgf__check fas fa-check"></i><span class="bgf__feature-text allowedit">Phù hợp 50 thiết bị</span></li></ul><ul class="bgf__prices"><li class="bgf__price ws1adsitem ws1NoDelete" data-code="all">1099000</li></ul><div class="bgf__action"><a class="bgf__call ws1Link" href="tel:0933000870"><i class="bgf__call-icon fas fa-phone-alt"></i>0933 000 870</a><a class="bgf__zalo ws1Link" href="https://zalo.me/0933000870" target="_blank" rel="noopener">Zalo</a></div></div></li><li class="bgf__card ws1adsitem" data-code="SpeedX10"><div class="bgf__body"><span class="bgf__badge allowedit"></span><h3 class="bgf__name ws1Name">SpeedX10</h3><span class="bgf__tagline ws1Des">Internet WiFi 7 XGS-PON</span><div class="bgf__cost"><span class="bgf__amount"></span><span class="bgf__unit allowedit">/tháng</span></div><span class="bgf__where"></span><div class="bgf__speed"><span class="bgf__speed-down"><i class="bgf__speed-arrow fas fa-arrow-down"></i><span class="bgf__speed-num allowedit">10 Gbps</span></span><span class="bgf__speed-up"><i class="bgf__speed-arrow fas fa-arrow-up"></i><span class="bgf__speed-num allowedit">10 Gbps</span></span></div><ul class="bgf__features"><li class="bgf__feature ws1adsitem ws1NoDelete"><i class="bgf__check fas fa-check"></i><span class="bgf__feature-text allowedit">Modem WiFi 7 BE12000Z + Access Point BE15000Z</span></li><li class="bgf__feature ws1adsitem"><i class="bgf__check fas fa-check"></i><span class="bgf__feature-text allowedit">Băng thông quốc tế 20 Mbps</span></li><li class="bgf__feature ws1adsitem"><i class="bgf__check fas fa-check"></i><span class="bgf__feature-text allowedit">Tài khoản FPT Play xem 3 thiết bị</span></li><li class="bgf__feature ws1adsitem"><i class="bgf__check fas fa-check"></i><span class="bgf__feature-text allowedit">Phù hợp 90 thiết bị</span></li></ul><ul class="bgf__prices"><li class="bgf__price ws1adsitem ws1NoDelete" data-code="all">1599000</li></ul><div class="bgf__action"><a class="bgf__call ws1Link" href="tel:0933000870"><i class="bgf__call-icon fas fa-phone-alt"></i>0933 000 870</a><a class="bgf__zalo ws1Link" href="https://zalo.me/0933000870" target="_blank" rel="noopener">Zalo</a></div></div></li><li class="bgf__card ws1adsitem" data-code="SpeedX10 PRO"><div class="bgf__body"><span class="bgf__badge allowedit"></span><h3 class="bgf__name ws1Name">SpeedX10 PRO</h3><span class="bgf__tagline ws1Des">Internet WiFi 7 XGS-PON</span><div class="bgf__cost"><span class="bgf__amount"></span><span class="bgf__unit allowedit">/tháng</span></div><span class="bgf__where"></span><div class="bgf__speed"><span class="bgf__speed-down"><i class="bgf__speed-arrow fas fa-arrow-down"></i><span class="bgf__speed-num allowedit">10 Gbps</span></span><span class="bgf__speed-up"><i class="bgf__speed-arrow fas fa-arrow-up"></i><span class="bgf__speed-num allowedit">10 Gbps</span></span></div><ul class="bgf__features"><li class="bgf__feature ws1adsitem ws1NoDelete"><i class="bgf__check fas fa-check"></i><span class="bgf__feature-text allowedit">Modem WiFi 7 BE12000Z + Access Point BE15000Z</span></li><li class="bgf__feature ws1adsitem"><i class="bgf__check fas fa-check"></i><span class="bgf__feature-text allowedit">Băng thông quốc tế 20 Mbps</span></li><li class="bgf__feature ws1adsitem"><i class="bgf__check fas fa-check"></i><span class="bgf__feature-text allowedit">Tặng Box &amp; FPT Play xem 5 thiết bị</span></li><li class="bgf__feature ws1adsitem"><i class="bgf__check fas fa-check"></i><span class="bgf__feature-text allowedit">Phù hợp 90 thiết bị</span></li></ul><ul class="bgf__prices"><li class="bgf__price ws1adsitem ws1NoDelete" data-code="all">1699000</li></ul><div class="bgf__action"><a class="bgf__call ws1Link" href="tel:0933000870"><i class="bgf__call-icon fas fa-phone-alt"></i>0933 000 870</a><a class="bgf__zalo ws1Link" href="https://zalo.me/0933000870" target="_blank" rel="noopener">Zalo</a></div></div></li></ul></div><div class="bgf__sec" data-code="doanh-nghiep"><h2 class="bgf__sec-title ws1Name">Internet doanh nghiệp</h2><ul class="bgf__list"><li class="bgf__card ws1adsitem ws1NoDelete" data-code="Super 300 BIZ"><div class="bgf__body"><span class="bgf__badge allowedit"></span><h3 class="bgf__name ws1Name">Super 300 BIZ</h3><span class="bgf__tagline ws1Des">Internet doanh nghiệp</span><div class="bgf__cost"><span class="bgf__amount"></span><span class="bgf__unit allowedit">/tháng</span></div><span class="bgf__where"></span><div class="bgf__speed"><span class="bgf__speed-down"><i class="bgf__speed-arrow fas fa-arrow-down"></i><span class="bgf__speed-num allowedit">300 Mbps</span></span><span class="bgf__speed-up"><i class="bgf__speed-arrow fas fa-arrow-up"></i><span class="bgf__speed-num allowedit">300 Mbps</span></span></div><ul class="bgf__features"><li class="bgf__feature ws1adsitem ws1NoDelete"><i class="bgf__check fas fa-check"></i><span class="bgf__feature-text allowedit">Router Mikrotik RB760iGS + UniFi U7 Lite</span></li><li class="bgf__feature ws1adsitem"><i class="bgf__check fas fa-check"></i><span class="bgf__feature-text allowedit">Doanh nghiệp nhỏ</span></li><li class="bgf__feature ws1adsitem"><i class="bgf__check fas fa-check"></i><span class="bgf__feature-text allowedit">Phù hợp 20 thiết bị</span></li></ul><ul class="bgf__prices"><li class="bgf__price ws1adsitem ws1NoDelete" data-code="all">450000</li></ul><div class="bgf__action"><a class="bgf__call ws1Link" href="tel:0933000870"><i class="bgf__call-icon fas fa-phone-alt"></i>0933 000 870</a><a class="bgf__zalo ws1Link" href="https://zalo.me/0933000870" target="_blank" rel="noopener">Zalo</a></div></div></li><li class="bgf__card ws1adsitem" data-code="Super 300 BIZ Plus"><div class="bgf__body"><span class="bgf__badge allowedit"></span><h3 class="bgf__name ws1Name">Super 300 BIZ Plus</h3><span class="bgf__tagline ws1Des">Internet doanh nghiệp</span><div class="bgf__cost"><span class="bgf__amount"></span><span class="bgf__unit allowedit">/tháng</span></div><span class="bgf__where"></span><div class="bgf__speed"><span class="bgf__speed-down"><i class="bgf__speed-arrow fas fa-arrow-down"></i><span class="bgf__speed-num allowedit">300 Mbps</span></span><span class="bgf__speed-up"><i class="bgf__speed-arrow fas fa-arrow-up"></i><span class="bgf__speed-num allowedit">300 Mbps</span></span></div><ul class="bgf__features"><li class="bgf__feature ws1adsitem ws1NoDelete"><i class="bgf__check fas fa-check"></i><span class="bgf__feature-text allowedit">Router Mikrotik RB760iGS + UniFi U7 Lite</span></li><li class="bgf__feature ws1adsitem"><i class="bgf__check fas fa-check"></i><span class="bgf__feature-text allowedit">Có IP tĩnh</span></li><li class="bgf__feature ws1adsitem"><i class="bgf__check fas fa-check"></i><span class="bgf__feature-text allowedit">Phù hợp 20 thiết bị</span></li></ul><ul class="bgf__prices"><li class="bgf__price ws1adsitem ws1NoDelete" data-code="all">750000</li></ul><div class="bgf__action"><a class="bgf__call ws1Link" href="tel:0933000870"><i class="bgf__call-icon fas fa-phone-alt"></i>0933 000 870</a><a class="bgf__zalo ws1Link" href="https://zalo.me/0933000870" target="_blank" rel="noopener">Zalo</a></div></div></li><li class="bgf__card ws1adsitem" data-code="LUX 500"><div class="bgf__body"><span class="bgf__badge allowedit"></span><h3 class="bgf__name ws1Name">LUX 500</h3><span class="bgf__tagline ws1Des">Internet doanh nghiệp</span><div class="bgf__cost"><span class="bgf__amount"></span><span class="bgf__unit allowedit">/tháng</span></div><span class="bgf__where"></span><div class="bgf__speed"><span class="bgf__speed-down"><i class="bgf__speed-arrow fas fa-arrow-down"></i><span class="bgf__speed-num allowedit">500 Mbps</span></span><span class="bgf__speed-up"><i class="bgf__speed-arrow fas fa-arrow-up"></i><span class="bgf__speed-num allowedit">500 Mbps</span></span></div><ul class="bgf__features"><li class="bgf__feature ws1adsitem ws1NoDelete"><i class="bgf__check fas fa-check"></i><span class="bgf__feature-text allowedit">Modem WiFi 6 AX3000HV2 + Access Point AX3000C V2</span></li><li class="bgf__feature ws1adsitem"><i class="bgf__check fas fa-check"></i><span class="bgf__feature-text allowedit">Phủ sóng rộng</span></li><li class="bgf__feature ws1adsitem"><i class="bgf__check fas fa-check"></i><span class="bgf__feature-text allowedit">Phù hợp 30 thiết bị</span></li></ul><ul class="bgf__prices"><li class="bgf__price ws1adsitem ws1NoDelete" data-code="all">800000</li></ul><div class="bgf__action"><a class="bgf__call ws1Link" href="tel:0933000870"><i class="bgf__call-icon fas fa-phone-alt"></i>0933 000 870</a><a class="bgf__zalo ws1Link" href="https://zalo.me/0933000870" target="_blank" rel="noopener">Zalo</a></div></div></li><li class="bgf__card ws1adsitem" data-code="LUX 800"><div class="bgf__body"><span class="bgf__badge allowedit"></span><h3 class="bgf__name ws1Name">LUX 800</h3><span class="bgf__tagline ws1Des">Internet doanh nghiệp</span><div class="bgf__cost"><span class="bgf__amount"></span><span class="bgf__unit allowedit">/tháng</span></div><span class="bgf__where"></span><div class="bgf__speed"><span class="bgf__speed-down"><i class="bgf__speed-arrow fas fa-arrow-down"></i><span class="bgf__speed-num allowedit">800 Mbps</span></span><span class="bgf__speed-up"><i class="bgf__speed-arrow fas fa-arrow-up"></i><span class="bgf__speed-num allowedit">800 Mbps</span></span></div><ul class="bgf__features"><li class="bgf__feature ws1adsitem ws1NoDelete"><i class="bgf__check fas fa-check"></i><span class="bgf__feature-text allowedit">Modem WiFi 6 AX3000HV2 + Access Point AX3000C V2</span></li><li class="bgf__feature ws1adsitem"><i class="bgf__check fas fa-check"></i><span class="bgf__feature-text allowedit">Băng thông quốc tế 10 Mbps</span></li><li class="bgf__feature ws1adsitem"><i class="bgf__check fas fa-check"></i><span class="bgf__feature-text allowedit">Phù hợp 50 thiết bị</span></li></ul><ul class="bgf__prices"><li class="bgf__price ws1adsitem ws1NoDelete" data-code="all">1000000</li></ul><div class="bgf__action"><a class="bgf__call ws1Link" href="tel:0933000870"><i class="bgf__call-icon fas fa-phone-alt"></i>0933 000 870</a><a class="bgf__zalo ws1Link" href="https://zalo.me/0933000870" target="_blank" rel="noopener">Zalo</a></div></div></li><li class="bgf__card ws1adsitem" data-code="Super 500 BIZ"><div class="bgf__body"><span class="bgf__badge allowedit"></span><h3 class="bgf__name ws1Name">Super 500 BIZ</h3><span class="bgf__tagline ws1Des">Internet doanh nghiệp</span><div class="bgf__cost"><span class="bgf__amount"></span><span class="bgf__unit allowedit">/tháng</span></div><span class="bgf__where"></span><div class="bgf__speed"><span class="bgf__speed-down"><i class="bgf__speed-arrow fas fa-arrow-down"></i><span class="bgf__speed-num allowedit">500 Mbps</span></span><span class="bgf__speed-up"><i class="bgf__speed-arrow fas fa-arrow-up"></i><span class="bgf__speed-num allowedit">500 Mbps</span></span></div><ul class="bgf__features"><li class="bgf__feature ws1adsitem ws1NoDelete"><i class="bgf__check fas fa-check"></i><span class="bgf__feature-text allowedit">Router Mikrotik RB760iGS + UniFi U7 Lite</span></li><li class="bgf__feature ws1adsitem"><i class="bgf__check fas fa-check"></i><span class="bgf__feature-text allowedit">Băng thông quốc tế 15 Mbps</span></li><li class="bgf__feature ws1adsitem"><i class="bgf__check fas fa-check"></i><span class="bgf__feature-text allowedit">Phù hợp 50 thiết bị</span></li></ul><ul class="bgf__prices"><li class="bgf__price ws1adsitem ws1NoDelete" data-code="all">1400000</li></ul><div class="bgf__action"><a class="bgf__call ws1Link" href="tel:0933000870"><i class="bgf__call-icon fas fa-phone-alt"></i>0933 000 870</a><a class="bgf__zalo ws1Link" href="https://zalo.me/0933000870" target="_blank" rel="noopener">Zalo</a></div></div></li><li class="bgf__card ws1adsitem" data-code="Super 500 BIZ Plus"><div class="bgf__body"><span class="bgf__badge allowedit"></span><h3 class="bgf__name ws1Name">Super 500 BIZ Plus</h3><span class="bgf__tagline ws1Des">Internet doanh nghiệp</span><div class="bgf__cost"><span class="bgf__amount"></span><span class="bgf__unit allowedit">/tháng</span></div><span class="bgf__where"></span><div class="bgf__speed"><span class="bgf__speed-down"><i class="bgf__speed-arrow fas fa-arrow-down"></i><span class="bgf__speed-num allowedit">500 Mbps</span></span><span class="bgf__speed-up"><i class="bgf__speed-arrow fas fa-arrow-up"></i><span class="bgf__speed-num allowedit">500 Mbps</span></span></div><ul class="bgf__features"><li class="bgf__feature ws1adsitem ws1NoDelete"><i class="bgf__check fas fa-check"></i><span class="bgf__feature-text allowedit">Router Mikrotik RB760iGS + UniFi U7 Lite</span></li><li class="bgf__feature ws1adsitem"><i class="bgf__check fas fa-check"></i><span class="bgf__feature-text allowedit">Băng thông quốc tế 15 Mbps, có IP tĩnh</span></li><li class="bgf__feature ws1adsitem"><i class="bgf__check fas fa-check"></i><span class="bgf__feature-text allowedit">Phù hợp 50 thiết bị</span></li></ul><ul class="bgf__prices"><li class="bgf__price ws1adsitem ws1NoDelete" data-code="all">1700000</li></ul><div class="bgf__action"><a class="bgf__call ws1Link" href="tel:0933000870"><i class="bgf__call-icon fas fa-phone-alt"></i>0933 000 870</a><a class="bgf__zalo ws1Link" href="https://zalo.me/0933000870" target="_blank" rel="noopener">Zalo</a></div></div></li><li class="bgf__card ws1adsitem" data-code="Super 600 BIZ"><div class="bgf__body"><span class="bgf__badge allowedit"></span><h3 class="bgf__name ws1Name">Super 600 BIZ</h3><span class="bgf__tagline ws1Des">Internet doanh nghiệp</span><div class="bgf__cost"><span class="bgf__amount"></span><span class="bgf__unit allowedit">/tháng</span></div><span class="bgf__where"></span><div class="bgf__speed"><span class="bgf__speed-down"><i class="bgf__speed-arrow fas fa-arrow-down"></i><span class="bgf__speed-num allowedit">600 Mbps</span></span><span class="bgf__speed-up"><i class="bgf__speed-arrow fas fa-arrow-up"></i><span class="bgf__speed-num allowedit">600 Mbps</span></span></div><ul class="bgf__features"><li class="bgf__feature ws1adsitem ws1NoDelete"><i class="bgf__check fas fa-check"></i><span class="bgf__feature-text allowedit">Router Mikrotik RB4011iGS + UniFi U7 PRO</span></li><li class="bgf__feature ws1adsitem"><i class="bgf__check fas fa-check"></i><span class="bgf__feature-text allowedit">Băng thông quốc tế 25 Mbps</span></li><li class="bgf__feature ws1adsitem"><i class="bgf__check fas fa-check"></i><span class="bgf__feature-text allowedit">Phù hợp 100 thiết bị</span></li></ul><ul class="bgf__prices"><li class="bgf__price ws1adsitem ws1NoDelete" data-code="all">2500000</li></ul><div class="bgf__action"><a class="bgf__call ws1Link" href="tel:0933000870"><i class="bgf__call-icon fas fa-phone-alt"></i>0933 000 870</a><a class="bgf__zalo ws1Link" href="https://zalo.me/0933000870" target="_blank" rel="noopener">Zalo</a></div></div></li><li class="bgf__card ws1adsitem" data-code="Super 600 BIZ Plus"><div class="bgf__body"><span class="bgf__badge allowedit"></span><h3 class="bgf__name ws1Name">Super 600 BIZ Plus</h3><span class="bgf__tagline ws1Des">Internet doanh nghiệp</span><div class="bgf__cost"><span class="bgf__amount"></span><span class="bgf__unit allowedit">/tháng</span></div><span class="bgf__where"></span><div class="bgf__speed"><span class="bgf__speed-down"><i class="bgf__speed-arrow fas fa-arrow-down"></i><span class="bgf__speed-num allowedit">600 Mbps</span></span><span class="bgf__speed-up"><i class="bgf__speed-arrow fas fa-arrow-up"></i><span class="bgf__speed-num allowedit">600 Mbps</span></span></div><ul class="bgf__features"><li class="bgf__feature ws1adsitem ws1NoDelete"><i class="bgf__check fas fa-check"></i><span class="bgf__feature-text allowedit">Router Mikrotik RB4011iGS + UniFi U7 PRO</span></li><li class="bgf__feature ws1adsitem"><i class="bgf__check fas fa-check"></i><span class="bgf__feature-text allowedit">Băng thông quốc tế 25 Mbps, có IP tĩnh</span></li><li class="bgf__feature ws1adsitem"><i class="bgf__check fas fa-check"></i><span class="bgf__feature-text allowedit">Phù hợp 100 thiết bị</span></li></ul><ul class="bgf__prices"><li class="bgf__price ws1adsitem ws1NoDelete" data-code="all">2800000</li></ul><div class="bgf__action"><a class="bgf__call ws1Link" href="tel:0933000870"><i class="bgf__call-icon fas fa-phone-alt"></i>0933 000 870</a><a class="bgf__zalo ws1Link" href="https://zalo.me/0933000870" target="_blank" rel="noopener">Zalo</a></div></div></li><li class="bgf__card ws1adsitem" data-code="Super 800 BIZ"><div class="bgf__body"><span class="bgf__badge allowedit"></span><h3 class="bgf__name ws1Name">Super 800 BIZ</h3><span class="bgf__tagline ws1Des">Internet doanh nghiệp</span><div class="bgf__cost"><span class="bgf__amount"></span><span class="bgf__unit allowedit">/tháng</span></div><span class="bgf__where"></span><div class="bgf__speed"><span class="bgf__speed-down"><i class="bgf__speed-arrow fas fa-arrow-down"></i><span class="bgf__speed-num allowedit">800 Mbps</span></span><span class="bgf__speed-up"><i class="bgf__speed-arrow fas fa-arrow-up"></i><span class="bgf__speed-num allowedit">800 Mbps</span></span></div><ul class="bgf__features"><li class="bgf__feature ws1adsitem ws1NoDelete"><i class="bgf__check fas fa-check"></i><span class="bgf__feature-text allowedit">Router Mikrotik RB4011iGS + UniFi U7 PRO</span></li><li class="bgf__feature ws1adsitem"><i class="bgf__check fas fa-check"></i><span class="bgf__feature-text allowedit">Băng thông quốc tế 30 Mbps</span></li><li class="bgf__feature ws1adsitem"><i class="bgf__check fas fa-check"></i><span class="bgf__feature-text allowedit">Phù hợp 120 thiết bị</span></li></ul><ul class="bgf__prices"><li class="bgf__price ws1adsitem ws1NoDelete" data-code="all">3400000</li></ul><div class="bgf__action"><a class="bgf__call ws1Link" href="tel:0933000870"><i class="bgf__call-icon fas fa-phone-alt"></i>0933 000 870</a><a class="bgf__zalo ws1Link" href="https://zalo.me/0933000870" target="_blank" rel="noopener">Zalo</a></div></div></li><li class="bgf__card ws1adsitem" data-code="Super 800 BIZ Plus"><div class="bgf__body"><span class="bgf__badge allowedit"></span><h3 class="bgf__name ws1Name">Super 800 BIZ Plus</h3><span class="bgf__tagline ws1Des">Internet doanh nghiệp</span><div class="bgf__cost"><span class="bgf__amount"></span><span class="bgf__unit allowedit">/tháng</span></div><span class="bgf__where"></span><div class="bgf__speed"><span class="bgf__speed-down"><i class="bgf__speed-arrow fas fa-arrow-down"></i><span class="bgf__speed-num allowedit">800 Mbps</span></span><span class="bgf__speed-up"><i class="bgf__speed-arrow fas fa-arrow-up"></i><span class="bgf__speed-num allowedit">800 Mbps</span></span></div><ul class="bgf__features"><li class="bgf__feature ws1adsitem ws1NoDelete"><i class="bgf__check fas fa-check"></i><span class="bgf__feature-text allowedit">Router Mikrotik RB4011iGS + UniFi U7 PRO</span></li><li class="bgf__feature ws1adsitem"><i class="bgf__check fas fa-check"></i><span class="bgf__feature-text allowedit">Băng thông quốc tế 30 Mbps, có IP tĩnh</span></li><li class="bgf__feature ws1adsitem"><i class="bgf__check fas fa-check"></i><span class="bgf__feature-text allowedit">Phù hợp 120 thiết bị</span></li></ul><ul class="bgf__prices"><li class="bgf__price ws1adsitem ws1NoDelete" data-code="all">3800000</li></ul><div class="bgf__action"><a class="bgf__call ws1Link" href="tel:0933000870"><i class="bgf__call-icon fas fa-phone-alt"></i>0933 000 870</a><a class="bgf__zalo ws1Link" href="https://zalo.me/0933000870" target="_blank" rel="noopener">Zalo</a></div></div></li></ul></div><p class="bgf__note allowedit">Giá có thể thay đổi theo chính sách FPT Telecom. Gọi 0933 000 870 để được báo giá chính xác tại địa chỉ của bạn.</p></div></div>
+<script>
+(function () {
+    /* bgf: price source page. Admin panel only in EditViewLight. */
+    if (window.bgfPrice) { window.bgfPrice.init(); return; }
+
+    var ROOT = '.bgf';
+    var C = {
+        sec: 'bgf__sec', list: 'bgf__list', card: 'bgf__card', visual: 'bgf__visual', figure: 'bgf__figure', img: 'bgf__img',
+        badge: 'bgf__badge', name: 'bgf__name', tagline: 'bgf__tagline', amount: 'bgf__amount', unit: 'bgf__unit', where: 'bgf__where',
+        down: 'bgf__speed-down', up: 'bgf__speed-up', num: 'bgf__speed-num', feats: 'bgf__features', feat: 'bgf__feature', featText: 'bgf__feature-text',
+        prices: 'bgf__prices', price: 'bgf__price', picker: 'bgf__picker', cur: 'bgf__picker-cur', provs: 'bgf__provs', prov: 'bgf__prov',
+        provName: 'bgf__prov-name', provNote: 'bgf__prov-note', groups: 'bgf__groups', group: 'bgf__group', secTitle: 'bgf__sec-title'
+    };
+    var S = {
+        cardOff: 'bgf__card--js-off', secOff: 'bgf__sec--js-off', provOn: 'bgf__prov--js-on', badgeShow: 'bgf__badge--js-show',
+        sel: 'bgf__card--js-selected', admin: 'bgf--js-admin', panel: 'bgf-admin', hide: 'bgf-admin__body--js-hide'
+    };
+    var NO_DEL = 'ws1NoDelete';
+    var ALL = 'all';
+    var NOTE_TODO = 'chưa duyệt';
+    var EDIT_URL = /EditViewLight/i;
+    var EDIT_FRAME = '.divWs1LightMainFrame';
+    var EDIT_BTN = '.ws1EditViewSite';
+    var store = new WeakMap();
+
+    function one(el, cls) { return el ? el.querySelector('.' + cls) : null; }
+    function all(el, cls) { return el ? Array.prototype.slice.call(el.querySelectorAll('.' + cls)) : []; }
+    function kids(el, cls) {
+        var out = [];
+        if (!el) { return out; }
+        for (var i = 0; i < el.children.length; i++) { if (el.children[i].classList.contains(cls)) { out.push(el.children[i]); } }
+        return out;
+    }
+    function txt(el) { return el ? el.textContent.replace(/\s+/g, ' ').trim() : ''; }
+    function setTxt(el, v) { if (el && el.textContent !== v) { el.textContent = v; } }
+    function code(el) { return el ? (el.getAttribute('data-code') || '') : ''; }
+    function digits(v) { var d = String(v || '').replace(/\D/g, ''); return d ? parseInt(d, 10) : 0; }
+    function fmt(n) { return n ? String(n).replace(/\B(?=(\d{3})+(?!\d))/g, '.') + 'đ' : ''; }
+    function normalize(list) { for (var i = 0; i < list.length; i++) { list[i].classList.toggle(NO_DEL, i === 0); } }
+    function el(tag, cls, text) { var e = document.createElement(tag); if (cls) { e.className = cls; } if (text !== undefined) { e.textContent = text; } return e; }
+
+    function cards(root) { return all(root, C.card); }
+    function provs(root) { return kids(one(root, C.provs), C.prov); }
+    function groups(root) { return kids(one(root, C.groups), C.group); }
+    function groupLabel(root, g) {
+        var list = groups(root);
+        for (var i = 0; i < list.length; i++) { if (code(list[i]) === g) { return txt(list[i]); } }
+        return g;
+    }
+    function priceItem(card, g) {
+        var list = kids(one(card, C.prices), C.price);
+        for (var i = 0; i < list.length; i++) { if (code(list[i]) === g) { return list[i]; } }
+        return null;
+    }
+    function priceOf(card, g) {
+        var p = priceItem(card, g);
+        if (p && digits(txt(p))) { return { v: digits(txt(p)), all: false }; }
+        p = priceItem(card, ALL);
+        if (p && digits(txt(p))) { return { v: digits(txt(p)), all: true }; }
+        return null;
+    }
+    function setPrice(card, g, value) {
+        var box = one(card, C.prices);
+        if (!box) { return; }
+        var item = priceItem(card, g);
+        var n = digits(value);
+        if (!n) { if (item) { box.removeChild(item); } normalize(kids(box, C.price)); return; }
+        if (!item) {
+            item = el('li', C.price + ' ws1adsitem');
+            item.setAttribute('data-code', g);
+            box.appendChild(item);
+        }
+        setTxt(item, String(n));
+        normalize(kids(box, C.price));
+    }
+
+    function startProv(root) {
+        var list = provs(root);
+        var m = /[?&]tinh=([a-z0-9-]+)/i.exec(location.search);
+        if (m) { for (var i = 0; i < list.length; i++) { if (code(list[i]) === m[1].toLowerCase()) { return list[i]; } } }
+        return list[0] || null;
+    }
+
+    function render(root, st) {
+        var prov = st.prov;
+        if (!prov || !root.contains(prov)) { prov = st.prov = startProv(root); }
+        var g = prov ? (prov.getAttribute('data-value') || '') : '';
+        var pname = prov ? txt(one(prov, C.provName)) : '';
+        var list = provs(root);
+        for (var i = 0; i < list.length; i++) { list[i].classList.toggle(S.provOn, list[i] === prov); }
+        setTxt(one(root, C.cur), pname || 'Chọn tỉnh / thành');
+        var cs = cards(root);
+        for (var k = 0; k < cs.length; k++) {
+            var p = priceOf(cs[k], g);
+            cs[k].classList.toggle(S.cardOff, !p && !st.admin);
+            setTxt(one(cs[k], C.amount), p ? fmt(p.v) : 'Chưa có giá');
+            setTxt(one(cs[k], C.where), p ? (p.all ? 'Giá toàn quốc · đã gồm VAT' : 'Giá tại ' + pname + ' · đã gồm VAT') : 'Gói chưa có giá ở nhóm này');
+            var b = one(cs[k], C.badge);
+            if (b) { b.classList.toggle(S.badgeShow, txt(b) !== ''); }
+            cs[k].classList.toggle(S.sel, !!(st.admin && cs[k] === st.card));
+        }
+        var secs = all(root, C.sec);
+        for (var s = 0; s < secs.length; s++) {
+            var vis = false, sc = all(secs[s], C.card);
+            for (var j = 0; j < sc.length; j++) { if (!sc[j].classList.contains(S.cardOff)) { vis = true; } }
+            secs[s].classList.toggle(S.secOff, !vis);
+        }
+    }
+
+    function readCard(card) {
+        var img = one(card, C.img);
+        var feats = [];
+        var fl = kids(one(card, C.feats), C.feat);
+        for (var i = 0; i < fl.length; i++) { feats.push(txt(one(fl[i], C.featText))); }
+        return {
+            code: code(card), name: txt(one(card, C.name)), tagline: txt(one(card, C.tagline)), unit: txt(one(card, C.unit)),
+            down: txt(one(one(card, C.down), C.num)), up: txt(one(one(card, C.up), C.num)), badge: txt(one(card, C.badge)),
+            feats: feats.join('\n'), img: img ? (img.getAttribute('src') || '') : '', alt: img ? (img.getAttribute('alt') || '') : ''
+        };
+    }
+    function setFeats(card, value) {
+        var box = one(card, C.feats);
+        var items = kids(box, C.feat);
+        if (!items.length) { return; }
+        var lines = String(value || '').split('\n').map(function (x) { return x.trim(); }).filter(function (x) { return x !== ''; });
+        if (!lines.length) { lines = ['']; }
+        for (var i = items.length - 1; i >= 1; i--) { box.removeChild(items[i]); }
+        setTxt(one(items[0], C.featText), lines[0]);
+        for (var j = 1; j < lines.length; j++) {
+            var n = items[0].cloneNode(true);
+            n.classList.remove(NO_DEL);
+            setTxt(one(n, C.featText), lines[j]);
+            box.appendChild(n);
+        }
+        normalize(kids(box, C.feat));
+    }
+    function setImage(card, url, alt) {
+        var vis = one(card, C.visual);
+        url = (url || '').trim();
+        if (!url) { if (vis) { card.removeChild(vis); } return; }
+        if (!vis) {
+            vis = el('div', C.visual);
+            var fig = el('figure', C.figure + ' ws1Img');
+            fig.setAttribute('data-name', 'img');
+            var im = el('img', C.img);
+            im.setAttribute('loading', 'lazy');
+            im.setAttribute('width', '528');
+            im.setAttribute('height', '380');
+            im.setAttribute('alt', txt(one(card, C.name)));
+            fig.appendChild(im);
+            vis.appendChild(fig);
+            card.insertBefore(vis, card.firstChild);
+        }
+        var img = one(vis, C.img);
+        if (img.getAttribute('src') !== url) {
+            img.setAttribute('src', url);
+            var safe = url;
+            try { safe = encodeURI(decodeURI(url)); } catch (e) { safe = url; }
+            one(vis, C.figure).style.backgroundImage = 'url("' + safe + '")';
+        }
+        if (typeof alt === 'string') { img.setAttribute('alt', alt); }
+    }
+
+    var TSV_HEAD = ['Mã gói', 'Tên gói', 'Toàn quốc'];
+    function exportTsv(root) {
+        var gs = groups(root).map(code);
+        var out = [TSV_HEAD.concat(gs).join('\t')];
+        var cs = cards(root);
+        for (var i = 0; i < cs.length; i++) {
+            var row = [code(cs[i]), txt(one(cs[i], C.name))];
+            var a = priceItem(cs[i], ALL);
+            row.push(a ? txt(a) : '');
+            for (var k = 0; k < gs.length; k++) { var p = priceItem(cs[i], gs[k]); row.push(p ? txt(p) : ''); }
+            out.push(row.join('\t'));
+        }
+        return out.join('\n');
+    }
+    function importTsv(root, text) {
+        var rows = String(text || '').replace(/\r/g, '').split('\n').filter(function (r) { return r.replace(/\t/g, '').trim() !== ''; }).map(function (r) { return r.split('\t').map(function (c) { return c.replace(/^"|"$/g, '').trim(); }); });
+        if (rows.length < 2) { return { ok: 0, miss: [] }; }
+        var head = rows.shift();
+        var cols = [];
+        for (var h = 2; h < head.length; h++) { cols.push(/^to[aà]n qu[oố]c$/i.test(head[h]) ? ALL : head[h]); }
+        var known = {};
+        groups(root).forEach(function (g) { known[code(g)] = 1; });
+        known[ALL] = 1;
+        var byCode = {};
+        cards(root).forEach(function (c) { byCode[code(c)] = c; });
+        var ok = 0, miss = [];
+        for (var r = 0; r < rows.length; r++) {
+            var card = byCode[rows[r][0]];
+            if (!card) { miss.push(rows[r][0]); continue; }
+            for (var k = 0; k < cols.length; k++) { if (known[cols[k]]) { setPrice(card, cols[k], rows[r][k + 2] || ''); } }
+            ok++;
+        }
+        return { ok: ok, miss: miss };
+    }
+
+    var PANEL_HTML = [
+        '<div class="bgf-admin__head"><span class="bgf-admin__head-title">Quản trị bảng giá</span><span class="bgf-admin__head-btn" data-code="fold">−</span></div>',
+        '<div class="bgf-admin__body">',
+        '<div class="bgf-admin__sec"><div class="bgf-admin__title">Tỉnh đang xem</div>',
+        '<select class="bgf-admin__full bgf-admin__f-prov"></select>',
+        '<div class="bgf-admin__label">Nhóm giá của tỉnh này</div><select class="bgf-admin__full bgf-admin__f-group"></select>',
+        '<label class="bgf-admin__check"><input type="checkbox" class="bgf-admin__checkbox bgf-admin__f-ok">Đã duyệt giá tỉnh này</label></div>',
+        '<div class="bgf-admin__sec"><div class="bgf-admin__title">Tên nhóm giá</div><div class="bgf-admin__glist"></div>',
+        '<div class="bgf-admin__btns"><span class="bgf-admin__ghost" data-code="group-add">+ Thêm nhóm</span></div></div>',
+        '<div class="bgf-admin__sec"><div class="bgf-admin__title">Chọn gói</div><div class="bgf-admin__tabs bgf-admin__cards"></div>',
+        '<div class="bgf-admin__btns"><span class="bgf-admin__btn" data-code="card-add">+ Nhân bản gói này</span><span class="bgf-admin__ghost" data-code="card-up">◀ Lên trước</span><span class="bgf-admin__ghost" data-code="card-down">Ra sau ▶</span><span class="bgf-admin__danger" data-code="card-del">Xoá gói</span></div></div>',
+        '<div class="bgf-admin__sec"><div class="bgf-admin__title">Giá gói đang chọn (để trống = không bán)</div><div class="bgf-admin__plist"></div></div>',
+        '<div class="bgf-admin__sec"><div class="bgf-admin__title">Thông tin gói đang chọn</div>',
+        '<div class="bgf-admin__line"><div class="bgf-admin__half"><div class="bgf-admin__label">Mã gói</div><input type="text" class="bgf-admin__full bgf-admin__f-code" autocomplete="off"></div>',
+        '<div class="bgf-admin__half"><div class="bgf-admin__label">Nhãn (HOT, Bán chạy...)</div><input type="text" class="bgf-admin__full bgf-admin__f-badge" autocomplete="off"></div></div>',
+        '<div class="bgf-admin__label">Tên gói</div><input type="text" class="bgf-admin__full bgf-admin__f-name" autocomplete="off">',
+        '<div class="bgf-admin__label">Mô tả ngắn</div><input type="text" class="bgf-admin__full bgf-admin__f-tagline" autocomplete="off">',
+        '<div class="bgf-admin__line"><div class="bgf-admin__half"><div class="bgf-admin__label">Download</div><input type="text" class="bgf-admin__full bgf-admin__f-down" autocomplete="off"></div>',
+        '<div class="bgf-admin__half"><div class="bgf-admin__label">Upload</div><input type="text" class="bgf-admin__full bgf-admin__f-up" autocomplete="off"></div></div>',
+        '<div class="bgf-admin__label">Đơn vị</div><input type="text" class="bgf-admin__full bgf-admin__f-unit" autocomplete="off">',
+        '<div class="bgf-admin__label">Tính năng (mỗi dòng 1 ý)</div><textarea class="bgf-admin__area bgf-admin__f-feats" rows="4"></textarea>',
+        '<div class="bgf-admin__label">Đường dẫn ảnh (để trống = không ảnh)</div><input type="text" class="bgf-admin__full bgf-admin__f-img" placeholder="/Files/224/tin-tuc/ten-anh.jpg" autocomplete="off">',
+        '<div class="bgf-admin__label">Mô tả ảnh (alt)</div><input type="text" class="bgf-admin__full bgf-admin__f-alt" autocomplete="off"></div>',
+        '<div class="bgf-admin__sec"><div class="bgf-admin__title">Cập nhật giá hàng loạt với Excel</div>',
+        '<div class="bgf-admin__note">Xuất bảng, dán vào Excel sửa giá (ô trống = không bán), rồi copy cả bảng dán lại đây và bấm Cập nhật giá. Gói nhận theo cột Mã gói.</div>',
+        '<textarea class="bgf-admin__area bgf-admin__tsv" rows="6" spellcheck="false"></textarea>',
+        '<div class="bgf-admin__btns"><span class="bgf-admin__ghost" data-code="tsv-export">Xuất bảng</span><span class="bgf-admin__ghost" data-code="tsv-copy">Sao chép</span><span class="bgf-admin__btn" data-code="tsv-import">Cập nhật giá</span></div></div>',
+        '<div class="bgf-admin__msg"></div>',
+        '<div class="bgf-admin__note">Sửa xong bấm LƯU của Light. Bảng này chỉ hiện trong trình quản trị.</div>',
+        '</div>'
+    ].join('');
+    var FIELDS = [['bgf-admin__f-code', 'code'], ['bgf-admin__f-badge', 'badge'], ['bgf-admin__f-name', 'name'], ['bgf-admin__f-tagline', 'tagline'], ['bgf-admin__f-down', 'down'], ['bgf-admin__f-up', 'up'], ['bgf-admin__f-unit', 'unit'], ['bgf-admin__f-feats', 'feats'], ['bgf-admin__f-img', 'img'], ['bgf-admin__f-alt', 'alt']];
+
+    function msg(st, t) {
+        var b = one(st.panel, 'bgf-admin__msg');
+        if (!b) { return; }
+        b.textContent = t;
+        clearTimeout(st.msgTimer);
+        st.msgTimer = setTimeout(function () { b.textContent = ''; }, 4000);
+    }
+    function selCard(root, st) {
+        var cs = cards(root);
+        if (!st.card || cs.indexOf(st.card) < 0) { st.card = cs[0] || null; }
+        return st.card;
+    }
+    function option(value, label, on) { var o = el('option', '', label); o.value = value; if (on) { o.selected = true; } return o; }
+    function rowInput(label, cls, value, dv, placeholder) {
+        var r = el('div', 'bgf-admin__row');
+        r.appendChild(el('span', 'bgf-admin__rowlabel', label));
+        var i = el('input', 'bgf-admin__item ' + cls);
+        i.type = 'text';
+        i.autocomplete = 'off';
+        i.value = value;
+        i.placeholder = placeholder || '';
+        i.setAttribute('data-value', dv);
+        r.appendChild(i);
+        return r;
+    }
+
+    function renderPanel(root, st, force) {
+        var p = st.panel;
+        if (!p || (!force && p.contains(document.activeElement))) { return; }
+        var card = selCard(root, st);
+        var gs = groups(root);
+        var ps = provs(root);
+        var fp = one(p, 'bgf-admin__f-prov');
+        fp.innerHTML = '';
+        ps.forEach(function (x, i) { fp.appendChild(option(String(i), txt(one(x, C.provName)) + ' · ' + (x.getAttribute('data-value') || '?') + (txt(one(x, C.provNote)) ? ' · ' + txt(one(x, C.provNote)) : ''), x === st.prov)); });
+        var fg = one(p, 'bgf-admin__f-group');
+        fg.innerHTML = '';
+        var cur = st.prov ? (st.prov.getAttribute('data-value') || '') : '';
+        gs.forEach(function (g) { fg.appendChild(option(code(g), txt(g), code(g) === cur)); });
+        fg.disabled = !st.prov;
+        var ok = one(p, 'bgf-admin__f-ok');
+        ok.checked = !!st.prov && txt(one(st.prov, C.provNote)) === '';
+        ok.disabled = !st.prov;
+        var gl = one(p, 'bgf-admin__glist');
+        gl.innerHTML = '';
+        gs.forEach(function (g, i) {
+            var n = ps.filter(function (x) { return x.getAttribute('data-value') === code(g); }).length;
+            gl.appendChild(rowInput(code(g) + ' (' + n + ' tỉnh)', 'bgf-admin__f-glabel', txt(g), String(i)));
+        });
+        var tabs = one(p, 'bgf-admin__cards');
+        tabs.innerHTML = '';
+        var cs = cards(root);
+        var lastSec = null;
+        cs.forEach(function (c, i) {
+            var sec = c.closest('.' + C.sec);
+            if (sec !== lastSec) { tabs.appendChild(el('div', 'bgf-admin__tabgap', txt(one(sec, C.secTitle)))); lastSec = sec; }
+            var t = el('span', c === card ? 'bgf-admin__tabon' : 'bgf-admin__tab', txt(one(c, C.name)) || '(chưa tên)');
+            t.setAttribute('data-code', 'card-pick');
+            t.setAttribute('data-value', String(i));
+            tabs.appendChild(t);
+        });
+        var pl = one(p, 'bgf-admin__plist');
+        pl.innerHTML = '';
+        if (card) {
+            var a = priceItem(card, ALL);
+            pl.appendChild(rowInput('Toàn quốc (mọi nhóm)', 'bgf-admin__f-price', a ? txt(a) : '', ALL, 'vd 350000'));
+            gs.forEach(function (g) { var it = priceItem(card, code(g)); pl.appendChild(rowInput(txt(g), 'bgf-admin__f-price', it ? txt(it) : '', code(g), '')); });
+        }
+        var d = card ? readCard(card) : null;
+        FIELDS.forEach(function (f) { var i = one(p, f[0]); i.value = d ? d[f[1]] : ''; i.disabled = !d; });
+    }
+
+    function runAction(root, st, act, btn) {
+        var p = st.panel;
+        var card = selCard(root, st);
+        var cs = cards(root);
+        var idx = parseInt(btn.getAttribute('data-value') || '0', 10);
+        var area = one(p, 'bgf-admin__tsv');
+        if (act === 'fold') {
+            var body = one(p, 'bgf-admin__body');
+            var h = !body.classList.contains(S.hide);
+            body.classList.toggle(S.hide, h);
+            btn.textContent = h ? '+' : '−';
+            return;
+        }
+        if (act === 'card-pick') {
+            st.card = cs[idx] || card;
+            if (st.card && st.card.scrollIntoView) { st.card.scrollIntoView({ block: 'nearest', behavior: 'smooth' }); }
+        } else if (act === 'card-add' && card) {
+            var n = card.cloneNode(true);
+            n.classList.remove(NO_DEL, S.sel);
+            n.setAttribute('data-code', code(card) + '-2');
+            card.parentNode.insertBefore(n, card.nextSibling);
+            normalize(kids(card.parentNode, C.card));
+            st.card = n;
+            msg(st, 'Đã nhân bản, đổi mã gói, tên và giá cho gói mới.');
+        } else if (act === 'card-del' && card) {
+            if (kids(card.parentNode, C.card).length <= 1) { msg(st, 'Mỗi nhóm gói phải còn ít nhất 1 gói.'); return; }
+            if (!window.confirm('Xoá gói "' + txt(one(card, C.name)) + '"?')) { return; }
+            var box = card.parentNode;
+            box.removeChild(card);
+            normalize(kids(box, C.card));
+            st.card = null;
+        } else if ((act === 'card-up' || act === 'card-down') && card) {
+            var sib = act === 'card-up' ? card.previousElementSibling : card.nextElementSibling;
+            if (!sib || !sib.classList.contains(C.card)) { msg(st, 'Gói đã ở đầu / cuối nhóm.'); return; }
+            if (act === 'card-up') { card.parentNode.insertBefore(card, sib); } else { card.parentNode.insertBefore(sib, card); }
+            normalize(kids(card.parentNode, C.card));
+        } else if (act === 'group-add') {
+            var gs = groups(root);
+            var max = 0;
+            gs.forEach(function (g) { var m = /(\d+)$/.exec(code(g)); if (m) { max = Math.max(max, parseInt(m[1], 10)); } });
+            var ng = gs[gs.length - 1].cloneNode(true);
+            ng.classList.remove(NO_DEL);
+            ng.setAttribute('data-code', 'N' + (max + 1));
+            setTxt(ng, 'N' + (max + 1) + ' · Nhóm mới');
+            one(root, C.groups).appendChild(ng);
+            msg(st, 'Đã thêm nhóm N' + (max + 1) + '. Nhập giá cho nhóm này rồi gán tỉnh vào.');
+        } else if (act === 'tsv-export') {
+            area.value = exportTsv(root);
+            msg(st, 'Đã xuất bảng.');
+            return;
+        } else if (act === 'tsv-copy') {
+            if (!area.value.trim()) { area.value = exportTsv(root); }
+            area.select();
+            try { document.execCommand('copy'); msg(st, 'Đã sao chép, dán vào Excel.'); } catch (e) { msg(st, 'Bấm Ctrl+C để sao chép.'); }
+            return;
+        } else if (act === 'tsv-import') {
+            if (!area.value.trim()) { msg(st, 'Dán bảng từ Excel vào ô trước.'); return; }
+            if (!window.confirm('Cập nhật giá theo bảng vừa dán?')) { return; }
+            var r = importTsv(root, area.value);
+            msg(st, 'Đã cập nhật ' + r.ok + ' gói.' + (r.miss.length ? ' Không thấy mã: ' + r.miss.join(', ') : ''));
+        }
+        render(root, st);
+        renderPanel(root, st, true);
+    }
+
+    function onInput(root, st, t) {
+        var card = selCard(root, st);
+        var p = st.panel;
+        if (t.classList.contains('bgf-admin__f-prov')) {
+            st.prov = provs(root)[parseInt(t.value, 10)] || st.prov;
+            render(root, st);
+            renderPanel(root, st, true);
+            return;
+        }
+        if (t.classList.contains('bgf-admin__f-group')) {
+            if (st.prov) { st.prov.setAttribute('data-value', t.value); }
+            render(root, st);
+            renderPanel(root, st, true);
+            return;
+        }
+        if (t.classList.contains('bgf-admin__f-ok')) {
+            if (st.prov) { setTxt(one(st.prov, C.provNote), t.checked ? '' : NOTE_TODO); }
+            renderPanel(root, st, true);
+            return;
+        }
+        if (t.classList.contains('bgf-admin__f-glabel')) {
+            setTxt(groups(root)[parseInt(t.getAttribute('data-value'), 10)], t.value);
+            return;
+        }
+        if (!card) { return; }
+        if (t.classList.contains('bgf-admin__f-price')) {
+            setPrice(card, t.getAttribute('data-value'), t.value);
+            render(root, st);
+            return;
+        }
+        for (var i = 0; i < FIELDS.length; i++) {
+            if (!t.classList.contains(FIELDS[i][0])) { continue; }
+            var k = FIELDS[i][1];
+            var v = t.value;
+            if (k === 'code') { card.setAttribute('data-code', v.trim()); }
+            else if (k === 'down' || k === 'up') { setTxt(one(one(card, k === 'down' ? C.down : C.up), C.num), v); }
+            else if (k === 'feats') { setFeats(card, v); }
+            else if (k === 'img') { setImage(card, v, null); }
+            else if (k === 'alt') { var im = one(card, C.img); if (im) { im.setAttribute('alt', v); } }
+            else if (k === 'name') { setTxt(one(card, C.name), v); var tab = p.querySelector('.bgf-admin__tabon'); if (tab) { tab.textContent = v; } }
+            else { setTxt(one(card, k === 'badge' ? C.badge : k === 'tagline' ? C.tagline : C.unit), v); }
+            render(root, st);
+            return;
+        }
+    }
+
+    function cleanAdmin(root) {
+        all(root, S.panel).forEach(function (x) { x.parentNode.removeChild(x); });
+        root.classList.remove(S.admin);
+        all(root, S.sel).forEach(function (x) { x.classList.remove(S.sel); });
+    }
+    function openAdmin(root) {
+        var st = store.get(root);
+        if (!st || st.admin) { return; }
+        cleanAdmin(root);
+        var p = el('div', S.panel);
+        p.innerHTML = PANEL_HTML;
+        root.appendChild(p);
+        st.panel = p;
+        st.admin = true;
+        root.classList.add(S.admin);
+        render(root, st);
+        renderPanel(root, st, true);
+    }
+    function closeAdmin(root) {
+        var st = store.get(root);
+        if (!st) { return; }
+        st.admin = false;
+        st.panel = null;
+        cleanAdmin(root);
+        render(root, st);
+    }
+    function isEdit(root, st) {
+        if (st.forced || EDIT_URL.test(location.href)) { return true; }
+        try { if (window.top !== window && EDIT_URL.test(window.top.location.href)) { return true; } } catch (e) { return false; }
+        return !!root.closest(EDIT_FRAME);
+    }
+    function checkEdit(root) {
+        var st = store.get(root);
+        if (!st) { return; }
+        var want = isEdit(root, st);
+        if (want && !st.admin) { openAdmin(root); } else if (!want && st.admin) { closeAdmin(root); }
+    }
+
+    function initOne(root) {
+        if (store.has(root)) { render(root, store.get(root)); return; }
+        var st = { prov: null, card: null, admin: false, forced: false, panel: null, msgTimer: 0, timers: [] };
+        store.set(root, st);
+        cleanAdmin(root);
+        all(root, C.picker).forEach(function (d) { d.removeAttribute('open'); });
+        st.onClick = function (e) {
+            var t = e.target;
+            if (!t || !t.closest) { return; }
+            if (t.closest(EDIT_BTN)) { st.forced = true; st.timers.push(setTimeout(function () { checkEdit(root); }, 300)); return; }
+            if (!root.contains(t)) { all(root, C.picker).forEach(function (d) { d.removeAttribute('open'); }); return; }
+            if (st.panel && st.panel.contains(t)) {
+                var b = t.closest('[data-code]');
+                if (b && st.panel.contains(b)) { runAction(root, st, b.getAttribute('data-code'), b); }
+                return;
+            }
+            var pv = t.closest('.' + C.prov);
+            if (pv && root.contains(pv)) {
+                st.prov = pv;
+                var d = pv.closest('.' + C.picker);
+                if (d) { d.removeAttribute('open'); }
+                render(root, st);
+                renderPanel(root, st, true);
+                return;
+            }
+            var c = t.closest('.' + C.card);
+            if (c && st.admin) { st.card = c; render(root, st); renderPanel(root, st, true); }
+        };
+        st.onInput = function (e) { if (st.panel && e.target && st.panel.contains(e.target)) { onInput(root, st, e.target); } };
+        st.onKey = function (e) { if (e.key === 'Escape') { all(root, C.picker).forEach(function (d) { d.removeAttribute('open'); }); } };
+        document.addEventListener('click', st.onClick);
+        document.addEventListener('input', st.onInput);
+        document.addEventListener('change', st.onInput);
+        document.addEventListener('keydown', st.onKey);
+        render(root, st);
+        checkEdit(root);
+        st.timers.push(setTimeout(function () { checkEdit(root); }, 1500));
+    }
+    function destroyOne(root) {
+        var st = store.get(root);
+        if (!st) { return; }
+        document.removeEventListener('click', st.onClick);
+        document.removeEventListener('input', st.onInput);
+        document.removeEventListener('change', st.onInput);
+        document.removeEventListener('keydown', st.onKey);
+        clearTimeout(st.msgTimer);
+        st.timers.forEach(clearTimeout);
+        cleanAdmin(root);
+        store.delete(root);
+    }
+    function each(scope, fn) {
+        var base = scope || document;
+        if (base.matches && base.matches(ROOT)) { fn(base); }
+        Array.prototype.slice.call(base.querySelectorAll(ROOT)).forEach(fn);
+    }
+    window.bgfPrice = {
+        init: function (scope) { each(scope, initOne); },
+        destroy: function (scope) { each(scope, destroyOne); },
+        openAdmin: function (scope) { each(scope, function (r) { var s = store.get(r); if (s) { s.forced = true; openAdmin(r); } }); }
+    };
+    if (document.readyState === 'loading') { document.addEventListener('DOMContentLoaded', function () { window.bgfPrice.init(); }); } else { window.bgfPrice.init(); }
+})();
+</script>
