@@ -55,5 +55,5 @@
       "img": "modem-fpt-ax3000cv2-mesh.webp", "alt": "Modem FPT AX3000CV2 kết nối Mesh với Access Point FPT", "w": 1000, "h": 750
     }
   ],
-  "related": ["ax3000s", "ax8000c", "ax1500c", "ax3000c", "ac1200c"]
+  "related": ["ax3000hv2", "ax3000s", "ax8000c", "ax1500c", "ax3000c"]
 }
