@@ -864,6 +864,27 @@
             return code(g) + '\t' + txt(g) + '\t' + n + ' tỉnh';
         }).join('\n');
     }
+    function apiCard(root, goi, data) {
+        var card = cardBy(root, goi);
+        if (!card) { return { err: 'không có gói', goi: goi }; }
+        if (!data || typeof data !== 'object') { return { err: 'thiếu dữ liệu', goi: goi }; }
+        var keys = ['name', 'tagline', 'badge', 'unit', 'down', 'up', 'feats', 'img', 'alt'];
+        var bad = Object.keys(data).filter(function (k) { return keys.indexOf(k) < 0; });
+        if (bad.length) { return { err: 'trường không hợp lệ', truong: bad }; }
+        var before = readCard(card), changed = {};
+        keys.forEach(function (k) {
+            if (!(k in data)) { return; }
+            var v = Array.isArray(data[k]) ? data[k].join('\n') : String(data[k] === null || data[k] === undefined ? '' : data[k]);
+            if (k === 'feats') { setFeats(card, v); }
+            else if (k === 'img') { setImage(card, v, 'alt' in data ? String(data.alt) : null); }
+            else if (k === 'alt') { var im = one(card, C.img); if (im) { im.setAttribute('alt', v); } }
+            else if (k === 'down' || k === 'up') { setTxt(one(one(card, k === 'down' ? C.down : C.up), C.num), v); }
+            else { setTxt(one(card, k === 'name' ? C.name : k === 'badge' ? C.badge : k === 'tagline' ? C.tagline : C.unit), v); }
+        });
+        var after = readCard(card);
+        keys.forEach(function (k) { if (before[k] !== after[k]) { changed[k] = [before[k], after[k]]; } });
+        return { goi: code(card), doi: changed };
+    }
     function api(fn) {
         return function () {
             var root = firstRoot();
@@ -894,7 +915,8 @@
         set: api(apiSet),
         group: api(apiGroup),
         province: api(apiProvince),
-        wards: api(apiWards)
+        wards: api(apiWards),
+        card: api(apiCard)
     };
     if (document.readyState === 'loading') { document.addEventListener('DOMContentLoaded', function () { window.bgfPrice.init(); }); } else { window.bgfPrice.init(); }
 })();
