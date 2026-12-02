@@ -584,6 +584,9 @@
 
     function cleanAdmin(root) {
         all(root, S.panel).forEach(function (x) { x.parentNode.removeChild(x); });
+        var st0 = store.get(root);
+        if (st0 && st0.wrap && st0.wrap.parentNode) { st0.wrap.parentNode.removeChild(st0.wrap); }
+        if (st0) { st0.wrap = null; }
         root.classList.remove(S.admin);
         all(root, S.sel).forEach(function (x) { x.classList.remove(S.sel); });
     }
@@ -601,7 +604,12 @@
                 if (bt && p.contains(bt)) { runAction(root, st, bt.getAttribute('data-code'), bt); }
             });
         });
-        root.appendChild(p);
+        var sec = root.closest('[class*="w1-freecustom-cop"]');
+        var m = sec ? /w1-freecustom-cop\d+/.exec(sec.className) : null;
+        var wrap = el('div', (m ? m[0] + ' ' : '') + 'preventedit preventeditallchild');
+        wrap.appendChild(p);
+        document.body.appendChild(wrap);
+        st.wrap = wrap;
         st.panel = p;
         st.admin = true;
         root.classList.add(S.admin);
@@ -624,31 +632,6 @@
         var wl = one(root, C.wlist);
         if (wl) { wl.innerHTML = ''; }
     }
-    function hookSave(root, st) {
-        var td = null;
-        try { td = window.top.document; } catch (e) { td = null; }
-        if (!td) { return; }
-        st.onSave = function (e) {
-            var t = e.target;
-            if (!t || !t.closest || !t.closest('.btnLp1SaveRight')) { return; }
-            if (st.saving) { return; }
-            st.saving = true;
-            st.admin = false;
-            st.panel = null;
-            cleanAdmin(root);
-            stripState(root);
-            st.wfor = null;
-            st.timers.push(setTimeout(function () {
-                st.saving = false;
-                if (store.get(root) !== st) { return; }
-                render(root, st);
-                checkEdit(root);
-            }, 5000));
-        };
-        td.addEventListener('mousedown', st.onSave, true);
-        td.addEventListener('click', st.onSave, true);
-        st.saveDoc = td;
-    }
     function isEdit(root, st) {
         if (st.forced || EDIT_URL.test(location.href)) { return true; }
         try { if (window.top !== window && EDIT_URL.test(window.top.location.href)) { return true; } } catch (e) { return false; }
@@ -657,7 +640,6 @@
     function checkEdit(root) {
         var st = store.get(root);
         if (!st) { return; }
-        if (st.saving) { return; }
         var want = isEdit(root, st);
         if (want && !st.admin) { openAdmin(root); } else if (!want && st.admin) { closeAdmin(root); }
     }
@@ -712,8 +694,7 @@
         stripState(root);
         render(root, st);
         checkEdit(root);
-        hookSave(root, st);
-        st.timers.push(setTimeout(function () { if (!st.saving) { checkEdit(root); } }, 1500));
+        st.timers.push(setTimeout(function () { checkEdit(root); }, 1500));
     }
     function destroyOne(root) {
         var st = store.get(root);
@@ -724,7 +705,6 @@
         document.removeEventListener('keydown', st.onKey);
         clearTimeout(st.msgTimer);
         st.timers.forEach(clearTimeout);
-        if (st.saveDoc) { st.saveDoc.removeEventListener('mousedown', st.onSave, true); st.saveDoc.removeEventListener('click', st.onSave, true); }
         cleanAdmin(root);
         store.delete(root);
     }
