@@ -616,6 +616,39 @@
         cleanAdmin(root);
         render(root, st);
     }
+    function stripState(root) {
+        var list = [root].concat(Array.prototype.slice.call(root.querySelectorAll('[class*="--js-"]')));
+        list.forEach(function (n) {
+            Array.prototype.slice.call(n.classList).forEach(function (c) { if (c.indexOf('--js-') > 0) { n.classList.remove(c); } });
+        });
+        var wl = one(root, C.wlist);
+        if (wl) { wl.innerHTML = ''; }
+    }
+    function hookSave(root, st) {
+        var td = null;
+        try { td = window.top.document; } catch (e) { td = null; }
+        if (!td) { return; }
+        st.onSave = function (e) {
+            var t = e.target;
+            if (!t || !t.closest || !t.closest('.btnLp1SaveRight')) { return; }
+            if (st.saving) { return; }
+            st.saving = true;
+            st.admin = false;
+            st.panel = null;
+            cleanAdmin(root);
+            stripState(root);
+            st.wfor = null;
+            st.timers.push(setTimeout(function () {
+                st.saving = false;
+                if (store.get(root) !== st) { return; }
+                render(root, st);
+                checkEdit(root);
+            }, 5000));
+        };
+        td.addEventListener('mousedown', st.onSave, true);
+        td.addEventListener('click', st.onSave, true);
+        st.saveDoc = td;
+    }
     function isEdit(root, st) {
         if (st.forced || EDIT_URL.test(location.href)) { return true; }
         try { if (window.top !== window && EDIT_URL.test(window.top.location.href)) { return true; } } catch (e) { return false; }
@@ -624,6 +657,7 @@
     function checkEdit(root) {
         var st = store.get(root);
         if (!st) { return; }
+        if (st.saving) { return; }
         var want = isEdit(root, st);
         if (want && !st.admin) { openAdmin(root); } else if (!want && st.admin) { closeAdmin(root); }
     }
@@ -675,9 +709,11 @@
         document.addEventListener('input', st.onInput);
         document.addEventListener('change', st.onInput);
         document.addEventListener('keydown', st.onKey);
+        stripState(root);
         render(root, st);
         checkEdit(root);
-        st.timers.push(setTimeout(function () { checkEdit(root); }, 1500));
+        hookSave(root, st);
+        st.timers.push(setTimeout(function () { if (!st.saving) { checkEdit(root); } }, 1500));
     }
     function destroyOne(root) {
         var st = store.get(root);
@@ -688,6 +724,7 @@
         document.removeEventListener('keydown', st.onKey);
         clearTimeout(st.msgTimer);
         st.timers.forEach(clearTimeout);
+        if (st.saveDoc) { st.saveDoc.removeEventListener('mousedown', st.onSave, true); st.saveDoc.removeEventListener('click', st.onSave, true); }
         cleanAdmin(root);
         store.delete(root);
     }
