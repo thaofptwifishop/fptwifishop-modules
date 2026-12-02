@@ -591,8 +591,16 @@
         var st = store.get(root);
         if (!st || st.admin) { return; }
         cleanAdmin(root);
-        var p = el('div', S.panel);
+        var p = el('div', S.panel + ' preventedit preventeditallchild');
         p.innerHTML = PANEL_HTML;
+        ['pointerdown', 'pointerup', 'mousedown', 'mouseup', 'click', 'dblclick', 'touchstart', 'focusin', 'keydown', 'keyup', 'keypress'].forEach(function (type) {
+            p.addEventListener(type, function (e) {
+                e.stopPropagation();
+                if (type !== 'click') { return; }
+                var bt = e.target.closest ? e.target.closest('[data-code]') : null;
+                if (bt && p.contains(bt)) { runAction(root, st, bt.getAttribute('data-code'), bt); }
+            });
+        });
         root.appendChild(p);
         st.panel = p;
         st.admin = true;
@@ -631,11 +639,7 @@
             if (!t || !t.closest) { return; }
             if (t.closest(EDIT_BTN)) { st.forced = true; st.timers.push(setTimeout(function () { checkEdit(root); }, 300)); return; }
             if (!root.contains(t)) { closePicks(root); return; }
-            if (st.panel && st.panel.contains(t)) {
-                var b = t.closest('[data-code]');
-                if (b && st.panel.contains(b)) { runAction(root, st, b.getAttribute('data-code'), b); }
-                return;
-            }
+            if (st.panel && st.panel.contains(t)) { return; }
             var sm = t.closest('summary');
             if (sm && root.contains(sm)) { var own = sm.parentNode; all(root, C.picker).concat(all(root, C.wpick)).forEach(function (d) { if (d !== own) { d.removeAttribute('open'); } }); }
             var wi = t.closest('.' + C.witem);
