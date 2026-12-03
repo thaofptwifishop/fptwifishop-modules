@@ -1,0 +1,53 @@
+{
+ "tinh": "An Giang",
+ "ngay": "2026-12-03",
+ "nguon": "fpt.vn /internet/ca-nhan + /dang-ky-wifi, quét đủ 14 phường + 4 xã mẫu + Đặc khu Phú Quốc (tools/quet-gia-fptvn.js c72c491). Đã gồm VAT. '-' = fpt.vn không bán. Thao duyệt 03/12.",
+ "ghi_chu": "Cả 19 điểm cùng giá. SKY F3/COMBO SKY F1 (trang dang-ky-wifi) đọc được 16/19 điểm, 3 điểm lỗi đọc (Chi Lăng, Vĩnh Tế, Phú Quốc) – không phải không bán. Không có gói META, chỉ META F1 (khớp N4 cũ).",
+ "nhom": {
+  "N17": {
+   "ten": "An Giang",
+   "kiem": [
+    "Phường Bình Đức",
+    "Phường Châu Đốc",
+    "Phường Chi Lăng",
+    "Phường Hà Tiên",
+    "Phường Long Phú",
+    "Phường Long Xuyên",
+    "Phường Mỹ Thới",
+    "Phường Rạch Giá",
+    "Phường Tân Châu",
+    "Phường Thới Sơn",
+    "Phường Tịnh Biên",
+    "Phường Tô Châu",
+    "Phường Vĩnh Tế",
+    "Phường Vĩnh Thông",
+    "Xã Mỹ Đức",
+    "Xã Chợ Mới",
+    "Xã Kiên Lương",
+    "Xã Giồng Riềng",
+    "Đặc khu Phú Quốc"
+   ],
+   "gia": {
+    "GIGA": "-",
+    "GIGA F1": "-",
+    "SKY": 195000,
+    "SKY F1": 225000,
+    "SKY F2": 255000,
+    "SKY F3": 285000,
+    "FGAME": 265000,
+    "FGAME F1": "-",
+    "META": "-",
+    "META F1": 325000,
+    "COMBO GIGA V.VIP": 220000,
+    "COMBO GIGA F1 V.VIP": "-",
+    "COMBO SKY V.VIP": 239000,
+    "COMBO SKY F1 V.VIP": 269000,
+    "COMBO META V.VIP": 339000,
+    "COMBO META F1 V.VIP": "-",
+    "COMBO SPEEDX1 V.VIP": "-",
+    "COMBO SPEEDX1 F1 V.VIP": "-"
+   }
+  }
+ },
+ "sao_luu_truoc_khi_sua": "localStorage __bgf_bk_20261203g"
+}
