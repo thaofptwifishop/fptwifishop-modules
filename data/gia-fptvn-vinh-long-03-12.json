@@ -1,0 +1,55 @@
+{
+ "tinh": "Vĩnh Long",
+ "ngay": "2026-12-03",
+ "nguon": "fpt.vn /internet/ca-nhan (đủ 19 phường + 2 xã mẫu) + /dang-ky-wifi (mẫu 3 điểm: Nguyệt Hóa, Sơn Đông, Xã An Bình) (tools/quet-gia-fptvn.js 0d62e75). Đã gồm VAT. '-' = fpt.vn không bán.",
+ "ghi_chu": "Trang ca-nhan: cả 21 điểm cùng giá; dang-ky-wifi 3/3 mẫu cùng giá (SKY F3 285k, Combo SKY F1 269k). Trùng N17/N18. Thao duyệt 03/12, nhóm riêng N21 'Vĩnh Long'.",
+ "nhom": {
+  "N21": {
+   "ten": "Vĩnh Long",
+   "kiem": [
+    "Phường An Hội",
+    "Phường Bến Tre",
+    "Phường Bình Minh",
+    "Phường Cái Vồn",
+    "Phường Đông Thành",
+    "Phường Duyên Hải",
+    "Phường Hòa Thuận",
+    "Phường Long Châu",
+    "Phường Long Đức",
+    "Phường Nguyệt Hóa",
+    "Phường Phú Khương",
+    "Phường Phú Tân",
+    "Phường Phước Hậu",
+    "Phường Sơn Đông",
+    "Phường Tân Hạnh",
+    "Phường Tân Ngãi",
+    "Phường Thanh Đức",
+    "Phường Trà Vinh",
+    "Phường Trường Long Hòa",
+    "Xã An Bình",
+    "Xã Mỹ Chánh Hòa"
+   ],
+   "gia": {
+    "GIGA": "-",
+    "GIGA F1": "-",
+    "SKY": 195000,
+    "SKY F1": 225000,
+    "SKY F2": 255000,
+    "SKY F3": 285000,
+    "FGAME": 265000,
+    "FGAME F1": "-",
+    "META": "-",
+    "META F1": 325000,
+    "COMBO GIGA V.VIP": 220000,
+    "COMBO GIGA F1 V.VIP": "-",
+    "COMBO SKY V.VIP": 239000,
+    "COMBO SKY F1 V.VIP": 269000,
+    "COMBO META V.VIP": 339000,
+    "COMBO META F1 V.VIP": "-",
+    "COMBO SPEEDX1 V.VIP": "-",
+    "COMBO SPEEDX1 F1 V.VIP": "-"
+   }
+  }
+ },
+ "sao_luu_truoc_khi_sua": "localStorage __bgf_bk_20261203i"
+}

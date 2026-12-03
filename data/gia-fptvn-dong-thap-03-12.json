@@ -1,0 +1,56 @@
+{
+ "tinh": "Đồng Tháp",
+ "ngay": "2026-12-03",
+ "nguon": "fpt.vn /internet/ca-nhan + /dang-ky-wifi, quét đủ 20 phường + 2 xã mẫu (tools/quet-gia-fptvn.js 0d62e75). Đã gồm VAT. '-' = fpt.vn không bán.",
+ "ghi_chu": "Trang ca-nhan: cả 22 điểm cùng giá, trùng N17/N18. Trang dang-ky-wifi đọc được 21/22, 1 phường lỗi đọc. Thao duyệt 03/12, nhóm riêng N20 'Đồng Tháp'.",
+ "nhom": {
+  "N20": {
+   "ten": "Đồng Tháp",
+   "kiem": [
+    "Phường An Bình",
+    "Phường Bình Xuân",
+    "Phường Cai Lậy",
+    "Phường Cao Lãnh",
+    "Phường Đạo Thạnh",
+    "Phường Gò Công",
+    "Phường Hồng Ngự",
+    "Phường Long Thuận",
+    "Phường Mỹ Ngãi",
+    "Phường Mỹ Phong",
+    "Phường Mỹ Phước Tây",
+    "Phường Mỹ Tho",
+    "Phường Mỹ Trà",
+    "Phường Nhị Quý",
+    "Phường Sa Đéc",
+    "Phường Sơn Qui",
+    "Phường Thanh Hòa",
+    "Phường Thới Sơn",
+    "Phường Thường Lạc",
+    "Phường Trung An",
+    "Xã An Hòa",
+    "Xã Mỹ Tịnh An"
+   ],
+   "gia": {
+    "GIGA": "-",
+    "GIGA F1": "-",
+    "SKY": 195000,
+    "SKY F1": 225000,
+    "SKY F2": 255000,
+    "SKY F3": 285000,
+    "FGAME": 265000,
+    "FGAME F1": "-",
+    "META": "-",
+    "META F1": 325000,
+    "COMBO GIGA V.VIP": 220000,
+    "COMBO GIGA F1 V.VIP": "-",
+    "COMBO SKY V.VIP": 239000,
+    "COMBO SKY F1 V.VIP": 269000,
+    "COMBO META V.VIP": 339000,
+    "COMBO META F1 V.VIP": "-",
+    "COMBO SPEEDX1 V.VIP": "-",
+    "COMBO SPEEDX1 F1 V.VIP": "-"
+   }
+  }
+ },
+ "sao_luu_truoc_khi_sua": "localStorage __bgf_bk_20261203i"
+}
