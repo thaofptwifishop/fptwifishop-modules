@@ -1,0 +1,114 @@
+{
+ "tinh": "Lâm Đồng",
+ "ngay": "2026-12-03",
+ "nguon": "fpt.vn /internet/ca-nhan + /dang-ky-wifi, quét đủ 20 phường + 6 xã mẫu (2 xã/tỉnh cũ) (tools/quet-gia-fptvn.js 0d62e75, quét lại phường lỗi đọc). Đã gồm VAT. '-' = fpt.vn không bán.",
+ "ghi_chu": "Lâm Đồng gồm Đắk Nông + Bình Thuận cũ. Lâm Đồng cũ + Bình Thuận cũ cùng giá, chỉ SKY 190/200 theo phường (kiểm lại lần 2 ở Bảo Lộc 1/2, Phan Thiết, Mũi Né – khớp). Đắk Nông cũ giá như Khánh Hòa N22. dang-ky-wifi 3 điểm (Xuân Hương, Nam Gia Nghĩa, Phan Thiết): không có SKY F3. Thao duyệt 03/12.",
+ "nhom": {
+  "N26": {
+   "ten": "Lâm Đồng",
+   "kiem": [
+    "Phường 2 Bảo Lộc",
+    "Phường 3 Bảo Lộc",
+    "Phường Lang Biang - Đà Lạt",
+    "Phường Xuân Trường - Đà Lạt",
+    "Phường Mũi Né",
+    "Phường Phước Hội",
+    "Xã Đức Trọng",
+    "Xã Di Linh",
+    "Xã Hàm Thuận",
+    "Xã Tuy Phong"
+   ],
+   "gia": {
+    "GIGA": "-",
+    "GIGA F1": "-",
+    "SKY": 190000,
+    "SKY F1": 220000,
+    "SKY F2": "-",
+    "SKY F3": "-",
+    "FGAME": 250000,
+    "FGAME F1": "-",
+    "META": 250000,
+    "META F1": 270000,
+    "COMBO GIGA V.VIP": 220000,
+    "COMBO GIGA F1 V.VIP": "-",
+    "COMBO SKY V.VIP": 239000,
+    "COMBO SKY F1 V.VIP": 259000,
+    "COMBO META V.VIP": 339000,
+    "COMBO META F1 V.VIP": "-",
+    "COMBO SPEEDX1 V.VIP": "-",
+    "COMBO SPEEDX1 F1 V.VIP": "-"
+   },
+   "pham_vi": "Giá tỉnh: 6 phường trên + mọi xã Lâm Đồng cũ, Bình Thuận cũ."
+  },
+  "N27": {
+   "ten": "Lâm Đồng – 11 phường SKY 200k",
+   "kiem": [
+    "Phường 1 Bảo Lộc",
+    "Phường B’Lao",
+    "Phường Cam Ly - Đà Lạt",
+    "Phường Lâm Viên - Đà Lạt",
+    "Phường Xuân Hương - Đà Lạt",
+    "Phường Phan Thiết",
+    "Phường Phú Thuỷ",
+    "Phường Hàm Thắng",
+    "Phường Tiến Thành",
+    "Phường Bình Thuận",
+    "Phường La Gi"
+   ],
+   "gia": {
+    "GIGA": "-",
+    "GIGA F1": "-",
+    "SKY": 200000,
+    "SKY F1": 220000,
+    "SKY F2": "-",
+    "SKY F3": "-",
+    "FGAME": 250000,
+    "FGAME F1": "-",
+    "META": 250000,
+    "META F1": 270000,
+    "COMBO GIGA V.VIP": 220000,
+    "COMBO GIGA F1 V.VIP": "-",
+    "COMBO SKY V.VIP": 239000,
+    "COMBO SKY F1 V.VIP": 259000,
+    "COMBO META V.VIP": 339000,
+    "COMBO META F1 V.VIP": "-",
+    "COMBO SPEEDX1 V.VIP": "-",
+    "COMBO SPEEDX1 F1 V.VIP": "-"
+   },
+   "pham_vi": "Giá riêng 11 phường; khác N26 chỉ ở SKY."
+  },
+  "N28": {
+   "ten": "Đắk Nông cũ (Lâm Đồng)",
+   "kiem": [
+    "Phường Bắc Gia Nghĩa",
+    "Phường Đông Gia Nghĩa",
+    "Phường Nam Gia Nghĩa",
+    "Xã Đắk Mil",
+    "Xã Đắk Song"
+   ],
+   "gia": {
+    "GIGA": "-",
+    "GIGA F1": 205000,
+    "SKY": 200000,
+    "SKY F1": 210000,
+    "SKY F2": 230000,
+    "SKY F3": "-",
+    "FGAME": 240000,
+    "FGAME F1": "-",
+    "META": "-",
+    "META F1": 330000,
+    "COMBO GIGA V.VIP": 220000,
+    "COMBO GIGA F1 V.VIP": "-",
+    "COMBO SKY V.VIP": 239000,
+    "COMBO SKY F1 V.VIP": 249000,
+    "COMBO META V.VIP": 339000,
+    "COMBO META F1 V.VIP": "-",
+    "COMBO SPEEDX1 V.VIP": "-",
+    "COMBO SPEEDX1 F1 V.VIP": "-"
+   },
+   "pham_vi": "Giá riêng 3 phường + 25 xã Đắk Nông cũ; trùng N22 Khánh Hòa."
+  }
+ },
+ "tinh_nhom": "lam-dong → N26 (đã duyệt); giá riêng N27 11, N28 28 phường/xã",
+ "sao_luu_truoc_khi_sua": "localStorage __bgf_bk_20261203k"
+}
