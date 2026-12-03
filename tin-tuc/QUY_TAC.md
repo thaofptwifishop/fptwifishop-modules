@@ -8,7 +8,7 @@ Bài là hướng dẫn, không phải trang bán hàng. Xưng "bạn". Mỗi b�
 2. Viết `bai/<slug>.html`. Chỗ ảnh để `<!-- ẢNH n -->`; báo Thao số ảnh cho Light tự tạo, ô "Yêu cầu về ảnh" để trống.
 3. `node tools/check-bai.js tin-tuc/bai/<slug>.html` → sửa hết LỖI, xem NHẮC.
 4. Báo cáo Lighthouse: `node tools/lighthouse.js <file1> [file2]`. Không đọc file báo cáo trực tiếp.
-5. Commit + push. Gửi Thao file HTML; tiêu đề + mô tả dán riêng.
+5. Commit + push. Luôn lưu thêm file HTML vào Mac `~/Desktop/viet bai tin tuc/` (device_bash/device_commit_files; chưa gắn thư mục thì nhắc Thao gắn). Tiêu đề + mô tả gửi riêng trong chat.
 
 ## Văn phong
 - Câu ≤20 chữ, 1 ý. Đoạn ≤2 câu, ≤40 chữ. Mở bài ≤50 chữ, câu đầu trả lời thẳng tiêu đề.
