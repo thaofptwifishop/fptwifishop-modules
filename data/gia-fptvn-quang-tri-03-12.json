@@ -1,7 +1,6 @@
 {
  "tinh": "Quảng Trị",
  "ngay": "2026-12-03",
- "trang_thai": "CHỜ THAO DUYỆT – chưa lưu lên /bang-gia-fpt (đề xuất N33)",
  "nguon": "fpt.vn /internet/ca-nhan (đủ phường + xã mẫu) + /dang-ky-wifi (3 điểm mẫu)",
  "ma_phuong": {
   "Phường Đồng Hới": "1000010793",
@@ -152,5 +151,21 @@
   }
  },
  "loi": [],
- "ghi_chu": "1 giá cả tỉnh (Quảng Bình cũ = Quảng Trị cũ), = N29/N31/N32. Không có SKY F3. Gói không bán (-): GIGA, SKY F3, FGAME F1, META, COMBO GIGA F1, COMBO META F1, COMBO SPEEDX1/F1."
+ "ghi_chu": "1 giá cả tỉnh (Quảng Bình cũ = Quảng Trị cũ), = N29/N31/N32. Không có SKY F3. Gói không bán (-): GIGA, SKY F3, FGAME F1, META, COMBO GIGA F1, COMBO META F1, COMBO SPEEDX1/F1.",
+ "nhom": {
+  "N33 Quảng Trị": [
+   "Phường Ba Đồn",
+   "Phường Bắc Gianh",
+   "Phường Đông Hà",
+   "Phường Đồng Hới",
+   "Phường Đồng Sơn",
+   "Phường Đồng Thuận",
+   "Phường Nam Đông Hà",
+   "Phường Quảng Trị",
+   "Xã Bố Trạch",
+   "Xã Lệ Thủy",
+   "Xã Vĩnh Linh",
+   "Xã Khe Sanh"
+  ]
+ }
 }
