@@ -1,0 +1,160 @@
+{
+ "nguon": "fpt.vn qua link am thaodd3-16, quét 03/12/2026 (trang /internet/ca-nhan, /dang-ky-wifi, /internet-wifi-7-xgspon). Giá '-' = fpt.vn không bán ở khu đó. SpeedX1 350k / SpeedX1 F1 380k giữ giá toàn quốc (đã kiểm HCM, Vũng Tàu, Đồng Nai).",
+ "nhom": {
+  "N9": {
+   "ten": "TP.HCM cũ",
+   "kiem": [
+    "Phường Thủ Đức",
+    "Phường Gò Vấp",
+    "Xã Củ Chi"
+   ],
+   "ghi_chu": "SKY F3, COMBO SKY F1 lấy ở Thủ Đức"
+  },
+  "N13": {
+   "ten": "TP.HCM trung tâm (Q1, Q3 cũ)",
+   "kiem": [
+    "Phường Sài Gòn",
+    "Phường Bến Thành",
+    "Phường Xuân Hòa"
+   ],
+   "ghi_chu": "SKY F3, COMBO SKY F1 lấy ở Sài Gòn. Chỉ gán 3 phường đã kiểm – phạm vi trung tâm CHƯA rõ",
+   "phuong_xa": [
+    "Phường Sài Gòn",
+    "Phường Bến Thành",
+    "Phường Xuân Hòa"
+   ]
+  },
+  "N14": {
+   "ten": "Vũng Tàu cũ (TP.HCM)",
+   "kiem": [
+    "Phường Vũng Tàu",
+    "Phường Bà Rịa",
+    "Phường Phú Mỹ"
+   ],
+   "ghi_chu": "COMBO SKY F1 lấy ở Vũng Tàu",
+   "phuong_xa": [
+    "Phường Vũng Tàu",
+    "Phường Tam Thắng",
+    "Phường Rạch Dừa",
+    "Phường Phước Thắng",
+    "Xã Long Sơn",
+    "Phường Bà Rịa",
+    "Phường Long Hương",
+    "Phường Tam Long",
+    "Xã Ngãi Giao",
+    "Xã Xuân Sơn",
+    "Xã Bình Giã",
+    "Xã Châu Đức",
+    "Xã Kim Long",
+    "Xã Nghĩa Thành",
+    "Xã Hồ Tràm",
+    "Xã Xuyên Mộc",
+    "Xã Bàu Lâm",
+    "Xã Hoà Hội",
+    "Xã Hoà Hiệp",
+    "Xã Bình Châu",
+    "Xã Long Điền",
+    "Xã Long Hải",
+    "Xã Đất Đỏ",
+    "Xã Phước Hải",
+    "Phường Phú Mỹ",
+    "Phường Tân Hải",
+    "Phường Tân Phước",
+    "Phường Tân Thành",
+    "Xã Châu Pha",
+    "Đặc khu Côn Đảo"
+   ]
+  },
+  "N6": {
+   "ten": "Đồng Nai",
+   "kiem": [
+    "Phường Biên Hòa",
+    "Phường Đồng Xoài",
+    "Xã Long Thành"
+   ],
+   "ghi_chu": "SKY F3, COMBO SKY F1 lấy ở Biên Hòa"
+  }
+ },
+ "gia": {
+  "N9": {
+   "GIGA": "-",
+   "GIGA F1": 220000,
+   "SKY": 205000,
+   "SKY F1": 225000,
+   "SKY F2": 245000,
+   "SKY F3": 265000,
+   "FGAME": 265000,
+   "FGAME F1": "-",
+   "META": 300000,
+   "META F1": 320000,
+   "COMBO GIGA V.VIP": 220000,
+   "COMBO GIGA F1 V.VIP": "-",
+   "COMBO SKY V.VIP": 239000,
+   "COMBO SKY F1 V.VIP": 259000,
+   "COMBO META V.VIP": 339000,
+   "COMBO META F1 V.VIP": "-",
+   "COMBO SPEEDX1 V.VIP": 369000,
+   "COMBO SPEEDX1 F1 V.VIP": 399000
+  },
+  "N13": {
+   "GIGA": "-",
+   "GIGA F1": 275000,
+   "SKY": 265000,
+   "SKY F1": 285000,
+   "SKY F2": 305000,
+   "SKY F3": 325000,
+   "FGAME": 315000,
+   "FGAME F1": "-",
+   "META": 345000,
+   "META F1": 365000,
+   "COMBO GIGA V.VIP": "-",
+   "COMBO GIGA F1 V.VIP": "-",
+   "COMBO SKY V.VIP": 269000,
+   "COMBO SKY F1 V.VIP": 289000,
+   "COMBO META V.VIP": 369000,
+   "COMBO META F1 V.VIP": "-",
+   "COMBO SPEEDX1 V.VIP": 369000,
+   "COMBO SPEEDX1 F1 V.VIP": 399000
+  },
+  "N14": {
+   "GIGA": "-",
+   "GIGA F1": "-",
+   "SKY": 205000,
+   "SKY F1": 225000,
+   "SKY F2": "-",
+   "SKY F3": "-",
+   "FGAME": 250000,
+   "FGAME F1": "-",
+   "META": 250000,
+   "META F1": 270000,
+   "COMBO GIGA V.VIP": 220000,
+   "COMBO GIGA F1 V.VIP": "-",
+   "COMBO SKY V.VIP": 239000,
+   "COMBO SKY F1 V.VIP": 259000,
+   "COMBO META V.VIP": 339000,
+   "COMBO META F1 V.VIP": "-",
+   "COMBO SPEEDX1 V.VIP": 369000,
+   "COMBO SPEEDX1 F1 V.VIP": 399000
+  },
+  "N6": {
+   "GIGA": "-",
+   "GIGA F1": "-",
+   "SKY": 195000,
+   "SKY F1": 225000,
+   "SKY F2": 255000,
+   "SKY F3": 285000,
+   "FGAME": 225000,
+   "FGAME F1": "-",
+   "META": 300000,
+   "META F1": 330000,
+   "COMBO GIGA V.VIP": 220000,
+   "COMBO GIGA F1 V.VIP": "-",
+   "COMBO SKY V.VIP": 239000,
+   "COMBO SKY F1 V.VIP": 269000,
+   "COMBO META V.VIP": 339000,
+   "COMBO META F1 V.VIP": "-",
+   "COMBO SPEEDX1 V.VIP": 369000,
+   "COMBO SPEEDX1 F1 V.VIP": 399000
+  }
+ }
+}
