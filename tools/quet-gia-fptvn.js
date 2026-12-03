@@ -9,7 +9,7 @@ function readCards(d){var r={};d.querySelectorAll('*').forEach(function(el){if(e
 async function stable(f,min){var last='',same=0,s=Date.now();while(Date.now()-s<15000){var r=readCards(f.contentDocument),k=JSON.stringify(r);if(Object.keys(r).length>=min&&k===last){if(++same>=2)return r}else same=0;last=k;await sl(700)}return readCards(f.contentDocument)}
 function dlgBtn(d,re){return [].slice.call(d.querySelectorAll('[role=dialog] button[type=button]')).find(function(b){return b.offsetParent&&re.test(b.innerText.trim())})}
 async function openDlg(d){if(selBtns(d).length>=2)return true;for(var k=0;k<3;k++){var bs=[].slice.call(d.querySelectorAll('button')).filter(function(b){return b.getAttribute('aria-label')==='Chọn vị trí'});for(var i=0;i<bs.length;i++){bs[i].click();if(await until(function(){return selBtns(d).length>=2},2000))return true}await sl(1500)}return false}
-async function listOpen(d){return [].slice.call(d.querySelectorAll('[role=dialog] p')).filter(function(e){return e.offsetParent&&!e.closest('button')}).length>3}
+function listOpen(d){return [].slice.call(d.querySelectorAll('[role=dialog] p')).filter(function(e){return e.offsetParent&&!e.closest('button')}).length>3}
 function mainDlg(d){return [].slice.call(d.querySelectorAll('[role=dialog]')).reverse().find(function(x){return x.getBoundingClientRect().width>0&&[].slice.call(x.querySelectorAll('button')).some(function(b){return b.innerText.trim()==='Xác nhận'})})}
 function selBtns(d){var m=mainDlg(d);return m?[].slice.call(m.querySelectorAll('button[type=button]')).filter(function(b){return b.offsetParent}):[]}
 function btxt(b){var p=b.querySelector('p');return (p?p.innerText:b.innerText).trim()}
