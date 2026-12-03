@@ -1,0 +1,76 @@
+{
+ "tinh": "Tây Ninh",
+ "ngay": "2026-12-03",
+ "nguon": "fpt.vn /internet/ca-nhan + /dang-ky-wifi, quét 14 phường + 3 xã mẫu (tools/quet-gia-fptvn.js c72c491). Đã gồm VAT. '-' = fpt.vn không bán. Thao duyệt bảng 03/12; tỉnh trên trang vẫn 'chưa duyệt'.",
+ "nhom": {
+  "N11": {
+   "ten": "Tây Ninh",
+   "phuong_xa": [
+    "Phường An Tịnh",
+    "Phường Bình Minh",
+    "Phường Gia Lộc",
+    "Phường Gò Dầu",
+    "Phường Hòa Thành",
+    "Phường Kiến Tường",
+    "Phường Ninh Thạnh",
+    "Phường Thanh Điền",
+    "Xã An Lục Long",
+    "Xã Dương Minh Châu",
+    "Xã Nhơn Ninh",
+    "(mọi xã)"
+   ],
+   "gia": {
+    "SKY": 190000,
+    "SKY F1": 220000,
+    "FGAME": 250000,
+    "META": 250000,
+    "META F1": 270000,
+    "COMBO GIGA V.VIP": 220000,
+    "COMBO SKY V.VIP": 239000,
+    "COMBO SKY F1 V.VIP": 259000,
+    "COMBO META V.VIP": 339000,
+    "GIGA": "-",
+    "GIGA F1": "-",
+    "SKY F2": "-",
+    "SKY F3": "-",
+    "FGAME F1": "-",
+    "COMBO GIGA F1 V.VIP": "-",
+    "COMBO META F1 V.VIP": "-",
+    "COMBO SPEEDX1 V.VIP": "-",
+    "COMBO SPEEDX1 F1 V.VIP": "-"
+   }
+  },
+  "N16": {
+   "ten": "Tây Ninh – 6 phường SKY 200k",
+   "phuong_xa": [
+    "Phường Khánh Hậu",
+    "Phường Long An",
+    "Phường Long Hoa",
+    "Phường Tân An",
+    "Phường Tân Ninh",
+    "Phường Trảng Bàng"
+   ],
+   "gia": {
+    "SKY": 200000,
+    "SKY F1": 220000,
+    "FGAME": 250000,
+    "META": 250000,
+    "META F1": 270000,
+    "COMBO GIGA V.VIP": 220000,
+    "COMBO SKY V.VIP": 239000,
+    "COMBO SKY F1 V.VIP": 259000,
+    "COMBO META V.VIP": 339000,
+    "GIGA": "-",
+    "GIGA F1": "-",
+    "SKY F2": "-",
+    "SKY F3": "-",
+    "FGAME F1": "-",
+    "COMBO GIGA F1 V.VIP": "-",
+    "COMBO META F1 V.VIP": "-",
+    "COMBO SPEEDX1 V.VIP": "-",
+    "COMBO SPEEDX1 F1 V.VIP": "-"
+   }
+  }
+ },
+ "sao_luu_truoc_khi_sua": "localStorage __bgf_bk_20261203e (trình duyệt Claude)"
+}
