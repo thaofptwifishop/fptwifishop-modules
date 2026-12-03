@@ -1,0 +1,156 @@
+{
+ "tinh": "Quảng Trị",
+ "ngay": "2026-12-03",
+ "trang_thai": "CHỜ THAO DUYỆT – chưa lưu lên /bang-gia-fpt (đề xuất N33)",
+ "nguon": "fpt.vn /internet/ca-nhan (đủ phường + xã mẫu) + /dang-ky-wifi (3 điểm mẫu)",
+ "ma_phuong": {
+  "Phường Đồng Hới": "1000010793",
+  "Phường Đồng Sơn": "1000010794",
+  "Phường Đồng Thuận": "1000010795",
+  "Phường Nam Đông Hà": "1000010796",
+  "Phường Quảng Trị": "1000010797",
+  "Xã Bố Trạch": "1000010804",
+  "Xã Lệ Thủy": "1000010830",
+  "Xã Vĩnh Linh": "1000010865",
+  "Xã Khe Sanh": "1000010823"
+ },
+ "gia": {
+  "Phường Ba Đồn": {
+   "COMBO GIGA V.VIP": 220000,
+   "COMBO SKY V.VIP": 239000,
+   "COMBO META V.VIP": 339000,
+   "SKY": 200000,
+   "GIGA F1": 205000,
+   "SKY F1": 210000,
+   "META F1": 330000,
+   "SKY F2": 230000,
+   "FGAME": 240000
+  },
+  "Phường Bắc Gianh": {
+   "COMBO GIGA V.VIP": 220000,
+   "COMBO SKY V.VIP": 239000,
+   "COMBO META V.VIP": 339000,
+   "SKY": 200000,
+   "GIGA F1": 205000,
+   "SKY F1": 210000,
+   "META F1": 330000,
+   "SKY F2": 230000,
+   "FGAME": 240000
+  },
+  "Phường Đông Hà": {
+   "COMBO GIGA V.VIP": 220000,
+   "COMBO SKY V.VIP": 239000,
+   "COMBO META V.VIP": 339000,
+   "SKY": 200000,
+   "GIGA F1": 205000,
+   "SKY F1": 210000,
+   "META F1": 330000,
+   "SKY F2": 230000,
+   "FGAME": 240000,
+   "COMBO SKY F1 V.VIP": 249000
+  },
+  "Phường Đồng Hới": {
+   "COMBO GIGA V.VIP": 220000,
+   "COMBO SKY V.VIP": 239000,
+   "COMBO META V.VIP": 339000,
+   "SKY": 200000,
+   "GIGA F1": 205000,
+   "SKY F1": 210000,
+   "META F1": 330000,
+   "SKY F2": 230000,
+   "FGAME": 240000,
+   "COMBO SKY F1 V.VIP": 249000
+  },
+  "Phường Đồng Sơn": {
+   "COMBO GIGA V.VIP": 220000,
+   "COMBO SKY V.VIP": 239000,
+   "COMBO META V.VIP": 339000,
+   "SKY": 200000,
+   "GIGA F1": 205000,
+   "SKY F1": 210000,
+   "META F1": 330000,
+   "SKY F2": 230000,
+   "FGAME": 240000
+  },
+  "Phường Đồng Thuận": {
+   "COMBO GIGA V.VIP": 220000,
+   "COMBO SKY V.VIP": 239000,
+   "COMBO META V.VIP": 339000,
+   "SKY": 200000,
+   "GIGA F1": 205000,
+   "SKY F1": 210000,
+   "META F1": 330000,
+   "SKY F2": 230000,
+   "FGAME": 240000
+  },
+  "Phường Nam Đông Hà": {
+   "COMBO GIGA V.VIP": 220000,
+   "COMBO SKY V.VIP": 239000,
+   "COMBO META V.VIP": 339000,
+   "SKY": 200000,
+   "GIGA F1": 205000,
+   "SKY F1": 210000,
+   "META F1": 330000,
+   "SKY F2": 230000,
+   "FGAME": 240000
+  },
+  "Phường Quảng Trị": {
+   "COMBO GIGA V.VIP": 220000,
+   "COMBO SKY V.VIP": 239000,
+   "COMBO META V.VIP": 339000,
+   "SKY": 200000,
+   "GIGA F1": 205000,
+   "SKY F1": 210000,
+   "META F1": 330000,
+   "SKY F2": 230000,
+   "FGAME": 240000
+  },
+  "Xã Bố Trạch": {
+   "COMBO GIGA V.VIP": 220000,
+   "COMBO SKY V.VIP": 239000,
+   "COMBO META V.VIP": 339000,
+   "SKY": 200000,
+   "GIGA F1": 205000,
+   "SKY F1": 210000,
+   "META F1": 330000,
+   "SKY F2": 230000,
+   "FGAME": 240000
+  },
+  "Xã Lệ Thủy": {
+   "COMBO GIGA V.VIP": 220000,
+   "COMBO SKY V.VIP": 239000,
+   "COMBO META V.VIP": 339000,
+   "SKY": 200000,
+   "GIGA F1": 205000,
+   "SKY F1": 210000,
+   "META F1": 330000,
+   "SKY F2": 230000,
+   "FGAME": 240000
+  },
+  "Xã Vĩnh Linh": {
+   "COMBO GIGA V.VIP": 220000,
+   "COMBO SKY V.VIP": 239000,
+   "COMBO META V.VIP": 339000,
+   "SKY": 200000,
+   "GIGA F1": 205000,
+   "SKY F1": 210000,
+   "META F1": 330000,
+   "SKY F2": 230000,
+   "FGAME": 240000
+  },
+  "Xã Khe Sanh": {
+   "COMBO GIGA V.VIP": 220000,
+   "COMBO SKY V.VIP": 239000,
+   "COMBO META V.VIP": 339000,
+   "SKY": 200000,
+   "GIGA F1": 205000,
+   "SKY F1": 210000,
+   "META F1": 330000,
+   "SKY F2": 230000,
+   "FGAME": 240000,
+   "COMBO SKY F1 V.VIP": 249000
+  }
+ },
+ "loi": [],
+ "ghi_chu": "1 giá cả tỉnh (Quảng Bình cũ = Quảng Trị cũ), = N29/N31/N32. Không có SKY F3. Gói không bán (-): GIGA, SKY F3, FGAME F1, META, COMBO GIGA F1, COMBO META F1, COMBO SPEEDX1/F1."
+}
