@@ -19,6 +19,7 @@
     };
     var NO_DEL = 'ws1NoDelete';
     var ALL = 'all';
+    var OFF = '-';
     var NOTE_TODO = 'chưa duyệt';
     var EDIT_URL = /EditViewLight/i;
     var EDIT_FRAME = '.divWs1LightMainFrame';
@@ -55,10 +56,13 @@
         for (var i = 0; i < list.length; i++) { if (code(list[i]) === g) { return list[i]; } }
         return null;
     }
+    function isOff(p) { return !!p && txt(p) === OFF; }
     function priceOf(card, g, g2) {
         var p = priceItem(card, g);
+        if (isOff(p)) { return null; }
         if (p && digits(txt(p))) { return { v: digits(txt(p)), all: false }; }
         p = g2 ? priceItem(card, g2) : null;
+        if (isOff(p)) { return null; }
         if (p && digits(txt(p))) { return { v: digits(txt(p)), all: false }; }
         p = priceItem(card, ALL);
         if (p && digits(txt(p))) { return { v: digits(txt(p)), all: true }; }
@@ -68,7 +72,8 @@
         var box = one(card, C.prices);
         if (!box) { return; }
         var item = priceItem(card, g);
-        var n = digits(value);
+        var off = String(value === undefined || value === null ? '' : value).trim() === OFF;
+        var n = off ? OFF : digits(value);
         if (!n) { if (item) { box.removeChild(item); } normalize(kids(box, C.price)); return; }
         if (!item) {
             item = el('li', C.price + ' ws1adsitem');
@@ -254,7 +259,7 @@
         '<div class="bgf-admin__label">Nhóm giá của tỉnh này</div><select class="bgf-admin__full bgf-admin__f-group"></select>',
         '<label class="bgf-admin__check"><input type="checkbox" class="bgf-admin__checkbox bgf-admin__f-ok">Đã duyệt giá tỉnh này</label></div>',
         '<div class="bgf-admin__sec"><div class="bgf-admin__title">Giá riêng theo phường / xã của tỉnh này</div>',
-        '<div class="bgf-admin__note">Phường / xã không tick thì theo giá của tỉnh. Giá riêng: thêm nhóm giá mới (mục Tên nhóm giá), nhập giá gói khác biệt cho nhóm đó (gói để trống sẽ lấy giá của tỉnh), rồi tick phường / xã vào đây.</div>',
+        '<div class="bgf-admin__note">Phường / xã không tick thì theo giá của tỉnh. Giá riêng: thêm nhóm giá mới (mục Tên nhóm giá), nhập giá gói khác biệt cho nhóm đó (gói để trống sẽ lấy giá của tỉnh, ghi - là không bán / ẩn gói), rồi tick phường / xã vào đây.</div>',
         '<div class="bgf-admin__tabs bgf-admin__olist"></div>',
         '<div class="bgf-admin__btns"><span class="bgf-admin__ghost" data-code="over-add">+ Thêm giá riêng</span><span class="bgf-admin__danger" data-code="over-del">Xoá giá riêng này</span></div>',
         '<div class="bgf-admin__obox"><div class="bgf-admin__label">Nhóm giá áp dụng</div><select class="bgf-admin__full bgf-admin__f-ogroup"></select>',
@@ -761,8 +766,8 @@
         if (!card) { return { err: 'không có gói', goi: goi }; }
         var g = grpCode(root, nhom);
         if (!g) { return { err: 'không có nhóm', nhom: nhom }; }
-        var n = money(gia);
-        if (n && n < 1000) { return { err: 'giá quá nhỏ', goi: goi, gia: gia }; }
+        var n = String(gia === undefined || gia === null ? '' : gia).trim() === OFF ? OFF : money(gia);
+        if (n !== OFF && n && n < 1000) { return { err: 'giá quá nhỏ', goi: goi, gia: gia }; }
         var before = priceTxt(card, g);
         setPrice(card, g, n ? String(n) : '');
         return { goi: code(card), nhom: g, truoc: before, sau: priceTxt(card, g) };
