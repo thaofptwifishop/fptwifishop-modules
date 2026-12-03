@@ -5,7 +5,7 @@ Module Light cho fptwifishop.vn
 - `head/<slug>.html` – schema/head, dán bằng `__headFile`
 - `tools/light-tools.js` – công cụ chạy trên trình duyệt
 - `tools/lint.js` – kiểm lỗi trước khi dán: `node tools/lint.js` (GitHub Actions tự chạy mỗi lần push)
-- `tools/quet-gia-fptvn.js` – quét giá fpt.vn theo từng phường/xã (chạy trên trang fpt.vn/internet/ca-nhan trong trình duyệt của Claude): `__qg.start('Đồng Nai')` → `__qg.run()` → `__qg.status()` / `__qg.loi()` / `__qg.groups()` / `__qg.json()`. Đọc 2 trang: /internet/ca-nhan (đa số gói) + /dang-ky-wifi (Sky F3, Combo Sky F1). Mã gói trả về giống `__bgf`. Kết quả lưu `data/gia-fptvn-<tinh>-<ngay>.json`
+- `tools/quet-gia-fptvn.js` – quét giá fpt.vn theo từng phường/xã (chạy trên trang fpt.vn/internet/ca-nhan trong trình duyệt của Claude): `__qg.start('Đồng Nai')` → `__qg.run({wards:__qg.mau()})` (mẫu 2 phường + 2 xã; quét cả tỉnh `__qg.run()` chỉ cho TP.HCM cũ / Hà Nội) → `__qg.status()` / `__qg.loi()` / `__qg.groups()` / `__qg.json()`. Đọc 2 trang: /internet/ca-nhan (đa số gói) + /dang-ky-wifi (Sky F3, Combo Sky F1). Mã gói trả về giống `__bgf`. Kết quả lưu `data/gia-fptvn-<tinh>-<ngay>.json`
 - `tools/gen.js` – sinh trang từ dữ liệu: `node tools/gen.js data/<slug>.json` → `modules/<slug>/` + `head/<slug>.html`
   - mẫu: `templates/<loại>/` (m*.html có `{{BODY}}`, `shared.json` = danh mục thiết bị, nút nhanh, FAQ chung)
   - sửa CSS/khung → sửa mẫu, sinh lại mọi trang cùng loại; sửa nội dung 1 trang → sửa `data/<slug>.json`
