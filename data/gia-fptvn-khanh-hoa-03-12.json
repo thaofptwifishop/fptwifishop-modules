@@ -1,0 +1,134 @@
+{
+ "tinh": "Khánh Hòa",
+ "ngay": "2026-12-03",
+ "nguon": "fpt.vn /internet/ca-nhan + /dang-ky-wifi, quét đủ 16 phường + 4 xã mẫu (Trường Sa, Nam Cam Ranh, Ninh Phước, Ninh Hải) (tools/quet-gia-fptvn.js 0d62e75). Đã gồm VAT. '-' = fpt.vn không bán.",
+ "ghi_chu": "Khánh Hòa gồm Ninh Thuận cũ. 4 bộ giá: Khánh Hòa cũ (N22), Nha Trang trung tâm cao hơn 5–10k (N23), Ninh Thuận cũ (N24, N25 khác SKY 190/200). Ninh Thuận cũ không bán GIGA F1, SKY F2, có META 250k. Trang dang-ky-wifi kiểm 4 điểm (Nha Trang, Nam Cam Ranh, Phan Rang, Đô Vinh): không có SKY F3; Combo SKY F1 249k Khánh Hòa cũ / 259k Ninh Thuận cũ. Thao duyệt 03/12.",
+ "nhom": {
+  "N22": {
+   "ten": "Khánh Hòa",
+   "kiem": [
+    "Đặc khu Trường Sa",
+    "Phường Ba Ngòi",
+    "Phường Bắc Cam Ranh",
+    "Phường Cam Linh",
+    "Phường Cam Ranh",
+    "Phường Đông Ninh Hòa",
+    "Phường Hòa Thắng",
+    "Phường Ninh Hòa",
+    "Phường Tây Nha Trang",
+    "Xã Nam Cam Ranh"
+   ],
+   "gia": {
+    "GIGA": "-",
+    "GIGA F1": 205000,
+    "SKY": 200000,
+    "SKY F1": 210000,
+    "SKY F2": 230000,
+    "SKY F3": "-",
+    "FGAME": 240000,
+    "FGAME F1": "-",
+    "META": "-",
+    "META F1": 330000,
+    "COMBO GIGA V.VIP": 220000,
+    "COMBO GIGA F1 V.VIP": "-",
+    "COMBO SKY V.VIP": 239000,
+    "COMBO SKY F1 V.VIP": 249000,
+    "COMBO META V.VIP": 339000,
+    "COMBO META F1 V.VIP": "-",
+    "COMBO SPEEDX1 V.VIP": "-",
+    "COMBO SPEEDX1 F1 V.VIP": "-"
+   },
+   "pham_vi": "Giá tỉnh: mọi phường/xã Khánh Hòa cũ không thuộc N23."
+  },
+  "N23": {
+   "ten": "Nha Trang trung tâm (Khánh Hòa)",
+   "kiem": [
+    "Phường Nha Trang",
+    "Phường Bắc Nha Trang",
+    "Phường Nam Nha Trang"
+   ],
+   "gia": {
+    "GIGA": "-",
+    "GIGA F1": 205000,
+    "SKY": 205000,
+    "SKY F1": 215000,
+    "SKY F2": 235000,
+    "SKY F3": "-",
+    "FGAME": 245000,
+    "FGAME F1": "-",
+    "META": "-",
+    "META F1": 340000,
+    "COMBO GIGA V.VIP": 220000,
+    "COMBO GIGA F1 V.VIP": "-",
+    "COMBO SKY V.VIP": 239000,
+    "COMBO SKY F1 V.VIP": 249000,
+    "COMBO META V.VIP": 339000,
+    "COMBO META F1 V.VIP": "-",
+    "COMBO SPEEDX1 V.VIP": "-",
+    "COMBO SPEEDX1 F1 V.VIP": "-"
+   },
+   "pham_vi": "Giá riêng 3 phường."
+  },
+  "N24": {
+   "ten": "Ninh Thuận cũ (Khánh Hòa)",
+   "kiem": [
+    "Phường Bảo An",
+    "Phường Đô Vinh",
+    "Xã Ninh Phước",
+    "Xã Ninh Hải"
+   ],
+   "gia": {
+    "GIGA": "-",
+    "GIGA F1": "-",
+    "SKY": 190000,
+    "SKY F1": 220000,
+    "SKY F2": "-",
+    "SKY F3": "-",
+    "FGAME": 250000,
+    "FGAME F1": "-",
+    "META": 250000,
+    "META F1": 270000,
+    "COMBO GIGA V.VIP": 220000,
+    "COMBO GIGA F1 V.VIP": "-",
+    "COMBO SKY V.VIP": 239000,
+    "COMBO SKY F1 V.VIP": 259000,
+    "COMBO META V.VIP": 339000,
+    "COMBO META F1 V.VIP": "-",
+    "COMBO SPEEDX1 V.VIP": "-",
+    "COMBO SPEEDX1 F1 V.VIP": "-"
+   },
+   "pham_vi": "Giá riêng: Phường Bảo An, Đô Vinh + 19 xã Ninh Thuận cũ (xã mẫu Ninh Phước, Ninh Hải)."
+  },
+  "N25": {
+   "ten": "Ninh Thuận cũ – 3 phường SKY 200k",
+   "kiem": [
+    "Phường Phan Rang",
+    "Phường Đông Hải",
+    "Phường Ninh Chử"
+   ],
+   "gia": {
+    "GIGA": "-",
+    "GIGA F1": "-",
+    "SKY": 200000,
+    "SKY F1": 220000,
+    "SKY F2": "-",
+    "SKY F3": "-",
+    "FGAME": 250000,
+    "FGAME F1": "-",
+    "META": 250000,
+    "META F1": 270000,
+    "COMBO GIGA V.VIP": 220000,
+    "COMBO GIGA F1 V.VIP": "-",
+    "COMBO SKY V.VIP": 239000,
+    "COMBO SKY F1 V.VIP": 259000,
+    "COMBO META V.VIP": 339000,
+    "COMBO META F1 V.VIP": "-",
+    "COMBO SPEEDX1 V.VIP": "-",
+    "COMBO SPEEDX1 F1 V.VIP": "-"
+   },
+   "pham_vi": "Giá riêng 3 phường; khác N24 chỉ ở SKY."
+  }
+ },
+ "tinh_nhom": "khanh-hoa → N22 (đã duyệt); giá riêng N23 3, N24 21, N25 3 phường/xã",
+ "sao_luu_truoc_khi_sua": "localStorage __bgf_bk_20261203j"
+}
