@@ -8,3 +8,8 @@ Module Light cho fptwifishop.vn
 - `tools/gen.js` – sinh trang từ dữ liệu: `node tools/gen.js data/<slug>.json` → `modules/<slug>/` + `head/<slug>.html`
   - mẫu: `templates/<loại>/` (m*.html có `{{BODY}}`, `shared.json` = danh mục thiết bị, nút nhanh, FAQ chung)
   - sửa CSS/khung → sửa mẫu, sinh lại mọi trang cùng loại; sửa nội dung 1 trang → sửa `data/<slug>.json`
+
+## Tin tức
+- `tin-tuc/QUY_TAC.md` – quy tắc viết bài; `tin-tuc/danh-sach.json` – tiêu đề, mô tả, URL từng bài; `tin-tuc/bai/<slug>.html` – nội dung dán vào Light
+- `node tools/check-bai.js [file]` – chấm bài (không tham số: chấm hết)
+- `node tools/lighthouse.js <báo cáo 1> [báo cáo 2]` – tóm tắt báo cáo Lighthouse, so lỗi giữa 2 lần

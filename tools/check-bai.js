@@ -1,0 +1,115 @@
+#!/usr/bin/env node
+// Usage: node tools/check-bai.js tin-tuc/bai/<file>.html   (no arg: all files in danh-sach.json)
+const fs = require('fs');
+const path = require('path');
+
+const ROOT = path.resolve(__dirname, '..');
+const LIST = JSON.parse(fs.readFileSync(path.join(ROOT, 'tin-tuc/danh-sach.json'), 'utf8'));
+const LINKS = ['/lap-mang-fpt', '/cac-goi-mang-fpt', '/goi-cuoc-fpt-gia-re', '/khuyen-mai-lap-mang-fpt', '/lap-dat-fpt-play',
+  '/lap-dat-camera-fpt', '/mang-fpt-cham-phai-lam-sao', '/doi-mat-khau-wifi-fpt', '/den-modem-fpt-bao-loi-y-nghia-tung-mau',
+  '/cach-kiem-tra-goi-cuoc-fpt', '/cach-khieu-nai-mang-fpt', '/hi-fpt', '/mo-hinh-nha', '/so-sanh-fpt-viettel-binh-duong'];
+const BANNED = ['trong bài viết này', 'bài viết sẽ hướng dẫn', 'hãy cùng tìm hiểu', 'một cách nhanh chóng',
+  'một cách hiệu quả', 'đóng vai trò quan trọng', 'chính xác hơn', 'như đã nói ở trên', 'nhìn chung', 'tóm lại'];
+
+const text = h => h.replace(/<!--[\s\S]*?-->/g, ' ').replace(/<[^>]+>/g, ' ').replace(/&nbsp;/g, ' ').replace(/&amp;/g, '&').replace(/\s+/g, ' ').trim();
+const words = s => (s.match(/\S+/g) || []).length;
+const sentences = s => s.split(/(?<=[.!?])\s+(?=[A-ZÀ-Ỹ0-9"“(])/u).filter(x => words(x) > 0);
+const short = s => s.length > 70 ? s.slice(0, 70) + '…' : s;
+
+function check(file) {
+  const meta = LIST.find(x => x.file === path.basename(file)) || {};
+  const src = fs.readFileSync(file, 'utf8');
+  const html = src.replace(/<!--[\s\S]*?-->/g, '');
+  const body = text(html);
+  const err = [], warn = [];
+  const kw = (meta.keyword || '').toLowerCase();
+
+  if (meta.title !== undefined) {
+    const n = [...meta.title].length;
+    if (n < 50 || n > 60) err.push(`Tiêu đề ${n} ký tự (cần 50–60)`);
+    if (kw && !meta.title.toLowerCase().startsWith(kw)) warn.push('Tiêu đề không mở đầu bằng từ khoá');
+    if (/[぀-ヿ一-鿿가-힯]/.test(meta.title)) err.push('Tiêu đề có chữ Trung/Nhật/Hàn');
+  } else warn.push('Chưa có trong danh-sach.json');
+  if (meta.desc !== undefined) {
+    const n = [...meta.desc].length;
+    if (!n) warn.push('Chưa có mô tả trong danh-sach.json');
+    else if (n < 150 || n > 160) err.push(`Mô tả ${n} ký tự (cần 150–160)`);
+    else if (kw && !meta.desc.toLowerCase().includes(kw)) warn.push('Mô tả thiếu từ khoá');
+  }
+
+  const total = words(body);
+  if (total > 1500) err.push(`${total} chữ (tối đa 1.500)`);
+
+  const paras = [...html.matchAll(/<p(\s[^>]*)?>([\s\S]*?)<\/p>/g)];
+  const plain = paras.filter(m => !/style=/.test(m[1] || ''));
+  if (plain[0]) { const n = words(text(plain[0][2])); if (n > 50) err.push(`Mở bài ${n} chữ (tối đa 50)`); }
+  if (kw && plain[0] && !text(plain[0][2]).toLowerCase().includes(kw)) warn.push('Câu mở bài thiếu từ khoá');
+
+  const longS = [], longP = [], bold = [];
+  const faqAt = html.search(/<h2[^>]*>\s*Câu hỏi thường gặp/);
+  for (const m of plain) {
+    const t = text(m[2]); const ss = sentences(t);
+    const inFaq = faqAt >= 0 && m.index > faqAt;
+    if (inFaq ? (ss.length > 3 || words(t) > 50) : (ss.length > 2 || words(t) > 40)) longP.push(short(t));
+    if ((m[2].match(/<strong>/g) || []).length > 1) bold.push(short(t));
+  }
+  for (const m of html.matchAll(/<(p|li|td)(\s[^>]*)?>([\s\S]*?)<\/\1>/g))
+    for (const s of sentences(text(m[3]))) if (words(s) > 20) longS.push(`${words(s)} chữ: ${short(s)}`);
+  if (longS.length) warn.push(`${longS.length} câu quá 20 chữ:\n      ` + longS.slice(0, 5).join('\n      '));
+  if (longP.length) warn.push(`${longP.length} đoạn quá 2 câu/40 chữ:\n      ` + longP.slice(0, 5).join('\n      '));
+  if (bold.length) warn.push(`${bold.length} đoạn in đậm quá 1 chỗ`);
+
+  const h2 = [...html.matchAll(/<h2[^>]*>([\s\S]*?)<\/h2>/g)].map(m => text(m[1]));
+  const h3 = [...html.matchAll(/<h3[^>]*>([\s\S]*?)<\/h3>/g)].map(m => text(m[1]));
+  if (h2.length < 5 || h2.length > 7) warn.push(`${h2.length} thẻ H2 (cần 5–7)`);
+  if (kw) {
+    const a = h2.filter(x => x.toLowerCase().includes(kw)).length, b = h3.filter(x => x.toLowerCase().includes(kw)).length;
+    if (a < 2) warn.push(`Từ khoá có trong ${a} H2 (cần ≥2)`);
+    if (b < 1) warn.push('Từ khoá chưa có trong H3 nào');
+  }
+  const faq = html.match(/<h2[^>]*>\s*Câu hỏi thường gặp\s*<\/h2>\s*<(\w+)/);
+  if (!faq) warn.push('Thiếu H2 "Câu hỏi thường gặp"');
+  else if (faq[1] !== 'h3') err.push('Dưới H2 FAQ không vào thẳng H3');
+  if (faq && (h3.length < 4 || h3.length > 5)) warn.push(`FAQ có ${h3.length} câu (cần 4–5)`);
+
+  const hrefs = [...html.matchAll(/href="([^"]+)"/g)].map(m => m[1]);
+  const internal = hrefs.filter(h => h.startsWith('/'));
+  if (internal.length < 3 || internal.length > 5) warn.push(`${internal.length} link nội bộ (cần 3–5)`);
+  if (!internal.includes('/lap-mang-fpt')) err.push('Thiếu link /lap-mang-fpt');
+  const off = internal.filter(h => !LINKS.includes(h));
+  if (off.length) warn.push('Link ngoài danh sách cho phép: ' + off.join(', '));
+  const tel = hrefs.filter(h => h === 'tel:0933000870').length;
+  if (tel !== 2) warn.push(`Link 0933 000 870 xuất hiện ${tel} lần (cần 2)`);
+  const ext = hrefs.filter(h => /^https?:/.test(h) && !h.includes('fptwifishop.vn'));
+  if (ext.length) err.push('Link website khác: ' + ext.join(', '));
+
+  const notes = (html.match(/#FFF4E5/g) || []).length;
+  if (notes < 1 || notes > 2) warn.push(`${notes} hộp Lưu ý (cần 1–2)`);
+
+  const low = body.toLowerCase();
+  const bad = BANNED.filter(b => low.includes(b));
+  if (/(^|[.!?:]\s)trước khi/i.test(body)) bad.push('Trước khi… (đầu câu)');
+  if (bad.length) err.push('Cụm bị cấm: ' + bad.join('; '));
+  const price = body.match(/chỉ còn|\d{2,3}\s?[kK](?!\p{L})|\d{1,3}\.\d{3}\s?đ\/tháng|giảm còn/gu);
+  if (price) err.push('Có giá cụ thể/giá sau giảm: ' + [...new Set(price)].join(', '));
+  const coc = [...body.matchAll(/((?:\S+\s+){0,2})đặt cọc/gi)].filter(m => !/không/i.test(m[1] || '') && !/không\s*\?/.test(body.slice(m.index, m.index + m[0].length + 8)));
+  if (coc.length) warn.push(`Chữ "đặt cọc" không đi sau "không": ${coc.length} chỗ`);
+  const nodau = body.match(/\b(lap mang|dang ky|mang fpt|wifi fpt|lắp mạng fpt|wifi)\b/g);
+  if (nodau) warn.push('Viết sai/không dấu: ' + [...new Set(nodau)].join(', ') + ' (đúng: lắp mạng FPT, WiFi)');
+  if (/\bfpt\b/.test(body.replace(/https?:\S+/g, ''))) warn.push('Có chữ "fpt" viết thường');
+  for (const m of html.matchAll(/<img[^>]*>/g)) {
+    const alt = (m[0].match(/alt="([^"]*)"/) || [])[1];
+    if (!alt) err.push('Ảnh thiếu alt'); else if ([...alt].length > 125) warn.push('Alt quá 125 ký tự');
+  }
+
+  console.log(`\n${path.basename(file)} — ${total} chữ, ${h2.length} H2, ${internal.length} link nội bộ`);
+  err.forEach(e => console.log('  LỖI  ' + e));
+  warn.forEach(w => console.log('  NHẮC ' + w));
+  if (!err.length && !warn.length) console.log('  Đạt hết.');
+  return err.length;
+}
+
+const files = process.argv.slice(2);
+const list = files.length ? files : LIST.map(x => path.join(ROOT, 'tin-tuc/bai', x.file));
+const errors = list.reduce((n, f) => n + check(f), 0);
+process.exit(errors ? 1 : 0);

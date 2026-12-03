@@ -1,0 +1,37 @@
+# Quy tắc viết tin tức fptwifishop.vn
+
+Bản gốc đầy đủ (kỹ năng dán vào Light): Mac `Desktop/viet bai tin tuc/ky-nang-chuan-bai-fptwifishop-v2.txt`.
+Bài là hướng dẫn, không phải trang bán hàng. Xưng "bạn". Mỗi bài 1 file HTML, dán nguyên khối vào nội dung Light.
+
+## Quy trình
+1. Thêm bài vào `danh-sach.json` (file, title, desc, keyword, url, status).
+2. Viết `bai/<slug>.html`. Chỗ ảnh để `<!-- ẢNH n -->`; báo Thao số ảnh cho Light tự tạo, ô "Yêu cầu về ảnh" để trống.
+3. `node tools/check-bai.js tin-tuc/bai/<slug>.html` → sửa hết LỖI, xem NHẮC.
+4. Báo cáo Lighthouse: `node tools/lighthouse.js <file1> [file2]`. Không đọc file báo cáo trực tiếp.
+5. Commit + push. Gửi Thao file HTML; tiêu đề + mô tả dán riêng.
+
+## Văn phong
+- Câu ≤20 chữ, 1 ý. Đoạn ≤2 câu, ≤40 chữ. Mở bài ≤50 chữ, câu đầu trả lời thẳng tiêu đề.
+- Dưới H2: 1 câu rồi vào danh sách/bảng. Sau bảng/danh sách không viết đoạn tóm tắt.
+- 5–7 H2. FAQ: H2 "Câu hỏi thường gặp" → thẳng H3, 4–5 câu, mỗi trả lời 25–50 chữ. Kết luận ≤3 câu. Tổng ≤1.500 chữ.
+- In đậm ≤1 chỗ/đoạn, không in đậm từ khoá. Bảng ≤4 cột.
+- 1–2 hộp Lưu ý: `<p style="background:#FFF4E5;border-left:4px solid #F26F21;padding:10px 14px;border-radius:6px;"><strong>Lưu ý:</strong> …</p>`
+- ≤1 hộp Mẹo: `<p style="background:#EAF4FF;border-left:4px solid #0A5DAA;padding:10px 14px;border-radius:6px;"><strong>Mẹo:</strong> …</p>`
+- Cấm: "Trong bài viết này", "Hãy cùng tìm hiểu", "Trước khi…" đầu câu, "một cách nhanh chóng/hiệu quả", "đóng vai trò quan trọng", "Nhìn chung", "Tóm lại".
+
+## SEO
+- Tiêu đề 50–60 ký tự, từ khoá đầu. Mô tả 150–160 ký tự, có từ khoá.
+- Từ khoá: câu đầu, ≥2 H2, ≥1 H3, alt 1 ảnh. Luôn có dấu; viết đúng FPT, WiFi, Hi FPT, FPT Play.
+- 3–5 link nội bộ, bắt buộc /lap-mang-fpt. Còn lại chọn trong danh sách ở `tools/check-bai.js` (LINKS) hoặc bài đã đăng trong `danh-sach.json`.
+
+## Nội dung
+- Không bịa giá, khuyến mãi, tốc độ, địa chỉ, giờ làm, mật khẩu mặc định, tính năng app. Không chắc → hỏi Thao.
+- Không ghi giá từng gói (link /lap-mang-fpt). Không ghi giá sau giảm ("chỉ còn xxxK"); không nói giá khuyến mãi "duy trì mãi mãi".
+- Không tên/chức danh cá nhân, không nhắc website khác, không gắn tỉnh (trừ bài khu vực).
+- Được dùng: phí hoà mạng 300.000đ, công lắp miễn phí; không đặt cọc, cước trả sau theo tháng; mọi gói Internet có modem WiFi 6.
+- Liên hệ lắp mới: `<a href="tel:0933000870">0933 000 870</a>` (gọi/Zalo) đúng 2 lần: giữa bài + kết luận.
+- Khách đang dùng FPT (báo hỏng, nâng gói, thêm dịch vụ, chuyển địa điểm): tổng đài 1900 6600 hoặc /hi-fpt.
+
+## Lỗi Light đã gặp
+- Chèn ảnh trên Light có thể bị bọc trong `<h2>` (bài khuyến mãi 03/12) → ảnh phải nằm trong `<p>`.
+- Light không tạo danh sách đánh số thật. Ngày hiện kiểu Mỹ. Ảnh "Tin mới nhất" không cache, thiếu width/height.
