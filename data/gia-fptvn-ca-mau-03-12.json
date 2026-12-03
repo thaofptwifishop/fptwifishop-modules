@@ -1,0 +1,46 @@
+{
+ "tinh": "Cà Mau",
+ "ngay": "2026-12-03",
+ "nguon": "fpt.vn /internet/ca-nhan + /dang-ky-wifi, quét đủ 9 phường + 3 xã mẫu (An Trạch, Ninh Thạnh Lợi – Bạc Liêu cũ; Năm Căn – Cà Mau cũ) (tools/quet-gia-fptvn.js f7a66be). Đã gồm VAT. '-' = fpt.vn không bán.",
+ "ghi_chu": "Cả 12 điểm cùng giá, trùng 100% giá N17 An Giang. Không lỗi đọc. Thao duyệt 03/12, chọn nhóm riêng N18 'Cà Mau'.",
+ "nhom": {
+  "N18": {
+   "ten": "Cà Mau",
+   "kiem": [
+    "Phường An Xuyên",
+    "Phường Bạc Liêu",
+    "Phường Giá Rai",
+    "Phường Hiệp Thành",
+    "Phường Hòa Thành",
+    "Phường Láng Tròn",
+    "Phường Lý Văn Lâm",
+    "Phường Tân Thành",
+    "Phường Vĩnh Trạch",
+    "Xã An Trạch",
+    "Xã Ninh Thạnh Lợi",
+    "Xã Năm Căn"
+   ],
+   "gia": {
+    "GIGA": "-",
+    "GIGA F1": "-",
+    "SKY": 195000,
+    "SKY F1": 225000,
+    "SKY F2": 255000,
+    "SKY F3": 285000,
+    "FGAME": 265000,
+    "FGAME F1": "-",
+    "META": "-",
+    "META F1": 325000,
+    "COMBO GIGA V.VIP": 220000,
+    "COMBO GIGA F1 V.VIP": "-",
+    "COMBO SKY V.VIP": 239000,
+    "COMBO SKY F1 V.VIP": 269000,
+    "COMBO META V.VIP": 339000,
+    "COMBO META F1 V.VIP": "-",
+    "COMBO SPEEDX1 V.VIP": "-",
+    "COMBO SPEEDX1 F1 V.VIP": "-"
+   }
+  }
+ },
+ "sao_luu_truoc_khi_sua": "localStorage __bgf_bk_20261203h"
+}
