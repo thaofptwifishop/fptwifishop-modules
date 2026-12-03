@@ -1,0 +1,200 @@
+{
+ "tinh": "Quảng Ngãi",
+ "ngay": "2026-12-03",
+ "nguon": "fpt.vn /internet/ca-nhan (đủ phường + xã mẫu) + /dang-ky-wifi (3 điểm mẫu)",
+ "ma_phuong": {
+  "Phường Cẩm Thành": "1000010694",
+  "Phường Đăk Bla": "1000010695",
+  "Phường Đăk Cấm": "1000010696",
+  "Phường Đức Phổ": "1000010697",
+  "Phường Kon Tum": "1000010698",
+  "Phường Nghĩa Lộ": "1000010699",
+  "Phường Sa Huỳnh": "1000010700",
+  "Phường Trà Câu": "1000010701",
+  "Phường Trương Quang Trọng": "1000010702",
+  "Đặc khu Lý Sơn": "1000010693",
+  "Xã Bình Sơn": "1000010714",
+  "Xã Mộ Đức": "1000010750",
+  "Xã Đăk Hà": "1000010717",
+  "Xã Măng Đen": "1000010746"
+ },
+ "gia": {
+  "Phường Cẩm Thành": {
+   "COMBO GIGA V.VIP": 220000,
+   "COMBO SKY V.VIP": 239000,
+   "COMBO META V.VIP": 339000,
+   "GIGA F1": 205000,
+   "SKY": 200000,
+   "SKY F1": 210000,
+   "META F1": 330000,
+   "SKY F2": 230000,
+   "FGAME": 240000,
+   "COMBO SKY F1 V.VIP": 249000
+  },
+  "Phường Kon Tum": {
+   "COMBO GIGA V.VIP": 220000,
+   "COMBO SKY V.VIP": 239000,
+   "COMBO META V.VIP": 339000,
+   "GIGA F1": 205000,
+   "SKY": 200000,
+   "SKY F1": 210000,
+   "META F1": 330000,
+   "SKY F2": 230000,
+   "FGAME": 240000,
+   "COMBO SKY F1 V.VIP": 249000
+  },
+  "Phường Nghĩa Lộ": {
+   "COMBO GIGA V.VIP": 220000,
+   "COMBO SKY V.VIP": 239000,
+   "COMBO META V.VIP": 339000,
+   "GIGA F1": 205000,
+   "SKY": 200000,
+   "SKY F1": 210000,
+   "META F1": 330000,
+   "SKY F2": 230000,
+   "FGAME": 240000
+  },
+  "Phường Sa Huỳnh": {
+   "COMBO GIGA V.VIP": 220000,
+   "COMBO SKY V.VIP": 239000,
+   "COMBO META V.VIP": 339000,
+   "GIGA F1": 205000,
+   "SKY": 200000,
+   "SKY F1": 210000,
+   "META F1": 330000,
+   "SKY F2": 230000,
+   "FGAME": 240000
+  },
+  "Phường Trà Câu": {
+   "COMBO GIGA V.VIP": 220000,
+   "COMBO SKY V.VIP": 239000,
+   "COMBO META V.VIP": 339000,
+   "GIGA F1": 205000,
+   "SKY": 200000,
+   "SKY F1": 210000,
+   "META F1": 330000,
+   "SKY F2": 230000,
+   "FGAME": 240000
+  },
+  "Phường Trương Quang Trọng": {
+   "COMBO GIGA V.VIP": 220000,
+   "COMBO SKY V.VIP": 239000,
+   "COMBO META V.VIP": 339000,
+   "GIGA F1": 205000,
+   "SKY": 200000,
+   "SKY F1": 210000,
+   "META F1": 330000,
+   "SKY F2": 230000,
+   "FGAME": 240000
+  },
+  "Phường Đăk Bla": {
+   "COMBO GIGA V.VIP": 220000,
+   "COMBO SKY V.VIP": 239000,
+   "COMBO META V.VIP": 339000,
+   "GIGA F1": 205000,
+   "SKY": 200000,
+   "SKY F1": 210000,
+   "META F1": 330000,
+   "SKY F2": 230000,
+   "FGAME": 240000
+  },
+  "Phường Đăk Cấm": {
+   "COMBO GIGA V.VIP": 220000,
+   "COMBO SKY V.VIP": 239000,
+   "COMBO META V.VIP": 339000,
+   "GIGA F1": 205000,
+   "SKY": 200000,
+   "SKY F1": 210000,
+   "META F1": 330000,
+   "SKY F2": 230000,
+   "FGAME": 240000
+  },
+  "Phường Đức Phổ": {
+   "COMBO GIGA V.VIP": 220000,
+   "COMBO SKY V.VIP": 239000,
+   "COMBO META V.VIP": 339000,
+   "GIGA F1": 205000,
+   "SKY": 200000,
+   "SKY F1": 210000,
+   "META F1": 330000,
+   "SKY F2": 230000,
+   "FGAME": 240000
+  },
+  "Xã Bình Sơn": {
+   "COMBO GIGA V.VIP": 220000,
+   "COMBO SKY V.VIP": 239000,
+   "COMBO META V.VIP": 339000,
+   "GIGA F1": 205000,
+   "SKY": 200000,
+   "SKY F1": 210000,
+   "META F1": 330000,
+   "SKY F2": 230000,
+   "FGAME": 240000
+  },
+  "Xã Măng Đen": {
+   "COMBO GIGA V.VIP": 220000,
+   "COMBO SKY V.VIP": 239000,
+   "COMBO META V.VIP": 339000,
+   "GIGA F1": 205000,
+   "SKY": 200000,
+   "SKY F1": 210000,
+   "META F1": 330000,
+   "SKY F2": 230000,
+   "FGAME": 240000
+  },
+  "Xã Mộ Đức": {
+   "COMBO GIGA V.VIP": 220000,
+   "COMBO SKY V.VIP": 239000,
+   "COMBO META V.VIP": 339000,
+   "GIGA F1": 205000,
+   "SKY": 200000,
+   "SKY F1": 210000,
+   "META F1": 330000,
+   "SKY F2": 230000,
+   "FGAME": 240000,
+   "COMBO SKY F1 V.VIP": 249000
+  },
+  "Xã Đăk Hà": {
+   "COMBO GIGA V.VIP": 220000,
+   "COMBO SKY V.VIP": 239000,
+   "COMBO META V.VIP": 339000,
+   "GIGA F1": 205000,
+   "SKY": 200000,
+   "SKY F1": 210000,
+   "META F1": 330000,
+   "SKY F2": 230000,
+   "FGAME": 240000
+  },
+  "Đặc khu Lý Sơn": {
+   "COMBO GIGA V.VIP": 220000,
+   "COMBO SKY V.VIP": 239000,
+   "COMBO META V.VIP": 339000,
+   "GIGA F1": 205000,
+   "SKY": 200000,
+   "SKY F1": 210000,
+   "META F1": 330000,
+   "SKY F2": 230000,
+   "FGAME": 240000
+  }
+ },
+ "loi": [],
+ "ghi_chu": "Không có SKY F3 trên dang-ky-wifi. Gói không bán (-): GIGA, SKY F3, FGAME F1, META, COMBO GIGA F1, COMBO META F1, COMBO SPEEDX1/F1.",
+ "nhom": {
+  "N31 Quảng Ngãi": [
+   "Phường Cẩm Thành",
+   "Phường Đăk Bla",
+   "Phường Đăk Cấm",
+   "Phường Đức Phổ",
+   "Phường Kon Tum",
+   "Phường Nghĩa Lộ",
+   "Phường Sa Huỳnh",
+   "Phường Trà Câu",
+   "Phường Trương Quang Trọng",
+   "Đặc khu Lý Sơn",
+   "Xã Bình Sơn",
+   "Xã Mộ Đức",
+   "Xã Đăk Hà",
+   "Xã Măng Đen"
+  ]
+ }
+}
