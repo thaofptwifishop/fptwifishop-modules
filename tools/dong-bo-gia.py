@@ -42,7 +42,8 @@ if not B:
     sys.exit('Khong doc duoc the goi nao tu /bang-gia-fpt')
 
 A = json.load(open(os.path.join(ROOT, 'templates', 'tinh', 'antam.json'), encoding='utf-8'))
-the = [c for s in C['sec'] for c in s['the']] + [{'ma': m} for m in OrderedDict.fromkeys(c['ma'] for c in A['the'])]
+W7 = json.load(open(os.path.join(ROOT, 'templates', 'tinh', 'wifi7.json'), encoding='utf-8'))
+the = [c for s in C['sec'] for c in s['the']] + [{'ma': m} for m in OrderedDict.fromkeys([c['ma'] for c in A['the']] + [c['ma'] for c in W7['the']])]
 lech, khong_co, n = [], [], 0
 for c in the:
     ma = c['ma']
@@ -57,10 +58,14 @@ for c in the:
             c['gia'] = moi
         continue
     for g, grp in D['nhom'].items():
-        if g not in B[ma]:
+        if g in B[ma]:
+            moi = B[ma][g]
+        elif 'all' in B[ma]:
+            moi = B[ma]['all']
+        else:
             khong_co.append('%s @ %s' % (ma, g))
             continue
-        cu, moi = grp['gia'].get(ma), B[ma][g]
+        cu = grp['gia'].get(ma)
         n += 1
         if cu != moi:
             lech.append((g, ma, cu, moi))
