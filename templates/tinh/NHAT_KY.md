@@ -12,3 +12,4 @@
 - 04/12 chiều: bỏ link FA cuối ở cop453 (head Light đã nạp FA); hero cop465 bỏ chữ "Tổng đài" (nhãn "Đăng ký Internet FPT • TP. Hồ Chí Minh", nút "GỌI 0933 000 870"); cop453 "qua hotline/Zalo".
 - 04/12 chiều: footer cop458 (vào repo, dùng chung) + popup Gọi cop461 đổi "Tổng đài đăng ký" → "Hotline tư vấn".
 - 04/12 14:40: cop464 đổi Combo Lux 500/800 V.VIP → Internet Lux 500/800 (800k/1.000k, mã LUX theo /bang-gia-fpt); Bé AI Vũng Tàu cũ giữ "Gọi báo giá"; Sky F3/SpeedX1 giữ nguyên.
+- 04/12 15:05: thêm module Giá Wi-Fi 7 cop470 (mẫu fpt.vn, 4 gói SpeedX1) dưới cop464 trang TP.HCM; kiểm fpt.vn TP.HCM có bán – /bang-gia-fpt không cần sửa; Thao up 2 ảnh combo SpeedX1.
