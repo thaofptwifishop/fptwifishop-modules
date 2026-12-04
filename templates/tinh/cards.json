@@ -455,19 +455,18 @@
      ]
     },
     {
-     "ma": "COMBO LUX 500 V.VIP",
-     "gia": 830000,
-     "ten": "Combo Lux 500 - V.VIP",
-     "plan": "COMBO LUX500 V.VIP",
-     "hop": "Internet - Truyền hình giải trí cho doanh nghiệp",
-     "badge": "Nhận Camera AI + Cloud 12T miễn phí",
+     "ma": "LUX 500",
+     "gia": 800000,
+     "ten": "Internet Lux 500",
+     "plan": "INTERNET LUX 500",
+     "hop": "Internet doanh nghiệp",
+     "badge": "",
      "down": "500 Mbps",
      "up": "500 Mbps",
      "dt": [
-      "Modem Wi-Fi 6, tốc độ đến 500 Mbps",
-      "Xem trọn vẹn Ngoại hạng Anh 4K sắc nét",
-      "Nhận Camera - Cloud miễn phí 12 tháng",
-      "Ưu đãi mua Smart TV giảm đến 43%"
+      "Modem WiFi 6 AX3000HV2 + Access Point AX3000C V2",
+      "Phủ sóng rộng",
+      "Phù hợp 30 thiết bị"
      ],
      "img": [
       "/Files/224/tin-tuc/bang-gia-lux-500.webp",
@@ -477,19 +476,18 @@
      ]
     },
     {
-     "ma": "COMBO LUX 800 V.VIP",
-     "gia": 1030000,
-     "ten": "Combo Lux 800 - V.VIP",
-     "plan": "COMBO LUX800 V.VIP",
-     "hop": "Internet - Truyền hình giải trí cho doanh nghiệp",
-     "badge": "Nhận Camera AI + Cloud 12T miễn phí",
+     "ma": "LUX 800",
+     "gia": 1000000,
+     "ten": "Internet Lux 800",
+     "plan": "INTERNET LUX 800",
+     "hop": "Internet doanh nghiệp",
+     "badge": "",
      "down": "800 Mbps",
      "up": "800 Mbps",
      "dt": [
-      "Modem Wi-Fi 6, tốc độ đến 800 Mbps",
-      "Xem trọn vẹn Ngoại hạng Anh 4K sắc nét",
-      "Nhận Camera - Cloud miễn phí 12 tháng",
-      "Giảm 50.000đ khi thanh toán trả sau"
+      "Modem WiFi 6 AX3000HV2 + Access Point AX3000C V2",
+      "Băng thông quốc tế 10 Mbps",
+      "Phù hợp 50 thiết bị"
      ]
     }
    ],
