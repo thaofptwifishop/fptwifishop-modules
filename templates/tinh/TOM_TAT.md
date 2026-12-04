@@ -3,7 +3,7 @@
 ---- COPY TỪ ĐÂY VÀO CHAT MỚI ----
 kết nối repo. Làm tiếp trang tỉnh /lap-mang-fpt-ho-chi-minh.
 Đọc trước: templates/tinh/TOM_TAT.md và README.md trong repo (không cần đọc lại chat cũ).
-Hôm nay làm: cop446 Sky An Tâm 7 (giá theo vùng + form mới).
+Hôm nay làm: (chọn 1) cop446 gói Sky An Tâm 7 – giá: ... / Combo Lux 500-800: chọn A hoặc B / trang tỉnh khác: ...
 ---- HẾT ----
 
 ## Đã chốt
