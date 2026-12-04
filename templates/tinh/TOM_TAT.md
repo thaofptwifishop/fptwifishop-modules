@@ -26,15 +26,14 @@ Hôm nay làm: cop446 Sky An Tâm 7 (giá theo vùng + form mới).
 - Ô chọn phường tìm được theo tên cũ: gõ "quận 7", "f12 gò vấp", "p. tân thuận", "tp thủ đức"… ra phường mới kèm dòng "Trước đây: …"; không thấy thì hiện dòng Gọi/Zalo. Bảng tên cũ `ten_cu` trong `data/tinh-<tinh>.json`, sinh bằng `python3 tools/ten-cu.py <convert_legacy_2025_simple.csv> data/tinh-<tinh>.json "<Tỉnh mới>"` (CSV từ repo github tranngocminhhieu/vietnamadminunits, MIT). Làm tỉnh khác: chạy ten-cu.py trước build.py.
 - Dán vào Light bằng trình duyệt Claude: mở EditViewLight?url=<trang>, nạp tools/light-tools.js (fetch raw GitHub theo SHA + eval), bấm chọn module rồi `__ghPut('copXXX', path, SHA40)`. `__add()` thêm freecustom ở CUỐI trang; đổi thứ tự module bằng icon mũi tên (kéo thả) góc trái trên module.
 
-## Trạng thái trang /lap-mang-fpt-ho-chi-minh (04/12 11:00)
-- Thứ tự: menu cop16, banner cop134/135, **cop465 hero H1**, cop464 bảng giá mới**, cop446 Sky An Tâm 7, cop449 quy trình 3 bước, cop450 bài SEO/FAQ (của /lap-mang-fpt), cop451, cop452 "Để lại số" (form cũ), form w76-cop14, cop453–cop462 (vì sao chọn, ưu đãi, popup Zalo/Gọi/Bé AI…).
-- Đã xoá cop443/444/445/447/448. Hero mới cop465 (H1 "Lắp Mạng FPT Hồ Chí Minh – Có Mạng Ngay Trong Ngày", "Chỉ từ 195.000đ", tặng camera khi trả trước 12 tháng) – trang có 1 H1.
-- Title "lắp mạng fpt hồ chí minh", chưa có meta description.
+## Trạng thái trang /lap-mang-fpt-ho-chi-minh (04/12 11:25)
+- Thứ tự: menu cop16, banner cop134/135, cop465 hero H1, cop464 bảng giá, cop446 Sky An Tâm 7, cop449 quy trình 3 bước, cop450 bài SEO TP.HCM, cop451, cop452 "Để lại số" (form cũ), form w76-cop14, cop453–cop462 (vì sao chọn, ưu đãi, popup Zalo/Gọi/Bé AI…).
+- Xong 04/12: hero cop465; bảng giá cop464 (tìm phường theo tên cũ, 3 ô vùng); cop450 bài SEO riêng (`m3-seo_copN.html`: giá 5 khu vực, tìm phường cũ, chi phí, thời gian lắp, giấy tờ, 6 FAQ); meta description (ô MetaDes trong Sửa trang); schema `head/lap-mang-fpt-ho-chi-minh.html` (Service + Breadcrumb + FAQPage 6 câu, khớp FAQ cop450) dán ở Mã Code Riêng; form popup đã thử ra mail.
+- Thao đã trả lời 04/12: lắp trong ngày ở cả 3 vùng; nhận khách Côn Đảo/Cần Giờ/Thạnh An; CCCD địa chỉ cũ hay mới đều được; chung cư có thể phải trả trước 6 tháng; Sky An Tâm 7 bán ở cả 3 vùng.
+- Lưu ý nhóm giá fpt.vn không theo "nội/ngoại thành": Q5, Q6, Q8, Gò Vấp, Bình Tân ở nhóm Sky 205k; Q10, Q11 ở nhóm 265k; Tân Phú, TP Thủ Đức, Cần Giờ bị chia 2 nhóm. Vũng Tàu cũ không bán Sky F2/F3.
 
 ## Việc tiếp theo (từng module)
-2. cop446 Sky An Tâm 7: giá đang ghi cứng 205k/245k (giá BD), nút trỏ `#dang-ky-camera` không tồn tại (cũng lỗi ở /lap-mang-fpt) → hỏi Thao giá theo vùng, chuyển sang form mới.
-3. cop450 bài SEO + FAQ riêng TP.HCM; cop452 "Để lại số" chuyển form mới.
-4. Meta description, schema head riêng trang.
-5. Chờ Thao xác nhận: ảnh Combo Lux 800 (chưa có ảnh), Combo Lux 500 đang dùng ảnh Internet Lux500, dòng "Phù hợp nhà 1 trệt 3 lầu" của Sky F3, SpeedX1 để ở nhóm Game thủ.
-6. ✅ 04/12 10:46 Thao gửi thử form popup: mail về, bot nhận đủ goicuoc + tinhthanh (IP 118.69.108.62 là công ty Thao, không cần lọc).
-7. cop450 đang là bài SEO mini (smseo) chép nguyên /lap-mang-fpt (~1.500 chữ, trùng nội dung) và CHỨA schema Service của /lap-mang-fpt (@id/url sai trang) → viết lại bài + FAQ riêng TP.HCM, bỏ Service sai, schema đúng đưa vào head/lap-mang-fpt-ho-chi-minh.html. Head trang: meta description trống, og:image trỏ trang chủ.
+1. cop446 Sky An Tâm 7: CHỜ Thao báo giá ở nội thành / ngoại thành / Vũng Tàu cũ (BD: 205k 1 cam, 245k từ 2 cam). Nút đang trỏ `#dang-ky-camera` không tồn tại → chuyển sang popup form mới, giá theo ô vùng/phường như cop464.
+2. cop452 "Để lại số" đang dùng form cũ → chuyển form mới.
+3. Combo Lux 500/800 V.VIP (830k/1.030k) không có trên /bang-gia-fpt: CHỜ Thao chọn (A) giữ + thêm vào /bang-gia-fpt hay (B) đổi sang Internet Lux 500/800 (800k/1.000k). Kèm: ảnh Combo Lux 800 chưa có, Lux 500 đang dùng ảnh Internet Lux500; dòng "Phù hợp nhà 1 trệt 3 lầu" của Sky F3; SpeedX1 ở nhóm Game thủ.
+4. Thao tự làm: ảnh đại diện trang (ô Img trong Sửa trang → og:image đang trỏ trang chủ); cân nhắc Metatitle (đang là tên trang viết thường "lắp mạng fpt hồ chí minh").
