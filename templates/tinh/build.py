@@ -88,7 +88,7 @@ body = ('<div class="lmt" data-code="%s" data-value="%s"><div class="lmt__contai
         '<p class="lmt__where"><span class="lmt__where-label allowedit">Đang xem giá ở</span> <span class="lmt__where-name">%s</span></p>'
         '<ul class="lmt__groups display-none">%s</ul><ul class="lmt__olds display-none">%s</ul>'
         '<ul class="lmt__tabs">%s</ul>%s'
-        '<p class="lmt__note allowedit">Phí hoà mạng 300.000đ, công lắp đặt không tính phí, không đặt cọc, cước trả sau từng tháng. Giá và khuyến mãi theo chính sách FPT Telecom từng thời điểm, gọi hoặc nhắn Zalo 0933 000 870 để được báo giá chính xác tại địa chỉ của bạn.</p>'
+        '<p class="lmt__note allowedit">Phí hoà mạng 300.000đ (gói Wi-Fi 7 SpeedX1: 750.000đ), công lắp đặt không tính phí, không đặt cọc, cước trả sau từng tháng. Giá và khuyến mãi theo chính sách FPT Telecom từng thời điểm, gọi hoặc nhắn Zalo 0933 000 870 để được báo giá chính xác tại địa chỉ của bạn.</p>'
         '</div>'
         '<div class="lmt__popup"><div class="lmt__overlay"></div><div class="lmt__pbox">'
         '<div class="lmt__close" aria-label="Đóng"><i class="lmt__close-icon fas fa-times"></i></div>'

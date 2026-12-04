@@ -4,13 +4,19 @@
  "sub": "Đăng ký các gói cước Wi-Fi 7 XGS-PON tốc độ 1 Gbps tại {{TINH}}",
  "speed": "Tốc độ (Download/ Upload)",
  "loc_hint": "Chọn phường / xã để xem giá",
+ "note": "Phí hoà mạng gói Wi-Fi 7: 750.000đ. Giá và khuyến mãi theo chính sách FPT Telecom từng thời điểm, gọi hoặc nhắn Zalo 0933 000 870 để được báo giá chính xác tại địa chỉ của bạn.",
  "the": [
   {
    "ma": "SpeedX1",
    "ten": "Gói SpeedX1",
    "down": "1 Gbps",
    "up": "1 Gbps",
-   "img": ["/Files/224/tin-tuc/bang-gia-speedx1.webp", "Gói Internet Wi-Fi 7 SpeedX1 FPT", 528, 381],
+   "img": [
+    "/Files/224/tin-tuc/bang-gia-speedx1.webp",
+    "Gói Internet Wi-Fi 7 SpeedX1 FPT",
+    528,
+    381
+   ],
    "dt": [
     "Modem Wi-Fi 7 tăng khả năng tải gấp 4 lần",
     "Công nghệ XGS-PON tốc độ 1 Gbps",
@@ -23,7 +29,12 @@
    "ten": "Gói SpeedX1 F1",
    "down": "1 Gbps",
    "up": "1 Gbps",
-   "img": ["/Files/224/tin-tuc/bang-gia-speedx1-f1.webp", "Gói Internet Wi-Fi 7 SpeedX1 F1 FPT", 750, 541],
+   "img": [
+    "/Files/224/tin-tuc/bang-gia-speedx1-f1.webp",
+    "Gói Internet Wi-Fi 7 SpeedX1 F1 FPT",
+    750,
+    541
+   ],
    "dt": [
     "Modem Wi-Fi 7 tăng khả năng tải gấp 4 lần",
     "Công nghệ XGS-PON tốc độ 1 Gbps",
@@ -37,7 +48,12 @@
    "ten": "Combo SpeedX1 - V.VIP",
    "down": "1 Gbps",
    "up": "1 Gbps",
-   "img": ["/Files/224/tin-tuc/bang-gia-combo-speedx1.webp", "Combo Internet Wi-Fi 7 SpeedX1 và Truyền hình FPT Play V.VIP", 750, 541],
+   "img": [
+    "/Files/224/tin-tuc/bang-gia-combo-speedx1.webp",
+    "Combo Internet Wi-Fi 7 SpeedX1 và Truyền hình FPT Play V.VIP",
+    750,
+    541
+   ],
    "dt": [
     "Modem Wi-Fi 7 tăng khả năng tải gấp 4 lần",
     "Công nghệ XGS-PON tốc độ 1 Gbps",
@@ -52,7 +68,12 @@
    "ten": "Combo SpeedX1 F1 - V.VIP",
    "down": "1 Gbps",
    "up": "1 Gbps",
-   "img": ["/Files/224/tin-tuc/bang-gia-combo-speedx1-f1.webp", "Combo Internet Wi-Fi 7 SpeedX1 F1 và Truyền hình FPT Play V.VIP", 750, 541],
+   "img": [
+    "/Files/224/tin-tuc/bang-gia-combo-speedx1-f1.webp",
+    "Combo Internet Wi-Fi 7 SpeedX1 F1 và Truyền hình FPT Play V.VIP",
+    750,
+    541
+   ],
    "dt": [
     "Modem Wi-Fi 7 tăng khả năng tải gấp 4 lần",
     "Công nghệ XGS-PON tốc độ 1 Gbps",

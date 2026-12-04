@@ -65,7 +65,7 @@ body = ('<div class="wf7" data-code="%s" data-value="%s" data-region="%d" data-h
         '<div class="wf7__head"><h2 class="wf7__title ws1Name">%s</h2>'
         '<div class="wf7__loc" role="button" tabindex="0" aria-label="%s"><i class="wf7__loc-icon fas fa-map-marker-alt" aria-hidden="true"></i><span class="wf7__loc-name">%s</span></div>'
         '<p class="wf7__sub ws1Des">%s</p></div>'
-        '<ul class="wf7__list">%s</ul>'
+        '<ul class="wf7__list">%s</ul><p class="wf7__note ws1Des">%s</p>'
         '</div>'
         '<div class="wf7__popup"><div class="wf7__overlay"></div><div class="wf7__pbox">'
         '<div class="wf7__close" aria-label="Đóng"><i class="wf7__close-icon fas fa-times"></i></div>'
@@ -80,7 +80,7 @@ body = ('<div class="wf7" data-code="%s" data-value="%s" data-region="%d" data-h
         '<a class="wf7__pcall ws1Link" href="tel:0933000870"><span class="wf7__pcall-text allowedit">Hoặc gọi ngay 0933 000 870</span></a>'
         '</div></div>'
         '</div>') % (DEF, E(D['ten']), VD if V else -1, E(W['loc_hint']), E(W['title']), E(W['loc_hint']), E(where), E(W['sub']),
-                     ''.join(card(i, c) for i, c in enumerate(W['the'])), E(D['ten']))
+                     ''.join(card(i, c) for i, c in enumerate(W['the'])), E(W['note']), E(D['ten']))
 
 css = open(os.path.join(T, 'wifi7.css'), encoding='utf-8').read()
 js = open(os.path.join(T, 'wifi7.js'), encoding='utf-8').read()
