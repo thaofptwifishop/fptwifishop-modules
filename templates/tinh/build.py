@@ -1,4 +1,5 @@
 import json, html, sys, os
+from urllib.parse import quote
 E = html.escape
 T = os.path.dirname(os.path.abspath(__file__))
 D = json.load(open(sys.argv[1]))
@@ -36,9 +37,18 @@ def card(i, c, green):
     fl = items(feats, 'lmt__feat', feat)
     pl = ''.join('<li class="lmt__p" data-code="%s">%d</li>' % (g, v) for g, v in prices)
     badge = '<span class="lmt__badge allowedit">%s</span>' % E(c['badge']) if c['badge'] else ''
+    if c.get('img'):
+        src, alt, w, h = c['img']
+        head = ('<div class="lmt__visual"><figure class="lmt__figure ws1Img" data-name="img" style="background-image: url(&quot;%s&quot;); aspect-ratio: %d / %d;">'
+                '<img class="lmt__img" src="%s" alt="%s" loading="lazy" width="%d" height="%d"></figure></div>') % (E(quote(src, safe='/_.-')), w, h, E(src), E(alt), w, h)
+        body_badge = badge.replace('lmt__badge', 'lmt__tag')
+    else:
+        body_badge = ''
+        head = '<div class="%s">%s<div class="lmt__plan allowedit">%s</div><div class="lmt__target allowedit">%s</div></div>' % (
+            'lmt__head-green' if green else 'lmt__head', badge, E(c['plan']), E(c['hop']))
     return ('<li class="lmt__card ws1adsitem%s%s" data-code="%s">'
-            '<div class="%s">%s<div class="lmt__plan allowedit">%s</div><div class="lmt__target allowedit">%s</div></div>'
-            '<div class="lmt__body"><h4 class="lmt__name ws1Name">%s</h4>'
+            '%s'
+            '<div class="lmt__body">%s<h4 class="lmt__name ws1Name">%s</h4>'
             '<div class="lmt__row"><span class="lmt__price">%s</span><span class="lmt__unit allowedit">/tháng</span></div>'
             '<div class="lmt__speed"><div class="lmt__speed-text"><span class="lmt__speed-label allowedit">Tốc độ (Download / Upload)</span>'
             '<span class="lmt__speed-val"><i class="lmt__arrow fas fa-arrow-down"></i><span class="lmt__speed-num allowedit">%s</span>'
@@ -48,7 +58,7 @@ def card(i, c, green):
             '<a class="lmt__btn-reg ws1Link" href="tel:0933000870"><span class="lmt__btn-text allowedit">Đăng ký ngay</span></a>'
             '<a class="lmt__btn-zalo ws1Link" href="https://zalo.me/0933000870" target="_blank" rel="nofollow noopener"><span class="lmt__btn-text allowedit">Tư vấn qua Zalo</span></a>'
             '</div></li>') % (' ws1NoDelete' if i == 0 else '', ' display-none' if not shown else '', E(c['ma']),
-                              'lmt__head-green' if green else 'lmt__head', badge, E(c['plan']), E(c['hop']), E(c['ten']),
+                              head, body_badge, E(c['ten']),
                               money(shown) if shown else '', E(c['down']), E(c['up']), fl, pl)
 
 

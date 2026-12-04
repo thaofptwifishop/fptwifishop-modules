@@ -15,7 +15,9 @@
     "META F1": 320000,
     "COMBO GIGA V.VIP": 220000,
     "COMBO SKY V.VIP": 239000,
-    "COMBO META V.VIP": 339000
+    "COMBO META V.VIP": 339000,
+    "SKY F3": 265000,
+    "COMBO SKY F1 V.VIP": 259000
    },
    "phuong_xa": [
     "Phường An Phú Đông",
@@ -88,7 +90,9 @@
     "META": 345000,
     "META F1": 365000,
     "COMBO SKY V.VIP": 269000,
-    "COMBO META V.VIP": 369000
+    "COMBO META V.VIP": 369000,
+    "SKY F3": 325000,
+    "COMBO SKY F1 V.VIP": 289000
    },
    "phuong_xa": [
     "Phường Tân Định",
@@ -147,7 +151,9 @@
     "META F1": 360000,
     "COMBO GIGA V.VIP": 220000,
     "COMBO SKY V.VIP": 239000,
-    "COMBO META V.VIP": 339000
+    "COMBO META V.VIP": 339000,
+    "SKY F3": 285000,
+    "COMBO SKY F1 V.VIP": 269000
    },
    "phuong_xa": [
     "Xã Thạnh An"
@@ -164,7 +170,9 @@
     "META F1": 360000,
     "COMBO GIGA V.VIP": 220000,
     "COMBO SKY V.VIP": 239000,
-    "COMBO META V.VIP": 339000
+    "COMBO META V.VIP": 339000,
+    "SKY F3": 285000,
+    "COMBO SKY F1 V.VIP": 269000
    },
    "phuong_xa": [
     "Phường Bình Dương",
@@ -215,7 +223,8 @@
     "META F1": 270000,
     "COMBO GIGA V.VIP": 220000,
     "COMBO SKY V.VIP": 239000,
-    "COMBO META V.VIP": 339000
+    "COMBO META V.VIP": 339000,
+    "COMBO SKY F1 V.VIP": 259000
    },
    "phuong_xa": [
     "Phường Vũng Tàu",

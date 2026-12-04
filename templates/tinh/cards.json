@@ -45,6 +45,12 @@
        "Modem Wi-Fi 6 AX3000CV2 băng tần kép",
        "/modem-fpt-ax3000cv2"
       ]
+     ],
+     "img": [
+      "/Files/224/tin-tuc/bang-gia-sky.webp",
+      "Gói Internet Sky FPT",
+      528,
+      381
      ]
     },
     {
@@ -62,6 +68,12 @@
        "Modem Wi-Fi 6 AX3000CV2 và WiFi Mesh mở rộng phủ sóng",
        "/modem-fpt-ax3000cv2"
       ]
+     ],
+     "img": [
+      "/Files/224/tin-tuc/bang-gia-sky-f1.webp",
+      "Gói Internet Sky F1 FPT",
+      528,
+      380
      ]
     },
     {
@@ -79,6 +91,35 @@
        "Modem Wi-Fi 6 AX3000CV2 và 2 WiFi Mesh mở rộng phủ sóng",
        "/modem-fpt-ax3000cv2"
       ]
+     ],
+     "img": [
+      "/Files/224/tin-tuc/bang-gia-sky-f2.webp",
+      "Gói Internet Sky F2 FPT",
+      528,
+      380
+     ]
+    },
+    {
+     "ma": "SKY F3",
+     "ten": "Internet Sky F3",
+     "plan": "INTERNET SKY F3",
+     "hop": "Phù hợp với nhà nhiều tầng",
+     "badge": "Trả trước 12T: tặng Camera AI + Cloud",
+     "down": "1 Gbps",
+     "up": "300 Mbps",
+     "dt": [
+      "Phù hợp nhà 1 trệt 3 lầu",
+      "KM",
+      [
+       "Modem Wi-Fi 6 AX3000CV2 và 3 WiFi Mesh mở rộng phủ sóng",
+       "/modem-fpt-ax3000cv2"
+      ]
+     ],
+     "img": [
+      "/Files/224/tin-tuc/bang-gia-sky-f3.webp",
+      "Gói Internet Sky F3 FPT",
+      500,
+      361
      ]
     }
    ],
@@ -125,6 +166,12 @@
        ]
       ],
       "FPT Play giải trí đỉnh cao"
+     ],
+     "img": [
+      "/Files/224/tin-tuc/bang-gia-combo-giga-vvip.webp",
+      "Combo Giga V.VIP Internet và Truyền hình FPT",
+      528,
+      381
      ]
     },
     {
@@ -164,6 +211,57 @@
        ]
       ],
       "FPT Play giải trí đỉnh cao"
+     ],
+     "img": [
+      "/Files/224/tin-tuc/bang-gia-combo-sky-vvip.webp",
+      "Combo Sky V.VIP Internet và Truyền hình FPT",
+      528,
+      381
+     ]
+    },
+    {
+     "ma": "COMBO SKY F1 V.VIP",
+     "ten": "Combo Sky F1 - V.VIP",
+     "plan": "COMBO SKY F1 V.VIP",
+     "hop": "Internet - Truyền hình giải trí cho gia đình",
+     "badge": "Nhận Camera AI + Cloud 12T miễn phí",
+     "down": "1 Gbps",
+     "up": "300 Mbps",
+     "dt": [
+      [
+       "Modem Wi-Fi 6 AX3000CV2 và WiFi Mesh, tốc độ đến 1 Gbps",
+       "/modem-fpt-ax3000cv2"
+      ],
+      "Xem Ngoại hạng Anh 2026/27",
+      [
+       [
+        "Nhận Camera ",
+        ""
+       ],
+       [
+        "IQ4S",
+        "/camera-fpt-iq4s"
+       ],
+       [
+        " hoặc ",
+        ""
+       ],
+       [
+        "Play 4",
+        "/camera-fpt-play-4"
+       ],
+       [
+        " - Cloud miễn phí 12 tháng",
+        ""
+       ]
+      ],
+      "FPT Play giải trí đỉnh cao"
+     ],
+     "img": [
+      "/Files/224/tin-tuc/bang-gia-combo-sky-f1-vvip.webp",
+      "Combo Sky F1 V.VIP Internet và Truyền hình FPT",
+      750,
+      541
      ]
     },
     {
@@ -203,6 +301,12 @@
        ]
       ],
       "FPT Play giải trí đỉnh cao"
+     ],
+     "img": [
+      "/Files/224/combo-meta-vvip-fpt-play.webp",
+      "Combo Meta V.VIP Internet và Truyền hình FPT",
+      640,
+      462
      ]
     }
    ],
@@ -229,6 +333,12 @@
       "Đường truyền tối ưu cho chơi game",
       "Phù hợp game thủ, chơi game online",
       "Đăng ký nhanh qua điện thoại / Zalo"
+     ],
+     "img": [
+      "/Files/224/tin-tuc/bang-gia-f-game.webp",
+      "Gói Internet F-Game FPT cho game thủ",
+      528,
+      381
      ]
     },
     {
@@ -246,6 +356,12 @@
        "Modem Wi-Fi 6 AX3000CV2 băng tần kép",
        "/modem-fpt-ax3000cv2"
       ]
+     ],
+     "img": [
+      "/Files/224/tin-tuc/bang-gia-meta.webp",
+      "Gói Internet Meta FPT",
+      528,
+      381
      ]
     },
     {
@@ -263,6 +379,33 @@
        "Modem Wi-Fi 6 AX3000CV2 và WiFi Mesh mở rộng phủ sóng",
        "/modem-fpt-ax3000cv2"
       ]
+     ],
+     "img": [
+      "/Files/224/tin-tuc/bang-gia-meta-f1.webp",
+      "Gói Internet Meta F1 FPT",
+      528,
+      381
+     ]
+    },
+    {
+     "ma": "SpeedX1",
+     "gia": 350000,
+     "ten": "Internet SpeedX1",
+     "plan": "SPEEDX1",
+     "hop": "Internet WiFi 7 XGS-PON",
+     "badge": "",
+     "down": "1 Gbps",
+     "up": "1 Gbps",
+     "dt": [
+      "Trang bị Mesh WiFi 7 BE6500C",
+      "Công nghệ XGS-PON tốc độ 1 Gbps",
+      "Phù hợp dưới 20 thiết bị"
+     ],
+     "img": [
+      "/Files/224/tin-tuc/bang-gia-speedx1.webp",
+      "Gói Internet WiFi 7 SpeedX1 FPT",
+      528,
+      381
      ]
     }
    ],
@@ -283,6 +426,12 @@
      "up": "300 Mbps",
      "dt": [
       "Trang bị Cân bằng tải và 1 thiết bị Access Point"
+     ],
+     "img": [
+      "/Files/224/tin-tuc/bang-gia-super-300-biz.webp",
+      "Gói Internet doanh nghiệp Super 300 BIZ FPT",
+      528,
+      422
      ]
     },
     {
@@ -297,6 +446,12 @@
      "dt": [
       "Trang bị Cân bằng tải và 1 thiết bị Access Point",
       "Tích hợp sẵn IP Tĩnh"
+     ],
+     "img": [
+      "/Files/224/tin-tuc/bang-gia-super-300-biz.webp",
+      "Gói Internet doanh nghiệp Super 300 BIZ Plus FPT",
+      528,
+      422
      ]
     },
     {
@@ -313,6 +468,12 @@
       "Xem trọn vẹn Ngoại hạng Anh 4K sắc nét",
       "Nhận Camera - Cloud miễn phí 12 tháng",
       "Ưu đãi mua Smart TV giảm đến 43%"
+     ],
+     "img": [
+      "/Files/224/tin-tuc/bang-gia-lux-500.webp",
+      "Gói Internet doanh nghiệp LUX 500 FPT",
+      528,
+      426
      ]
     },
     {
