@@ -1,9 +1,11 @@
-# TRANG TỈNH /lap-mang-fpt-<tinh> – tóm tắt để làm tiếp (04/12/2026, 14:30)
+# TRANG TỈNH /lap-mang-fpt-<tinh> – tóm tắt để làm tiếp (04/12/2026, 14:10)
 
 ---- COPY TỪ ĐÂY VÀO CHAT MỚI ----
 kết nối repo. Làm tiếp trang tỉnh /lap-mang-fpt-ho-chi-minh.
 Đọc trước: templates/tinh/TOM_TAT.md và README.md trong repo (không cần đọc lại chat cũ).
-Hôm nay làm: việc 1 và 2 trong "Việc tiếp theo" (từng module một).
+Hôm nay làm: việc 1 và 2 trong "Việc tiếp theo" (từng module một). Trả lời của mình:
+- Việc 1 (Combo Lux 500/800): ...
+- Việc 2 (Bé AI ở Vũng Tàu cũ): ...
 ---- HẾT ----
 
 ## Đã chốt
