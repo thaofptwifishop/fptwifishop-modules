@@ -3,7 +3,7 @@
 ---- COPY TỪ ĐÂY VÀO CHAT MỚI ----
 kết nối repo. Làm tiếp trang tỉnh /lap-mang-fpt-ho-chi-minh.
 Đọc trước: templates/tinh/TOM_TAT.md và README.md trong repo (không cần đọc lại chat cũ).
-Hôm nay làm: việc 1–6 trong "Việc tiếp theo" (từng module một). cop451/cop454: ... · cop462: xoá / giữ
+Hôm nay làm: việc 1, 2, 3, 5, 6 trong "Việc tiếp theo" (từng module một). cop462: xoá / giữ
 ---- HẾT ----
 
 ## Đã chốt
@@ -30,7 +30,7 @@ Hôm nay làm: việc 1–6 trong "Việc tiếp theo" (từng module một). co
 - Dán vào Light bằng trình duyệt Claude: mở EditViewLight?url=<trang>, nạp tools/light-tools.js (fetch raw GitHub theo SHA + eval), bấm chọn module rồi `__ghPut('copXXX', path, SHA40)`. `__add()` thêm freecustom ở CUỐI trang; đổi thứ tự module bằng icon mũi tên (kéo thả) góc trái trên module.
 
 ## Trạng thái trang /lap-mang-fpt-ho-chi-minh (04/12 12:40)
-- Thứ tự: menu cop16, banner cũ cop134/135 (Thao sẽ xoá), cop466 banner mới, cop465 hero H1, cop464 bảng giá, cop446 Sky An Tâm 7, cop449 quy trình 3 bước, cop450 bài SEO, cop451 CTA, cop452 form "Để lại số", cop453 vì sao chọn, cop454 ưu đãi, cop455 popup IP FPT (Ads), cop456 popup Zalo chào, cop457 GA4 cuộn nhanh, cop458 footer, cop459 Bé AI, cop460 popup Zalo, cop461 popup Gọi, cop462 CSS chống treo (không tác dụng ở trang này).
+- Thứ tự: menu cop16, banner cũ cop134/135 (Thao sẽ xoá), cop466 banner mới, cop465 hero H1, cop464 bảng giá, cop446 Sky An Tâm 7, cop449 quy trình 3 bước, cop450 bài SEO, cop452 form "Để lại số", cop453 vì sao chọn, cop455 popup IP FPT (Ads), cop456 popup Zalo chào, cop457 GA4 cuộn nhanh, cop458 footer, cop459 Bé AI, cop460 popup Zalo, cop461 popup Gọi, cop462 CSS chống treo (không tác dụng ở trang này), cop467 nút gọi nổi (`templates/tinh/nut-goi-noi_copN.html`), cop468 thanh dưới mobile Đầu trang/Gọi/Zalo/Đăng ký (`templates/tinh/thanh-duoi-mobile_copN.html`). Muốn chọn cop467/cop468 trong trình sửa: bấm vào chính nút nổi / chuyển trình sửa sang màn điện thoại.
 - Đã xong 04/12: hero cop465; bảng giá cop464 (3 ô vùng, tìm phường theo tên cũ); cop446 An Tâm (theo vùng/phường, popup form đã ra mail + Telegram, tên tỉnh, mobile vuốt ngang); cop450 bài SEO + schema head (Service + Breadcrumb + FAQPage 6 câu); cop452 form "Để lại số"; nút Đăng ký cop449/451/453/454 → cuộn tới cop452 (`toForm()` sửa thẳng trong Light); meta description; banner mới cop466 (chỉ máy tính, ảnh FPT khao lớn 1920×717 tải ưu tiên, mobile không tải ảnh, bấm cuộn tới cop452).
 - Thao đã trả lời 04/12: lắp trong ngày ở cả 3 vùng; nhận khách Côn Đảo/Cần Giờ/Thạnh An; CCCD địa chỉ cũ hay mới đều được; chung cư có thể trả trước 6 tháng; An Tâm 7 bán cả 3 vùng, chỉ ghi giá Bình Dương 205k/245k, vùng khác "Gọi báo giá".
 - Nhóm giá fpt.vn không theo "nội/ngoại thành": Q5, Q6, Q8, Gò Vấp, Bình Tân ở nhóm Sky 205k; Q10, Q11 ở nhóm 265k; Tân Phú, TP Thủ Đức, Cần Giờ chia 2 nhóm. Vũng Tàu cũ không bán Sky F2/F3.
@@ -40,10 +40,10 @@ Hôm nay làm: việc 1–6 trong "Việc tiếp theo" (từng module một). co
 1. 3 form cop459 (Bé AI), cop460 (Zalo), cop461 (Gọi) chưa gửi tỉnh/phường → thêm ô ẩn tinhthanh "TP. Hồ Chí Minh - <Phường>" theo phường khách chọn ở cop464 (như cop452). Lấy code từ HTML trang thật (đừng đẩy qua chat) → repo → sửa → __ghPut. Giữ tên trường `phone` (Telegram đang đọc được).
 2. Gộp hỏi đáp An Tâm vào cop450 (Thao đồng ý): bỏ phần hỏi đáp trong cop446 (antam.json); chuyển 3 câu (có mất tiền camera không / An Tâm khác gì gói Sky lẻ trả trước 12 tháng – viết không ghi số tiền vì giá Sky theo phường / IQ4S hay Play4) sang cop450 (`m3-seo_copN.html`) + FAQPage trong `head/lap-mang-fpt-ho-chi-minh.html`; câu "giấy tờ" trùng cop450 → bỏ.
 3. cop453 (Thao chọn A): thay ô "10.000+ khách hàng" bằng thông tin không phải số khách (đề xuất "Trong ngày – có mạng ngay trong ngày ở TP.HCM, Bình Dương, Vũng Tàu cũ"); bỏ 3 nút cuối (ngay trên đã có form cop452). Đưa code cop453 vào repo trước.
-4. cop451 + cop454 (Thao đồng ý xoá) – NHƯNG cop451 chứa luôn nút gọi tròn nổi bên phải (cop0-float), cop454 chứa thanh dưới cùng mobile Đầu trang/Gọi ngay/Zalo/Đăng ký (cop0-mbar + cop0-mbar-space). CHỜ Thao chốt: đề xuất chỉ bỏ khối hiện (cop0-strip "Cần tư vấn nhanh?" và cop0-offer "Nhận thêm ưu đãi"), giữ 2 nút nổi (viết lại 2 module chỉ còn phần nổi, hoặc gộp vào 1 module).
+4. ✅ 04/12 12:50: đã xoá cop451 ("Cần tư vấn nhanh?") + cop454 ("Nhận thêm ưu đãi"); phần nổi tách sang module mới cop467 (nút gọi nổi, z-index 2 – nằm dưới các popup) + cop468 (thanh dưới mobile); bỏ code form cũ w76; nút "Đăng ký" → cuộn tới form cop452.
 5. cop462: module chỉ có CSS chống treo mobile cho cop34/w13-support (module của /lap-mang-fpt, không có ở trang này), cao 0px nên trong trình sửa không thấy/không bấm chọn được. CHỜ Thao đồng ý xoá; muốn xoá phải làm nó hiện tạm (chèn CSS tạm vào khung trình sửa) rồi chọn → xoá.
 6. Thêm hàng nhỏ 4 ô "Thiết bị & camera" trước footer (Thao đồng ý): IQ4S → /camera-fpt-iq4s, Play 4 → /camera-fpt-play-4, Modem AX3000CV2 → /modem-fpt-ax3000cv2, Mesh → /modem-access-point-fpt; dùng ảnh thật lấy từ các trang đó, không tự thiết kế ảnh.
-7. Đưa code cop449, 451, 454 (có toForm) vào repo; dọn code thừa: ghi chú tiếng Việt cop453, đoạn mở form cũ w76, link Font Awesome lặp (giữ 1).
+7. Đưa code cop449, cop453 (có toForm) vào repo; dọn code thừa: ghi chú tiếng Việt cop453, đoạn mở form cũ w76, link Font Awesome lặp (giữ 1).
 8. Script sinh hero (m0) + schema head từ data → tỉnh mới chỉ cần file data + bài SEO. Khi có trang tỉnh thứ 2: khối "Khu vực khác".
 9. Combo Lux 500/800: CHỜ Thao chọn (A) giữ + thêm vào /bang-gia-fpt hay (B) đổi sang Internet Lux 500/800 (800k/1.000k); kèm ảnh Combo Lux 800 chưa có, dòng "Phù hợp nhà 1 trệt 3 lầu" của Sky F3, SpeedX1 ở nhóm Game thủ.
 10. Thao tự làm: xoá banner cũ cop134/cop135 (banner mới cop466 giữ như hiện tại: chỉ máy tính, khuyến mãi 30K FGold vẫn chạy); Metatitle "Lắp Mạng FPT Hồ Chí Minh – Giá Theo Phường, Lắp Trong Ngày" (Thao đồng ý); ảnh đại diện JPG 1200×630 → ô Img trong Sửa trang.
