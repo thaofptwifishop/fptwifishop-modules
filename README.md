@@ -4,6 +4,7 @@ Module Light cho fptwifishop.vn
 - `modules/<slug>/` – module (copN), dán bằng `__ghPut`
 - `head/<slug>.html` – schema/head, dán bằng `__headFile`
 - `tools/light-tools.js` – công cụ chạy trên trình duyệt
+- `tools/lay-module.py <slug> copXXX <file>` – lấy code 1 module từ trang thật vào repo
 - `tools/lint.js` – kiểm lỗi trước khi dán: `node tools/lint.js` (GitHub Actions tự chạy mỗi lần push)
 - `tools/quet-gia-fptvn.js` – quét giá fpt.vn theo từng phường/xã (chạy trên trang fpt.vn/internet/ca-nhan trong trình duyệt của Claude): `__qg.start('Đồng Nai')` → `__qg.run({wards:__qg.mau()})` (mẫu 2 phường + 2 xã; quét cả tỉnh `__qg.run()` chỉ cho TP.HCM cũ / Hà Nội) → `__qg.status()` / `__qg.loi()` / `__qg.groups()` / `__qg.json()`. Đọc 2 trang: /internet/ca-nhan (đa số gói) + /dang-ky-wifi (Sky F3, Combo Sky F1). Mã gói trả về giống `__bgf`. Kết quả lưu `data/gia-fptvn-<tinh>-<ngay>.json`
 - `tools/gen.js` – sinh trang từ dữ liệu: `node tools/gen.js data/<slug>.json` → `modules/<slug>/` + `head/<slug>.html`
@@ -12,6 +13,7 @@ Module Light cho fptwifishop.vn
 
 - Trang tỉnh `/lap-mang-fpt-<tinh>`: `python3 templates/tinh/build.py data/tinh-<tinh>.json` → `modules/lap-mang-fpt-<tinh>/m1-bang-gia_copN.html` (bảng giá chọn phường + popup form ws1GeneralForm mẫu đã chốt; thẻ gói ở `templates/tinh/cards.json`)
   - Gói Sky An Tâm 7 tặng camera: `python3 templates/tinh/build_antam.py data/tinh-<tinh>.json` → `m2-an-tam_copN.html` (nội dung `templates/tinh/antam.json`, giá theo nhóm trong data, theo phường ở module bảng giá)
+  - Hàng "Thiết bị & camera" trước footer: `templates/tinh/thiet-bi_copN.html` (dùng chung, dán thẳng)
   - Form "Để lại số": `python3 templates/tinh/build_dls.py data/tinh-<tinh>.json` → `m4-de-lai-so_copN.html` (mẫu `templates/tinh/dls.*`; danh sách phường đọc từ module bảng giá trên cùng trang)
   - Đồng bộ giá từ /bang-gia-fpt: `python3 tools/dong-bo-gia.py data/tinh-<tinh>.json` (chỉ báo lệch) → thêm `--ghi` để cập nhật data (+ cards.json cho gói giá chung) → `build.py` → dán module bảng giá
   - Tìm phường theo tên cũ: `python3 tools/ten-cu.py <convert_legacy_2025_simple.csv> data/tinh-<tinh>.json "<Tỉnh mới>"` ghi `ten_cu` vào data (chạy trước build.py)
