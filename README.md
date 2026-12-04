@@ -13,6 +13,8 @@ Module Light cho fptwifishop.vn
 
 - Trang tỉnh `/lap-mang-fpt-<tinh>`: `python3 templates/tinh/build.py data/tinh-<tinh>.json` → `modules/lap-mang-fpt-<tinh>/m1-bang-gia_copN.html` (bảng giá chọn phường + popup form ws1GeneralForm mẫu đã chốt; thẻ gói ở `templates/tinh/cards.json`)
   - Gói Sky An Tâm 7 tặng camera: `python3 templates/tinh/build_antam.py data/tinh-<tinh>.json` → `m2-an-tam_copN.html` (nội dung `templates/tinh/antam.json`, giá theo nhóm trong data, theo phường ở module bảng giá)
+  - Hero H1 + schema head: `python3 templates/tinh/build_hero.py data/tinh-<tinh>.json` → `m0-hero_copN.html` + `head/lap-mang-fpt-<tinh>.html` (cần `mo_ta`, `khu_vuc_schema` trong data; FAQPage đọc từ bài SEO `m3-seo_copN.html`)
+  - Quy trình 3 bước: `templates/tinh/quy-trinh_copN.html` (dùng chung, dán thẳng)
   - Hàng "Thiết bị & camera" trước footer: `templates/tinh/thiet-bi_copN.html` (dùng chung, dán thẳng)
   - Form "Để lại số": `python3 templates/tinh/build_dls.py data/tinh-<tinh>.json` → `m4-de-lai-so_copN.html` (mẫu `templates/tinh/dls.*`; danh sách phường đọc từ module bảng giá trên cùng trang)
   - Đồng bộ giá từ /bang-gia-fpt: `python3 tools/dong-bo-gia.py data/tinh-<tinh>.json` (chỉ báo lệch) → thêm `--ghi` để cập nhật data (+ cards.json cho gói giá chung) → `build.py` → dán module bảng giá

@@ -1,4 +1,4 @@
-# TRANG TỈNH /lap-mang-fpt-<tinh> – tóm tắt để làm tiếp (04/12/2026, 13:30)
+# TRANG TỈNH /lap-mang-fpt-<tinh> – tóm tắt để làm tiếp (04/12/2026, 14:30)
 
 ---- COPY TỪ ĐÂY VÀO CHAT MỚI ----
 kết nối repo. Làm tiếp trang tỉnh /lap-mang-fpt-ho-chi-minh.
@@ -21,9 +21,11 @@ Hôm nay làm: việc 1 và 2 trong "Việc tiếp theo" (từng module một).
 
 ## Code (repo)
 - Sinh module: `python3 templates/tinh/build.py data/tinh-ho-chi-minh.json` → `modules/lap-mang-fpt-ho-chi-minh/m1-bang-gia_copN.html`
+- Hero + schema head: `python3 templates/tinh/build_hero.py data/tinh-<tinh>.json` → `m0-hero_copN.html` (mẫu `templates/tinh/hero.html`; H1/nhãn mặc định theo `ten_ngan`/`ten`, đổi được bằng `hero.h1`/`hero.tag` trong data; "Chỉ từ" = giá Sky thấp nhất) + `head/lap-mang-fpt-<tinh>.html` (Service + Breadcrumb từ `mo_ta`, `khu_vuc_schema`, giá Sky thấp/cao nhất; FAQPage lấy từ `.smseo__q/.smseo__a` trong `m3-seo_copN.html`). `mo_ta` phải trùng meta description của trang. Tỉnh mới: data (+ `mo_ta`, `khu_vuc_schema`) + bài SEO m3 → build_hero.py.
 - Module An Tâm: `python3 templates/tinh/build_antam.py data/tinh-ho-chi-minh.json` → `m2-an-tam_copN.html` (nội dung `templates/tinh/antam.json`, giá trong data `nhom.<N>.gia["SKY AN TAM 7" | "SKY AN TAM 7 2CAM"]`; dong-bo-gia.py so cả 2 mã này nếu /bang-gia-fpt có thẻ cùng data-code).
 - Thẻ gói/ảnh/khuyến mãi: `templates/tinh/cards.json` · CSS `lmt.css` · JS `lmt.js` (window.lmtPrice) · giá + phường theo nhóm: `data/tinh-ho-chi-minh.json` (N9 ngoại thành, N13 nội thành, N15 Thạnh An, N12 Bình Dương cũ, N14 Vũng Tàu cũ).
-- Commit đã dán: bảng giá cop464 ở d6cf90d; hero cop465 ở c0801d4; banner cop466 ở 070bd57 (`templates/tinh/banner_copN.html`, dùng chung); 04/12 chiều: Zalo/Gọi cop460/461 ở 573d651, Bé AI cop459 ở bbb753e (`be-ai_copN`, `popup-zalo_copN`, `popup-goi_copN`), cop450 + head ở 746c3a9, An Tâm cop446 ở cd4b09d (đã bỏ hỏi đáp), cop453 ở d56eb50 (`vi-sao-chon_copN`), cop469 ở 6cc36a6 (`templates/tinh/thiet-bi_copN.html`, dùng chung).
+- Commit đã dán: bảng giá cop464 ở d6cf90d; hero cop465 ở c0801d4; banner cop466 ở 070bd57 (`templates/tinh/banner_copN.html`, dùng chung); 04/12 chiều: Zalo/Gọi cop460/461 ở 573d651, Bé AI cop459 ở bbb753e (`be-ai_copN`, `popup-zalo_copN`, `popup-goi_copN`), cop450 + head ở 746c3a9, An Tâm cop446 ở cd4b09d (đã bỏ hỏi đáp), cop453 ở d56eb50 (`vi-sao-chon_copN`), cop469 ở 6cc36a6 (`templates/tinh/thiet-bi_copN.html`, dùng chung); cop449 quy trình 3 bước + cop446 bỏ link FA ở 54d4cf5 (`templates/tinh/quy-trinh_copN.html`, dùng chung, nút "Đăng ký ngay" cuộn tới form cop452, không có form thì hiện nút Gọi).
+- Font Awesome: `<head>` của Light đã nạp sẵn /Styles/fontawesome/all.min.css (cùng file với link mitmmarketing, đã so md5). Trang TP.HCM chỉ còn 1 link mitmmarketing ở cop453. Module tỉnh mới KHÔNG đưa link FA vào.
 - Module An Tâm có tên tỉnh: lấy `ten_ngan` trong data (vd "Hồ Chí Minh"), thiếu thì dùng `ten`.
 - Dán: chọn module xong gọi `__ghPut` NGAY (đừng `__get` trước). `__ghPut` giờ tự so trang thật (`o.live`); `live:false` = lần dán không ăn (gặp 04/12 ở lần dán thứ 3 cùng phiên) → tải lại trình sửa, chọn lại module, dán lại.
 - Lấy code module từ trang thật vào repo (không qua chat): `python3 tools/lay-module.py <slug> copXXX <file_copN.html>` (bỏ class --js-*, style="" do trình sửa lưu).
@@ -40,8 +42,8 @@ Hôm nay làm: việc 1 và 2 trong "Việc tiếp theo" (từng module một).
 - Mobile: Light tự dựng trang landing rộng 445px rồi thu nhỏ (meta viewport thứ 2) – của nền tảng, không phải lỗi module.
 
 ## Việc tiếp theo
-1. Đưa code cop449 vào repo (`tools/lay-module.py`); dọn code thừa: đoạn mở form cũ w76, link Font Awesome lặp (giữ 1).
-2. Script sinh hero (m0) + schema head từ data → tỉnh mới chỉ cần file data + bài SEO. Khi có trang tỉnh thứ 2: khối "Khu vực khác".
-3. Combo Lux 500/800: CHỜ Thao chọn (A) giữ + thêm vào /bang-gia-fpt hay (B) đổi sang Internet Lux 500/800 (800k/1.000k); kèm ảnh Combo Lux 800 chưa có, dòng "Phù hợp nhà 1 trệt 3 lầu" của Sky F3, SpeedX1 ở nhóm Game thủ.
-4. Bé AI ở Vũng Tàu cũ: nhà 1 trệt 2 lầu vẫn gợi ý Sky F2 (Vũng Tàu cũ không bán) → hiện "Gọi 0933 000 870 để em báo giá đúng khu vực". CHỜ Thao: giữ vậy hay gợi ý gói khác (vd Sky F1)?
+1. Combo Lux 500/800: CHỜ Thao chọn (A) giữ + thêm vào /bang-gia-fpt hay (B) đổi sang Internet Lux 500/800 (800k/1.000k); kèm ảnh Combo Lux 800 chưa có, dòng "Phù hợp nhà 1 trệt 3 lầu" của Sky F3, SpeedX1 ở nhóm Game thủ.
+2. Bé AI ở Vũng Tàu cũ: nhà 1 trệt 2 lầu vẫn gợi ý Sky F2 (Vũng Tàu cũ không bán) → hiện "Gọi 0933 000 870 để em báo giá đúng khu vực". CHỜ Thao: giữ vậy hay gợi ý gói khác (vd Sky F1)?
+3. CHỜ Thao: bỏ luôn link FA cuối cùng ở cop453 (head đã có FA) hay giữ?
+4. Khi có trang tỉnh thứ 2: khối "Khu vực khác".
 5. Thao tự làm: Metatitle "Lắp Mạng FPT Hồ Chí Minh – Giá Theo Phường, Lắp Trong Ngày"; ảnh đại diện JPG 1200×630 → ô Img trong Sửa trang. Gửi thử 1 form Zalo/Gọi/Bé AI sau khi chọn phường để xem mail có dòng tinhthanh.

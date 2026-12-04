@@ -2,6 +2,11 @@
  "slug": "ho-chi-minh",
  "ten": "TP. Hồ Chí Minh",
  "ten_ngan": "Hồ Chí Minh",
+ "mo_ta": "Bảng giá lắp mạng FPT Hồ Chí Minh theo phường/xã mới, gồm cả Bình Dương và Vũng Tàu cũ. Internet từ 195.000đ/tháng, modem WiFi 6. Gọi/Zalo 0933 000 870.",
+ "khu_vuc_schema": {
+  "@type": "City",
+  "name": "Thành phố Hồ Chí Minh"
+ },
  "mac_dinh": "N12",
  "vung": [
   {

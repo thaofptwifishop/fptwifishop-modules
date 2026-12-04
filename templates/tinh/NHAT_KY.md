@@ -8,3 +8,4 @@
 - 04/12 chiều: thêm cop469 "Thiết bị & camera" (IQ4S, Play 4, AX3000CV2, Mesh) trước footer.
 - 04/12 chiều: light-tools có `o.live` (kiểm tra trang thật sau khi dán) và `__move` (đổi thứ tự module); thêm tools/lay-module.py.
 - 04/12 chiều: Bé AI cop459 lấy giá theo phường từ bảng giá cop464 (đã thử: Tân Định Combo Sky 269.000đ; TP.HCM chưa chọn phường; Vũng Tàu cũ Sky F2).
+- 04/12 chiều: cop449 quy trình 3 bước vào repo (bỏ mở form w76, bỏ link FA, sửa tương phản chữ, thêm container) + cop446 bỏ link FA lặp; thêm build_hero.py sinh hero m0 + schema head từ data (sinh lại TP.HCM khớp từng byte).
