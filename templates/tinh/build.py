@@ -1,0 +1,75 @@
+import json, html, sys, os
+E = html.escape
+T = os.path.dirname(os.path.abspath(__file__))
+D = json.load(open(sys.argv[1]))
+C = json.load(open(os.path.join(T, 'cards.json')))
+G = D['nhom']
+DEF = D['mac_dinh']
+
+
+def money(n):
+    return '{:,}'.format(n).replace(',', '.') + 'đ'
+
+
+def items(lst, cls, fn):
+    return ''.join('<li class="%s ws1adsitem%s"%s>%s</li>' % ((cls, ' ws1NoDelete' if i == 0 else '') + fn(x)) for i, x in enumerate(lst))
+
+
+def card(i, c, green):
+    if 'gia' in c:
+        prices = [('all', c['gia'])]
+    else:
+        prices = [(g, G[g]['gia'][c['ma']]) for g in G if c['ma'] in G[g]['gia']]
+    if not prices:
+        return ''
+    shown = dict(prices).get('all') or dict(prices).get(DEF)
+    feats = []
+    for f in c['dt']:
+        feats += C['km'] if f == 'KM' else [f]
+    fl = items(feats, 'lmt__feat', lambda f: ('', '<i class="lmt__feat-icon fas fa-check"></i><span class="lmt__feat-text allowedit">%s</span>' % E(f)))
+    pl = ''.join('<li class="lmt__p" data-code="%s">%d</li>' % (g, v) for g, v in prices)
+    badge = '<span class="lmt__badge allowedit">%s</span>' % E(c['badge']) if c['badge'] else ''
+    return ('<li class="lmt__card ws1adsitem%s%s" data-code="%s">'
+            '<div class="%s">%s<div class="lmt__plan allowedit">%s</div><div class="lmt__target allowedit">%s</div></div>'
+            '<div class="lmt__body"><h4 class="lmt__name ws1Name">%s</h4>'
+            '<div class="lmt__row"><span class="lmt__price">%s</span><span class="lmt__unit allowedit">/tháng</span></div>'
+            '<div class="lmt__speed"><div class="lmt__speed-text"><span class="lmt__speed-label allowedit">Tốc độ (Download / Upload)</span>'
+            '<span class="lmt__speed-val"><i class="lmt__arrow fas fa-arrow-down"></i><span class="lmt__speed-num allowedit">%s</span>'
+            '<i class="lmt__arrow fas fa-arrow-up"></i><span class="lmt__speed-num allowedit">%s</span></span></div>'
+            '<i class="lmt__speed-icon fas fa-tachometer-alt"></i></div>'
+            '<ul class="lmt__feats">%s</ul><ul class="lmt__prices display-none">%s</ul>'
+            '<a class="lmt__btn-reg ws1Link" href="tel:0933000870"><span class="lmt__btn-text allowedit">Đăng ký ngay</span></a>'
+            '<a class="lmt__btn-zalo ws1Link" href="https://zalo.me/0933000870" target="_blank" rel="nofollow noopener"><span class="lmt__btn-text allowedit">Tư vấn qua Zalo</span></a>'
+            '</div></li>') % (' ws1NoDelete' if i == 0 else '', ' display-none' if not shown else '', E(c['ma']),
+                              'lmt__head-green' if green else 'lmt__head', badge, E(c['plan']), E(c['hop']), E(c['ten']),
+                              money(shown) if shown else '', E(c['down']), E(c['up']), fl, pl)
+
+
+ten = D['ten']
+secs = ''
+for s in C['sec']:
+    cards = ''.join(card(i, c, s.get('xanh')) for i, c in enumerate(s['the']))
+    secs += '<div class="lmt__sec" id="lmt-%s"><h3 class="lmt__sec-title ws1Name">%s</h3><ul class="lmt__list">%s</ul></div>' % (s['id'], E(s['ten']), cards)
+tabs = items(C['sec'], 'lmt__tab', lambda s: ('', '<a class="lmt__tab-link ws1Link" href="#lmt-%s">%s</a>' % (s['id'], E(s['tab']))))
+groups = ''.join('<li class="lmt__group" data-code="%s" data-value="%s">%s</li>' % (g, E(G[g]['ten']), E(';'.join(G[g]['phuong_xa']))) for g in G)
+
+body = ('<div class="lmt" data-code="%s" data-value="%s"><div class="lmt__container ws1DefaultWidth">'
+        '<h2 class="lmt__title ws1Name">Bảng giá lắp mạng FPT %s</h2>'
+        '<p class="lmt__intro ws1Des">Giá cước FPT khác nhau theo phường / xã. Chọn phường / xã của bạn để xem đúng giá gói Internet, Combo truyền hình, gói game thủ và doanh nghiệp.</p>'
+        '<div class="lmt__bar"><span class="lmt__bar-label allowedit">Bạn ở phường / xã nào?</span>'
+        '<details class="lmt__picker"><summary class="lmt__picker-head"><span class="lmt__picker-cur">Chọn phường / xã của bạn</span><i class="lmt__picker-icon fas fa-chevron-down"></i></summary>'
+        '<div class="lmt__box"><input type="text" class="lmt__search" placeholder="Gõ tên phường / xã..." autocomplete="off" aria-label="Tìm phường / xã"><ul class="lmt__wards"></ul></div></details></div>'
+        '<p class="lmt__where"><span class="lmt__where-label allowedit">Đang xem giá ở</span> <span class="lmt__where-name">%s</span></p>'
+        '<ul class="lmt__groups display-none">%s</ul>'
+        '<ul class="lmt__tabs">%s</ul>%s'
+        '<p class="lmt__note allowedit">Phí hoà mạng 300.000đ, công lắp đặt không tính phí, không đặt cọc, cước trả sau từng tháng. Giá và khuyến mãi theo chính sách FPT Telecom từng thời điểm, gọi hoặc nhắn Zalo 0933 000 870 để được báo giá chính xác tại địa chỉ của bạn.</p>'
+        '</div></div>') % (DEF, E(ten), E(ten), E(ten), groups, tabs, secs)
+
+css = open(os.path.join(T, 'lmt.css')).read()
+js = open(os.path.join(T, 'lmt.js')).read()
+out = ('<input type="hidden" class="display-none preventedit" data-ws1light1class="w1-freecustom-copN">\n'
+       '<style>\n' + css + '</style>\n' + body + '\n<script>\n' + js + '</script>\n')
+dst = 'modules/lap-mang-fpt-%s/m1-bang-gia_copN.html' % D['slug']
+os.makedirs(os.path.dirname(dst), exist_ok=True)
+open(dst, 'w').write(out)
+print(dst, len(out))

@@ -1,0 +1,227 @@
+{
+ "_ghi_chu": "Thẻ gói trang tỉnh, chép từ /lap-mang-fpt (cop74, cop191, cop79). Giá lấy theo nhóm trong data/tinh-<slug>.json; gói có 'gia' ở đây là giá chung mọi phường.",
+ "km": [
+  "Trả trước 12 tháng: tặng Camera + Cloud 12 tháng",
+  "Hoặc giảm 50K khi thanh toán trả sau"
+ ],
+ "sec": [
+  {
+   "id": "ca-nhan",
+   "ten": "Internet cá nhân, gia đình",
+   "the": [
+    {
+     "ma": "SKY",
+     "ten": "Internet Sky",
+     "plan": "INTERNET SKY",
+     "hop": "Phù hợp với gia đình nhỏ",
+     "badge": "Trả trước 12T: tặng Camera AI + Cloud",
+     "down": "1 Gbps",
+     "up": "300 Mbps",
+     "dt": [
+      "Phù hợp nhà trệt (không có lầu)",
+      "KM",
+      "Modem Wi-Fi 6 băng tần kép"
+     ]
+    },
+    {
+     "ma": "SKY F1",
+     "ten": "Internet Sky F1",
+     "plan": "INTERNET SKY F1",
+     "hop": "Phù hợp với cá nhân, gia đình nhỏ",
+     "badge": "Trả trước 12T: tặng Camera AI + Cloud",
+     "down": "1 Gbps",
+     "up": "300 Mbps",
+     "dt": [
+      "Phù hợp nhà 1 trệt 1 lầu",
+      "KM",
+      "Modem Wi-Fi 6 và WiFi Mesh mở rộng phủ sóng"
+     ]
+    },
+    {
+     "ma": "SKY F2",
+     "ten": "Internet Sky F2",
+     "plan": "INTERNET SKY F2",
+     "hop": "Phù hợp với gia đình đông người",
+     "badge": "Trả trước 12T: tặng Camera AI + Cloud",
+     "down": "1 Gbps",
+     "up": "300 Mbps",
+     "dt": [
+      "Phù hợp nhà 1 trệt 2 lầu",
+      "KM",
+      "Modem Wi-Fi 6 và 2 WiFi Mesh mở rộng phủ sóng"
+     ]
+    }
+   ],
+   "tab": "Internet"
+  },
+  {
+   "id": "combo",
+   "ten": "Combo Internet + Truyền hình FPT Play",
+   "the": [
+    {
+     "ma": "COMBO GIGA V.VIP",
+     "ten": "Combo Giga - V.VIP",
+     "plan": "COMBO GIGA V.VIP",
+     "hop": "Internet - Truyền hình giải trí cho cá nhân",
+     "badge": "Nhận Camera AI + Cloud 12T miễn phí",
+     "down": "300 Mbps",
+     "up": "300 Mbps",
+     "dt": [
+      "Modem Wi-Fi 6, tốc độ 300 Mbps",
+      "Xem Ngoại hạng Anh 2026/27",
+      "Nhận Camera - Cloud miễn phí 12 tháng",
+      "FPT Play giải trí đỉnh cao"
+     ]
+    },
+    {
+     "ma": "COMBO SKY V.VIP",
+     "ten": "Combo Sky - V.VIP",
+     "plan": "COMBO SKY V.VIP",
+     "hop": "Internet - Truyền hình giải trí cho gia đình",
+     "badge": "Nhận Camera AI + Cloud 12T miễn phí",
+     "down": "1 Gbps",
+     "up": "300 Mbps",
+     "dt": [
+      "Modem Wi-Fi 6, tốc độ đến 1 Gbps",
+      "Xem Ngoại hạng Anh 2026/27",
+      "Nhận Camera - Cloud miễn phí 12 tháng",
+      "FPT Play giải trí đỉnh cao"
+     ]
+    },
+    {
+     "ma": "COMBO META V.VIP",
+     "ten": "Combo Meta - V.VIP",
+     "plan": "COMBO META V.VIP",
+     "hop": "Internet - Truyền hình giải trí cho nhà hàng, cafe",
+     "badge": "Nhận Camera AI + Cloud 12T miễn phí",
+     "down": "1 Gbps",
+     "up": "1 Gbps",
+     "dt": [
+      "Modem Wi-Fi 6, tốc độ đến 1 Gbps",
+      "Xem Ngoại hạng Anh 2026/27",
+      "Nhận Camera - Cloud miễn phí 12 tháng",
+      "FPT Play giải trí đỉnh cao"
+     ]
+    }
+   ],
+   "tab": "Combo truyền hình"
+  },
+  {
+   "id": "game-thu",
+   "ten": "Internet cho game thủ",
+   "xanh": 1,
+   "the": [
+    {
+     "ma": "FGAME",
+     "ten": "Internet F-Game",
+     "plan": "F-GAME",
+     "hop": "Internet tốc độ cao tối ưu cho game thủ",
+     "badge": "",
+     "down": "1 Gbps",
+     "up": "300 Mbps",
+     "dt": [
+      "Modem Wi-Fi 6, tốc độ đến 1 Gbps",
+      "Đường truyền tối ưu cho chơi game",
+      "Phù hợp game thủ, chơi game online",
+      "Đăng ký nhanh qua điện thoại / Zalo"
+     ]
+    },
+    {
+     "ma": "META",
+     "ten": "Internet Meta",
+     "plan": "INTERNET META",
+     "hop": "Phù hợp game thủ, gia đình, hộ kinh doanh",
+     "badge": "Trả trước 12T: tặng Camera AI + Cloud",
+     "down": "1 Gbps",
+     "up": "1 Gbps",
+     "dt": [
+      "Phù hợp nhà trệt (không có lầu)",
+      "KM",
+      "Modem Wi-Fi 6 băng tần kép"
+     ]
+    },
+    {
+     "ma": "META F1",
+     "ten": "Internet Meta F1",
+     "plan": "INTERNET META F1",
+     "hop": "Phù hợp game thủ, gia đình, hộ kinh doanh",
+     "badge": "Trả trước 12T: tặng Camera AI + Cloud",
+     "down": "1 Gbps",
+     "up": "1 Gbps",
+     "dt": [
+      "Phù hợp nhà 1 trệt 1 lầu",
+      "KM",
+      "Modem Wi-Fi 6 và WiFi Mesh mở rộng phủ sóng"
+     ]
+    }
+   ],
+   "tab": "Game thủ"
+  },
+  {
+   "id": "doanh-nghiep",
+   "ten": "Internet doanh nghiệp",
+   "the": [
+    {
+     "ma": "Super 300 BIZ",
+     "gia": 450000,
+     "ten": "Super300 Biz",
+     "plan": "SUPER300 BIZ",
+     "hop": "Mikrotik RB760iGS + Access Point Unifi Lite",
+     "badge": "",
+     "down": "300 Mbps",
+     "up": "300 Mbps",
+     "dt": [
+      "Trang bị Cân bằng tải và 1 thiết bị Access Point"
+     ]
+    },
+    {
+     "ma": "Super 300 BIZ Plus",
+     "gia": 750000,
+     "ten": "Super300 Biz Plus",
+     "plan": "SUPER300 BIZ PLUS",
+     "hop": "Tích hợp sẵn IP Tĩnh",
+     "badge": "",
+     "down": "300 Mbps",
+     "up": "300 Mbps",
+     "dt": [
+      "Trang bị Cân bằng tải và 1 thiết bị Access Point",
+      "Tích hợp sẵn IP Tĩnh"
+     ]
+    },
+    {
+     "ma": "COMBO LUX 500 V.VIP",
+     "gia": 830000,
+     "ten": "Combo Lux 500 - V.VIP",
+     "plan": "COMBO LUX500 V.VIP",
+     "hop": "Internet - Truyền hình giải trí cho doanh nghiệp",
+     "badge": "Nhận Camera AI + Cloud 12T miễn phí",
+     "down": "500 Mbps",
+     "up": "500 Mbps",
+     "dt": [
+      "Modem Wi-Fi 6, tốc độ đến 500 Mbps",
+      "Xem trọn vẹn Ngoại hạng Anh 4K sắc nét",
+      "Nhận Camera - Cloud miễn phí 12 tháng",
+      "Ưu đãi mua Smart TV giảm đến 43%"
+     ]
+    },
+    {
+     "ma": "COMBO LUX 800 V.VIP",
+     "gia": 1030000,
+     "ten": "Combo Lux 800 - V.VIP",
+     "plan": "COMBO LUX800 V.VIP",
+     "hop": "Internet - Truyền hình giải trí cho doanh nghiệp",
+     "badge": "Nhận Camera AI + Cloud 12T miễn phí",
+     "down": "800 Mbps",
+     "up": "800 Mbps",
+     "dt": [
+      "Modem Wi-Fi 6, tốc độ đến 800 Mbps",
+      "Xem trọn vẹn Ngoại hạng Anh 4K sắc nét",
+      "Nhận Camera - Cloud miễn phí 12 tháng",
+      "Giảm 50.000đ khi thanh toán trả sau"
+     ]
+    }
+   ],
+   "tab": "Doanh nghiệp"
+  }
+ ]
+}
