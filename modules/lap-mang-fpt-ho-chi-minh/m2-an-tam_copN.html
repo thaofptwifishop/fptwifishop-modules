@@ -129,12 +129,13 @@
     if (where) { where.textContent = place(st) + (first && first.wait ? ' (chọn phường / xã để xem giá)' : ''); }
     st.regions.forEach(function (r, i) { r.el.classList.toggle('cam-price__region--js-on', i === st.reg); r.el.setAttribute('aria-pressed', i === st.reg ? 'true' : 'false'); });
   }
-  function setRegion(root, st, i) {
+  function setRegion(root, st, i, push) {
     if (i < 0) { return; }
     st.reg = i;
     st.ward = '';
     st.group = st.regions[i].def;
     render(root, st);
+    if (push && window.history && history.replaceState) { var u = new URL(location.href); if (u.searchParams.has('phuong')) { u.searchParams.delete('phuong'); history.replaceState(null, '', u.toString()); } }
   }
   function pickWard(root, st, name) {
     var hit = null;
@@ -196,7 +197,7 @@
       });
       var onClick = function (e) {
         var rg = e.target.closest('.cam-price__region');
-        if (rg) { setRegion(root, st, st.regions.map(function (r) { return r.el; }).indexOf(rg)); return; }
+        if (rg) { setRegion(root, st, st.regions.map(function (r) { return r.el; }).indexOf(rg), true); return; }
         if (e.target.closest('.cam-price__amount--js-wait')) { askWard(st); return; }
         if (e.target.closest('.cam-price__overlay') || e.target.closest('.cam-price__close')) { closePopup(root); return; }
         var b = e.target.closest('.cam-price__btn');
