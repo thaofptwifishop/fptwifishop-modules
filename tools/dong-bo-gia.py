@@ -1,0 +1,85 @@
+import json, os, re, subprocess, sys, time, html as H
+from collections import OrderedDict
+
+# python3 tools/dong-bo-gia.py data/tinh-<tinh>.json          -> chi bao lech
+# python3 tools/dong-bo-gia.py data/tinh-<tinh>.json --ghi    -> ghi gia moi vao data + cards.json
+# --nguon <file.html> : doc /bang-gia-fpt da tai san thay vi tai tu web
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+URL = 'https://fptwifishop.vn/bang-gia-fpt'
+
+
+def load_bgf(src):
+    if src:
+        return open(src, encoding='utf-8').read()
+    return subprocess.run(['curl', '-s', '-m', '30', '%s?t=%d' % (URL, time.time())], capture_output=True, check=True).stdout.decode('utf-8')
+
+
+def parse(t):
+    out = {}
+    for m in re.finditer(r'<li class="bgf__card[^"]*" data-code="([^"]+)"', t):
+        j = t.find('<ul class="bgf__prices">', m.end())
+        k = t.find('</ul>', j)
+        p = {}
+        for c, v in re.findall(r'data-code="([^"]+)"[^>]*>([^<]*)<', t[j:k]):
+            v = v.strip()
+            p[c] = int(v) if v.isdigit() else None
+        out[H.unescape(m.group(1))] = p
+    return out
+
+
+args = [a for a in sys.argv[1:] if not a.startswith('--')]
+ghi = '--ghi' in sys.argv
+src = sys.argv[sys.argv.index('--nguon') + 1] if '--nguon' in sys.argv else None
+if src in args:
+    args.remove(src)
+dpath = args[0]
+cpath = os.path.join(ROOT, 'templates', 'tinh', 'cards.json')
+D = json.load(open(dpath, encoding='utf-8'), object_pairs_hook=OrderedDict)
+C = json.load(open(cpath, encoding='utf-8'), object_pairs_hook=OrderedDict)
+B = parse(load_bgf(src))
+if not B:
+    sys.exit('Khong doc duoc the goi nao tu /bang-gia-fpt')
+
+lech, khong_co, n = [], [], 0
+for s in C['sec']:
+    for c in s['the']:
+        ma = c['ma']
+        if ma not in B:
+            khong_co.append(ma)
+            continue
+        if 'gia' in c:
+            moi = B[ma].get('all')
+            n += 1
+            if moi is not None and moi != c['gia']:
+                lech.append(('chung', ma, c['gia'], moi))
+                c['gia'] = moi
+            continue
+        for g, grp in D['nhom'].items():
+            if g not in B[ma]:
+                khong_co.append('%s @ %s' % (ma, g))
+                continue
+            cu, moi = grp['gia'].get(ma), B[ma][g]
+            n += 1
+            if cu != moi:
+                lech.append((g, ma, cu, moi))
+                if moi is None:
+                    grp['gia'].pop(ma, None)
+                else:
+                    grp['gia'][ma] = moi
+
+f = lambda v: '-' if v is None else '{:,}'.format(v).replace(',', '.')
+print('Da so %d gia voi /bang-gia-fpt' % n)
+print('Lech: %d' % len(lech))
+for g, ma, cu, moi in lech:
+    print('  %-6s %-22s %s -> %s' % (g, ma, f(cu), f(moi)))
+if khong_co:
+    print('Khong co tren /bang-gia-fpt (giu nguyen):', ', '.join(sorted(set(khong_co))))
+if lech and ghi:
+    D['dong_bo_gia'] = '/bang-gia-fpt ' + time.strftime('%d/%m/%Y %H:%M')
+    json.dump(D, open(dpath, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+    if any(x[0] == 'chung' for x in lech):
+        json.dump(C, open(cpath, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+    print('Da ghi. Chay tiep: python3 templates/tinh/build.py %s' % dpath)
+elif lech:
+    print('Chua ghi (them --ghi de cap nhat).')
