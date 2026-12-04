@@ -27,6 +27,9 @@ def card(i, c, green):
     for f in c['dt']:
         feats += C['km'] if f == 'KM' else [f]
     def feat(f):
+        if isinstance(f, list) and isinstance(f[0], list):
+            segs = ''.join('<a class="lmt__feat-link ws1Link" href="%s">%s</a>' % (E(h), E(t)) if h else E(t) for t, h in f)
+            return ('', '<i class="lmt__feat-icon fas fa-check"></i><span class="lmt__feat-text">%s</span>' % segs)
         if isinstance(f, list):
             return ('', '<i class="lmt__feat-icon fas fa-check"></i><a class="lmt__feat-link ws1Link" href="%s">%s</a>' % (E(f[1]), E(f[0])))
         return ('', '<i class="lmt__feat-icon fas fa-check"></i><span class="lmt__feat-text allowedit">%s</span>' % E(f))
