@@ -9,6 +9,8 @@ T = os.path.dirname(os.path.abspath(__file__))
 D = json.load(open(sys.argv[1], encoding='utf-8'))
 A = json.load(open(os.path.join(T, 'antam.json'), encoding='utf-8'))
 G = D['nhom']
+TINH = D.get('ten_ngan') or D['ten']
+A = json.loads(json.dumps(A, ensure_ascii=False).replace('{{TINH}}', TINH))
 V = D.get('vung') or []
 VD = D.get('vung_mac_dinh', -1)
 

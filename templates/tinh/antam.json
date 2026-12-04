@@ -1,24 +1,79 @@
 {
  "eyebrow": "Internet FPT tặng camera",
- "title": "Lắp mạng FPT tặng camera: Internet 1 Gbps kèm Camera AI",
- "sub": "Đăng ký internet FPT gói Sky An Tâm 7 được tặng camera ngoài trời IQ4S hoặc camera trong nhà Play4 (camera bán lẻ khoảng 400.000đ/chiếc). Cước tháng đã gồm gói lưu trữ Cloud An Tâm 7 ngày, xem lại camera trên điện thoại mọi lúc.",
+ "title": "Lắp mạng FPT {{TINH}} tặng camera: Internet 1 Gbps kèm Camera AI",
+ "sub": "Đăng ký internet FPT gói Sky An Tâm 7 tại {{TINH}} được tặng camera ngoài trời IQ4S hoặc camera trong nhà Play4 (camera bán lẻ khoảng 400.000đ/chiếc). Cước tháng đã gồm gói lưu trữ Cloud An Tâm 7 ngày, xem lại camera trên điện thoại mọi lúc.",
  "speed": "1 Gbps / 300 Mbps",
- "feats": ["Tốc độ download lên đến 1 Gbps", "Gói lưu trữ Cloud An Tâm 7 ngày"],
+ "feats": [
+  "Tốc độ download lên đến 1 Gbps",
+  "Gói lưu trữ Cloud An Tâm 7 ngày"
+ ],
  "the": [
-  {"ma": "SKY AN TAM 7", "ten": "Sky An Tâm 7 - IQ4S (1 cam)", "dt": "Modem Wi-Fi 6 & tặng 1 camera ngoài trời IQ4S", "img": ["/Files/224/tin-tuc/sky-eyes3-iq4s-iq3.jpeg", "Sky An Tâm 7 IQ4S 1 cam - internet FPT tặng camera ngoài trời", 880, 632]},
-  {"ma": "SKY AN TAM 7", "ten": "Sky An Tâm 7 - Play4 (1 cam)", "dt": "Modem Wi-Fi 6 & tặng 1 camera trong nhà Play4", "img": ["/Files/224/tin-tuc/goi-sky-eyes3-play4-iq3.jpeg", "Sky An Tâm 7 Play4 1 cam - internet FPT tặng camera trong nhà", 880, 632]},
-  {"ma": "SKY AN TAM 7 2CAM", "ten": "Sky An Tâm 7 - IQ4S (từ 2 cam)", "dt": "Modem Wi-Fi 6 & tặng camera ngoài trời IQ4S (từ 2 cam)", "img": ["/Files/224/tin-tuc/goi-sky-eyes3-iq4s.jpg", "Sky An Tâm 7 IQ4S từ 2 cam - internet FPT tặng camera ngoài trời", 880, 632]},
-  {"ma": "SKY AN TAM 7 2CAM", "ten": "Sky An Tâm 7 - Play4 (từ 2 cam)", "dt": "Modem Wi-Fi 6 & tặng camera trong nhà Play4 (từ 2 cam)", "img": ["/Files/224/tin-tuc/sky-eyes3-play4.jpeg", "Sky An Tâm 7 Play4 từ 2 cam - internet FPT tặng camera trong nhà", 880, 632]}
+  {
+   "ma": "SKY AN TAM 7",
+   "ten": "Sky An Tâm 7 - IQ4S (1 cam)",
+   "dt": "Modem Wi-Fi 6 & tặng 1 camera ngoài trời IQ4S",
+   "img": [
+    "/Files/224/tin-tuc/sky-eyes3-iq4s-iq3.jpeg",
+    "Sky An Tâm 7 IQ4S 1 cam - internet FPT tặng camera ngoài trời",
+    880,
+    632
+   ]
+  },
+  {
+   "ma": "SKY AN TAM 7",
+   "ten": "Sky An Tâm 7 - Play4 (1 cam)",
+   "dt": "Modem Wi-Fi 6 & tặng 1 camera trong nhà Play4",
+   "img": [
+    "/Files/224/tin-tuc/goi-sky-eyes3-play4-iq3.jpeg",
+    "Sky An Tâm 7 Play4 1 cam - internet FPT tặng camera trong nhà",
+    880,
+    632
+   ]
+  },
+  {
+   "ma": "SKY AN TAM 7 2CAM",
+   "ten": "Sky An Tâm 7 - IQ4S (từ 2 cam)",
+   "dt": "Modem Wi-Fi 6 & tặng camera ngoài trời IQ4S (từ 2 cam)",
+   "img": [
+    "/Files/224/tin-tuc/goi-sky-eyes3-iq4s.jpg",
+    "Sky An Tâm 7 IQ4S từ 2 cam - internet FPT tặng camera ngoài trời",
+    880,
+    632
+   ]
+  },
+  {
+   "ma": "SKY AN TAM 7 2CAM",
+   "ten": "Sky An Tâm 7 - Play4 (từ 2 cam)",
+   "dt": "Modem Wi-Fi 6 & tặng camera trong nhà Play4 (từ 2 cam)",
+   "img": [
+    "/Files/224/tin-tuc/sky-eyes3-play4.jpeg",
+    "Sky An Tâm 7 Play4 từ 2 cam - internet FPT tặng camera trong nhà",
+    880,
+    632
+   ]
+  }
  ],
  "notes": [
   "Gói Sky An Tâm 7 tặng camera và trả cước hằng tháng. Nếu chọn gói internet lẻ Sky{{SKY}} thì được tặng Camera + Cloud 12 tháng khi trả trước 12 tháng.",
   "Khi đăng ký chỉ đóng phí hoà mạng 300.000đ, công lắp đặt không tính phí, không đặt cọc, cước trả sau từng tháng. Giá và ưu đãi tặng camera áp dụng theo khu vực và chương trình tại thời điểm đăng ký, gọi hoặc nhắn Zalo 0933 000 870 để được xác nhận."
  ],
- "faq_title": "Hỏi đáp về gói internet FPT tặng camera",
+ "faq_title": "Hỏi đáp về gói internet FPT tặng camera ở {{TINH}}",
  "faq": [
-  ["Lắp mạng FPT tặng camera có mất thêm tiền mua camera không?", "Không. Camera được tặng kèm khi đăng ký gói Sky An Tâm 7. Cước tháng đã bao gồm gói lưu trữ Cloud An Tâm 7 ngày, nên anh/chị chỉ trả cước gói theo bảng giá phía trên."],
-  ["Gói Sky An Tâm 7 tặng camera khác gì gói Sky{{SKY}} tặng camera?", "Gói Sky An Tâm 7{{FROM}} tặng camera và trả cước hằng tháng, cước đã gồm Cloud An Tâm 7 ngày. Gói internet lẻ Sky{{SKY}} được tặng Camera + Cloud 12 tháng với điều kiện trả trước 12 tháng. Muốn trả từng tháng thì chọn Sky An Tâm 7, muốn trả trước một lần thì chọn gói lẻ."],
-  ["Nên chọn camera ngoài trời IQ4S hay camera trong nhà Play4?", "IQ4S là camera ngoài trời, phù hợp quan sát cổng, sân, mặt tiền cửa hàng. Play4 là camera trong nhà, phù hợp trông trẻ nhỏ, người lớn tuổi, phòng khách. Nhà cần quan sát nhiều vị trí thì chọn gói từ 2 cam."],
-  ["Đăng ký internet FPT tặng camera cần giấy tờ gì?", "Chỉ cần căn cước công dân của người đứng tên hợp đồng, không cần là chủ nhà. Gọi hoặc nhắn Zalo 0933 000 870, em kiểm tra hạ tầng và báo ưu đãi tặng camera tại địa chỉ của anh/chị."]
+  [
+   "Lắp mạng FPT tặng camera ở {{TINH}} có mất thêm tiền mua camera không?",
+   "Không. Camera được tặng kèm khi đăng ký gói Sky An Tâm 7. Cước tháng đã bao gồm gói lưu trữ Cloud An Tâm 7 ngày, nên anh/chị chỉ trả cước gói theo bảng giá phía trên."
+  ],
+  [
+   "Gói Sky An Tâm 7 tặng camera khác gì gói Sky{{SKY}} tặng camera?",
+   "Gói Sky An Tâm 7{{FROM}} tặng camera và trả cước hằng tháng, cước đã gồm Cloud An Tâm 7 ngày. Gói internet lẻ Sky{{SKY}} được tặng Camera + Cloud 12 tháng với điều kiện trả trước 12 tháng. Muốn trả từng tháng thì chọn Sky An Tâm 7, muốn trả trước một lần thì chọn gói lẻ."
+  ],
+  [
+   "Nên chọn camera ngoài trời IQ4S hay camera trong nhà Play4?",
+   "IQ4S là camera ngoài trời, phù hợp quan sát cổng, sân, mặt tiền cửa hàng. Play4 là camera trong nhà, phù hợp trông trẻ nhỏ, người lớn tuổi, phòng khách. Nhà cần quan sát nhiều vị trí thì chọn gói từ 2 cam."
+  ],
+  [
+   "Đăng ký internet FPT tặng camera ở {{TINH}} cần giấy tờ gì?",
+   "Chỉ cần căn cước công dân của người đứng tên hợp đồng, không cần là chủ nhà. Gọi hoặc nhắn Zalo 0933 000 870, em kiểm tra hạ tầng và báo ưu đãi tặng camera tại địa chỉ của anh/chị."
+  ]
  ]
 }
