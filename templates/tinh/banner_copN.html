@@ -1,0 +1,51 @@
+<input type="hidden" class="display-none preventedit" data-ws1light1class="w1-freecustom-copN">
+<style>
+.w1-freecustom-copN .tbn{width:100%;background:#fff}
+.w1-freecustom-copN .tbn__container{max-width:100%;margin:0 auto;padding-left:0;padding-right:0;box-sizing:border-box}
+.w1-freecustom-copN .tbn__link{display:block;width:100%;cursor:pointer}
+.w1-freecustom-copN .tbn__fig{display:block;width:100%;margin:0;aspect-ratio:1920/717;background-color:#ff8a00;background-size:cover;background-position:center;background-repeat:no-repeat}
+.w1-freecustom-copN .tbn__pic{display:block;width:100%;height:100%}
+.w1-freecustom-copN .tbn__img{display:block;width:100%;height:100%;object-fit:cover}
+@media only screen and (max-width:800px){.w1-freecustom-copN .tbn{display:none}}
+</style>
+<div class="tbn"><div class="tbn__container ws1DefaultWidth"><a class="tbn__link ws1Link" href="tel:0933000870" aria-label="Đăng ký internet FPT nhận ưu đãi - để lại số điện thoại"><figure class="tbn__fig ws1Img" data-name="img" style="background-image: url(&quot;/Files/224/tin-tuc/fpt-khao-lon-30-nam-nhan-30k-fgold-1920x717.webp&quot;);"><picture class="tbn__pic"><source media="(max-width:800px)" srcset="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="><img class="tbn__img" src="/Files/224/tin-tuc/fpt-khao-lon-30-nam-nhan-30k-fgold-1920x717.webp" alt="Ưu đãi đăng ký internet FPT" width="1920" height="717" fetchpriority="high" decoding="async"></picture></figure></a></div></div>
+<script>
+(function () {
+  var S = new WeakMap();
+  function isEdit(root) {
+    if (/EditViewLight/i.test(location.href)) { return true; }
+    try { if (window.top !== window && /EditViewLight/i.test(window.top.location.href)) { return true; } } catch (err) { }
+    return !!root.closest('.divWs1LightMainFrame');
+  }
+  function toForm() {
+    var f = document.querySelector('.form-cop7');
+    if (!f) { return false; }
+    f.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    var i = f.querySelector('.form-cop7-phone');
+    if (i) { setTimeout(function () { try { i.focus({ preventScroll: true }); } catch (err) { i.focus(); } }, 600); }
+    return true;
+  }
+  function init() {
+    document.querySelectorAll('.tbn').forEach(function (root) {
+      if (S.has(root)) { return; }
+      var onClick = function (e) {
+        if (!e.target.closest('.tbn__link') || isEdit(root)) { return; }
+        if (toForm()) { e.preventDefault(); }
+      };
+      root.addEventListener('click', onClick);
+      S.set(root, onClick);
+    });
+  }
+  function destroy() {
+    document.querySelectorAll('.tbn').forEach(function (root) {
+      var h = S.get(root);
+      if (!h) { return; }
+      root.removeEventListener('click', h);
+      S.delete(root);
+    });
+  }
+  if (window.tinhBanner && window.tinhBanner.destroy) { window.tinhBanner.destroy(); }
+  window.tinhBanner = { init: init, destroy: destroy };
+  if (document.readyState === 'loading') { document.addEventListener('DOMContentLoaded', init); } else { init(); }
+})();
+</script>
