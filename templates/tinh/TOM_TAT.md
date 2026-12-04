@@ -10,7 +10,7 @@ Hôm nay làm: cop446 Sky An Tâm 7 (giá theo vùng + form mới).
 - 1 trang TP.HCM `/lap-mang-fpt-ho-chi-minh`, ô chọn phường gồm TP.HCM cũ + Bình Dương cũ + Vũng Tàu cũ (không làm trang Bình Dương riêng). Mẫu URL cố định `/lap-mang-fpt-{tinh}`.
 - Trang nhân bản từ /lap-mang-fpt trong Light, giữ các module chung, chỉ thay module khác. Làm 1 module/lần.
 - Giá ghi thẳng vào từng trang (lấy từ dữ liệu quét fpt.vn), đồng bộ lại khi FPT đổi giá.
-- Chưa chọn phường: hiện giá nhóm Bình Dương cũ (N12, Sky 195.000đ), dòng "Đang xem giá ở TP. Hồ Chí Minh". Chọn phường thì giá theo phường, link ghi `?phuong=<slug>`.
+- Hàng 3 ô vùng trên ô chọn phường: TP.HCM / Bình Dương / Vũng Tàu (`vung` + `vung_mac_dinh` trong data). Mặc định ô Bình Dương (N12, Sky 195.000đ). Ô Vũng Tàu = N14. Ô TP.HCM (N9+N13+N15) khi chưa chọn phường thì ẩn số tiền, thẻ ghi "Chọn phường để xem giá" (bấm vào mở ô chọn phường). Mở danh sách thì chỉ hiện phường của ô đang chọn; gõ tìm thì tìm cả 3 vùng, chọn phường tự chuyển ô. Chọn phường thì giá theo phường, link ghi `?phuong=<slug>`; form ghi "TP. Hồ Chí Minh - <Phường>" hoặc "TP. Hồ Chí Minh - khu vực <vùng> cũ").
 - Gói khu vực không bán thì ẩn. Mỗi nhóm 4 gói: Internet (Sky, F1, F2, F3) · Combo (Giga, Sky, Sky F1, Meta) · Game thủ (F-Game, Meta, Meta F1, SpeedX1) · Doanh nghiệp (Super300 Biz, Biz Plus, Combo Lux 500, Combo Lux 800).
 - Giao diện thẻ giống cop74 của /lap-mang-fpt, đầu thẻ là ảnh gói FPT (/Files/224/tin-tuc/bang-gia-*.webp), nhãn khuyến mãi nằm dưới ảnh.
 - Khuyến mãi áp dụng mọi phường: "Trả trước 12 tháng: tặng IQ4S hoặc Play 4 + Cloud 12 tháng" (khách tự chọn camera; link /camera-fpt-iq4s, /camera-fpt-play-4), "Hoặc giảm 50K khi thanh toán trả sau". Gói Meta cũng có khuyến mãi.
@@ -21,11 +21,11 @@ Hôm nay làm: cop446 Sky An Tâm 7 (giá theo vùng + form mới).
 ## Code (repo)
 - Sinh module: `python3 templates/tinh/build.py data/tinh-ho-chi-minh.json` → `modules/lap-mang-fpt-ho-chi-minh/m1-bang-gia_copN.html`
 - Thẻ gói/ảnh/khuyến mãi: `templates/tinh/cards.json` · CSS `lmt.css` · JS `lmt.js` (window.lmtPrice) · giá + phường theo nhóm: `data/tinh-ho-chi-minh.json` (N9 ngoại thành, N13 nội thành, N15 Thạnh An, N12 Bình Dương cũ, N14 Vũng Tàu cũ).
-- Commit mới nhất đã dán: a300376db34eadb3cdc15c5da07ff7f3d66f62c2 (bảng giá → cop464; hero `m0-hero_copN.html` → cop465 ở c0801d4).
+- Commit mới nhất đã dán: d6cf90d97e3175489238d3b45a7f97c15b38daf9 (bảng giá → cop464; hero `m0-hero_copN.html` → cop465 ở c0801d4).
 - Ô chọn phường tìm được theo tên cũ: gõ "quận 7", "f12 gò vấp", "p. tân thuận", "tp thủ đức"… ra phường mới kèm dòng "Trước đây: …"; không thấy thì hiện dòng Gọi/Zalo. Bảng tên cũ `ten_cu` trong `data/tinh-<tinh>.json`, sinh bằng `python3 tools/ten-cu.py <convert_legacy_2025_simple.csv> data/tinh-<tinh>.json "<Tỉnh mới>"` (CSV từ repo github tranngocminhhieu/vietnamadminunits, MIT). Làm tỉnh khác: chạy ten-cu.py trước build.py.
 - Dán vào Light bằng trình duyệt Claude: mở EditViewLight?url=<trang>, nạp tools/light-tools.js (fetch raw GitHub theo SHA + eval), bấm chọn module rồi `__ghPut('copXXX', path, SHA40)`. `__add()` thêm freecustom ở CUỐI trang; đổi thứ tự module bằng icon mũi tên (kéo thả) góc trái trên module.
 
-## Trạng thái trang /lap-mang-fpt-ho-chi-minh (04/12 10:45)
+## Trạng thái trang /lap-mang-fpt-ho-chi-minh (04/12 11:00)
 - Thứ tự: menu cop16, banner cop134/135, **cop465 hero H1**, cop464 bảng giá mới**, cop446 Sky An Tâm 7, cop449 quy trình 3 bước, cop450 bài SEO/FAQ (của /lap-mang-fpt), cop451, cop452 "Để lại số" (form cũ), form w76-cop14, cop453–cop462 (vì sao chọn, ưu đãi, popup Zalo/Gọi/Bé AI…).
 - Đã xoá cop443/444/445/447/448. Hero mới cop465 (H1 "Lắp Mạng FPT Hồ Chí Minh – Có Mạng Ngay Trong Ngày", "Chỉ từ 195.000đ", tặng camera khi trả trước 12 tháng) – trang có 1 H1.
 - Title "lắp mạng fpt hồ chí minh", chưa có meta description.
