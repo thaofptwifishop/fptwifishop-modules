@@ -63,14 +63,11 @@ regions = ('<ul class="cam-price__regions">%s</ul>' % ''.join(
 where = D['ten'] + (' - khu vực ' + V[VD]['ten'] if V else '')
 cards = ''.join(card(i, c) for i, c in enumerate(A['the']))
 notes = ''.join('<p class="cam-price__note ws1Des">%s</p>' % fill(n) for n in A['notes'])
-faq = ''.join('<details class="cam-price__faqitem ws1adsitem%s"><summary class="cam-price__q">%s</summary><p class="cam-price__a ws1Des">%s</p></details>' % (
-    ' ws1NoDelete' if i == 0 else '', fill(q), fill(a)) for i, (q, a) in enumerate(A['faq']))
 
 body = ('<div class="cam-price" data-code="%s" data-value="%s"><div class="cam-price__container ws1DefaultWidth">'
         '<div class="cam-price__head"><span class="cam-price__eyebrow allowedit">%s</span><h2 class="cam-price__title ws1Name">%s</h2><p class="cam-price__sub ws1Des">%s</p></div>'
         '%s<p class="cam-price__where"><span class="cam-price__where-label allowedit">Đang xem giá ở</span> <span class="cam-price__where-name">%s</span></p>'
         '<ul class="cam-price__list">%s</ul>%s<ul class="cam-price__skys display-none">%s</ul>'
-        '<div class="cam-price__faq"><h3 class="cam-price__faqtitle ws1Name">%s</h3>%s</div>'
         '</div>'
         '<div class="cam-price__popup"><div class="cam-price__overlay"></div><div class="cam-price__pbox">'
         '<div class="cam-price__close" aria-label="Đóng"><i class="cam-price__close-icon fas fa-times"></i></div>'
@@ -85,7 +82,7 @@ body = ('<div class="cam-price" data-code="%s" data-value="%s"><div class="cam-p
         '<a class="cam-price__pcall ws1Link" href="tel:0933000870"><span class="cam-price__pcall-text allowedit">Hoặc gọi ngay 0933 000 870</span></a>'
         '</div></div>'
         '</div>') % (D['mac_dinh'], E(D['ten']), E(A['eyebrow']), E(A['title']), E(A['sub']), regions, E(where),
-                     cards, notes, plist('cam-price__s', 'SKY'), E(A['faq_title']), faq, E(D['ten']))
+                     cards, notes, plist('cam-price__s', 'SKY'), E(D['ten']))
 
 css = open(os.path.join(T, 'antam.css'), encoding='utf-8').read()
 js = open(os.path.join(T, 'antam.js'), encoding='utf-8').read()
