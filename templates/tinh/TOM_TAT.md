@@ -3,7 +3,7 @@
 ---- COPY TỪ ĐÂY VÀO CHAT MỚI ----
 kết nối repo. Làm tiếp trang tỉnh /lap-mang-fpt-ho-chi-minh.
 Đọc trước: templates/tinh/TOM_TAT.md và README.md trong repo (không cần đọc lại chat cũ).
-Hôm nay làm: module hero (H1) cho trang TP.HCM.
+Hôm nay làm: cop446 Sky An Tâm 7 (giá theo vùng + form mới).
 ---- HẾT ----
 
 ## Đã chốt
@@ -21,16 +21,15 @@ Hôm nay làm: module hero (H1) cho trang TP.HCM.
 ## Code (repo)
 - Sinh module: `python3 templates/tinh/build.py data/tinh-ho-chi-minh.json` → `modules/lap-mang-fpt-ho-chi-minh/m1-bang-gia_copN.html`
 - Thẻ gói/ảnh/khuyến mãi: `templates/tinh/cards.json` · CSS `lmt.css` · JS `lmt.js` (window.lmtPrice) · giá + phường theo nhóm: `data/tinh-ho-chi-minh.json` (N9 ngoại thành, N13 nội thành, N15 Thạnh An, N12 Bình Dương cũ, N14 Vũng Tàu cũ).
-- Commit mới nhất đã dán: 6d5cf2cd1430573915d5b037188d99b356c14f5b.
+- Commit mới nhất đã dán: c0801d4b8ad359b596be67218d3e20ddce53ccb8 (hero `modules/lap-mang-fpt-ho-chi-minh/m0-hero_copN.html` → cop465).
 - Dán vào Light bằng trình duyệt Claude: mở EditViewLight?url=<trang>, nạp tools/light-tools.js (fetch raw GitHub theo SHA + eval), bấm chọn module rồi `__ghPut('copXXX', path, SHA40)`. `__add()` thêm freecustom ở CUỐI trang; đổi thứ tự module bằng icon mũi tên (kéo thả) góc trái trên module.
 
-## Trạng thái trang /lap-mang-fpt-ho-chi-minh (04/12 08:09)
-- Thứ tự: menu cop16, banner cop134/135, **cop464 bảng giá mới**, cop446 Sky An Tâm 7, cop449 quy trình 3 bước, cop450 bài SEO/FAQ (của /lap-mang-fpt), cop451, cop452 "Để lại số" (form cũ), form w76-cop14, cop453–cop462 (vì sao chọn, ưu đãi, popup Zalo/Gọi/Bé AI…).
-- Đã xoá cop444/445/447/448. **Hero cop443 cũng bị xoá → trang KHÔNG có H1.**
+## Trạng thái trang /lap-mang-fpt-ho-chi-minh (04/12 10:15)
+- Thứ tự: menu cop16, banner cop134/135, **cop465 hero H1**, cop464 bảng giá mới**, cop446 Sky An Tâm 7, cop449 quy trình 3 bước, cop450 bài SEO/FAQ (của /lap-mang-fpt), cop451, cop452 "Để lại số" (form cũ), form w76-cop14, cop453–cop462 (vì sao chọn, ưu đãi, popup Zalo/Gọi/Bé AI…).
+- Đã xoá cop443/444/445/447/448. Hero mới cop465 (H1 "Lắp Mạng FPT Hồ Chí Minh – Có Mạng Ngay Trong Ngày", "Chỉ từ 195.000đ", tặng camera khi trả trước 12 tháng) – trang có 1 H1.
 - Title "lắp mạng fpt hồ chí minh", chưa có meta description.
 
 ## Việc tiếp theo (từng module)
-1. Hero mới cho TP.HCM có H1 (giữ giao diện hero /lap-mang-fpt cop34, không có link Font Awesome ở module đầu trang).
 2. cop446 Sky An Tâm 7: giá đang ghi cứng 205k/245k (giá BD), nút trỏ `#dang-ky-camera` không tồn tại (cũng lỗi ở /lap-mang-fpt) → hỏi Thao giá theo vùng, chuyển sang form mới.
 3. cop450 bài SEO + FAQ riêng TP.HCM; cop452 "Để lại số" chuyển form mới.
 4. Meta description, schema head riêng trang.
