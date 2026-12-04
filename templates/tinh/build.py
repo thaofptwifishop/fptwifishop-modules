@@ -68,6 +68,7 @@ for s in C['sec']:
     cards = ''.join(card(i, c, s.get('xanh')) for i, c in enumerate(s['the']))
     secs += '<div class="lmt__sec" id="lmt-%s"><h3 class="lmt__sec-title ws1Name">%s</h3><ul class="lmt__list">%s</ul></div>' % (s['id'], E(s['ten']), cards)
 tabs = items(C['sec'], 'lmt__tab', lambda s: ('', '<a class="lmt__tab-link ws1Link" href="#lmt-%s">%s</a>' % (s['id'], E(s['tab']))))
+olds = ''.join('<li class="lmt__old" data-value="%s">%s</li>' % (E(w), E(';'.join(d + '=' + ','.join(ws) for d, ws in m.items()))) for w, m in D.get('ten_cu', {}).items())
 groups = ''.join('<li class="lmt__group" data-code="%s" data-value="%s">%s</li>' % (g, E(G[g]['ten']), E(';'.join(G[g]['phuong_xa']))) for g in G)
 
 body = ('<div class="lmt" data-code="%s" data-value="%s"><div class="lmt__container ws1DefaultWidth">'
@@ -75,9 +76,9 @@ body = ('<div class="lmt" data-code="%s" data-value="%s"><div class="lmt__contai
         '<p class="lmt__intro ws1Des">Giá cước FPT khác nhau theo phường / xã. Chọn phường / xã của bạn để xem đúng giá gói Internet, Combo truyền hình, gói game thủ và doanh nghiệp.</p>'
         '<div class="lmt__bar"><span class="lmt__bar-label allowedit">Bạn ở phường / xã nào?</span>'
         '<details class="lmt__picker"><summary class="lmt__picker-head"><span class="lmt__picker-cur">Chọn phường / xã của bạn</span><i class="lmt__picker-icon fas fa-chevron-down"></i></summary>'
-        '<div class="lmt__box"><input type="text" class="lmt__search" placeholder="Gõ tên phường / xã..." autocomplete="off" aria-label="Tìm phường / xã"><ul class="lmt__wards"></ul></div></details></div>'
+        '<div class="lmt__box"><input type="text" class="lmt__search" placeholder="Gõ phường / xã, hoặc quận / huyện cũ..." autocomplete="off" aria-label="Tìm phường / xã"><ul class="lmt__wards"></ul></div></details></div>'
         '<p class="lmt__where"><span class="lmt__where-label allowedit">Đang xem giá ở</span> <span class="lmt__where-name">%s</span></p>'
-        '<ul class="lmt__groups display-none">%s</ul>'
+        '<ul class="lmt__groups display-none">%s</ul><ul class="lmt__olds display-none">%s</ul>'
         '<ul class="lmt__tabs">%s</ul>%s'
         '<p class="lmt__note allowedit">Phí hoà mạng 300.000đ, công lắp đặt không tính phí, không đặt cọc, cước trả sau từng tháng. Giá và khuyến mãi theo chính sách FPT Telecom từng thời điểm, gọi hoặc nhắn Zalo 0933 000 870 để được báo giá chính xác tại địa chỉ của bạn.</p>'
         '</div>'
@@ -93,7 +94,7 @@ body = ('<div class="lmt" data-code="%s" data-value="%s"><div class="lmt__contai
         '<div class="lmt__sendbox"><a class="lmt__send ws1GeneralFormSendBtn ws1Link" href="/thank-you"><span class="lmt__send-text allowedit">GỬI ĐĂNG KÝ</span></a></div></div>'
         '<a class="lmt__pcall ws1Link" href="tel:0933000870"><span class="lmt__pcall-text allowedit">Hoặc gọi ngay 0933 000 870</span></a>'
         '</div></div>'
-        '</div>') % (DEF, E(ten), E(ten), E(ten), groups, tabs, secs, E(ten))
+        '</div>') % (DEF, E(ten), E(ten), E(ten), groups, olds, tabs, secs, E(ten))
 
 css = open(os.path.join(T, 'lmt.css')).read()
 js = open(os.path.join(T, 'lmt.js')).read()

@@ -58,16 +58,43 @@
       sec.classList.toggle('display-none', !sec.querySelector('.lmt__card:not(.display-none)'));
     });
   }
+  var TYPE = { phuong: 'p', p: 'p', f: 'p', quan: 'q', q: 'q', huyen: 'h', h: 'h', xa: 'x', x: 'x', 'thi tran': 'tt', tt: 'tt', 'thi xa': 'tx', tx: 'tx', 'thanh pho': 'tp', tp: 'tp', 'dac khu': 'dk', dk: 'dk' };
+  var GLUE = /(^| )(thi tran|thi xa|thanh pho|dac khu|phuong|quan|huyen|xa|tt|tx|tp|dk|p|q|h|x|f) ?0*(\d+)(?= |$)/g;
+  var DROP = /(^| )(thi tran|thi xa|thanh pho|dac khu|phuong|quan|huyen|xa|tt|tx|tp|dk|p|q|h|x|f)(?= |$)/g;
+  function norm(s) { return (' ' + fold(s).replace(/[^a-z0-9]+/g, ' ') + ' ').replace(GLUE, function (m, a, k, n) { return a + TYPE[k] + n; }).replace(/\s+/g, ' ').trim(); }
+  function terms(q) { var s = ' ' + norm(q) + ' '; s = s.replace(DROP, ' ').replace(DROP, ' '); return s.trim() ? s.trim().split(' ') : []; }
+  function hit(tk, words) {
+    return tk.every(function (t) {
+      if (/^[a-z]+\d+$/.test(t)) { return words.indexOf(t) >= 0; }
+      if (/^\d+$/.test(t)) { return words.some(function (w) { return /^[a-z]+\d+$/.test(w) && w.replace(/^[a-z]+/, '') === t; }); }
+      return words.some(function (w) { return w.indexOf(t) === 0; });
+    });
+  }
+  function short(s) { return s.replace(/^Thành phố /, 'TP. ').replace(/^Thị xã /, 'TX. ').replace(/^Thị trấn /, 'TT. ').replace(/^Quận /, 'Q. ').replace(/^Huyện /, 'H. ').replace(/^Phường /, 'P. ').replace(/^Xã /, 'X. '); }
+  function esc(s) { return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/"/g, '&quot;'); }
+  var NONE = '<li class="lmt__ward lmt__ward--none">Không thấy phường / xã này. <a class="lmt__ward-link" href="tel:0933000870">Gọi</a> hoặc <a class="lmt__ward-link" href="https://zalo.me/0933000870" target="_blank" rel="nofollow noopener">nhắn Zalo 0933 000 870</a> để hỏi giá khu vực của bạn.</li>';
   function fillWards(root, st, q) {
     var ul = root.querySelector('.lmt__wards');
     if (!ul) { return; }
-    var k = fold(q).trim(), html = '', n = 0;
+    var tk = terms(q), top = '', rest = '', n = 0;
     st.wards.forEach(function (w) {
-      if (n >= 200 || (k && fold(w[0]).indexOf(k) < 0)) { return; }
+      if (n >= 200) { return; }
+      var note = '';
+      if (tk.length && !hit(tk, w[3])) {
+        var o = null, dOnly = false;
+        (st.olds[w[0]] || []).some(function (e) {
+          if (hit(tk, e.nd)) { o = e; dOnly = true; return true; }
+          if (!o && e.w && hit(tk, e.nw)) { o = e; }
+          return false;
+        });
+        if (!o) { return; }
+        note = '<span class="lmt__ward-old">Trước đây: ' + esc(dOnly || !o.w ? 'thuộc ' + short(o.d) : short(o.w) + ', ' + short(o.d)) + '</span>';
+      }
       n++;
-      html += '<li class="lmt__ward" data-value="' + w[0].replace(/"/g, '') + '">' + w[0] + '</li>';
+      var li = '<li class="lmt__ward" data-value="' + esc(w[0]) + '">' + esc(w[0]) + note + '</li>';
+      if (note) { rest += li; } else { top += li; }
     });
-    ul.innerHTML = html || '<li class="lmt__ward">Không thấy phường / xã này</li>';
+    ul.innerHTML = (top + rest) || NONE;
   }
   function pick(root, st, name, push) {
     var hit = null;
@@ -89,9 +116,21 @@
         var c = li.getAttribute('data-code');
         li.textContent.split(';').forEach(function (w) { w = w.trim(); if (w) { st.wards.push([w, c]); } });
       });
+      st.olds = {};
+      root.querySelectorAll('.lmt__old').forEach(function (li) {
+        var list = [];
+        li.textContent.split(';').forEach(function (part) {
+          var i = part.indexOf('='), d = part.slice(0, i).trim(), ws = part.slice(i + 1).split(',');
+          if (!d) { return; }
+          var nd = norm(d).split(' ');
+          ws.forEach(function (x) { x = x.trim(); list.push({ w: x, d: d, nd: nd, nw: norm(x + ' ' + d).split(' ') }); });
+        });
+        st.olds[li.getAttribute('data-value')] = list;
+      });
       st.wards.sort(function (a, b) { return fold(a[0].replace(/^(Phường|Xã|Đặc khu) /, '')).localeCompare(fold(b[0].replace(/^(Phường|Xã|Đặc khu) /, ''))); });
       var seen = {};
       st.wards.forEach(function (w) { var k = slug(w[0]); seen[k] = (seen[k] || 0) + 1; w.push(seen[k] > 1 ? k + '-' + seen[k] : k); });
+      st.wards.forEach(function (w) { w[3] = norm(w[0]).split(' '); });
       var dt = root.querySelector('.lmt__picker');
       if (dt) { dt.open = false; }
       var onClick = function (e) {

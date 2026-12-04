@@ -13,6 +13,10 @@
 .w1-freecustom-copN .lmt__wards{max-height:28rem;margin:0.8rem 0 0;padding:0;overflow-y:auto;list-style:none;}
 .w1-freecustom-copN .lmt__ward{margin:0;padding:0.9rem 1rem;border-radius:0.6rem;color:#1d1d1d;font-size:1.4rem;line-height:1.4;cursor:pointer;list-style:none;}
 .w1-freecustom-copN .lmt__ward:hover{background:#eef1fc;}
+.w1-freecustom-copN .lmt__ward-old{display:block;margin-top:0.2rem;color:#6b6f7b;font-size:1.25rem;line-height:1.4;}
+.w1-freecustom-copN .lmt__ward--none{cursor:default;color:#3d3d3d;}
+.w1-freecustom-copN .lmt__ward--none:hover{background:none;}
+.w1-freecustom-copN .lmt__ward-link{color:#4564ed;font-weight:600;text-decoration:underline;}
 .w1-freecustom-copN .lmt__where{margin:0 0 1.6rem;color:#555;font-size:1.4rem;text-align:center;}
 .w1-freecustom-copN .lmt__where-name{color:#2a52c9;font-weight:700;}
 .w1-freecustom-copN .lmt__tabs{display:flex;flex-wrap:wrap;justify-content:center;margin:0 0 1rem;padding:0;list-style:none;}
