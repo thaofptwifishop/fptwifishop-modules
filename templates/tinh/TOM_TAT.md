@@ -35,4 +35,5 @@ Hôm nay làm: cop446 Sky An Tâm 7 (giá theo vùng + form mới).
 3. cop450 bài SEO + FAQ riêng TP.HCM; cop452 "Để lại số" chuyển form mới.
 4. Meta description, schema head riêng trang.
 5. Chờ Thao xác nhận: ảnh Combo Lux 800 (chưa có ảnh), Combo Lux 500 đang dùng ảnh Internet Lux500, dòng "Phù hợp nhà 1 trệt 3 lầu" của Sky F3, SpeedX1 để ở nhóm Game thủ.
-6. Thao tự gửi thử 1 lượt form popup để kiểm tra mail (lượt gửi tự động không ra mail).
+6. ✅ 04/12 10:46 Thao gửi thử form popup: mail về, bot nhận đủ goicuoc + tinhthanh (IP 118.69.108.62 là công ty Thao, không cần lọc).
+7. cop450 đang là bài SEO mini (smseo) chép nguyên /lap-mang-fpt (~1.500 chữ, trùng nội dung) và CHỨA schema Service của /lap-mang-fpt (@id/url sai trang) → viết lại bài + FAQ riêng TP.HCM, bỏ Service sai, schema đúng đưa vào head/lap-mang-fpt-ho-chi-minh.html. Head trang: meta description trống, og:image trỏ trang chủ.
