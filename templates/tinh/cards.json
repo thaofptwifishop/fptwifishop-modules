@@ -1,7 +1,10 @@
 {
  "_ghi_chu": "Thẻ gói trang tỉnh, chép từ /lap-mang-fpt (cop74, cop191, cop79). Giá lấy theo nhóm trong data/tinh-<slug>.json; gói có 'gia' ở đây là giá chung mọi phường.",
  "km": [
-  "Trả trước 12 tháng: tặng Camera + Cloud 12 tháng",
+  [
+   "Trả trước 12 tháng: tặng Camera + Cloud 12 tháng",
+   "/camera-fpt-iq4s"
+  ],
   "Hoặc giảm 50K khi thanh toán trả sau"
  ],
  "sec": [
@@ -20,7 +23,10 @@
      "dt": [
       "Phù hợp nhà trệt (không có lầu)",
       "KM",
-      "Modem Wi-Fi 6 băng tần kép"
+      [
+       "Modem Wi-Fi 6 AX3000CV2 băng tần kép",
+       "/modem-fpt-ax3000cv2"
+      ]
      ]
     },
     {
@@ -34,7 +40,10 @@
      "dt": [
       "Phù hợp nhà 1 trệt 1 lầu",
       "KM",
-      "Modem Wi-Fi 6 và WiFi Mesh mở rộng phủ sóng"
+      [
+       "Modem Wi-Fi 6 AX3000CV2 và WiFi Mesh mở rộng phủ sóng",
+       "/modem-fpt-ax3000cv2"
+      ]
      ]
     },
     {
@@ -48,7 +57,10 @@
      "dt": [
       "Phù hợp nhà 1 trệt 2 lầu",
       "KM",
-      "Modem Wi-Fi 6 và 2 WiFi Mesh mở rộng phủ sóng"
+      [
+       "Modem Wi-Fi 6 AX3000CV2 và 2 WiFi Mesh mở rộng phủ sóng",
+       "/modem-fpt-ax3000cv2"
+      ]
      ]
     }
    ],
@@ -67,9 +79,15 @@
      "down": "300 Mbps",
      "up": "300 Mbps",
      "dt": [
-      "Modem Wi-Fi 6, tốc độ 300 Mbps",
+      [
+       "Modem Wi-Fi 6 AX3000CV2, tốc độ 300 Mbps",
+       "/modem-fpt-ax3000cv2"
+      ],
       "Xem Ngoại hạng Anh 2026/27",
-      "Nhận Camera - Cloud miễn phí 12 tháng",
+      [
+       "Nhận Camera - Cloud miễn phí 12 tháng",
+       "/camera-fpt-iq4s"
+      ],
       "FPT Play giải trí đỉnh cao"
      ]
     },
@@ -82,9 +100,15 @@
      "down": "1 Gbps",
      "up": "300 Mbps",
      "dt": [
-      "Modem Wi-Fi 6, tốc độ đến 1 Gbps",
+      [
+       "Modem Wi-Fi 6 AX3000CV2, tốc độ đến 1 Gbps",
+       "/modem-fpt-ax3000cv2"
+      ],
       "Xem Ngoại hạng Anh 2026/27",
-      "Nhận Camera - Cloud miễn phí 12 tháng",
+      [
+       "Nhận Camera - Cloud miễn phí 12 tháng",
+       "/camera-fpt-iq4s"
+      ],
       "FPT Play giải trí đỉnh cao"
      ]
     },
@@ -97,9 +121,15 @@
      "down": "1 Gbps",
      "up": "1 Gbps",
      "dt": [
-      "Modem Wi-Fi 6, tốc độ đến 1 Gbps",
+      [
+       "Modem Wi-Fi 6 AX3000CV2, tốc độ đến 1 Gbps",
+       "/modem-fpt-ax3000cv2"
+      ],
       "Xem Ngoại hạng Anh 2026/27",
-      "Nhận Camera - Cloud miễn phí 12 tháng",
+      [
+       "Nhận Camera - Cloud miễn phí 12 tháng",
+       "/camera-fpt-iq4s"
+      ],
       "FPT Play giải trí đỉnh cao"
      ]
     }
@@ -120,7 +150,10 @@
      "down": "1 Gbps",
      "up": "300 Mbps",
      "dt": [
-      "Modem Wi-Fi 6, tốc độ đến 1 Gbps",
+      [
+       "Modem Wi-Fi 6 AX3000CV2, tốc độ đến 1 Gbps",
+       "/modem-fpt-ax3000cv2"
+      ],
       "Đường truyền tối ưu cho chơi game",
       "Phù hợp game thủ, chơi game online",
       "Đăng ký nhanh qua điện thoại / Zalo"
@@ -137,7 +170,10 @@
      "dt": [
       "Phù hợp nhà trệt (không có lầu)",
       "KM",
-      "Modem Wi-Fi 6 băng tần kép"
+      [
+       "Modem Wi-Fi 6 AX3000CV2 băng tần kép",
+       "/modem-fpt-ax3000cv2"
+      ]
      ]
     },
     {
@@ -151,7 +187,10 @@
      "dt": [
       "Phù hợp nhà 1 trệt 1 lầu",
       "KM",
-      "Modem Wi-Fi 6 và WiFi Mesh mở rộng phủ sóng"
+      [
+       "Modem Wi-Fi 6 AX3000CV2 và WiFi Mesh mở rộng phủ sóng",
+       "/modem-fpt-ax3000cv2"
+      ]
      ]
     }
    ],

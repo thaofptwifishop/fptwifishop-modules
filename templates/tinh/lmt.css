@@ -39,6 +39,7 @@
 .w1-freecustom-copN .lmt__speed-icon{margin-left:1rem;color:#f27024;font-size:3.4rem;}
 .w1-freecustom-copN .lmt__feats{margin:0 0 1.6rem;padding:0;list-style:none;}
 .w1-freecustom-copN .lmt__feat{display:flex;align-items:flex-start;margin:0;padding:0.5rem 0;color:#333;font-size:1.4rem;line-height:1.5;list-style:none;}
+.w1-freecustom-copN .lmt__feat-link{color:#2a52c9;text-decoration:underline;text-underline-offset:0.2rem;}
 .w1-freecustom-copN .lmt__feat-icon{width:2rem;min-width:2rem;margin:0.3rem 0.8rem 0 0;color:#2fa84f;font-size:1.3rem;text-align:center;}
 .w1-freecustom-copN .lmt__btn-reg{box-sizing:border-box;display:block;margin:auto 0 0.8rem;padding:1.4rem 1rem;border-radius:0.8rem;background:#4a63e0;color:#fff;font-size:1.5rem;font-weight:600;text-align:center;text-decoration:none;cursor:pointer;}
 .w1-freecustom-copN .lmt__btn-reg:hover{background:#3a50c4;}

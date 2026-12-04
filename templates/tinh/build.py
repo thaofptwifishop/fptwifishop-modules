@@ -26,7 +26,11 @@ def card(i, c, green):
     feats = []
     for f in c['dt']:
         feats += C['km'] if f == 'KM' else [f]
-    fl = items(feats, 'lmt__feat', lambda f: ('', '<i class="lmt__feat-icon fas fa-check"></i><span class="lmt__feat-text allowedit">%s</span>' % E(f)))
+    def feat(f):
+        if isinstance(f, list):
+            return ('', '<i class="lmt__feat-icon fas fa-check"></i><a class="lmt__feat-link ws1Link" href="%s">%s</a>' % (E(f[1]), E(f[0])))
+        return ('', '<i class="lmt__feat-icon fas fa-check"></i><span class="lmt__feat-text allowedit">%s</span>' % E(f))
+    fl = items(feats, 'lmt__feat', feat)
     pl = ''.join('<li class="lmt__p" data-code="%s">%d</li>' % (g, v) for g, v in prices)
     badge = '<span class="lmt__badge allowedit">%s</span>' % E(c['badge']) if c['badge'] else ''
     return ('<li class="lmt__card ws1adsitem%s%s" data-code="%s">'
