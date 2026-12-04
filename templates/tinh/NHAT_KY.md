@@ -11,3 +11,4 @@
 - 04/12 chiều: cop449 quy trình 3 bước vào repo (bỏ mở form w76, bỏ link FA, sửa tương phản chữ, thêm container) + cop446 bỏ link FA lặp; thêm build_hero.py sinh hero m0 + schema head từ data (sinh lại TP.HCM khớp từng byte).
 - 04/12 chiều: bỏ link FA cuối ở cop453 (head Light đã nạp FA); hero cop465 bỏ chữ "Tổng đài" (nhãn "Đăng ký Internet FPT • TP. Hồ Chí Minh", nút "GỌI 0933 000 870"); cop453 "qua hotline/Zalo".
 - 04/12 chiều: footer cop458 (vào repo, dùng chung) + popup Gọi cop461 đổi "Tổng đài đăng ký" → "Hotline tư vấn".
+- 04/12 14:40: cop464 đổi Combo Lux 500/800 V.VIP → Internet Lux 500/800 (800k/1.000k, mã LUX theo /bang-gia-fpt); Bé AI Vũng Tàu cũ giữ "Gọi báo giá"; Sky F3/SpeedX1 giữ nguyên.
