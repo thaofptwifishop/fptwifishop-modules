@@ -87,7 +87,6 @@ body = ('<div class="cam-price" data-code="%s" data-value="%s"><div class="cam-p
 css = open(os.path.join(T, 'antam.css'), encoding='utf-8').read()
 js = open(os.path.join(T, 'antam.js'), encoding='utf-8').read()
 out = ('<input type="hidden" class="display-none preventedit" data-ws1light1class="w1-freecustom-copN">\n'
-       '<link href="https://mitmmarketing.com/Styles/fontawesome/all.min.css" class="ws1TempMitmIcon" rel="stylesheet" type="text/css">\n'
        '<style>\n' + css + '</style>\n' + body + '\n<script>\n' + js + '</script>\n')
 dst = 'modules/lap-mang-fpt-%s/m2-an-tam_copN.html' % D['slug']
 os.makedirs(os.path.dirname(dst), exist_ok=True)
