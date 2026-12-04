@@ -176,7 +176,7 @@
     var ul = root.querySelector('.lmt__wards');
     if (!ul) { return; }
     var tk = terms(q), html = listWards(st, tk, true);
-    if (!html && tk.length > 1) { html = listWards(st, tk, false); }
+    if (!html && tk.length) { html = listWards(st, tk, false); }
     ul.innerHTML = html || NONE;
   }
   function listWards(st, tk, ph) {
