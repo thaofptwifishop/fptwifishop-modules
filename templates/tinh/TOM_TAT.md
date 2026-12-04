@@ -21,10 +21,11 @@ Hôm nay làm: cop446 Sky An Tâm 7 (giá theo vùng + form mới).
 ## Code (repo)
 - Sinh module: `python3 templates/tinh/build.py data/tinh-ho-chi-minh.json` → `modules/lap-mang-fpt-ho-chi-minh/m1-bang-gia_copN.html`
 - Thẻ gói/ảnh/khuyến mãi: `templates/tinh/cards.json` · CSS `lmt.css` · JS `lmt.js` (window.lmtPrice) · giá + phường theo nhóm: `data/tinh-ho-chi-minh.json` (N9 ngoại thành, N13 nội thành, N15 Thạnh An, N12 Bình Dương cũ, N14 Vũng Tàu cũ).
-- Commit mới nhất đã dán: c0801d4b8ad359b596be67218d3e20ddce53ccb8 (hero `modules/lap-mang-fpt-ho-chi-minh/m0-hero_copN.html` → cop465).
+- Commit mới nhất đã dán: a300376db34eadb3cdc15c5da07ff7f3d66f62c2 (bảng giá → cop464; hero `m0-hero_copN.html` → cop465 ở c0801d4).
+- Ô chọn phường tìm được theo tên cũ: gõ "quận 7", "f12 gò vấp", "p. tân thuận", "tp thủ đức"… ra phường mới kèm dòng "Trước đây: …"; không thấy thì hiện dòng Gọi/Zalo. Bảng tên cũ `ten_cu` trong `data/tinh-<tinh>.json`, sinh bằng `python3 tools/ten-cu.py <convert_legacy_2025_simple.csv> data/tinh-<tinh>.json "<Tỉnh mới>"` (CSV từ repo github tranngocminhhieu/vietnamadminunits, MIT). Làm tỉnh khác: chạy ten-cu.py trước build.py.
 - Dán vào Light bằng trình duyệt Claude: mở EditViewLight?url=<trang>, nạp tools/light-tools.js (fetch raw GitHub theo SHA + eval), bấm chọn module rồi `__ghPut('copXXX', path, SHA40)`. `__add()` thêm freecustom ở CUỐI trang; đổi thứ tự module bằng icon mũi tên (kéo thả) góc trái trên module.
 
-## Trạng thái trang /lap-mang-fpt-ho-chi-minh (04/12 10:15)
+## Trạng thái trang /lap-mang-fpt-ho-chi-minh (04/12 10:45)
 - Thứ tự: menu cop16, banner cop134/135, **cop465 hero H1**, cop464 bảng giá mới**, cop446 Sky An Tâm 7, cop449 quy trình 3 bước, cop450 bài SEO/FAQ (của /lap-mang-fpt), cop451, cop452 "Để lại số" (form cũ), form w76-cop14, cop453–cop462 (vì sao chọn, ưu đãi, popup Zalo/Gọi/Bé AI…).
 - Đã xoá cop443/444/445/447/448. Hero mới cop465 (H1 "Lắp Mạng FPT Hồ Chí Minh – Có Mạng Ngay Trong Ngày", "Chỉ từ 195.000đ", tặng camera khi trả trước 12 tháng) – trang có 1 H1.
 - Title "lắp mạng fpt hồ chí minh", chưa có meta description.

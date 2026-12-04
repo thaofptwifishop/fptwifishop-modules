@@ -11,6 +11,7 @@ Module Light cho fptwifishop.vn
   - sửa CSS/khung → sửa mẫu, sinh lại mọi trang cùng loại; sửa nội dung 1 trang → sửa `data/<slug>.json`
 
 - Trang tỉnh `/lap-mang-fpt-<tinh>`: `python3 templates/tinh/build.py data/tinh-<tinh>.json` → `modules/lap-mang-fpt-<tinh>/m1-bang-gia_copN.html` (bảng giá chọn phường + popup form ws1GeneralForm mẫu đã chốt; thẻ gói ở `templates/tinh/cards.json`)
+  - Tìm phường theo tên cũ: `python3 tools/ten-cu.py <convert_legacy_2025_simple.csv> data/tinh-<tinh>.json "<Tỉnh mới>"` ghi `ten_cu` vào data (chạy trước build.py)
 
 ## Tin tức
 - `tin-tuc/QUY_TAC.md` – quy tắc viết bài; `tin-tuc/danh-sach.json` – tiêu đề, mô tả, URL từng bài; `tin-tuc/bai/<slug>.html` – nội dung dán vào Light
