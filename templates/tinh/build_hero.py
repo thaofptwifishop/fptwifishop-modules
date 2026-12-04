@@ -26,7 +26,7 @@ if not sky:
     sys.exit('no SKY price in data')
 
 hero = open(os.path.join(T, 'hero.html'), encoding='utf-8').read()
-hero = (hero.replace('{{TAG}}', E(H.get('tag', 'Tổng đài đăng ký Internet FPT • ' + D['ten'])))
+hero = (hero.replace('{{TAG}}', E(H.get('tag', 'Đăng ký Internet FPT • ' + D['ten'])))
         .replace('{{H1}}', E(H.get('h1', 'Lắp Mạng FPT ' + D.get('ten_ngan', D['ten']) + ' – Có Mạng Ngay Trong Ngày')))
         .replace('{{GIA}}', money(min(sky))))
 left = re.findall(r'\{\{\w+\}\}', hero)
