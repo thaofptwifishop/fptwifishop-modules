@@ -41,32 +41,33 @@ B = parse(load_bgf(src))
 if not B:
     sys.exit('Khong doc duoc the goi nao tu /bang-gia-fpt')
 
+A = json.load(open(os.path.join(ROOT, 'templates', 'tinh', 'antam.json'), encoding='utf-8'))
+the = [c for s in C['sec'] for c in s['the']] + [{'ma': m} for m in OrderedDict.fromkeys(c['ma'] for c in A['the'])]
 lech, khong_co, n = [], [], 0
-for s in C['sec']:
-    for c in s['the']:
-        ma = c['ma']
-        if ma not in B:
-            khong_co.append(ma)
+for c in the:
+    ma = c['ma']
+    if ma not in B:
+        khong_co.append(ma)
+        continue
+    if 'gia' in c:
+        moi = B[ma].get('all')
+        n += 1
+        if moi is not None and moi != c['gia']:
+            lech.append(('chung', ma, c['gia'], moi))
+            c['gia'] = moi
+        continue
+    for g, grp in D['nhom'].items():
+        if g not in B[ma]:
+            khong_co.append('%s @ %s' % (ma, g))
             continue
-        if 'gia' in c:
-            moi = B[ma].get('all')
-            n += 1
-            if moi is not None and moi != c['gia']:
-                lech.append(('chung', ma, c['gia'], moi))
-                c['gia'] = moi
-            continue
-        for g, grp in D['nhom'].items():
-            if g not in B[ma]:
-                khong_co.append('%s @ %s' % (ma, g))
-                continue
-            cu, moi = grp['gia'].get(ma), B[ma][g]
-            n += 1
-            if cu != moi:
-                lech.append((g, ma, cu, moi))
-                if moi is None:
-                    grp['gia'].pop(ma, None)
-                else:
-                    grp['gia'][ma] = moi
+        cu, moi = grp['gia'].get(ma), B[ma][g]
+        n += 1
+        if cu != moi:
+            lech.append((g, ma, cu, moi))
+            if moi is None:
+                grp['gia'].pop(ma, None)
+            else:
+                grp['gia'][ma] = moi
 
 f = lambda v: '-' if v is None else '{:,}'.format(v).replace(',', '.')
 print('Da so %d gia voi /bang-gia-fpt' % n)
