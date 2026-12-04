@@ -1,0 +1,70 @@
+<input type="hidden" class="display-none preventedit" data-ws1light1class="w1-freecustom-copN">
+<style>
+.w1-freecustom-copN .cop0-float{position:fixed;right:1.6rem;bottom:14rem;z-index:2;display:flex;flex-direction:column;align-items:flex-end;font-family:inherit}
+.w1-freecustom-copN .cop0-float__menu{display:none;flex-direction:column;align-items:flex-end;margin-bottom:1.2rem;padding-right:.6rem}
+.w1-freecustom-copN .cop0-float__item{display:flex;align-items:center;justify-content:flex-end;margin-top:1rem;text-decoration:none}
+.w1-freecustom-copN .cop0-float__item:hover{opacity:.9}
+.w1-freecustom-copN .cop0-float__label{margin-right:.8rem;padding:.8rem 1.4rem;border:.2rem solid #fff;border-radius:2rem;background:#1e293b;color:#fff;font-size:1.4rem;font-weight:700;line-height:1.3;white-space:nowrap;box-shadow:0 .4rem 1.4rem rgba(0,0,0,.35)}
+.w1-freecustom-copN .cop0-float__icon{display:flex;align-items:center;justify-content:center;width:4.4rem;height:4.4rem;border:.3rem solid #fff;border-radius:50%;color:#fff;font-size:1.8rem;box-shadow:0 .4rem 1.4rem rgba(0,0,0,.35)}
+.w1-freecustom-copN .cop0-float__icon--call{background:#16803d}
+.w1-freecustom-copN .cop0-float__icon--zalo{background:#005fc8;font-size:1.2rem;font-weight:700}
+.w1-freecustom-copN .cop0-float__icon--form{background:#c2410c}
+.w1-freecustom-copN .cop0-float__btn{display:flex;align-items:center;justify-content:center;width:6.2rem;height:6.2rem;padding:0;border:.4rem solid #fff;border-radius:50%;background:#16803d;color:#fff;font-size:2.6rem;cursor:pointer;box-shadow:0 0 0 .3rem rgba(22,128,61,.35),0 .6rem 1.6rem rgba(0,0,0,.3)}
+.w1-freecustom-copN .cop0-float__btn:hover{background:#0f642f}
+.w1-freecustom-copN .cop0-float__close{display:none}
+.w1-freecustom-copN .cop0-float__menu--js-open{display:flex}
+.w1-freecustom-copN .cop0-float__close--js-on{display:inline-block}
+.w1-freecustom-copN .cop0-float__open--js-off{display:none}
+@media (min-width:801px){.w1-freecustom-copN .cop0-float{bottom:11rem}}
+</style>
+<div class="cop0-float"><div class="cop0-float__menu"><a class="cop0-float__item ws1Link" href="tel:0933000870" aria-label="Gọi 0933 000 870"><span class="cop0-float__label allowedit">Gọi 0933 000 870</span><span class="cop0-float__icon cop0-float__icon--call"><i class="fas fa-phone-alt"></i></span></a><a class="cop0-float__item ws1Link" href="https://zalo.me/0933000870" target="_blank" rel="nofollow noopener" aria-label="Chat Zalo 0933 000 870"><span class="cop0-float__label allowedit">Chat Zalo</span><span class="cop0-float__icon cop0-float__icon--zalo">Zalo</span></a><a class="cop0-float__item cop0-float__register ws1Link" href="tel:0933000870" aria-label="Đăng ký tư vấn"><span class="cop0-float__label allowedit">Đăng ký tư vấn</span><span class="cop0-float__icon cop0-float__icon--form"><i class="fas fa-file-signature"></i></span></a></div><button type="button" class="cop0-float__btn" aria-label="Liên hệ tư vấn" aria-expanded="false"><i class="cop0-float__open fas fa-phone-alt"></i><i class="cop0-float__close fas fa-times"></i></button></div>
+<script>
+(function () {
+  var S = new WeakMap();
+  function toForm() {
+    var f = document.querySelector('.form-cop7');
+    if (!f) { return false; }
+    f.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    var i = f.querySelector('.form-cop7-phone');
+    if (i) { setTimeout(function () { try { i.focus({ preventScroll: true }); } catch (err) { i.focus(); } }, 600); }
+    return true;
+  }
+  function setOpen(root, open) {
+    var m = root.querySelector('.cop0-float__menu'), o = root.querySelector('.cop0-float__open'), c = root.querySelector('.cop0-float__close');
+    if (m) { m.classList.toggle('cop0-float__menu--js-open', open); }
+    if (o) { o.classList.toggle('cop0-float__open--js-off', open); }
+    if (c) { c.classList.toggle('cop0-float__close--js-on', open); }
+    var b = root.querySelector('.cop0-float__btn');
+    if (b) { b.setAttribute('aria-expanded', open ? 'true' : 'false'); }
+  }
+  function init() {
+    document.querySelectorAll('.cop0-float').forEach(function (root) {
+      if (S.has(root)) { return; }
+      var onClick = function (e) {
+        if (e.target.closest('.cop0-float__btn')) { var m = root.querySelector('.cop0-float__menu'); setOpen(root, !!m && !m.classList.contains('cop0-float__menu--js-open')); return; }
+        if (e.target.closest('.cop0-float__register') && toForm()) { e.preventDefault(); setOpen(root, false); }
+      };
+      var onDoc = function (e) { if (!root.contains(e.target)) { setOpen(root, false); } };
+      var onKey = function (e) { if (e.key === 'Escape') { setOpen(root, false); } };
+      root.addEventListener('click', onClick);
+      document.addEventListener('click', onDoc);
+      document.addEventListener('keydown', onKey);
+      S.set(root, { onClick: onClick, onDoc: onDoc, onKey: onKey });
+      setOpen(root, false);
+    });
+  }
+  function destroy() {
+    document.querySelectorAll('.cop0-float').forEach(function (root) {
+      var h = S.get(root);
+      if (!h) { return; }
+      root.removeEventListener('click', h.onClick);
+      document.removeEventListener('click', h.onDoc);
+      document.removeEventListener('keydown', h.onKey);
+      S.delete(root);
+    });
+  }
+  if (window.cop0Float && window.cop0Float.destroy) { window.cop0Float.destroy(); }
+  window.cop0Float = { init: init, destroy: destroy };
+  if (document.readyState === 'loading') { document.addEventListener('DOMContentLoaded', init); } else { init(); }
+})();
+</script>

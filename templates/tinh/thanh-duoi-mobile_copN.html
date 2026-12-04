@@ -1,0 +1,52 @@
+<input type="hidden" class="display-none preventedit" data-ws1light1class="w1-freecustom-copN">
+<style>
+.w1-freecustom-copN .cop0-mbar-space{display:none;height:6.4rem}
+.w1-freecustom-copN .cop0-mbar{display:none;position:fixed;left:0;right:0;bottom:0;z-index:2;background:#fff;box-shadow:0 -.2rem 1.2rem rgba(0,0,0,.12);padding-bottom:env(safe-area-inset-bottom)}
+.w1-freecustom-copN .cop0-mbar__top{display:flex;flex-direction:column;align-items:center;justify-content:center;width:25%;height:6.4rem;color:#464646;text-decoration:none;-webkit-tap-highlight-color:rgba(0,0,0,0)}
+.w1-freecustom-copN .cop0-mbar__call{display:flex;flex-direction:column;align-items:center;justify-content:center;width:25%;height:6.4rem;background:#f27024;color:#fff;text-decoration:none;-webkit-tap-highlight-color:rgba(0,0,0,0)}
+.w1-freecustom-copN .cop0-mbar__zalo{display:flex;flex-direction:column;align-items:center;justify-content:center;width:25%;height:6.4rem;color:#0068ff;text-decoration:none;-webkit-tap-highlight-color:rgba(0,0,0,0)}
+.w1-freecustom-copN .cop0-mbar__reg{display:flex;flex-direction:column;align-items:center;justify-content:center;width:25%;height:6.4rem;color:#f27024;text-decoration:none;-webkit-tap-highlight-color:rgba(0,0,0,0)}
+.w1-freecustom-copN .cop0-mbar__top:active{background:#f5f5f5}
+.w1-freecustom-copN .cop0-mbar__zalo:active{background:#f5f5f5}
+.w1-freecustom-copN .cop0-mbar__reg:active{background:#f5f5f5}
+.w1-freecustom-copN .cop0-mbar__call:active{background:#dc5f19}
+.w1-freecustom-copN .cop0-mbar__icon{margin-bottom:.5rem;font-size:2rem;line-height:1;color:inherit}
+.w1-freecustom-copN .cop0-mbar__label{font-size:1.3rem;font-weight:600;line-height:1.2;color:inherit}
+@media (max-width:800px){.w1-freecustom-copN .cop0-mbar-space{display:block}.w1-freecustom-copN .cop0-mbar{display:flex}}
+</style>
+<div class="cop0-mbar-space"></div><nav class="cop0-mbar" aria-label="Liên hệ nhanh"><a class="cop0-mbar__top ws1Link" href="#"><i class="cop0-mbar__icon fas fa-arrow-up"></i><span class="cop0-mbar__label allowedit">Đầu trang</span></a><a class="cop0-mbar__call ws1Link" href="tel:0933000870"><i class="cop0-mbar__icon fas fa-phone-alt"></i><span class="cop0-mbar__label allowedit">Gọi ngay</span></a><a class="cop0-mbar__zalo ws1Link" href="https://zalo.me/0933000870" target="_blank" rel="nofollow noopener"><i class="cop0-mbar__icon fas fa-comment-dots"></i><span class="cop0-mbar__label allowedit">Zalo</span></a><a class="cop0-mbar__reg ws1Link" href="tel:0933000870"><i class="cop0-mbar__icon fas fa-file-signature"></i><span class="cop0-mbar__label allowedit">Đăng ký</span></a></nav>
+<script>
+(function () {
+  var S = new WeakMap();
+  function toForm() {
+    var f = document.querySelector('.form-cop7');
+    if (!f) { return false; }
+    f.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    var i = f.querySelector('.form-cop7-phone');
+    if (i) { setTimeout(function () { try { i.focus({ preventScroll: true }); } catch (err) { i.focus(); } }, 600); }
+    return true;
+  }
+  function init() {
+    document.querySelectorAll('.cop0-mbar').forEach(function (bar) {
+      if (S.has(bar)) { return; }
+      var onClick = function (e) {
+        if (e.target.closest('.cop0-mbar__top')) { e.preventDefault(); window.scrollTo({ top: 0, behavior: 'smooth' }); return; }
+        if (e.target.closest('.cop0-mbar__reg') && toForm()) { e.preventDefault(); }
+      };
+      bar.addEventListener('click', onClick);
+      S.set(bar, onClick);
+    });
+  }
+  function destroy() {
+    document.querySelectorAll('.cop0-mbar').forEach(function (bar) {
+      var h = S.get(bar);
+      if (!h) { return; }
+      bar.removeEventListener('click', h);
+      S.delete(bar);
+    });
+  }
+  if (window.cop0Mbar && window.cop0Mbar.destroy) { window.cop0Mbar.destroy(); }
+  window.cop0Mbar = { init: init, destroy: destroy };
+  if (document.readyState === 'loading') { document.addEventListener('DOMContentLoaded', init); } else { init(); }
+})();
+</script>
