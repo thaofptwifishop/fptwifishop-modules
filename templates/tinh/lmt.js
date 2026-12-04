@@ -27,8 +27,8 @@
     var p = root.querySelector('.lmt__popup');
     if (!p) { return false; }
     var nm = card ? card.querySelector('.lmt__name') : null, pr = card ? card.querySelector('.lmt__price') : null;
-    var plan = nm ? nm.textContent.trim() + (pr ? ' - ' + pr.textContent.trim() + '/tháng' : '') : '';
-    var area = st.ward ? st.prov + ' - ' + st.ward : st.prov;
+    var plan = nm ? nm.textContent.trim() + (pr && !card.classList.contains('lmt__card--js-wait') ? ' - ' + pr.textContent.trim() + '/tháng' : '') : '';
+    var area = place(st);
     var g = p.querySelector('[data-formname="goicuoc"]'), t = p.querySelector('[data-formname="tinhthanh"]');
     if (g) { g.value = plan || g.defaultValue; }
     if (t) { t.value = area; }
@@ -40,19 +40,22 @@
     checkForm(root, st, false);
     return true;
   }
+  function place(st) { return st.ward ? st.prov + ' - ' + st.ward : (st.reg >= 0 ? st.prov + ' - khu vực ' + st.regions[st.reg].name : st.prov); }
   function render(root, st) {
-    var g = st.group;
+    var g = st.group, wait = !g && st.reg >= 0, codes = wait ? st.regions[st.reg].codes : [];
     var where = root.querySelector('.lmt__where-name');
-    if (where) { where.textContent = st.ward ? st.prov + ' - ' + st.ward : st.prov; }
+    if (where) { where.textContent = place(st) + (wait ? ' (chọn phường / xã để xem giá)' : ''); }
+    st.regions.forEach(function (r, i) { r.el.classList.toggle('lmt__region--js-on', i === st.reg); r.el.setAttribute('aria-pressed', i === st.reg ? 'true' : 'false'); });
     var cur = root.querySelector('.lmt__picker-cur');
     if (cur) { cur.textContent = st.ward || 'Chọn phường / xã của bạn'; }
     root.querySelectorAll('.lmt__card').forEach(function (card) {
       var v = null;
-      card.querySelectorAll('.lmt__p').forEach(function (p) { var c = p.getAttribute('data-code'); if (c === 'all' || c === g) { v = p.textContent.trim(); } });
+      card.querySelectorAll('.lmt__p').forEach(function (p) { var c = p.getAttribute('data-code'); if (c === 'all' || c === g || (wait && codes.indexOf(c) >= 0)) { v = p.textContent.trim(); } });
       card.classList.toggle('display-none', !v);
+      card.classList.toggle('lmt__card--js-wait', !!v && wait);
       if (!v) { return; }
       var pr = card.querySelector('.lmt__price');
-      if (pr) { pr.textContent = money(v); }
+      if (pr) { pr.textContent = wait ? 'Chọn phường để xem giá' : money(v); pr.classList.toggle('lmt__price--js-wait', wait); }
     });
     root.querySelectorAll('.lmt__sec').forEach(function (sec) {
       sec.classList.toggle('display-none', !sec.querySelector('.lmt__card:not(.display-none)'));
@@ -78,14 +81,14 @@
   function fillWards(root, st, q) {
     var ul = root.querySelector('.lmt__wards');
     if (!ul) { return; }
-    var tk = terms(q), html = listWards(st, tk, true);
-    if (!html && tk.length) { html = listWards(st, tk, false); }
+    var tk = terms(q), scope = !tk.length && st.reg >= 0 ? st.regions[st.reg].codes : null, html = listWards(st, tk, true, scope);
+    if (!html && tk.length) { html = listWards(st, tk, false, null); }
     ul.innerHTML = html || NONE;
   }
-  function listWards(st, tk, ph) {
+  function listWards(st, tk, ph, scope) {
     var top = '', rest = '', n = 0;
     st.wards.forEach(function (w) {
-      if (n >= 200) { return; }
+      if (n >= 200 || (scope && scope.indexOf(w[1]) < 0)) { return; }
       var note = '';
       if (tk.length && !hit(tk, w[3], ph)) {
         var o = null, dOnly = false;
@@ -103,11 +106,23 @@
     });
     return top + rest;
   }
+  function setRegion(root, st, i) {
+    if (i < 0) { return; }
+    st.reg = i;
+    st.ward = '';
+    st.group = st.regions[i].def;
+    render(root, st);
+    var s = root.querySelector('.lmt__search');
+    if (s) { s.value = ''; }
+    fillWards(root, st, '');
+    if (window.history && history.replaceState) { var u = new URL(location.href); if (u.searchParams.has('phuong')) { u.searchParams.delete('phuong'); history.replaceState(null, '', u.toString()); } }
+  }
   function pick(root, st, name, push) {
     var hit = null;
     st.wards.forEach(function (w) { if (!hit && (w[0] === name || w[2] === name)) { hit = w; } });
     st.ward = hit ? hit[0] : '';
-    st.group = hit ? hit[1] : st.def;
+    if (hit) { st.regions.forEach(function (r, i) { if (r.codes.indexOf(hit[1]) >= 0) { st.reg = i; } }); }
+    st.group = hit ? hit[1] : (st.reg >= 0 ? st.regions[st.reg].def : st.def);
     render(root, st);
     if (push && window.history && history.replaceState) {
       var u = new URL(location.href);
@@ -122,6 +137,12 @@
       root.querySelectorAll('.lmt__group').forEach(function (li) {
         var c = li.getAttribute('data-code');
         li.textContent.split(';').forEach(function (w) { w = w.trim(); if (w) { st.wards.push([w, c]); } });
+      });
+      st.regions = [];
+      st.reg = -1;
+      root.querySelectorAll('.lmt__region').forEach(function (li, i) {
+        st.regions.push({ el: li, codes: (li.getAttribute('data-code') || '').split(','), def: li.getAttribute('data-def') || '', name: li.getAttribute('data-value') || '' });
+        if (li.classList.contains('lmt__region--js-on')) { st.reg = i; }
       });
       st.olds = {};
       root.querySelectorAll('.lmt__old').forEach(function (li) {
@@ -141,6 +162,9 @@
       var dt = root.querySelector('.lmt__picker');
       if (dt) { dt.open = false; }
       var onClick = function (e) {
+        var rg = e.target.closest('.lmt__region');
+        if (rg) { setRegion(root, st, st.regions.map(function (r) { return r.el; }).indexOf(rg)); if (dt) { dt.open = false; } return; }
+        if (e.target.closest('.lmt__price--js-wait') && dt) { dt.open = true; fillWards(root, st, ''); var bar = root.querySelector('.lmt__bar'); if (bar) { bar.scrollIntoView({ block: 'center', behavior: 'smooth' }); } return; }
         var w = e.target.closest('.lmt__ward');
         if (w && w.getAttribute('data-value')) { pick(root, st, w.getAttribute('data-value'), true); if (dt) { dt.open = false; } var s = root.querySelector('.lmt__search'); if (s) { s.value = ''; } fillWards(root, st, ''); return; }
         if (e.target.closest('.lmt__overlay') || e.target.closest('.lmt__close')) { closePopup(root); return; }
@@ -157,6 +181,7 @@
       var onBlur = function (e) { if (e.target.classList && e.target.classList.contains('lmt-phone')) { st.touched = true; checkForm(root, st, false); } };
       var onKey = function (e) {
         if (e.key === 'Escape') { closePopup(root); return; }
+        if ((e.key === 'Enter' || e.key === ' ') && e.target.closest && e.target.closest('.lmt__region') && root.contains(e.target)) { e.preventDefault(); e.target.closest('.lmt__region').click(); return; }
         if (e.key === 'Enter' && e.target.closest && e.target.closest('.lmt__send') && e.target.classList.contains('lmt__send--js-off')) { e.preventDefault(); }
       };
       var onToggle = function () { var ul = root.querySelector('.lmt__wards'); var s = root.querySelector('.lmt__search'); if (dt && dt.open && ul && !ul.children.length) { fillWards(root, st, s ? s.value : ''); } };

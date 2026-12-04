@@ -2,6 +2,35 @@
  "slug": "ho-chi-minh",
  "ten": "TP. Hồ Chí Minh",
  "mac_dinh": "N12",
+ "vung": [
+  {
+   "nhan": "TP.HCM",
+   "ten": "TP.HCM cũ",
+   "nhom": [
+    "N9",
+    "N13",
+    "N15"
+   ],
+   "gia": ""
+  },
+  {
+   "nhan": "Bình Dương",
+   "ten": "Bình Dương cũ",
+   "nhom": [
+    "N12"
+   ],
+   "gia": "N12"
+  },
+  {
+   "nhan": "Vũng Tàu",
+   "ten": "Vũng Tàu cũ",
+   "nhom": [
+    "N14"
+   ],
+   "gia": "N14"
+  }
+ ],
+ "vung_mac_dinh": 1,
  "nguon": "fpt.vn qua link am thaodd3-16, quét 03/12/2026 (data/gia-fptvn-hcm-*.json, binh-duong-cu)",
  "nhom": {
   "N9": {

@@ -63,6 +63,14 @@ def card(i, c, green):
 
 
 ten = D['ten']
+V = D.get('vung') or []
+VD = D.get('vung_mac_dinh', -1)
+if V:
+    assert V[VD]['gia'] == DEF
+regions = ('<ul class="lmt__regions">%s</ul>' % ''.join(
+    '<li class="lmt__region%s" data-code="%s" data-def="%s" data-value="%s" role="button" tabindex="0"><span class="lmt__region-text allowedit">%s</span></li>' % (
+        ' lmt__region--js-on' if i == VD else '', ','.join(v['nhom']), v['gia'], E(v['ten']), E(v['nhan'])) for i, v in enumerate(V))) if V else ''
+where = ten + (' - khu vực ' + V[VD]['ten'] if V else '')
 secs = ''
 for s in C['sec']:
     cards = ''.join(card(i, c, s.get('xanh')) for i, c in enumerate(s['the']))
@@ -74,7 +82,7 @@ groups = ''.join('<li class="lmt__group" data-code="%s" data-value="%s">%s</li>'
 body = ('<div class="lmt" data-code="%s" data-value="%s"><div class="lmt__container ws1DefaultWidth">'
         '<h2 class="lmt__title ws1Name">Bảng giá lắp mạng FPT %s</h2>'
         '<p class="lmt__intro ws1Des">Giá cước FPT khác nhau theo phường / xã. Chọn phường / xã của bạn để xem đúng giá gói Internet, Combo truyền hình, gói game thủ và doanh nghiệp.</p>'
-        '<div class="lmt__bar"><span class="lmt__bar-label allowedit">Bạn ở phường / xã nào?</span>'
+        '%s<div class="lmt__bar"><span class="lmt__bar-label allowedit">Bạn ở phường / xã nào?</span>'
         '<details class="lmt__picker"><summary class="lmt__picker-head"><span class="lmt__picker-cur">Chọn phường / xã của bạn</span><i class="lmt__picker-icon fas fa-chevron-down"></i></summary>'
         '<div class="lmt__box"><input type="text" class="lmt__search" placeholder="Gõ phường / xã, hoặc quận / huyện cũ..." autocomplete="off" aria-label="Tìm phường / xã"><ul class="lmt__wards"></ul></div></details></div>'
         '<p class="lmt__where"><span class="lmt__where-label allowedit">Đang xem giá ở</span> <span class="lmt__where-name">%s</span></p>'
@@ -94,7 +102,7 @@ body = ('<div class="lmt" data-code="%s" data-value="%s"><div class="lmt__contai
         '<div class="lmt__sendbox"><a class="lmt__send ws1GeneralFormSendBtn ws1Link" href="/thank-you"><span class="lmt__send-text allowedit">GỬI ĐĂNG KÝ</span></a></div></div>'
         '<a class="lmt__pcall ws1Link" href="tel:0933000870"><span class="lmt__pcall-text allowedit">Hoặc gọi ngay 0933 000 870</span></a>'
         '</div></div>'
-        '</div>') % (DEF, E(ten), E(ten), E(ten), groups, olds, tabs, secs, E(ten))
+        '</div>') % (DEF, E(ten), E(ten), regions, E(where), groups, olds, tabs, secs, E(ten))
 
 css = open(os.path.join(T, 'lmt.css')).read()
 js = open(os.path.join(T, 'lmt.js')).read()
