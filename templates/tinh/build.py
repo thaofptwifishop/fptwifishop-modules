@@ -17,13 +17,17 @@ def items(lst, cls, fn):
 
 
 def card(i, c, green):
-    if 'gia' in c:
+    if c['ma'] in D.get('goi_bao_gia', []):
+        prices = [('all', 0)]
+    elif 'gia' in c:
         prices = [('all', c['gia'])]
     else:
         prices = [(g, G[g]['gia'][c['ma']]) for g in G if c['ma'] in G[g]['gia']]
     if not prices:
         return ''
-    shown = dict(prices).get('all') or dict(prices).get(DEF)
+    shown = dict(prices).get('all')
+    if shown is None:
+        shown = dict(prices).get(DEF)
     feats = []
     for f in c['dt']:
         feats += C['km'] if f == 'KM' else [f]
@@ -57,9 +61,9 @@ def card(i, c, green):
             '<ul class="lmt__feats">%s</ul><ul class="lmt__prices display-none">%s</ul>'
             '<a class="lmt__btn-reg ws1Link" href="tel:0933000870"><span class="lmt__btn-text allowedit">Đăng ký ngay</span></a>'
             '<a class="lmt__btn-zalo ws1Link" href="https://zalo.me/0933000870" target="_blank" rel="nofollow noopener"><span class="lmt__btn-text allowedit">Tư vấn qua Zalo</span></a>'
-            '</div></li>') % (' ws1NoDelete' if i == 0 else '', ' display-none' if not shown else '', E(c['ma']),
+            '</div></li>') % (' ws1NoDelete' if i == 0 else '', ' display-none' if shown is None else '', E(c['ma']),
                               head, body_badge, E(c['ten']),
-                              money(shown) if shown else '', E(c['down']), E(c['up']), fl, pl)
+                              ('Gọi báo giá' if shown == 0 else money(shown)) if shown is not None else '', E(c['down']), E(c['up']), fl, pl)
 
 
 ten = D['ten']

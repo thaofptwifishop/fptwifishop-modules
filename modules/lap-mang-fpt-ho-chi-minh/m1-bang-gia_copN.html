@@ -131,7 +131,7 @@
     var p = root.querySelector('.lmt__popup');
     if (!p) { return false; }
     var nm = card ? card.querySelector('.lmt__name') : null, pr = card ? card.querySelector('.lmt__price') : null;
-    var plan = nm ? nm.textContent.trim() + (pr && !card.classList.contains('lmt__card--js-wait') ? ' - ' + pr.textContent.trim() + '/tháng' : '') : '';
+    var plan = nm ? nm.textContent.trim() + (pr && !card.classList.contains('lmt__card--js-wait') && !card.classList.contains('lmt__card--js-call') ? ' - ' + pr.textContent.trim() + '/tháng' : '') : '';
     var area = place(st);
     var g = p.querySelector('[data-formname="goicuoc"]'), t = p.querySelector('[data-formname="tinhthanh"]');
     if (g) { g.value = plan || g.defaultValue; }
@@ -159,7 +159,9 @@
       card.classList.toggle('lmt__card--js-wait', !!v && wait);
       if (!v) { return; }
       var pr = card.querySelector('.lmt__price');
-      if (pr) { pr.textContent = wait ? 'Chọn phường để xem giá' : money(v); pr.classList.toggle('lmt__price--js-wait', wait); }
+      var call = !wait && v === '0';
+      card.classList.toggle('lmt__card--js-call', call);
+      if (pr) { pr.textContent = wait ? 'Chọn phường để xem giá' : call ? 'Gọi báo giá' : money(v); pr.classList.toggle('lmt__price--js-wait', wait); }
     });
     root.querySelectorAll('.lmt__sec').forEach(function (sec) {
       sec.classList.toggle('display-none', !sec.querySelector('.lmt__card:not(.display-none)'));
