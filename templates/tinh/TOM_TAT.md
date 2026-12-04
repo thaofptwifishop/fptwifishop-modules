@@ -33,7 +33,7 @@ Hôm nay làm: cop446 Sky An Tâm 7 (giá theo vùng + form mới).
 - Lưu ý nhóm giá fpt.vn không theo "nội/ngoại thành": Q5, Q6, Q8, Gò Vấp, Bình Tân ở nhóm Sky 205k; Q10, Q11 ở nhóm 265k; Tân Phú, TP Thủ Đức, Cần Giờ bị chia 2 nhóm. Vũng Tàu cũ không bán Sky F2/F3.
 
 ## Việc tiếp theo (từng module)
-1. cop446 Sky An Tâm 7: CHỜ Thao báo giá ở nội thành / ngoại thành / Vũng Tàu cũ (BD: 205k 1 cam, 245k từ 2 cam). Nút đang trỏ `#dang-ky-camera` không tồn tại → chuyển sang popup form mới, giá theo ô vùng/phường như cop464.
+1. (LÀM SAU – Thao hoãn 04/12) cop446 Sky An Tâm 7: chưa có trên /bang-gia-fpt (Thao chưa thêm). Thao nói giá An Tâm ngoại thành = "combo V.VIP + 10k" nhưng chưa rõ combo nào, giá từ 2 cam, nội thành/Vũng Tàu, và BD 205k/245k không khớp quy tắc đó → hỏi lại khi làm. Nút đang trỏ `#dang-ky-camera` không tồn tại → chuyển popup form mới.
 2. cop452 "Để lại số" đang dùng form cũ → chuyển form mới.
 3. Combo Lux 500/800 V.VIP (830k/1.030k) không có trên /bang-gia-fpt: CHỜ Thao chọn (A) giữ + thêm vào /bang-gia-fpt hay (B) đổi sang Internet Lux 500/800 (800k/1.000k). Kèm: ảnh Combo Lux 800 chưa có, Lux 500 đang dùng ảnh Internet Lux500; dòng "Phù hợp nhà 1 trệt 3 lầu" của Sky F3; SpeedX1 ở nhóm Game thủ.
 4. Thao tự làm: ảnh đại diện trang (ô Img trong Sửa trang → og:image đang trỏ trang chủ); cân nhắc Metatitle (đang là tên trang viết thường "lắp mạng fpt hồ chí minh").
