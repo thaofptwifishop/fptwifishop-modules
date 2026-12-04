@@ -58,8 +58,9 @@ for c in the:
             c['gia'] = moi
         continue
     for g, grp in D['nhom'].items():
-        if g in B[ma]:
-            moi = B[ma][g]
+        gb = grp.get('ma_bgf', g)
+        if gb in B[ma]:
+            moi = B[ma][gb]
         elif 'all' in B[ma]:
             moi = B[ma]['all']
         else:
