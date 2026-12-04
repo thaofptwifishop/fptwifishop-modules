@@ -10,6 +10,8 @@ Module Light cho fptwifishop.vn
   - mẫu: `templates/<loại>/` (m*.html có `{{BODY}}`, `shared.json` = danh mục thiết bị, nút nhanh, FAQ chung)
   - sửa CSS/khung → sửa mẫu, sinh lại mọi trang cùng loại; sửa nội dung 1 trang → sửa `data/<slug>.json`
 
+- Trang tỉnh `/lap-mang-fpt-<tinh>`: `python3 templates/tinh/build.py data/tinh-<tinh>.json` → `modules/lap-mang-fpt-<tinh>/m1-bang-gia_copN.html` (bảng giá chọn phường + popup form ws1GeneralForm mẫu đã chốt; thẻ gói ở `templates/tinh/cards.json`)
+
 ## Tin tức
 - `tin-tuc/QUY_TAC.md` – quy tắc viết bài; `tin-tuc/danh-sach.json` – tiêu đề, mô tả, URL từng bài; `tin-tuc/bai/<slug>.html` – nội dung dán vào Light
 - `node tools/check-bai.js [file]` – chấm bài (không tham số: chấm hết)

@@ -63,7 +63,20 @@ body = ('<div class="lmt" data-code="%s" data-value="%s"><div class="lmt__contai
         '<ul class="lmt__groups display-none">%s</ul>'
         '<ul class="lmt__tabs">%s</ul>%s'
         '<p class="lmt__note allowedit">Phí hoà mạng 300.000đ, công lắp đặt không tính phí, không đặt cọc, cước trả sau từng tháng. Giá và khuyến mãi theo chính sách FPT Telecom từng thời điểm, gọi hoặc nhắn Zalo 0933 000 870 để được báo giá chính xác tại địa chỉ của bạn.</p>'
-        '</div></div>') % (DEF, E(ten), E(ten), E(ten), groups, tabs, secs)
+        '</div>'
+        '<div class="lmt__popup"><div class="lmt__overlay"></div><div class="lmt__pbox">'
+        '<div class="lmt__close" aria-label="Đóng"><i class="lmt__close-icon fas fa-times"></i></div>'
+        '<div class="lmt__ptitle allowedit">Đăng ký gói cước</div><div class="lmt__pplan"></div><div class="lmt__parea"></div>'
+        '<div class="lmt__form ws1GeneralForm">'
+        '<input type="text" class="lmt__hidden ws1GeneralFormInput" data-formname="goicuoc" value="Đăng ký tư vấn gói cước" tabindex="-1" autocomplete="off">'
+        '<input type="text" class="lmt__hidden ws1GeneralFormInput" data-formname="tinhthanh" value="%s" tabindex="-1" autocomplete="off">'
+        '<div class="lmt__field ws1adsitem ws1NoDelete"><input class="lmt__input ws1GeneralFormInput" type="text" placeholder="Họ và tên" autocomplete="off" data-formname="hoten"></div>'
+        '<div class="lmt__field ws1adsitem"><input class="lmt__input ws1GeneralFormInput lmt-phone" type="tel" inputmode="tel" maxlength="12" placeholder="Số điện thoại" autocomplete="off" data-formname="dienthoai">'
+        '<div class="lmt__err allowedit">Số điện thoại chưa đúng (10 số, bắt đầu bằng 0)</div></div>'
+        '<div class="lmt__sendbox"><a class="lmt__send ws1GeneralFormSendBtn ws1Link" href="/thank-you"><span class="lmt__send-text allowedit">GỬI ĐĂNG KÝ</span></a></div></div>'
+        '<a class="lmt__pcall ws1Link" href="tel:0933000870"><span class="lmt__pcall-text allowedit">Hoặc gọi ngay 0933 000 870</span></a>'
+        '</div></div>'
+        '</div>') % (DEF, E(ten), E(ten), E(ten), groups, tabs, secs, E(ten))
 
 css = open(os.path.join(T, 'lmt.css')).read()
 js = open(os.path.join(T, 'lmt.js')).read()
