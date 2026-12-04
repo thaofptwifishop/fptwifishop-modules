@@ -3,7 +3,7 @@
 ---- COPY TỪ ĐÂY VÀO CHAT MỚI ----
 kết nối repo. Làm tiếp trang tỉnh /lap-mang-fpt-ho-chi-minh.
 Đọc trước: templates/tinh/TOM_TAT.md và README.md trong repo (không cần đọc lại chat cũ).
-Hôm nay làm: (chọn 1) 3 form Bé AI/Zalo/Gọi gửi phường (cop459–461) / đưa code cop449,451,453,454 vào repo + dọn / cop453: A hoặc B / Combo Lux: A hoặc B / trang tỉnh khác: ...
+Hôm nay làm: việc 1–6 trong "Việc tiếp theo" (từng module một). cop451/cop454: ... · cop462: xoá / giữ
 ---- HẾT ----
 
 ## Đã chốt
@@ -36,10 +36,14 @@ Hôm nay làm: (chọn 1) 3 form Bé AI/Zalo/Gọi gửi phường (cop459–461
 - Nhóm giá fpt.vn không theo "nội/ngoại thành": Q5, Q6, Q8, Gò Vấp, Bình Tân ở nhóm Sky 205k; Q10, Q11 ở nhóm 265k; Tân Phú, TP Thủ Đức, Cần Giờ chia 2 nhóm. Vũng Tàu cũ không bán Sky F2/F3.
 - Mobile: Light tự dựng trang landing rộng 445px rồi thu nhỏ (meta viewport thứ 2) – của nền tảng, không phải lỗi module.
 
-## Việc tiếp theo (rà toàn trang 04/12, Thao đã đồng ý)
+## Việc tiếp theo (rà toàn trang 04/12, Thao đã trả lời 12:29)
 1. 3 form cop459 (Bé AI), cop460 (Zalo), cop461 (Gọi) chưa gửi tỉnh/phường → thêm ô ẩn tinhthanh "TP. Hồ Chí Minh - <Phường>" theo phường khách chọn ở cop464 (như cop452). Lấy code từ HTML trang thật (đừng đẩy qua chat) → repo → sửa → __ghPut. Giữ tên trường `phone` (Telegram đang đọc được).
-2. Đưa code cop449, 451, 453, 454 (có toForm) vào repo; dọn code thừa: ghi chú tiếng Việt trong cop453, đoạn mở form cũ w76 ở cả 4 module, link Font Awesome lặp (giữ 1).
-3. Làm script sinh hero (m0) + schema head từ data → tỉnh mới chỉ cần file data + bài SEO.
-4. Khi có trang tỉnh thứ 2: thêm khối "Khu vực khác" (link qua lại các trang tỉnh + /bang-gia-fpt).
-5. CHỜ Thao trả lời: banner cũng hiện trên điện thoại không? khuyến mãi "FPT khao lớn 30K FGold" còn chạy không? · cop453 ô "10.000+ khách hàng": (A) giữ module, thay bằng số chắc chắn đúng + bỏ 3 nút cuối, hay (B) bỏ hẳn module · mục "Nên bớt": xoá cop462; bỏ cop451 + cop454 (4 khối kêu gọi liền nhau); gộp hỏi đáp An Tâm vào cop450 · có thêm hàng "Thiết bị & camera" nhỏ trước footer không · Combo Lux 500/800: (A) giữ + thêm vào /bang-gia-fpt hay (B) đổi sang Internet Lux 500/800 (800k/1.000k); kèm ảnh Combo Lux 800 chưa có, dòng "Phù hợp nhà 1 trệt 3 lầu" của Sky F3, SpeedX1 ở nhóm Game thủ.
-6. Thao tự làm: xoá banner cũ cop134/cop135; Metatitle (đề xuất: "Lắp Mạng FPT Hồ Chí Minh – Giá Theo Phường, Lắp Trong Ngày", 58 ký tự); ảnh đại diện trang (og:image đang là trang chủ) – ảnh JPG 1200×630, điền ô Img trong Sửa trang.
+2. Gộp hỏi đáp An Tâm vào cop450 (Thao đồng ý): bỏ phần hỏi đáp trong cop446 (antam.json); chuyển 3 câu (có mất tiền camera không / An Tâm khác gì gói Sky lẻ trả trước 12 tháng – viết không ghi số tiền vì giá Sky theo phường / IQ4S hay Play4) sang cop450 (`m3-seo_copN.html`) + FAQPage trong `head/lap-mang-fpt-ho-chi-minh.html`; câu "giấy tờ" trùng cop450 → bỏ.
+3. cop453 (Thao chọn A): thay ô "10.000+ khách hàng" bằng thông tin không phải số khách (đề xuất "Trong ngày – có mạng ngay trong ngày ở TP.HCM, Bình Dương, Vũng Tàu cũ"); bỏ 3 nút cuối (ngay trên đã có form cop452). Đưa code cop453 vào repo trước.
+4. cop451 + cop454 (Thao đồng ý xoá) – NHƯNG cop451 chứa luôn nút gọi tròn nổi bên phải (cop0-float), cop454 chứa thanh dưới cùng mobile Đầu trang/Gọi ngay/Zalo/Đăng ký (cop0-mbar + cop0-mbar-space). CHỜ Thao chốt: đề xuất chỉ bỏ khối hiện (cop0-strip "Cần tư vấn nhanh?" và cop0-offer "Nhận thêm ưu đãi"), giữ 2 nút nổi (viết lại 2 module chỉ còn phần nổi, hoặc gộp vào 1 module).
+5. cop462: module chỉ có CSS chống treo mobile cho cop34/w13-support (module của /lap-mang-fpt, không có ở trang này), cao 0px nên trong trình sửa không thấy/không bấm chọn được. CHỜ Thao đồng ý xoá; muốn xoá phải làm nó hiện tạm (chèn CSS tạm vào khung trình sửa) rồi chọn → xoá.
+6. Thêm hàng nhỏ 4 ô "Thiết bị & camera" trước footer (Thao đồng ý): IQ4S → /camera-fpt-iq4s, Play 4 → /camera-fpt-play-4, Modem AX3000CV2 → /modem-fpt-ax3000cv2, Mesh → /modem-access-point-fpt; dùng ảnh thật lấy từ các trang đó, không tự thiết kế ảnh.
+7. Đưa code cop449, 451, 454 (có toForm) vào repo; dọn code thừa: ghi chú tiếng Việt cop453, đoạn mở form cũ w76, link Font Awesome lặp (giữ 1).
+8. Script sinh hero (m0) + schema head từ data → tỉnh mới chỉ cần file data + bài SEO. Khi có trang tỉnh thứ 2: khối "Khu vực khác".
+9. Combo Lux 500/800: CHỜ Thao chọn (A) giữ + thêm vào /bang-gia-fpt hay (B) đổi sang Internet Lux 500/800 (800k/1.000k); kèm ảnh Combo Lux 800 chưa có, dòng "Phù hợp nhà 1 trệt 3 lầu" của Sky F3, SpeedX1 ở nhóm Game thủ.
+10. Thao tự làm: xoá banner cũ cop134/cop135 (banner mới cop466 giữ như hiện tại: chỉ máy tính, khuyến mãi 30K FGold vẫn chạy); Metatitle "Lắp Mạng FPT Hồ Chí Minh – Giá Theo Phường, Lắp Trong Ngày" (Thao đồng ý); ảnh đại diện JPG 1200×630 → ô Img trong Sửa trang.
