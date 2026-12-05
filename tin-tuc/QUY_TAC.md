@@ -34,7 +34,7 @@ Bài là hướng dẫn, không phải trang bán hàng. Xưng "bạn". Mỗi b�
 
 ## Dán bài lên Light (1 lệnh, đã chạy 05/12 bài Hội Nghĩa id 246320)
 1. Commit + push bài, lấy SHA đầy đủ.
-2. Trình duyệt: mở `https://fptwifishop.vn/Light1Product/ManageProduct?type=blog&categoryID=0&take=100&nameSort=createDateDESC&name=<slug>`.
+2. Trình duyệt: mở `https://fptwifishop.vn/Light1Product/ManageProduct?type=blog&categoryID=0&take=100&nameSort=createDateDESC&name=<slug>`. Ô tìm kiếm lọc theo TÊN bài: nếu tên đã đổi khác slug thì `name=<1 từ trong tên>` (vd `name=SpeedX`), `__baiDan` vẫn tìm đúng dòng theo link /<slug>.
 3. 1 lệnh JS: nạp light-tools theo SHA (`eval(await (await fetch(raw/<SHA>/tools/light-tools.js)).text())`) → `await __baiDan('<slug>', SHA, {moTa:'...'})` (bỏ moTa nếu không đổi mô tả). Kết quả `live:true, h1:1, desc:true` là xong; tự sao lưu bản cũ, tự đồng ý hộp "lưu thay đổi".
 - Hoàn tác: mở form Sửa của bài → `__baiUndo('<slug>')`.
 - Không chụp màn hình, không bấm chuột; chỉ xem thêm khi kết quả báo lỗi.
