@@ -20,14 +20,14 @@ const short = s => s.length > 70 ? s.slice(0, 70) + '…' : s;
 function check(file) {
   const meta = LIST.find(x => x.file === path.basename(file)) || {};
   const src = fs.readFileSync(file, 'utf8');
-  const html = src.replace(/<!--[\s\S]*?-->/g, '');
+  const html = src.replace(/<!--[\s\S]*?-->/g, '').replace(/<script[\s\S]*?<\/script>/g, '');
   const body = text(html);
   const err = [], warn = [];
   const kw = (meta.keyword || '').toLowerCase();
 
   if (meta.title !== undefined) {
     const n = [...meta.title].length;
-    if (n < 50 || n > 60) err.push(`Tiêu đề ${n} ký tự (cần 50–60)`);
+    if ((n < 50 || n > 60) && !meta.giu_tieu_de) err.push(`Tiêu đề ${n} ký tự (cần 50–60)`);
     if (kw && !meta.title.toLowerCase().startsWith(kw)) warn.push('Tiêu đề không mở đầu bằng từ khoá');
     if (/[぀-ヿ一-鿿가-힯]/.test(meta.title)) err.push('Tiêu đề có chữ Trung/Nhật/Hàn');
   } else warn.push('Chưa có trong danh-sach.json');
@@ -95,7 +95,7 @@ function check(file) {
   const hasNguon = fs.existsSync(nguon);
   if (/\{GIA:/.test(src)) err.push('Còn thẻ {GIA:} chưa thay: chạy python3 tools/build-bai.py ' + path.basename(file, '.html'));
   const pt = hasNguon ? text(fs.readFileSync(nguon, 'utf8').replace(/\{GIA:[^}]+\}/g, ' ')) : body;
-  const fee = [CHUNG.phi_hoa_mang, CHUNG.phi_hoa_mang_wifi7];
+  const fee = [CHUNG.phi_hoa_mang, CHUNG.phi_hoa_mang_wifi7, CHUNG.giam_phi_online];
   const typed = (pt.match(/\d{1,3}(?:\.\d{3})+\s?(?:đ|đồng|vnđ)(?!\p{L})/giu) || []).filter(x => !fee.includes(parseInt(x.replace(/\D/g, ''))));
   const price = (pt.match(/chỉ còn|\d{2,3}\s?[kK](?!\p{L})|giảm còn/gu) || []).concat(typed);
   if (price.length) err.push('Giá gõ tay/giá sau giảm: ' + [...new Set(price)].join(', ') + ' — giá gói viết {GIA:MÃ@tinh} trong tin-tuc/nguon/');
