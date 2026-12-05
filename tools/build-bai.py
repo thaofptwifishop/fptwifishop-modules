@@ -5,6 +5,7 @@
 #   {GIA:<MA>@<tinh>/<noi>}         price at <noi> = group code (N13) or ward (phuong-tan-dinh | tan-dinh | Tân Định)
 #   {GIASO:...}                     same, plain number (schema)
 #   {BANG_GIA:<tinh>:<nhom>[:<noi>]} static price table, nhom = internet | combo | game | doanh-nghiep
+#   {THE_WIFI7:<tinh>[:<noi>]}      4 static Wi-Fi 7 cards (templates/tinh/wifi7.json), call + Zalo buttons
 import glob
 import html
 import json
@@ -15,6 +16,7 @@ import unicodedata
 
 R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 NGUON, BAI = os.path.join(R, 'tin-tuc', 'nguon'), os.path.join(R, 'tin-tuc', 'bai')
+W7 = json.load(open(os.path.join(R, 'templates', 'tinh', 'wifi7.json'), encoding='utf-8'))
 CARDS = json.load(open(os.path.join(R, 'templates', 'tinh', 'cards.json'), encoding='utf-8'))
 NHOM = {'internet': 'ca-nhan', 'combo': 'combo', 'game': 'game-thu', 'doanh-nghiep': 'doanh-nghiep'}
 COT4 = {'doanh-nghiep': 'Đặc điểm'}
@@ -113,6 +115,45 @@ def bang(arg):
             '<tbody>\n%s\n</tbody>\n</table>') % (th, COT4.get(p[1], 'Phù hợp'), '\n'.join(rows))
 
 
+def the_wifi7(arg):
+    p = [x.strip() for x in arg.split(':')]
+    if len(p) not in (1, 2):
+        raise ValueError('cu phap {THE_WIFI7:<tinh>[:<noi>]}')
+    D = tinh(p[0])
+    g, w, ws = noi(D, p[1] if len(p) == 2 else '')
+    G = D['nhom'][g]['gia']
+    bg = set(c['ma'] for c in W7['the']) if D.get('wifi7_bao_gia') else set(D.get('goi_bao_gia', []))
+    card = ('<div style="flex:1 1 280px;max-width:420px;display:flex;flex-direction:column;background:#fff;border:1px solid #eef0f5;'
+            'border-radius:24px;box-shadow:0 2px 24px -4px rgba(16,24,40,.08);overflow:hidden;box-sizing:border-box;">'
+            '<p style="margin:0;padding:14px 14px 10px;"><img src="%s" alt="%s" width="%d" height="%d" loading="lazy" '
+            'style="display:block;width:100%%;height:auto;border-radius:18px;"></p>'
+            '<div style="padding:0 16px;flex:1;">'
+            '<p style="margin:0;font-size:20px;line-height:1.4;font-weight:700;color:#191e67;">%s</p>'
+            '<p style="margin:4px 0 12px;">%s</p>'
+            '<p style="margin:0;padding:10px 12px;border-radius:14px;background:#f7f7f8;color:#191e67;font-size:14px;line-height:1.6;">'
+            'Tốc độ (Download / Upload)<br><strong>↓ %s &nbsp; ↑ %s</strong></p>'
+            '<ul style="margin:14px 0;padding:0 0 0 4px;list-style:none;">%s</ul></div>'
+            '<p style="margin:0;padding:4px 16px 20px;display:flex;justify-content:space-between;align-items:center;gap:10px;">'
+            '<a href="https://zalo.me/0933000870" target="_blank" rel="nofollow noopener" style="color:#232a85;font-size:14px;font-weight:600;'
+            'text-decoration:none;border-bottom:1px solid #d1d1d1;">Tư vấn Zalo</a>'
+            '<a href="tel:0933000870" style="display:inline-block;padding:12px 20px;border-radius:100px;background:#c8420c;'
+            'background-image:linear-gradient(180deg,#cf4a0e 0,#b83c09 100%%);box-shadow:0 6px 16px rgba(243,112,33,.45);color:#fff;'
+            'font-size:14px;font-weight:600;text-decoration:none;white-space:nowrap;">Đăng ký ngay</a></p></div>')
+    out = []
+    for c in W7['the']:
+        if c['ma'] in bg:
+            gia = '<span style="font-size:20px;font-weight:700;color:#c8420c;">Gọi báo giá</span>'
+        elif G.get(c['ma']):
+            gia = '<span style="font-size:24px;font-weight:700;color:#0062d6;">%s</span><span style="margin-left:4px;font-size:13px;color:#191e67;">/tháng</span>' % money(G[c['ma']])
+        else:
+            continue
+        li = ''.join('<li style="margin:0 0 6px;font-size:14px;line-height:1.5;color:#232a85;"><span style="color:#1f9d55;margin-right:8px;">✓</span>%s</li>' % E(f) for f in c['dt'])
+        out.append(card % (c['img'][0], E(c['img'][1]), c['img'][2], c['img'][3], E(c['ten']), gia, c['down'], c['up'], li))
+    if not out:
+        raise ValueError('%s: khong goi Wi-Fi 7 nao ban' % D['slug'])
+    return '<!--wf7--><div class="bai-wf7" style="display:flex;flex-wrap:wrap;gap:20px;justify-content:center;margin:20px 0;">%s</div><!--/wf7-->' % ''.join(out)
+
+
 def build(src):
     s = open(src, encoding='utf-8').read()
     loi = []
@@ -135,11 +176,12 @@ def build(src):
         return f
 
     out = re.sub(r'\{BANG_GIA:([^}]+)\}', sub('BANG_GIA', bang), s)
+    out = re.sub(r'\{THE_WIFI7:([^}]+)\}', sub('THE_WIFI7', the_wifi7), out)
     out = re.sub(r'\{GIA:([^}]+)\}', sub('GIA', one(money)), out)
     out = re.sub(r'\{GIASO:([^}]+)\}', sub('GIASO', one(str)), out)
-    loi += ['the chua ho tro: ' + x for x in re.findall(r'\{[A-Z_]+:[^}]*\}', out) if not x.startswith(('{GIA:', '{GIASO:', '{BANG_GIA:'))]
+    loi += ['the chua ho tro: ' + x for x in re.findall(r'\{[A-Z_]+:[^}]*\}', out) if not x.startswith(('{GIA:', '{GIASO:', '{BANG_GIA:', '{THE_WIFI7:'))]
     ts = set(m.split('/')[0].strip() for m in re.findall(r'\{GIA(?:SO)?:[^}@]+@([^}]+)\}', s))
-    ts |= set(m.strip() for m in re.findall(r'\{BANG_GIA:([^:}]+)', s))
+    ts |= set(m.strip() for m in re.findall(r'\{(?:BANG_GIA|THE_WIFI7):([^:}]+)', s))
     return out, loi, sorted(ts)
 
 
