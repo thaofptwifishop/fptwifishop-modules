@@ -15,7 +15,7 @@ Chat làm kế hoạch này chỉ gắn thư mục Mac "viet bai tin tuc" (khôn
 - Lấy từ `templates/tinh/HOI_TINH.md` (mục Mặc định) + `tin-tuc/QUY_TAC.md`. Skill seo-viet đang ghi 299.000đ → sai, nhắc Thao sửa skill.
 - check-bai.js + tinh.py: cảnh báo khi chữ lệch chung.json (vd "299.000đ", "tổng đài 0933").
 
-### 1. Giá 1 nguồn cho tin tức — code XONG 05/12 (`build-bai.py`, `dong-bo-tat-ca.py`, check-bai chặn giá gõ tay; chạy thật 14 tỉnh: lệch 0). Dán thử XONG 05/12: /lap-mang-fpt-hoi-nghia (id 246320) – chờ Thao duyệt trước khi dán bài khác
+### 1. Giá 1 nguồn cho tin tức — code XONG 05/12 (`build-bai.py`, `dong-bo-tat-ca.py`, check-bai chặn giá gõ tay; chạy thật 14 tỉnh: lệch 0). Dán thử XONG 05/12: /lap-mang-fpt-hoi-nghia (id 246320); dán bằng 1 lệnh `__baiDan` (xem tin-tuc/QUY_TAC.md)
 - Nguồn: /bang-gia-fpt → `data/tinh-<tinh>.json` (đã có, `tools/dong-bo-gia.py`).
 - Bài tin tức viết `{GIA:<MÃ>@<tinh>}` (vd `{GIA:SKY@ho-chi-minh}`, nhóm mặc định của tỉnh) – file nguồn `tin-tuc/nguon/<slug>.html`, build ra `tin-tuc/bai/<slug>.html` (số thật). check-bai.js báo lỗi nếu bài có giá gõ tay.
 - Lệnh "đồng bộ giá": cập nhật data tỉnh → build lại trang tỉnh + mọi bài có `{GIA:` → liệt kê trang/bài cần dán lại.
@@ -29,6 +29,10 @@ Chat làm kế hoạch này chỉ gắn thư mục Mac "viet bai tin tuc" (khôn
 - Mỗi trang: url, loai (tinh | tin-tuc | landing | san-pham), tinh, tu_khoa_chinh, ads (có làm trang đích QC không).
 - Nguồn: 14 trang tỉnh (TOM_TAT tỉnh), `tin-tuc/danh-sach.json`, sitemap fptwifishop.vn (358 URL, tải trên Mac bằng curl).
 - Dùng: sinh khối "Khu vực khác" (link chéo các trang tỉnh – việc chờ ở TOM_TAT tỉnh), kiểm trùng chủ đề khi chọn bài mới.
+
+## Việc chờ
+- Bài phường ngoài nhóm mặc định của tỉnh: thêm cú pháp giá theo phường cho build-bai.py trước khi viết.
+- Skill seo-viet ghi 299.000đ: Thao tự sửa.
 
 ## Chưa làm (để sau)
 - 5 bot 247 lên repo: KHÔNG (có token). 6 `data/ads.json`: chưa chốt. 7 file mục lục gốc: chưa chốt.

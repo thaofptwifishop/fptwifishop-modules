@@ -32,11 +32,12 @@ Bài là hướng dẫn, không phải trang bán hàng. Xưng "bạn". Mỗi b�
 - Liên hệ lắp mới: `<a href="tel:0933000870">0933 000 870</a>` (gọi/Zalo) đúng 2 lần: giữa bài + kết luận.
 - Khách đang dùng FPT (báo hỏng, nâng gói, thêm dịch vụ, chuyển địa điểm): tổng đài 1900 6600 hoặc /hi-fpt.
 
-## Dán bài lên Light (thử 05/12, bài Hội Nghĩa id 246320)
-- Không sửa trong EditViewLight (module w47-blogdetail). Vào `/Light1Product/ManageProduct?type=blog&name=<tiêu đề>` → nút Sửa của `tr[data-id]`.
-- Lưu bản cũ: `localStorage['__subBak_<slug>'] = #Sub.value`. Nội dung mới lấy từ raw GitHub theo SHA → gán CẢ `div.mn1Content` (div dài nhất) innerHTML VÀ `textarea#Sub` value, phát input/change.
-- `window.confirm=()=>true` (Light hỏi "lưu toàn bộ thay đổi?") → bấm CHUỘT THẬT nút tròn CẬP NHẬT góc trái dưới (JS click/ref ngoài khung không ăn) → chờ ~8s, fetch trang thật kiểm H1/H2/giá.
-- Ô "Mô tả" (meta) và tên tin tức nằm cùng form: không đụng nếu Thao không yêu cầu.
+## Dán bài lên Light (1 lệnh, đã chạy 05/12 bài Hội Nghĩa id 246320)
+1. Commit + push bài, lấy SHA đầy đủ.
+2. Trình duyệt: mở `https://fptwifishop.vn/Light1Product/ManageProduct?type=blog&categoryID=0&take=100&nameSort=createDateDESC&name=<slug>`.
+3. 1 lệnh JS: nạp light-tools theo SHA (`eval(await (await fetch(raw/<SHA>/tools/light-tools.js)).text())`) → `await __baiDan('<slug>', SHA, {moTa:'...'})` (bỏ moTa nếu không đổi mô tả). Kết quả `live:true, h1:1, desc:true` là xong; tự sao lưu bản cũ, tự đồng ý hộp "lưu thay đổi".
+- Hoàn tác: mở form Sửa của bài → `__baiUndo('<slug>')`.
+- Không chụp màn hình, không bấm chuột; chỉ xem thêm khi kết quả báo lỗi.
 
 ## Lỗi Light đã gặp
 - Chèn ảnh trên Light có thể bị bọc trong `<h2>` (bài khuyến mãi 03/12) → ảnh phải nằm trong `<p>`.
