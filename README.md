@@ -27,6 +27,8 @@ Module Light cho fptwifishop.vn
 - `data/chung.json` – sự thật đã chốt (phí hoà mạng, hotline, khuyến mãi, modem…) + mẫu chữ sai; `node tools/check-chung.js <file|thư mục>` báo chữ lệch (check-bai.js, tinh.py tự gọi)
 
 ## Tin tức
+- Bài có giá: nguồn `tin-tuc/nguon/<slug>.html` với `{GIA:<MÃ>@<tinh>}` → `python3 tools/build-bai.py [slug]` → `tin-tuc/bai/<slug>.html`
+- Đồng bộ giá (mọi tỉnh + mọi bài): `python3 tools/dong-bo-tat-ca.py --nguon bgf.html` → in danh sách trang/bài cần dán lại
 - `tin-tuc/QUY_TAC.md` – quy tắc viết bài; `tin-tuc/danh-sach.json` – tiêu đề, mô tả, URL từng bài; `tin-tuc/bai/<slug>.html` – nội dung dán vào Light
 - `node tools/check-bai.js [file]` – chấm bài (không tham số: chấm hết)
 - `node tools/lighthouse.js <báo cáo 1> [báo cáo 2]` – tóm tắt báo cáo Lighthouse, so lỗi giữa 2 lần

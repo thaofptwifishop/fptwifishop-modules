@@ -2,7 +2,7 @@
 // Usage: node tools/check-bai.js tin-tuc/bai/<file>.html   (no arg: all files in danh-sach.json)
 const fs = require('fs');
 const path = require('path');
-const { lech } = require('./check-chung');
+const { CHUNG, lech } = require('./check-chung');
 
 const ROOT = path.resolve(__dirname, '..');
 const LIST = JSON.parse(fs.readFileSync(path.join(ROOT, 'tin-tuc/danh-sach.json'), 'utf8'));
@@ -91,8 +91,14 @@ function check(file) {
   const bad = BANNED.filter(b => low.includes(b));
   if (/(^|[.!?:]\s)trước khi/i.test(body)) bad.push('Trước khi… (đầu câu)');
   if (bad.length) err.push('Cụm bị cấm: ' + bad.join('; '));
-  const price = body.match(/chỉ còn|\d{2,3}\s?[kK](?!\p{L})|\d{1,3}\.\d{3}\s?đ\/tháng|giảm còn/gu);
-  if (price) err.push('Có giá cụ thể/giá sau giảm: ' + [...new Set(price)].join(', '));
+  const nguon = path.join(ROOT, 'tin-tuc/nguon', path.basename(file));
+  const hasNguon = fs.existsSync(nguon);
+  if (/\{GIA:/.test(src)) err.push('Còn thẻ {GIA:} chưa thay: chạy python3 tools/build-bai.py ' + path.basename(file, '.html'));
+  const pt = hasNguon ? text(fs.readFileSync(nguon, 'utf8').replace(/\{GIA:[^}]+\}/g, ' ')) : body;
+  const fee = [CHUNG.phi_hoa_mang, CHUNG.phi_hoa_mang_wifi7];
+  const typed = (pt.match(/\d{1,3}(?:\.\d{3})+\s?(?:đ|đồng|vnđ)(?!\p{L})/giu) || []).filter(x => !fee.includes(parseInt(x.replace(/\D/g, ''))));
+  const price = (pt.match(/chỉ còn|\d{2,3}\s?[kK](?!\p{L})|giảm còn/gu) || []).concat(typed);
+  if (price.length) err.push('Giá gõ tay/giá sau giảm: ' + [...new Set(price)].join(', ') + ' — giá gói viết {GIA:MÃ@tinh} trong tin-tuc/nguon/');
   const coc = [...body.matchAll(/((?:\S+\s+){0,2})đặt cọc/gi)].filter(m => !/không/i.test(m[1] || '') && !/không\s*\?/.test(body.slice(m.index, m.index + m[0].length + 8)));
   if (coc.length) warn.push(`Chữ "đặt cọc" không đi sau "không": ${coc.length} chỗ`);
   const nodau = body.match(/\b(lap mang|dang ky|mang fpt|wifi fpt|lắp mạng fpt|wifi)\b/g);

@@ -26,7 +26,7 @@ Bài là hướng dẫn, không phải trang bán hàng. Xưng "bạn". Mỗi b�
 
 ## Nội dung
 - Không bịa giá, khuyến mãi, tốc độ, địa chỉ, giờ làm, mật khẩu mặc định, tính năng app. Không chắc → hỏi Thao.
-- Không ghi giá từng gói (link /lap-mang-fpt). Không ghi giá sau giảm ("chỉ còn xxxK"); không nói giá khuyến mãi "duy trì mãi mãi".
+- Giá gói: chỉ viết `{GIA:<MÃ>@<tinh>}` (vd `{GIA:SKY@ho-chi-minh}`, nhóm mặc định của tỉnh) trong `tin-tuc/nguon/<slug>.html`, build `python3 tools/build-bai.py <slug>` ra `bai/`. Không gõ số giá (check-bai.js báo LỖI). Bài không cần giá thì link /lap-mang-fpt. Không ghi giá sau giảm ("chỉ còn xxxK"); không nói giá khuyến mãi "duy trì mãi mãi".
 - Không tên/chức danh cá nhân, không nhắc website khác, không gắn tỉnh (trừ bài khu vực).
 - Được dùng: phí hoà mạng 300.000đ, công lắp miễn phí; không đặt cọc, cước trả sau theo tháng; mọi gói Internet có modem WiFi 6.
 - Liên hệ lắp mới: `<a href="tel:0933000870">0933 000 870</a>` (gọi/Zalo) đúng 2 lần: giữa bài + kết luận.

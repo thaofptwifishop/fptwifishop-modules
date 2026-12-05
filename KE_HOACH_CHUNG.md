@@ -15,7 +15,7 @@ Chat làm kế hoạch này chỉ gắn thư mục Mac "viet bai tin tuc" (khôn
 - Lấy từ `templates/tinh/HOI_TINH.md` (mục Mặc định) + `tin-tuc/QUY_TAC.md`. Skill seo-viet đang ghi 299.000đ → sai, nhắc Thao sửa skill.
 - check-bai.js + tinh.py: cảnh báo khi chữ lệch chung.json (vd "299.000đ", "tổng đài 0933").
 
-### 1. Giá 1 nguồn cho tin tức
+### 1. Giá 1 nguồn cho tin tức — code XONG 05/12 (`build-bai.py`, `dong-bo-tat-ca.py`, check-bai chặn giá gõ tay; chạy thật 14 tỉnh: lệch 0). CÒN: dán thử 1 bài, chờ Thao chọn bài
 - Nguồn: /bang-gia-fpt → `data/tinh-<tinh>.json` (đã có, `tools/dong-bo-gia.py`).
 - Bài tin tức viết `{GIA:<MÃ>@<tinh>}` (vd `{GIA:SKY@ho-chi-minh}`, nhóm mặc định của tỉnh) – file nguồn `tin-tuc/nguon/<slug>.html`, build ra `tin-tuc/bai/<slug>.html` (số thật). check-bai.js báo lỗi nếu bài có giá gõ tay.
 - Lệnh "đồng bộ giá": cập nhật data tỉnh → build lại trang tỉnh + mọi bài có `{GIA:` → liệt kê trang/bài cần dán lại.
