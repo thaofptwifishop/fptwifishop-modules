@@ -77,7 +77,7 @@ function check(file) {
   const internal = hrefs.filter(h => h.startsWith('/'));
   if (internal.length < 3 || internal.length > 5) warn.push(`${internal.length} link nội bộ (cần 3–5)`);
   if (!internal.includes('/lap-mang-fpt')) err.push('Thiếu link /lap-mang-fpt');
-  const off = internal.filter(h => !LINKS.includes(h));
+  const off = internal.filter(h => !LINKS.includes(h) && !/^\/lap-mang-fpt-[a-z-]+$/.test(h));
   if (off.length) warn.push('Link ngoài danh sách cho phép: ' + off.join(', '));
   const tel = hrefs.filter(h => h === 'tel:0933000870').length;
   if (tel !== 2) warn.push(`Link 0933 000 870 xuất hiện ${tel} lần (cần 2)`);
