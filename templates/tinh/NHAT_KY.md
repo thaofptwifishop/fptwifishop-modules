@@ -29,3 +29,4 @@
 - (chuyển từ TOM_TAT 05/12) Schema head (Service + Breadcrumb + FAQPage 8 câu) đã dán Mã Code Riêng 05/12. Còn thiếu: og:image (Thao).
 - (chuyển từ TOM_TAT 05/12) Bài SEO sinh bằng `tools/seo/seo-lam-dong.py` (FAQ 8 câu, không nêu chung cư/hạ tầng cụ thể vì chưa có thông tin). Schema head đã dán. `trang-tinh.py lam-dong`: 19/19 khớp.
 - 05/12 trưa: tools/tao-data.py (data tỉnh tự dựng, thử lại Tây Ninh + Lâm Đồng ra giống bản tay), ten-cu.py lọc theo tinh_cu, CSV vào repo, light-tools __quanTri/__suaMo/__meta/__headTinh, phiếu hỏi 3 câu. 4 tỉnh sinh lại không đổi module.
+- 05/12: trang Cần Thơ xong theo quy trình mới (tao-data → seo → tinh.py → __dang → __headTinh → trang-tinh.py qua Mac), 19/19 khớp.
