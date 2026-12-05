@@ -17,8 +17,8 @@ Thao trả lời ngắn cạnh số câu. Tỉnh nào khác mặc định thì g
 ## Quy trình 1 tỉnh (sau khi có phiếu)
 1. Thao nhân bản trang trong Light (từ trang tỉnh gần nhất), gửi link EditViewLight.
 2. Tải /bang-gia-fpt trên Mac (device_bash: `curl -s "https://fptwifishop.vn/bang-gia-fpt?t=$(date +%s)" -o "$HOME/mnt/Google Ads/tam/bgf.html"`) → stage sang cloud.
-3. `python3 tools/tao-data.py <tinh> --nguon bgf.html --lap trong_ngay|24h|hen_lich [--mac-dinh "Tỉnh X"]` → data có sẵn nhóm giá, vùng tỉnh cũ, mo_ta, metatitle, nhãn nhóm.
-4. Claude viết các ô TODO trong `seo` (tóm tắt, mở đầu, giá, ghi chú, tìm phường, FAQ riêng, kết) — phần duy nhất viết tay.
+3. `python3 tools/tao-data.py <tinh> --nguon bgf.html --lap trong_ngay|24h|hen_lich [--mac-dinh "Tỉnh X"]` → data có sẵn nhóm giá, vùng tỉnh cũ, mo_ta, metatitle, tên cũ (`ten-cu.py`) và BẢN NHÁP bài SEO (`tools/seo/nhap-seo.py`, khoá `_nhap`). Huế: mã /bang-gia-fpt `thua-thien-hue`, trang `hue` (bảng BGF_MA).
+4. Claude đọc lại bản nháp `seo`: sửa cho tự nhiên, thêm chi tiết thật của tỉnh/FAQ Thao gửi, XOÁ khoá `_nhap` (tinh.py không chạy khi còn `_nhap`). Giá trong chữ luôn viết `{GIA:MÃ}` / `{GIA:MÃ@NHÓM}` / `{CHENH:MÃ@NHÓM}` — không gõ số (seo-tinh.py cảnh báo nếu có).
 5. `python3 tools/tinh.py <tinh> --nguon bgf.html` → tên cũ (lọc theo tỉnh cũ), đồng bộ giá, 8 module, bài SEO, head, lint. Commit + push.
-6. Dán: trình sửa Light, nạp light-tools theo SHA, `__dang(['m0-hero','m1-bang-gia','m5-wifi7','m2-an-tam','quy-trinh','m3-seo','m4-de-lai-so','vi-sao-chon'], SHA)`. Rồi `__quanTri()` → (trang quản trị, nạp lại light-tools) `__headTinh('<tinh>', SHA)` = mở Sửa + điền metatitle/mô tả nếu trống + dán head + lưu.
+6. Dán: trình sửa Light, nạp light-tools theo SHA, `__dang(['m0-hero','m1-bang-gia','m5-wifi7','m2-an-tam','quy-trinh','m3-seo','m4-de-lai-so','vi-sao-chon'], SHA)`. Rồi `__quanTri()` → (trang quản trị, nạp lại light-tools) `__headTinh('<tinh>', SHA)` = mở Sửa + điền metatitle/mô tả (trang mới thì ghi đè tên tạm) + dán head + lưu.
 7. Kiểm (Claude tự chạy qua máy Mac): device_bash `cd $HOME && rm -rf kt && git clone -q --depth 1 https://github.com/thaofptwifishop/fptwifishop-modules kt && cd kt && python3 tools/trang-tinh.py <tinh>` — mọi dòng "khop", không còn tên tỉnh khác, schema đủ, og:image (chờ Thao).

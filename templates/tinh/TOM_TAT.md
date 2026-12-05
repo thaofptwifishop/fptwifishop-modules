@@ -1,4 +1,4 @@
-# TRANG TỈNH /lap-mang-fpt-<tinh> – tóm tắt để làm tiếp (05/12/2026, 10:45)
+# TRANG TỈNH /lap-mang-fpt-<tinh> – tóm tắt để làm tiếp (05/12/2026, 11:30)
 
 ---- COPY TỪ ĐÂY VÀO CHAT MỚI ----
 kết nối repo. Làm trang tỉnh /lap-mang-fpt-<tinh>.
@@ -10,6 +10,8 @@ Hôm nay làm: <việc>
 
 ## Đã xong (05/12)
 - 5 trang: /lap-mang-fpt-ho-chi-minh, -dong-nai, -lam-dong, -tay-ninh, -can-tho. Còn chờ Thao: og:image cả 5 (ô Img trang nhân bản chứa chữ "Light1Category/ManageCategory" → chọn ảnh lại); Lâm Đồng: metatitle có dấu + meta description (= `mo_ta`).
+- Giá trong bài SEO tự lấy từ data (`{GIA:..}`), đổi giá → build lại là bài cập nhật; tinh.py cảnh báo nếu "từ …đ" trong mo_ta lệch giá Sky thấp nhất (khi đó sửa cả ô mô tả trong Light).
+- Còn làm được ngay (đã duyệt giá trên /bang-gia-fpt): An Giang, Cà Mau, Đồng Tháp, Vĩnh Long, Đà Nẵng, Huế, Khánh Hoà, Quảng Ngãi, Quảng Trị (đã thử tao-data cả 9). 15 tỉnh Bắc/Bắc Trung Bộ/Tây Nguyên ghi "chưa duyệt" → Thao duyệt giá trước. Đà Nẵng: nhóm N29 phía Đà Nẵng cũ chỉ còn 1 phường/xã (N30 Sky 205k có 15) — xem lại khi làm. Làm theo lô 3–4 tỉnh/chat.
 - QUY TRÌNH NHANH (05/12 trưa): xem `templates/tinh/HOI_TINH.md` — phiếu 3 câu → `tao-data.py` (data tự dựng từ /bang-gia-fpt + CSV tỉnh cũ) → viết ô TODO `seo` → `tinh.py` → `__dang` → `__quanTri` + `__headTinh` (metatitle/mô tả/head 1 lần) → Claude tự chạy `trang-tinh.py` qua máy Mac. Thao chỉ: trả lời 3 câu, nhân bản trang, up og:image.
 - Bài SEO: `tools/seo/seo-tinh.py` — đoạn chung + bảng giá tự sinh từ data; chữ riêng của tỉnh nằm trong `seo` của data (h2, tom_tat, mo_dau, gia_h3, gia_intro, nhan_nhom, ghi_chu_gia, phuong, faq, faq_ha_tang, ket). Lâm Đồng sinh lại khớp từng byte.
 - Vì sao chọn + quy trình 3 bước: `templates/tinh/build_khung.py` theo `thong_tin.lap` (trong_ngay | 24h | hen_lich) + `thong_tin.vung_chu`.
