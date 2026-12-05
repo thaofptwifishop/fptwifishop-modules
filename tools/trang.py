@@ -4,6 +4,8 @@
 #   python3 tools/trang.py kiem "<tu khoa | slug>"  pages on the same topic (check before a new article)
 #   python3 tools/trang.py trung                   groups of pages on the same place/keyword
 #   python3 tools/trang.py khu-vuc <tinh>          other province pages (block "Khu vuc khac")
+#   python3 tools/trang.py lien-ket "<tu khoa>" [url bai]  internal-link candidates for an article
+#   python3 tools/trang.py them <url> <loai> "<title>"     add a live page the sitemap scan missed
 # Fields an entry lists in "sua_tay" are never overwritten by "tao".
 import collections
 import glob
@@ -202,6 +204,38 @@ def trung():
     print('\n%d nhom trung' % n)
 
 
+def link_ok(e):
+    return e['loai'] != 'khac' and 'noindex' not in (e.get('robots') or '')
+
+
+def lien_ket(q, bo=None):
+    qw = set(words(q))
+    if not qw:
+        sys.exit('tu khoa qua chung, ghi cu the hon')
+    res = []
+    for e in load():
+        if not link_ok(e) or e['url'] in (bo, '/lap-mang-fpt'):
+            continue
+        ew = set(words(e['url'].replace('-', ' ') + ' ' + e['title'] + ' ' + e.get('tu_khoa_chinh', '')))
+        n = len(qw & ew)
+        if n:
+            res.append((n / len(qw), e))
+    res.sort(key=lambda x: (-x[0], x[1]['loai'] != 'tin-tuc', x[1]['url']))
+    print('bat buoc  /lap-mang-fpt')
+    for sc, e in res[:10]:
+        print('%3d%%  %-8s %-60s %s' % (sc * 100, e['loai'], e['url'], e['title'][:60]))
+
+
+def them(url, loai, title):
+    data = load()
+    if any(e['url'] == url for e in data):
+        sys.exit('da co ' + url)
+    data.append({'url': url, 'title': title, 'loai': loai, 'tinh': None, 'tu_khoa_chinh': tu_khoa(title), 'ads': False, 'sitemap': False,
+                 'robots': 'index,follow', 'sua_tay': ['title', 'loai', 'tinh', 'tu_khoa_chinh']})
+    json.dump(data, open(OUT, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+    print('them ' + url)
+
+
 def khu_vuc(slug):
     T, _ = load_tinh()
     pages = {e['tinh']: e for e in load() if e['loai'] == 'tinh'}
@@ -216,4 +250,5 @@ if __name__ == '__main__':
     a = sys.argv[1:]
     if not a:
         sys.exit(__doc__ or open(__file__).read().split('\nimport')[0])
-    {'tao': lambda: tao(a[1]), 'kiem': lambda: kiem(' '.join(a[1:])), 'trung': trung, 'khu-vuc': lambda: khu_vuc(a[1])}[a[0]]()
+    {'tao': lambda: tao(a[1]), 'kiem': lambda: kiem(' '.join(a[1:])), 'trung': trung, 'khu-vuc': lambda: khu_vuc(a[1]),
+     'lien-ket': lambda: lien_ket(a[1], a[2] if len(a) > 2 else None), 'them': lambda: them(a[1], a[2], a[3])}[a[0]]()

@@ -20,9 +20,7 @@ function trungChuDe(meta) {
   const r = require('child_process').spawnSync('python3', [path.join(ROOT, 'tools/trang.py'), 'kiem', meta.keyword], { encoding: 'utf8' });
   return (r.stdout || '').split('\n').map(l => l.match(/^\s*(\d+)%\s+\S+\s+(\S+)/)).filter(m => m && +m[1] >= 80 && m[2] !== meta.url).map(m => m[2]);
 }
-const LINKS = ['/lap-mang-fpt', '/cac-goi-mang-fpt', '/goi-cuoc-fpt-gia-re', '/khuyen-mai-lap-mang-fpt', '/lap-dat-fpt-play',
-  '/lap-dat-camera-fpt', '/mang-fpt-cham-phai-lam-sao', '/doi-mat-khau-wifi-fpt', '/den-modem-fpt-bao-loi-y-nghia-tung-mau',
-  '/cach-kiem-tra-goi-cuoc-fpt', '/cach-khieu-nai-mang-fpt', '/hi-fpt', '/mo-hinh-nha', '/so-sanh-fpt-viettel-binh-duong'];
+const TRANG = new Map(JSON.parse(fs.readFileSync(path.join(ROOT, 'data/trang.json'), 'utf8')).map(e => [e.url, e]));
 const BANNED = ['trong bài viết này', 'bài viết sẽ hướng dẫn', 'hãy cùng tìm hiểu', 'một cách nhanh chóng',
   'một cách hiệu quả', 'đóng vai trò quan trọng', 'chính xác hơn', 'như đã nói ở trên', 'nhìn chung', 'tóm lại'];
 
@@ -92,8 +90,12 @@ function check(file) {
   const internal = hrefs.filter(h => h.startsWith('/'));
   if (internal.length < 3 || internal.length > 5) warn.push(`${internal.length} link nội bộ (cần 3–5)`);
   if (!internal.includes('/lap-mang-fpt')) err.push('Thiếu link /lap-mang-fpt');
-  const off = internal.filter(h => !LINKS.includes(h) && !/^\/lap-mang-fpt-[a-z-]+$/.test(h));
-  if (off.length) warn.push('Link ngoài danh sách cho phép: ' + off.join(', '));
+  const path0 = h => h.split(/[?#]/)[0];
+  const off = internal.filter(h => !TRANG.has(path0(h)) && !LIST.some(x => x.url === path0(h)));
+  if (off.length) warn.push('Link không có trong data/trang.json (trang có thật thì: python3 tools/trang.py them <url> <loai> "<tiêu đề>"): ' + off.join(', '));
+  const noidx = internal.filter(h => /noindex/.test((TRANG.get(path0(h)) || {}).robots || '') || (TRANG.get(path0(h)) || {}).loai === 'khac');
+  if (noidx.length) warn.push('Link tới trang noindex/rác: ' + noidx.join(', '));
+  if (meta.keyword && internal.length < 3) warn.push(`Gợi ý link: python3 tools/trang.py lien-ket "${meta.keyword}" ${meta.url || ''}`);
   const tel = hrefs.filter(h => h === 'tel:0933000870').length;
   if (tel !== 2) warn.push(`Link 0933 000 870 xuất hiện ${tel} lần (cần 2)`);
   const ext = hrefs.filter(h => /^https?:/.test(h) && !h.includes('fptwifishop.vn'));

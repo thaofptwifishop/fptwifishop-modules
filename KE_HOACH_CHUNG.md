@@ -34,12 +34,15 @@ Chat làm kế hoạch này chỉ gắn thư mục Mac "viet bai tin tuc" (khôn
 
 ## Tin tức – công cụ XONG 05/12 (thử thật trên bài SpeedX id 441284)
 - `tools/lay-bai.py` lấy bài Light về repo; `__baiDan` đổi luôn Tên/Tiêu đề SEO/Mô tả theo danh-sach.json, tự tìm bài theo H1; build tự thêm schema FAQPage; check-bai báo tên lạ (data/tu-da-chot.json), tên combo thiếu "Combo", trang cùng chủ đề; đếm FAQ đúng. Thẻ `{THE_WIFI7:tinh}`.
-- Chưa làm: danh sách link nội bộ cho phép lấy từ trang.json (mục 5); `{THE_GOI:tinh:nhom}` thẻ gói thường.
+- Mục 5 link nội bộ từ trang.json — XONG 05/12: check-bai bỏ danh sách LINKS gõ tay, lấy từ data/trang.json; `trang.py lien-ket`, `trang.py them` (đã thêm 4 trang sitemap sót: /hi-fpt, /cach-khieu-nai-mang-fpt, /quen-mat-khau-wi-fi-phai-lam-sao-6-cach-xem-lai-nhanh, /cach-chan-nguoi-la-dung-wifi-fpt-gioi-han-thiet-bi-truy-cap).
+- Chưa làm: `{THE_GOI:tinh:nhom}` thẻ gói thường — chờ Thao gửi mẫu giao diện (không tự quyết giao diện).
 
 ## Việc chờ
 - ~~Giá theo phường~~ XONG 05/12: `{GIA:MÃ@tinh/phuong}`, `{BANG_GIA:tinh:nhom:phuong}` (phường hoặc mã nhóm N13).
 - Thao duyệt chữ cột "Phù hợp" (`phu_hop` trong templates/tinh/cards.json) trước khi dán bài đầu tiên có bảng.
 - Skill seo-viet ghi 299.000đ: Thao tự sửa.
+- /hi-fpt thực ra là bài "Cách theo dõi tiến trình hỗ trợ trên Hi FPT", không phải trang giới thiệu app → Thao xem có cần trang Hi FPT riêng cho khách đang dùng không.
+- /doi-ten-wifi-fpt (bài mới) trùng chủ đề bài cũ /cach-doi-ten-wifi-fpt-bang-dien-thoai-may-tinh-app-hi-fpt (100%) → Thao chọn giữ/gộp/link qua lại.
 - Sitemap (quét 05/12): THIẾU 14 trang tỉnh, /fpt-camera, /modem-access-point-fpt, 2 trang modem, 4 bài tin tức mới (đăng nhập modem, đổi tên WiFi, reset modem, KM giảm 30%) → Thao kiểm cài đặt sitemap trong Light.
 - Tiêu đề trang /lap-mang-fpt-ho-chi-minh đang là "Lắp mạng fpt hồ chí minh" (chữ thường, giống lỗi Lâm Đồng) → sửa metatitle.
 - Khối "Khu vực khác": chờ Thao gửi mẫu giao diện (dữ liệu sẵn: `trang.py khu-vuc <tinh>`).

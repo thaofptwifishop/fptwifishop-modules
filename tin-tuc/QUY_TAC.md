@@ -28,7 +28,7 @@ Bài là hướng dẫn, không phải trang bán hàng. Xưng "bạn". Mỗi b�
 ## SEO
 - Tiêu đề 50–60 ký tự, từ khoá đầu. Mô tả 150–160 ký tự, có từ khoá.
 - Từ khoá: câu đầu, ≥2 H2, ≥1 H3, alt 1 ảnh. Luôn có dấu; viết đúng FPT, WiFi, Hi FPT, FPT Play.
-- 3–5 link nội bộ, bắt buộc /lap-mang-fpt. Còn lại chọn trong danh sách ở `tools/check-bai.js` (LINKS) hoặc bài đã đăng trong `danh-sach.json`.
+- 3–5 link nội bộ, bắt buộc /lap-mang-fpt. Còn lại chọn bằng `python3 tools/trang.py lien-ket "<từ khoá>" [url bài]` (trang trong `data/trang.json`, bỏ noindex/rác). check-bai báo link không có trong trang.json hoặc tới trang noindex; trang có thật mà thiếu (sitemap sót) thì `trang.py them <url> <loai> "<tiêu đề>"`.
 
 ## Nội dung
 - Không bịa giá, khuyến mãi, tốc độ, địa chỉ, giờ làm, mật khẩu mặc định, tính năng app. Không chắc → hỏi Thao.

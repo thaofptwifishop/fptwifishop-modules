@@ -4396,5 +4396,69 @@
   "sitemap": true,
   "robots": "index,follow",
   "sua_tay": []
+ },
+ {
+  "url": "/hi-fpt",
+  "title": "Cách theo dõi tiến trình hỗ trợ trên Hi FPT dễ dàng",
+  "loai": "tin-tuc",
+  "tinh": null,
+  "tu_khoa_chinh": "Cách theo dõi tiến trình hỗ trợ trên Hi FPT dễ dàng",
+  "ads": false,
+  "sitemap": false,
+  "robots": "index,follow",
+  "sua_tay": [
+   "title",
+   "loai",
+   "tinh",
+   "tu_khoa_chinh"
+  ]
+ },
+ {
+  "url": "/cach-khieu-nai-mang-fpt",
+  "title": "Cách Khiếu Nại Mạng FPT 2026: 5 Kênh & Thời Gian Xử Lý",
+  "loai": "tin-tuc",
+  "tinh": null,
+  "tu_khoa_chinh": "Cách Khiếu Nại Mạng FPT",
+  "ads": false,
+  "sitemap": false,
+  "robots": "index,follow",
+  "sua_tay": [
+   "title",
+   "loai",
+   "tinh",
+   "tu_khoa_chinh"
+  ]
+ },
+ {
+  "url": "/quen-mat-khau-wi-fi-phai-lam-sao-6-cach-xem-lai-nhanh",
+  "title": "Quên mật khẩu Wi-Fi phải làm sao? 6 cách xem lại nhanh",
+  "loai": "tin-tuc",
+  "tinh": null,
+  "tu_khoa_chinh": "Quên mật khẩu Wi-Fi phải làm sao",
+  "ads": false,
+  "sitemap": false,
+  "robots": "index,follow",
+  "sua_tay": [
+   "title",
+   "loai",
+   "tinh",
+   "tu_khoa_chinh"
+  ]
+ },
+ {
+  "url": "/cach-chan-nguoi-la-dung-wifi-fpt-gioi-han-thiet-bi-truy-cap",
+  "title": "Cách chặn người lạ dùng WiFi FPT, giới hạn thiết bị truy cập",
+  "loai": "tin-tuc",
+  "tinh": null,
+  "tu_khoa_chinh": "Cách chặn người lạ dùng WiFi FPT, giới hạn thiết bị truy cập",
+  "ads": false,
+  "sitemap": false,
+  "robots": "index,follow",
+  "sua_tay": [
+   "title",
+   "loai",
+   "tinh",
+   "tu_khoa_chinh"
+  ]
  }
 ]
