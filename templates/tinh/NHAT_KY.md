@@ -19,3 +19,4 @@
 - 05/12: Đồng Nai dán schema head (Service, Breadcrumb, FAQPage 8 câu) vào Mã Code Riêng.
 - 05/12: thêm tools/trang-tinh.py (kiểm trang thật vs repo), light-tools __sel/__dang (dán không bấm chuột), phiếu HOI_TINH.md.
 - 05/12: TP.HCM cop464 dán lại bản repo bằng __dang (lần đầu với thay đổi thật) — trang-tinh.py báo khớp.
+- 05/12: trang Lâm Đồng xong 9 module + schema (dán bằng __dang, kiểm bằng trang-tinh.py).

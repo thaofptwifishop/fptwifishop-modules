@@ -52,6 +52,12 @@ Hôm nay làm: <ghi việc trong "Việc tiếp theo", kèm trả lời nếu vi
 - Wi-Fi 7 cop474 (05/12, Thao giữ module, đổi vị trí sang Đồng Nai): `wifi7_bao_gia: true` → cả 4 gói "Gọi báo giá" (thống nhất với SpeedX1 "Gọi báo giá" ở cop473). Muốn hiện giá: bỏ cờ, `dong-bo-gia.py --ghi`, build_wifi7.py, dán lại.
 - Schema head (Service + Breadcrumb + FAQPage 8 câu) đã dán Mã Code Riêng 05/12. Còn thiếu: og:image (Thao).
 
+## Trang /lap-mang-fpt-lam-dong (05/12)
+- Nhân bản từ TP.HCM, cop490–508. Data `data/tinh-lam-dong.json`: 3 vùng Lâm Đồng cũ (N26+N27) / Bình Thuận cũ (N26B+N27B, ma_bgf N26/N27) / Đắk Nông cũ (N28); N27/N27B = 11 phường Sky 200k. `thong_tin` ghi câu trả lời phiếu hỏi.
+- Không cam kết lắp trong ngày → hero H1 riêng (`hero.h1`), quy trình 3 bước bản riêng (`modules/lap-mang-fpt-lam-dong/quy-trinh_copN.html`), vì sao chọn ô "Theo phường". Wi-Fi 7 + An Tâm 7: Gọi báo giá; SpeedX1 ở bảng giá: Gọi báo giá.
+- Bài SEO sinh bằng `tools/seo/seo-lam-dong.py` (FAQ 8 câu, không nêu chung cư/hạ tầng cụ thể vì chưa có thông tin). Schema head đã dán. `trang-tinh.py lam-dong`: 19/19 khớp.
+- Thao làm: metatitle (đang "Lap mang wifi fpt lam dong", không dấu), meta description = `mo_ta` trong data, og:image.
+
 ## Việc tiếp theo
 1. Ảnh Internet Lux 800: CHỜ Thao up ảnh (vd /Files/224/tin-tuc/bang-gia-lux-800.webp) rồi gửi đường dẫn → thêm `img` vào thẻ `LUX 800` trong cards.json → build.py → dán cop464. (/bang-gia-fpt cũng chưa có ảnh Lux 800; thẻ Lux 500 ở đó ghi cao 380, ảnh thật 528×426.)
 2. Cách kiểm "fpt.vn có bán Wi-Fi 7" cho tỉnh khác – CHỜ Thao xác nhận. Dữ liệu 04/12: trang /internet-wifi-7-xgspon, trang chi tiết gói và trang đăng ký (checkout) của fpt.vn hiện đủ 4 gói cùng giá ở MỌI nơi (thử Cà Mau vẫn nhận đơn); chỉ danh sách /internet/ca-nhan đổi theo phường: có Combo SpeedX1 V.VIP ở TP.HCM, không có ở Cà Mau; SpeedX1, SpeedX1 F1, Combo SpeedX1 F1 không hiện ở /internet/ca-nhan nơi nào (kể cả TP.HCM). /bang-gia-fpt đang để SpeedX1/F1 "Giá toàn quốc".
