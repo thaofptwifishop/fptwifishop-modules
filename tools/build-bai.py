@@ -5,6 +5,7 @@
 #   {GIA:<MA>@<tinh>/<noi>}         price at <noi> = group code (N13) or ward (phuong-tan-dinh | tan-dinh | Tân Định)
 #   {GIASO:...}                     same, plain number (schema)
 #   {BANG_GIA:<tinh>:<nhom>[:<noi>]} static price table, nhom = internet | combo | game | doanh-nghiep
+#   First <img> (usually the LCP): loading=lazy removed, fetchpriority=high added.
 #   FAQPage schema: appended automatically from H2 "Câu hỏi thường gặp" + H3/<p> (skipped if the source already has FAQPage)
 #   {THE_WIFI7:<tinh>[:<noi>]}      4 static Wi-Fi 7 cards (templates/tinh/wifi7.json), call + Zalo buttons
 import glob
@@ -172,6 +173,16 @@ def faq_schema(h):
     return '\n<script type="application/ld+json">%s</script>' % json.dumps({'@context': 'https://schema.org', '@type': 'FAQPage', 'mainEntity': qa}, ensure_ascii=False)
 
 
+def lcp_first(h):
+    m = re.search(r'<img\b[^>]*>', h)
+    if not m:
+        return h
+    t = re.sub(r'\s+loading="lazy"', '', m.group(0))
+    if 'fetchpriority' not in t:
+        t = t.replace('<img', '<img fetchpriority="high"', 1)
+    return h[:m.start()] + t + h[m.end():]
+
+
 def build(src):
     s = open(src, encoding='utf-8').read()
     loi = []
@@ -197,7 +208,7 @@ def build(src):
     out = re.sub(r'\{THE_WIFI7:([^}]+)\}', sub('THE_WIFI7', the_wifi7), out)
     out = re.sub(r'\{GIA:([^}]+)\}', sub('GIA', one(money)), out)
     out = re.sub(r'\{GIASO:([^}]+)\}', sub('GIASO', one(str)), out)
-    out = out.rstrip('\n') + faq_schema(out) + '\n'
+    out = lcp_first(out.rstrip('\n')) + faq_schema(out) + '\n'
     loi += ['the chua ho tro: ' + x for x in re.findall(r'\{[A-Z_]+:[^}]*\}', out) if not x.startswith(('{GIA:', '{GIASO:', '{BANG_GIA:', '{THE_WIFI7:'))]
     ts = set(m.split('/')[0].strip() for m in re.findall(r'\{GIA(?:SO)?:[^}@]+@([^}]+)\}', s))
     ts |= set(m.strip() for m in re.findall(r'\{(?:BANG_GIA|THE_WIFI7):([^:}]+)', s))

@@ -128,6 +128,7 @@ function check(file) {
   for (const m of html.matchAll(/<img[^>]*>/g)) {
     const alt = (m[0].match(/alt="([^"]*)"/) || [])[1];
     if (!alt) err.push('Ảnh thiếu alt'); else if ([...alt].length > 125) warn.push('Alt quá 125 ký tự');
+    if (!/\swidth="\d+"/.test(m[0]) || !/\sheight="\d+"/.test(m[0])) warn.push('Ảnh thiếu width/height (Lighthouse trừ điểm): ' + ((m[0].match(/src="([^"]*)"/) || [])[1] || ''));
   }
 
   console.log(`\n${path.basename(file)} — ${total} chữ, ${h2.length} H2, ${internal.length} link nội bộ`);
