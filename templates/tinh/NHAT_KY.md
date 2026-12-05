@@ -18,3 +18,4 @@
 - 05/12: Đồng Nai cop474 Wi-Fi 7 đổi sang vị trí Đồng Nai (2 vùng), 4 gói Gọi báo giá.
 - 05/12: Đồng Nai dán schema head (Service, Breadcrumb, FAQPage 8 câu) vào Mã Code Riêng.
 - 05/12: thêm tools/trang-tinh.py (kiểm trang thật vs repo), light-tools __sel/__dang (dán không bấm chuột), phiếu HOI_TINH.md.
+- 05/12: TP.HCM cop464 dán lại bản repo bằng __dang (lần đầu với thay đổi thật) — trang-tinh.py báo khớp.

@@ -53,7 +53,6 @@ Hôm nay làm: <ghi việc trong "Việc tiếp theo", kèm trả lời nếu vi
 - Schema head (Service + Breadcrumb + FAQPage 8 câu) đã dán Mã Code Riêng 05/12. Còn thiếu: og:image (Thao).
 
 ## Việc tiếp theo
-0. Bảng giá TP.HCM cop464 trên trang thật là bản JS cũ (trước b0791af goi_bao_gia) — `trang-tinh.py ho-chi-minh` báo KHAC. CHỜ Thao đồng ý dán lại: `__dang(['m1-bang-gia'], SHA)` trên trình sửa trang TP.HCM.
 1. Ảnh Internet Lux 800: CHỜ Thao up ảnh (vd /Files/224/tin-tuc/bang-gia-lux-800.webp) rồi gửi đường dẫn → thêm `img` vào thẻ `LUX 800` trong cards.json → build.py → dán cop464. (/bang-gia-fpt cũng chưa có ảnh Lux 800; thẻ Lux 500 ở đó ghi cao 380, ảnh thật 528×426.)
 2. Cách kiểm "fpt.vn có bán Wi-Fi 7" cho tỉnh khác – CHỜ Thao xác nhận. Dữ liệu 04/12: trang /internet-wifi-7-xgspon, trang chi tiết gói và trang đăng ký (checkout) của fpt.vn hiện đủ 4 gói cùng giá ở MỌI nơi (thử Cà Mau vẫn nhận đơn); chỉ danh sách /internet/ca-nhan đổi theo phường: có Combo SpeedX1 V.VIP ở TP.HCM, không có ở Cà Mau; SpeedX1, SpeedX1 F1, Combo SpeedX1 F1 không hiện ở /internet/ca-nhan nơi nào (kể cả TP.HCM). /bang-gia-fpt đang để SpeedX1/F1 "Giá toàn quốc".
 3. Khi có trang tỉnh thứ 2: khối "Khu vực khác".
