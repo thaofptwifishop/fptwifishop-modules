@@ -32,6 +32,10 @@ Chat làm kế hoạch này chỉ gắn thư mục Mac "viet bai tin tuc" (khôn
 - Nguồn: 14 trang tỉnh (TOM_TAT tỉnh), `tin-tuc/danh-sach.json`, sitemap fptwifishop.vn (358 URL, tải trên Mac bằng curl).
 - Dùng: sinh khối "Khu vực khác" (link chéo các trang tỉnh – việc chờ ở TOM_TAT tỉnh), kiểm trùng chủ đề khi chọn bài mới.
 
+## Tin tức – công cụ XONG 05/12 (thử thật trên bài SpeedX id 441284)
+- `tools/lay-bai.py` lấy bài Light về repo; `__baiDan` đổi luôn Tên/Tiêu đề SEO/Mô tả theo danh-sach.json, tự tìm bài theo H1; build tự thêm schema FAQPage; check-bai báo tên lạ (data/tu-da-chot.json), tên combo thiếu "Combo", trang cùng chủ đề; đếm FAQ đúng. Thẻ `{THE_WIFI7:tinh}`.
+- Chưa làm: danh sách link nội bộ cho phép lấy từ trang.json (mục 5); `{THE_GOI:tinh:nhom}` thẻ gói thường.
+
 ## Việc chờ
 - ~~Giá theo phường~~ XONG 05/12: `{GIA:MÃ@tinh/phuong}`, `{BANG_GIA:tinh:nhom:phuong}` (phường hoặc mã nhóm N13).
 - Thao duyệt chữ cột "Phù hợp" (`phu_hop` trong templates/tinh/cards.json) trước khi dán bài đầu tiên có bảng.
