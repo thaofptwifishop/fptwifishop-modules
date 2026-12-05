@@ -1,0 +1,1158 @@
+{
+ "slug": "vinh-long",
+ "ten": "Vĩnh Long",
+ "ten_ngan": "Vĩnh Long",
+ "ten_hanh_chinh": "Tỉnh Vĩnh Long",
+ "metatitle": "Lắp Mạng FPT Vĩnh Long – Giá Theo Phường, Có Mạng Trong 24 Giờ",
+ "mo_ta": "Bảng giá lắp mạng FPT Vĩnh Long theo phường/xã mới, gồm cả Bến Tre cũ và Trà Vinh cũ. Internet từ 195.000đ/tháng, lắp trong ngày hoặc 24 giờ, modem WiFi 6. Gọi/Zalo 0933 000 870.",
+ "khu_vuc_schema": {
+  "@type": "AdministrativeArea",
+  "name": "Tỉnh Vĩnh Long"
+ },
+ "mac_dinh": "N21",
+ "vung": [
+  {
+   "nhan": "Vĩnh Long",
+   "ten": "Vĩnh Long cũ",
+   "nhom": [
+    "N21"
+   ],
+   "gia": "N21"
+  },
+  {
+   "nhan": "Bến Tre",
+   "ten": "Bến Tre cũ",
+   "nhom": [
+    "N21B"
+   ],
+   "gia": "N21B"
+  },
+  {
+   "nhan": "Trà Vinh",
+   "ten": "Trà Vinh cũ",
+   "nhom": [
+    "N21C"
+   ],
+   "gia": "N21C"
+  }
+ ],
+ "vung_mac_dinh": 0,
+ "nguon": "/bang-gia-fpt N21 · Vĩnh Long (nhóm N21); tỉnh cũ theo vietnamadminunits; sinh bằng tools/tao-data.py",
+ "nhom": {
+  "N21": {
+   "ten": "Vĩnh Long cũ",
+   "tinh_cu": "Tỉnh Vĩnh Long",
+   "gia": {
+    "SKY": 195000,
+    "SKY F1": 225000,
+    "SKY F2": 255000,
+    "SKY F3": 285000,
+    "COMBO GIGA V.VIP": 220000,
+    "COMBO SKY V.VIP": 239000,
+    "COMBO SKY F1 V.VIP": 269000,
+    "COMBO META V.VIP": 339000,
+    "FGAME": 265000,
+    "META F1": 325000,
+    "SpeedX1": 350000,
+    "SpeedX1 F1": 380000
+   },
+   "phuong_xa": [
+    "Phường Bình Minh",
+    "Phường Cái Vồn",
+    "Phường Long Châu",
+    "Phường Phước Hậu",
+    "Phường Thanh Đức",
+    "Phường Tân Hạnh",
+    "Phường Tân Ngãi",
+    "Phường Đông Thành",
+    "Xã An Bình",
+    "Xã Bình Phước",
+    "Xã Cái Ngang",
+    "Xã Cái Nhum",
+    "Xã Hiếu Phụng",
+    "Xã Hiếu Thành",
+    "Xã Hoà Bình",
+    "Xã Hoà Hiệp",
+    "Xã Long Hồ",
+    "Xã Lục Sĩ Thành",
+    "Xã Mỹ Thuận",
+    "Xã Ngãi Tứ",
+    "Xã Nhơn Phú",
+    "Xã Phú Quới",
+    "Xã Quới An",
+    "Xã Quới Thiện",
+    "Xã Song Phú",
+    "Xã Tam Bình",
+    "Xã Trung Hiệp",
+    "Xã Trung Ngãi",
+    "Xã Trung Thành",
+    "Xã Trà Côn",
+    "Xã Trà Ôn",
+    "Xã Tân Long Hội",
+    "Xã Tân Lược",
+    "Xã Tân Quới",
+    "Xã Vĩnh Xuân"
+   ]
+  },
+  "N21B": {
+   "ten": "Bến Tre cũ",
+   "ma_bgf": "N21",
+   "tinh_cu": "Tỉnh Bến Tre",
+   "gia": {
+    "SKY": 195000,
+    "SKY F1": 225000,
+    "SKY F2": 255000,
+    "SKY F3": 285000,
+    "COMBO GIGA V.VIP": 220000,
+    "COMBO SKY V.VIP": 239000,
+    "COMBO SKY F1 V.VIP": 269000,
+    "COMBO META V.VIP": 339000,
+    "FGAME": 265000,
+    "META F1": 325000,
+    "SpeedX1": 350000,
+    "SpeedX1 F1": 380000
+   },
+   "phuong_xa": [
+    "Phường An Hội",
+    "Phường Bến Tre",
+    "Phường Phú Khương",
+    "Phường Phú Tân",
+    "Phường Sơn Đông",
+    "Xã An Hiệp",
+    "Xã An Ngãi Trung",
+    "Xã An Qui",
+    "Xã An Định",
+    "Xã Ba Tri",
+    "Xã Bình Đại",
+    "Xã Bảo Thạnh",
+    "Xã Châu Hoà",
+    "Xã Châu Hưng",
+    "Xã Chợ Lách",
+    "Xã Giao Long",
+    "Xã Giồng Trôm",
+    "Xã Hưng Khánh Trung",
+    "Xã Hưng Nhượng",
+    "Xã Hương Mỹ",
+    "Xã Lương Hoà",
+    "Xã Lương Phú",
+    "Xã Lộc Thuận",
+    "Xã Mỏ Cày",
+    "Xã Mỹ Chánh Hoà",
+    "Xã Nhuận Phú Tân",
+    "Xã Phú Phụng",
+    "Xã Phú Thuận",
+    "Xã Phú Túc",
+    "Xã Phước Long",
+    "Xã Phước Mỹ Trung",
+    "Xã Quới Điền",
+    "Xã Thành Thới",
+    "Xã Thạnh Hải",
+    "Xã Thạnh Phong",
+    "Xã Thạnh Phú",
+    "Xã Thạnh Phước",
+    "Xã Thạnh Trị",
+    "Xã Thới Thuận",
+    "Xã Tiên Thuỷ",
+    "Xã Tân Hào",
+    "Xã Tân Phú",
+    "Xã Tân Thuỷ",
+    "Xã Tân Thành Bình",
+    "Xã Tân Xuân",
+    "Xã Vĩnh Thành",
+    "Xã Đại Điền",
+    "Xã Đồng Khởi"
+   ]
+  },
+  "N21C": {
+   "ten": "Trà Vinh cũ",
+   "ma_bgf": "N21",
+   "tinh_cu": "Tỉnh Trà Vinh",
+   "gia": {
+    "SKY": 195000,
+    "SKY F1": 225000,
+    "SKY F2": 255000,
+    "SKY F3": 285000,
+    "COMBO GIGA V.VIP": 220000,
+    "COMBO SKY V.VIP": 239000,
+    "COMBO SKY F1 V.VIP": 269000,
+    "COMBO META V.VIP": 339000,
+    "FGAME": 265000,
+    "META F1": 325000,
+    "SpeedX1": 350000,
+    "SpeedX1 F1": 380000
+   },
+   "phuong_xa": [
+    "Phường Duyên Hải",
+    "Phường Hoà Thuận",
+    "Phường Long Đức",
+    "Phường Nguyệt Hoá",
+    "Phường Trà Vinh",
+    "Phường Trường Long Hoà",
+    "Xã An Phú Tân",
+    "Xã An Trường",
+    "Xã Bình Phú",
+    "Xã Châu Thành",
+    "Xã Càng Long",
+    "Xã Cầu Kè",
+    "Xã Cầu Ngang",
+    "Xã Hiệp Mỹ",
+    "Xã Hoà Minh",
+    "Xã Hàm Giang",
+    "Xã Hùng Hoà",
+    "Xã Hưng Mỹ",
+    "Xã Long Hiệp",
+    "Xã Long Hoà",
+    "Xã Long Hữu",
+    "Xã Long Thành",
+    "Xã Long Vĩnh",
+    "Xã Lưu Nghiệp Anh",
+    "Xã Mỹ Long",
+    "Xã Ngũ Lạc",
+    "Xã Nhị Long",
+    "Xã Nhị Trường",
+    "Xã Phong Thạnh",
+    "Xã Song Lộc",
+    "Xã Tam Ngãi",
+    "Xã Tiểu Cần",
+    "Xã Trà Cú",
+    "Xã Tân An",
+    "Xã Tân Hoà",
+    "Xã Tập Ngãi",
+    "Xã Tập Sơn",
+    "Xã Vinh Kim",
+    "Xã Đôn Châu",
+    "Xã Đông Hải",
+    "Xã Đại An"
+   ]
+  }
+ },
+ "goi_bao_gia": [
+  "SpeedX1"
+ ],
+ "wifi7_bao_gia": true,
+ "thong_tin": {
+  "lap": "24h",
+  "vung_chu": "Vĩnh Long, Bến Tre cũ và Trà Vinh cũ",
+  "an_tam_7": "Gọi báo giá",
+  "wifi7": "giữ module, Gọi báo giá",
+  "vung": "3 vùng theo tỉnh cũ, mặc định Vĩnh Long cũ",
+  "ghi_chu": "Thao 05/12: vùng mặc định Vĩnh Long; lắp trong ngày hoặc 24h tuỳ khu vực; không có FAQ riêng (Claude viết)"
+ },
+ "seo": {
+  "h2": "Lắp mạng FPT Vĩnh Long: bảng giá theo phường, xã và cách đăng ký",
+  "tom_tat": "Lắp mạng FPT ở Vĩnh Long (gồm cả Bến Tre cũ và Trà Vinh cũ) có gói Internet Sky {GIA:SKY}/tháng, Combo Sky V.VIP {GIA:COMBO SKY V.VIP}/tháng, cùng một bảng giá ở cả 124 phường, xã. Khi đăng ký chỉ đóng phí hoà mạng 300.000đ, công lắp đặt không tính phí, không đặt cọc, có modem WiFi 6. Tuỳ khu vực, có mạng trong ngày hoặc trong 24 giờ; cần gấp trong ngày thì báo khi gọi để được ưu tiên. Gọi hoặc nhắn Zalo 0933 000 870 để kiểm tra hạ tầng và hẹn lịch lắp.",
+  "mo_dau": "Từ 01/07/2025, tỉnh Vĩnh Long sáp nhập cùng tỉnh Bến Tre và tỉnh Trà Vinh, giữ tên Vĩnh Long. Khách ở TP. Vĩnh Long cũ, Bình Minh, Bến Tre, Mỏ Cày hay Trà Vinh, Duyên Hải thường hỏi giá cước FPT ở vùng mình có khác vùng khác không, phường, xã mới của mình là phường, xã nào. Bài này tổng hợp giá từng gói, chi phí ban đầu, thủ tục và cách chọn gói, để anh/chị nắm rõ trước khi đăng ký lắp mạng FPT Vĩnh Long.",
+  "gia_h3": "Giá lắp mạng FPT ở Vĩnh Long cũ, Bến Tre cũ và Trà Vinh cũ có khác nhau không?",
+  "gia_intro": "Vĩnh Long cũ, Bến Tre cũ và Trà Vinh cũ dùng chung một bảng giá. Bảng dưới là cước tháng của các gói phổ biến theo bảng giá FPT Telecom hiện tại:",
+  "nhan_nhom": {},
+  "ghi_chu_gia": "Giá cập nhật 12/2026 theo bảng giá FPT Telecom, có thể thay đổi theo chương trình từng thời điểm. Nhà 1 trệt 3 lầu có thêm gói Internet Sky F3 {GIA:SKY F3}/tháng. Gói Sky An Tâm 7 tặng camera và gói Wi-Fi 7 SpeedX1 ở Vĩnh Long hiện báo giá theo từng địa chỉ. Chọn đúng phường, xã ở bảng giá phía trên để xem đủ các gói tại địa chỉ của anh/chị.",
+  "phuong": [
+   "Sau sáp nhập, tìm phường, xã của mình ở đâu?",
+   "Vĩnh Long hiện có 124 đơn vị hành chính cấp xã, gồm 19 phường và 105 xã. Trên bảng giá phía trên, ô Vĩnh Long gồm các phường, xã thuộc TP. Vĩnh Long, thị xã Bình Minh và các huyện Tam Bình, Long Hồ, Mang Thít, Vũng Liêm, Trà Ôn, Bình Tân cũ. Ô Bến Tre gồm các phường, xã thuộc TP. Bến Tre và các huyện Giồng Trôm, Mỏ Cày Bắc, Châu Thành, Ba Tri, Thạnh Phú, Mỏ Cày Nam, Bình Đại, Chợ Lách cũ. Ô Trà Vinh gồm các phường, xã thuộc TP. Trà Vinh, thị xã Duyên Hải và các huyện Châu Thành, Cầu Kè, Càng Long, Cầu Ngang, Trà Cú, Tiểu Cần, Duyên Hải cũ.",
+   "Ô chọn phường nhận cả tên cũ: gõ \"Bình Minh\" sẽ ra các phường Bình Minh, Cái Vồn, Đông Thành; gõ \"Bến Tre\" sẽ ra các phường An Hội, Bến Tre, Phú Khương, Phú Tân, Sơn Đông; gõ \"Duyên Hải\" sẽ ra các phường Duyên Hải, Trường Long Hoà và xã Long Hữu. Không tìm thấy địa chỉ thì gọi hoặc nhắn Zalo {TEL}, em tra giúp."
+  ],
+  "faq": [
+   [
+    "Giá mạng FPT ở Bến Tre cũ và Trà Vinh cũ có giống Vĩnh Long cũ không?",
+    "Giống. Cả 124 phường, xã, từ TP. Vĩnh Long cũ, Bình Minh đến Bến Tre, Trà Vinh, Duyên Hải, đều có Internet Sky {GIA:SKY}/tháng, Sky F1 {GIA:SKY F1}/tháng, Sky F2 {GIA:SKY F2}/tháng, Combo Sky V.VIP {GIA:COMBO SKY V.VIP}/tháng, F-Game {GIA:FGAME}/tháng. Chọn phường, xã ở bảng giá phía trên để xem đủ các gói tại địa chỉ của anh/chị."
+   ],
+   [
+    "Cần mạng gấp trong ngày ở Vĩnh Long có được không?",
+    "Được, tuỳ khu vực. Phần lớn địa chỉ có mạng trong ngày hoặc trong vòng 24 giờ sau khi đăng ký. Cần dùng ngay trong ngày thì anh/chị báo rõ khi gọi hoặc nhắn Zalo {TEL}, em ưu tiên xếp lịch kỹ thuật sớm nhất tại phường, xã của anh/chị."
+   ],
+   [
+    "Ở chung cư tại Vĩnh Long lắp mạng FPT như thế nào?",
+    "Anh/chị báo tên toà nhà để em kiểm tra toà nhà đã có hạ tầng FPT chưa. Lắp mạng ở chung cư áp dụng hình thức trả trước 6 tháng. Gọi hoặc nhắn Zalo {TEL} để em báo giá đúng gói tại toà nhà."
+   ]
+  ],
+  "ket": "Cần lắp mạng FPT ở Vĩnh Long, từ TP. Vĩnh Long cũ, Bình Minh, Bến Tre, Ba Tri đến Trà Vinh, Càng Long, Duyên Hải: gọi hoặc nhắn Zalo {TEL} để kiểm tra hạ tầng và được báo giá đúng địa chỉ, tư vấn miễn phí.",
+  "faq_ha_tang": "Các phường, xã có trong ô chọn phường ở bảng giá phía trên, từ TP. Vĩnh Long cũ, Long Hồ, Vũng Liêm, Bến Tre, Mỏ Cày, Bình Đại đến Trà Vinh, Tiểu Cần, Cầu Ngang, đều đã có hạ tầng cáp quang FPT. Để biết chính xác tại nhà mình, anh/chị gọi hoặc nhắn Zalo {TEL} báo địa chỉ, em kiểm tra và hẹn khảo sát.",
+  "chon_goi": "Nhà trệt, phòng trọ dùng <strong>Internet Sky</strong> là đủ; nhà 1 trệt 1 lầu chọn <strong>Internet Sky F1</strong>, nhà 1 trệt 2 lầu chọn <strong>Sky F2</strong>, nhà 1 trệt 3 lầu chọn <strong>Sky F3</strong> để tầng nào cũng có sóng WiFi Mesh. Nhà có người xem bóng đá, phim, truyền hình thì Combo Sky V.VIP ({GIA:COMBO SKY V.VIP}/tháng) đã gồm FPT Play có Ngoại hạng Anh 2026/27. Game thủ chọn F-Game; quán cafe, cửa hàng, nhà nghỉ cần upload nhiều chọn dòng Meta có tốc độ tải lên 1 Gbps."
+ },
+ "ten_cu": {
+  "Phường Bình Minh": {
+   "Thị xã Bình Minh": [
+    "Phường Cái Vồn",
+    "Phường Thành Phước",
+    "Xã Thuận An"
+   ]
+  },
+  "Phường Cái Vồn": {
+   "Huyện Tam Bình": [
+    "Xã Ngãi Tứ"
+   ],
+   "Thị xã Bình Minh": [
+    "Phường Cái Vồn",
+    "Phường Thành Phước",
+    "Xã Mỹ Hòa"
+   ]
+  },
+  "Phường Long Châu": {
+   "Thành phố Vĩnh Long": [
+    "Phường 9",
+    "Phường 1",
+    "Phường Trường An"
+   ]
+  },
+  "Phường Phước Hậu": {
+   "Thành phố Vĩnh Long": [
+    "Phường 4",
+    "Phường 3"
+   ],
+   "Huyện Long Hồ": [
+    "Xã Phước Hậu"
+   ]
+  },
+  "Phường Thanh Đức": {
+   "Thành phố Vĩnh Long": [
+    "Phường 5"
+   ],
+   "Huyện Long Hồ": [
+    "Xã Thanh Đức"
+   ]
+  },
+  "Phường Tân Hạnh": {
+   "Thành phố Vĩnh Long": [
+    "Phường 8"
+   ],
+   "Huyện Long Hồ": [
+    "Xã Tân Hạnh"
+   ]
+  },
+  "Phường Tân Ngãi": {
+   "Thành phố Vĩnh Long": [
+    "Phường Tân Ngãi",
+    "Phường Tân Hòa",
+    "Phường Tân Hội"
+   ]
+  },
+  "Phường Đông Thành": {
+   "Thị xã Bình Minh": [
+    "Xã Đông Thạnh",
+    "Xã Đông Bình",
+    "Phường Đông Thuận",
+    "Xã Đông Thành"
+   ]
+  },
+  "Xã An Bình": {
+   "Huyện Long Hồ": [
+    "Xã Đồng Phú",
+    "Xã Bình Hòa Phước",
+    "Xã Hòa Ninh",
+    "Xã An Bình"
+   ]
+  },
+  "Xã Bình Phước": {
+   "Huyện Mang Thít": [
+    "Xã Long Mỹ",
+    "Xã Hòa Tịnh",
+    "Xã Bình Phước"
+   ]
+  },
+  "Xã Cái Ngang": {
+   "Huyện Tam Bình": [
+    "Xã Tân Lộc",
+    "Xã Hậu Lộc",
+    "Xã Phú Lộc",
+    "Xã Mỹ Lộc"
+   ]
+  },
+  "Xã Cái Nhum": {
+   "Huyện Mang Thít": [
+    "Xã An Phước",
+    "Thị trấn Cái Nhum",
+    "Xã Chánh An"
+   ]
+  },
+  "Xã Hiếu Phụng": {
+   "Huyện Vũng Liêm": [
+    "Xã Hiếu Phụng",
+    "Xã Hiếu Thuận",
+    "Xã Trung An"
+   ]
+  },
+  "Xã Hiếu Thành": {
+   "Huyện Vũng Liêm": [
+    "Xã Hiếu Nhơn",
+    "Xã Hiếu Thành",
+    "Xã Hiếu Nghĩa"
+   ]
+  },
+  "Xã Hoà Bình": {
+   "Huyện Trà Ôn": [
+    "Xã Xuân Hiệp",
+    "Xã Hòa Bình",
+    "Xã Thới Hòa"
+   ]
+  },
+  "Xã Hoà Hiệp": {
+   "Huyện Tam Bình": [
+    "Xã Hòa Thạnh",
+    "Xã Hòa Lộc",
+    "Xã Hòa Hiệp"
+   ]
+  },
+  "Xã Long Hồ": {
+   "Huyện Long Hồ": [
+    "Xã Long Phước",
+    "Thị trấn Long Hồ",
+    "Xã Long An"
+   ]
+  },
+  "Xã Lục Sĩ Thành": {
+   "Huyện Trà Ôn": [
+    "Xã Phú Thành",
+    "Xã Lục Sĩ Thành"
+   ]
+  },
+  "Xã Mỹ Thuận": {
+   "Huyện Bình Tân": [
+    "Xã Thành Trung",
+    "Xã Nguyễn Văn Thảnh",
+    "Xã Mỹ Thuận"
+   ]
+  },
+  "Xã Ngãi Tứ": {
+   "Huyện Tam Bình": [
+    "Xã Loan Mỹ",
+    "Xã Ngãi Tứ",
+    "Xã Bình Ninh"
+   ],
+   "Huyện Trà Ôn": [
+    "Thị trấn Trà Ôn"
+   ]
+  },
+  "Xã Nhơn Phú": {
+   "Huyện Mang Thít": [
+    "Xã Mỹ An",
+    "Xã Mỹ Phước",
+    "Xã Nhơn Phú"
+   ]
+  },
+  "Xã Phú Quới": {
+   "Huyện Long Hồ": [
+    "Xã Lộc Hòa",
+    "Xã Phú Quới",
+    "Xã Thạnh Quới",
+    "Xã Hòa Phú"
+   ]
+  },
+  "Xã Quới An": {
+   "Huyện Vũng Liêm": [
+    "Xã Tân Quới Trung",
+    "Xã Quới An",
+    "Xã Trung Thành Tây"
+   ]
+  },
+  "Xã Quới Thiện": {
+   "Huyện Vũng Liêm": [
+    "Xã Quới Thiện",
+    "Xã Thanh Bình"
+   ]
+  },
+  "Xã Song Phú": {
+   "Huyện Tam Bình": [
+    "Xã Phú Thịnh",
+    "Xã Song Phú",
+    "Xã Tân Phú",
+    "Xã Long Phú"
+   ]
+  },
+  "Xã Tam Bình": {
+   "Huyện Tam Bình": [
+    "Thị trấn Tam Bình",
+    "Xã Mỹ Thạnh Trung"
+   ]
+  },
+  "Xã Trung Hiệp": {
+   "Huyện Vũng Liêm": [
+    "Xã Trung Chánh",
+    "Xã Tân An Luông",
+    "Xã Trung Hiệp"
+   ]
+  },
+  "Xã Trung Ngãi": {
+   "Huyện Vũng Liêm": [
+    "Xã Trung Thành Đông",
+    "Xã Trung Ngãi",
+    "Xã Trung Nghĩa"
+   ]
+  },
+  "Xã Trung Thành": {
+   "Huyện Vũng Liêm": [
+    "Thị trấn Vũng Liêm",
+    "Xã Trung Thành",
+    "Xã Trung Hiếu"
+   ]
+  },
+  "Xã Trà Côn": {
+   "Huyện Tam Bình": [
+    "Thị trấn Tam Bình"
+   ],
+   "Huyện Trà Ôn": [
+    "Xã Nhơn Bình",
+    "Xã Trà Côn",
+    "Xã Tân Mỹ"
+   ]
+  },
+  "Xã Trà Ôn": {
+   "Huyện Trà Ôn": [
+    "Thị trấn Trà Ôn",
+    "Xã Tích Thiện"
+   ]
+  },
+  "Xã Tân Long Hội": {
+   "Huyện Mang Thít": [
+    "Xã Tân An Hội",
+    "Xã Tân Long",
+    "Xã Tân Long Hội"
+   ]
+  },
+  "Xã Tân Lược": {
+   "Huyện Bình Tân": [
+    "Xã Tân Thành",
+    "Xã Tân An Thạnh",
+    "Xã Tân Lược"
+   ]
+  },
+  "Xã Tân Quới": {
+   "Huyện Bình Tân": [
+    "Xã Thành Lợi",
+    "Xã Tân Bình",
+    "Thị trấn Tân Quới"
+   ]
+  },
+  "Xã Vĩnh Xuân": {
+   "Huyện Trà Ôn": [
+    "Xã Hựu Thành",
+    "Xã Vĩnh Xuân",
+    "Xã Thuận Thới"
+   ]
+  },
+  "Phường An Hội": {
+   "Thành phố Bến Tre": [
+    "Phường An Hội",
+    "Xã Mỹ Thạnh An",
+    "Xã Phú Nhuận"
+   ],
+   "Huyện Giồng Trôm": [
+    "Xã Sơn Phú"
+   ]
+  },
+  "Phường Bến Tre": {
+   "Thành phố Bến Tre": [
+    "Phường 7",
+    "Xã Bình Phú"
+   ],
+   "Huyện Mỏ Cày Bắc": [
+    "Xã Thanh Tân"
+   ]
+  },
+  "Phường Phú Khương": {
+   "Thành phố Bến Tre": [
+    "Phường Phú Khương",
+    "Phường 8",
+    "Xã Phú Hưng",
+    "Xã Nhơn Thạnh"
+   ]
+  },
+  "Phường Phú Tân": {
+   "Thành phố Bến Tre": [
+    "Phường Phú Tân"
+   ],
+   "Huyện Châu Thành": [
+    "Xã Phước Thạnh",
+    "Xã Hữu Định"
+   ]
+  },
+  "Phường Sơn Đông": {
+   "Thành phố Bến Tre": [
+    "Phường 6",
+    "Xã Sơn Đông"
+   ],
+   "Huyện Châu Thành": [
+    "Xã Tam Phước"
+   ]
+  },
+  "Xã An Hiệp": {
+   "Huyện Ba Tri": [
+    "Xã Tân Hưng",
+    "Xã An Ngãi Tây",
+    "Xã An Hiệp"
+   ]
+  },
+  "Xã An Ngãi Trung": {
+   "Huyện Ba Tri": [
+    "Xã An Phú Trung",
+    "Xã Mỹ Thạnh",
+    "Xã An Ngãi Trung"
+   ]
+  },
+  "Xã An Qui": {
+   "Huyện Thạnh Phú": [
+    "Xã An Thuận",
+    "Xã An Qui",
+    "Xã An Nhơn"
+   ]
+  },
+  "Xã An Định": {
+   "Huyện Mỏ Cày Nam": [
+    "Xã An Định",
+    "Xã Tân Trung",
+    "Xã Minh Đức"
+   ]
+  },
+  "Xã Ba Tri": {
+   "Huyện Ba Tri": [
+    "Thị trấn Ba Tri",
+    "Xã An Bình Tây",
+    "Xã Vĩnh Hòa",
+    "Xã Vĩnh An",
+    "Xã An Đức"
+   ]
+  },
+  "Xã Bình Đại": {
+   "Huyện Bình Đại": [
+    "Thị trấn Bình Đại",
+    "Xã Bình Thới",
+    "Xã Bình Thắng"
+   ]
+  },
+  "Xã Bảo Thạnh": {
+   "Huyện Ba Tri": [
+    "Xã Bảo Thạnh",
+    "Xã Bảo Thuận"
+   ]
+  },
+  "Xã Châu Hoà": {
+   "Huyện Giồng Trôm": [
+    "Xã Châu Hòa",
+    "Xã Lương Quới",
+    "Xã Châu Bình"
+   ]
+  },
+  "Xã Châu Hưng": {
+   "Huyện Bình Đại": [
+    "Xã Long Hòa",
+    "Xã Châu Hưng",
+    "Xã Thới Lai"
+   ]
+  },
+  "Xã Chợ Lách": {
+   "Huyện Chợ Lách": [
+    "Thị trấn Chợ Lách",
+    "Xã Hòa Nghĩa",
+    "Xã Long Thới"
+   ]
+  },
+  "Xã Giao Long": {
+   "Huyện Châu Thành": [
+    "Xã Quới Sơn",
+    "Xã Giao Long",
+    "Xã An Phước"
+   ]
+  },
+  "Xã Giồng Trôm": {
+   "Huyện Giồng Trôm": [
+    "Thị trấn Giồng Trôm",
+    "Xã Bình Hòa",
+    "Xã Bình Thành"
+   ]
+  },
+  "Xã Hưng Khánh Trung": {
+   "Huyện Chợ Lách": [
+    "Xã Vĩnh Hòa",
+    "Xã Hưng Khánh Trung B"
+   ],
+   "Huyện Mỏ Cày Bắc": [
+    "Xã Hưng Khánh Trung A"
+   ]
+  },
+  "Xã Hưng Nhượng": {
+   "Huyện Giồng Trôm": [
+    "Xã Tân Thanh",
+    "Xã Hưng Nhượng",
+    "Xã Hưng Lễ"
+   ]
+  },
+  "Xã Hương Mỹ": {
+   "Huyện Mỏ Cày Nam": [
+    "Xã Ngãi Đăng",
+    "Xã Cẩm Sơn",
+    "Xã Hương Mỹ"
+   ]
+  },
+  "Xã Lương Hoà": {
+   "Huyện Giồng Trôm": [
+    "Xã Phong Nẫm",
+    "Xã Lương Hòa"
+   ]
+  },
+  "Xã Lương Phú": {
+   "Huyện Giồng Trôm": [
+    "Xã Mỹ Thạnh",
+    "Xã Lương Phú",
+    "Xã Thuận Điền"
+   ]
+  },
+  "Xã Lộc Thuận": {
+   "Huyện Bình Đại": [
+    "Xã Vang Quới Tây",
+    "Xã Vang Quới Đông",
+    "Xã Lộc Thuận"
+   ]
+  },
+  "Xã Mỏ Cày": {
+   "Huyện Mỏ Cày Nam": [
+    "Thị trấn Mỏ Cày",
+    "Xã Đa Phước Hội",
+    "Xã Tân Hội",
+    "Xã An Thạnh"
+   ]
+  },
+  "Xã Mỹ Chánh Hoà": {
+   "Huyện Ba Tri": [
+    "Xã Mỹ Hòa",
+    "Xã Mỹ Chánh",
+    "Xã Mỹ Nhơn"
+   ]
+  },
+  "Xã Nhuận Phú Tân": {
+   "Huyện Mỏ Cày Bắc": [
+    "Xã Tân Thanh Tây",
+    "Xã Nhuận Phú Tân",
+    "Xã Khánh Thạnh Tân"
+   ]
+  },
+  "Xã Phú Phụng": {
+   "Huyện Chợ Lách": [
+    "Xã Phú Phụng",
+    "Xã Sơn Định",
+    "Xã Vĩnh Bình"
+   ]
+  },
+  "Xã Phú Thuận": {
+   "Huyện Bình Đại": [
+    "Xã Tam Hiệp",
+    "Xã Long Định",
+    "Xã Phú Thuận"
+   ]
+  },
+  "Xã Phú Túc": {
+   "Huyện Châu Thành": [
+    "Xã Tân Thạch",
+    "Thị trấn Châu Thành",
+    "Xã Phú Túc",
+    "Xã Tường Đa"
+   ]
+  },
+  "Xã Phước Long": {
+   "Huyện Giồng Trôm": [
+    "Xã Phước Long",
+    "Xã Hưng Phong",
+    "Xã Long Mỹ"
+   ]
+  },
+  "Xã Phước Mỹ Trung": {
+   "Huyện Mỏ Cày Bắc": [
+    "Xã Phú Mỹ",
+    "Xã Thạnh Ngãi",
+    "Xã Tân Phú Tây",
+    "Thị trấn Phước Mỹ Trung"
+   ]
+  },
+  "Xã Quới Điền": {
+   "Huyện Thạnh Phú": [
+    "Xã Quới Điền",
+    "Xã Mỹ Hưng",
+    "Xã Hòa Lợi"
+   ]
+  },
+  "Xã Thành Thới": {
+   "Huyện Mỏ Cày Nam": [
+    "Xã Thành Thới B",
+    "Xã An Thới",
+    "Xã Thành Thới A"
+   ]
+  },
+  "Xã Thạnh Hải": {
+   "Huyện Thạnh Phú": [
+    "Xã An Điền",
+    "Xã Thạnh Hải"
+   ]
+  },
+  "Xã Thạnh Phong": {
+   "Huyện Thạnh Phú": [
+    "Xã Giao Thạnh",
+    "Xã Thạnh Phong"
+   ]
+  },
+  "Xã Thạnh Phú": {
+   "Huyện Thạnh Phú": [
+    "Thị trấn Thạnh Phú",
+    "Xã An Thạnh",
+    "Xã Bình Thạnh",
+    "Xã Mỹ An"
+   ]
+  },
+  "Xã Thạnh Phước": {
+   "Huyện Bình Đại": [
+    "Xã Đại Hòa Lộc",
+    "Xã Thạnh Phước"
+   ]
+  },
+  "Xã Thạnh Trị": {
+   "Huyện Bình Đại": [
+    "Xã Định Trung",
+    "Xã Phú Long",
+    "Xã Thạnh Trị"
+   ]
+  },
+  "Xã Thới Thuận": {
+   "Huyện Bình Đại": [
+    "Xã Thừa Đức",
+    "Xã Thới Thuận"
+   ]
+  },
+  "Xã Tiên Thuỷ": {
+   "Huyện Châu Thành": [
+    "Xã Thành Triệu",
+    "Xã Quới Thành",
+    "Thị trấn Tiên Thủy"
+   ]
+  },
+  "Xã Tân Hào": {
+   "Huyện Giồng Trôm": [
+    "Xã Tân Hào",
+    "Xã Tân Lợi Thạnh",
+    "Xã Thạnh Phú Đông"
+   ]
+  },
+  "Xã Tân Phú": {
+   "Huyện Châu Thành": [
+    "Xã Phú Đức",
+    "Xã Tân Phú",
+    "Xã Tiên Long"
+   ]
+  },
+  "Xã Tân Thuỷ": {
+   "Huyện Ba Tri": [
+    "Xã Tân Thủy",
+    "Xã An Hòa Tây",
+    "Thị trấn Tiệm Tôm"
+   ]
+  },
+  "Xã Tân Thành Bình": {
+   "Huyện Mỏ Cày Bắc": [
+    "Xã Tân Thành Bình",
+    "Xã Thành An",
+    "Xã Hòa Lộc",
+    "Xã Tân Bình"
+   ]
+  },
+  "Xã Tân Xuân": {
+   "Huyện Ba Tri": [
+    "Xã Tân Xuân",
+    "Xã Phước Ngãi",
+    "Xã Phú Lễ"
+   ]
+  },
+  "Xã Vĩnh Thành": {
+   "Huyện Chợ Lách": [
+    "Xã Phú Sơn",
+    "Xã Tân Thiềng",
+    "Xã Vĩnh Thành"
+   ]
+  },
+  "Xã Đại Điền": {
+   "Huyện Thạnh Phú": [
+    "Xã Phú Khánh",
+    "Xã Đại Điền",
+    "Xã Tân Phong",
+    "Xã Thới Thạnh"
+   ]
+  },
+  "Xã Đồng Khởi": {
+   "Huyện Mỏ Cày Nam": [
+    "Xã Định Thủy",
+    "Xã Phước Hiệp",
+    "Xã Bình Khánh"
+   ]
+  },
+  "Phường Duyên Hải": {
+   "Thị xã Duyên Hải": [
+    "Phường 1",
+    "Xã Long Toàn",
+    "Xã Dân Thành"
+   ]
+  },
+  "Phường Hoà Thuận": {
+   "Thành phố Trà Vinh": [
+    "Phường 5"
+   ],
+   "Huyện Châu Thành": [
+    "Xã Hòa Thuận"
+   ]
+  },
+  "Phường Long Đức": {
+   "Thành phố Trà Vinh": [
+    "Phường 4",
+    "Xã Long Đức"
+   ]
+  },
+  "Phường Nguyệt Hoá": {
+   "Thành phố Trà Vinh": [
+    "Phường 7",
+    "Phường 8"
+   ],
+   "Huyện Châu Thành": [
+    "Xã Nguyệt Hóa"
+   ]
+  },
+  "Phường Trà Vinh": {
+   "Thành phố Trà Vinh": [
+    "Phường 1",
+    "Phường 3",
+    "Phường 9"
+   ]
+  },
+  "Phường Trường Long Hoà": {
+   "Thị xã Duyên Hải": [
+    "Phường 2",
+    "Xã Trường Long Hòa"
+   ]
+  },
+  "Xã An Phú Tân": {
+   "Huyện Cầu Kè": [
+    "Xã An Phú Tân",
+    "Xã Hòa Tân"
+   ]
+  },
+  "Xã An Trường": {
+   "Huyện Càng Long": [
+    "Xã An Trường A",
+    "Xã An Trường",
+    "Xã Tân Bình"
+   ]
+  },
+  "Xã Bình Phú": {
+   "Huyện Càng Long": [
+    "Xã Bình Phú",
+    "Xã Phương Thạnh",
+    "Xã Đại Phúc"
+   ]
+  },
+  "Xã Châu Thành": {
+   "Huyện Châu Thành": [
+    "Thị trấn Châu Thành",
+    "Xã Đa Lộc",
+    "Xã Mỹ Chánh",
+    "Xã Thanh Mỹ"
+   ]
+  },
+  "Xã Càng Long": {
+   "Huyện Càng Long": [
+    "Thị trấn Càng Long",
+    "Xã Mỹ Cẩm",
+    "Xã Nhị Long Phú"
+   ]
+  },
+  "Xã Cầu Kè": {
+   "Huyện Cầu Kè": [
+    "Thị trấn Cầu Kè",
+    "Xã Hòa Ân",
+    "Xã Châu Điền"
+   ]
+  },
+  "Xã Cầu Ngang": {
+   "Huyện Cầu Ngang": [
+    "Thị trấn Cầu Ngang",
+    "Xã Mỹ Hòa",
+    "Xã Thuận Hòa"
+   ]
+  },
+  "Xã Hiệp Mỹ": {
+   "Huyện Cầu Ngang": [
+    "Xã Long Sơn",
+    "Xã Hiệp Mỹ Đông",
+    "Xã Hiệp Mỹ Tây"
+   ]
+  },
+  "Xã Hoà Minh": {
+   "Huyện Châu Thành": [
+    "Xã Hòa Minh"
+   ]
+  },
+  "Xã Hàm Giang": {
+   "Huyện Trà Cú": [
+    "Xã Kim Sơn",
+    "Xã Hàm Giang",
+    "Xã Hàm Tân"
+   ]
+  },
+  "Xã Hùng Hoà": {
+   "Huyện Tiểu Cần": [
+    "Xã Hùng Hòa",
+    "Xã Tân Hùng",
+    "Xã Ngãi Hùng"
+   ]
+  },
+  "Xã Hưng Mỹ": {
+   "Huyện Châu Thành": [
+    "Xã Hòa Lợi",
+    "Xã Phước Hảo",
+    "Xã Hưng Mỹ"
+   ]
+  },
+  "Xã Long Hiệp": {
+   "Huyện Trà Cú": [
+    "Xã Ngọc Biên",
+    "Xã Long Hiệp",
+    "Xã Tân Hiệp"
+   ]
+  },
+  "Xã Long Hoà": {
+   "Huyện Châu Thành": [
+    "Xã Long Hòa"
+   ]
+  },
+  "Xã Long Hữu": {
+   "Thị xã Duyên Hải": [
+    "Xã Long Hữu",
+    "Xã Hiệp Thạnh"
+   ]
+  },
+  "Xã Long Thành": {
+   "Huyện Duyên Hải": [
+    "Thị trấn Long Thành",
+    "Xã Long Khánh"
+   ]
+  },
+  "Xã Long Vĩnh": {
+   "Huyện Duyên Hải": [
+    "Xã Long Vĩnh"
+   ]
+  },
+  "Xã Lưu Nghiệp Anh": {
+   "Huyện Trà Cú": [
+    "Xã An Quảng Hữu",
+    "Xã Lưu Nghiệp Anh"
+   ]
+  },
+  "Xã Mỹ Long": {
+   "Huyện Cầu Ngang": [
+    "Thị trấn Mỹ Long",
+    "Xã Mỹ Long Bắc",
+    "Xã Mỹ Long Nam"
+   ]
+  },
+  "Xã Ngũ Lạc": {
+   "Huyện Cầu Ngang": [
+    "Xã Thạnh Hòa Sơn"
+   ],
+   "Huyện Duyên Hải": [
+    "Xã Ngũ Lạc"
+   ]
+  },
+  "Xã Nhị Long": {
+   "Huyện Càng Long": [
+    "Xã Đại Phước",
+    "Xã Nhị Long",
+    "Xã Đức Mỹ"
+   ]
+  },
+  "Xã Nhị Trường": {
+   "Huyện Cầu Ngang": [
+    "Xã Hiệp Hòa",
+    "Xã Nhị Trường",
+    "Xã Trường Thọ"
+   ]
+  },
+  "Xã Phong Thạnh": {
+   "Huyện Cầu Kè": [
+    "Xã Ninh Thới",
+    "Xã Phong Phú",
+    "Xã Phong Thạnh"
+   ]
+  },
+  "Xã Song Lộc": {
+   "Huyện Châu Thành": [
+    "Xã Lương Hòa A",
+    "Xã Lương Hòa",
+    "Xã Song Lộc"
+   ]
+  },
+  "Xã Tam Ngãi": {
+   "Huyện Cầu Kè": [
+    "Xã Tam Ngãi",
+    "Xã Thông Hòa",
+    "Xã Thạnh Phú"
+   ]
+  },
+  "Xã Tiểu Cần": {
+   "Huyện Tiểu Cần": [
+    "Thị trấn Tiểu Cần",
+    "Xã Phú Cần",
+    "Xã Hiếu Trung"
+   ]
+  },
+  "Xã Trà Cú": {
+   "Huyện Trà Cú": [
+    "Thị trấn Trà Cú",
+    "Xã Ngãi Xuyên",
+    "Xã Thanh Sơn"
+   ]
+  },
+  "Xã Tân An": {
+   "Huyện Càng Long": [
+    "Xã Huyền Hội",
+    "Xã Tân An"
+   ]
+  },
+  "Xã Tân Hoà": {
+   "Huyện Tiểu Cần": [
+    "Thị trấn Cầu Quan",
+    "Xã Long Thới",
+    "Xã Tân Hòa"
+   ]
+  },
+  "Xã Tập Ngãi": {
+   "Huyện Tiểu Cần": [
+    "Xã Hiếu Tử",
+    "Xã Tập Ngãi"
+   ]
+  },
+  "Xã Tập Sơn": {
+   "Huyện Trà Cú": [
+    "Xã Phước Hưng",
+    "Xã Tập Sơn",
+    "Xã Tân Sơn"
+   ]
+  },
+  "Xã Vinh Kim": {
+   "Huyện Cầu Ngang": [
+    "Xã Vinh Kim",
+    "Xã Kim Hòa"
+   ]
+  },
+  "Xã Đôn Châu": {
+   "Huyện Duyên Hải": [
+    "Xã Đôn Xuân",
+    "Xã Đôn Châu"
+   ]
+  },
+  "Xã Đông Hải": {
+   "Huyện Duyên Hải": [
+    "Xã Đông Hải"
+   ]
+  },
+  "Xã Đại An": {
+   "Huyện Trà Cú": [
+    "Thị trấn Định An",
+    "Xã Đại An",
+    "Xã Định An"
+   ]
+  }
+ },
+ "nguon_ten_cu": "vietnamadminunits (sapnhap.bando.com.vn + danhmuchanhchinh.gso.gov.vn), NQ 1685/NQ-UBTVQH15"
+}

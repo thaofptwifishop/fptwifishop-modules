@@ -1,0 +1,638 @@
+{
+ "slug": "ca-mau",
+ "ten": "Cà Mau",
+ "ten_ngan": "Cà Mau",
+ "ten_hanh_chinh": "Tỉnh Cà Mau",
+ "metatitle": "Lắp Mạng FPT Cà Mau – Giá Theo Phường, Có Mạng Trong 24 Giờ",
+ "mo_ta": "Bảng giá lắp mạng FPT Cà Mau theo phường/xã mới, gồm cả Bạc Liêu cũ. Internet từ 195.000đ/tháng, lắp trong ngày hoặc 24 giờ, modem WiFi 6. Gọi/Zalo 0933 000 870.",
+ "khu_vuc_schema": {
+  "@type": "AdministrativeArea",
+  "name": "Tỉnh Cà Mau"
+ },
+ "mac_dinh": "N18",
+ "vung": [
+  {
+   "nhan": "Cà Mau",
+   "ten": "Cà Mau cũ",
+   "nhom": [
+    "N18"
+   ],
+   "gia": "N18"
+  },
+  {
+   "nhan": "Bạc Liêu",
+   "ten": "Bạc Liêu cũ",
+   "nhom": [
+    "N18B"
+   ],
+   "gia": "N18B"
+  }
+ ],
+ "vung_mac_dinh": 0,
+ "nguon": "/bang-gia-fpt N18 · Cà Mau (nhóm N18); tỉnh cũ theo vietnamadminunits; sinh bằng tools/tao-data.py",
+ "nhom": {
+  "N18": {
+   "ten": "Cà Mau cũ",
+   "tinh_cu": "Tỉnh Cà Mau",
+   "gia": {
+    "SKY": 195000,
+    "SKY F1": 225000,
+    "SKY F2": 255000,
+    "SKY F3": 285000,
+    "COMBO GIGA V.VIP": 220000,
+    "COMBO SKY V.VIP": 239000,
+    "COMBO SKY F1 V.VIP": 269000,
+    "COMBO META V.VIP": 339000,
+    "FGAME": 265000,
+    "META F1": 325000,
+    "SpeedX1": 350000,
+    "SpeedX1 F1": 380000
+   },
+   "phuong_xa": [
+    "Phường An Xuyên",
+    "Phường Hoà Thành",
+    "Phường Lý Văn Lâm",
+    "Phường Tân Thành",
+    "Xã Biển Bạch",
+    "Xã Cái Nước",
+    "Xã Cái Đôi Vàm",
+    "Xã Hưng Mỹ",
+    "Xã Hồ Thị Kỷ",
+    "Xã Khánh An",
+    "Xã Khánh Bình",
+    "Xã Khánh Hưng",
+    "Xã Khánh Lâm",
+    "Xã Lương Thế Trân",
+    "Xã Nguyễn Phích",
+    "Xã Nguyễn Việt Khái",
+    "Xã Năm Căn",
+    "Xã Phan Ngọc Hiển",
+    "Xã Phú Mỹ",
+    "Xã Phú Tân",
+    "Xã Quách Phẩm",
+    "Xã Sông Đốc",
+    "Xã Tam Giang",
+    "Xã Thanh Tùng",
+    "Xã Thới Bình",
+    "Xã Trí Phải",
+    "Xã Trần Phán",
+    "Xã Trần Văn Thời",
+    "Xã Tân Hưng",
+    "Xã Tân Lộc",
+    "Xã Tân Thuận",
+    "Xã Tân Tiến",
+    "Xã Tân Ân",
+    "Xã Tạ An Khương",
+    "Xã U Minh",
+    "Xã Đá Bạc",
+    "Xã Đất Mũi",
+    "Xã Đất Mới",
+    "Xã Đầm Dơi"
+   ]
+  },
+  "N18B": {
+   "ten": "Bạc Liêu cũ",
+   "ma_bgf": "N18",
+   "tinh_cu": "Tỉnh Bạc Liêu",
+   "gia": {
+    "SKY": 195000,
+    "SKY F1": 225000,
+    "SKY F2": 255000,
+    "SKY F3": 285000,
+    "COMBO GIGA V.VIP": 220000,
+    "COMBO SKY V.VIP": 239000,
+    "COMBO SKY F1 V.VIP": 269000,
+    "COMBO META V.VIP": 339000,
+    "FGAME": 265000,
+    "META F1": 325000,
+    "SpeedX1": 350000,
+    "SpeedX1 F1": 380000
+   },
+   "phuong_xa": [
+    "Phường Bạc Liêu",
+    "Phường Giá Rai",
+    "Phường Hiệp Thành",
+    "Phường Láng Tròn",
+    "Phường Vĩnh Trạch",
+    "Xã An Trạch",
+    "Xã Châu Thới",
+    "Xã Gành Hào",
+    "Xã Hoà Bình",
+    "Xã Hưng Hội",
+    "Xã Hồng Dân",
+    "Xã Long Điền",
+    "Xã Ninh Quới",
+    "Xã Ninh Thạnh Lợi",
+    "Xã Phong Hiệp",
+    "Xã Phong Thạnh",
+    "Xã Phước Long",
+    "Xã Vĩnh Hậu",
+    "Xã Vĩnh Lộc",
+    "Xã Vĩnh Lợi",
+    "Xã Vĩnh Mỹ",
+    "Xã Vĩnh Phước",
+    "Xã Vĩnh Thanh",
+    "Xã Đông Hải",
+    "Xã Định Thành"
+   ]
+  }
+ },
+ "goi_bao_gia": [
+  "SpeedX1"
+ ],
+ "wifi7_bao_gia": true,
+ "thong_tin": {
+  "lap": "24h",
+  "vung_chu": "Cà Mau và Bạc Liêu cũ",
+  "an_tam_7": "Gọi báo giá",
+  "wifi7": "giữ module, Gọi báo giá",
+  "vung": "2 vùng theo tỉnh cũ, mặc định Cà Mau cũ",
+  "ghi_chu": "Thao 05/12: vùng mặc định Cà Mau; lắp trong ngày hoặc 24h tuỳ khu vực; không có FAQ riêng (Claude viết)"
+ },
+ "seo": {
+  "h2": "Lắp mạng FPT Cà Mau: bảng giá theo phường, xã và cách đăng ký",
+  "tom_tat": "Lắp mạng FPT ở Cà Mau (gồm cả Bạc Liêu cũ) có gói Internet Sky {GIA:SKY}/tháng, Combo Sky V.VIP {GIA:COMBO SKY V.VIP}/tháng, cùng một bảng giá ở cả 64 phường, xã. Khi đăng ký chỉ đóng phí hoà mạng 300.000đ, công lắp đặt không tính phí, không đặt cọc, có modem WiFi 6. Tuỳ khu vực, có mạng trong ngày hoặc trong 24 giờ; cần gấp trong ngày thì báo khi gọi để được ưu tiên. Gọi hoặc nhắn Zalo 0933 000 870 để kiểm tra hạ tầng và hẹn lịch lắp.",
+  "mo_dau": "Từ 01/07/2025, tỉnh Cà Mau sáp nhập cùng tỉnh Bạc Liêu, giữ tên Cà Mau. Khách ở TP. Cà Mau cũ, Năm Căn, Bạc Liêu hay Giá Rai thường hỏi giá cước FPT ở vùng mình có khác vùng khác không, phường, xã mới của mình là phường, xã nào. Bài này tổng hợp giá từng gói, chi phí ban đầu, thủ tục và cách chọn gói, để anh/chị nắm rõ trước khi đăng ký lắp mạng FPT Cà Mau.",
+  "gia_h3": "Giá lắp mạng FPT ở Cà Mau cũ và Bạc Liêu cũ có khác nhau không?",
+  "gia_intro": "Cà Mau cũ và Bạc Liêu cũ dùng chung một bảng giá. Bảng dưới là cước tháng của các gói phổ biến theo bảng giá FPT Telecom hiện tại:",
+  "nhan_nhom": {},
+  "ghi_chu_gia": "Giá cập nhật 12/2026 theo bảng giá FPT Telecom, có thể thay đổi theo chương trình từng thời điểm. Nhà 1 trệt 3 lầu có thêm gói Internet Sky F3 {GIA:SKY F3}/tháng. Gói Sky An Tâm 7 tặng camera và gói Wi-Fi 7 SpeedX1 ở Cà Mau hiện báo giá theo từng địa chỉ. Chọn đúng phường, xã ở bảng giá phía trên để xem đủ các gói tại địa chỉ của anh/chị.",
+  "phuong": [
+   "Sau sáp nhập, tìm phường, xã của mình ở đâu?",
+   "Cà Mau hiện có 64 đơn vị hành chính cấp xã, gồm 9 phường và 55 xã. Trên bảng giá phía trên, ô Cà Mau gồm các phường, xã thuộc TP. Cà Mau và các huyện Trần Văn Thời, Thới Bình, Cái Nước, Phú Tân, U Minh, Năm Căn, Ngọc Hiển, Đầm Dơi cũ. Ô Bạc Liêu gồm các phường, xã thuộc TP. Bạc Liêu, thị xã Giá Rai và các huyện Đông Hải, Vĩnh Lợi, Hòa Bình, Hồng Dân, Phước Long cũ.",
+   "Ô chọn phường nhận cả tên cũ: gõ \"Cà Mau\" sẽ ra các phường An Xuyên, Hoà Thành, Lý Văn Lâm, Tân Thành; gõ \"Bạc Liêu\" sẽ ra các phường Bạc Liêu, Hiệp Thành, Vĩnh Trạch. Không tìm thấy địa chỉ thì gọi hoặc nhắn Zalo {TEL}, em tra giúp."
+  ],
+  "faq": [
+   [
+    "Giá mạng FPT ở Bạc Liêu cũ có giống Cà Mau cũ không?",
+    "Giống. Cả 64 phường, xã, từ TP. Cà Mau cũ, Năm Căn đến Bạc Liêu, Giá Rai, đều có Internet Sky {GIA:SKY}/tháng, Sky F1 {GIA:SKY F1}/tháng, Sky F2 {GIA:SKY F2}/tháng, Combo Sky V.VIP {GIA:COMBO SKY V.VIP}/tháng, F-Game {GIA:FGAME}/tháng. Chọn phường, xã ở bảng giá phía trên để xem đủ các gói tại địa chỉ của anh/chị."
+   ],
+   [
+    "Cần mạng gấp trong ngày ở Cà Mau có được không?",
+    "Được, tuỳ khu vực. Phần lớn địa chỉ có mạng trong ngày hoặc trong vòng 24 giờ sau khi đăng ký. Cần dùng ngay trong ngày thì anh/chị báo rõ khi gọi hoặc nhắn Zalo {TEL}, em ưu tiên xếp lịch kỹ thuật sớm nhất tại phường, xã của anh/chị."
+   ],
+   [
+    "Ở chung cư tại Cà Mau lắp mạng FPT như thế nào?",
+    "Anh/chị báo tên toà nhà để em kiểm tra toà nhà đã có hạ tầng FPT chưa. Lắp mạng ở chung cư áp dụng hình thức trả trước 6 tháng. Gọi hoặc nhắn Zalo {TEL} để em báo giá đúng gói tại toà nhà."
+   ]
+  ],
+  "ket": "Cần lắp mạng FPT ở Cà Mau, từ TP. Cà Mau cũ, Trần Văn Thời, Năm Căn đến Bạc Liêu, Giá Rai, Hồng Dân: gọi hoặc nhắn Zalo {TEL} để kiểm tra hạ tầng và được báo giá đúng địa chỉ, tư vấn miễn phí.",
+  "faq_ha_tang": "Các phường, xã có trong ô chọn phường ở bảng giá phía trên, từ TP. Cà Mau cũ, Cái Nước, Đầm Dơi, Năm Căn đến Bạc Liêu, Giá Rai, Vĩnh Lợi, Phước Long, đều đã có hạ tầng cáp quang FPT. Để biết chính xác tại nhà mình, anh/chị gọi hoặc nhắn Zalo {TEL} báo địa chỉ, em kiểm tra và hẹn khảo sát.",
+  "chon_goi": "Nhà trệt, phòng trọ dùng <strong>Internet Sky</strong> là đủ; nhà 1 trệt 1 lầu chọn <strong>Internet Sky F1</strong>, nhà 1 trệt 2 lầu chọn <strong>Sky F2</strong>, nhà 1 trệt 3 lầu chọn <strong>Sky F3</strong> để tầng nào cũng có sóng WiFi Mesh. Nhà có người xem bóng đá, phim, truyền hình thì Combo Sky V.VIP ({GIA:COMBO SKY V.VIP}/tháng) đã gồm FPT Play có Ngoại hạng Anh 2026/27. Game thủ chọn F-Game; quán cafe, cửa hàng, nhà nghỉ cần upload nhiều chọn dòng Meta có tốc độ tải lên 1 Gbps."
+ },
+ "ten_cu": {
+  "Phường An Xuyên": {
+   "Thành phố Cà Mau": [
+    "Phường 9",
+    "Phường 2",
+    "Phường 1",
+    "Phường Tân Xuyên",
+    "Xã An Xuyên"
+   ]
+  },
+  "Phường Hoà Thành": {
+   "Thành phố Cà Mau": [
+    "Phường 6",
+    "Phường 7",
+    "Xã Tắc Vân",
+    "Xã Định Bình",
+    "Xã Hòa Thành",
+    "Xã Hòa Tân"
+   ]
+  },
+  "Phường Lý Văn Lâm": {
+   "Thành phố Cà Mau": [
+    "Phường 8",
+    "Xã Lý Văn Lâm"
+   ],
+   "Huyện Trần Văn Thời": [
+    "Xã Lợi An"
+   ]
+  },
+  "Phường Tân Thành": {
+   "Thành phố Cà Mau": [
+    "Phường 5",
+    "Phường 6",
+    "Phường 7",
+    "Phường Tân Thành",
+    "Xã Tân Thành",
+    "Xã Tắc Vân",
+    "Xã Định Bình"
+   ]
+  },
+  "Xã Biển Bạch": {
+   "Huyện Thới Bình": [
+    "Xã Biển Bạch",
+    "Xã Tân Bằng",
+    "Xã Biển Bạch Đông"
+   ]
+  },
+  "Xã Cái Nước": {
+   "Huyện Cái Nước": [
+    "Thị trấn Cái Nước",
+    "Xã Đông Hưng",
+    "Xã Đông Thới",
+    "Xã Tân Hưng Đông",
+    "Xã Trần Thới"
+   ]
+  },
+  "Xã Cái Đôi Vàm": {
+   "Huyện Phú Tân": [
+    "Thị trấn Cái Đôi Vàm",
+    "Xã Nguyễn Việt Khái"
+   ]
+  },
+  "Xã Hưng Mỹ": {
+   "Huyện Cái Nước": [
+    "Xã Hưng Mỹ",
+    "Xã Hòa Mỹ",
+    "Xã Tân Hưng Đông"
+   ]
+  },
+  "Xã Hồ Thị Kỷ": {
+   "Huyện Thới Bình": [
+    "Xã Hồ Thị Kỷ"
+   ]
+  },
+  "Xã Khánh An": {
+   "Huyện U Minh": [
+    "Xã Nguyễn Phích",
+    "Xã Khánh An"
+   ]
+  },
+  "Xã Khánh Bình": {
+   "Huyện Trần Văn Thời": [
+    "Xã Khánh Bình",
+    "Xã Khánh Bình Đông"
+   ]
+  },
+  "Xã Khánh Hưng": {
+   "Huyện Trần Văn Thời": [
+    "Xã Khánh Hưng",
+    "Xã Khánh Hải"
+   ]
+  },
+  "Xã Khánh Lâm": {
+   "Huyện U Minh": [
+    "Xã Nguyễn Phích",
+    "Xã Khánh Lâm",
+    "Xã Khánh Hội"
+   ]
+  },
+  "Xã Lương Thế Trân": {
+   "Huyện Trần Văn Thời": [
+    "Xã Lợi An"
+   ],
+   "Huyện Cái Nước": [
+    "Xã Thạnh Phú",
+    "Xã Lương Thế Trân",
+    "Xã Phú Hưng"
+   ]
+  },
+  "Xã Nguyễn Phích": {
+   "Huyện U Minh": [
+    "Thị trấn U Minh",
+    "Xã Khánh Thuận",
+    "Xã Nguyễn Phích"
+   ]
+  },
+  "Xã Nguyễn Việt Khái": {
+   "Huyện Phú Tân": [
+    "Xã Việt Thắng",
+    "Xã Tân Hưng Tây",
+    "Xã Rạch Chèo"
+   ]
+  },
+  "Xã Năm Căn": {
+   "Huyện Năm Căn": [
+    "Thị Trấn Năm Căn",
+    "Xã Hàm Rồng",
+    "Xã Hàng Vịnh"
+   ]
+  },
+  "Xã Phan Ngọc Hiển": {
+   "Huyện Ngọc Hiển": [
+    "Xã Viên An Đông",
+    "Thị trấn Rạch Gốc",
+    "Xã Tân Ân"
+   ]
+  },
+  "Xã Phú Mỹ": {
+   "Huyện Cái Nước": [
+    "Xã Hòa Mỹ"
+   ],
+   "Huyện Phú Tân": [
+    "Xã Phú Thuận",
+    "Xã Phú Mỹ"
+   ]
+  },
+  "Xã Phú Tân": {
+   "Huyện Phú Tân": [
+    "Xã Phú Tân",
+    "Xã Tân Hải"
+   ]
+  },
+  "Xã Quách Phẩm": {
+   "Huyện Đầm Dơi": [
+    "Xã Quách Phẩm Bắc",
+    "Xã Quách Phẩm"
+   ]
+  },
+  "Xã Sông Đốc": {
+   "Huyện Trần Văn Thời": [
+    "Thị trấn Sông Đốc",
+    "Xã Phong Điền"
+   ]
+  },
+  "Xã Tam Giang": {
+   "Huyện Năm Căn": [
+    "Xã Hiệp Tùng",
+    "Xã Tam Giang",
+    "Xã Tam Giang Đông"
+   ]
+  },
+  "Xã Thanh Tùng": {
+   "Huyện Đầm Dơi": [
+    "Xã Thanh Tùng",
+    "Xã Ngọc Chánh"
+   ]
+  },
+  "Xã Thới Bình": {
+   "Huyện Thới Bình": [
+    "Thị trấn Thới Bình",
+    "Xã Thới Bình"
+   ]
+  },
+  "Xã Trí Phải": {
+   "Huyện Thới Bình": [
+    "Xã Trí Phải",
+    "Xã Trí Lực",
+    "Xã Tân Phú"
+   ]
+  },
+  "Xã Trần Phán": {
+   "Huyện Đầm Dơi": [
+    "Xã Trần Phán",
+    "Xã Tân Trung"
+   ]
+  },
+  "Xã Trần Văn Thời": {
+   "Huyện Trần Văn Thời": [
+    "Thị trấn Trần Văn Thời",
+    "Xã Trần Hợi",
+    "Xã Khánh Lộc",
+    "Xã Lợi An",
+    "Xã Phong Điền",
+    "Xã Phong Lạc"
+   ]
+  },
+  "Xã Tân Hưng": {
+   "Huyện Cái Nước": [
+    "Xã Tân Hưng",
+    "Xã Hòa Mỹ",
+    "Xã Đông Hưng",
+    "Xã Đông Thới"
+   ]
+  },
+  "Xã Tân Lộc": {
+   "Huyện Thới Bình": [
+    "Xã Tân Lộc Bắc",
+    "Xã Tân Lộc",
+    "Xã Tân Lộc Đông"
+   ]
+  },
+  "Xã Tân Thuận": {
+   "Huyện Đầm Dơi": [
+    "Xã Tân Đức",
+    "Xã Tân Thuận"
+   ]
+  },
+  "Xã Tân Tiến": {
+   "Huyện Đầm Dơi": [
+    "Xã Tân Tiến",
+    "Xã Nguyễn Huân"
+   ]
+  },
+  "Xã Tân Ân": {
+   "Huyện Ngọc Hiển": [
+    "Xã Tam Giang Tây",
+    "Xã Tân Ân Tây"
+   ]
+  },
+  "Xã Tạ An Khương": {
+   "Huyện Đầm Dơi": [
+    "Xã Tạ An Khương",
+    "Xã Tạ An Khương Đông",
+    "Xã Tạ An Khương Nam"
+   ]
+  },
+  "Xã U Minh": {
+   "Huyện U Minh": [
+    "Xã Khánh Hòa",
+    "Xã Khánh Thuận",
+    "Xã Khánh Tiến",
+    "Xã Khánh Lâm"
+   ]
+  },
+  "Xã Đá Bạc": {
+   "Huyện Trần Văn Thời": [
+    "Xã Khánh Bình Tây Bắc",
+    "Xã Khánh Bình Tây",
+    "Xã Trần Hợi"
+   ]
+  },
+  "Xã Đất Mũi": {
+   "Huyện Ngọc Hiển": [
+    "Xã Viên An",
+    "Xã Tân Ân",
+    "Xã Đất Mũi"
+   ]
+  },
+  "Xã Đất Mới": {
+   "Huyện Năm Căn": [
+    "Thị Trấn Năm Căn",
+    "Xã Hàm Rồng",
+    "Xã Đất Mới",
+    "Xã Lâm Hải"
+   ],
+   "Huyện Ngọc Hiển": [
+    "Xã Viên An"
+   ]
+  },
+  "Xã Đầm Dơi": {
+   "Huyện Đầm Dơi": [
+    "Thị trấn Đầm Dơi",
+    "Xã Tạ An Khương",
+    "Xã Tân Duyệt",
+    "Xã Tân Dân"
+   ]
+  },
+  "Phường Bạc Liêu": {
+   "Thành phố Bạc Liêu": [
+    "Phường 2",
+    "Phường 3",
+    "Phường 7",
+    "Phường 1",
+    "Phường 8"
+   ]
+  },
+  "Phường Giá Rai": {
+   "Thị xã Giá Rai": [
+    "Phường 1",
+    "Phường Hộ Phòng",
+    "Xã Phong Thạnh",
+    "Xã Phong Thạnh A"
+   ]
+  },
+  "Phường Hiệp Thành": {
+   "Thành phố Bạc Liêu": [
+    "Phường Nhà Mát",
+    "Xã Vĩnh Trạch Đông",
+    "Xã Hiệp Thành"
+   ]
+  },
+  "Phường Láng Tròn": {
+   "Thị xã Giá Rai": [
+    "Xã Phong Thạnh Đông",
+    "Phường Láng Tròn",
+    "Xã Phong Tân"
+   ]
+  },
+  "Phường Vĩnh Trạch": {
+   "Thành phố Bạc Liêu": [
+    "Phường 5",
+    "Xã Vĩnh Trạch"
+   ]
+  },
+  "Xã An Trạch": {
+   "Huyện Đông Hải": [
+    "Xã An Trạch",
+    "Xã An Trạch A"
+   ]
+  },
+  "Xã Châu Thới": {
+   "Huyện Vĩnh Lợi": [
+    "Xã Vĩnh Hưng",
+    "Xã Vĩnh Hưng A",
+    "Xã Châu Thới"
+   ]
+  },
+  "Xã Gành Hào": {
+   "Huyện Đông Hải": [
+    "Thị trấn Gành Hào",
+    "Xã Long Điền Tây"
+   ]
+  },
+  "Xã Hoà Bình": {
+   "Huyện Vĩnh Lợi": [
+    "Xã Long Thạnh"
+   ],
+   "Huyện Hòa Bình": [
+    "Thị trấn Hòa Bình",
+    "Xã Vĩnh Mỹ A"
+   ]
+  },
+  "Xã Hưng Hội": {
+   "Huyện Vĩnh Lợi": [
+    "Xã Hưng Thành",
+    "Xã Hưng Hội"
+   ]
+  },
+  "Xã Hồng Dân": {
+   "Huyện Hồng Dân": [
+    "Thị trấn Ngan Dừa",
+    "Xã Ninh Hòa",
+    "Xã Lộc Ninh"
+   ]
+  },
+  "Xã Long Điền": {
+   "Huyện Đông Hải": [
+    "Xã Long Điền",
+    "Xã Điền Hải"
+   ]
+  },
+  "Xã Ninh Quới": {
+   "Huyện Hồng Dân": [
+    "Xã Ninh Quới",
+    "Xã Ninh Quới A"
+   ]
+  },
+  "Xã Ninh Thạnh Lợi": {
+   "Huyện Hồng Dân": [
+    "Xã Ninh Thạnh Lợi A",
+    "Xã Ninh Thạnh Lợi"
+   ]
+  },
+  "Xã Phong Hiệp": {
+   "Huyện Phước Long": [
+    "Xã Phong Thạnh Tây A",
+    "Xã Phong Thạnh Tây B"
+   ]
+  },
+  "Xã Phong Thạnh": {
+   "Thị xã Giá Rai": [
+    "Xã Tân Phong",
+    "Xã Phong Thạnh Tây",
+    "Xã Tân Thạnh"
+   ]
+  },
+  "Xã Phước Long": {
+   "Huyện Phước Long": [
+    "Thị trấn Phước Long",
+    "Xã Vĩnh Phú Đông"
+   ]
+  },
+  "Xã Vĩnh Hậu": {
+   "Huyện Hòa Bình": [
+    "Xã Vĩnh Hậu",
+    "Xã Vĩnh Hậu A",
+    "Xã Vĩnh Thịnh"
+   ]
+  },
+  "Xã Vĩnh Lộc": {
+   "Huyện Hồng Dân": [
+    "Xã Vĩnh Lộc",
+    "Xã Vĩnh Lộc A"
+   ]
+  },
+  "Xã Vĩnh Lợi": {
+   "Huyện Vĩnh Lợi": [
+    "Thị trấn Châu Hưng",
+    "Xã Châu Hưng A"
+   ]
+  },
+  "Xã Vĩnh Mỹ": {
+   "Huyện Hòa Bình": [
+    "Xã Minh Diệu",
+    "Xã Vĩnh Bình",
+    "Xã Vĩnh Mỹ B"
+   ]
+  },
+  "Xã Vĩnh Phước": {
+   "Huyện Phước Long": [
+    "Xã Vĩnh Phú Tây",
+    "Xã Phước Long"
+   ]
+  },
+  "Xã Vĩnh Thanh": {
+   "Huyện Phước Long": [
+    "Xã Hưng Phú",
+    "Xã Vĩnh Thanh"
+   ]
+  },
+  "Xã Đông Hải": {
+   "Huyện Đông Hải": [
+    "Xã Long Điền Đông",
+    "Xã Long Điền Đông A"
+   ]
+  },
+  "Xã Định Thành": {
+   "Huyện Đông Hải": [
+    "Xã An Phúc",
+    "Xã Định Thành",
+    "Xã Định Thành A"
+   ]
+  }
+ },
+ "nguon_ten_cu": "vietnamadminunits (sapnhap.bando.com.vn + danhmuchanhchinh.gso.gov.vn), NQ 1685/NQ-UBTVQH15"
+}
