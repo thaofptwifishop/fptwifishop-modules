@@ -4,6 +4,7 @@ from urllib.parse import quote
 # python3 templates/tinh/build_wifi7.py data/tinh-<tinh>.json -> modules/lap-mang-fpt-<tinh>/m5-wifi7_copN.html
 # Goi Wi-Fi 7 (mau khoi goi cuoc fpt.vn/internet-wifi-7-xgspon). Noi dung: templates/tinh/wifi7.json.
 # Gia theo nhom: data nhom.<N>.gia[<ma>] (dong-bo-gia.py --ghi lay tu /bang-gia-fpt); nhom thieu gia -> "Goi bao gia".
+# wifi7_bao_gia: true trong data -> ca 4 goi 'Goi bao gia'; ma trong goi_bao_gia cung vay.
 # Theo phuong / vung khach chon o module bang gia (.lmt) tren cung trang; nut Dang ky ngay -> popup ws1GeneralForm.
 E = html.escape
 T = os.path.dirname(os.path.abspath(__file__))
@@ -15,7 +16,8 @@ W = json.loads(json.dumps(W, ensure_ascii=False).replace('{{TINH}}', TINH))
 V = D.get('vung') or []
 VD = D.get('vung_mac_dinh', -1)
 DEF = D['mac_dinh']
-miss = [c['ma'] for c in W['the'] if not any(G[g]['gia'].get(c['ma']) for g in G)]
+BG = set(c['ma'] for c in W['the']) if D.get('wifi7_bao_gia') else set(D.get('goi_bao_gia', []))
+miss = [c['ma'] for c in W['the'] if c['ma'] not in BG and not any(G[g]['gia'].get(c['ma']) for g in G)]
 if miss:
     sys.exit('Data chua co gia: %s -> chay python3 tools/dong-bo-gia.py %s --ghi' % (', '.join(miss), sys.argv[1]))
 
@@ -25,10 +27,14 @@ def money(n):
 
 
 def plist(ma):
+    if ma in BG:
+        return ''
     return ''.join('<li class="wf7__p" data-code="%s">%d</li>' % (g, G[g]['gia'][ma]) for g in G if G[g]['gia'].get(ma))
 
 
 def first_price(ma):
+    if ma in BG:
+        return None
     if VD >= 0 and V and not V[VD].get('gia'):
         vals = set(G[g]['gia'].get(ma) for g in V[VD]['nhom']) - {None}
         return vals.pop() if len(vals) == 1 else None
