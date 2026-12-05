@@ -14,6 +14,7 @@ import sys
 import urllib.request
 
 R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+KNOWN = {'fpwfpt-mark': 'popup-ip-ads', 'tdcn': 'ga4-cuon-nhanh', 'w1-freecustom-copN': 'popup-zalo-chao'}
 OFFICE = 'P. Thủ Dầu Một, TP. Hồ Chí Minh'
 
 
@@ -52,6 +53,10 @@ def to_copn(inner, cop):
 
 def norm(code):
     code = re.sub(r'<input type="hidden" class="display-none preventedit"[^>]*>', '', code)
+    code = clean_html(code)
+    code = re.sub(r'\s(?:data-name="img"|aria-pressed="\w+")', '', code)
+    code = re.sub(r'(class="[^"]*)"', lambda m: re.sub(r'\s+(allowedit)\b', '', m.group(0)), code)
+    code = re.sub(r'\s([\w:-]+)=', lambda m: ' ' + m.group(1).lower() + '=', code)
     code = re.sub(r'<(\w+)([^>]*?)\s*/?>', lambda m: '<' + m.group(1) + ' '.join(sorted(re.findall(r'\s[\w:-]+(?:="[^"]*")?', m.group(2)))) + '>', code)
     return re.sub(r'\s+', '', H.unescape(code))
 
@@ -112,7 +117,9 @@ def main():
             cops[role] = cop
         if role == 'm3-seo':
             seo = code
-        if not f:
+        if not f and rc in KNOWN:
+            role, st = KNOWN[rc], 'chung, khong co trong repo'
+        elif not f:
             st = 'KHONG CO FILE REPO (class %s)' % rc
         else:
             rel = os.path.relpath(f, R)
