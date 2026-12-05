@@ -18,6 +18,6 @@ Mặc định không cần hỏi lại (đã chốt): phí hoà mạng 300.000đ
 ## Quy trình 1 tỉnh (sau khi có phiếu)
 1. Thao nhân bản trang trong Light (từ trang tỉnh gần nhất) + đặt metatitle/mô tả.
 2. Claude quét giá fpt.vn (`tools/quet-gia-fptvn.js`), dựng data, `ten-cu.py`.
-3. Sinh module (build.py, build_antam, build_dls, build_wifi7 nếu có), viết bài SEO m3, build_hero (head).
+3. Ghi chữ riêng của tỉnh vào `seo` trong data, rồi `python3 tools/tinh.py <tinh> --nguon bgf.html --ten-cu <csv>` (sinh hết module + bài SEO + head).
 4. Dán: trình sửa Light, nạp light-tools, `__dang(['m0-hero','m1-bang-gia',...], SHA)` — tự tìm module theo class, không bấm chuột, lưu 1 lần, kiểm trang thật. Head: `__headFile`.
 5. Kiểm: trên Mac `cd ~/repo && git pull -q && python3 tools/trang-tinh.py <tinh>` — mọi dòng phải "khop", không còn tên tỉnh khác, schema đủ Service + FAQPage, og:image không lỗi.

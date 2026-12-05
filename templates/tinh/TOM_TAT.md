@@ -1,4 +1,4 @@
-# TRANG TỈNH /lap-mang-fpt-<tinh> – tóm tắt để làm tiếp (05/12/2026, 10:00)
+# TRANG TỈNH /lap-mang-fpt-<tinh> – tóm tắt để làm tiếp (05/12/2026, 11:00)
 
 ---- COPY TỪ ĐÂY VÀO CHAT MỚI ----
 kết nối repo. Làm trang tỉnh /lap-mang-fpt-<tinh>.
@@ -9,10 +9,11 @@ Hôm nay làm: <việc>
 ---- HẾT ----
 
 ## Đã xong (05/12)
-- 3 trang: /lap-mang-fpt-ho-chi-minh, /lap-mang-fpt-dong-nai, /lap-mang-fpt-lam-dong — `trang-tinh.py` báo khớp hết. Còn chờ Thao: og:image cả 3 trang; Lâm Đồng thêm metatitle có dấu + mô tả trang (= `mo_ta`).
-- Quy trình nhanh: nhân bản trang → phiếu hỏi → data (`dong-bo-gia.py --nguon bgf.html --ghi`) → build → `__dang([...], SHA)` (không bấm chuột) → `__headFile` → `trang-tinh.py` trên Mac (`cd ~/repo && git pull -q && python3 tools/trang-tinh.py <tinh>`).
-- Cloud không tải được fptwifishop.vn: tải /bang-gia-fpt trên Mac (curl) → chép vào thư mục Google Ads/tam → stage sang cloud.
-- Tỉnh không lắp trong ngày: hero.h1 riêng, quy-trinh + vi-sao-chon bản riêng trong modules/<slug>/ (xem Lâm Đồng). Bài SEO sinh bằng script `tools/seo/seo-<tinh>.py` (mẫu: seo-lam-dong.py).
+- 4 trang: /lap-mang-fpt-ho-chi-minh, -dong-nai, -lam-dong, -tay-ninh. Còn chờ Thao: og:image cả 4; Lâm Đồng + Tây Ninh: metatitle có dấu + meta description (= `mo_ta`).
+- QUY TRÌNH NHANH (từ 05/12): nhân bản trang → phiếu hỏi → dựng `data/tinh-<tinh>.json` (nhóm/vùng/`thong_tin`/`seo`) → `python3 tools/tinh.py <tinh> --nguon bgf.html --ten-cu convert_legacy_2025_simple.csv` (1 lệnh: ten-cu, đồng bộ giá, build 8 module + head, lint) → `__dang([...], SHA)` → `__headFile` (mở "Mở trang này trong quản trị" → Sửa) → `trang-tinh.py` trên Mac.
+- Bài SEO: `tools/seo/seo-tinh.py` — đoạn chung + bảng giá tự sinh từ data; chữ riêng của tỉnh nằm trong `seo` của data (h2, tom_tat, mo_dau, gia_h3, gia_intro, nhan_nhom, ghi_chu_gia, phuong, faq, faq_ha_tang, ket). Lâm Đồng sinh lại khớp từng byte.
+- Vì sao chọn + quy trình 3 bước: `templates/tinh/build_khung.py` theo `thong_tin.lap` (trong_ngay | 24h | hen_lich) + `thong_tin.vung_chu`.
+- Cloud không tải được fptwifishop.vn: tải /bang-gia-fpt trên Mac (curl) → Google Ads/tam/bgf.html → stage sang cloud. CSV tên cũ: tải từ raw.githubusercontent.com/tranngocminhhieu/vietnamadminunits/main/data/interim/convert_legacy_2025_simple.csv.
 
 ## Đã chốt
 - Schema head và câu FAQ của trang tỉnh: Thao duyệt sẵn (05/12) → sinh xong thì dán luôn, không cần hỏi lại.
@@ -32,6 +33,7 @@ Hôm nay làm: <việc>
 
 ## Code (repo)
 - Sinh module: `python3 templates/tinh/build.py data/tinh-ho-chi-minh.json` → `modules/lap-mang-fpt-ho-chi-minh/m1-bang-gia_copN.html`
+- 1 lệnh cho cả trang: `python3 tools/tinh.py <tinh> [--nguon bgf.html] [--ten-cu csv]`.
 - Hero + schema head: `python3 templates/tinh/build_hero.py data/tinh-<tinh>.json` → `m0-hero_copN.html` (mẫu `templates/tinh/hero.html`; H1/nhãn mặc định theo `ten_ngan`/`ten`, đổi được bằng `hero.h1`/`hero.tag` trong data; "Chỉ từ" = giá Sky thấp nhất) + `head/lap-mang-fpt-<tinh>.html` (Service + Breadcrumb từ `mo_ta`, `khu_vuc_schema`, giá Sky thấp/cao nhất; FAQPage lấy từ `.smseo__q/.smseo__a` trong `m3-seo_copN.html`). `mo_ta` phải trùng meta description của trang. Tỉnh mới: data (+ `mo_ta`, `khu_vuc_schema`) + bài SEO m3 → build_hero.py.
 - Module Wi-Fi 7: `python3 templates/tinh/build_wifi7.py data/tinh-<tinh>.json` → `m5-wifi7_copN.html` (nội dung `templates/tinh/wifi7.json`, CSS/JS `wifi7.css`/`wifi7.js` – window.wifi7Tinh; giá trong data `nhom.<N>.gia[<mã>]`, build báo lỗi nếu data chưa có giá). dong-bo-gia.py so cả 4 mã Wi-Fi 7; gói chỉ có giá toàn quốc trên /bang-gia-fpt thì ghi giá đó cho từng nhóm (nhóm ghi "-" thì bỏ), giống cách /bang-gia-fpt hiển thị.
 - Module An Tâm: `python3 templates/tinh/build_antam.py data/tinh-ho-chi-minh.json` → `m2-an-tam_copN.html` (nội dung `templates/tinh/antam.json`, giá trong data `nhom.<N>.gia["SKY AN TAM 7" | "SKY AN TAM 7 2CAM"]`; dong-bo-gia.py so cả 2 mã này nếu /bang-gia-fpt có thẻ cùng data-code).
@@ -66,8 +68,14 @@ Hôm nay làm: <việc>
 - Bài SEO sinh bằng `tools/seo/seo-lam-dong.py` (FAQ 8 câu, không nêu chung cư/hạ tầng cụ thể vì chưa có thông tin). Schema head đã dán. `trang-tinh.py lam-dong`: 19/19 khớp.
 - Thao làm: metatitle (đang "Lap mang wifi fpt lam dong", không dấu), meta description = `mo_ta` trong data, og:image.
 
+## Trang /lap-mang-fpt-tay-ninh (05/12)
+- Nhân bản từ Lâm Đồng, cop509–527 (510 hero, 511 bảng giá, 512 Wi-Fi 7, 513 An Tâm, 514 quy trình, 515 SEO, 516 Để lại số, 517 vì sao chọn). Dán bằng __dang (8/8 live) + schema head (Service, Breadcrumb, FAQPage 9 câu).
+- Data `data/tinh-tay-ninh.json`: 2 vùng Tây Ninh cũ (N11+N16) / Long An cũ (N11B+N16B, ma_bgf N11/N16), mặc định Tây Ninh cũ, cùng giá. N16 = 6 phường Sky 200k (Tân Ninh, Long Hoa, Trảng Bàng / Tân An, Khánh Hậu, Long An). Tên cũ: bỏ "Phường 4" bị lẫn giữa TP Tây Ninh và TP Tân An.
+- Phiếu hỏi 05/12: lắp trong ngày hoặc 24h tuỳ nơi; phường/xã có trong bảng giá = đã có hạ tầng (vẫn khảo sát); chung cư ít, trả trước 6 tháng; SpeedX1/Wi-Fi 7/An Tâm 7: Gọi báo giá. Sky F2/F3 fpt.vn không bán → ẩn.
+- Thao làm: metatitle (đang trống), meta description = `mo_ta`, og:image; chạy `trang-tinh.py tay-ninh`.
+
 ## Việc tiếp theo
 1. Ảnh Internet Lux 800: CHỜ Thao up ảnh (vd /Files/224/tin-tuc/bang-gia-lux-800.webp) rồi gửi đường dẫn → thêm `img` vào thẻ `LUX 800` trong cards.json → build.py → dán cop464. (/bang-gia-fpt cũng chưa có ảnh Lux 800; thẻ Lux 500 ở đó ghi cao 380, ảnh thật 528×426.)
 2. Cách kiểm "fpt.vn có bán Wi-Fi 7" cho tỉnh khác – CHỜ Thao xác nhận. Dữ liệu 04/12: trang /internet-wifi-7-xgspon, trang chi tiết gói và trang đăng ký (checkout) của fpt.vn hiện đủ 4 gói cùng giá ở MỌI nơi (thử Cà Mau vẫn nhận đơn); chỉ danh sách /internet/ca-nhan đổi theo phường: có Combo SpeedX1 V.VIP ở TP.HCM, không có ở Cà Mau; SpeedX1, SpeedX1 F1, Combo SpeedX1 F1 không hiện ở /internet/ca-nhan nơi nào (kể cả TP.HCM). /bang-gia-fpt đang để SpeedX1/F1 "Giá toàn quốc".
-3. Khi có trang tỉnh thứ 2: khối "Khu vực khác".
+3. Đã có 4 trang tỉnh: làm khối "Khu vực khác" (link chéo các trang tỉnh).
 4. Thao tự làm: Metatitle "Lắp Mạng FPT Hồ Chí Minh – Giá Theo Phường, Lắp Trong Ngày"; ảnh đại diện JPG 1200×630 → ô Img trong Sửa trang. Gửi thử 1 form Zalo/Gọi/Bé AI sau khi chọn phường để xem mail có dòng tinhthanh.

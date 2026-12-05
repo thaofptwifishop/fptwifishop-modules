@@ -20,3 +20,5 @@
 - 05/12: thêm tools/trang-tinh.py (kiểm trang thật vs repo), light-tools __sel/__dang (dán không bấm chuột), phiếu HOI_TINH.md.
 - 05/12: TP.HCM cop464 dán lại bản repo bằng __dang (lần đầu với thay đổi thật) — trang-tinh.py báo khớp.
 - 05/12: trang Lâm Đồng xong 9 module + schema (dán bằng __dang, kiểm bằng trang-tinh.py).
+- 05/12: tools/tinh.py (1 lệnh), tools/seo/seo-tinh.py (bài SEO từ data, thay seo-lam-dong.py), build_khung.py (vì sao chọn + quy trình theo thong_tin.lap); Lâm Đồng sinh lại khớp.
+- 05/12: trang Tây Ninh xong 8 module + schema (cop510–517), dán bằng __dang.
