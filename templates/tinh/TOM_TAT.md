@@ -1,4 +1,4 @@
-# TRANG TỈNH /lap-mang-fpt-<tinh> – tóm tắt để làm tiếp (05/12/2026, 11:00)
+# TRANG TỈNH /lap-mang-fpt-<tinh> – tóm tắt để làm tiếp (05/12/2026, 10:25)
 
 ---- COPY TỪ ĐÂY VÀO CHAT MỚI ----
 kết nối repo. Làm trang tỉnh /lap-mang-fpt-<tinh>.
@@ -9,8 +9,8 @@ Hôm nay làm: <việc>
 ---- HẾT ----
 
 ## Đã xong (05/12)
-- 4 trang: /lap-mang-fpt-ho-chi-minh, -dong-nai, -lam-dong, -tay-ninh. Còn chờ Thao: og:image cả 4; Lâm Đồng + Tây Ninh: metatitle có dấu + meta description (= `mo_ta`).
-- QUY TRÌNH NHANH (từ 05/12): nhân bản trang → phiếu hỏi → dựng `data/tinh-<tinh>.json` (nhóm/vùng/`thong_tin`/`seo`) → `python3 tools/tinh.py <tinh> --nguon bgf.html --ten-cu convert_legacy_2025_simple.csv` (1 lệnh: ten-cu, đồng bộ giá, build 8 module + head, lint) → `__dang([...], SHA)` → `__headFile` (mở "Mở trang này trong quản trị" → Sửa) → `trang-tinh.py` trên Mac.
+- 4 trang: /lap-mang-fpt-ho-chi-minh, -dong-nai, -lam-dong, -tay-ninh. Còn chờ Thao: og:image cả 4; Lâm Đồng: metatitle có dấu + meta description (= `mo_ta`).
+- QUY TRÌNH NHANH (từ 05/12): nhân bản trang → phiếu hỏi → dựng `data/tinh-<tinh>.json` (nhóm/vùng/`thong_tin`/`seo`) → `python3 tools/tinh.py <tinh> --nguon bgf.html --ten-cu convert_legacy_2025_simple.csv` (1 lệnh: ten-cu, đồng bộ giá, build 8 module + head, lint) → `__dang([...], SHA)` → `__headFile` (mở "Mở trang này trong quản trị" → Sửa) → `trang-tinh.py`: Claude tự chạy được qua máy Mac (clone repo vào thư mục tạm của shell trên Mac, `python3 tools/trang-tinh.py <tinh>`).
 - Bài SEO: `tools/seo/seo-tinh.py` — đoạn chung + bảng giá tự sinh từ data; chữ riêng của tỉnh nằm trong `seo` của data (h2, tom_tat, mo_dau, gia_h3, gia_intro, nhan_nhom, ghi_chu_gia, phuong, faq, faq_ha_tang, ket). Lâm Đồng sinh lại khớp từng byte.
 - Vì sao chọn + quy trình 3 bước: `templates/tinh/build_khung.py` theo `thong_tin.lap` (trong_ngay | 24h | hen_lich) + `thong_tin.vung_chu`.
 - Cloud không tải được fptwifishop.vn: tải /bang-gia-fpt trên Mac (curl) → Google Ads/tam/bgf.html → stage sang cloud. CSV tên cũ: tải từ raw.githubusercontent.com/tranngocminhhieu/vietnamadminunits/main/data/interim/convert_legacy_2025_simple.csv.
@@ -38,7 +38,6 @@ Hôm nay làm: <việc>
 - Module Wi-Fi 7: `python3 templates/tinh/build_wifi7.py data/tinh-<tinh>.json` → `m5-wifi7_copN.html` (nội dung `templates/tinh/wifi7.json`, CSS/JS `wifi7.css`/`wifi7.js` – window.wifi7Tinh; giá trong data `nhom.<N>.gia[<mã>]`, build báo lỗi nếu data chưa có giá). dong-bo-gia.py so cả 4 mã Wi-Fi 7; gói chỉ có giá toàn quốc trên /bang-gia-fpt thì ghi giá đó cho từng nhóm (nhóm ghi "-" thì bỏ), giống cách /bang-gia-fpt hiển thị.
 - Module An Tâm: `python3 templates/tinh/build_antam.py data/tinh-ho-chi-minh.json` → `m2-an-tam_copN.html` (nội dung `templates/tinh/antam.json`, giá trong data `nhom.<N>.gia["SKY AN TAM 7" | "SKY AN TAM 7 2CAM"]`; dong-bo-gia.py so cả 2 mã này nếu /bang-gia-fpt có thẻ cùng data-code).
 - Thẻ gói/ảnh/khuyến mãi: `templates/tinh/cards.json` · CSS `lmt.css` · JS `lmt.js` (window.lmtPrice) · giá + phường theo nhóm: `data/tinh-ho-chi-minh.json` (N9 ngoại thành, N13 nội thành, N15 Thạnh An, N12 Bình Dương cũ, N14 Vũng Tàu cũ).
-- Commit đã dán: bảng giá cop464 ở d6cf90d; hero cop465 ở c0801d4; banner cop466 ở 070bd57 (`templates/tinh/banner_copN.html`, dùng chung); 04/12 chiều: Zalo/Gọi cop460/461 ở 573d651, Bé AI cop459 ở bbb753e (`be-ai_copN`, `popup-zalo_copN`, `popup-goi_copN`), cop450 + head ở 746c3a9, An Tâm cop446 ở cd4b09d (đã bỏ hỏi đáp), cop453 ở d56eb50 (`vi-sao-chon_copN`), cop469 ở 6cc36a6 (`templates/tinh/thiet-bi_copN.html`, dùng chung); cop449 quy trình 3 bước + cop446 bỏ link FA ở 54d4cf5 (`templates/tinh/quy-trinh_copN.html`, dùng chung, nút "Đăng ký ngay" cuộn tới form cop452, không có form thì hiện nút Gọi). cop464 đổi sang Internet Lux ở 4fd3489; Wi-Fi 7 cop470 ở 459351c (`m5-wifi7_copN`).
 - Font Awesome: `<head>` của Light đã nạp sẵn /Styles/fontawesome/all.min.css (cùng file với link mitmmarketing, đã so md5). Trang TP.HCM không còn link FA nào trong module (04/12, icon vẫn hiện). Module tỉnh mới KHÔNG đưa link FA vào.
 - Trang tỉnh chưa chạy Ads → chữ theo hướng SEO (Thao 04/12). Không dùng "Tổng đài" cho số 0933 000 870 (đó không phải tổng đài FPT) → ghi "hotline"/"Gọi 0933 000 870"; hero nhãn "Đăng ký Internet FPT • <Tỉnh>", nút "GỌI 0933 000 870" (mẫu hero.html đã đổi); footer + popup Gọi ghi "Hotline tư vấn" (Thao chọn 04/12). Còn "TỔNG ĐÀI 24/7" ở menu cop16 dùng chung – không đụng.
 - Footer cop458: `templates/tinh/footer_copN.html` (dùng chung, địa chỉ văn phòng giống mọi tỉnh).
@@ -52,27 +51,22 @@ Hôm nay làm: <việc>
 
 ## Trạng thái trang /lap-mang-fpt-ho-chi-minh (04/12 14:00)
 - Thứ tự: menu cop16, cop466 banner, cop465 hero H1, cop464 bảng giá, cop470 Wi-Fi 7, cop446 Sky An Tâm 7, cop449 quy trình 3 bước, cop450 bài SEO, cop452 form "Để lại số", cop453 vì sao chọn, cop455 popup IP FPT (Ads), cop456 popup Zalo chào, cop457 GA4 cuộn nhanh, cop469 Thiết bị & camera, cop458 footer, cop459 Bé AI, cop460 popup Zalo, cop461 popup Gọi, cop467 nút gọi nổi (`templates/tinh/nut-goi-noi_copN.html`), cop468 thanh dưới mobile (`templates/tinh/thanh-duoi-mobile_copN.html`). Muốn chọn cop467/cop468 trong trình sửa: bấm vào chính nút nổi / chuyển trình sửa sang màn điện thoại.
-- `__check` 04/12 14:00: chỉ còn og:image (việc 5 của Thao) + 2 ảnh menu cop16 thiếu alt (menu dùng chung).
-- Thao đã trả lời 04/12: lắp trong ngày ở cả 3 vùng; nhận khách Côn Đảo/Cần Giờ/Thạnh An; CCCD địa chỉ cũ hay mới đều được; chung cư có thể trả trước 6 tháng; An Tâm 7 bán cả 3 vùng, chỉ ghi giá Bình Dương 205k/245k, vùng khác "Gọi báo giá".
 - Nhóm giá fpt.vn không theo "nội/ngoại thành": Q5, Q6, Q8, Gò Vấp, Bình Tân ở nhóm Sky 205k; Q10, Q11 ở nhóm 265k; Tân Phú, TP Thủ Đức, Cần Giờ chia 2 nhóm. Vũng Tàu cũ không bán Sky F2/F3.
 - Mobile: Light tự dựng trang landing rộng 445px rồi thu nhỏ (meta viewport thứ 2) – của nền tảng, không phải lỗi module.
 
 ## Trang /lap-mang-fpt-dong-nai (05/12)
 - Nhân bản từ TP.HCM, cop471–489 (cùng thứ tự TP.HCM: 471 banner, 472 hero, 473 bảng giá, 474 Wi-Fi 7, 475 An Tâm, 476 quy trình, 477 SEO, 478 Để lại số, 479 vì sao chọn, 483 thiết bị, 484 footer, 485 Bé AI, 486/487 popup Zalo/Gọi, 488/489 nút nổi/thanh mobile). Data `data/tinh-dong-nai.json`: 2 vùng N6 Đồng Nai cũ / N6B Bình Phước cũ (cùng giá).
-- Wi-Fi 7 cop474 (05/12, Thao giữ module, đổi vị trí sang Đồng Nai): `wifi7_bao_gia: true` → cả 4 gói "Gọi báo giá" (thống nhất với SpeedX1 "Gọi báo giá" ở cop473). Muốn hiện giá: bỏ cờ, `dong-bo-gia.py --ghi`, build_wifi7.py, dán lại.
-- Schema head (Service + Breadcrumb + FAQPage 8 câu) đã dán Mã Code Riêng 05/12. Còn thiếu: og:image (Thao).
 
 ## Trang /lap-mang-fpt-lam-dong (05/12)
 - Nhân bản từ TP.HCM, cop490–508. Data `data/tinh-lam-dong.json`: 3 vùng Lâm Đồng cũ (N26+N27) / Bình Thuận cũ (N26B+N27B, ma_bgf N26/N27) / Đắk Nông cũ (N28); N27/N27B = 11 phường Sky 200k. `thong_tin` ghi câu trả lời phiếu hỏi.
 - Không cam kết lắp trong ngày → hero H1 riêng (`hero.h1`), quy trình 3 bước bản riêng (`modules/lap-mang-fpt-lam-dong/quy-trinh_copN.html`), vì sao chọn ô "Theo phường". Wi-Fi 7 + An Tâm 7: Gọi báo giá; SpeedX1 ở bảng giá: Gọi báo giá.
-- Bài SEO sinh bằng `tools/seo/seo-lam-dong.py` (FAQ 8 câu, không nêu chung cư/hạ tầng cụ thể vì chưa có thông tin). Schema head đã dán. `trang-tinh.py lam-dong`: 19/19 khớp.
 - Thao làm: metatitle (đang "Lap mang wifi fpt lam dong", không dấu), meta description = `mo_ta` trong data, og:image.
 
 ## Trang /lap-mang-fpt-tay-ninh (05/12)
 - Nhân bản từ Lâm Đồng, cop509–527 (510 hero, 511 bảng giá, 512 Wi-Fi 7, 513 An Tâm, 514 quy trình, 515 SEO, 516 Để lại số, 517 vì sao chọn). Dán bằng __dang (8/8 live) + schema head (Service, Breadcrumb, FAQPage 9 câu).
 - Data `data/tinh-tay-ninh.json`: 2 vùng Tây Ninh cũ (N11+N16) / Long An cũ (N11B+N16B, ma_bgf N11/N16), mặc định Tây Ninh cũ, cùng giá. N16 = 6 phường Sky 200k (Tân Ninh, Long Hoa, Trảng Bàng / Tân An, Khánh Hậu, Long An). Tên cũ: bỏ "Phường 4" bị lẫn giữa TP Tây Ninh và TP Tân An.
 - Phiếu hỏi 05/12: lắp trong ngày hoặc 24h tuỳ nơi; phường/xã có trong bảng giá = đã có hạ tầng (vẫn khảo sát); chung cư ít, trả trước 6 tháng; SpeedX1/Wi-Fi 7/An Tâm 7: Gọi báo giá. Sky F2/F3 fpt.vn không bán → ẩn.
-- Thao làm: metatitle (đang trống), meta description = `mo_ta`, og:image; chạy `trang-tinh.py tay-ninh`.
+- `trang-tinh.py tay-ninh` 05/12 10:20: 19/19 module khớp, title + description khớp, FAQ 9/9; còn thiếu og:image (Thao).
 
 ## Việc tiếp theo
 1. Ảnh Internet Lux 800: CHỜ Thao up ảnh (vd /Files/224/tin-tuc/bang-gia-lux-800.webp) rồi gửi đường dẫn → thêm `img` vào thẻ `LUX 800` trong cards.json → build.py → dán cop464. (/bang-gia-fpt cũng chưa có ảnh Lux 800; thẻ Lux 500 ở đó ghi cao 380, ảnh thật 528×426.)
