@@ -1,23 +1,24 @@
-# Phiếu hỏi trước khi làm trang tỉnh mới
+# Phiếu hỏi trước khi làm trang tỉnh mới (3 câu)
 
-Thao trả lời 1 lần (gõ ngắn cạnh số câu là được). Claude ghi câu trả lời vào `data/tinh-<tinh>.json` (khối `thong_tin`) rồi mới quét giá, sinh module, viết bài SEO.
+Thao trả lời ngắn cạnh số câu. Tỉnh nào khác mặc định thì ghi thêm.
 
-1. Chia vùng trên ô chọn phường? (vd Đồng Nai cũ / Bình Phước cũ) — vùng mặc định là vùng nào?
-2. Lắp trong ngày ở đâu? (cả tỉnh / chỉ vùng nào)
-3. Khu vực chưa có hạ tầng FPT (khách phải gọi kiểm tra)? Có nhận khách đảo/xã xa không?
-4. Chung cư: có hạ tầng không, trả trước bao nhiêu tháng?
-5. Gói nào ghi "Gọi báo giá" thay vì giá? (vd SpeedX1)
-6. Wi-Fi 7: gắn module không? Nếu gắn: hiện giá hay "Gọi báo giá"?
-7. Sky An Tâm 7: hiện giá (bao nhiêu) hay "Gọi báo giá"?
-8. Giấy tờ: CCCD địa chỉ cũ/mới đều được? (mặc định: được)
-9. 2–3 câu FAQ riêng của tỉnh (điều khách tỉnh này hay hỏi) — không có thì Claude đề xuất, Thao duyệt.
-10. Metatitle Thao đặt trong Light (để `mo_ta`/schema khớp) — và ảnh og:image đã up chưa.
+1. Vùng mặc định trên ô chọn phường? (tỉnh sáp nhập: chọn 1 tỉnh cũ; mặc định = tỉnh cũ cùng tên tỉnh mới)
+2. Lắp: trong ngày / trong ngày hoặc 24h / hẹn lịch (không cam kết)?
+3. FAQ riêng: có câu nào khách tỉnh này hay hỏi không? (không có thì Claude tự viết, lồng ghép tên phường/xã của các vùng)
 
-Mặc định không cần hỏi lại (đã chốt): phí hoà mạng 300.000đ (Wi-Fi 7: 750.000đ); số 0933 000 870 = "Hotline tư vấn"; khuyến mãi trả trước 12T tặng IQ4S hoặc Play 4 + Cloud, trả sau giảm 50K; modem mặc định AX3000CV2; chữ theo hướng SEO (trang tỉnh chưa chạy Ads); schema + FAQ sinh xong dán luôn.
+## Mặc định (không hỏi lại, đã chốt)
+- Gói chưa có giá ở tỉnh (SpeedX1…): "Gọi báo giá". Gói fpt.vn không bán (giá "-"): ẩn.
+- Wi-Fi 7: giữ module, "Gọi báo giá". Sky An Tâm 7: "Gọi báo giá".
+- Hạ tầng: phường/xã có trong bảng giá FPT = đã có hạ tầng, vẫn liên hệ khảo sát.
+- Chung cư: trả trước 6 tháng. CCCD địa chỉ cũ hay mới đều được.
+- Phí hoà mạng 300.000đ (Wi-Fi 7: 750.000đ); 0933 000 870 = "Hotline tư vấn"; khuyến mãi trả trước 12T tặng IQ4S hoặc Play 4 + Cloud, trả sau giảm 50K; modem AX3000CV2; chữ theo hướng SEO; schema + FAQ sinh xong dán luôn.
+- Metatitle + mô tả: Claude điền vào form Sửa nếu ô đang trống (`metatitle`, `mo_ta` trong data). Thao chỉ up og:image (JPG 1200×630, ô Img).
 
 ## Quy trình 1 tỉnh (sau khi có phiếu)
-1. Thao nhân bản trang trong Light (từ trang tỉnh gần nhất) + đặt metatitle/mô tả.
-2. Claude quét giá fpt.vn (`tools/quet-gia-fptvn.js`), dựng data, `ten-cu.py`.
-3. Ghi chữ riêng của tỉnh vào `seo` trong data, rồi `python3 tools/tinh.py <tinh> --nguon bgf.html --ten-cu <csv>` (sinh hết module + bài SEO + head).
-4. Dán: trình sửa Light, nạp light-tools, `__dang(['m0-hero','m1-bang-gia',...], SHA)` — tự tìm module theo class, không bấm chuột, lưu 1 lần, kiểm trang thật. Head: `__headFile`.
-5. Kiểm: trên Mac `cd ~/repo && git pull -q && python3 tools/trang-tinh.py <tinh>` — mọi dòng phải "khop", không còn tên tỉnh khác, schema đủ Service + FAQPage, og:image không lỗi.
+1. Thao nhân bản trang trong Light (từ trang tỉnh gần nhất), gửi link EditViewLight.
+2. Tải /bang-gia-fpt trên Mac (device_bash: `curl -s "https://fptwifishop.vn/bang-gia-fpt?t=$(date +%s)" -o "$HOME/mnt/Google Ads/tam/bgf.html"`) → stage sang cloud.
+3. `python3 tools/tao-data.py <tinh> --nguon bgf.html --lap trong_ngay|24h|hen_lich [--mac-dinh "Tỉnh X"]` → data có sẵn nhóm giá, vùng tỉnh cũ, mo_ta, metatitle, nhãn nhóm.
+4. Claude viết các ô TODO trong `seo` (tóm tắt, mở đầu, giá, ghi chú, tìm phường, FAQ riêng, kết) — phần duy nhất viết tay.
+5. `python3 tools/tinh.py <tinh> --nguon bgf.html` → tên cũ (lọc theo tỉnh cũ), đồng bộ giá, 8 module, bài SEO, head, lint. Commit + push.
+6. Dán: trình sửa Light, nạp light-tools theo SHA, `__dang(['m0-hero','m1-bang-gia','m5-wifi7','m2-an-tam','quy-trinh','m3-seo','m4-de-lai-so','vi-sao-chon'], SHA)`. Rồi `__quanTri()` → (trang quản trị, nạp lại light-tools) `__headTinh('<tinh>', SHA)` = mở Sửa + điền metatitle/mô tả nếu trống + dán head + lưu.
+7. Kiểm (Claude tự chạy qua máy Mac): device_bash `cd $HOME && rm -rf kt && git clone -q --depth 1 https://github.com/thaofptwifishop/fptwifishop-modules kt && cd kt && python3 tools/trang-tinh.py <tinh>` — mọi dòng "khop", không còn tên tỉnh khác, schema đủ, og:image (chờ Thao).

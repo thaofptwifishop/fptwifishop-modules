@@ -11,6 +11,7 @@ Module Light cho fptwifishop.vn
   - mẫu: `templates/<loại>/` (m*.html có `{{BODY}}`, `shared.json` = danh mục thiết bị, nút nhanh, FAQ chung)
   - sửa CSS/khung → sửa mẫu, sinh lại mọi trang cùng loại; sửa nội dung 1 trang → sửa `data/<slug>.json`
 
+- Trang tỉnh mới: `python3 tools/tao-data.py <tinh> --nguon bgf.html --lap ...` dựng data (nhóm giá + vùng tỉnh cũ, CSV `data/convert_legacy_2025_simple.csv`); light-tools `__headTinh` dán head + metatitle/mô tả
 - Trang tỉnh: 1 lệnh sinh cả trang `python3 tools/tinh.py <tinh> [--nguon bgf.html] [--ten-cu csv]` (bài SEO `tools/seo/seo-tinh.py` đọc `seo` trong data; vì sao chọn/quy trình `templates/tinh/build_khung.py`); phiếu hỏi + quy trình `templates/tinh/HOI_TINH.md`; kiểm trang thật (chạy trên Mac): `python3 tools/trang-tinh.py <tinh>`; dán không bấm chuột: `__dang([...], SHA)` trong light-tools
 - Trang tỉnh `/lap-mang-fpt-<tinh>`: `python3 templates/tinh/build.py data/tinh-<tinh>.json` → `modules/lap-mang-fpt-<tinh>/m1-bang-gia_copN.html` (bảng giá chọn phường + popup form ws1GeneralForm mẫu đã chốt; thẻ gói ở `templates/tinh/cards.json`)
   - Gói Sky An Tâm 7 tặng camera: `python3 templates/tinh/build_antam.py data/tinh-<tinh>.json` → `m2-an-tam_copN.html` (nội dung `templates/tinh/antam.json`, giá theo nhóm trong data, theo phường ở module bảng giá)

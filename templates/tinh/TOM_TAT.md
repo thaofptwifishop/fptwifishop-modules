@@ -1,19 +1,19 @@
-# TRANG TỈNH /lap-mang-fpt-<tinh> – tóm tắt để làm tiếp (05/12/2026, 10:25)
+# TRANG TỈNH /lap-mang-fpt-<tinh> – tóm tắt để làm tiếp (05/12/2026, 10:45)
 
 ---- COPY TỪ ĐÂY VÀO CHAT MỚI ----
 kết nối repo. Làm trang tỉnh /lap-mang-fpt-<tinh>.
 Đọc trước: templates/tinh/TOM_TAT.md, templates/tinh/HOI_TINH.md, README.md trong repo (không đọc lại chat cũ).
 Trang Light: https://fptwifishop.vn/EditViewLight?url=lap-mang-fpt-<tinh> (đã nhân bản từ trang tỉnh khác)
-Phiếu hỏi (HOI_TINH.md): <trả lời 10 câu, hoặc để Claude hỏi>
+Phiếu hỏi (HOI_TINH.md): 1. vùng mặc định <…> 2. lắp <trong ngày / 24h / hẹn lịch> 3. FAQ riêng <…>
 Hôm nay làm: <việc>
 ---- HẾT ----
 
 ## Đã xong (05/12)
 - 4 trang: /lap-mang-fpt-ho-chi-minh, -dong-nai, -lam-dong, -tay-ninh. Còn chờ Thao: og:image cả 4; Lâm Đồng: metatitle có dấu + meta description (= `mo_ta`).
-- QUY TRÌNH NHANH (từ 05/12): nhân bản trang → phiếu hỏi → dựng `data/tinh-<tinh>.json` (nhóm/vùng/`thong_tin`/`seo`) → `python3 tools/tinh.py <tinh> --nguon bgf.html --ten-cu convert_legacy_2025_simple.csv` (1 lệnh: ten-cu, đồng bộ giá, build 8 module + head, lint) → `__dang([...], SHA)` → `__headFile` (mở "Mở trang này trong quản trị" → Sửa) → `trang-tinh.py`: Claude tự chạy được qua máy Mac (clone repo vào thư mục tạm của shell trên Mac, `python3 tools/trang-tinh.py <tinh>`).
+- QUY TRÌNH NHANH (05/12 trưa): xem `templates/tinh/HOI_TINH.md` — phiếu 3 câu → `tao-data.py` (data tự dựng từ /bang-gia-fpt + CSV tỉnh cũ) → viết ô TODO `seo` → `tinh.py` → `__dang` → `__quanTri` + `__headTinh` (metatitle/mô tả/head 1 lần) → Claude tự chạy `trang-tinh.py` qua máy Mac. Thao chỉ: trả lời 3 câu, nhân bản trang, up og:image.
 - Bài SEO: `tools/seo/seo-tinh.py` — đoạn chung + bảng giá tự sinh từ data; chữ riêng của tỉnh nằm trong `seo` của data (h2, tom_tat, mo_dau, gia_h3, gia_intro, nhan_nhom, ghi_chu_gia, phuong, faq, faq_ha_tang, ket). Lâm Đồng sinh lại khớp từng byte.
 - Vì sao chọn + quy trình 3 bước: `templates/tinh/build_khung.py` theo `thong_tin.lap` (trong_ngay | 24h | hen_lich) + `thong_tin.vung_chu`.
-- Cloud không tải được fptwifishop.vn: tải /bang-gia-fpt trên Mac (curl) → Google Ads/tam/bgf.html → stage sang cloud. CSV tên cũ: tải từ raw.githubusercontent.com/tranngocminhhieu/vietnamadminunits/main/data/interim/convert_legacy_2025_simple.csv.
+- Cloud không tải được fptwifishop.vn: tải /bang-gia-fpt trên Mac (curl) → Google Ads/tam/bgf.html → stage sang cloud. CSV tên cũ đã nằm trong repo: `data/convert_legacy_2025_simple.csv` (MIT, vietnamadminunits).
 
 ## Đã chốt
 - Schema head và câu FAQ của trang tỉnh: Thao duyệt sẵn (05/12) → sinh xong thì dán luôn, không cần hỏi lại.
@@ -64,7 +64,7 @@ Hôm nay làm: <việc>
 
 ## Trang /lap-mang-fpt-tay-ninh (05/12)
 - Nhân bản từ Lâm Đồng, cop509–527 (510 hero, 511 bảng giá, 512 Wi-Fi 7, 513 An Tâm, 514 quy trình, 515 SEO, 516 Để lại số, 517 vì sao chọn). Dán bằng __dang (8/8 live) + schema head (Service, Breadcrumb, FAQPage 9 câu).
-- Data `data/tinh-tay-ninh.json`: 2 vùng Tây Ninh cũ (N11+N16) / Long An cũ (N11B+N16B, ma_bgf N11/N16), mặc định Tây Ninh cũ, cùng giá. N16 = 6 phường Sky 200k (Tân Ninh, Long Hoa, Trảng Bàng / Tân An, Khánh Hậu, Long An). Tên cũ: bỏ "Phường 4" bị lẫn giữa TP Tây Ninh và TP Tân An.
+- Data `data/tinh-tay-ninh.json`: 2 vùng Tây Ninh cũ (N11+N16) / Long An cũ (N11B+N16B, ma_bgf N11/N16), mặc định Tây Ninh cũ, cùng giá. N16 = 6 phường Sky 200k (Tân Ninh, Long Hoa, Trảng Bàng / Tân An, Khánh Hậu, Long An). Tên cũ: ten-cu.py lọc theo `tinh_cu` của nhóm (bỏ "Phường 4" lẫn giữa TP Tây Ninh và TP Tân An). Ô Img (og:image) trong form Sửa đang chứa chữ "Light1Category/ManageCategory" (sai, do nhân bản) → Thao chọn ảnh lại.
 - Phiếu hỏi 05/12: lắp trong ngày hoặc 24h tuỳ nơi; phường/xã có trong bảng giá = đã có hạ tầng (vẫn khảo sát); chung cư ít, trả trước 6 tháng; SpeedX1/Wi-Fi 7/An Tâm 7: Gọi báo giá. Sky F2/F3 fpt.vn không bán → ẩn.
 - `trang-tinh.py tay-ninh` 05/12 10:20: 19/19 module khớp, title + description khớp, FAQ 9/9; còn thiếu og:image (Thao).
 
