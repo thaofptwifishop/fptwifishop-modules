@@ -25,7 +25,9 @@ Chat làm kế hoạch này chỉ gắn thư mục Mac "viet bai tin tuc" (khôn
 - Cú pháp trong bài: `{BANG_GIA:<tinh>:<nhom>}` – nhom = internet | combo | game | doanh-nghiep (đúng 4 nhóm thẻ ở `templates/tinh/cards.json`).
 - Sinh bảng tĩnh ≤4 cột theo QUY_TAC (không JS), giá nhóm mặc định của tỉnh, dòng cuối link "Xem giá theo phường" → /lap-mang-fpt-<tinh>. Gói không bán (ẩn) thì bỏ dòng; "Gọi báo giá" giữ nguyên chữ.
 
-### 4. `data/trang.json` – danh sách mọi trang
+### 4. `data/trang.json` – danh sách mọi trang — XONG 05/12 (`tools/trang.py`, quét bằng `tools/lay-trang.sh` trên Mac; 383 trang)
+- Lệnh: `trang.py tao <tsv>` (gộp lần quét, giữ trường Thao ghi trong `sua_tay`), `trang.py kiem "<từ khoá>"` (kiểm trùng trước khi chọn bài), `trang.py trung` (nhóm trang cùng nơi/từ khoá), `trang.py khu-vuc <tinh>` (danh sách link cho khối "Khu vực khác" – chờ Thao gửi mẫu giao diện).
+- loai/tinh/noi/tu_khoa_chinh là tự đoán (Article schema → tin-tuc, Product → san-pham, còn lại landing; nơi theo tên phường mới/cũ trong tiêu đề); sai chỗ nào sửa tay + thêm tên trường vào `sua_tay`. ads: chỉ /lap-mang-fpt, /lap-dat-fpt-play.
 - Mỗi trang: url, loai (tinh | tin-tuc | landing | san-pham), tinh, tu_khoa_chinh, ads (có làm trang đích QC không).
 - Nguồn: 14 trang tỉnh (TOM_TAT tỉnh), `tin-tuc/danh-sach.json`, sitemap fptwifishop.vn (358 URL, tải trên Mac bằng curl).
 - Dùng: sinh khối "Khu vực khác" (link chéo các trang tỉnh – việc chờ ở TOM_TAT tỉnh), kiểm trùng chủ đề khi chọn bài mới.

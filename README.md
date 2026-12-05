@@ -28,6 +28,7 @@ Module Light cho fptwifishop.vn
 
 ## Tin tức
 - Bài có giá: nguồn `tin-tuc/nguon/<slug>.html` với `{GIA:<MÃ>@<tinh>[/<phuong>]}`, `{BANG_GIA:<tinh>:<nhom>[:<phuong>]}` → `python3 tools/build-bai.py [slug]` → `tin-tuc/bai/<slug>.html`
+- Danh sách mọi trang: `data/trang.json` ← `bash tools/lay-trang.sh > trang-quet.tsv` (chạy trên Mac) → `python3 tools/trang.py tao trang-quet.tsv`; kiểm trùng chủ đề: `python3 tools/trang.py kiem "<từ khoá>"`.
 - Đồng bộ giá (mọi tỉnh + mọi bài): `python3 tools/dong-bo-tat-ca.py --nguon bgf.html` → in danh sách trang/bài cần dán lại
 - `tin-tuc/QUY_TAC.md` – quy tắc viết bài; `tin-tuc/danh-sach.json` – tiêu đề, mô tả, URL từng bài; `tin-tuc/bai/<slug>.html` – nội dung dán vào Light
 - `node tools/check-bai.js [file]` – chấm bài (không tham số: chấm hết)
