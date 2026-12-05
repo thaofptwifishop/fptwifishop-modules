@@ -1,0 +1,1120 @@
+{
+ "slug": "lam-dong",
+ "ten": "Lâm Đồng",
+ "ten_ngan": "Lâm Đồng",
+ "mo_ta": "Bảng giá lắp mạng FPT Lâm Đồng theo phường/xã mới, gồm cả Bình Thuận cũ và Đắk Nông cũ. Internet từ 190.000đ/tháng, modem WiFi 6. Gọi/Zalo 0933 000 870.",
+ "khu_vuc_schema": {
+  "@type": "AdministrativeArea",
+  "name": "Tỉnh Lâm Đồng"
+ },
+ "mac_dinh": "N26",
+ "vung": [
+  {
+   "nhan": "Lâm Đồng",
+   "ten": "Lâm Đồng cũ",
+   "nhom": [
+    "N26",
+    "N27"
+   ],
+   "gia": "N26"
+  },
+  {
+   "nhan": "Bình Thuận",
+   "ten": "Bình Thuận cũ",
+   "nhom": [
+    "N26B",
+    "N27B"
+   ],
+   "gia": "N26B"
+  },
+  {
+   "nhan": "Đắk Nông",
+   "ten": "Đắk Nông cũ",
+   "nhom": [
+    "N28"
+   ],
+   "gia": "N28"
+  }
+ ],
+ "vung_mac_dinh": 0,
+ "nguon": "fpt.vn qua link am, quét 03/12/2026 (data/gia-fptvn-lam-dong-03-12.json, Thao duyệt); giá đồng bộ từ /bang-gia-fpt N26/N27/N28",
+ "nhom": {
+  "N26": {
+   "ten": "Lâm Đồng cũ",
+   "gia": {
+    "SKY": 190000,
+    "SKY F1": 220000,
+    "COMBO GIGA V.VIP": 220000,
+    "COMBO SKY V.VIP": 239000,
+    "COMBO SKY F1 V.VIP": 259000,
+    "COMBO META V.VIP": 339000,
+    "FGAME": 250000,
+    "META": 250000,
+    "META F1": 270000,
+    "SpeedX1": 350000,
+    "SpeedX1 F1": 380000
+   },
+   "phuong_xa": [
+    "Phường 2 Bảo Lộc",
+    "Phường 3 Bảo Lộc",
+    "Phường Lang Biang - Đà Lạt",
+    "Phường Xuân Trường - Đà Lạt",
+    "Xã Bảo Lâm 1",
+    "Xã Bảo Lâm 2",
+    "Xã Bảo Lâm 3",
+    "Xã Bảo Lâm 4",
+    "Xã Bảo Lâm 5",
+    "Xã Bảo Thuận",
+    "Xã Cát Tiên",
+    "Xã Cát Tiên 2",
+    "Xã Cát Tiên 3",
+    "Xã D'Ran",
+    "Xã Di Linh",
+    "Xã Gia Hiệp",
+    "Xã Hiệp Thạnh",
+    "Xã Hoà Bắc",
+    "Xã Hoà Ninh",
+    "Xã Ka Đô",
+    "Xã Lạc Dương",
+    "Xã Nam Ban Lâm Hà",
+    "Xã Nam Hà Lâm Hà",
+    "Xã Ninh Gia",
+    "Xã Phú Sơn Lâm Hà",
+    "Xã Phúc Thọ Lâm Hà",
+    "Xã Quảng Lập",
+    "Xã Sơn Điền",
+    "Xã Tà Hine",
+    "Xã Tà Năng",
+    "Xã Tân Hà Lâm Hà",
+    "Xã Tân Hội",
+    "Xã Đam Rông 1",
+    "Xã Đam Rông 2",
+    "Xã Đam Rông 3",
+    "Xã Đam Rông 4",
+    "Xã Đinh Trang Thượng",
+    "Xã Đinh Văn Lâm Hà",
+    "Xã Đơn Dương",
+    "Xã Đạ Huoai",
+    "Xã Đạ Huoai 2",
+    "Xã Đạ Huoai 3",
+    "Xã Đạ Tẻh",
+    "Xã Đạ Tẻh 2",
+    "Xã Đạ Tẻh 3",
+    "Xã Đức Trọng"
+   ]
+  },
+  "N27": {
+   "ten": "Lâm Đồng cũ - Sky 200k",
+   "gia": {
+    "SKY": 200000,
+    "SKY F1": 220000,
+    "COMBO GIGA V.VIP": 220000,
+    "COMBO SKY V.VIP": 239000,
+    "COMBO SKY F1 V.VIP": 259000,
+    "COMBO META V.VIP": 339000,
+    "FGAME": 250000,
+    "META": 250000,
+    "META F1": 270000,
+    "SpeedX1": 350000,
+    "SpeedX1 F1": 380000
+   },
+   "phuong_xa": [
+    "Phường 1 Bảo Lộc",
+    "Phường B'Lao",
+    "Phường Cam Ly - Đà Lạt",
+    "Phường Lâm Viên - Đà Lạt",
+    "Phường Xuân Hương - Đà Lạt"
+   ]
+  },
+  "N26B": {
+   "ten": "Bình Thuận cũ",
+   "ma_bgf": "N26",
+   "gia": {
+    "SKY": 190000,
+    "SKY F1": 220000,
+    "COMBO GIGA V.VIP": 220000,
+    "COMBO SKY V.VIP": 239000,
+    "COMBO SKY F1 V.VIP": 259000,
+    "COMBO META V.VIP": 339000,
+    "FGAME": 250000,
+    "META": 250000,
+    "META F1": 270000,
+    "SpeedX1": 350000,
+    "SpeedX1 F1": 380000
+   },
+   "phuong_xa": [
+    "Phường Mũi Né",
+    "Phường Phước Hội",
+    "Xã Bắc Bình",
+    "Xã Bắc Ruộng",
+    "Xã Hoà Thắng",
+    "Xã Hoài Đức",
+    "Xã Hàm Kiệm",
+    "Xã Hàm Liêm",
+    "Xã Hàm Thuận",
+    "Xã Hàm Thuận Bắc",
+    "Xã Hàm Thuận Nam",
+    "Xã Hàm Thạnh",
+    "Xã Hàm Tân",
+    "Xã Hải Ninh",
+    "Xã Hồng Sơn",
+    "Xã Hồng Thái",
+    "Xã La Dạ",
+    "Xã Liên Hương",
+    "Xã Lương Sơn",
+    "Xã Nam Thành",
+    "Xã Nghị Đức",
+    "Xã Phan Rí Cửa",
+    "Xã Phan Sơn",
+    "Xã Suối Kiết",
+    "Xã Sông Luỹ",
+    "Xã Sơn Mỹ",
+    "Xã Trà Tân",
+    "Xã Tuy Phong",
+    "Xã Tuyên Quang",
+    "Xã Tánh Linh",
+    "Xã Tân Hải",
+    "Xã Tân Lập",
+    "Xã Tân Minh",
+    "Xã Tân Thành",
+    "Xã Vĩnh Hảo",
+    "Xã Đông Giang",
+    "Xã Đồng Kho",
+    "Xã Đức Linh",
+    "Đặc khu Phú Quý"
+   ]
+  },
+  "N27B": {
+   "ten": "Bình Thuận cũ - Sky 200k",
+   "ma_bgf": "N27",
+   "gia": {
+    "SKY": 200000,
+    "SKY F1": 220000,
+    "COMBO GIGA V.VIP": 220000,
+    "COMBO SKY V.VIP": 239000,
+    "COMBO SKY F1 V.VIP": 259000,
+    "COMBO META V.VIP": 339000,
+    "FGAME": 250000,
+    "META": 250000,
+    "META F1": 270000,
+    "SpeedX1": 350000,
+    "SpeedX1 F1": 380000
+   },
+   "phuong_xa": [
+    "Phường Bình Thuận",
+    "Phường Hàm Thắng",
+    "Phường La Gi",
+    "Phường Phan Thiết",
+    "Phường Phú Thuỷ",
+    "Phường Tiến Thành"
+   ]
+  },
+  "N28": {
+   "ten": "Đắk Nông cũ",
+   "gia": {
+    "SKY": 200000,
+    "SKY F1": 210000,
+    "SKY F2": 230000,
+    "COMBO GIGA V.VIP": 220000,
+    "COMBO SKY V.VIP": 239000,
+    "COMBO SKY F1 V.VIP": 249000,
+    "COMBO META V.VIP": 339000,
+    "FGAME": 240000,
+    "META F1": 330000,
+    "SpeedX1": 350000,
+    "SpeedX1 F1": 380000
+   },
+   "phuong_xa": [
+    "Phường Bắc Gia Nghĩa",
+    "Phường Nam Gia Nghĩa",
+    "Phường Đông Gia Nghĩa",
+    "Xã Cư Jút",
+    "Xã Kiến Đức",
+    "Xã Krông Nô",
+    "Xã Nam Dong",
+    "Xã Nam Đà",
+    "Xã Nhân Cơ",
+    "Xã Nâm Nung",
+    "Xã Quảng Hoà",
+    "Xã Quảng Khê",
+    "Xã Quảng Phú",
+    "Xã Quảng Sơn",
+    "Xã Quảng Trực",
+    "Xã Quảng Tân",
+    "Xã Quảng Tín",
+    "Xã Thuận An",
+    "Xã Thuận Hạnh",
+    "Xã Trường Xuân",
+    "Xã Tuy Đức",
+    "Xã Tà Đùng",
+    "Xã Đắk Mil",
+    "Xã Đắk Song",
+    "Xã Đắk Sắk",
+    "Xã Đắk Wil",
+    "Xã Đức An",
+    "Xã Đức Lập"
+   ]
+  }
+ },
+ "ten_cu": {
+  "Phường 2 Bảo Lộc": {
+   "Thành phố Bảo Lộc": [
+    "Phường 2",
+    "Xã Đamb'ri"
+   ],
+   "Huyện Bảo Lâm": [
+    "Xã Lộc Tân"
+   ]
+  },
+  "Phường 3 Bảo Lộc": {
+   "Thành phố Bảo Lộc": [
+    "Phường Lộc Tiến",
+    "Xã Lộc Châu",
+    "Xã Đại Lào"
+   ]
+  },
+  "Phường Lang Biang - Đà Lạt": {
+   "Thành phố Đà Lạt": [
+    "Phường 7"
+   ],
+   "Huyện Lạc Dương": [
+    "Thị trấn Lạc Dương",
+    "Xã Lát"
+   ]
+  },
+  "Phường Xuân Trường - Đà Lạt": {
+   "Thành phố Đà Lạt": [
+    "Phường 11",
+    "Xã Xuân Thọ",
+    "Xã Trạm Hành",
+    "Xã Xuân Trường"
+   ]
+  },
+  "Xã Bảo Lâm 1": {
+   "Huyện Bảo Lâm": [
+    "Thị trấn Lộc Thắng",
+    "Xã Lộc Ngãi",
+    "Xã Lộc Quảng"
+   ]
+  },
+  "Xã Bảo Lâm 2": {
+   "Huyện Bảo Lâm": [
+    "Xã Lộc Đức",
+    "Xã Lộc An",
+    "Xã Tân Lạc"
+   ]
+  },
+  "Xã Bảo Lâm 3": {
+   "Huyện Bảo Lâm": [
+    "Xã Lộc Thành",
+    "Xã Lộc Nam"
+   ]
+  },
+  "Xã Bảo Lâm 4": {
+   "Huyện Bảo Lâm": [
+    "Xã Lộc Lâm",
+    "Xã Lộc Phú",
+    "Xã B'Lá"
+   ]
+  },
+  "Xã Bảo Lâm 5": {
+   "Huyện Bảo Lâm": [
+    "Xã Lộc Bảo",
+    "Xã Lộc Bắc"
+   ]
+  },
+  "Xã Bảo Thuận": {
+   "Huyện Di Linh": [
+    "Xã Tân Nghĩa",
+    "Xã Đinh Lạc",
+    "Xã Bảo Thuận"
+   ]
+  },
+  "Xã Cát Tiên": {
+   "Huyện Đạ Huoai": [
+    "Thị trấn Cát Tiên",
+    "Xã Nam Ninh",
+    "Xã Quảng Ngãi"
+   ]
+  },
+  "Xã Cát Tiên 2": {
+   "Huyện Đạ Huoai": [
+    "Xã Phước Cát 2",
+    "Thị trấn Phước Cát",
+    "Xã Đức Phổ"
+   ]
+  },
+  "Xã Cát Tiên 3": {
+   "Huyện Đạ Huoai": [
+    "Xã Tiên Hoàng",
+    "Xã Gia Viễn",
+    "Xã Đồng Nai Thượng"
+   ]
+  },
+  "Xã D'Ran": {
+   "Huyện Đơn Dương": [
+    "Thị trấn D'Ran",
+    "Xã Lạc Xuân"
+   ]
+  },
+  "Xã Di Linh": {
+   "Huyện Di Linh": [
+    "Thị trấn Di Linh",
+    "Xã Tân Châu",
+    "Xã Liên Đầm",
+    "Xã Gung Ré"
+   ]
+  },
+  "Xã Gia Hiệp": {
+   "Huyện Di Linh": [
+    "Xã Gia Hiệp",
+    "Xã Tam Bố"
+   ]
+  },
+  "Xã Hiệp Thạnh": {
+   "Huyện Đức Trọng": [
+    "Xã Hiệp An",
+    "Xã Liên Hiệp",
+    "Xã Hiệp Thạnh"
+   ]
+  },
+  "Xã Hoà Bắc": {
+   "Huyện Di Linh": [
+    "Xã Hòa Nam",
+    "Xã Hòa Bắc"
+   ]
+  },
+  "Xã Hoà Ninh": {
+   "Huyện Di Linh": [
+    "Xã Đinh Trang Hòa",
+    "Xã Hòa Ninh",
+    "Xã Hòa Trung"
+   ]
+  },
+  "Xã Ka Đô": {
+   "Huyện Đơn Dương": [
+    "Xã Lạc Lâm",
+    "Xã Ka Đô"
+   ]
+  },
+  "Xã Lạc Dương": {
+   "Huyện Lạc Dương": [
+    "Xã Đạ Chais",
+    "Xã Đạ Nhim",
+    "Xã Đạ Sar"
+   ]
+  },
+  "Xã Nam Ban Lâm Hà": {
+   "Huyện Lâm Hà": [
+    "Thị trấn Nam Ban",
+    "Xã Mê Linh",
+    "Xã Đông Thanh",
+    "Xã Gia Lâm"
+   ]
+  },
+  "Xã Nam Hà Lâm Hà": {
+   "Huyện Lâm Hà": [
+    "Xã Phi Tô",
+    "Xã Nam Hà"
+   ]
+  },
+  "Xã Ninh Gia": {
+   "Huyện Đức Trọng": [
+    "Xã Ninh Gia"
+   ]
+  },
+  "Xã Phú Sơn Lâm Hà": {
+   "Huyện Lâm Hà": [
+    "Xã Phú Sơn",
+    "Xã Đạ Đờn"
+   ]
+  },
+  "Xã Phúc Thọ Lâm Hà": {
+   "Huyện Lâm Hà": [
+    "Xã Phúc Thọ",
+    "Xã Tân Thanh"
+   ]
+  },
+  "Xã Quảng Lập": {
+   "Huyện Đơn Dương": [
+    "Xã Ka Đơn",
+    "Xã Quảng Lập"
+   ]
+  },
+  "Xã Sơn Điền": {
+   "Huyện Di Linh": [
+    "Xã Sơn Điền",
+    "Xã Gia Bắc"
+   ]
+  },
+  "Xã Tà Hine": {
+   "Huyện Đức Trọng": [
+    "Xã Tà Hine",
+    "Xã Đà Loan",
+    "Xã Ninh Loan"
+   ]
+  },
+  "Xã Tà Năng": {
+   "Huyện Đức Trọng": [
+    "Xã Tà Năng",
+    "Xã Đa Quyn"
+   ]
+  },
+  "Xã Tân Hà Lâm Hà": {
+   "Huyện Lâm Hà": [
+    "Xã Hoài Đức",
+    "Xã Tân Hà",
+    "Xã Liên Hà",
+    "Xã Đan Phượng"
+   ]
+  },
+  "Xã Tân Hội": {
+   "Huyện Đức Trọng": [
+    "Xã N'Thol Hạ",
+    "Xã Tân Hội",
+    "Xã Tân Thành"
+   ]
+  },
+  "Xã Đam Rông 1": {
+   "Huyện Đam Rông": [
+    "Xã Phi Liêng",
+    "Xã Đạ K'Nàng"
+   ]
+  },
+  "Xã Đam Rông 2": {
+   "Huyện Đam Rông": [
+    "Xã Liêng Srônh",
+    "Xã Rô Men"
+   ]
+  },
+  "Xã Đam Rông 3": {
+   "Huyện Đam Rông": [
+    "Xã Đạ M'Rông",
+    "Xã Đạ Rsal"
+   ]
+  },
+  "Xã Đam Rông 4": {
+   "Huyện Đam Rông": [
+    "Xã Đạ Tông",
+    "Xã Đạ Long"
+   ],
+   "Huyện Lạc Dương": [
+    "Xã Đưng KNớ"
+   ]
+  },
+  "Xã Đinh Trang Thượng": {
+   "Huyện Di Linh": [
+    "Xã Đinh Trang Thượng",
+    "Xã Tân Thượng",
+    "Xã Tân Lâm"
+   ]
+  },
+  "Xã Đinh Văn Lâm Hà": {
+   "Huyện Lâm Hà": [
+    "Thị trấn Đinh Văn",
+    "Xã Tân Văn"
+   ],
+   "Huyện Đức Trọng": [
+    "Xã Bình Thạnh"
+   ]
+  },
+  "Xã Đơn Dương": {
+   "Huyện Đơn Dương": [
+    "Thị trấn Thạnh Mỹ",
+    "Xã Đạ Ròn",
+    "Xã Tu Tra"
+   ]
+  },
+  "Xã Đạ Huoai": {
+   "Huyện Đạ Huoai": [
+    "Thị trấn Ma Đa Guôi",
+    "Xã Đạ Oai",
+    "Xã Ma Đa Guôi"
+   ]
+  },
+  "Xã Đạ Huoai 2": {
+   "Huyện Đạ Huoai": [
+    "Thị trấn Đạ M'ri",
+    "Xã Hà Lâm"
+   ]
+  },
+  "Xã Đạ Huoai 3": {
+   "Huyện Đạ Huoai": [
+    "Xã Bà Gia"
+   ]
+  },
+  "Xã Đạ Tẻh": {
+   "Huyện Đạ Huoai": [
+    "Thị trấn Đạ Tẻh",
+    "Xã An Nhơn",
+    "Xã Đạ Lây"
+   ]
+  },
+  "Xã Đạ Tẻh 2": {
+   "Huyện Đạ Huoai": [
+    "Xã Quảng Trị",
+    "Xã Đạ Kho",
+    "Xã Đạ Pal"
+   ]
+  },
+  "Xã Đạ Tẻh 3": {
+   "Huyện Đạ Huoai": [
+    "Xã Quốc Oai",
+    "Xã Mỹ Đức"
+   ]
+  },
+  "Xã Đức Trọng": {
+   "Huyện Đức Trọng": [
+    "Thị trấn Liên Nghĩa",
+    "Xã Phú Hội"
+   ]
+  },
+  "Phường 1 Bảo Lộc": {
+   "Thành phố Bảo Lộc": [
+    "Phường Lộc Phát",
+    "Phường 1",
+    "Xã Lộc Thanh"
+   ]
+  },
+  "Phường B'Lao": {
+   "Thành phố Bảo Lộc": [
+    "Phường B'lao",
+    "Phường Lộc Sơn",
+    "Xã Lộc Nga"
+   ]
+  },
+  "Phường Cam Ly - Đà Lạt": {
+   "Thành phố Đà Lạt": [
+    "Phường 6",
+    "Phường 5",
+    "Xã Tà Nung"
+   ]
+  },
+  "Phường Lâm Viên - Đà Lạt": {
+   "Thành phố Đà Lạt": [
+    "Phường 8",
+    "Phường 12",
+    "Phường 9"
+   ]
+  },
+  "Phường Xuân Hương - Đà Lạt": {
+   "Thành phố Đà Lạt": [
+    "Phường 2",
+    "Phường 1",
+    "Phường 4",
+    "Phường 10",
+    "Phường 3"
+   ]
+  },
+  "Phường Mũi Né": {
+   "Thành phố Phan Thiết": [
+    "Phường Mũi Né",
+    "Phường Hàm Tiến",
+    "Xã Thiện Nghiệp"
+   ]
+  },
+  "Phường Phước Hội": {
+   "Thị xã La Gi": [
+    "Phường Phước Hội",
+    "Phường Phước Lộc",
+    "Xã Tân Phước"
+   ]
+  },
+  "Xã Bắc Bình": {
+   "Huyện Bắc Bình": [
+    "Thị trấn Chợ Lầu",
+    "Xã Phan Hòa",
+    "Xã Phan Hiệp",
+    "Xã Phan Rí Thành"
+   ]
+  },
+  "Xã Bắc Ruộng": {
+   "Huyện Tánh Linh": [
+    "Xã Bắc Ruộng",
+    "Xã Măng Tố"
+   ]
+  },
+  "Xã Hoà Thắng": {
+   "Huyện Bắc Bình": [
+    "Xã Hòa Thắng",
+    "Xã Hồng Phong"
+   ]
+  },
+  "Xã Hoài Đức": {
+   "Huyện Đức Linh": [
+    "Thị trấn Đức Tài",
+    "Xã Đức Hạnh",
+    "Xã Đức Tín"
+   ]
+  },
+  "Xã Hàm Kiệm": {
+   "Huyện Hàm Thuận Nam": [
+    "Xã Mương Mán",
+    "Xã Hàm Kiệm",
+    "Xã Hàm Cường"
+   ]
+  },
+  "Xã Hàm Liêm": {
+   "Huyện Hàm Thuận Bắc": [
+    "Xã Hàm Liêm",
+    "Xã Hàm Chính"
+   ]
+  },
+  "Xã Hàm Thuận": {
+   "Huyện Hàm Thuận Bắc": [
+    "Thị trấn Ma Lâm",
+    "Xã Thuận Minh",
+    "Xã Hàm Đức"
+   ]
+  },
+  "Xã Hàm Thuận Bắc": {
+   "Huyện Hàm Thuận Bắc": [
+    "Xã Thuận Hòa",
+    "Xã Hàm Phú",
+    "Xã Hàm Trí"
+   ]
+  },
+  "Xã Hàm Thuận Nam": {
+   "Huyện Hàm Thuận Nam": [
+    "Thị trấn Thuận Nam",
+    "Xã Hàm Minh"
+   ]
+  },
+  "Xã Hàm Thạnh": {
+   "Huyện Hàm Thuận Nam": [
+    "Xã Mỹ Thạnh",
+    "Xã Hàm Cần",
+    "Xã Hàm Thạnh"
+   ]
+  },
+  "Xã Hàm Tân": {
+   "Huyện Hàm Tân": [
+    "Thị trấn Tân Nghĩa",
+    "Xã Tân Hà",
+    "Xã Tân Xuân"
+   ]
+  },
+  "Xã Hải Ninh": {
+   "Huyện Bắc Bình": [
+    "Xã Bình An",
+    "Xã Phan Điền",
+    "Xã Hải Ninh"
+   ]
+  },
+  "Xã Hồng Sơn": {
+   "Huyện Hàm Thuận Bắc": [
+    "Xã Hồng Liêm",
+    "Xã Hồng Sơn"
+   ]
+  },
+  "Xã Hồng Thái": {
+   "Huyện Bắc Bình": [
+    "Xã Phan Thanh",
+    "Xã Hồng Thái",
+    "Xã Hòa Thắng"
+   ]
+  },
+  "Xã La Dạ": {
+   "Huyện Hàm Thuận Bắc": [
+    "Xã La Dạ",
+    "Xã Đa Mi"
+   ]
+  },
+  "Xã Liên Hương": {
+   "Huyện Tuy Phong": [
+    "Thị trấn Liên Hương",
+    "Xã Phú Lạc",
+    "Xã Phước Thể",
+    "Xã Bình Thạnh"
+   ]
+  },
+  "Xã Lương Sơn": {
+   "Huyện Bắc Bình": [
+    "Xã Sông Bình",
+    "Thị trấn Lương Sơn"
+   ]
+  },
+  "Xã Nam Thành": {
+   "Huyện Đức Linh": [
+    "Xã Đa Kai",
+    "Xã Sùng Nhơn",
+    "Xã Mê Pu"
+   ]
+  },
+  "Xã Nghị Đức": {
+   "Huyện Tánh Linh": [
+    "Xã Nghị Đức",
+    "Xã Đức Phú"
+   ]
+  },
+  "Xã Phan Rí Cửa": {
+   "Huyện Tuy Phong": [
+    "Thị trấn Phan Rí Cửa",
+    "Xã Phong Phú",
+    "Xã Hòa Minh",
+    "Xã Chí Công"
+   ]
+  },
+  "Xã Phan Sơn": {
+   "Huyện Bắc Bình": [
+    "Xã Phan Sơn",
+    "Xã Phan Lâm"
+   ]
+  },
+  "Xã Suối Kiết": {
+   "Huyện Tánh Linh": [
+    "Xã Gia Huynh",
+    "Xã Suối Kiết"
+   ]
+  },
+  "Xã Sông Luỹ": {
+   "Huyện Bắc Bình": [
+    "Xã Sông Lũy",
+    "Xã Phan Tiến",
+    "Xã Bình Tân"
+   ]
+  },
+  "Xã Sơn Mỹ": {
+   "Huyện Hàm Tân": [
+    "Xã Tân Thắng",
+    "Xã Thắng Hải",
+    "Xã Sơn Mỹ"
+   ]
+  },
+  "Xã Trà Tân": {
+   "Huyện Đức Linh": [
+    "Xã Tân Hà",
+    "Xã Đông Hà",
+    "Xã Trà Tân"
+   ]
+  },
+  "Xã Tuy Phong": {
+   "Huyện Tuy Phong": [
+    "Xã Phan Dũng",
+    "Xã Phong Phú"
+   ]
+  },
+  "Xã Tuyên Quang": {
+   "Thành phố Phan Thiết": [
+    "Xã Tiến Lợi"
+   ],
+   "Huyện Hàm Thuận Nam": [
+    "Xã Hàm Mỹ"
+   ]
+  },
+  "Xã Tánh Linh": {
+   "Huyện Tánh Linh": [
+    "Thị trấn Lạc Tánh",
+    "Xã Gia An",
+    "Xã Đức Thuận"
+   ]
+  },
+  "Xã Tân Hải": {
+   "Thị xã La Gi": [
+    "Xã Tân Hải",
+    "Xã Tân Tiến"
+   ]
+  },
+  "Xã Tân Lập": {
+   "Huyện Hàm Thuận Nam": [
+    "Xã Tân Lập"
+   ],
+   "Huyện Hàm Tân": [
+    "Xã Sông Phan"
+   ]
+  },
+  "Xã Tân Minh": {
+   "Huyện Hàm Tân": [
+    "Thị trấn Tân Minh",
+    "Xã Tân Phúc",
+    "Xã Tân Đức"
+   ]
+  },
+  "Xã Tân Thành": {
+   "Huyện Hàm Thuận Nam": [
+    "Xã Thuận Quý",
+    "Xã Tân Thuận",
+    "Xã Tân Thành"
+   ]
+  },
+  "Xã Vĩnh Hảo": {
+   "Huyện Tuy Phong": [
+    "Xã Vĩnh Hảo",
+    "Xã Vĩnh Tân"
+   ]
+  },
+  "Xã Đông Giang": {
+   "Huyện Hàm Thuận Bắc": [
+    "Xã Đông Tiến",
+    "Xã Đông Giang"
+   ]
+  },
+  "Xã Đồng Kho": {
+   "Huyện Tánh Linh": [
+    "Xã La Ngâu",
+    "Xã Huy Khiêm",
+    "Xã Đồng Kho",
+    "Xã Đức Bình"
+   ]
+  },
+  "Xã Đức Linh": {
+   "Huyện Đức Linh": [
+    "Thị trấn Võ Xu",
+    "Xã Nam Chính",
+    "Xã Vũ Hòa"
+   ]
+  },
+  "Đặc khu Phú Quý": {
+   "Huyện Phú Quí": [
+    "Xã Ngũ Phụng",
+    "Xã Long Hải",
+    "Xã Tam Thanh"
+   ]
+  },
+  "Phường Bình Thuận": {
+   "Thành phố Phan Thiết": [
+    "Phường Phú Tài",
+    "Xã Phong Nẫm"
+   ],
+   "Huyện Hàm Thuận Bắc": [
+    "Xã Hàm Hiệp"
+   ]
+  },
+  "Phường Hàm Thắng": {
+   "Thành phố Phan Thiết": [
+    "Phường Xuân An"
+   ],
+   "Huyện Hàm Thuận Bắc": [
+    "Thị trấn Phú Long",
+    "Xã Hàm Thắng"
+   ]
+  },
+  "Phường La Gi": {
+   "Thị xã La Gi": [
+    "Phường Tân Thiện",
+    "Phường Tân An",
+    "Phường Bình Tân",
+    "Xã Tân Bình"
+   ]
+  },
+  "Phường Phan Thiết": {
+   "Thành phố Phan Thiết": [
+    "Phường Phú Trinh",
+    "Phường Lạc Đạo",
+    "Phường Bình Hưng"
+   ]
+  },
+  "Phường Phú Thuỷ": {
+   "Thành phố Phan Thiết": [
+    "Phường Phú Hài",
+    "Phường Phú Thủy",
+    "Phường Thanh Hải"
+   ]
+  },
+  "Phường Tiến Thành": {
+   "Thành phố Phan Thiết": [
+    "Phường Đức Long",
+    "Xã Tiến Thành"
+   ]
+  },
+  "Phường Bắc Gia Nghĩa": {
+   "Thành phố Gia Nghĩa": [
+    "Phường Nghĩa Đức",
+    "Phường Nghĩa Thành",
+    "Phường Quảng Thành"
+   ],
+   "Huyện Đăk Glong": [
+    "Xã Đắk Ha"
+   ]
+  },
+  "Phường Nam Gia Nghĩa": {
+   "Thành phố Gia Nghĩa": [
+    "Phường Nghĩa Phú",
+    "Phường Nghĩa Tân",
+    "Xã Đắk R'Moan"
+   ]
+  },
+  "Phường Đông Gia Nghĩa": {
+   "Thành phố Gia Nghĩa": [
+    "Phường Nghĩa Trung",
+    "Xã Đắk Nia"
+   ]
+  },
+  "Xã Cư Jút": {
+   "Huyện Cư Jút": [
+    "Thị trấn Ea T'Ling",
+    "Xã Tâm Thắng",
+    "Xã Cư Knia",
+    "Xã Trúc Sơn"
+   ]
+  },
+  "Xã Kiến Đức": {
+   "Huyện Đắk R'Lấp": [
+    "Thị trấn Kiến Đức",
+    "Xã Kiến Thành",
+    "Xã Nghĩa Thắng",
+    "Xã Đạo Nghĩa"
+   ]
+  },
+  "Xã Krông Nô": {
+   "Huyện Krông Nô": [
+    "Thị trấn Đắk Mâm",
+    "Xã Tân Thành",
+    "Xã Đắk Drô"
+   ]
+  },
+  "Xã Nam Dong": {
+   "Huyện Cư Jút": [
+    "Xã Nam Dong",
+    "Xã Đắk D'rông"
+   ]
+  },
+  "Xã Nam Đà": {
+   "Huyện Krông Nô": [
+    "Xã Đắk Sôr",
+    "Xã Buôn Choáh",
+    "Xã Nam Đà"
+   ]
+  },
+  "Xã Nhân Cơ": {
+   "Huyện Đắk R'Lấp": [
+    "Xã Đắk Wer",
+    "Xã Nhân Cơ",
+    "Xã Nhân Đạo"
+   ]
+  },
+  "Xã Nâm Nung": {
+   "Huyện Krông Nô": [
+    "Xã Nâm Nung",
+    "Xã Nâm N'Đir"
+   ]
+  },
+  "Xã Quảng Hoà": {
+   "Huyện Đăk Glong": [
+    "Xã Quảng Hòa"
+   ]
+  },
+  "Xã Quảng Khê": {
+   "Huyện Đăk Glong": [
+    "Xã Quảng Khê",
+    "Xã Đắk Plao"
+   ]
+  },
+  "Xã Quảng Phú": {
+   "Huyện Krông Nô": [
+    "Xã Đức Xuyên",
+    "Xã Đắk Nang",
+    "Xã Quảng Phú"
+   ]
+  },
+  "Xã Quảng Sơn": {
+   "Huyện Đăk Glong": [
+    "Xã Quảng Sơn"
+   ]
+  },
+  "Xã Quảng Trực": {
+   "Huyện Tuy Đức": [
+    "Xã Quảng Trực"
+   ]
+  },
+  "Xã Quảng Tân": {
+   "Huyện Tuy Đức": [
+    "Xã Đắk Ngo",
+    "Xã Quảng Tân"
+   ]
+  },
+  "Xã Quảng Tín": {
+   "Huyện Đắk R'Lấp": [
+    "Xã Quảng Tín",
+    "Xã Đắk Sin",
+    "Xã Hưng Bình",
+    "Xã Đắk Ru"
+   ]
+  },
+  "Xã Thuận An": {
+   "Huyện Đắk Mil": [
+    "Xã Đắk Lao",
+    "Xã Thuận An"
+   ]
+  },
+  "Xã Thuận Hạnh": {
+   "Huyện Đắk Song": [
+    "Xã Thuận Hà",
+    "Xã Thuận Hạnh"
+   ]
+  },
+  "Xã Trường Xuân": {
+   "Huyện Đắk Song": [
+    "Xã Nâm N'Jang",
+    "Xã Trường Xuân"
+   ]
+  },
+  "Xã Tuy Đức": {
+   "Huyện Tuy Đức": [
+    "Xã Đắk Búk So",
+    "Xã Quảng Tâm",
+    "Xã Đắk R'Tíh"
+   ]
+  },
+  "Xã Tà Đùng": {
+   "Huyện Đăk Glong": [
+    "Xã Đắk R'Măng",
+    "Xã Đắk Som"
+   ]
+  },
+  "Xã Đắk Mil": {
+   "Huyện Đắk Mil": [
+    "Xã Đắk R'La",
+    "Xã Đắk Gằn",
+    "Xã Đắk N'Drót"
+   ]
+  },
+  "Xã Đắk Song": {
+   "Huyện Đắk Song": [
+    "Xã Đắk Môl",
+    "Xã Đắk Hòa"
+   ]
+  },
+  "Xã Đắk Sắk": {
+   "Huyện Đắk Mil": [
+    "Xã Long Sơn",
+    "Xã Đắk Sắk"
+   ],
+   "Huyện Krông Nô": [
+    "Xã Nam Xuân"
+   ]
+  },
+  "Xã Đắk Wil": {
+   "Huyện Cư Jút": [
+    "Xã Đắk Wil",
+    "Xã Ea Pô"
+   ]
+  },
+  "Xã Đức An": {
+   "Huyện Đắk Song": [
+    "Thị trấn Đức An",
+    "Xã Nam Bình",
+    "Xã Đắk N'Drung"
+   ]
+  },
+  "Xã Đức Lập": {
+   "Huyện Đắk Mil": [
+    "Thị trấn Đắk Mil",
+    "Xã Đức Mạnh",
+    "Xã Đức Minh"
+   ]
+  }
+ },
+ "nguon_ten_cu": "vietnamadminunits (sapnhap.bando.com.vn + danhmuchanhchinh.gso.gov.vn), NQ 1685/NQ-UBTVQH15",
+ "goi_bao_gia": [
+  "SpeedX1"
+ ],
+ "wifi7_bao_gia": true,
+ "thong_tin": {
+  "lap_trong_ngay": false,
+  "an_tam_7": "Gọi báo giá",
+  "wifi7": "giữ module, Gọi báo giá",
+  "vung": "3 vùng theo tỉnh cũ, mặc định Lâm Đồng cũ"
+ },
+ "dong_bo_gia": "/bang-gia-fpt 05/12/2026 09:37"
+}
