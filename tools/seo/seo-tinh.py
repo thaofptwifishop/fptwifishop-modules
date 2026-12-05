@@ -3,6 +3,7 @@
 # Common sections are written here; province text comes from data["seo"]; price table from data["nhom"]/["vung"].
 import json
 import os
+import re
 import sys
 
 R = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
@@ -17,17 +18,32 @@ SCRIPT = src[src.find('<script'):]
 TEL = '<a class="smseo__link ws1Link" href="tel:0933000870">0933 000 870</a>'
 
 
+def money(n):
+    return '{:,}'.format(n).replace(',', '.') + 'đ'
+
+
+def gia(m):
+    ma, _, g = m.group(1).partition('@')
+    v = D['nhom'][g or D['mac_dinh']]['gia'].get(ma)
+    if not v:
+        sys.exit('seo-tinh: khong co gia %s o nhom %s' % (ma, g or D['mac_dinh']))
+    return money(v)
+
+
+def chenh(m):
+    ma, _, g = m.group(1).partition('@')
+    G = D['nhom']
+    return money(G[g]['gia'][ma] - G[D['mac_dinh']]['gia'][ma])
+
+
 def t(s):
-    return s.replace('{TEL}', TEL).replace('{TINH}', TINH)
+    s = re.sub(r'\{CHENH:([^}]+)\}', chenh, s)
+    return re.sub(r'\{GIA:([^}]+)\}', gia, s.replace('{TEL}', TEL).replace('{TINH}', TINH))
 
 
 def h3(s): return '<h3 class="smseo__subtitle ws1Name">%s</h3>' % t(s)
 def p(s): return '<p class="smseo__text">%s</p>' % t(s)
 def faq(q, a): return '<div class="smseo__faq"><h4 class="smseo__q ws1Name">%s</h4><p class="smseo__a">%s</p></div>' % (t(q), t(a))
-
-
-def money(n):
-    return '{:,}'.format(n).replace(',', '.') + 'đ'
 
 
 ROWS = [('SKY', 'Internet Sky', 'Nhà trệt, phòng trọ, ít thiết bị'),
@@ -95,6 +111,12 @@ FAQ_CHUNG = [
 if TT.get('an_tam_7', 'Gọi báo giá') != 'Gọi báo giá':
     sys.exit('seo-tinh: An Tam 7 co gia -> them cau FAQ An Tam vao data seo.faq_an_tam')
 
+tay = sorted(set(re.findall(r'\d{2,3}\.000đ', json.dumps(S, ensure_ascii=False))) - {'300.000đ', '750.000đ'})
+if tay:
+    print('CANH BAO seo con gia go tay (doi gia se khong cap nhat):', ', '.join(tay))
+if '_nhap' in S:
+    sys.exit('seo-tinh: data seo con "_nhap" (ban nhap tu dong) -> doc lai, sua, xoa khoa "_nhap" roi chay lai')
+
 body = ''.join([
     '<h2 class="smseo__title ws1Name">%s</h2>' % t(S['h2']),
     '<div class="smseo__answer"><p class="smseo__answer-text ws1Des"><strong>Tóm tắt nhanh:</strong> %s</p></div>' % t(S['tom_tat']),
@@ -118,7 +140,7 @@ body = ''.join([
     '<li class="smseo__step"><strong>Kỹ thuật FPT đến lắp đặt:</strong> nhân viên kỹ thuật kéo dây cáp quang vào nhà, cài modem WiFi 6 (và thiết bị WiFi Mesh nếu gói có Mesh), cấu hình tên wifi, mật khẩu và kiểm tra kết nối trước khi bàn giao.</li>'
     '<li class="smseo__step"><strong>Dùng mạng và quản lý qua Hi FPT:</strong> anh/chị dùng mạng ngay sau khi bàn giao. Hợp đồng, hoá đơn, đổi mật khẩu wifi và báo sự cố đều làm được trên ứng dụng Hi FPT.</li></ol>',
     h3('Nên chọn gói nào cho nhà ở {TINH}?'),
-    p(S.get('chon_goi', 'Nhà trệt, phòng trọ dùng <strong>Internet Sky</strong> là đủ; nhà 1 trệt 1 lầu chọn <strong>Internet Sky F1</strong> kèm 1 thiết bị WiFi Mesh để tầng nào cũng có sóng. Nhà có người xem bóng đá, phim, truyền hình thì Combo Sky V.VIP (239.000đ/tháng) đã gồm FPT Play có Ngoại hạng Anh 2026/27. Game thủ chọn F-Game; homestay, quán cafe, cửa hàng cần upload nhiều chọn dòng Meta có tốc độ tải lên 1 Gbps.')),
+    p(S.get('chon_goi', 'Nhà trệt, phòng trọ dùng <strong>Internet Sky</strong> là đủ; nhà 1 trệt 1 lầu chọn <strong>Internet Sky F1</strong> kèm 1 thiết bị WiFi Mesh để tầng nào cũng có sóng. Nhà có người xem bóng đá, phim, truyền hình thì Combo Sky V.VIP ({GIA:COMBO SKY V.VIP}/tháng) đã gồm FPT Play có Ngoại hạng Anh 2026/27. Game thủ chọn F-Game; homestay, quán cafe, cửa hàng cần upload nhiều chọn dòng Meta có tốc độ tải lên 1 Gbps.')),
     h3('Đăng ký mạng FPT qua kênh nào để yên tâm?'),
     p('fptwifishop.vn là kênh tư vấn và đăng ký dịch vụ FPT Telecom do em trực tiếp phụ trách. Hợp đồng ký với FPT Telecom (Công ty Cổ phần Viễn thông FPT), nên sau khi lắp, anh/chị tự tra cứu được hợp đồng và lịch sử thanh toán trên ứng dụng Hi FPT.'),
     p('Một điểm quan trọng: mọi khoản thanh toán chỉ thực hiện qua ứng dụng Hi FPT hoặc mã QR có đơn vị nhận là FPT Telecom. Không thanh toán qua số tài khoản cá nhân của bất kỳ ai. Hỗ trợ đăng ký qua hotline và Zalo {TEL}, email Thaodd3@fpt.com.'),

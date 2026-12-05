@@ -219,12 +219,12 @@
  },
  "seo": {
   "h2": "Lắp mạng FPT Cần Thơ: bảng giá theo phường, xã và cách đăng ký",
-  "tom_tat": "Lắp mạng FPT ở Cần Thơ (gồm cả Sóc Trăng cũ và Hậu Giang cũ) có gói Internet Sky 195.000đ/tháng, Combo Sky V.VIP 239.000đ/tháng, cùng một bảng giá ở cả 103 phường, xã. Khi đăng ký chỉ đóng phí hoà mạng 300.000đ, công lắp đặt không tính phí, không đặt cọc, có modem WiFi 6. Tuỳ khu vực, có mạng trong ngày hoặc trong 24 giờ; cần gấp trong ngày thì báo khi gọi để được ưu tiên. Gọi hoặc nhắn Zalo 0933 000 870 để kiểm tra hạ tầng và hẹn lịch lắp.",
+  "tom_tat": "Lắp mạng FPT ở Cần Thơ (gồm cả Sóc Trăng cũ và Hậu Giang cũ) có gói Internet Sky {GIA:SKY}/tháng, Combo Sky V.VIP {GIA:COMBO SKY V.VIP}/tháng, cùng một bảng giá ở cả 103 phường, xã. Khi đăng ký chỉ đóng phí hoà mạng 300.000đ, công lắp đặt không tính phí, không đặt cọc, có modem WiFi 6. Tuỳ khu vực, có mạng trong ngày hoặc trong 24 giờ; cần gấp trong ngày thì báo khi gọi để được ưu tiên. Gọi hoặc nhắn Zalo 0933 000 870 để kiểm tra hạ tầng và hẹn lịch lắp.",
   "mo_dau": "Từ 01/07/2025, thành phố Cần Thơ sáp nhập cùng tỉnh Sóc Trăng và tỉnh Hậu Giang, giữ tên Cần Thơ. Khách ở Ninh Kiều, Cái Răng, Bình Thuỷ, Thốt Nốt hay Sóc Trăng, Vĩnh Châu, Vị Thanh, Ngã Bảy thường hỏi giá cước FPT ở vùng mình có khác vùng khác không, phường, xã mới của mình là phường, xã nào. Bài này tổng hợp giá từng gói, chi phí ban đầu, thủ tục và cách chọn gói, để anh/chị nắm rõ trước khi đăng ký lắp mạng FPT Cần Thơ.",
   "gia_h3": "Giá lắp mạng FPT ở Cần Thơ, Sóc Trăng cũ và Hậu Giang cũ có khác nhau không?",
   "gia_intro": "Cần Thơ cũ, Sóc Trăng cũ và Hậu Giang cũ dùng chung một bảng giá, không phân biệt phường hay xã. Bảng dưới là cước tháng của các gói phổ biến theo bảng giá FPT Telecom hiện tại:",
   "nhan_nhom": {},
-  "ghi_chu_gia": "Giá cập nhật 12/2026 theo bảng giá FPT Telecom, có thể thay đổi theo chương trình từng thời điểm. Nhà 1 trệt 3 lầu có thêm gói Internet Sky F3 285.000đ/tháng. Gói Sky An Tâm 7 tặng camera và gói Wi-Fi 7 SpeedX1 ở Cần Thơ hiện báo giá theo từng địa chỉ. Chọn đúng phường, xã ở bảng giá phía trên để xem đủ các gói tại địa chỉ của anh/chị.",
+  "ghi_chu_gia": "Giá cập nhật 12/2026 theo bảng giá FPT Telecom, có thể thay đổi theo chương trình từng thời điểm. Nhà 1 trệt 3 lầu có thêm gói Internet Sky F3 {GIA:SKY F3}/tháng. Gói Sky An Tâm 7 tặng camera và gói Wi-Fi 7 SpeedX1 ở Cần Thơ hiện báo giá theo từng địa chỉ. Chọn đúng phường, xã ở bảng giá phía trên để xem đủ các gói tại địa chỉ của anh/chị.",
   "phuong": [
    "Sau sáp nhập, tìm phường, xã của mình ở đâu?",
    "Cần Thơ hiện có 103 đơn vị hành chính cấp xã, gồm 31 phường và 72 xã. Trên bảng giá phía trên, ô Cần Thơ gồm các phường, xã thuộc các quận Ninh Kiều, Bình Thuỷ, Cái Răng, Ô Môn, Thốt Nốt và các huyện Phong Điền, Thới Lai, Cờ Đỏ, Vĩnh Thạnh cũ. Ô Sóc Trăng gồm TP. Sóc Trăng, thị xã Vĩnh Châu, Ngã Năm và các huyện Châu Thành, Kế Sách, Mỹ Tú, Cù Lao Dung, Long Phú, Mỹ Xuyên, Thạnh Trị, Trần Đề cũ. Ô Hậu Giang gồm TP. Vị Thanh, TP. Ngã Bảy, thị xã Long Mỹ và các huyện Châu Thành, Châu Thành A, Phụng Hiệp, Vị Thuỷ, Long Mỹ cũ.",
@@ -233,7 +233,7 @@
   "faq": [
    [
     "Giá mạng FPT ở Sóc Trăng cũ, Hậu Giang cũ có giống Cần Thơ cũ không?",
-    "Giống. Cả 103 phường, xã, từ Ninh Kiều, Cái Răng, Thốt Nốt đến Sóc Trăng, Kế Sách, Vị Thanh, Ngã Bảy, đều có Internet Sky 195.000đ/tháng, Sky F1 225.000đ/tháng, Sky F2 255.000đ/tháng, Combo Sky V.VIP 239.000đ/tháng, F-Game 265.000đ/tháng. Chọn phường, xã ở bảng giá phía trên để xem đủ các gói tại địa chỉ của anh/chị."
+    "Giống. Cả 103 phường, xã, từ Ninh Kiều, Cái Răng, Thốt Nốt đến Sóc Trăng, Kế Sách, Vị Thanh, Ngã Bảy, đều có Internet Sky {GIA:SKY}/tháng, Sky F1 {GIA:SKY F1}/tháng, Sky F2 {GIA:SKY F2}/tháng, Combo Sky V.VIP {GIA:COMBO SKY V.VIP}/tháng, F-Game {GIA:FGAME}/tháng. Chọn phường, xã ở bảng giá phía trên để xem đủ các gói tại địa chỉ của anh/chị."
    ],
    [
     "Cần mạng gấp trong ngày ở Cần Thơ có được không?",
@@ -245,7 +245,7 @@
    ]
   ],
   "ket": "Cần lắp mạng FPT ở Cần Thơ, từ Ninh Kiều, Cái Răng, Thốt Nốt đến Sóc Trăng, Vĩnh Châu, Vị Thanh, Ngã Bảy: gọi hoặc nhắn Zalo {TEL} để kiểm tra hạ tầng và được báo giá đúng địa chỉ, tư vấn miễn phí.",
-  "chon_goi": "Nhà trệt, phòng trọ dùng <strong>Internet Sky</strong> là đủ; nhà 1 trệt 1 lầu chọn <strong>Internet Sky F1</strong>, nhà 1 trệt 2 lầu chọn <strong>Sky F2</strong>, nhà 1 trệt 3 lầu chọn <strong>Sky F3</strong> để tầng nào cũng có sóng WiFi Mesh. Nhà có người xem bóng đá, phim, truyền hình thì Combo Sky V.VIP (239.000đ/tháng) đã gồm FPT Play có Ngoại hạng Anh 2026/27. Game thủ chọn F-Game; quán cafe, cửa hàng, nhà nghỉ cần upload nhiều chọn Meta F1 có tốc độ tải lên 1 Gbps.",
+  "chon_goi": "Nhà trệt, phòng trọ dùng <strong>Internet Sky</strong> là đủ; nhà 1 trệt 1 lầu chọn <strong>Internet Sky F1</strong>, nhà 1 trệt 2 lầu chọn <strong>Sky F2</strong>, nhà 1 trệt 3 lầu chọn <strong>Sky F3</strong> để tầng nào cũng có sóng WiFi Mesh. Nhà có người xem bóng đá, phim, truyền hình thì Combo Sky V.VIP ({GIA:COMBO SKY V.VIP}/tháng) đã gồm FPT Play có Ngoại hạng Anh 2026/27. Game thủ chọn F-Game; quán cafe, cửa hàng, nhà nghỉ cần upload nhiều chọn Meta F1 có tốc độ tải lên 1 Gbps.",
   "faq_ha_tang": "Các phường, xã có trong ô chọn phường ở bảng giá phía trên, từ Ninh Kiều, Bình Thuỷ, Ô Môn đến Sóc Trăng, Trần Đề, Cù Lao Dung, Vị Thanh, Phụng Hiệp, đều đã có hạ tầng cáp quang FPT. Để biết chính xác tại nhà mình, anh/chị gọi hoặc nhắn Zalo {TEL} báo địa chỉ, em kiểm tra và hẹn khảo sát."
  },
  "ten_cu": {

@@ -1131,7 +1131,7 @@
  },
  "seo": {
   "h2": "Lắp mạng FPT Lâm Đồng: bảng giá theo phường, xã và cách đăng ký",
-  "tom_tat": "Lắp mạng FPT ở Lâm Đồng (gồm cả Bình Thuận cũ và Đắk Nông cũ) có gói Internet Sky từ 190.000đ/tháng, Combo Sky V.VIP 239.000đ/tháng. Giá khác nhau giữa 3 vùng và ở một số phường trung tâm, nên cần chọn đúng phường, xã để xem giá. Khi đăng ký chỉ đóng phí hoà mạng 300.000đ, công lắp đặt không tính phí, không đặt cọc, có modem WiFi 6. Gọi hoặc nhắn Zalo 0933 000 870 để kiểm tra hạ tầng và hẹn lịch lắp.",
+  "tom_tat": "Lắp mạng FPT ở Lâm Đồng (gồm cả Bình Thuận cũ và Đắk Nông cũ) có gói Internet Sky từ {GIA:SKY}/tháng, Combo Sky V.VIP {GIA:COMBO SKY V.VIP}/tháng. Giá khác nhau giữa 3 vùng và ở một số phường trung tâm, nên cần chọn đúng phường, xã để xem giá. Khi đăng ký chỉ đóng phí hoà mạng 300.000đ, công lắp đặt không tính phí, không đặt cọc, có modem WiFi 6. Gọi hoặc nhắn Zalo 0933 000 870 để kiểm tra hạ tầng và hẹn lịch lắp.",
   "mo_dau": "Từ 01/07/2025, tỉnh Lâm Đồng sáp nhập cùng tỉnh Bình Thuận và tỉnh Đắk Nông, giữ tên Lâm Đồng. Khách ở Đà Lạt, Bảo Lộc, Đức Trọng hay Phan Thiết, La Gi, Gia Nghĩa thường hỏi giá cước FPT ở vùng mình có khác vùng khác không, phường mới của mình là phường nào. Bài này tổng hợp giá từng gói theo vùng, chi phí ban đầu, thủ tục và cách chọn gói, để anh/chị nắm rõ trước khi đăng ký lắp mạng FPT Lâm Đồng.",
   "gia_h3": "Giá lắp mạng FPT ở Lâm Đồng, Bình Thuận cũ và Đắk Nông cũ khác nhau thế nào?",
   "gia_intro": "Lâm Đồng cũ và Bình Thuận cũ dùng chung một bảng giá; Đắk Nông cũ có bảng giá riêng. Bảng dưới là cước tháng của các gói phổ biến theo bảng giá FPT Telecom hiện tại:",
@@ -1139,7 +1139,7 @@
    "N27": "11 phường trung tâm",
    "N27B": "11 phường trung tâm"
   },
-  "ghi_chu_gia": "Giá cập nhật 12/2026 theo bảng giá FPT Telecom, có thể thay đổi theo chương trình từng thời điểm. 11 phường có giá Sky 200.000đ: Xuân Hương, Cam Ly, Lâm Viên (Đà Lạt), Phường 1 Bảo Lộc, B'Lao, Phan Thiết, Phú Thuỷ, Hàm Thắng, Bình Thuận, Tiến Thành, La Gi. Gói Sky An Tâm 7 tặng camera và gói Wi-Fi 7 SpeedX1 ở Lâm Đồng hiện báo giá theo từng địa chỉ. Chọn đúng phường, xã ở bảng giá phía trên để xem đủ các gói tại địa chỉ của anh/chị.",
+  "ghi_chu_gia": "Giá cập nhật 12/2026 theo bảng giá FPT Telecom, có thể thay đổi theo chương trình từng thời điểm. 11 phường có giá Sky {GIA:SKY@N27}: Xuân Hương, Cam Ly, Lâm Viên (Đà Lạt), Phường 1 Bảo Lộc, B'Lao, Phan Thiết, Phú Thuỷ, Hàm Thắng, Bình Thuận, Tiến Thành, La Gi. Gói Sky An Tâm 7 tặng camera và gói Wi-Fi 7 SpeedX1 ở Lâm Đồng hiện báo giá theo từng địa chỉ. Chọn đúng phường, xã ở bảng giá phía trên để xem đủ các gói tại địa chỉ của anh/chị.",
   "phuong": [
    "Sau sáp nhập, tìm phường, xã của mình ở đâu?",
    "Lâm Đồng hiện có 124 đơn vị hành chính cấp xã, gồm 20 phường, 103 xã và đặc khu Phú Quý. Trên bảng giá phía trên, ô Lâm Đồng gồm các phường, xã thuộc TP. Đà Lạt, TP. Bảo Lộc và các huyện Lạc Dương, Đơn Dương, Đức Trọng, Lâm Hà, Đam Rông, Di Linh, Bảo Lâm, Đạ Huoai cũ. Ô Bình Thuận gồm TP. Phan Thiết, thị xã La Gi và các huyện Tuy Phong, Bắc Bình, Hàm Thuận Bắc, Hàm Thuận Nam, Hàm Tân, Tánh Linh, Đức Linh cũ. Ô Đắk Nông gồm TP. Gia Nghĩa và các huyện Cư Jút, Đắk Mil, Krông Nô, Đắk Song, Đắk R'Lấp, Đắk Glong, Tuy Đức cũ.",
@@ -1148,11 +1148,11 @@
   "faq": [
    [
     "Giá mạng FPT ở Bình Thuận cũ và Đắk Nông cũ có giống Lâm Đồng cũ không?",
-    "Bình Thuận cũ giống Lâm Đồng cũ: Internet Sky 190.000đ/tháng (200.000đ ở 11 phường trung tâm), Sky F1 220.000đ/tháng, Combo Sky V.VIP 239.000đ/tháng. Đắk Nông cũ có giá riêng: Internet Sky 200.000đ/tháng, Sky F1 210.000đ/tháng, Sky F2 230.000đ/tháng. Chọn phường, xã ở bảng giá phía trên để xem đủ các gói tại địa chỉ của anh/chị."
+    "Bình Thuận cũ giống Lâm Đồng cũ: Internet Sky {GIA:SKY}/tháng ({GIA:SKY@N27} ở 11 phường trung tâm), Sky F1 {GIA:SKY F1}/tháng, Combo Sky V.VIP {GIA:COMBO SKY V.VIP}/tháng. Đắk Nông cũ có giá riêng: Internet Sky {GIA:SKY@N27}/tháng, Sky F1 {GIA:SKY F1@N28}/tháng, Sky F2 {GIA:SKY F2@N28}/tháng. Chọn phường, xã ở bảng giá phía trên để xem đủ các gói tại địa chỉ của anh/chị."
    ],
    [
-    "Vì sao Đà Lạt, Bảo Lộc, Phan Thiết có phường giá Sky 200.000đ?",
-    "Theo bảng giá FPT Telecom, 11 phường trung tâm gồm Xuân Hương, Cam Ly, Lâm Viên (Đà Lạt), Phường 1 Bảo Lộc, B'Lao, Phan Thiết, Phú Thuỷ, Hàm Thắng, Bình Thuận, Tiến Thành và La Gi áp dụng giá Internet Sky 200.000đ/tháng; các gói khác giữ nguyên giá. Phường, xã còn lại ở Lâm Đồng cũ và Bình Thuận cũ là 190.000đ/tháng."
+    "Vì sao Đà Lạt, Bảo Lộc, Phan Thiết có phường giá Sky {GIA:SKY@N27}?",
+    "Theo bảng giá FPT Telecom, 11 phường trung tâm gồm Xuân Hương, Cam Ly, Lâm Viên (Đà Lạt), Phường 1 Bảo Lộc, B'Lao, Phan Thiết, Phú Thuỷ, Hàm Thắng, Bình Thuận, Tiến Thành và La Gi áp dụng giá Internet Sky {GIA:SKY@N27}/tháng; các gói khác giữ nguyên giá. Phường, xã còn lại ở Lâm Đồng cũ và Bình Thuận cũ là {GIA:SKY}/tháng."
    ]
   ],
   "ket": "Cần lắp mạng FPT ở Lâm Đồng, từ Đà Lạt, Bảo Lộc, Đức Trọng đến Phan Thiết, La Gi, Gia Nghĩa: gọi hoặc nhắn Zalo {TEL} để kiểm tra hạ tầng và được báo giá đúng địa chỉ, tư vấn miễn phí."

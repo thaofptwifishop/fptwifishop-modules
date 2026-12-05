@@ -19,6 +19,10 @@ TT = D.get('thong_tin', {})
 thieu = [k for k in ('mo_ta', 'khu_vuc_schema') if k not in D] + [k for k in ('lap', 'vung_chu') if k not in TT]
 if thieu:
     sys.exit('data thieu: ' + ', '.join(thieu))
+sky = min(g['gia']['SKY'] for g in D['nhom'].values() if g['gia'].get('SKY'))
+mt = __import__('re').search(r'từ ([\d.]+)đ', D['mo_ta'])
+if mt and int(mt.group(1).replace('.', '')) != sky:
+    print('CANH BAO mo_ta ghi "tu %sd" nhung Sky thap nhat la %d -> sua mo_ta trong data VA o mo ta trong Light' % (mt.group(1), sky))
 todo = [k for k, v in D.get('seo', {}).items() if 'TODO' in json.dumps(v, ensure_ascii=False)]
 if todo:
     sys.exit('seo con TODO: ' + ', '.join(todo))
