@@ -1,11 +1,11 @@
 # TRANG TỈNH /lap-mang-fpt-<tinh> – tóm tắt để làm tiếp (05/12/2026, 11:30)
 
 ---- COPY TỪ ĐÂY VÀO CHAT MỚI ----
-kết nối repo. Làm trang tỉnh /lap-mang-fpt-<tinh>.
+kết nối repo. Làm lô trang tỉnh /lap-mang-fpt-<tinh>.
 Đọc trước: templates/tinh/TOM_TAT.md, templates/tinh/HOI_TINH.md, README.md trong repo (không đọc lại chat cũ).
-Trang Light: https://fptwifishop.vn/EditViewLight?url=lap-mang-fpt-<tinh> (đã nhân bản từ trang tỉnh khác)
-Phiếu hỏi (HOI_TINH.md): 1. vùng mặc định <…> 2. lắp <trong ngày / 24h / hẹn lịch> 3. FAQ riêng <…>
-Hôm nay làm: <việc>
+Mỗi tỉnh 1 dòng (đã nhân bản trang trong Light):
+- <Tỉnh> | https://fptwifishop.vn/EditViewLight?url=lap-mang-fpt-<tinh> | 1. vùng mặc định <…> 2. lắp <trong ngày / 24h / hẹn lịch> 3. FAQ riêng <…>
+- <Tỉnh> | … | …
 ---- HẾT ----
 
 ## Đã xong (05/12)
