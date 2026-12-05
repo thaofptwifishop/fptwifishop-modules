@@ -1,0 +1,33 @@
+# KẾ HOẠCH GOM DÙNG CHUNG – Thao chốt 05/12/2026
+
+---- COPY VÀO CHAT MỚI ----
+kết nối repo. Đọc KE_HOACH_CHUNG.md trong repo, làm từ bước 1 (không đọc lại chat cũ).
+---- HẾT ----
+
+Mục tiêu: kênh web + quảng cáo + bài viết + chặn click tặc dùng chung 1 nguồn sự thật.
+Bot 247 KHÔNG đưa lên repo (code có token) – Thao chốt.
+
+## Đã chốt: làm 1, 2, 3, 4 (thứ tự: 3 → 1 → 2 → 4)
+
+### 3. `data/chung.json` – sự thật đã chốt
+- Phí hoà mạng 300.000đ (Wi-Fi 7: 750.000đ); hotline 0933 000 870 = "Hotline tư vấn" (không "tổng đài"); khuyến mãi trả trước 12T tặng IQ4S hoặc Play 4 + Cloud 12T, trả sau giảm 50K; modem AX3000CV2; chung cư trả trước 6 tháng; CCCD địa chỉ cũ/mới đều được; khách đang dùng → 1900 6600 / Hi FPT.
+- Lấy từ `templates/tinh/HOI_TINH.md` (mục Mặc định) + `tin-tuc/QUY_TAC.md`. Skill seo-viet đang ghi 299.000đ → sai, nhắc Thao sửa skill.
+- check-bai.js + tinh.py: cảnh báo khi chữ lệch chung.json (vd "299.000đ", "tổng đài 0933").
+
+### 1. Giá 1 nguồn cho tin tức
+- Nguồn: /bang-gia-fpt → `data/tinh-<tinh>.json` (đã có, `tools/dong-bo-gia.py`).
+- Bài tin tức viết `{GIA:<MÃ>@<tinh>}` (vd `{GIA:SKY@ho-chi-minh}`, nhóm mặc định của tỉnh) – file nguồn `tin-tuc/nguon/<slug>.html`, build ra `tin-tuc/bai/<slug>.html` (số thật). check-bai.js báo lỗi nếu bài có giá gõ tay.
+- Lệnh "đồng bộ giá": cập nhật data tỉnh → build lại trang tỉnh + mọi bài có `{GIA:` → liệt kê trang/bài cần dán lại.
+- Dán bài lên Light: Thao duyệt THỬ 1 BÀI do Claude tự dán (EditViewLight?url=<slug>, cách giống `__dang`; bài có ảnh Light tạo → chỉ thay chữ/bảng, giữ ảnh + ALT). Thử xong báo Thao trước khi làm bài khác.
+
+### 2. Bảng giá nhúng vào bài
+- Cú pháp trong bài: `{BANG_GIA:<tinh>:<nhom>}` – nhom = internet | combo | game | doanh-nghiep (đúng 4 nhóm thẻ ở `templates/tinh/cards.json`).
+- Sinh bảng tĩnh ≤4 cột theo QUY_TAC (không JS), giá nhóm mặc định của tỉnh, dòng cuối link "Xem giá theo phường" → /lap-mang-fpt-<tinh>. Gói không bán (ẩn) thì bỏ dòng; "Gọi báo giá" giữ nguyên chữ.
+
+### 4. `data/trang.json` – danh sách mọi trang
+- Mỗi trang: url, loai (tinh | tin-tuc | landing | san-pham), tinh, tu_khoa_chinh, ads (có làm trang đích QC không).
+- Nguồn: 14 trang tỉnh (TOM_TAT tỉnh), `tin-tuc/danh-sach.json`, sitemap fptwifishop.vn (358 URL, tải trên Mac bằng curl).
+- Dùng: sinh khối "Khu vực khác" (link chéo các trang tỉnh – việc chờ ở TOM_TAT tỉnh), kiểm trùng chủ đề khi chọn bài mới.
+
+## Chưa làm (để sau)
+- 5 bot 247 lên repo: KHÔNG (có token). 6 `data/ads.json`: chưa chốt. 7 file mục lục gốc: chưa chốt.
