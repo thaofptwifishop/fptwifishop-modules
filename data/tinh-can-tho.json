@@ -1,0 +1,956 @@
+{
+ "slug": "can-tho",
+ "ten": "Cần Thơ",
+ "ten_ngan": "Cần Thơ",
+ "ten_hanh_chinh": "Thành phố Cần Thơ",
+ "metatitle": "Lắp Mạng FPT Cần Thơ – Giá Theo Phường, Có Mạng Trong 24 Giờ",
+ "mo_ta": "Bảng giá lắp mạng FPT Cần Thơ theo phường/xã mới, gồm cả Sóc Trăng cũ và Hậu Giang cũ. Internet từ 195.000đ/tháng, lắp trong ngày hoặc 24 giờ, modem WiFi 6. Gọi/Zalo 0933 000 870.",
+ "khu_vuc_schema": {
+  "@type": "AdministrativeArea",
+  "name": "Thành phố Cần Thơ"
+ },
+ "mac_dinh": "N19",
+ "vung": [
+  {
+   "nhan": "Cần Thơ",
+   "ten": "Cần Thơ cũ",
+   "nhom": [
+    "N19"
+   ],
+   "gia": "N19"
+  },
+  {
+   "nhan": "Sóc Trăng",
+   "ten": "Sóc Trăng cũ",
+   "nhom": [
+    "N19B"
+   ],
+   "gia": "N19B"
+  },
+  {
+   "nhan": "Hậu Giang",
+   "ten": "Hậu Giang cũ",
+   "nhom": [
+    "N19C"
+   ],
+   "gia": "N19C"
+  }
+ ],
+ "vung_mac_dinh": 0,
+ "nguon": "/bang-gia-fpt N19 · Cần Thơ (nhóm N19); tỉnh cũ theo vietnamadminunits; sinh bằng tools/tao-data.py",
+ "nhom": {
+  "N19": {
+   "ten": "Cần Thơ cũ",
+   "tinh_cu": "Thành phố Cần Thơ",
+   "gia": {
+    "SKY": 195000,
+    "SKY F1": 225000,
+    "SKY F2": 255000,
+    "SKY F3": 285000,
+    "COMBO GIGA V.VIP": 220000,
+    "COMBO SKY V.VIP": 239000,
+    "COMBO SKY F1 V.VIP": 269000,
+    "COMBO META V.VIP": 339000,
+    "FGAME": 265000,
+    "META F1": 325000,
+    "SpeedX1": 350000,
+    "SpeedX1 F1": 380000
+   },
+   "phuong_xa": [
+    "Phường An Bình",
+    "Phường Bình Thuỷ",
+    "Phường Cái Khế",
+    "Phường Cái Răng",
+    "Phường Hưng Phú",
+    "Phường Long Tuyền",
+    "Phường Ninh Kiều",
+    "Phường Phước Thới",
+    "Phường Thuận Hưng",
+    "Phường Thốt Nốt",
+    "Phường Thới An Đông",
+    "Phường Thới Long",
+    "Phường Trung Nhứt",
+    "Phường Tân An",
+    "Phường Tân Lộc",
+    "Phường Ô Môn",
+    "Xã Cờ Đỏ",
+    "Xã Nhơn Ái",
+    "Xã Phong Điền",
+    "Xã Thạnh An",
+    "Xã Thạnh Phú",
+    "Xã Thạnh Quới",
+    "Xã Thới Hưng",
+    "Xã Thới Lai",
+    "Xã Trung Hưng",
+    "Xã Trường Long",
+    "Xã Trường Thành",
+    "Xã Trường Xuân",
+    "Xã Vĩnh Thạnh",
+    "Xã Vĩnh Trinh",
+    "Xã Đông Hiệp",
+    "Xã Đông Thuận"
+   ]
+  },
+  "N19B": {
+   "ten": "Sóc Trăng cũ",
+   "ma_bgf": "N19",
+   "tinh_cu": "Tỉnh Sóc Trăng",
+   "gia": {
+    "SKY": 195000,
+    "SKY F1": 225000,
+    "SKY F2": 255000,
+    "SKY F3": 285000,
+    "COMBO GIGA V.VIP": 220000,
+    "COMBO SKY V.VIP": 239000,
+    "COMBO SKY F1 V.VIP": 269000,
+    "COMBO META V.VIP": 339000,
+    "FGAME": 265000,
+    "META F1": 325000,
+    "SpeedX1": 350000,
+    "SpeedX1 F1": 380000
+   },
+   "phuong_xa": [
+    "Phường Khánh Hoà",
+    "Phường Mỹ Quới",
+    "Phường Mỹ Xuyên",
+    "Phường Ngã Năm",
+    "Phường Phú Lợi",
+    "Phường Sóc Trăng",
+    "Phường Vĩnh Châu",
+    "Phường Vĩnh Phước",
+    "Xã An Lạc Thôn",
+    "Xã An Ninh",
+    "Xã An Thạnh",
+    "Xã Cù Lao Dung",
+    "Xã Gia Hoà",
+    "Xã Hoà Tú",
+    "Xã Hồ Đắc Kiện",
+    "Xã Kế Sách",
+    "Xã Lai Hoà",
+    "Xã Liêu Tú",
+    "Xã Long Hưng",
+    "Xã Long Phú",
+    "Xã Lâm Tân",
+    "Xã Lịch Hội Thượng",
+    "Xã Mỹ Hương",
+    "Xã Mỹ Phước",
+    "Xã Mỹ Tú",
+    "Xã Ngọc Tố",
+    "Xã Nhu Gia",
+    "Xã Nhơn Mỹ",
+    "Xã Phong Nẫm",
+    "Xã Phú Lộc",
+    "Xã Phú Tâm",
+    "Xã Thuận Hoà",
+    "Xã Thạnh Thới An",
+    "Xã Thới An Hội",
+    "Xã Trường Khánh",
+    "Xã Trần Đề",
+    "Xã Tài Văn",
+    "Xã Tân Long",
+    "Xã Tân Thạnh",
+    "Xã Vĩnh Hải",
+    "Xã Vĩnh Lợi",
+    "Xã Đại Hải",
+    "Xã Đại Ngãi"
+   ]
+  },
+  "N19C": {
+   "ten": "Hậu Giang cũ",
+   "ma_bgf": "N19",
+   "tinh_cu": "Tỉnh Hậu Giang",
+   "gia": {
+    "SKY": 195000,
+    "SKY F1": 225000,
+    "SKY F2": 255000,
+    "SKY F3": 285000,
+    "COMBO GIGA V.VIP": 220000,
+    "COMBO SKY V.VIP": 239000,
+    "COMBO SKY F1 V.VIP": 269000,
+    "COMBO META V.VIP": 339000,
+    "FGAME": 265000,
+    "META F1": 325000,
+    "SpeedX1": 350000,
+    "SpeedX1 F1": 380000
+   },
+   "phuong_xa": [
+    "Phường Long Bình",
+    "Phường Long Mỹ",
+    "Phường Long Phú 1",
+    "Phường Ngã Bảy",
+    "Phường Vị Thanh",
+    "Phường Vị Tân",
+    "Phường Đại Thành",
+    "Xã Châu Thành",
+    "Xã Hiệp Hưng",
+    "Xã Hoà An",
+    "Xã Hoả Lựu",
+    "Xã Lương Tâm",
+    "Xã Phú Hữu",
+    "Xã Phương Bình",
+    "Xã Phụng Hiệp",
+    "Xã Thạnh Hoà",
+    "Xã Thạnh Xuân",
+    "Xã Trường Long Tây",
+    "Xã Tân Bình",
+    "Xã Tân Hoà",
+    "Xã Tân Phước Hưng",
+    "Xã Vĩnh Thuận Đông",
+    "Xã Vĩnh Tường",
+    "Xã Vĩnh Viễn",
+    "Xã Vị Thanh 1",
+    "Xã Vị Thuỷ",
+    "Xã Xà Phiên",
+    "Xã Đông Phước"
+   ]
+  }
+ },
+ "goi_bao_gia": [
+  "SpeedX1"
+ ],
+ "wifi7_bao_gia": true,
+ "thong_tin": {
+  "lap": "24h",
+  "vung_chu": "Cần Thơ, Sóc Trăng cũ và Hậu Giang cũ",
+  "an_tam_7": "Gọi báo giá",
+  "wifi7": "giữ module, Gọi báo giá",
+  "vung": "3 vùng theo tỉnh cũ, mặc định Cần Thơ cũ",
+  "ghi_chu": "Thao 05/12: vùng mặc định Cần Thơ; lắp trong ngày hoặc 24h tuỳ khu vực, hỗ trợ trong ngày nếu khách cần; không có FAQ riêng (Claude viết)"
+ },
+ "seo": {
+  "h2": "Lắp mạng FPT Cần Thơ: bảng giá theo phường, xã và cách đăng ký",
+  "tom_tat": "Lắp mạng FPT ở Cần Thơ (gồm cả Sóc Trăng cũ và Hậu Giang cũ) có gói Internet Sky 195.000đ/tháng, Combo Sky V.VIP 239.000đ/tháng, cùng một bảng giá ở cả 103 phường, xã. Khi đăng ký chỉ đóng phí hoà mạng 300.000đ, công lắp đặt không tính phí, không đặt cọc, có modem WiFi 6. Tuỳ khu vực, có mạng trong ngày hoặc trong 24 giờ; cần gấp trong ngày thì báo khi gọi để được ưu tiên. Gọi hoặc nhắn Zalo 0933 000 870 để kiểm tra hạ tầng và hẹn lịch lắp.",
+  "mo_dau": "Từ 01/07/2025, thành phố Cần Thơ sáp nhập cùng tỉnh Sóc Trăng và tỉnh Hậu Giang, giữ tên Cần Thơ. Khách ở Ninh Kiều, Cái Răng, Bình Thuỷ, Thốt Nốt hay Sóc Trăng, Vĩnh Châu, Vị Thanh, Ngã Bảy thường hỏi giá cước FPT ở vùng mình có khác vùng khác không, phường, xã mới của mình là phường, xã nào. Bài này tổng hợp giá từng gói, chi phí ban đầu, thủ tục và cách chọn gói, để anh/chị nắm rõ trước khi đăng ký lắp mạng FPT Cần Thơ.",
+  "gia_h3": "Giá lắp mạng FPT ở Cần Thơ, Sóc Trăng cũ và Hậu Giang cũ có khác nhau không?",
+  "gia_intro": "Cần Thơ cũ, Sóc Trăng cũ và Hậu Giang cũ dùng chung một bảng giá, không phân biệt phường hay xã. Bảng dưới là cước tháng của các gói phổ biến theo bảng giá FPT Telecom hiện tại:",
+  "nhan_nhom": {},
+  "ghi_chu_gia": "Giá cập nhật 12/2026 theo bảng giá FPT Telecom, có thể thay đổi theo chương trình từng thời điểm. Nhà 1 trệt 3 lầu có thêm gói Internet Sky F3 285.000đ/tháng. Gói Sky An Tâm 7 tặng camera và gói Wi-Fi 7 SpeedX1 ở Cần Thơ hiện báo giá theo từng địa chỉ. Chọn đúng phường, xã ở bảng giá phía trên để xem đủ các gói tại địa chỉ của anh/chị.",
+  "phuong": [
+   "Sau sáp nhập, tìm phường, xã của mình ở đâu?",
+   "Cần Thơ hiện có 103 đơn vị hành chính cấp xã, gồm 31 phường và 72 xã. Trên bảng giá phía trên, ô Cần Thơ gồm các phường, xã thuộc các quận Ninh Kiều, Bình Thuỷ, Cái Răng, Ô Môn, Thốt Nốt và các huyện Phong Điền, Thới Lai, Cờ Đỏ, Vĩnh Thạnh cũ. Ô Sóc Trăng gồm TP. Sóc Trăng, thị xã Vĩnh Châu, Ngã Năm và các huyện Châu Thành, Kế Sách, Mỹ Tú, Cù Lao Dung, Long Phú, Mỹ Xuyên, Thạnh Trị, Trần Đề cũ. Ô Hậu Giang gồm TP. Vị Thanh, TP. Ngã Bảy, thị xã Long Mỹ và các huyện Châu Thành, Châu Thành A, Phụng Hiệp, Vị Thuỷ, Long Mỹ cũ.",
+   "Ô chọn phường nhận cả tên cũ: gõ \"Ninh Kiều\" sẽ ra các phường Ninh Kiều, Cái Khế, Tân An, An Bình; gõ \"Vĩnh Châu\" sẽ ra các phường Vĩnh Châu, Khánh Hoà, Vĩnh Phước và các xã Lai Hoà, Vĩnh Hải; gõ \"Vị Thanh\" sẽ ra các phường Vị Thanh, Vị Tân và xã Hoả Lựu. Không tìm thấy địa chỉ thì gọi hoặc nhắn Zalo {TEL}, em tra giúp."
+  ],
+  "faq": [
+   [
+    "Giá mạng FPT ở Sóc Trăng cũ, Hậu Giang cũ có giống Cần Thơ cũ không?",
+    "Giống. Cả 103 phường, xã, từ Ninh Kiều, Cái Răng, Thốt Nốt đến Sóc Trăng, Kế Sách, Vị Thanh, Ngã Bảy, đều có Internet Sky 195.000đ/tháng, Sky F1 225.000đ/tháng, Sky F2 255.000đ/tháng, Combo Sky V.VIP 239.000đ/tháng, F-Game 265.000đ/tháng. Chọn phường, xã ở bảng giá phía trên để xem đủ các gói tại địa chỉ của anh/chị."
+   ],
+   [
+    "Cần mạng gấp trong ngày ở Cần Thơ có được không?",
+    "Được, tuỳ khu vực. Phần lớn địa chỉ có mạng trong ngày hoặc trong vòng 24 giờ sau khi đăng ký. Cần dùng ngay trong ngày thì anh/chị báo rõ khi gọi hoặc nhắn Zalo {TEL}, em ưu tiên xếp lịch kỹ thuật sớm nhất tại phường, xã của anh/chị."
+   ],
+   [
+    "Ở chung cư tại Cần Thơ lắp mạng FPT như thế nào?",
+    "Anh/chị báo tên toà nhà để em kiểm tra toà nhà đã có hạ tầng FPT chưa. Lắp mạng ở chung cư áp dụng hình thức trả trước 6 tháng. Gọi hoặc nhắn Zalo {TEL} để em báo giá đúng gói tại toà nhà."
+   ]
+  ],
+  "ket": "Cần lắp mạng FPT ở Cần Thơ, từ Ninh Kiều, Cái Răng, Thốt Nốt đến Sóc Trăng, Vĩnh Châu, Vị Thanh, Ngã Bảy: gọi hoặc nhắn Zalo {TEL} để kiểm tra hạ tầng và được báo giá đúng địa chỉ, tư vấn miễn phí.",
+  "chon_goi": "Nhà trệt, phòng trọ dùng <strong>Internet Sky</strong> là đủ; nhà 1 trệt 1 lầu chọn <strong>Internet Sky F1</strong>, nhà 1 trệt 2 lầu chọn <strong>Sky F2</strong>, nhà 1 trệt 3 lầu chọn <strong>Sky F3</strong> để tầng nào cũng có sóng WiFi Mesh. Nhà có người xem bóng đá, phim, truyền hình thì Combo Sky V.VIP (239.000đ/tháng) đã gồm FPT Play có Ngoại hạng Anh 2026/27. Game thủ chọn F-Game; quán cafe, cửa hàng, nhà nghỉ cần upload nhiều chọn Meta F1 có tốc độ tải lên 1 Gbps.",
+  "faq_ha_tang": "Các phường, xã có trong ô chọn phường ở bảng giá phía trên, từ Ninh Kiều, Bình Thuỷ, Ô Môn đến Sóc Trăng, Trần Đề, Cù Lao Dung, Vị Thanh, Phụng Hiệp, đều đã có hạ tầng cáp quang FPT. Để biết chính xác tại nhà mình, anh/chị gọi hoặc nhắn Zalo {TEL} báo địa chỉ, em kiểm tra và hẹn khảo sát."
+ },
+ "ten_cu": {
+  "Phường An Bình": {
+   "Quận Ninh Kiều": [
+    "Phường An Bình"
+   ],
+   "Quận Bình Thủy": [
+    "Phường Long Tuyền"
+   ],
+   "Huyện Phong Điền": [
+    "Xã Mỹ Khánh"
+   ]
+  },
+  "Phường Bình Thuỷ": {
+   "Quận Bình Thủy": [
+    "Phường Bình Thủy",
+    "Phường An Thới",
+    "Phường Bùi Hữu Nghĩa"
+   ]
+  },
+  "Phường Cái Khế": {
+   "Quận Ninh Kiều": [
+    "Phường Cái Khế",
+    "Phường An Hòa"
+   ],
+   "Quận Bình Thủy": [
+    "Phường Bùi Hữu Nghĩa"
+   ]
+  },
+  "Phường Cái Răng": {
+   "Quận Cái Răng": [
+    "Phường Lê Bình",
+    "Phường Hưng Thạnh",
+    "Phường Ba Láng",
+    "Phường Thường Thạnh"
+   ]
+  },
+  "Phường Hưng Phú": {
+   "Quận Cái Răng": [
+    "Phường Hưng Phú",
+    "Phường Phú Thứ",
+    "Phường Tân Phú"
+   ]
+  },
+  "Phường Long Tuyền": {
+   "Quận Bình Thủy": [
+    "Phường Long Hòa",
+    "Phường Long Tuyền"
+   ]
+  },
+  "Phường Ninh Kiều": {
+   "Quận Ninh Kiều": [
+    "Phường Thới Bình",
+    "Phường Tân An",
+    "Phường Xuân Khánh"
+   ]
+  },
+  "Phường Phước Thới": {
+   "Quận Ô Môn": [
+    "Phường Phước Thới",
+    "Phường Trường Lạc"
+   ]
+  },
+  "Phường Thuận Hưng": {
+   "Quận Thốt Nốt": [
+    "Phường Thốt Nốt",
+    "Phường Trung Kiên",
+    "Phường Thuận Hưng"
+   ]
+  },
+  "Phường Thốt Nốt": {
+   "Quận Thốt Nốt": [
+    "Phường Thốt Nốt",
+    "Phường Thới Thuận",
+    "Phường Thuận An"
+   ]
+  },
+  "Phường Thới An Đông": {
+   "Quận Bình Thủy": [
+    "Phường Trà An",
+    "Phường Trà Nóc",
+    "Phường Thới An Đông"
+   ]
+  },
+  "Phường Thới Long": {
+   "Quận Ô Môn": [
+    "Phường Thới Long",
+    "Phường Long Hưng"
+   ],
+   "Quận Thốt Nốt": [
+    "Phường Tân Hưng"
+   ]
+  },
+  "Phường Trung Nhứt": {
+   "Quận Thốt Nốt": [
+    "Phường Trung Nhứt",
+    "Phường Thạnh Hòa"
+   ],
+   "Huyện Cờ Đỏ": [
+    "Xã Trung An"
+   ]
+  },
+  "Phường Tân An": {
+   "Quận Ninh Kiều": [
+    "Phường Hưng Lợi",
+    "Phường An Khánh"
+   ]
+  },
+  "Phường Tân Lộc": {
+   "Quận Thốt Nốt": [
+    "Phường Tân Lộc"
+   ]
+  },
+  "Phường Ô Môn": {
+   "Quận Ô Môn": [
+    "Phường Châu Văn Liêm",
+    "Phường Thới Hòa",
+    "Phường Thới An"
+   ],
+   "Huyện Thới Lai": [
+    "Xã Thới Thạnh"
+   ]
+  },
+  "Xã Cờ Đỏ": {
+   "Huyện Cờ Đỏ": [
+    "Thị trấn Cờ Đỏ",
+    "Xã Thới Đông",
+    "Xã Thới Xuân"
+   ]
+  },
+  "Xã Nhơn Ái": {
+   "Huyện Phong Điền": [
+    "Xã Nhơn Ái",
+    "Xã Nhơn Nghĩa"
+   ]
+  },
+  "Xã Phong Điền": {
+   "Huyện Phong Điền": [
+    "Thị trấn Phong Điền",
+    "Xã Giai Xuân",
+    "Xã Tân Thới"
+   ]
+  },
+  "Xã Thạnh An": {
+   "Huyện Vĩnh Thạnh": [
+    "Thị trấn Thạnh An",
+    "Xã Thạnh Thắng",
+    "Xã Thạnh Lợi"
+   ]
+  },
+  "Xã Thạnh Phú": {
+   "Huyện Cờ Đỏ": [
+    "Xã Thạnh Phú"
+   ]
+  },
+  "Xã Thạnh Quới": {
+   "Huyện Vĩnh Thạnh": [
+    "Xã Thạnh An",
+    "Xã Thạnh Tiến",
+    "Xã Thạnh Quới"
+   ]
+  },
+  "Xã Thới Hưng": {
+   "Huyện Cờ Đỏ": [
+    "Xã Thới Hưng"
+   ]
+  },
+  "Xã Thới Lai": {
+   "Huyện Thới Lai": [
+    "Thị trấn Thới Lai",
+    "Xã Thới Tân",
+    "Xã Trường Thắng"
+   ]
+  },
+  "Xã Trung Hưng": {
+   "Huyện Cờ Đỏ": [
+    "Xã Trung Thạnh",
+    "Xã Trung Hưng"
+   ]
+  },
+  "Xã Trường Long": {
+   "Huyện Phong Điền": [
+    "Xã Trường Long"
+   ]
+  },
+  "Xã Trường Thành": {
+   "Huyện Thới Lai": [
+    "Xã Tân Thạnh",
+    "Xã Định Môn",
+    "Xã Trường Thành"
+   ]
+  },
+  "Xã Trường Xuân": {
+   "Huyện Thới Lai": [
+    "Xã Trường Xuân",
+    "Xã Trường Xuân A",
+    "Xã Trường Xuân B"
+   ]
+  },
+  "Xã Vĩnh Thạnh": {
+   "Huyện Vĩnh Thạnh": [
+    "Thị trấn Vĩnh Thạnh",
+    "Xã Thạnh Mỹ",
+    "Xã Thạnh Lộc"
+   ]
+  },
+  "Xã Vĩnh Trinh": {
+   "Huyện Vĩnh Thạnh": [
+    "Xã Vĩnh Bình",
+    "Xã Vĩnh Trinh"
+   ]
+  },
+  "Xã Đông Hiệp": {
+   "Huyện Cờ Đỏ": [
+    "Xã Đông Hiệp",
+    "Xã Đông Thắng"
+   ],
+   "Huyện Thới Lai": [
+    "Xã Xuân Thắng"
+   ]
+  },
+  "Xã Đông Thuận": {
+   "Huyện Thới Lai": [
+    "Xã Đông Bình",
+    "Xã Đông Thuận"
+   ]
+  },
+  "Phường Khánh Hoà": {
+   "Thị xã Vĩnh Châu": [
+    "Xã Hòa Đông",
+    "Phường Khánh Hòa",
+    "Xã Vĩnh Hiệp"
+   ]
+  },
+  "Phường Mỹ Quới": {
+   "Thị xã Ngã Năm": [
+    "Phường 3",
+    "Xã Mỹ Bình",
+    "Xã Mỹ Quới"
+   ]
+  },
+  "Phường Mỹ Xuyên": {
+   "Thành phố Sóc Trăng": [
+    "Phường 10"
+   ],
+   "Huyện Mỹ Xuyên": [
+    "Thị trấn Mỹ Xuyên",
+    "Xã Đại Tâm"
+   ]
+  },
+  "Phường Ngã Năm": {
+   "Thị xã Ngã Năm": [
+    "Phường 1",
+    "Phường 2",
+    "Xã Vĩnh Quới"
+   ]
+  },
+  "Phường Phú Lợi": {
+   "Thành phố Sóc Trăng": [
+    "Phường 2",
+    "Phường 4",
+    "Phường 3",
+    "Phường 1"
+   ]
+  },
+  "Phường Sóc Trăng": {
+   "Thành phố Sóc Trăng": [
+    "Phường 5",
+    "Phường 7",
+    "Phường 8",
+    "Phường 6"
+   ]
+  },
+  "Phường Vĩnh Châu": {
+   "Thị xã Vĩnh Châu": [
+    "Phường 1",
+    "Xã Lạc Hòa",
+    "Phường 2"
+   ]
+  },
+  "Phường Vĩnh Phước": {
+   "Thị xã Vĩnh Châu": [
+    "Phường Vĩnh Phước",
+    "Xã Vĩnh Tân"
+   ]
+  },
+  "Xã An Lạc Thôn": {
+   "Huyện Kế Sách": [
+    "Thị trấn An Lạc Thôn",
+    "Xã Xuân Hòa",
+    "Xã Trinh Phú"
+   ]
+  },
+  "Xã An Ninh": {
+   "Huyện Châu Thành": [
+    "Xã An Hiệp",
+    "Xã An Ninh"
+   ]
+  },
+  "Xã An Thạnh": {
+   "Huyện Cù Lao Dung": [
+    "Thị trấn Cù Lao Dung",
+    "Xã An Thạnh 1",
+    "Xã An Thạnh Tây",
+    "Xã An Thạnh Đông"
+   ]
+  },
+  "Xã Cù Lao Dung": {
+   "Huyện Cù Lao Dung": [
+    "Xã Đại Ân 1",
+    "Xã An Thạnh 2",
+    "Xã An Thạnh 3",
+    "Xã An Thạnh Nam"
+   ]
+  },
+  "Xã Gia Hoà": {
+   "Huyện Mỹ Xuyên": [
+    "Xã Thạnh Quới",
+    "Xã Gia Hòa 2"
+   ]
+  },
+  "Xã Hoà Tú": {
+   "Huyện Mỹ Xuyên": [
+    "Xã Hòa Tú 1",
+    "Xã Hòa Tú 2"
+   ]
+  },
+  "Xã Hồ Đắc Kiện": {
+   "Huyện Châu Thành": [
+    "Xã Hồ Đắc Kiện",
+    "Xã Thiện Mỹ"
+   ]
+  },
+  "Xã Kế Sách": {
+   "Huyện Kế Sách": [
+    "Thị trấn Kế Sách",
+    "Xã Kế Thành",
+    "Xã Kế An"
+   ]
+  },
+  "Xã Lai Hoà": {
+   "Thị xã Vĩnh Châu": [
+    "Xã Lai Hòa"
+   ]
+  },
+  "Xã Liêu Tú": {
+   "Huyện Trần Đề": [
+    "Xã Liêu Tú",
+    "Xã Viên Bình"
+   ]
+  },
+  "Xã Long Hưng": {
+   "Huyện Mỹ Tú": [
+    "Xã Long Hưng",
+    "Xã Hưng Phú"
+   ]
+  },
+  "Xã Long Phú": {
+   "Huyện Long Phú": [
+    "Thị trấn Long Phú",
+    "Xã Long Phú"
+   ]
+  },
+  "Xã Lâm Tân": {
+   "Huyện Thạnh Trị": [
+    "Xã Lâm Tân",
+    "Xã Lâm Kiết",
+    "Xã Tuân Tức"
+   ]
+  },
+  "Xã Lịch Hội Thượng": {
+   "Huyện Trần Đề": [
+    "Xã Lịch Hội Thượng",
+    "Thị trấn Lịch Hội Thượng"
+   ]
+  },
+  "Xã Mỹ Hương": {
+   "Huyện Mỹ Tú": [
+    "Xã Mỹ Hương",
+    "Xã Thuận Hưng",
+    "Xã Phú Mỹ"
+   ]
+  },
+  "Xã Mỹ Phước": {
+   "Huyện Mỹ Tú": [
+    "Xã Mỹ Phước"
+   ]
+  },
+  "Xã Mỹ Tú": {
+   "Huyện Mỹ Tú": [
+    "Thị trấn Huỳnh Hữu Nghĩa",
+    "Xã Mỹ Tú",
+    "Xã Mỹ Thuận"
+   ]
+  },
+  "Xã Ngọc Tố": {
+   "Huyện Mỹ Xuyên": [
+    "Xã Tham Đôn",
+    "Xã Ngọc Đông",
+    "Xã Ngọc Tố"
+   ]
+  },
+  "Xã Nhu Gia": {
+   "Huyện Mỹ Xuyên": [
+    "Xã Thạnh Phú",
+    "Xã Gia Hòa 1"
+   ]
+  },
+  "Xã Nhơn Mỹ": {
+   "Huyện Kế Sách": [
+    "Xã Nhơn Mỹ",
+    "Xã An Mỹ"
+   ],
+   "Huyện Long Phú": [
+    "Xã Song Phụng"
+   ]
+  },
+  "Xã Phong Nẫm": {
+   "Huyện Kế Sách": [
+    "Xã Phong Nẫm"
+   ]
+  },
+  "Xã Phú Lộc": {
+   "Huyện Thạnh Trị": [
+    "Thị trấn Phú Lộc",
+    "Thị trấn Hưng Lợi",
+    "Xã Thạnh Trị"
+   ]
+  },
+  "Xã Phú Tâm": {
+   "Huyện Châu Thành": [
+    "Thị trấn Châu Thành",
+    "Xã Phú Tâm"
+   ]
+  },
+  "Xã Thuận Hoà": {
+   "Huyện Châu Thành": [
+    "Xã Thuận Hòa",
+    "Xã Phú Tân"
+   ]
+  },
+  "Xã Thạnh Thới An": {
+   "Huyện Trần Đề": [
+    "Xã Thạnh Thới An",
+    "Xã Thạnh Thới Thuận"
+   ]
+  },
+  "Xã Thới An Hội": {
+   "Huyện Kế Sách": [
+    "Xã An Lạc Tây",
+    "Xã Thới An Hội"
+   ]
+  },
+  "Xã Trường Khánh": {
+   "Huyện Long Phú": [
+    "Xã Hậu Thạnh",
+    "Xã Trường Khánh",
+    "Xã Phú Hữu"
+   ]
+  },
+  "Xã Trần Đề": {
+   "Huyện Trần Đề": [
+    "Xã Đại Ân 2",
+    "Thị trấn Trần Đề",
+    "Xã Trung Bình"
+   ]
+  },
+  "Xã Tài Văn": {
+   "Huyện Trần Đề": [
+    "Xã Tài Văn",
+    "Xã Viên An"
+   ]
+  },
+  "Xã Tân Long": {
+   "Thị xã Ngã Năm": [
+    "Xã Tân Long",
+    "Xã Long Bình"
+   ],
+   "Huyện Thạnh Trị": [
+    "Xã Thạnh Tân"
+   ]
+  },
+  "Xã Tân Thạnh": {
+   "Huyện Long Phú": [
+    "Xã Tân Hưng",
+    "Xã Châu Khánh",
+    "Xã Tân Thạnh"
+   ]
+  },
+  "Xã Vĩnh Hải": {
+   "Thị xã Vĩnh Châu": [
+    "Xã Vĩnh Hải"
+   ]
+  },
+  "Xã Vĩnh Lợi": {
+   "Huyện Thạnh Trị": [
+    "Xã Vĩnh Thành",
+    "Xã Vĩnh Lợi",
+    "Xã Châu Hưng"
+   ]
+  },
+  "Xã Đại Hải": {
+   "Huyện Kế Sách": [
+    "Xã Ba Trinh",
+    "Xã Đại Hải"
+   ]
+  },
+  "Xã Đại Ngãi": {
+   "Huyện Long Phú": [
+    "Thị trấn Đại Ngãi",
+    "Xã Long Đức"
+   ]
+  },
+  "Phường Long Bình": {
+   "Thị xã Long Mỹ": [
+    "Phường Bình Thạnh",
+    "Xã Long Bình",
+    "Phường Vĩnh Tường"
+   ]
+  },
+  "Phường Long Mỹ": {
+   "Thị xã Long Mỹ": [
+    "Phường Thuận An",
+    "Xã Long Trị",
+    "Xã Long Trị A"
+   ]
+  },
+  "Phường Long Phú 1": {
+   "Thị xã Long Mỹ": [
+    "Phường Trà Lồng",
+    "Xã Long Phú",
+    "Xã Tân Phú"
+   ]
+  },
+  "Phường Ngã Bảy": {
+   "Thành phố Ngã Bảy": [
+    "Phường Ngã Bảy",
+    "Phường Lái Hiếu",
+    "Phường Hiệp Thành"
+   ]
+  },
+  "Phường Vị Thanh": {
+   "Thành phố Vị Thanh": [
+    "Phường I",
+    "Phường III",
+    "Phường VII"
+   ]
+  },
+  "Phường Vị Tân": {
+   "Thành phố Vị Thanh": [
+    "Phường IV",
+    "Phường V",
+    "Xã Vị Tân"
+   ]
+  },
+  "Phường Đại Thành": {
+   "Thành phố Ngã Bảy": [
+    "Phường Hiệp Lợi",
+    "Xã Đại Thành",
+    "Xã Tân Thành"
+   ]
+  },
+  "Xã Châu Thành": {
+   "Huyện Châu Thành": [
+    "Thị trấn Ngã Sáu",
+    "Xã Đông Phú",
+    "Thị trấn Mái Dầm"
+   ]
+  },
+  "Xã Hiệp Hưng": {
+   "Huyện Phụng Hiệp": [
+    "Thị trấn Cây Dương",
+    "Xã Hiệp Hưng"
+   ]
+  },
+  "Xã Hoà An": {
+   "Huyện Phụng Hiệp": [
+    "Thị trấn Kinh Cùng",
+    "Xã Hòa An"
+   ]
+  },
+  "Xã Hoả Lựu": {
+   "Thành phố Vị Thanh": [
+    "Xã Hỏa Lựu",
+    "Xã Tân Tiến",
+    "Xã Hỏa Tiến"
+   ]
+  },
+  "Xã Lương Tâm": {
+   "Huyện Long Mỹ": [
+    "Xã Lương Tâm",
+    "Xã Lương Nghĩa"
+   ]
+  },
+  "Xã Phú Hữu": {
+   "Huyện Châu Thành": [
+    "Xã Phú Hữu",
+    "Xã Phú Tân",
+    "Xã Đông Phước"
+   ]
+  },
+  "Xã Phương Bình": {
+   "Huyện Phụng Hiệp": [
+    "Xã Phương Bình",
+    "Xã Phương Phú"
+   ]
+  },
+  "Xã Phụng Hiệp": {
+   "Huyện Phụng Hiệp": [
+    "Xã Phụng Hiệp",
+    "Xã Hòa Mỹ"
+   ]
+  },
+  "Xã Thạnh Hoà": {
+   "Huyện Phụng Hiệp": [
+    "Xã Thạnh Hòa",
+    "Xã Long Thạnh",
+    "Xã Tân Long"
+   ]
+  },
+  "Xã Thạnh Xuân": {
+   "Huyện Châu Thành A": [
+    "Thị trấn Rạch Gòi",
+    "Xã Thạnh Xuân",
+    "Xã Tân Phú Thạnh"
+   ]
+  },
+  "Xã Trường Long Tây": {
+   "Huyện Châu Thành A": [
+    "Xã Trường Long Tây",
+    "Xã Trường Long A"
+   ]
+  },
+  "Xã Tân Bình": {
+   "Huyện Phụng Hiệp": [
+    "Xã Tân Bình",
+    "Xã Bình Thành"
+   ]
+  },
+  "Xã Tân Hoà": {
+   "Huyện Châu Thành A": [
+    "Thị trấn Một Ngàn",
+    "Xã Tân Hòa",
+    "Thị trấn Bảy Ngàn",
+    "Xã Nhơn Nghĩa A"
+   ]
+  },
+  "Xã Tân Phước Hưng": {
+   "Huyện Phụng Hiệp": [
+    "Xã Tân Phước Hưng",
+    "Thị trấn Búng Tàu"
+   ]
+  },
+  "Xã Vĩnh Thuận Đông": {
+   "Huyện Vị Thủy": [
+    "Xã Vị Thủy",
+    "Xã Vĩnh Thuận Tây"
+   ],
+   "Huyện Long Mỹ": [
+    "Xã Vĩnh Thuận Đông"
+   ]
+  },
+  "Xã Vĩnh Tường": {
+   "Huyện Vị Thủy": [
+    "Xã Vĩnh Trung",
+    "Xã Vĩnh Tường"
+   ]
+  },
+  "Xã Vĩnh Viễn": {
+   "Huyện Long Mỹ": [
+    "Thị trấn Vĩnh Viễn",
+    "Xã Vĩnh Viễn A"
+   ]
+  },
+  "Xã Vị Thanh 1": {
+   "Huyện Vị Thủy": [
+    "Xã Vị Đông",
+    "Xã Vị Thanh",
+    "Xã Vị Bình"
+   ]
+  },
+  "Xã Vị Thuỷ": {
+   "Huyện Vị Thủy": [
+    "Thị trấn Nàng Mau",
+    "Xã Vị Trung",
+    "Xã Vị Thắng"
+   ]
+  },
+  "Xã Xà Phiên": {
+   "Huyện Long Mỹ": [
+    "Xã Thuận Hưng",
+    "Xã Thuận Hòa",
+    "Xã Xà Phiên"
+   ]
+  },
+  "Xã Đông Phước": {
+   "Huyện Châu Thành A": [
+    "Thị trấn Cái Tắc"
+   ],
+   "Huyện Châu Thành": [
+    "Xã Đông Thạnh",
+    "Xã Đông Phước A"
+   ]
+  }
+ },
+ "nguon_ten_cu": "vietnamadminunits (sapnhap.bando.com.vn + danhmuchanhchinh.gso.gov.vn), NQ 1685/NQ-UBTVQH15"
+}

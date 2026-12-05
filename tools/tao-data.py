@@ -81,13 +81,16 @@ rows = [r for r in csv.DictReader(open(os.path.join(R, 'data', 'convert_legacy_2
 if not rows:
     sys.exit('CSV khong co tinh moi slug ' + slug)
 HC = rows[0]['newProvince']
-by = {}
+by, whole = {}, {}
 for r in rows:
     by.setdefault(key(r['newWard']), []).append(r['province'])
+    if r['isDividedWard'] != 'True':
+        whole.setdefault(key(r['newWard']), []).append(r['province'])
 miss = [w for w in wards if key(w) not in by]
 if miss:
     sys.exit('phuong/xa khong co trong CSV: %s' % miss)
-cu = {w: Counter(by[key(w)]).most_common(1)[0][0] for w in wards}
+cu = {w: Counter(whole.get(key(w)) or by[key(w)]).most_common(1)[0][0] for w in wards}
+amb = {w: dict(Counter(whole[key(w)])) for w in wards if len(set(whole.get(key(w), []))) > 1}
 mix = {w: dict(Counter(by[key(w)])) for w in wards if len(set(by[key(w)])) > 1}
 olds = sorted(set(cu.values()), key=lambda p: (short(p) != short(HC), -list(cu.values()).count(p)))
 if opt('--mac-dinh'):
@@ -160,5 +163,7 @@ print('Tinh moi:', HC, '| phuong/xa:', len(wards), '| nhom mac dinh:', DEF, labe
 for code, g in nhom.items():
     print('  %-5s %-28s %3d  Sky %s' % (code, g['ten'], len(g['phuong_xa']), g['gia'].get('SKY')))
 if mix:
-    print('Phuong co ten cu o >1 tinh cu (da lay tinh nhieu nhat, ten-cu.py se loc):', mix)
+    print('%d phuong co ten cu trung o tinh khac (xa cu bi chia tach), da chon tinh theo xa cu nhap nguyen; ten-cu.py se loc' % len(mix))
+if amb:
+    print('CAN KIEM TAY (xa cu nhap nguyen thuoc >1 tinh cu):', amb)
 print('Con lai: dien cac o TODO trong "seo", roi python3 tools/tinh.py', slug)
