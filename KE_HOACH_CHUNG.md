@@ -10,7 +10,7 @@ Chat làm kế hoạch này chỉ gắn thư mục Mac "viet bai tin tuc" (khôn
 
 ## Đã chốt: làm 1, 2, 3, 4 (thứ tự: 3 → 1 → 2 → 4)
 
-### 3. `data/chung.json` – sự thật đã chốt
+### 3. `data/chung.json` – sự thật đã chốt — XONG 05/12 (`tools/check-chung.js`, gắn vào check-bai.js + tinh.py)
 - Phí hoà mạng 300.000đ (Wi-Fi 7: 750.000đ); hotline 0933 000 870 = "Hotline tư vấn" (không "tổng đài"); khuyến mãi trả trước 12T tặng IQ4S hoặc Play 4 + Cloud 12T, trả sau giảm 50K; modem AX3000CV2; chung cư trả trước 6 tháng; CCCD địa chỉ cũ/mới đều được; khách đang dùng → 1900 6600 / Hi FPT.
 - Lấy từ `templates/tinh/HOI_TINH.md` (mục Mặc định) + `tin-tuc/QUY_TAC.md`. Skill seo-viet đang ghi 299.000đ → sai, nhắc Thao sửa skill.
 - check-bai.js + tinh.py: cảnh báo khi chữ lệch chung.json (vd "299.000đ", "tổng đài 0933").

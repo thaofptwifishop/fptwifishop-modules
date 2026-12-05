@@ -1,0 +1,35 @@
+{
+  "_nguon": "Thao chốt — templates/tinh/HOI_TINH.md (Mặc định) + tin-tuc/QUY_TAC.md. Sửa sự thật ở đây trước, rồi mới sửa trang/bài.",
+  "phi_hoa_mang": 300000,
+  "phi_hoa_mang_wifi7": 750000,
+  "cong_lap": "miễn phí",
+  "dat_coc": "không đặt cọc, cước trả sau theo tháng",
+  "hotline": { "so": "0933 000 870", "tel": "0933000870", "goi_la": "Hotline tư vấn", "kenh": "gọi/Zalo" },
+  "khuyen_mai": {
+    "tra_truoc_12t": "tặng IQ4S hoặc Play 4 + Cloud 12 tháng",
+    "tra_sau": "giảm 50K"
+  },
+  "modem": "AX3000CV2",
+  "chung_cu": "trả trước 6 tháng",
+  "cccd": "địa chỉ cũ hay mới đều được",
+  "khach_dang_dung": { "tong_dai": "1900 6600", "app": "Hi FPT", "url": "/hi-fpt" },
+  "sai": [
+    {
+      "ten": "Phí hoà mạng",
+      "mau": "ph[íi]\\s+ho[àa]\\s*m[ạa]ng[^.<\\n\\d]{0,30}?(\\d{1,3}(?:[.,]\\d{3})+|\\d{2,3}\\s?[kK])",
+      "dung_so": [300000, 750000],
+      "dung": "300.000đ (Wi-Fi 7: 750.000đ)"
+    },
+    {
+      "ten": "Phí hoà mạng",
+      "mau": "(\\d{1,3}(?:[.,]\\d{3})+|\\d{2,3}\\s?[kK])\\s?đ?\\s*(?:tiền\\s+|phí\\s+)?ho[àa]\\s*m[ạa]ng",
+      "dung_so": [300000, 750000],
+      "dung": "300.000đ (Wi-Fi 7: 750.000đ)"
+    },
+    {
+      "ten": "Gọi số 0933 là tổng đài",
+      "mau": "tổng\\s*đài[^.<\\n]{0,25}0933|0933[\\s.]?000[\\s.]?870\\s*\\(?\\s*tổng\\s*đài",
+      "dung": "\"Hotline tư vấn\" 0933 000 870 (tổng đài chỉ dùng cho 1900 6600)"
+    }
+  ]
+}

@@ -2,6 +2,7 @@
 // Usage: node tools/check-bai.js tin-tuc/bai/<file>.html   (no arg: all files in danh-sach.json)
 const fs = require('fs');
 const path = require('path');
+const { lech } = require('./check-chung');
 
 const ROOT = path.resolve(__dirname, '..');
 const LIST = JSON.parse(fs.readFileSync(path.join(ROOT, 'tin-tuc/danh-sach.json'), 'utf8'));
@@ -97,6 +98,7 @@ function check(file) {
   const nodau = body.match(/\b(lap mang|dang ky|mang fpt|wifi fpt|lắp mạng fpt|wifi)\b/g);
   if (nodau) warn.push('Viết sai/không dấu: ' + [...new Set(nodau)].join(', ') + ' (đúng: lắp mạng FPT, WiFi)');
   if (/\bfpt\b/.test(body.replace(/https?:\S+/g, ''))) warn.push('Có chữ "fpt" viết thường');
+  lech(html).forEach(x => warn.push('Lệch data/chung.json — ' + x));
   for (const m of html.matchAll(/<img[^>]*>/g)) {
     const alt = (m[0].match(/alt="([^"]*)"/) || [])[1];
     if (!alt) err.push('Ảnh thiếu alt'); else if ([...alt].length > 125) warn.push('Alt quá 125 ký tự');

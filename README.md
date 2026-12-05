@@ -23,6 +23,9 @@ Module Light cho fptwifishop.vn
   - Đồng bộ giá từ /bang-gia-fpt: `python3 tools/dong-bo-gia.py data/tinh-<tinh>.json` (chỉ báo lệch) → thêm `--ghi` để cập nhật data (+ cards.json cho gói giá chung) → `build.py` → dán module bảng giá
   - Tìm phường theo tên cũ: `python3 tools/ten-cu.py <convert_legacy_2025_simple.csv> data/tinh-<tinh>.json "<Tỉnh mới>"` ghi `ten_cu` vào data (chạy trước build.py)
 
+## Dùng chung
+- `data/chung.json` – sự thật đã chốt (phí hoà mạng, hotline, khuyến mãi, modem…) + mẫu chữ sai; `node tools/check-chung.js <file|thư mục>` báo chữ lệch (check-bai.js, tinh.py tự gọi)
+
 ## Tin tức
 - `tin-tuc/QUY_TAC.md` – quy tắc viết bài; `tin-tuc/danh-sach.json` – tiêu đề, mô tả, URL từng bài; `tin-tuc/bai/<slug>.html` – nội dung dán vào Light
 - `node tools/check-bai.js [file]` – chấm bài (không tham số: chấm hết)

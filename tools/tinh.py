@@ -55,6 +55,7 @@ else:
 run('python3', 'templates/tinh/build_khung.py', dp)
 run('python3', 'templates/tinh/build_hero.py', dp)
 run('node', 'tools/lint.js')
+run('node', 'tools/check-chung.js', 'modules/lap-mang-fpt-%s' % slug, 'head/lap-mang-fpt-%s.html' % slug)
 
 m = 'modules/lap-mang-fpt-%s/' % slug
 print('\nXong. File de dan (theo thu tu tren trang):')
