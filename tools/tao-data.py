@@ -168,4 +168,7 @@ if mix:
     print('%d phuong co ten cu trung o tinh khac (xa cu bi chia tach), da chon tinh theo xa cu nhap nguyen; ten-cu.py se loc' % len(mix))
 if amb:
     print('CAN KIEM TAY (xa cu nhap nguyen thuoc >1 tinh cu):', amb)
-print('Con lai: dien cac o TODO trong "seo", roi python3 tools/tinh.py', slug)
+import subprocess
+subprocess.run(['python3', os.path.join(R, 'tools', 'ten-cu.py'), dst], check=True)
+subprocess.run(['python3', os.path.join(R, 'tools', 'seo', 'nhap-seo.py'), dst], check=True)
+print('Con lai: doc + sua ban nhap "seo" (xoa khoa _nhap), roi python3 tools/tinh.py', slug)

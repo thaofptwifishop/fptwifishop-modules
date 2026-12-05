@@ -26,6 +26,8 @@ if mt and int(mt.group(1).replace('.', '')) != sky:
 todo = [k for k, v in D.get('seo', {}).items() if 'TODO' in json.dumps(v, ensure_ascii=False)]
 if todo:
     sys.exit('seo con TODO: ' + ', '.join(todo))
+if '_nhap' in D.get('seo', {}):
+    sys.exit('seo la ban nhap tu dong: doc lai, sua, xoa khoa "_nhap" roi chay lai')
 
 
 def run(*cmd):
