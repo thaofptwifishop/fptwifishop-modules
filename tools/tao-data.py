@@ -137,6 +137,7 @@ for g in O.fromkeys(over.values()):
             nn[code] = '%d phường trung tâm' % n
 TODO = 'TODO'
 D = O(slug=slug, ten=TEN_N, ten_ngan=TEN_N, ten_hanh_chinh=HC,
+      metatitle='Lắp Mạng FPT %s – Giá Theo Phường, %s' % (TEN_N, {'trong_ngay': 'Lắp Trong Ngày', '24h': 'Có Mạng Trong 24 Giờ', 'hen_lich': 'Đăng Ký Nhanh'}[LAP]),
       mo_ta='Bảng giá lắp mạng FPT %s theo phường/xã mới%s. Internet từ %s/tháng, %smodem WiFi 6. Gọi/Zalo 0933 000 870.' % (
           TEN_N, gom, '{:,}'.format(min(sky)).replace(',', '.') + 'đ', lap_txt),
       khu_vuc_schema=O([('@type', 'AdministrativeArea'), ('name', HC)]),
