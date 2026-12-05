@@ -46,6 +46,11 @@ Hôm nay làm: <ghi việc trong "Việc tiếp theo", kèm trả lời nếu vi
 - Nhóm giá fpt.vn không theo "nội/ngoại thành": Q5, Q6, Q8, Gò Vấp, Bình Tân ở nhóm Sky 205k; Q10, Q11 ở nhóm 265k; Tân Phú, TP Thủ Đức, Cần Giờ chia 2 nhóm. Vũng Tàu cũ không bán Sky F2/F3.
 - Mobile: Light tự dựng trang landing rộng 445px rồi thu nhỏ (meta viewport thứ 2) – của nền tảng, không phải lỗi module.
 
+## Trang /lap-mang-fpt-dong-nai (05/12)
+- Nhân bản từ TP.HCM, cop471–489 (cùng thứ tự TP.HCM: 471 banner, 472 hero, 473 bảng giá, 474 Wi-Fi 7, 475 An Tâm, 476 quy trình, 477 SEO, 478 Để lại số, 479 vì sao chọn, 483 thiết bị, 484 footer, 485 Bé AI, 486/487 popup Zalo/Gọi, 488/489 nút nổi/thanh mobile). Data `data/tinh-dong-nai.json`: 2 vùng N6 Đồng Nai cũ / N6B Bình Phước cũ (cùng giá).
+- Wi-Fi 7 cop474 (05/12, Thao giữ module, đổi vị trí sang Đồng Nai): `wifi7_bao_gia: true` → cả 4 gói "Gọi báo giá" (thống nhất với SpeedX1 "Gọi báo giá" ở cop473). Muốn hiện giá: bỏ cờ, `dong-bo-gia.py --ghi`, build_wifi7.py, dán lại.
+- Còn thiếu: schema head riêng (`head/lap-mang-fpt-dong-nai.html`, FAQ 8 câu) chưa dán vào Mã Code Riêng; og:image (Thao).
+
 ## Việc tiếp theo
 1. Ảnh Internet Lux 800: CHỜ Thao up ảnh (vd /Files/224/tin-tuc/bang-gia-lux-800.webp) rồi gửi đường dẫn → thêm `img` vào thẻ `LUX 800` trong cards.json → build.py → dán cop464. (/bang-gia-fpt cũng chưa có ảnh Lux 800; thẻ Lux 500 ở đó ghi cao 380, ảnh thật 528×426.)
 2. Cách kiểm "fpt.vn có bán Wi-Fi 7" cho tỉnh khác – CHỜ Thao xác nhận. Dữ liệu 04/12: trang /internet-wifi-7-xgspon, trang chi tiết gói và trang đăng ký (checkout) của fpt.vn hiện đủ 4 gói cùng giá ở MỌI nơi (thử Cà Mau vẫn nhận đơn); chỉ danh sách /internet/ca-nhan đổi theo phường: có Combo SpeedX1 V.VIP ở TP.HCM, không có ở Cà Mau; SpeedX1, SpeedX1 F1, Combo SpeedX1 F1 không hiện ở /internet/ca-nhan nơi nào (kể cả TP.HCM). /bang-gia-fpt đang để SpeedX1/F1 "Giá toàn quốc".
