@@ -1,0 +1,902 @@
+{
+ "slug": "da-nang",
+ "ten": "Đà Nẵng",
+ "ten_ngan": "Đà Nẵng",
+ "ten_hanh_chinh": "Thành phố Đà Nẵng",
+ "metatitle": "Lắp Mạng FPT Đà Nẵng – Giá Theo Phường, Đăng Ký Nhanh",
+ "mo_ta": "Bảng giá lắp mạng FPT Đà Nẵng theo phường/xã mới, gồm cả Quảng Nam cũ. Internet từ 200.000đ/tháng, modem WiFi 6. Gọi/Zalo 0933 000 870.",
+ "khu_vuc_schema": {
+  "@type": "AdministrativeArea",
+  "name": "Thành phố Đà Nẵng"
+ },
+ "mac_dinh": "N30",
+ "vung": [
+  {
+   "nhan": "Đà Nẵng",
+   "ten": "Đà Nẵng cũ",
+   "nhom": [
+    "N29",
+    "N30"
+   ],
+   "gia": "N30"
+  },
+  {
+   "nhan": "Quảng Nam",
+   "ten": "Quảng Nam cũ",
+   "nhom": [
+    "N29B"
+   ],
+   "gia": "N29B"
+  }
+ ],
+ "vung_mac_dinh": 0,
+ "nguon": "/bang-gia-fpt N29 · Đà Nẵng (nhóm N29, N30); tỉnh cũ theo vietnamadminunits; sinh bằng tools/tao-data.py",
+ "nhom": {
+  "N29": {
+   "ten": "Đà Nẵng cũ",
+   "tinh_cu": "Thành phố Đà Nẵng",
+   "gia": {
+    "SKY": 200000,
+    "SKY F1": 210000,
+    "SKY F2": 230000,
+    "COMBO GIGA V.VIP": 220000,
+    "COMBO SKY V.VIP": 239000,
+    "COMBO SKY F1 V.VIP": 249000,
+    "COMBO META V.VIP": 339000,
+    "FGAME": 240000,
+    "META F1": 330000,
+    "SpeedX1": 350000,
+    "SpeedX1 F1": 380000
+   },
+   "phuong_xa": [
+    "Đặc khu Hoàng Sa"
+   ]
+  },
+  "N30": {
+   "ten": "Đà Nẵng cũ - Sky 205k",
+   "tinh_cu": "Thành phố Đà Nẵng",
+   "gia": {
+    "SKY": 205000,
+    "SKY F1": 215000,
+    "SKY F2": 235000,
+    "COMBO GIGA V.VIP": 220000,
+    "COMBO SKY V.VIP": 239000,
+    "COMBO SKY F1 V.VIP": 249000,
+    "COMBO META V.VIP": 339000,
+    "FGAME": 245000,
+    "META F1": 340000,
+    "SpeedX1": 350000,
+    "SpeedX1 F1": 380000
+   },
+   "phuong_xa": [
+    "Phường An Hải",
+    "Phường An Khê",
+    "Phường Cẩm Lệ",
+    "Phường Hoà Cường",
+    "Phường Hoà Khánh",
+    "Phường Hoà Xuân",
+    "Phường Hải Châu",
+    "Phường Hải Vân",
+    "Phường Liên Chiểu",
+    "Phường Ngũ Hành Sơn",
+    "Phường Sơn Trà",
+    "Phường Thanh Khê",
+    "Xã Bà Nà",
+    "Xã Hoà Tiến",
+    "Xã Hoà Vang"
+   ]
+  },
+  "N29B": {
+   "ten": "Quảng Nam cũ",
+   "ma_bgf": "N29",
+   "tinh_cu": "Tỉnh Quảng Nam",
+   "gia": {
+    "SKY": 200000,
+    "SKY F1": 210000,
+    "SKY F2": 230000,
+    "COMBO GIGA V.VIP": 220000,
+    "COMBO SKY V.VIP": 239000,
+    "COMBO SKY F1 V.VIP": 249000,
+    "COMBO META V.VIP": 339000,
+    "FGAME": 240000,
+    "META F1": 330000,
+    "SpeedX1": 350000,
+    "SpeedX1 F1": 380000
+   },
+   "phuong_xa": [
+    "Phường An Thắng",
+    "Phường Bàn Thạch",
+    "Phường Hương Trà",
+    "Phường Hội An",
+    "Phường Hội An Tây",
+    "Phường Hội An Đông",
+    "Phường Quảng Phú",
+    "Phường Tam Kỳ",
+    "Phường Điện Bàn",
+    "Phường Điện Bàn Bắc",
+    "Phường Điện Bàn Đông",
+    "Xã Avương",
+    "Xã Bến Giằng",
+    "Xã Bến Hiên",
+    "Xã Chiên Đàn",
+    "Xã Duy Nghĩa",
+    "Xã Duy Xuyên",
+    "Xã Gò Nổi",
+    "Xã Hiệp Đức",
+    "Xã Hà Nha",
+    "Xã Hùng Sơn",
+    "Xã Khâm Đức",
+    "Xã La Dêê",
+    "Xã La Êê",
+    "Xã Lãnh Ngọc",
+    "Xã Nam Giang",
+    "Xã Nam Phước",
+    "Xã Nam Trà My",
+    "Xã Nông Sơn",
+    "Xã Núi Thành",
+    "Xã Phú Ninh",
+    "Xã Phú Thuận",
+    "Xã Phước Chánh",
+    "Xã Phước Hiệp",
+    "Xã Phước Năng",
+    "Xã Phước Thành",
+    "Xã Phước Trà",
+    "Xã Quế Phước",
+    "Xã Quế Sơn",
+    "Xã Quế Sơn Trung",
+    "Xã Sông Kôn",
+    "Xã Sông Vàng",
+    "Xã Sơn Cẩm Hà",
+    "Xã Tam Anh",
+    "Xã Tam Hải",
+    "Xã Tam Mỹ",
+    "Xã Tam Xuân",
+    "Xã Thu Bồn",
+    "Xã Thăng An",
+    "Xã Thăng Bình",
+    "Xã Thăng Phú",
+    "Xã Thăng Trường",
+    "Xã Thăng Điền",
+    "Xã Thượng Đức",
+    "Xã Thạnh Bình",
+    "Xã Thạnh Mỹ",
+    "Xã Tiên Phước",
+    "Xã Trà Giáp",
+    "Xã Trà Leng",
+    "Xã Trà Linh",
+    "Xã Trà Liên",
+    "Xã Trà My",
+    "Xã Trà Tân",
+    "Xã Trà Tập",
+    "Xã Trà Vân",
+    "Xã Trà Đốc",
+    "Xã Tân Hiệp",
+    "Xã Tây Giang",
+    "Xã Tây Hồ",
+    "Xã Việt An",
+    "Xã Vu Gia",
+    "Xã Xuân Phú",
+    "Xã Điện Bàn Tây",
+    "Xã Đông Giang",
+    "Xã Đại Lộc",
+    "Xã Đắc Pring",
+    "Xã Đồng Dương",
+    "Xã Đức Phú"
+   ]
+  }
+ },
+ "goi_bao_gia": [
+  "SpeedX1"
+ ],
+ "wifi7_bao_gia": true,
+ "thong_tin": {
+  "lap": "hen_lich",
+  "vung_chu": "Đà Nẵng và Quảng Nam cũ",
+  "an_tam_7": "Gọi báo giá",
+  "wifi7": "giữ module, Gọi báo giá",
+  "vung": "2 vùng theo tỉnh cũ, mặc định Đà Nẵng cũ",
+  "ghi_chu": "05/12: Thao chưa gửi phiếu, bảo làm ngay → mặc định: vùng mặc định tỉnh cũ cùng tên, lắp hẹn lịch (không cam kết), FAQ Claude viết; Đà Nẵng: nhóm N29 chỉ có Đặc khu Hoàng Sa → ô Đà Nẵng hiện giá N30, Thao xem lại N29 sau"
+ },
+ "seo": {
+  "h2": "Lắp mạng FPT Đà Nẵng: bảng giá theo phường, xã và cách đăng ký",
+  "tom_tat": "Lắp mạng FPT ở Đà Nẵng (gồm cả Quảng Nam cũ) có gói Internet Sky từ {GIA:SKY@N29B}/tháng, Combo Sky V.VIP {GIA:COMBO SKY V.VIP}/tháng. Đà Nẵng cũ và Quảng Nam cũ chênh nhau ở một số gói, nên cần chọn đúng phường, xã để xem giá. Khi đăng ký chỉ đóng phí hoà mạng 300.000đ, công lắp đặt không tính phí, không đặt cọc, có modem WiFi 6. Gọi hoặc nhắn Zalo 0933 000 870 để kiểm tra hạ tầng và hẹn lịch lắp.",
+  "mo_dau": "Từ 01/07/2025, thành phố Đà Nẵng sáp nhập cùng tỉnh Quảng Nam, giữ tên Đà Nẵng. Khách ở Hải Châu, Sơn Trà, Hội An hay Tam Kỳ thường hỏi giá cước FPT ở vùng mình có khác vùng khác không, phường, xã mới của mình là phường, xã nào. Bài này tổng hợp giá từng gói, chi phí ban đầu, thủ tục và cách chọn gói, để anh/chị nắm rõ trước khi đăng ký lắp mạng FPT Đà Nẵng.",
+  "gia_h3": "Giá lắp mạng FPT ở Đà Nẵng cũ và Quảng Nam cũ có khác nhau không?",
+  "gia_intro": "Đà Nẵng cũ có giá cao hơn Quảng Nam cũ ở các gói Internet Sky, Sky F1, Sky F2, F-Game và Meta F1 (Sky {GIA:SKY@N30} so với {GIA:SKY@N29B}); các gói Combo giống nhau. Bảng dưới là cước tháng của các gói phổ biến theo bảng giá FPT Telecom hiện tại:",
+  "nhan_nhom": {
+   "N29": "Đặc khu Hoàng Sa"
+  },
+  "ghi_chu_gia": "Giá cập nhật 12/2026 theo bảng giá FPT Telecom, có thể thay đổi theo chương trình từng thời điểm. Giá Đà Nẵng cũ áp dụng cho các phường, xã: An Hải, An Khê, Cẩm Lệ, Hoà Cường, Hoà Khánh, Hoà Xuân, Hải Châu, Hải Vân, Liên Chiểu, Ngũ Hành Sơn, Sơn Trà, Thanh Khê, Bà Nà, Hoà Tiến, Hoà Vang. Gói Sky An Tâm 7 tặng camera và gói Wi-Fi 7 SpeedX1 ở Đà Nẵng hiện báo giá theo từng địa chỉ. Chọn đúng phường, xã ở bảng giá phía trên để xem đủ các gói tại địa chỉ của anh/chị.",
+  "phuong": [
+   "Sau sáp nhập, tìm phường, xã của mình ở đâu?",
+   "Đà Nẵng hiện có 94 đơn vị hành chính cấp xã, gồm 23 phường, 70 xã và Đặc khu Hoàng Sa. Trên bảng giá phía trên, ô Đà Nẵng gồm các phường, xã thuộc các quận Sơn Trà, Thanh Khê, Cẩm Lệ, Hải Châu, Liên Chiểu, Ngũ Hành Sơn và các huyện Hoàng Sa, Hòa Vang cũ. Ô Quảng Nam gồm các phường, xã thuộc TP. Tam Kỳ, TP. Hội An, thị xã Điện Bàn và các huyện Tây Giang, Nam Giang, Đông Giang, Phú Ninh, Duy Xuyên, Hiệp Đức, Đại Lộc, Phước Sơn, Tiên Phước, Nam Trà My, Quế Sơn, Núi Thành, Thăng Bình, Bắc Trà My cũ.",
+   "Ô chọn phường nhận cả tên cũ: gõ \"Sơn Trà\" sẽ ra các phường An Hải, Sơn Trà; gõ \"Điện Bàn\" sẽ ra các phường An Thắng, Điện Bàn, Điện Bàn Bắc, Điện Bàn Đông và các xã Gò Nổi, Điện Bàn Tây. Không tìm thấy địa chỉ thì gọi hoặc nhắn Zalo {TEL}, em tra giúp."
+  ],
+  "faq": [
+   [
+    "Giá mạng FPT ở Quảng Nam cũ có giống Đà Nẵng cũ không?",
+    "Khác ở một số gói. Đà Nẵng cũ (Hải Châu, Thanh Khê, Sơn Trà, Liên Chiểu, Cẩm Lệ, Ngũ Hành Sơn, Hoà Vang): Internet Sky {GIA:SKY@N30}/tháng, Sky F1 {GIA:SKY F1@N30}/tháng, Sky F2 {GIA:SKY F2@N30}/tháng, F-Game {GIA:FGAME@N30}/tháng. Quảng Nam cũ (Tam Kỳ, Hội An, Điện Bàn, Núi Thành…): Internet Sky {GIA:SKY@N29B}/tháng, Sky F1 {GIA:SKY F1@N29B}/tháng, Sky F2 {GIA:SKY F2@N29B}/tháng, F-Game {GIA:FGAME@N29B}/tháng. Combo Sky V.VIP {GIA:COMBO SKY V.VIP}/tháng ở cả hai vùng. Chọn phường, xã ở bảng giá phía trên để xem đủ các gói tại địa chỉ của anh/chị."
+   ],
+   [
+    "Đăng ký lắp mạng FPT ở Đà Nẵng bao lâu thì có mạng?",
+    "Sau khi anh/chị đăng ký, em kiểm tra hạ tầng tại địa chỉ rồi hẹn lịch khảo sát, lắp đặt với kỹ thuật FPT khu vực Đà Nẵng. Thời gian có mạng tuỳ từng phường, xã. Gọi hoặc nhắn Zalo {TEL} để biết lịch cụ thể tại nhà mình."
+   ],
+   [
+    "Ở chung cư tại Đà Nẵng lắp mạng FPT như thế nào?",
+    "Anh/chị báo tên toà nhà để em kiểm tra toà nhà đã có hạ tầng FPT chưa. Lắp mạng ở chung cư áp dụng hình thức trả trước 6 tháng. Gọi hoặc nhắn Zalo {TEL} để em báo giá đúng gói tại toà nhà."
+   ]
+  ],
+  "ket": "Cần lắp mạng FPT ở Đà Nẵng, từ Hải Châu, Thanh Khê, Sơn Trà, Liên Chiểu đến Hội An, Điện Bàn, Tam Kỳ: gọi hoặc nhắn Zalo {TEL} để kiểm tra hạ tầng và được báo giá đúng địa chỉ, tư vấn miễn phí.",
+  "faq_ha_tang": "Các phường, xã có trong ô chọn phường ở bảng giá phía trên, từ Hải Châu, Thanh Khê, Sơn Trà, Cẩm Lệ, Liên Chiểu đến Hội An, Điện Bàn, Tam Kỳ, Núi Thành, đều đã có hạ tầng cáp quang FPT. Để biết chính xác tại nhà mình, anh/chị gọi hoặc nhắn Zalo {TEL} báo địa chỉ, em kiểm tra và hẹn khảo sát.",
+  "chon_goi": "Nhà trệt, phòng trọ dùng <strong>Internet Sky</strong> là đủ; nhà 1 trệt 1 lầu chọn <strong>Internet Sky F1</strong>, nhà 1 trệt 2 lầu chọn <strong>Sky F2</strong> để tầng nào cũng có sóng WiFi Mesh. Nhà có người xem bóng đá, phim, truyền hình thì Combo Sky V.VIP ({GIA:COMBO SKY V.VIP}/tháng) đã gồm FPT Play có Ngoại hạng Anh 2026/27. Game thủ chọn F-Game; quán cafe, cửa hàng, nhà nghỉ cần upload nhiều chọn dòng Meta có tốc độ tải lên 1 Gbps."
+ },
+ "ten_cu": {
+  "Đặc khu Hoàng Sa": {
+   "Huyện Hoàng Sa": []
+  },
+  "Phường An Hải": {
+   "Quận Sơn Trà": [
+    "Phường An Hải Bắc",
+    "Phường Phước Mỹ",
+    "Phường An Hải Nam"
+   ]
+  },
+  "Phường An Khê": {
+   "Quận Thanh Khê": [
+    "Phường An Khê"
+   ],
+   "Quận Cẩm Lệ": [
+    "Phường Hòa Phát",
+    "Phường Hòa An"
+   ]
+  },
+  "Phường Cẩm Lệ": {
+   "Quận Cẩm Lệ": [
+    "Phường Khuê Trung",
+    "Phường Hòa Thọ Tây",
+    "Phường Hòa Thọ Đông"
+   ]
+  },
+  "Phường Hoà Cường": {
+   "Quận Hải Châu": [
+    "Phường Hòa Thuận Tây",
+    "Phường Bình Thuận",
+    "Phường Hòa Cường Bắc",
+    "Phường Hòa Cường Nam"
+   ]
+  },
+  "Phường Hoà Khánh": {
+   "Quận Liên Chiểu": [
+    "Phường Hòa Khánh Nam",
+    "Phường Hòa Minh"
+   ],
+   "Huyện Hòa Vang": [
+    "Xã Hòa Sơn"
+   ]
+  },
+  "Phường Hoà Xuân": {
+   "Quận Cẩm Lệ": [
+    "Phường Hòa Xuân"
+   ],
+   "Huyện Hòa Vang": [
+    "Xã Hòa Châu",
+    "Xã Hòa Phước"
+   ]
+  },
+  "Phường Hải Châu": {
+   "Quận Hải Châu": [
+    "Phường Thanh Bình",
+    "Phường Thuận Phước",
+    "Phường Thạch Thang",
+    "Phường Hải Châu",
+    "Phường Phước Ninh"
+   ]
+  },
+  "Phường Hải Vân": {
+   "Quận Liên Chiểu": [
+    "Phường Hòa Hiệp Bắc",
+    "Phường Hòa Hiệp Nam"
+   ],
+   "Huyện Hòa Vang": [
+    "Xã Hòa Bắc",
+    "Xã Hòa Liên"
+   ]
+  },
+  "Phường Liên Chiểu": {
+   "Quận Liên Chiểu": [
+    "Phường Hòa Khánh Bắc"
+   ],
+   "Huyện Hòa Vang": [
+    "Xã Hòa Liên"
+   ]
+  },
+  "Phường Ngũ Hành Sơn": {
+   "Quận Ngũ Hành Sơn": [
+    "Phường Mỹ An",
+    "Phường Khuê Mỹ",
+    "Phường Hòa Quý",
+    "Phường Hòa Hải"
+   ]
+  },
+  "Phường Sơn Trà": {
+   "Quận Sơn Trà": [
+    "Phường Thọ Quang",
+    "Phường Nại Hiên Đông",
+    "Phường Mân Thái"
+   ]
+  },
+  "Phường Thanh Khê": {
+   "Quận Thanh Khê": [
+    "Phường Thanh Khê Tây",
+    "Phường Thanh Khê Đông",
+    "Phường Xuân Hà",
+    "Phường Chính Gián",
+    "Phường Thạc Gián"
+   ]
+  },
+  "Xã Bà Nà": {
+   "Huyện Hòa Vang": [
+    "Xã Hòa Ninh",
+    "Xã Hòa Nhơn"
+   ]
+  },
+  "Xã Hoà Tiến": {
+   "Huyện Hòa Vang": [
+    "Xã Hòa Tiến",
+    "Xã Hòa Khương"
+   ]
+  },
+  "Xã Hoà Vang": {
+   "Huyện Hòa Vang": [
+    "Xã Hòa Phú",
+    "Xã Hòa Phong"
+   ]
+  },
+  "Phường An Thắng": {
+   "Thị xã Điện Bàn": [
+    "Phường Điện Thắng Trung",
+    "Phường Điện Thắng Nam",
+    "Phường Điện An"
+   ]
+  },
+  "Phường Bàn Thạch": {
+   "Thành phố Tam Kỳ": [
+    "Phường Tân Thạnh",
+    "Xã Tam Thăng",
+    "Phường Hòa Thuận"
+   ]
+  },
+  "Phường Hương Trà": {
+   "Thành phố Tam Kỳ": [
+    "Phường Hòa Hương",
+    "Phường An Sơn",
+    "Xã Tam Ngọc"
+   ]
+  },
+  "Phường Hội An": {
+   "Thành phố Hội An": [
+    "Phường Minh An",
+    "Phường Cẩm Phô",
+    "Phường Sơn Phong",
+    "Xã Cẩm Kim",
+    "Phường Cẩm Nam"
+   ]
+  },
+  "Phường Hội An Tây": {
+   "Thành phố Hội An": [
+    "Phường Tân An",
+    "Phường Thanh Hà",
+    "Phường Cẩm An",
+    "Xã Cẩm Hà"
+   ]
+  },
+  "Phường Hội An Đông": {
+   "Thành phố Hội An": [
+    "Phường Cẩm Châu",
+    "Phường Cửa Đại",
+    "Xã Cẩm Thanh"
+   ]
+  },
+  "Phường Quảng Phú": {
+   "Thành phố Tam Kỳ": [
+    "Phường An Phú",
+    "Xã Tam Thanh",
+    "Xã Tam Phú"
+   ]
+  },
+  "Phường Tam Kỳ": {
+   "Thành phố Tam Kỳ": [
+    "Phường An Mỹ",
+    "Phường An Xuân",
+    "Phường Trường Xuân"
+   ]
+  },
+  "Phường Điện Bàn": {
+   "Thị xã Điện Bàn": [
+    "Phường Vĩnh Điện",
+    "Phường Điện Minh",
+    "Phường Điện Phương"
+   ]
+  },
+  "Phường Điện Bàn Bắc": {
+   "Thị xã Điện Bàn": [
+    "Xã Điện Tiến",
+    "Xã Điện Hòa",
+    "Phường Điện Thắng Bắc"
+   ]
+  },
+  "Phường Điện Bàn Đông": {
+   "Thị xã Điện Bàn": [
+    "Phường Điện Ngọc",
+    "Phường Điện Nam Bắc",
+    "Phường Điện Nam Trung",
+    "Phường Điện Nam Đông",
+    "Phường Điện Dương"
+   ]
+  },
+  "Xã Avương": {
+   "Huyện Tây Giang": [
+    "Xã Bha Lêê",
+    "Xã A Vương"
+   ]
+  },
+  "Xã Bến Giằng": {
+   "Huyện Nam Giang": [
+    "Xã Tà Pơơ",
+    "Xã Tà Bhing",
+    "Xã Cà Dy"
+   ]
+  },
+  "Xã Bến Hiên": {
+   "Huyện Đông Giang": [
+    "Xã Mà Cooih",
+    "Xã Kà Dăng"
+   ]
+  },
+  "Xã Chiên Đàn": {
+   "Huyện Phú Ninh": [
+    "Thị trấn Phú Thịnh",
+    "Xã Tam Đàn",
+    "Xã Tam Thái"
+   ]
+  },
+  "Xã Duy Nghĩa": {
+   "Huyện Duy Xuyên": [
+    "Xã Duy Thành",
+    "Xã Duy Nghĩa",
+    "Xã Duy Hải"
+   ]
+  },
+  "Xã Duy Xuyên": {
+   "Huyện Duy Xuyên": [
+    "Xã Duy Trinh",
+    "Xã Duy Sơn",
+    "Xã Duy Trung"
+   ]
+  },
+  "Xã Gò Nổi": {
+   "Thị xã Điện Bàn": [
+    "Xã Điện Quang",
+    "Xã Điện Trung",
+    "Xã Điện Phong"
+   ]
+  },
+  "Xã Hiệp Đức": {
+   "Huyện Hiệp Đức": [
+    "Xã Quế Tân",
+    "Thị trấn Tân Bình",
+    "Xã Quế Lưu"
+   ]
+  },
+  "Xã Hà Nha": {
+   "Huyện Đại Lộc": [
+    "Xã Đại Hồng",
+    "Xã Đại Đồng",
+    "Xã Đại Quang"
+   ]
+  },
+  "Xã Hùng Sơn": {
+   "Huyện Tây Giang": [
+    "Xã Ch'ơm",
+    "Xã Ga Ri",
+    "Xã A Xan",
+    "Xã Tr'Hy"
+   ]
+  },
+  "Xã Khâm Đức": {
+   "Huyện Phước Sơn": [
+    "Thị trấn Khâm Đức",
+    "Xã Phước Xuân"
+   ]
+  },
+  "Xã La Dêê": {
+   "Huyện Nam Giang": [
+    "Xã La Dêê",
+    "Xã Đắc Tôi"
+   ]
+  },
+  "Xã La Êê": {
+   "Huyện Nam Giang": [
+    "Xã La Êê",
+    "Xã Chơ Chun"
+   ]
+  },
+  "Xã Lãnh Ngọc": {
+   "Huyện Tiên Phước": [
+    "Xã Tiên Lãnh",
+    "Xã Tiên Ngọc",
+    "Xã Tiên Hiệp"
+   ]
+  },
+  "Xã Nam Giang": {
+   "Huyện Nam Giang": [
+    "Xã Zuôih",
+    "Xã Chà Vàl"
+   ]
+  },
+  "Xã Nam Phước": {
+   "Huyện Duy Xuyên": [
+    "Thị trấn Nam Phước",
+    "Xã Duy Phước",
+    "Xã Duy Vinh"
+   ]
+  },
+  "Xã Nam Trà My": {
+   "Huyện Nam Trà My": [
+    "Xã Trà Mai",
+    "Xã Trà Don"
+   ]
+  },
+  "Xã Nông Sơn": {
+   "Huyện Quế Sơn": [
+    "Thị trấn Trung Phước",
+    "Xã Quế Lộc"
+   ]
+  },
+  "Xã Núi Thành": {
+   "Huyện Núi Thành": [
+    "Thị trấn Núi Thành",
+    "Xã Tam Hiệp",
+    "Xã Tam Giang",
+    "Xã Tam Quang",
+    "Xã Tam Nghĩa"
+   ]
+  },
+  "Xã Phú Ninh": {
+   "Huyện Phú Ninh": [
+    "Xã Tam Đại",
+    "Xã Tam Dân",
+    "Xã Tam Lãnh"
+   ]
+  },
+  "Xã Phú Thuận": {
+   "Huyện Đại Lộc": [
+    "Xã Đại Thạnh",
+    "Xã Đại Chánh",
+    "Xã Đại Tân",
+    "Xã Đại Thắng"
+   ]
+  },
+  "Xã Phước Chánh": {
+   "Huyện Phước Sơn": [
+    "Xã Phước Chánh",
+    "Xã Phước Công"
+   ]
+  },
+  "Xã Phước Hiệp": {
+   "Huyện Phước Sơn": [
+    "Xã Phước Hiệp",
+    "Xã Phước Hòa"
+   ]
+  },
+  "Xã Phước Năng": {
+   "Huyện Phước Sơn": [
+    "Xã Phước Đức",
+    "Xã Phước Năng",
+    "Xã Phước Mỹ"
+   ]
+  },
+  "Xã Phước Thành": {
+   "Huyện Phước Sơn": [
+    "Xã Phước Kim",
+    "Xã Phước Lộc",
+    "Xã Phước Thành"
+   ]
+  },
+  "Xã Phước Trà": {
+   "Huyện Hiệp Đức": [
+    "Xã Sông Trà",
+    "Xã Phước Trà",
+    "Xã Phước Gia"
+   ]
+  },
+  "Xã Quế Phước": {
+   "Huyện Quế Sơn": [
+    "Xã Ninh Phước",
+    "Xã Phước Ninh",
+    "Xã Quế Lâm"
+   ]
+  },
+  "Xã Quế Sơn": {
+   "Huyện Quế Sơn": [
+    "Thị trấn Đông Phú",
+    "Xã Quế Long",
+    "Xã Quế Phong",
+    "Xã Quế An",
+    "Xã Quế Minh"
+   ]
+  },
+  "Xã Quế Sơn Trung": {
+   "Huyện Quế Sơn": [
+    "Xã Quế Hiệp",
+    "Xã Quế Thuận",
+    "Xã Quế Mỹ",
+    "Xã Quế Châu"
+   ]
+  },
+  "Xã Sông Kôn": {
+   "Huyện Đông Giang": [
+    "Xã Sông Kôn",
+    "Xã Jơ Ngây",
+    "Xã A Ting"
+   ]
+  },
+  "Xã Sông Vàng": {
+   "Huyện Đông Giang": [
+    "Xã Tư",
+    "Xã Ba"
+   ]
+  },
+  "Xã Sơn Cẩm Hà": {
+   "Huyện Tiên Phước": [
+    "Xã Tiên Sơn",
+    "Xã Tiên Hà",
+    "Xã Tiên Châu"
+   ]
+  },
+  "Xã Tam Anh": {
+   "Huyện Núi Thành": [
+    "Xã Tam Anh Bắc",
+    "Xã Tam Anh Nam",
+    "Xã Tam Hòa"
+   ]
+  },
+  "Xã Tam Hải": {
+   "Huyện Núi Thành": [
+    "Xã Tam Hải"
+   ]
+  },
+  "Xã Tam Mỹ": {
+   "Huyện Núi Thành": [
+    "Xã Tam Mỹ Tây",
+    "Xã Tam Mỹ Đông",
+    "Xã Tam Trà"
+   ]
+  },
+  "Xã Tam Xuân": {
+   "Huyện Núi Thành": [
+    "Xã Tam Xuân I",
+    "Xã Tam Xuân II",
+    "Xã Tam Tiến"
+   ]
+  },
+  "Xã Thu Bồn": {
+   "Huyện Duy Xuyên": [
+    "Xã Duy Phú",
+    "Xã Duy Tân",
+    "Xã Duy Hòa",
+    "Xã Duy Châu"
+   ]
+  },
+  "Xã Thăng An": {
+   "Huyện Thăng Bình": [
+    "Xã Bình Dương",
+    "Xã Bình Giang",
+    "Xã Bình Triều",
+    "Xã Bình Đào",
+    "Xã Bình Minh"
+   ]
+  },
+  "Xã Thăng Bình": {
+   "Huyện Thăng Bình": [
+    "Thị trấn Hà Lam",
+    "Xã Bình Nguyên",
+    "Xã Bình Phục",
+    "Xã Bình Quý"
+   ]
+  },
+  "Xã Thăng Phú": {
+   "Huyện Thăng Bình": [
+    "Xã Bình Phú",
+    "Xã Bình Quế"
+   ]
+  },
+  "Xã Thăng Trường": {
+   "Huyện Thăng Bình": [
+    "Xã Bình Sa",
+    "Xã Bình Hải",
+    "Xã Bình Nam"
+   ]
+  },
+  "Xã Thăng Điền": {
+   "Huyện Thăng Bình": [
+    "Xã Bình Tú",
+    "Xã Bình An",
+    "Xã Bình Trung"
+   ]
+  },
+  "Xã Thượng Đức": {
+   "Huyện Đại Lộc": [
+    "Xã Đại Sơn",
+    "Xã Đại Lãnh",
+    "Xã Đại Hưng"
+   ]
+  },
+  "Xã Thạnh Bình": {
+   "Huyện Tiên Phước": [
+    "Xã Tiên Cảnh",
+    "Xã Tiên An",
+    "Xã Tiên Lộc",
+    "Xã Tiên Lập"
+   ]
+  },
+  "Xã Thạnh Mỹ": {
+   "Huyện Nam Giang": [
+    "Thị trấn Thạnh Mỹ"
+   ]
+  },
+  "Xã Tiên Phước": {
+   "Huyện Tiên Phước": [
+    "Thị trấn Tiên Kỳ",
+    "Xã Tiên Mỹ",
+    "Xã Tiên Phong",
+    "Xã Tiên Thọ"
+   ]
+  },
+  "Xã Trà Giáp": {
+   "Huyện Bắc Trà My": [
+    "Xã Trà Giáp",
+    "Xã Trà Ka"
+   ]
+  },
+  "Xã Trà Leng": {
+   "Huyện Nam Trà My": [
+    "Xã Trà Leng",
+    "Xã Trà Dơn"
+   ]
+  },
+  "Xã Trà Linh": {
+   "Huyện Nam Trà My": [
+    "Xã Trà Linh",
+    "Xã Trà Nam"
+   ]
+  },
+  "Xã Trà Liên": {
+   "Huyện Bắc Trà My": [
+    "Xã Trà Kót",
+    "Xã Trà Nú",
+    "Xã Trà Đông"
+   ]
+  },
+  "Xã Trà My": {
+   "Huyện Bắc Trà My": [
+    "Thị trấn Trà My",
+    "Xã Trà Sơn",
+    "Xã Trà Dương",
+    "Xã Trà Giang"
+   ]
+  },
+  "Xã Trà Tân": {
+   "Huyện Bắc Trà My": [
+    "Xã Trà Tân",
+    "Xã Trà Giác"
+   ]
+  },
+  "Xã Trà Tập": {
+   "Huyện Nam Trà My": [
+    "Xã Trà Tập",
+    "Xã Trà Cang"
+   ]
+  },
+  "Xã Trà Vân": {
+   "Huyện Nam Trà My": [
+    "Xã Trà Vân",
+    "Xã Trà Vinh"
+   ]
+  },
+  "Xã Trà Đốc": {
+   "Huyện Bắc Trà My": [
+    "Xã Trà Bui",
+    "Xã Trà Đốc"
+   ]
+  },
+  "Xã Tân Hiệp": {
+   "Thành phố Hội An": [
+    "Xã Tân Hiệp"
+   ]
+  },
+  "Xã Tây Giang": {
+   "Huyện Tây Giang": [
+    "Xã Lăng",
+    "Xã A Nông",
+    "Xã A Tiêng",
+    "Xã Dang"
+   ]
+  },
+  "Xã Tây Hồ": {
+   "Huyện Phú Ninh": [
+    "Xã Tam Thành",
+    "Xã Tam An",
+    "Xã Tam Lộc",
+    "Xã Tam Phước"
+   ]
+  },
+  "Xã Việt An": {
+   "Huyện Hiệp Đức": [
+    "Xã Quế Thọ",
+    "Xã Bình Lâm",
+    "Xã Thăng Phước",
+    "Xã Bình Sơn"
+   ]
+  },
+  "Xã Vu Gia": {
+   "Huyện Đại Lộc": [
+    "Xã Đại Phong",
+    "Xã Đại Minh",
+    "Xã Đại Cường"
+   ]
+  },
+  "Xã Xuân Phú": {
+   "Huyện Quế Sơn": [
+    "Xã Quế Xuân 1",
+    "Xã Quế Xuân 2",
+    "Xã Quế Phú",
+    "Thị trấn Hương An"
+   ]
+  },
+  "Xã Điện Bàn Tây": {
+   "Thị xã Điện Bàn": [
+    "Xã Điện Hồng",
+    "Xã Điện Thọ",
+    "Xã Điện Phước"
+   ]
+  },
+  "Xã Đông Giang": {
+   "Huyện Đông Giang": [
+    "Thị Trấn Prao",
+    "Xã Tà Lu",
+    "Xã A Rooi",
+    "Xã Zà Hung"
+   ]
+  },
+  "Xã Đại Lộc": {
+   "Huyện Đại Lộc": [
+    "Thị trấn Ái Nghĩa",
+    "Xã Đại Nghĩa",
+    "Xã Đại Hiệp",
+    "Xã Đại An",
+    "Xã Đại Hòa"
+   ]
+  },
+  "Xã Đắc Pring": {
+   "Huyện Nam Giang": [
+    "Xã Đắc Pre",
+    "Xã Đắc Pring"
+   ]
+  },
+  "Xã Đồng Dương": {
+   "Huyện Thăng Bình": [
+    "Xã Bình Lãnh",
+    "Xã Bình Trị",
+    "Xã Bình Định"
+   ]
+  },
+  "Xã Đức Phú": {
+   "Huyện Núi Thành": [
+    "Xã Tam Sơn",
+    "Xã Tam Thạnh"
+   ]
+  }
+ },
+ "nguon_ten_cu": "vietnamadminunits (sapnhap.bando.com.vn + danhmuchanhchinh.gso.gov.vn), NQ 1685/NQ-UBTVQH15"
+}

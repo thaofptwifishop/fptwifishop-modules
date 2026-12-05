@@ -1,0 +1,874 @@
+{
+ "slug": "quang-ngai",
+ "ten": "Quảng Ngãi",
+ "ten_ngan": "Quảng Ngãi",
+ "ten_hanh_chinh": "Tỉnh Quảng Ngãi",
+ "metatitle": "Lắp Mạng FPT Quảng Ngãi – Giá Theo Phường, Đăng Ký Nhanh",
+ "mo_ta": "Bảng giá lắp mạng FPT Quảng Ngãi theo phường/xã mới, gồm cả Kon Tum cũ. Internet từ 200.000đ/tháng, modem WiFi 6. Gọi/Zalo 0933 000 870.",
+ "khu_vuc_schema": {
+  "@type": "AdministrativeArea",
+  "name": "Tỉnh Quảng Ngãi"
+ },
+ "mac_dinh": "N31",
+ "vung": [
+  {
+   "nhan": "Quảng Ngãi",
+   "ten": "Quảng Ngãi cũ",
+   "nhom": [
+    "N31"
+   ],
+   "gia": "N31"
+  },
+  {
+   "nhan": "Kon Tum",
+   "ten": "Kon Tum cũ",
+   "nhom": [
+    "N31B"
+   ],
+   "gia": "N31B"
+  }
+ ],
+ "vung_mac_dinh": 0,
+ "nguon": "/bang-gia-fpt N31 · Quảng Ngãi (nhóm N31); tỉnh cũ theo vietnamadminunits; sinh bằng tools/tao-data.py",
+ "nhom": {
+  "N31": {
+   "ten": "Quảng Ngãi cũ",
+   "tinh_cu": "Tỉnh Quảng Ngãi",
+   "gia": {
+    "SKY": 200000,
+    "SKY F1": 210000,
+    "SKY F2": 230000,
+    "COMBO GIGA V.VIP": 220000,
+    "COMBO SKY V.VIP": 239000,
+    "COMBO SKY F1 V.VIP": 249000,
+    "COMBO META V.VIP": 339000,
+    "FGAME": 240000,
+    "META F1": 330000,
+    "SpeedX1": 350000,
+    "SpeedX1 F1": 380000
+   },
+   "phuong_xa": [
+    "Phường Cẩm Thành",
+    "Phường Nghĩa Lộ",
+    "Phường Sa Huỳnh",
+    "Phường Trà Câu",
+    "Phường Trương Quang Trọng",
+    "Phường Đức Phổ",
+    "Xã An Phú",
+    "Xã Ba Dinh",
+    "Xã Ba Gia",
+    "Xã Ba Tô",
+    "Xã Ba Tơ",
+    "Xã Ba Vinh",
+    "Xã Ba Vì",
+    "Xã Ba Xa",
+    "Xã Ba Động",
+    "Xã Bình Chương",
+    "Xã Bình Minh",
+    "Xã Bình Sơn",
+    "Xã Cà Đam",
+    "Xã Khánh Cường",
+    "Xã Long Phụng",
+    "Xã Lân Phong",
+    "Xã Minh Long",
+    "Xã Mỏ Cày",
+    "Xã Mộ Đức",
+    "Xã Nghĩa Giang",
+    "Xã Nghĩa Hành",
+    "Xã Nguyễn Nghiêm",
+    "Xã Phước Giang",
+    "Xã Sơn Hà",
+    "Xã Sơn Hạ",
+    "Xã Sơn Kỳ",
+    "Xã Sơn Linh",
+    "Xã Sơn Mai",
+    "Xã Sơn Thuỷ",
+    "Xã Sơn Tây",
+    "Xã Sơn Tây Hạ",
+    "Xã Sơn Tây Thượng",
+    "Xã Sơn Tịnh",
+    "Xã Thanh Bồng",
+    "Xã Thiện Tín",
+    "Xã Thọ Phong",
+    "Xã Trà Bồng",
+    "Xã Trà Giang",
+    "Xã Trường Giang",
+    "Xã Tây Trà",
+    "Xã Tây Trà Bồng",
+    "Xã Tư Nghĩa",
+    "Xã Tịnh Khê",
+    "Xã Vạn Tường",
+    "Xã Vệ Giang",
+    "Xã Đình Cương",
+    "Xã Đông Sơn",
+    "Xã Đông Trà Bồng",
+    "Xã Đặng Thuỳ Trâm",
+    "Đặc khu Lý Sơn"
+   ]
+  },
+  "N31B": {
+   "ten": "Kon Tum cũ",
+   "ma_bgf": "N31",
+   "tinh_cu": "Tỉnh Kon Tum",
+   "gia": {
+    "SKY": 200000,
+    "SKY F1": 210000,
+    "SKY F2": 230000,
+    "COMBO GIGA V.VIP": 220000,
+    "COMBO SKY V.VIP": 239000,
+    "COMBO SKY F1 V.VIP": 249000,
+    "COMBO META V.VIP": 339000,
+    "FGAME": 240000,
+    "META F1": 330000,
+    "SpeedX1": 350000,
+    "SpeedX1 F1": 380000
+   },
+   "phuong_xa": [
+    "Phường Kon Tum",
+    "Phường Đăk Bla",
+    "Phường Đăk Cấm",
+    "Xã Bờ Y",
+    "Xã Dục Nông",
+    "Xã Ia Chim",
+    "Xã Ia Tơi",
+    "Xã Ia Đal",
+    "Xã Kon Braih",
+    "Xã Kon Plông",
+    "Xã Kon Đào",
+    "Xã Mô Rai",
+    "Xã Măng Bút",
+    "Xã Măng Ri",
+    "Xã Măng Đen",
+    "Xã Ngọc Linh",
+    "Xã Ngọk Bay",
+    "Xã Ngọk Réo",
+    "Xã Ngọk Tụ",
+    "Xã Rờ Kơi",
+    "Xã Sa Bình",
+    "Xã Sa Loong",
+    "Xã Sa Thầy",
+    "Xã Tu Mơ Rông",
+    "Xã Xốp",
+    "Xã Ya Ly",
+    "Xã Đăk Hà",
+    "Xã Đăk Kôi",
+    "Xã Đăk Long",
+    "Xã Đăk Mar",
+    "Xã Đăk Môn",
+    "Xã Đăk Plô",
+    "Xã Đăk Pxi",
+    "Xã Đăk Pék",
+    "Xã Đăk Rve",
+    "Xã Đăk Rơ Wa",
+    "Xã Đăk Sao",
+    "Xã Đăk Tô",
+    "Xã Đăk Tờ Kan",
+    "Xã Đăk Ui"
+   ]
+  }
+ },
+ "goi_bao_gia": [
+  "SpeedX1"
+ ],
+ "wifi7_bao_gia": true,
+ "thong_tin": {
+  "lap": "hen_lich",
+  "vung_chu": "Quảng Ngãi và Kon Tum cũ",
+  "an_tam_7": "Gọi báo giá",
+  "wifi7": "giữ module, Gọi báo giá",
+  "vung": "2 vùng theo tỉnh cũ, mặc định Quảng Ngãi cũ",
+  "ghi_chu": "05/12: Thao chưa gửi phiếu, bảo làm ngay → mặc định: vùng mặc định tỉnh cũ cùng tên, lắp hẹn lịch (không cam kết), FAQ Claude viết"
+ },
+ "seo": {
+  "h2": "Lắp mạng FPT Quảng Ngãi: bảng giá theo phường, xã và cách đăng ký",
+  "tom_tat": "Lắp mạng FPT ở Quảng Ngãi (gồm cả Kon Tum cũ) có gói Internet Sky {GIA:SKY}/tháng, Combo Sky V.VIP {GIA:COMBO SKY V.VIP}/tháng, cùng một bảng giá ở cả 96 phường, xã. Khi đăng ký chỉ đóng phí hoà mạng 300.000đ, công lắp đặt không tính phí, không đặt cọc, có modem WiFi 6. Gọi hoặc nhắn Zalo 0933 000 870 để kiểm tra hạ tầng và hẹn lịch lắp.",
+  "mo_dau": "Từ 01/07/2025, tỉnh Quảng Ngãi sáp nhập cùng tỉnh Kon Tum, giữ tên Quảng Ngãi. Khách ở TP. Quảng Ngãi cũ, Đức Phổ, Lý Sơn, Kon Tum hay Ngọc Hồi thường hỏi giá cước FPT ở vùng mình có khác vùng khác không, phường, xã mới của mình là phường, xã nào. Bài này tổng hợp giá từng gói, chi phí ban đầu, thủ tục và cách chọn gói, để anh/chị nắm rõ trước khi đăng ký lắp mạng FPT Quảng Ngãi.",
+  "gia_h3": "Giá lắp mạng FPT ở Quảng Ngãi cũ và Kon Tum cũ có khác nhau không?",
+  "gia_intro": "Quảng Ngãi cũ và Kon Tum cũ dùng chung một bảng giá. Bảng dưới là cước tháng của các gói phổ biến theo bảng giá FPT Telecom hiện tại:",
+  "nhan_nhom": {},
+  "ghi_chu_gia": "Giá cập nhật 12/2026 theo bảng giá FPT Telecom, có thể thay đổi theo chương trình từng thời điểm. Gói Sky An Tâm 7 tặng camera và gói Wi-Fi 7 SpeedX1 ở Quảng Ngãi hiện báo giá theo từng địa chỉ. Chọn đúng phường, xã ở bảng giá phía trên để xem đủ các gói tại địa chỉ của anh/chị.",
+  "phuong": [
+   "Sau sáp nhập, tìm phường, xã của mình ở đâu?",
+   "Quảng Ngãi hiện có 96 đơn vị hành chính cấp xã, gồm 9 phường, 86 xã và Đặc khu Lý Sơn. Trên bảng giá phía trên, ô Quảng Ngãi gồm các phường, xã thuộc TP. Quảng Ngãi, thị xã Đức Phổ và các huyện Ba Tơ, Sơn Tịnh, Bình Sơn, Trà Bồng, Mộ Đức, Minh Long, Tư Nghĩa, Nghĩa Hành, Sơn Hà, Sơn Tây, Lý Sơn cũ. Ô Kon Tum gồm các phường, xã thuộc TP. Kon Tum và các huyện Ngọc Hồi, Ia H'Drai, Kon Rẫy, Kon Plông, Đắk Tô, Sa Thầy, Tu Mơ Rông, Đắk Glei, Đăk Hà cũ.",
+   "Ô chọn phường nhận cả tên cũ: gõ \"Quảng Ngãi\" sẽ ra các phường Cẩm Thành, Nghĩa Lộ, Trương Quang Trọng và các xã An Phú, Tịnh Khê, Đông Sơn; gõ \"Kon Tum\" sẽ ra các phường Kon Tum, Đăk Bla, Đăk Cấm và các xã Ia Chim, Ngọk Bay, Đăk Rơ Wa. Không tìm thấy địa chỉ thì gọi hoặc nhắn Zalo {TEL}, em tra giúp."
+  ],
+  "faq": [
+   [
+    "Giá mạng FPT ở Kon Tum cũ có giống Quảng Ngãi cũ không?",
+    "Giống. Cả 96 phường, xã, từ Quảng Ngãi, Đức Phổ, Kon Tum đến Ngọc Hồi, đều có Internet Sky {GIA:SKY}/tháng, Sky F1 {GIA:SKY F1}/tháng, Sky F2 {GIA:SKY F2}/tháng, Combo Sky V.VIP {GIA:COMBO SKY V.VIP}/tháng, F-Game {GIA:FGAME}/tháng. Chọn phường, xã ở bảng giá phía trên để xem đủ các gói tại địa chỉ của anh/chị."
+   ],
+   [
+    "Đăng ký lắp mạng FPT ở Quảng Ngãi bao lâu thì có mạng?",
+    "Sau khi anh/chị đăng ký, em kiểm tra hạ tầng tại địa chỉ rồi hẹn lịch khảo sát, lắp đặt với kỹ thuật FPT khu vực Quảng Ngãi. Thời gian có mạng tuỳ từng phường, xã. Gọi hoặc nhắn Zalo {TEL} để biết lịch cụ thể tại nhà mình."
+   ],
+   [
+    "Ở chung cư tại Quảng Ngãi lắp mạng FPT như thế nào?",
+    "Anh/chị báo tên toà nhà để em kiểm tra toà nhà đã có hạ tầng FPT chưa. Lắp mạng ở chung cư áp dụng hình thức trả trước 6 tháng. Gọi hoặc nhắn Zalo {TEL} để em báo giá đúng gói tại toà nhà."
+   ]
+  ],
+  "ket": "Cần lắp mạng FPT ở Quảng Ngãi, từ Quảng Ngãi, Đức Phổ đến Kon Tum, Ngọc Hồi: gọi hoặc nhắn Zalo {TEL} để kiểm tra hạ tầng và được báo giá đúng địa chỉ, tư vấn miễn phí.",
+  "faq_ha_tang": "Các phường, xã có trong ô chọn phường ở bảng giá phía trên, từ Quảng Ngãi, Đức Phổ, Kon Tum đến Ba Tơ, Sơn Tịnh, Bình Sơn, Trà Bồng, đều đã có hạ tầng cáp quang FPT. Để biết chính xác tại nhà mình, anh/chị gọi hoặc nhắn Zalo {TEL} báo địa chỉ, em kiểm tra và hẹn khảo sát.",
+  "chon_goi": "Nhà trệt, phòng trọ dùng <strong>Internet Sky</strong> là đủ; nhà 1 trệt 1 lầu chọn <strong>Internet Sky F1</strong>, nhà 1 trệt 2 lầu chọn <strong>Sky F2</strong> để tầng nào cũng có sóng WiFi Mesh. Nhà có người xem bóng đá, phim, truyền hình thì Combo Sky V.VIP ({GIA:COMBO SKY V.VIP}/tháng) đã gồm FPT Play có Ngoại hạng Anh 2026/27. Game thủ chọn F-Game; quán cafe, cửa hàng, nhà nghỉ cần upload nhiều chọn dòng Meta có tốc độ tải lên 1 Gbps."
+ },
+ "ten_cu": {
+  "Phường Cẩm Thành": {
+   "Thành phố Quảng Ngãi": [
+    "Phường Nghĩa Chánh",
+    "Phường Trần Hưng Đạo",
+    "Phường Nguyễn Nghiêm",
+    "Phường Chánh Lộ"
+   ]
+  },
+  "Phường Nghĩa Lộ": {
+   "Thành phố Quảng Ngãi": [
+    "Phường Lê Hồng Phong",
+    "Phường Trần Phú",
+    "Phường Quảng Phú",
+    "Phường Nghĩa Lộ"
+   ]
+  },
+  "Phường Sa Huỳnh": {
+   "Thị xã Đức Phổ": [
+    "Phường Phổ Thạnh",
+    "Xã Phổ Châu"
+   ]
+  },
+  "Phường Trà Câu": {
+   "Thị xã Đức Phổ": [
+    "Xã Phổ An",
+    "Xã Phổ Thuận",
+    "Phường Phổ Văn",
+    "Phường Phổ Quang"
+   ]
+  },
+  "Phường Trương Quang Trọng": {
+   "Thành phố Quảng Ngãi": [
+    "Phường Trương Quang Trọng",
+    "Xã Tịnh Ấn Đông",
+    "Xã Tịnh Ấn Tây",
+    "Xã Tịnh An"
+   ]
+  },
+  "Phường Đức Phổ": {
+   "Thị xã Đức Phổ": [
+    "Phường Nguyễn Nghiêm",
+    "Phường Phổ Ninh",
+    "Phường Phổ Minh",
+    "Phường Phổ Vinh",
+    "Phường Phổ Hòa"
+   ]
+  },
+  "Xã An Phú": {
+   "Thành phố Quảng Ngãi": [
+    "Xã Nghĩa Dũng",
+    "Xã Nghĩa Dõng",
+    "Xã Nghĩa Hà",
+    "Xã An Phú"
+   ]
+  },
+  "Xã Ba Dinh": {
+   "Huyện Ba Tơ": [
+    "Xã Ba Dinh",
+    "Xã Ba Giang"
+   ]
+  },
+  "Xã Ba Gia": {
+   "Huyện Sơn Tịnh": [
+    "Xã Tịnh Trà",
+    "Xã Tịnh Hiệp",
+    "Xã Tịnh Bắc"
+   ]
+  },
+  "Xã Ba Tô": {
+   "Huyện Ba Tơ": [
+    "Xã Ba Tô",
+    "Xã Ba Lế",
+    "Xã Ba Nam"
+   ]
+  },
+  "Xã Ba Tơ": {
+   "Huyện Ba Tơ": [
+    "Thị trấn Ba Tơ",
+    "Xã Ba Cung",
+    "Xã Ba Bích"
+   ]
+  },
+  "Xã Ba Vinh": {
+   "Huyện Ba Tơ": [
+    "Xã Ba Điền",
+    "Xã Ba Vinh"
+   ]
+  },
+  "Xã Ba Vì": {
+   "Huyện Ba Tơ": [
+    "Xã Ba Ngạc",
+    "Xã Ba Tiêu",
+    "Xã Ba Vì"
+   ]
+  },
+  "Xã Ba Xa": {
+   "Huyện Ba Tơ": [
+    "Xã Ba Xa"
+   ]
+  },
+  "Xã Ba Động": {
+   "Huyện Ba Tơ": [
+    "Xã Ba Thành",
+    "Xã Ba Động",
+    "Xã Ba Liên"
+   ]
+  },
+  "Xã Bình Chương": {
+   "Huyện Bình Sơn": [
+    "Xã Bình Chương",
+    "Xã Bình Mỹ"
+   ]
+  },
+  "Xã Bình Minh": {
+   "Huyện Bình Sơn": [
+    "Xã Bình Khương",
+    "Xã Bình An",
+    "Xã Bình Minh"
+   ]
+  },
+  "Xã Bình Sơn": {
+   "Huyện Bình Sơn": [
+    "Thị trấn Châu Ổ",
+    "Xã Bình Thạnh",
+    "Xã Bình Chánh",
+    "Xã Bình Nguyên",
+    "Xã Bình Dương",
+    "Xã Bình Trung",
+    "Xã Bình Long"
+   ]
+  },
+  "Xã Cà Đam": {
+   "Huyện Trà Bồng": [
+    "Xã Trà Tân",
+    "Xã Trà Bùi"
+   ]
+  },
+  "Xã Khánh Cường": {
+   "Thị xã Đức Phổ": [
+    "Xã Phổ Cường",
+    "Xã Phổ Khánh"
+   ]
+  },
+  "Xã Long Phụng": {
+   "Huyện Mộ Đức": [
+    "Xã Thắng Lợi",
+    "Xã Đức Nhuận",
+    "Xã Đức Hiệp"
+   ]
+  },
+  "Xã Lân Phong": {
+   "Huyện Mộ Đức": [
+    "Xã Đức Phong",
+    "Xã Đức Lân"
+   ]
+  },
+  "Xã Minh Long": {
+   "Huyện Minh Long": [
+    "Xã Thanh An",
+    "Xã Long Môn",
+    "Xã Long Hiệp"
+   ]
+  },
+  "Xã Mỏ Cày": {
+   "Huyện Mộ Đức": [
+    "Xã Đức Chánh",
+    "Xã Đức Minh",
+    "Xã Đức Thạnh"
+   ]
+  },
+  "Xã Mộ Đức": {
+   "Huyện Mộ Đức": [
+    "Thị trấn Mộ Đức",
+    "Xã Đức Hòa",
+    "Xã Đức Tân",
+    "Xã Đức Phú"
+   ]
+  },
+  "Xã Nghĩa Giang": {
+   "Huyện Tư Nghĩa": [
+    "Xã Nghĩa Thuận",
+    "Xã Nghĩa Kỳ",
+    "Xã Nghĩa Điền"
+   ]
+  },
+  "Xã Nghĩa Hành": {
+   "Huyện Nghĩa Hành": [
+    "Thị trấn Chợ Chùa",
+    "Xã Hành Thuận",
+    "Xã Hành Trung"
+   ]
+  },
+  "Xã Nguyễn Nghiêm": {
+   "Thị xã Đức Phổ": [
+    "Xã Phổ Phong",
+    "Xã Phổ Nhơn"
+   ]
+  },
+  "Xã Phước Giang": {
+   "Huyện Nghĩa Hành": [
+    "Xã Hành Dũng",
+    "Xã Hành Nhân",
+    "Xã Hành Minh"
+   ]
+  },
+  "Xã Sơn Hà": {
+   "Huyện Sơn Hà": [
+    "Thị trấn Di Lăng",
+    "Xã Sơn Bao",
+    "Xã Sơn Thượng"
+   ]
+  },
+  "Xã Sơn Hạ": {
+   "Huyện Sơn Hà": [
+    "Xã Sơn Hạ",
+    "Xã Sơn Thành",
+    "Xã Sơn Nham"
+   ]
+  },
+  "Xã Sơn Kỳ": {
+   "Huyện Sơn Hà": [
+    "Xã Sơn Kỳ",
+    "Xã Sơn Ba"
+   ]
+  },
+  "Xã Sơn Linh": {
+   "Huyện Sơn Hà": [
+    "Xã Sơn Linh",
+    "Xã Sơn Giang",
+    "Xã Sơn Cao"
+   ]
+  },
+  "Xã Sơn Mai": {
+   "Huyện Minh Long": [
+    "Xã Long Sơn",
+    "Xã Long Mai"
+   ]
+  },
+  "Xã Sơn Thuỷ": {
+   "Huyện Sơn Hà": [
+    "Xã Sơn Trung",
+    "Xã Sơn Hải",
+    "Xã Sơn Thủy"
+   ]
+  },
+  "Xã Sơn Tây": {
+   "Huyện Sơn Tây": [
+    "Xã Sơn Tân",
+    "Xã Sơn Dung",
+    "Xã Sơn Long"
+   ]
+  },
+  "Xã Sơn Tây Hạ": {
+   "Huyện Sơn Tây": [
+    "Xã Sơn Màu",
+    "Xã Sơn Tinh",
+    "Xã Sơn Lập"
+   ]
+  },
+  "Xã Sơn Tây Thượng": {
+   "Huyện Sơn Tây": [
+    "Xã Sơn Bua",
+    "Xã Sơn Mùa",
+    "Xã Sơn Liên"
+   ]
+  },
+  "Xã Sơn Tịnh": {
+   "Huyện Sơn Tịnh": [
+    "Xã Tịnh Bình",
+    "Xã Tịnh Sơn",
+    "Thị trấn Tịnh Hà"
+   ]
+  },
+  "Xã Thanh Bồng": {
+   "Huyện Trà Bồng": [
+    "Xã Trà Hiệp",
+    "Xã Trà Lâm",
+    "Xã Trà Thanh"
+   ]
+  },
+  "Xã Thiện Tín": {
+   "Huyện Nghĩa Hành": [
+    "Xã Hành Thiện",
+    "Xã Hành Tín Tây",
+    "Xã Hành Tín Đông"
+   ]
+  },
+  "Xã Thọ Phong": {
+   "Huyện Sơn Tịnh": [
+    "Xã Tịnh Thọ",
+    "Xã Tịnh Phong"
+   ]
+  },
+  "Xã Trà Bồng": {
+   "Huyện Trà Bồng": [
+    "Thị trấn Trà Xuân",
+    "Xã Trà Thủy",
+    "Xã Trà Sơn"
+   ]
+  },
+  "Xã Trà Giang": {
+   "Huyện Tư Nghĩa": [
+    "Xã Nghĩa Lâm",
+    "Xã Nghĩa Thắng",
+    "Xã Nghĩa Sơn"
+   ]
+  },
+  "Xã Trường Giang": {
+   "Huyện Sơn Tịnh": [
+    "Xã Tịnh Đông",
+    "Xã Tịnh Giang",
+    "Xã Tịnh Minh"
+   ]
+  },
+  "Xã Tây Trà": {
+   "Huyện Trà Bồng": [
+    "Xã Sơn Trà",
+    "Xã Trà Phong",
+    "Xã Trà Xinh"
+   ]
+  },
+  "Xã Tây Trà Bồng": {
+   "Huyện Trà Bồng": [
+    "Xã Trà Bùi",
+    "Xã Hương Trà",
+    "Xã Trà Tây"
+   ]
+  },
+  "Xã Tư Nghĩa": {
+   "Huyện Tư Nghĩa": [
+    "Thị trấn La Hà",
+    "Xã Nghĩa Hòa",
+    "Xã Nghĩa Thương",
+    "Xã Nghĩa Trung"
+   ]
+  },
+  "Xã Tịnh Khê": {
+   "Thành phố Quảng Ngãi": [
+    "Xã Tịnh Kỳ",
+    "Xã Tịnh Thiện",
+    "Xã Tịnh Châu",
+    "Xã Tịnh Khê",
+    "Xã Tịnh Long"
+   ]
+  },
+  "Xã Vạn Tường": {
+   "Huyện Bình Sơn": [
+    "Xã Bình Thuận",
+    "Xã Bình Đông",
+    "Xã Bình Trị",
+    "Xã Bình Hải",
+    "Xã Bình Phước",
+    "Xã Bình Hòa"
+   ]
+  },
+  "Xã Vệ Giang": {
+   "Huyện Tư Nghĩa": [
+    "Thị trấn Sông Vệ",
+    "Xã Nghĩa Hiệp",
+    "Xã Nghĩa Phương"
+   ]
+  },
+  "Xã Đình Cương": {
+   "Huyện Nghĩa Hành": [
+    "Xã Hành Đức",
+    "Xã Hành Phước",
+    "Xã Hành Thịnh"
+   ]
+  },
+  "Xã Đông Sơn": {
+   "Thành phố Quảng Ngãi": [
+    "Xã Tịnh Hòa"
+   ],
+   "Huyện Bình Sơn": [
+    "Xã Bình Thanh",
+    "Xã Bình Hiệp",
+    "Xã Bình Tân Phú",
+    "Xã Bình Châu"
+   ]
+  },
+  "Xã Đông Trà Bồng": {
+   "Huyện Trà Bồng": [
+    "Xã Trà Giang",
+    "Xã Trà Bình",
+    "Xã Trà Phú"
+   ]
+  },
+  "Xã Đặng Thuỳ Trâm": {
+   "Huyện Ba Tơ": [
+    "Xã Ba Khâm",
+    "Xã Ba Trang"
+   ]
+  },
+  "Đặc khu Lý Sơn": {
+   "Huyện Lý Sơn": []
+  },
+  "Phường Kon Tum": {
+   "Thành phố Kon Tum": [
+    "Phường Quang Trung",
+    "Phường Quyết Thắng",
+    "Phường Trường Chinh",
+    "Phường Thắng Lợi",
+    "Phường Thống Nhất"
+   ]
+  },
+  "Phường Đăk Bla": {
+   "Thành phố Kon Tum": [
+    "Phường Lê Lợi",
+    "Phường Nguyễn Trãi",
+    "Phường Trần Hưng Đạo"
+   ]
+  },
+  "Phường Đăk Cấm": {
+   "Thành phố Kon Tum": [
+    "Phường Duy Tân",
+    "Phường Ngô Mây",
+    "Xã Đăk Cấm"
+   ]
+  },
+  "Xã Bờ Y": {
+   "Huyện Ngọc Hồi": [
+    "Thị trấn Plei Kần",
+    "Xã Đăk Xú",
+    "Xã Pờ Y"
+   ]
+  },
+  "Xã Dục Nông": {
+   "Huyện Ngọc Hồi": [
+    "Xã Đăk Ang",
+    "Xã Đăk Dục",
+    "Xã Đăk Nông"
+   ]
+  },
+  "Xã Ia Chim": {
+   "Thành phố Kon Tum": [
+    "Xã Ia Chim",
+    "Xã Đăk Năng",
+    "Xã Đoàn Kết"
+   ]
+  },
+  "Xã Ia Tơi": {
+   "Huyện Ia H'Drai": [
+    "Xã Ia Dom",
+    "Xã Ia Tơi"
+   ]
+  },
+  "Xã Ia Đal": {
+   "Huyện Ia H'Drai": [
+    "Xã Ia Đal"
+   ]
+  },
+  "Xã Kon Braih": {
+   "Huyện Kon Rẫy": [
+    "Xã Đăk Ruồng",
+    "Xã Đăk Tờ Re",
+    "Xã Tân Lập"
+   ]
+  },
+  "Xã Kon Plông": {
+   "Huyện Kon Plông": [
+    "Xã Ngọc Tem",
+    "Xã Pờ Ê",
+    "Xã Hiếu"
+   ]
+  },
+  "Xã Kon Đào": {
+   "Huyện Đắk Tô": [
+    "Xã Đăk Trăm",
+    "Xã Văn Lem",
+    "Xã Kon Đào"
+   ]
+  },
+  "Xã Mô Rai": {
+   "Huyện Sa Thầy": [
+    "Xã Mô Rai"
+   ]
+  },
+  "Xã Măng Bút": {
+   "Huyện Kon Plông": [
+    "Xã Đăk Nên",
+    "Xã Đăk Ring",
+    "Xã Măng Bút"
+   ]
+  },
+  "Xã Măng Ri": {
+   "Huyện Tu Mơ Rông": [
+    "Xã Ngọk Lây",
+    "Xã Măng Ri",
+    "Xã Ngọk Yêu",
+    "Xã Tê Xăng",
+    "Xã Văn Xuôi"
+   ]
+  },
+  "Xã Măng Đen": {
+   "Huyện Kon Plông": [
+    "Xã Đăk Tăng",
+    "Xã Măng Cành",
+    "Thị trấn Măng Đen"
+   ]
+  },
+  "Xã Ngọc Linh": {
+   "Huyện Đắk Glei": [
+    "Xã Mường Hoong",
+    "Xã Ngọc Linh"
+   ]
+  },
+  "Xã Ngọk Bay": {
+   "Thành phố Kon Tum": [
+    "Xã Kroong",
+    "Xã Ngọk Bay",
+    "Xã Vinh Quang"
+   ]
+  },
+  "Xã Ngọk Réo": {
+   "Huyện Đăk Hà": [
+    "Xã Ngọk Wang",
+    "Xã Ngọk Réo"
+   ]
+  },
+  "Xã Ngọk Tụ": {
+   "Huyện Đắk Tô": [
+    "Xã Đăk Rơ Nga",
+    "Xã Ngọk Tụ"
+   ]
+  },
+  "Xã Rờ Kơi": {
+   "Huyện Sa Thầy": [
+    "Xã Rờ Kơi"
+   ]
+  },
+  "Xã Sa Bình": {
+   "Huyện Sa Thầy": [
+    "Xã Hơ Moong",
+    "Xã Sa Nghĩa",
+    "Xã Sa Bình"
+   ]
+  },
+  "Xã Sa Loong": {
+   "Huyện Ngọc Hồi": [
+    "Xã Đăk Kan",
+    "Xã Sa Loong"
+   ]
+  },
+  "Xã Sa Thầy": {
+   "Huyện Sa Thầy": [
+    "Thị trấn Sa Thầy",
+    "Xã Sa Nhơn",
+    "Xã Sa Sơn"
+   ]
+  },
+  "Xã Tu Mơ Rông": {
+   "Huyện Tu Mơ Rông": [
+    "Xã Tu Mơ Rông",
+    "Xã Đăk Hà"
+   ]
+  },
+  "Xã Xốp": {
+   "Huyện Đắk Glei": [
+    "Xã Đăk Choong",
+    "Xã Xốp"
+   ]
+  },
+  "Xã Ya Ly": {
+   "Huyện Sa Thầy": [
+    "Xã Ya Xiêr",
+    "Xã Ya Tăng",
+    "Xã Ya ly"
+   ]
+  },
+  "Xã Đăk Hà": {
+   "Huyện Đăk Hà": [
+    "Thị trấn Đăk Hà",
+    "Xã Hà Mòn",
+    "Xã Đăk La"
+   ]
+  },
+  "Xã Đăk Kôi": {
+   "Huyện Kon Rẫy": [
+    "Xã Đăk Kôi",
+    "Xã Đăk Tơ Lung"
+   ]
+  },
+  "Xã Đăk Long": {
+   "Huyện Đắk Glei": [
+    "Xã Đăk Long"
+   ]
+  },
+  "Xã Đăk Mar": {
+   "Huyện Đăk Hà": [
+    "Xã Đăk Hring",
+    "Xã Đăk Mar"
+   ]
+  },
+  "Xã Đăk Môn": {
+   "Huyện Đắk Glei": [
+    "Xã Đăk Kroong",
+    "Xã Đăk Môn"
+   ]
+  },
+  "Xã Đăk Plô": {
+   "Huyện Đắk Glei": [
+    "Xã Đăk Blô",
+    "Xã Đăk Man",
+    "Xã Đăk Nhoong"
+   ]
+  },
+  "Xã Đăk Pxi": {
+   "Huyện Đăk Hà": [
+    "Xã Đăk Pxi",
+    "Xã Đăk Long"
+   ]
+  },
+  "Xã Đăk Pék": {
+   "Huyện Đắk Glei": [
+    "Thị trấn Đăk Glei",
+    "Xã Đăk Pék"
+   ]
+  },
+  "Xã Đăk Rve": {
+   "Huyện Kon Rẫy": [
+    "Thị trấn Đăk Rve",
+    "Xã Đăk Pne"
+   ]
+  },
+  "Xã Đăk Rơ Wa": {
+   "Thành phố Kon Tum": [
+    "Xã Đăk Blà",
+    "Xã Chư Hreng",
+    "Xã Đăk Rơ Wa",
+    "Xã Hòa Bình"
+   ]
+  },
+  "Xã Đăk Sao": {
+   "Huyện Tu Mơ Rông": [
+    "Xã Đăk Na",
+    "Xã Đăk Sao"
+   ]
+  },
+  "Xã Đăk Tô": {
+   "Huyện Đắk Tô": [
+    "Thị trấn Đăk Tô",
+    "Xã Tân Cảnh",
+    "Xã Diên Bình",
+    "Xã Pô Kô"
+   ]
+  },
+  "Xã Đăk Tờ Kan": {
+   "Huyện Tu Mơ Rông": [
+    "Xã Đăk Rơ Ông",
+    "Xã Đăk Tờ Kan"
+   ]
+  },
+  "Xã Đăk Ui": {
+   "Huyện Đăk Hà": [
+    "Xã Đăk Ui",
+    "Xã Đăk Ngọk"
+   ]
+  }
+ },
+ "nguon_ten_cu": "vietnamadminunits (sapnhap.bando.com.vn + danhmuchanhchinh.gso.gov.vn), NQ 1685/NQ-UBTVQH15"
+}
