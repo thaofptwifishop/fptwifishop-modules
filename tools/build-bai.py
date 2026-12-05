@@ -2,6 +2,7 @@
 # python3 tools/build-bai.py [slug ...]   (no arg: every tin-tuc/nguon/*.html)
 # tin-tuc/nguon/<slug>.html -> tin-tuc/bai/<slug>.html
 #   {GIA:<MA>@<tinh>}  -> price of the province's default group (data/tinh-<tinh>.json)
+#   {GIASO:<MA>@<tinh>} -> same price as a plain number (schema)
 import glob
 import json
 import os
@@ -48,9 +49,22 @@ def build(src):
             loi.append('{GIA:%s}: %s' % (m.group(1), e))
             return m.group(0)
 
+    def so(m):
+        ma, _, t = m.group(1).partition('@')
+        try:
+            D = tinh(t.strip())
+            v = D['nhom'][D['mac_dinh']]['gia'].get(ma.strip())
+            if not v:
+                raise ValueError('khong co gia')
+            return str(v)
+        except (ValueError, KeyError) as e:
+            loi.append('{GIASO:%s}: %s' % (m.group(1), e))
+            return m.group(0)
+
     out = re.sub(r'\{GIA:([^}]+)\}', rep, s)
+    out = re.sub(r'\{GIASO:([^}]+)\}', so, out)
     con = re.findall(r'\{[A-Z_]+:[^}]*\}', out)
-    loi += ['the chua ho tro: ' + x for x in con if not x.startswith('{GIA:')]
+    loi += ['the chua ho tro: ' + x for x in con if not x.startswith(('{GIA:', '{GIASO:'))]
     return out, loi, sorted(set(re.findall(r'\{GIA:[^}@]+@([^}]+)\}', s)))
 
 

@@ -2,13 +2,12 @@
   "_nguon": "Thao chốt — templates/tinh/HOI_TINH.md (Mặc định) + tin-tuc/QUY_TAC.md. Sửa sự thật ở đây trước, rồi mới sửa trang/bài.",
   "phi_hoa_mang": 300000,
   "phi_hoa_mang_wifi7": 750000,
-  "giam_phi_online": 50000,
   "cong_lap": "miễn phí",
   "dat_coc": "không đặt cọc, cước trả sau theo tháng",
   "hotline": { "so": "0933 000 870", "tel": "0933000870", "goi_la": "Hotline tư vấn", "kenh": "gọi/Zalo" },
   "khuyen_mai": {
     "tra_truoc_12t": "tặng IQ4S hoặc Play 4 + Cloud 12 tháng",
-    "thanh_toan_online": "giảm 50.000đ phí hoà mạng (Thao chốt 05/12; trang tỉnh đang ghi \"giảm 50K khi thanh toán trả sau\" – chờ Thao quyết)"
+    "tra_sau": "Hoặc giảm 50K khi thanh toán trả sau"
   },
   "modem": "AX3000CV2",
   "chung_cu": "trả trước 6 tháng",

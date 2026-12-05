@@ -93,9 +93,9 @@ function check(file) {
   if (bad.length) err.push('Cụm bị cấm: ' + bad.join('; '));
   const nguon = path.join(ROOT, 'tin-tuc/nguon', path.basename(file));
   const hasNguon = fs.existsSync(nguon);
-  if (/\{GIA:/.test(src)) err.push('Còn thẻ {GIA:} chưa thay: chạy python3 tools/build-bai.py ' + path.basename(file, '.html'));
-  const pt = hasNguon ? text(fs.readFileSync(nguon, 'utf8').replace(/\{GIA:[^}]+\}/g, ' ')) : body;
-  const fee = [CHUNG.phi_hoa_mang, CHUNG.phi_hoa_mang_wifi7, CHUNG.giam_phi_online];
+  if (/\{GIA(SO)?:/.test(src)) err.push('Còn thẻ {GIA:} chưa thay: chạy python3 tools/build-bai.py ' + path.basename(file, '.html'));
+  const pt = (hasNguon ? text(fs.readFileSync(nguon, 'utf8').replace(/<script[\s\S]*?<\/script>/g, '').replace(/\{GIA(SO)?:[^}]+\}/g, ' ')) : body).split(CHUNG.khuyen_mai.tra_sau.replace(/^Hoặc g/, 'g')).join(' ');
+  const fee = [CHUNG.phi_hoa_mang, CHUNG.phi_hoa_mang_wifi7];
   const typed = (pt.match(/\d{1,3}(?:\.\d{3})+\s?(?:đ|đồng|vnđ)(?!\p{L})/giu) || []).filter(x => !fee.includes(parseInt(x.replace(/\D/g, ''))));
   const price = (pt.match(/chỉ còn|\d{2,3}\s?[kK](?!\p{L})|giảm còn/gu) || []).concat(typed);
   if (price.length) err.push('Giá gõ tay/giá sau giảm: ' + [...new Set(price)].join(', ') + ' — giá gói viết {GIA:MÃ@tinh} trong tin-tuc/nguon/');
