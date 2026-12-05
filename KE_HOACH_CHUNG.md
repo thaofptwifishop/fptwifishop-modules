@@ -36,6 +36,9 @@ Chat làm kế hoạch này chỉ gắn thư mục Mac "viet bai tin tuc" (khôn
 - ~~Giá theo phường~~ XONG 05/12: `{GIA:MÃ@tinh/phuong}`, `{BANG_GIA:tinh:nhom:phuong}` (phường hoặc mã nhóm N13).
 - Thao duyệt chữ cột "Phù hợp" (`phu_hop` trong templates/tinh/cards.json) trước khi dán bài đầu tiên có bảng.
 - Skill seo-viet ghi 299.000đ: Thao tự sửa.
+- Sitemap (quét 05/12): THIẾU 14 trang tỉnh, /fpt-camera, /modem-access-point-fpt, 2 trang modem, 4 bài tin tức mới (đăng nhập modem, đổi tên WiFi, reset modem, KM giảm 30%) → Thao kiểm cài đặt sitemap trong Light.
+- Tiêu đề trang /lap-mang-fpt-ho-chi-minh đang là "Lắp mạng fpt hồ chí minh" (chữ thường, giống lỗi Lâm Đồng) → sửa metatitle.
+- Khối "Khu vực khác": chờ Thao gửi mẫu giao diện (dữ liệu sẵn: `trang.py khu-vuc <tinh>`).
 
 ## Chưa làm (để sau)
 - 5 bot 247 lên repo: KHÔNG (có token). 6 `data/ads.json`: chưa chốt. 7 file mục lục gốc: chưa chốt.
