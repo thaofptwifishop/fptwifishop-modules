@@ -51,7 +51,8 @@
       "Gói Internet Sky FPT",
       528,
       381
-     ]
+     ],
+     "phu_hop": "Nhà trệt (không có lầu)"
     },
     {
      "ma": "SKY F1",
@@ -74,7 +75,8 @@
       "Gói Internet Sky F1 FPT",
       528,
       380
-     ]
+     ],
+     "phu_hop": "Nhà 1 trệt 1 lầu"
     },
     {
      "ma": "SKY F2",
@@ -97,7 +99,8 @@
       "Gói Internet Sky F2 FPT",
       528,
       380
-     ]
+     ],
+     "phu_hop": "Nhà 1 trệt 2 lầu"
     },
     {
      "ma": "SKY F3",
@@ -120,7 +123,8 @@
       "Gói Internet Sky F3 FPT",
       500,
       361
-     ]
+     ],
+     "phu_hop": "Nhà 1 trệt 3 lầu"
     }
    ],
    "tab": "Internet"
@@ -172,7 +176,8 @@
       "Combo Giga V.VIP Internet và Truyền hình FPT",
       528,
       381
-     ]
+     ],
+     "phu_hop": "Cá nhân xem truyền hình"
     },
     {
      "ma": "COMBO SKY V.VIP",
@@ -217,7 +222,8 @@
       "Combo Sky V.VIP Internet và Truyền hình FPT",
       528,
       381
-     ]
+     ],
+     "phu_hop": "Gia đình xem truyền hình"
     },
     {
      "ma": "COMBO SKY F1 V.VIP",
@@ -262,7 +268,8 @@
       "Combo Sky F1 V.VIP Internet và Truyền hình FPT",
       750,
       541
-     ]
+     ],
+     "phu_hop": "Gia đình, có WiFi Mesh"
     },
     {
      "ma": "COMBO META V.VIP",
@@ -307,7 +314,8 @@
       "Combo Meta V.VIP Internet và Truyền hình FPT",
       640,
       462
-     ]
+     ],
+     "phu_hop": "Nhà hàng, cafe"
     }
    ],
    "tab": "Combo truyền hình"
@@ -339,7 +347,8 @@
       "Gói Internet F-Game FPT cho game thủ",
       528,
       381
-     ]
+     ],
+     "phu_hop": "Game thủ"
     },
     {
      "ma": "META",
@@ -362,7 +371,8 @@
       "Gói Internet Meta FPT",
       528,
       381
-     ]
+     ],
+     "phu_hop": "Game thủ, gia đình, hộ kinh doanh"
     },
     {
      "ma": "META F1",
@@ -385,7 +395,8 @@
       "Gói Internet Meta F1 FPT",
       528,
       381
-     ]
+     ],
+     "phu_hop": "Game thủ, nhà 1 trệt 1 lầu"
     },
     {
      "ma": "SpeedX1",
@@ -406,7 +417,8 @@
       "Gói Internet WiFi 7 SpeedX1 FPT",
       528,
       381
-     ]
+     ],
+     "phu_hop": "Wi-Fi 7 XGS-PON"
     }
    ],
    "tab": "Game thủ"
@@ -432,7 +444,8 @@
       "Gói Internet doanh nghiệp Super 300 BIZ FPT",
       528,
       422
-     ]
+     ],
+     "phu_hop": "Cân bằng tải + 1 Access Point"
     },
     {
      "ma": "Super 300 BIZ Plus",
@@ -452,7 +465,8 @@
       "Gói Internet doanh nghiệp Super 300 BIZ Plus FPT",
       528,
       422
-     ]
+     ],
+     "phu_hop": "Có sẵn IP tĩnh"
     },
     {
      "ma": "LUX 500",
@@ -473,7 +487,8 @@
       "Gói Internet doanh nghiệp LUX 500 FPT",
       528,
       426
-     ]
+     ],
+     "phu_hop": "Modem AX3000HV2 + Access Point"
     },
     {
      "ma": "LUX 800",
@@ -488,10 +503,12 @@
       "Modem WiFi 6 AX3000HV2 + Access Point AX3000C V2",
       "Băng thông quốc tế 10 Mbps",
       "Phù hợp 50 thiết bị"
-     ]
+     ],
+     "phu_hop": "Modem AX3000HV2 + Access Point"
     }
    ],
    "tab": "Doanh nghiệp"
   }
- ]
+ ],
+ "_ghi_chu_bang": "phu_hop: cột 4 bảng {BANG_GIA:tinh:nhom} trong tin tức (tools/build-bai.py)."
 }
