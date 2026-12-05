@@ -1517,5 +1517,9 @@
   }
  },
  "nguon_ten_cu": "vietnamadminunits (sapnhap.bando.com.vn + danhmuchanhchinh.gso.gov.vn), NQ 1685/NQ-UBTVQH15",
- "dong_bo_gia": "/bang-gia-fpt 04/12/2026 14:32"
+ "dong_bo_gia": "/bang-gia-fpt 04/12/2026 14:32",
+ "thong_tin": {
+  "lap": "trong_ngay",
+  "vung_chu": "TP.HCM, Bình Dương, Vũng Tàu cũ"
+ }
 }

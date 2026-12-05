@@ -847,5 +847,9 @@
  "goi_bao_gia": [
   "SpeedX1"
  ],
- "wifi7_bao_gia": true
+ "wifi7_bao_gia": true,
+ "thong_tin": {
+  "lap": "trong_ngay",
+  "vung_chu": "Đồng Nai và Bình Phước cũ"
+ }
 }

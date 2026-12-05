@@ -1,0 +1,52 @@
+#!/usr/bin/env python3
+# python3 tools/tinh.py <tinh> [--nguon bgf.html] [--ten-cu convert_legacy_2025_simple.csv]
+# Builds every module of /lap-mang-fpt-<tinh> from data/tinh-<tinh>.json in the right order.
+import json
+import os
+import subprocess
+import sys
+
+R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+os.chdir(R)
+a = sys.argv[1:]
+opt = lambda k: a[a.index(k) + 1] if k in a else None
+slug = [x for i, x in enumerate(a) if not x.startswith('--') and (i == 0 or not a[i - 1].startswith('--'))][0]
+dp = 'data/tinh-%s.json' % slug
+D = json.load(open(dp, encoding='utf-8'))
+TT = D.get('thong_tin', {})
+
+thieu = [k for k in ('mo_ta', 'khu_vuc_schema', 'seo') if k not in D] + [k for k in ('lap', 'vung_chu') if k not in TT]
+if thieu:
+    sys.exit('data thieu: ' + ', '.join(thieu))
+
+
+def run(*cmd):
+    print('>', ' '.join(cmd))
+    r = subprocess.run(cmd)
+    if r.returncode:
+        sys.exit('LOI o buoc: ' + ' '.join(cmd))
+
+
+if opt('--ten-cu'):
+    run('python3', 'tools/ten-cu.py', opt('--ten-cu'), dp, D.get('ten_hanh_chinh', 'Tỉnh ' + D['ten']))
+if opt('--nguon'):
+    run('python3', 'tools/dong-bo-gia.py', dp, '--ghi', '--nguon', opt('--nguon'))
+run('python3', 'templates/tinh/build.py', dp)
+run('python3', 'templates/tinh/build_antam.py', dp)
+run('python3', 'templates/tinh/build_dls.py', dp)
+if TT.get('wifi7', '') != 'khong':
+    run('python3', 'templates/tinh/build_wifi7.py', dp)
+run('python3', 'tools/seo/seo-tinh.py', dp)
+run('python3', 'templates/tinh/build_khung.py', dp)
+run('python3', 'templates/tinh/build_hero.py', dp)
+run('node', 'tools/lint.js')
+
+m = 'modules/lap-mang-fpt-%s/' % slug
+print('\nXong. File de dan (theo thu tu tren trang):')
+for f in ['m0-hero', 'm1-bang-gia', 'm5-wifi7', 'm2-an-tam', 'quy-trinh', 'm3-seo', 'm4-de-lai-so', 'vi-sao-chon']:
+    p = m + f + '_copN.html'
+    if os.path.exists(p):
+        print('  ' + p)
+    elif f == 'quy-trinh':
+        print('  templates/tinh/quy-trinh_copN.html (dung chung)')
+print('  head/lap-mang-fpt-%s.html (Ma Code Rieng)' % slug)
