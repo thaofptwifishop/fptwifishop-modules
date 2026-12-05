@@ -1,0 +1,979 @@
+{
+ "slug": "tay-ninh",
+ "ten": "Tây Ninh",
+ "ten_ngan": "Tây Ninh",
+ "ten_hanh_chinh": "Tỉnh Tây Ninh",
+ "mo_ta": "Bảng giá lắp mạng FPT Tây Ninh theo phường/xã mới, gồm cả Long An cũ. Internet từ 190.000đ/tháng, lắp trong ngày hoặc 24 giờ, modem WiFi 6. Gọi/Zalo 0933 000 870.",
+ "khu_vuc_schema": {
+  "@type": "AdministrativeArea",
+  "name": "Tỉnh Tây Ninh"
+ },
+ "mac_dinh": "N11",
+ "vung": [
+  {
+   "nhan": "Tây Ninh",
+   "ten": "Tây Ninh cũ",
+   "nhom": [
+    "N11",
+    "N16"
+   ],
+   "gia": "N11"
+  },
+  {
+   "nhan": "Long An",
+   "ten": "Long An cũ",
+   "nhom": [
+    "N11B",
+    "N16B"
+   ],
+   "gia": "N11B"
+  }
+ ],
+ "vung_mac_dinh": 0,
+ "nguon": "fpt.vn qua link am, quét 03/12/2026 (data/gia-fptvn-tay-ninh-03-12.json, Thao duyệt); nhóm phường theo /bang-gia-fpt N11/N16 (05/12); vùng tỉnh cũ theo vietnamadminunits",
+ "nhom": {
+  "N11": {
+   "ten": "Tây Ninh cũ",
+   "gia": {
+    "SKY": 190000,
+    "SKY F1": 220000,
+    "FGAME": 250000,
+    "META": 250000,
+    "META F1": 270000,
+    "COMBO GIGA V.VIP": 220000,
+    "COMBO SKY V.VIP": 239000,
+    "COMBO SKY F1 V.VIP": 259000,
+    "COMBO META V.VIP": 339000,
+    "SpeedX1": 350000,
+    "SpeedX1 F1": 380000
+   },
+   "phuong_xa": [
+    "Phường An Tịnh",
+    "Phường Bình Minh",
+    "Phường Gia Lộc",
+    "Phường Gò Dầu",
+    "Phường Hoà Thành",
+    "Phường Ninh Thạnh",
+    "Phường Thanh Điền",
+    "Xã Bến Cầu",
+    "Xã Châu Thành",
+    "Xã Cầu Khởi",
+    "Xã Dương Minh Châu",
+    "Xã Hoà Hội",
+    "Xã Hưng Thuận",
+    "Xã Hảo Đước",
+    "Xã Long Chữ",
+    "Xã Long Thuận",
+    "Xã Lộc Ninh",
+    "Xã Ninh Điền",
+    "Xã Phước Chỉ",
+    "Xã Phước Thạnh",
+    "Xã Phước Vinh",
+    "Xã Thạnh Bình",
+    "Xã Thạnh Đức",
+    "Xã Truông Mít",
+    "Xã Trà Vong",
+    "Xã Tân Biên",
+    "Xã Tân Châu",
+    "Xã Tân Hoà",
+    "Xã Tân Hội",
+    "Xã Tân Lập",
+    "Xã Tân Phú",
+    "Xã Tân Thành",
+    "Xã Tân Đông"
+   ]
+  },
+  "N16": {
+   "ten": "Tây Ninh cũ - Sky 200k",
+   "gia": {
+    "SKY": 200000,
+    "SKY F1": 220000,
+    "FGAME": 250000,
+    "META": 250000,
+    "META F1": 270000,
+    "COMBO GIGA V.VIP": 220000,
+    "COMBO SKY V.VIP": 239000,
+    "COMBO SKY F1 V.VIP": 259000,
+    "COMBO META V.VIP": 339000,
+    "SpeedX1": 350000,
+    "SpeedX1 F1": 380000
+   },
+   "phuong_xa": [
+    "Phường Long Hoa",
+    "Phường Trảng Bàng",
+    "Phường Tân Ninh"
+   ]
+  },
+  "N11B": {
+   "ten": "Long An cũ",
+   "ma_bgf": "N11",
+   "gia": {
+    "SKY": 190000,
+    "SKY F1": 220000,
+    "FGAME": 250000,
+    "META": 250000,
+    "META F1": 270000,
+    "COMBO GIGA V.VIP": 220000,
+    "COMBO SKY V.VIP": 239000,
+    "COMBO SKY F1 V.VIP": 259000,
+    "COMBO META V.VIP": 339000,
+    "SpeedX1": 350000,
+    "SpeedX1 F1": 380000
+   },
+   "phuong_xa": [
+    "Phường Kiến Tường",
+    "Xã An Lục Long",
+    "Xã An Ninh",
+    "Xã Bình Hiệp",
+    "Xã Bình Hoà",
+    "Xã Bình Thành",
+    "Xã Bình Đức",
+    "Xã Bến Lức",
+    "Xã Cần Giuộc",
+    "Xã Cần Đước",
+    "Xã Hiệp Hoà",
+    "Xã Hoà Khánh",
+    "Xã Hưng Điền",
+    "Xã Hậu Nghĩa",
+    "Xã Hậu Thạnh",
+    "Xã Khánh Hưng",
+    "Xã Long Cang",
+    "Xã Long Hựu",
+    "Xã Lương Hoà",
+    "Xã Mộc Hoá",
+    "Xã Mỹ An",
+    "Xã Mỹ Hạnh",
+    "Xã Mỹ Lệ",
+    "Xã Mỹ Lộc",
+    "Xã Mỹ Quý",
+    "Xã Mỹ Thạnh",
+    "Xã Mỹ Yên",
+    "Xã Nhơn Hoà Lập",
+    "Xã Nhơn Ninh",
+    "Xã Nhựt Tảo",
+    "Xã Phước Lý",
+    "Xã Phước Vĩnh Tây",
+    "Xã Rạch Kiến",
+    "Xã Thuận Mỹ",
+    "Xã Thạnh Hoá",
+    "Xã Thạnh Lợi",
+    "Xã Thạnh Phước",
+    "Xã Thủ Thừa",
+    "Xã Tuyên Bình",
+    "Xã Tuyên Thạnh",
+    "Xã Tân Hưng",
+    "Xã Tân Long",
+    "Xã Tân Lân",
+    "Xã Tân Thạnh",
+    "Xã Tân Trụ",
+    "Xã Tân Tây",
+    "Xã Tân Tập",
+    "Xã Tầm Vu",
+    "Xã Vàm Cỏ",
+    "Xã Vĩnh Châu",
+    "Xã Vĩnh Công",
+    "Xã Vĩnh Hưng",
+    "Xã Vĩnh Thạnh",
+    "Xã Đông Thành",
+    "Xã Đức Hoà",
+    "Xã Đức Huệ",
+    "Xã Đức Lập"
+   ]
+  },
+  "N16B": {
+   "ten": "Long An cũ - Sky 200k",
+   "ma_bgf": "N16",
+   "gia": {
+    "SKY": 200000,
+    "SKY F1": 220000,
+    "FGAME": 250000,
+    "META": 250000,
+    "META F1": 270000,
+    "COMBO GIGA V.VIP": 220000,
+    "COMBO SKY V.VIP": 239000,
+    "COMBO SKY F1 V.VIP": 259000,
+    "COMBO META V.VIP": 339000,
+    "SpeedX1": 350000,
+    "SpeedX1 F1": 380000
+   },
+   "phuong_xa": [
+    "Phường Khánh Hậu",
+    "Phường Long An",
+    "Phường Tân An"
+   ]
+  }
+ },
+ "goi_bao_gia": [
+  "SpeedX1"
+ ],
+ "wifi7_bao_gia": true,
+ "thong_tin": {
+  "lap": "24h",
+  "vung_chu": "Tây Ninh và Long An cũ",
+  "vung": "2 vùng theo tỉnh cũ, mặc định Tây Ninh cũ",
+  "ha_tang": "Phường/xã có trong danh sách bảng giá FPT là đã có hạ tầng; liên hệ để khảo sát chính xác",
+  "chung_cu": "Ít chung cư; chung cư trả trước 6 tháng",
+  "goi_bao_gia": "Gói chưa có giá ghi Gọi báo giá",
+  "wifi7": "giữ module, Gọi báo giá",
+  "an_tam_7": "Gọi báo giá",
+  "cccd": "cũ hay mới đều được",
+  "faq": "lồng ghép tên phường/xã Tây Ninh và Long An cũ"
+ },
+ "hero": {
+  "h1": "Lắp Mạng FPT Tây Ninh – Có Mạng Trong Ngày Hoặc 24 Giờ"
+ },
+ "dong_bo_gia": "/bang-gia-fpt 05/12/2026 10:15",
+ "ten_cu": {
+  "Phường An Tịnh": {
+   "Thị xã Trảng Bàng": [
+    "Phường Lộc Hưng",
+    "Phường An Tịnh"
+   ]
+  },
+  "Phường Bình Minh": {
+   "Thành phố Tây Ninh": [
+    "Xã Thạnh Tân",
+    "Xã Tân Bình",
+    "Xã Bình Minh",
+    "Phường Ninh Sơn"
+   ],
+   "Huyện Dương Minh Châu": [
+    "Xã Suối Đá",
+    "Xã Phan"
+   ]
+  },
+  "Phường Gia Lộc": {
+   "Huyện Gò Dầu": [
+    "Xã Phước Đông"
+   ],
+   "Thị xã Trảng Bàng": [
+    "Phường Gia Lộc"
+   ]
+  },
+  "Phường Gò Dầu": {
+   "Huyện Gò Dầu": [
+    "Thị trấn Gò Dầu",
+    "Xã Thanh Phước"
+   ],
+   "Thị xã Trảng Bàng": [
+    "Phường Gia Bình"
+   ]
+  },
+  "Phường Hoà Thành": {
+   "Thị xã Hòa Thành": [
+    "Phường Long Thành Trung",
+    "Xã Long Thành Nam"
+   ]
+  },
+  "Phường Ninh Thạnh": {
+   "Thành phố Tây Ninh": [
+    "Phường Ninh Thạnh"
+   ],
+   "Huyện Dương Minh Châu": [
+    "Xã Bàu Năng",
+    "Xã Chà Là"
+   ]
+  },
+  "Phường Thanh Điền": {
+   "Huyện Châu Thành": [
+    "Xã Thanh Điền"
+   ],
+   "Thị xã Hòa Thành": [
+    "Phường Hiệp Tân"
+   ]
+  },
+  "Xã Bến Cầu": {
+   "Huyện Bến Cầu": [
+    "Thị trấn Bến Cầu",
+    "Xã Tiên Thuận",
+    "Xã Lợi Thuận",
+    "Xã An Thạnh"
+   ]
+  },
+  "Xã Châu Thành": {
+   "Huyện Châu Thành": [
+    "Thị trấn Châu Thành",
+    "Xã Đồng Khởi",
+    "Xã Thái Bình",
+    "Xã An Bình"
+   ]
+  },
+  "Xã Cầu Khởi": {
+   "Huyện Dương Minh Châu": [
+    "Xã Phước Ninh",
+    "Xã Chà Là",
+    "Xã Cầu Khởi"
+   ]
+  },
+  "Xã Dương Minh Châu": {
+   "Huyện Dương Minh Châu": [
+    "Thị trấn Dương Minh Châu",
+    "Xã Suối Đá",
+    "Xã Phan",
+    "Xã Phước Minh"
+   ]
+  },
+  "Xã Hoà Hội": {
+   "Huyện Châu Thành": [
+    "Xã Biên Giới",
+    "Xã Hòa Thạnh",
+    "Xã Hòa Hội"
+   ]
+  },
+  "Xã Hưng Thuận": {
+   "Thị xã Trảng Bàng": [
+    "Xã Đôn Thuận",
+    "Xã Hưng Thuận"
+   ]
+  },
+  "Xã Hảo Đước": {
+   "Huyện Châu Thành": [
+    "Xã Hảo Đước",
+    "Xã An Cơ",
+    "Xã Trí Bình"
+   ]
+  },
+  "Xã Long Chữ": {
+   "Huyện Châu Thành": [
+    "Xã Long Vĩnh"
+   ],
+   "Huyện Bến Cầu": [
+    "Xã Long Chữ",
+    "Xã Long Phước"
+   ]
+  },
+  "Xã Long Thuận": {
+   "Huyện Bến Cầu": [
+    "Xã Long Giang",
+    "Xã Long Khánh",
+    "Xã Long Thuận"
+   ]
+  },
+  "Xã Lộc Ninh": {
+   "Huyện Dương Minh Châu": [
+    "Xã Phước Minh",
+    "Xã Bến Củi",
+    "Xã Lộc Ninh"
+   ]
+  },
+  "Xã Ninh Điền": {
+   "Huyện Châu Thành": [
+    "Xã Thành Long",
+    "Xã Ninh Điền"
+   ]
+  },
+  "Xã Phước Chỉ": {
+   "Thị xã Trảng Bàng": [
+    "Xã Phước Bình",
+    "Xã Phước Chỉ"
+   ]
+  },
+  "Xã Phước Thạnh": {
+   "Huyện Gò Dầu": [
+    "Xã Hiệp Thạnh",
+    "Xã Phước Thạnh",
+    "Xã Phước Trạch"
+   ]
+  },
+  "Xã Phước Vinh": {
+   "Huyện Tân Biên": [
+    "Xã Hòa Hiệp"
+   ],
+   "Huyện Châu Thành": [
+    "Xã Phước Vinh"
+   ]
+  },
+  "Xã Thạnh Bình": {
+   "Huyện Tân Biên": [
+    "Xã Thạnh Bình",
+    "Xã Tân Phong"
+   ]
+  },
+  "Xã Thạnh Đức": {
+   "Huyện Gò Dầu": [
+    "Xã Thạnh Đức",
+    "Xã Cẩm Giang"
+   ]
+  },
+  "Xã Truông Mít": {
+   "Huyện Dương Minh Châu": [
+    "Xã Truông Mít"
+   ],
+   "Huyện Gò Dầu": [
+    "Xã Bàu Đồn"
+   ]
+  },
+  "Xã Trà Vong": {
+   "Huyện Tân Biên": [
+    "Xã Mỏ Công",
+    "Xã Trà Vong"
+   ]
+  },
+  "Xã Tân Biên": {
+   "Huyện Tân Biên": [
+    "Thị trấn Tân Biên",
+    "Xã Tân Bình",
+    "Xã Thạnh Tây"
+   ]
+  },
+  "Xã Tân Châu": {
+   "Huyện Tân Châu": [
+    "Thị trấn Tân Châu",
+    "Xã Suối Dây",
+    "Xã Thạnh Đông",
+    "Xã Tân Phú"
+   ]
+  },
+  "Xã Tân Hoà": {
+   "Huyện Tân Châu": [
+    "Xã Tân Hòa",
+    "Xã Suối Ngô"
+   ]
+  },
+  "Xã Tân Hội": {
+   "Huyện Tân Châu": [
+    "Xã Tân Hội",
+    "Xã Tân Hiệp"
+   ]
+  },
+  "Xã Tân Lập": {
+   "Huyện Tân Biên": [
+    "Xã Tân Lập",
+    "Xã Thạnh Bắc"
+   ]
+  },
+  "Xã Tân Phú": {
+   "Huyện Tân Biên": [
+    "Xã Tân Phong",
+    "Xã Mỏ Công",
+    "Xã Trà Vong"
+   ],
+   "Huyện Tân Châu": [
+    "Xã Tân Phú",
+    "Xã Tân Hưng"
+   ]
+  },
+  "Xã Tân Thành": {
+   "Huyện Tân Châu": [
+    "Xã Suối Dây",
+    "Xã Tân Thành"
+   ]
+  },
+  "Xã Tân Đông": {
+   "Huyện Tân Châu": [
+    "Xã Tân Hà",
+    "Xã Tân Đông"
+   ]
+  },
+  "Phường Long Hoa": {
+   "Thị xã Hòa Thành": [
+    "Phường Long Hoa",
+    "Phường Long Thành Bắc",
+    "Xã Trường Hòa",
+    "Xã Trường Đông",
+    "Xã Trường Tây"
+   ]
+  },
+  "Phường Trảng Bàng": {
+   "Thị xã Trảng Bàng": [
+    "Phường Trảng Bàng",
+    "Phường An Hòa"
+   ]
+  },
+  "Phường Tân Ninh": {
+   "Thành phố Tây Ninh": [
+    "Phường 1",
+    "Phường 3",
+    "Phường 4",
+    "Phường Hiệp Ninh",
+    "Phường 2"
+   ],
+   "Huyện Châu Thành": [
+    "Xã Thái Bình"
+   ]
+  },
+  "Phường Kiến Tường": {
+   "Thị xã Kiến Tường": [
+    "Phường 1",
+    "Phường 2",
+    "Phường 3"
+   ]
+  },
+  "Xã An Lục Long": {
+   "Huyện Châu Thành": [
+    "Xã Dương Xuân Hội",
+    "Xã An Lục Long",
+    "Xã Long Trì"
+   ]
+  },
+  "Xã An Ninh": {
+   "Huyện Đức Hòa": [
+    "Xã Lộc Giang",
+    "Xã An Ninh Đông",
+    "Xã An Ninh Tây"
+   ]
+  },
+  "Xã Bình Hiệp": {
+   "Thị xã Kiến Tường": [
+    "Xã Thạnh Trị",
+    "Xã Bình Hiệp",
+    "Xã Bình Tân"
+   ],
+   "Huyện Mộc Hóa": [
+    "Xã Bình Hòa Tây"
+   ]
+  },
+  "Xã Bình Hoà": {
+   "Huyện Mộc Hóa": [
+    "Xã Bình Thạnh",
+    "Xã Bình Hòa Trung",
+    "Xã Bình Hòa Đông"
+   ]
+  },
+  "Xã Bình Thành": {
+   "Huyện Thạnh Hóa": [
+    "Xã Tân Hiệp",
+    "Xã Thuận Bình"
+   ],
+   "Huyện Đức Huệ": [
+    "Xã Bình Hòa Hưng"
+   ]
+  },
+  "Xã Bình Đức": {
+   "Huyện Bến Lức": [
+    "Xã Bình Đức",
+    "Xã Thạnh Đức",
+    "Xã Nhựt Chánh"
+   ]
+  },
+  "Xã Bến Lức": {
+   "Huyện Bến Lức": [
+    "Thị trấn Bến Lức",
+    "Xã An Thạnh",
+    "Xã Thanh Phú"
+   ]
+  },
+  "Xã Cần Giuộc": {
+   "Huyện Cần Giuộc": [
+    "Thị trấn Cần Giuộc",
+    "Xã Long Hậu",
+    "Xã Phước Lại"
+   ]
+  },
+  "Xã Cần Đước": {
+   "Huyện Cần Đước": [
+    "Thị trấn Cần Đước",
+    "Xã Phước Tuy",
+    "Xã Tân Ân",
+    "Xã Tân Chánh"
+   ]
+  },
+  "Xã Hiệp Hoà": {
+   "Huyện Đức Hòa": [
+    "Thị trấn Hiệp Hòa",
+    "Xã Hiệp Hòa",
+    "Xã Tân Phú"
+   ]
+  },
+  "Xã Hoà Khánh": {
+   "Huyện Đức Hòa": [
+    "Xã Hòa Khánh Tây",
+    "Xã Hòa Khánh Đông",
+    "Xã Hòa Khánh Nam"
+   ]
+  },
+  "Xã Hưng Điền": {
+   "Huyện Tân Hưng": [
+    "Xã Hưng Hà",
+    "Xã Hưng Điền B",
+    "Xã Hưng Điền"
+   ]
+  },
+  "Xã Hậu Nghĩa": {
+   "Huyện Đức Hòa": [
+    "Thị trấn Hậu Nghĩa",
+    "Xã Tân Mỹ",
+    "Xã Đức Lập Thượng"
+   ]
+  },
+  "Xã Hậu Thạnh": {
+   "Huyện Tân Thạnh": [
+    "Xã Bắc Hòa",
+    "Xã Hậu Thạnh Tây",
+    "Xã Hậu Thạnh Đông"
+   ]
+  },
+  "Xã Khánh Hưng": {
+   "Huyện Vĩnh Hưng": [
+    "Xã Hưng Điền A",
+    "Xã Khánh Hưng",
+    "Xã Thái Trị",
+    "Xã Vĩnh Trị",
+    "Xã Thái Bình Trung"
+   ]
+  },
+  "Xã Long Cang": {
+   "Huyện Cần Đước": [
+    "Xã Long Định",
+    "Xã Phước Vân",
+    "Xã Long Cang"
+   ]
+  },
+  "Xã Long Hựu": {
+   "Huyện Cần Đước": [
+    "Xã Long Hựu Đông",
+    "Xã Long Hựu Tây"
+   ]
+  },
+  "Xã Lương Hoà": {
+   "Huyện Bến Lức": [
+    "Xã Lương Hòa",
+    "Xã Tân Bửu"
+   ]
+  },
+  "Xã Mộc Hoá": {
+   "Huyện Mộc Hóa": [
+    "Thị trấn Bình Phong Thạnh",
+    "Xã Tân Lập",
+    "Xã Tân Thành"
+   ]
+  },
+  "Xã Mỹ An": {
+   "Huyện Thủ Thừa": [
+    "Xã Mỹ An",
+    "Xã Mỹ Phú"
+   ]
+  },
+  "Xã Mỹ Hạnh": {
+   "Huyện Đức Hòa": [
+    "Xã Đức Hòa Thượng",
+    "Xã Mỹ Hạnh Nam",
+    "Xã Đức Hòa Đông"
+   ]
+  },
+  "Xã Mỹ Lệ": {
+   "Huyện Cần Đước": [
+    "Xã Long Sơn",
+    "Xã Tân Trạch",
+    "Xã Mỹ Lệ"
+   ]
+  },
+  "Xã Mỹ Lộc": {
+   "Huyện Cần Giuộc": [
+    "Xã Mỹ Lộc",
+    "Xã Phước Lâm",
+    "Xã Thuận Thành"
+   ]
+  },
+  "Xã Mỹ Quý": {
+   "Huyện Đức Huệ": [
+    "Xã Mỹ Quý Đông",
+    "Xã Mỹ Thạnh Bắc",
+    "Xã Mỹ Quý Tây"
+   ]
+  },
+  "Xã Mỹ Thạnh": {
+   "Huyện Thủ Thừa": [
+    "Xã Tân Thành",
+    "Xã Mỹ Lạc",
+    "Xã Mỹ Thạnh",
+    "Xã Bình An"
+   ]
+  },
+  "Xã Mỹ Yên": {
+   "Huyện Bến Lức": [
+    "Xã Mỹ Yên",
+    "Xã Long Hiệp",
+    "Xã Phước Lợi"
+   ]
+  },
+  "Xã Nhơn Hoà Lập": {
+   "Huyện Tân Thạnh": [
+    "Xã Nhơn Hòa Lập",
+    "Xã Tân Lập",
+    "Xã Nhơn Hòa"
+   ]
+  },
+  "Xã Nhơn Ninh": {
+   "Huyện Tân Thạnh": [
+    "Xã Tân Thành",
+    "Xã Tân Ninh",
+    "Xã Nhơn Ninh"
+   ]
+  },
+  "Xã Nhựt Tảo": {
+   "Huyện Thủ Thừa": [
+    "Thị trấn Thủ Thừa",
+    "Xã Nhị Thành"
+   ],
+   "Huyện Tân Trụ": [
+    "Xã Tân Bình",
+    "Xã Quê Mỹ Thạnh",
+    "Xã Lạc Tấn"
+   ]
+  },
+  "Xã Phước Lý": {
+   "Huyện Cần Giuộc": [
+    "Xã Phước Lý",
+    "Xã Long Thượng",
+    "Xã Phước Hậu"
+   ]
+  },
+  "Xã Phước Vĩnh Tây": {
+   "Huyện Cần Giuộc": [
+    "Xã Phước Vĩnh Tây",
+    "Xã Long An",
+    "Xã Long Phụng"
+   ]
+  },
+  "Xã Rạch Kiến": {
+   "Huyện Cần Đước": [
+    "Xã Long Trạch",
+    "Xã Long Khê",
+    "Xã Long Hòa"
+   ]
+  },
+  "Xã Thuận Mỹ": {
+   "Huyện Châu Thành": [
+    "Xã Thuận Mỹ",
+    "Xã Thanh Phú Long",
+    "Xã Thanh Vĩnh Đông"
+   ]
+  },
+  "Xã Thạnh Hoá": {
+   "Huyện Thạnh Hóa": [
+    "Thị trấn Thạnh Hóa",
+    "Xã Thủy Tây",
+    "Xã Thạnh An"
+   ]
+  },
+  "Xã Thạnh Lợi": {
+   "Huyện Bến Lức": [
+    "Xã Thạnh Lợi",
+    "Xã Lương Bình",
+    "Xã Thạnh Hòa"
+   ]
+  },
+  "Xã Thạnh Phước": {
+   "Huyện Thạnh Hóa": [
+    "Xã Thạnh Phước",
+    "Xã Thạnh Phú",
+    "Xã Thuận Nghĩa Hòa"
+   ]
+  },
+  "Xã Thủ Thừa": {
+   "Huyện Thủ Thừa": [
+    "Thị trấn Thủ Thừa",
+    "Xã Tân Thành",
+    "Xã Nhị Thành",
+    "Xã Bình Thạnh"
+   ]
+  },
+  "Xã Tuyên Bình": {
+   "Huyện Vĩnh Hưng": [
+    "Xã Thái Bình Trung",
+    "Xã Vĩnh Bình",
+    "Xã Vĩnh Thuận",
+    "Xã Tuyên Bình",
+    "Xã Tuyên Bình Tây"
+   ]
+  },
+  "Xã Tuyên Thạnh": {
+   "Thị xã Kiến Tường": [
+    "Xã Tuyên Thạnh",
+    "Xã Thạnh Hưng"
+   ],
+   "Huyện Tân Thạnh": [
+    "Xã Bắc Hòa"
+   ]
+  },
+  "Xã Tân Hưng": {
+   "Huyện Tân Hưng": [
+    "Thị trấn Tân Hưng",
+    "Xã Vĩnh Thạnh",
+    "Xã Vĩnh Lợi"
+   ]
+  },
+  "Xã Tân Long": {
+   "Huyện Thủ Thừa": [
+    "Xã Long Thạnh",
+    "Xã Long Thuận",
+    "Xã Tân Long"
+   ]
+  },
+  "Xã Tân Lân": {
+   "Huyện Cần Đước": [
+    "Xã Tân Lân",
+    "Xã Phước Đông"
+   ]
+  },
+  "Xã Tân Thạnh": {
+   "Huyện Tân Thạnh": [
+    "Thị trấn Tân Thạnh",
+    "Xã Kiến Bình",
+    "Xã Tân Bình",
+    "Xã Tân Hòa"
+   ]
+  },
+  "Xã Tân Trụ": {
+   "Huyện Tân Trụ": [
+    "Thị trấn Tân Trụ",
+    "Xã Bình Trinh Đông",
+    "Xã Bình Lãng",
+    "Xã Bình Tịnh"
+   ]
+  },
+  "Xã Tân Tây": {
+   "Huyện Thạnh Hóa": [
+    "Xã Thủy Đông",
+    "Xã Tân Tây",
+    "Xã Tân Đông"
+   ]
+  },
+  "Xã Tân Tập": {
+   "Huyện Cần Giuộc": [
+    "Xã Phước Vĩnh Đông",
+    "Xã Đông Thạnh",
+    "Xã Tân Tập"
+   ]
+  },
+  "Xã Tầm Vu": {
+   "Huyện Châu Thành": [
+    "Thị trấn Tầm Vu",
+    "Xã Phú Ngãi Trị",
+    "Xã Hiệp Thạnh",
+    "Xã Phước Tân Hưng"
+   ]
+  },
+  "Xã Vàm Cỏ": {
+   "Huyện Tân Trụ": [
+    "Xã Tân Phước Tây",
+    "Xã Đức Tân",
+    "Xã Nhựt Ninh"
+   ]
+  },
+  "Xã Vĩnh Châu": {
+   "Huyện Tân Hưng": [
+    "Xã Vĩnh Đại",
+    "Xã Vĩnh Châu A",
+    "Xã Vĩnh Bửu"
+   ]
+  },
+  "Xã Vĩnh Công": {
+   "Huyện Châu Thành": [
+    "Xã Bình Quới",
+    "Xã Hòa Phú",
+    "Xã Vĩnh Công"
+   ]
+  },
+  "Xã Vĩnh Hưng": {
+   "Huyện Vĩnh Hưng": [
+    "Thị trấn Vĩnh Hưng",
+    "Xã Khánh Hưng",
+    "Xã Thái Trị",
+    "Xã Vĩnh Trị",
+    "Xã Thái Bình Trung",
+    "Xã Vĩnh Bình",
+    "Xã Vĩnh Thuận"
+   ]
+  },
+  "Xã Vĩnh Thạnh": {
+   "Huyện Tân Hưng": [
+    "Xã Thạnh Hưng",
+    "Xã Hưng Thạnh",
+    "Xã Vĩnh Châu B"
+   ]
+  },
+  "Xã Đông Thành": {
+   "Huyện Đức Huệ": [
+    "Thị trấn Đông Thành",
+    "Xã Mỹ Thạnh Tây",
+    "Xã Mỹ Thạnh Đông",
+    "Xã Mỹ Bình"
+   ]
+  },
+  "Xã Đức Hoà": {
+   "Huyện Đức Hòa": [
+    "Thị trấn Đức Hòa",
+    "Xã Đức Hòa Hạ",
+    "Xã Hựu Thạnh"
+   ]
+  },
+  "Xã Đức Huệ": {
+   "Huyện Đức Huệ": [
+    "Xã Bình Thành",
+    "Xã Bình Hòa Bắc",
+    "Xã Bình Hòa Nam"
+   ]
+  },
+  "Xã Đức Lập": {
+   "Huyện Đức Hòa": [
+    "Xã Đức Lập Hạ",
+    "Xã Mỹ Hạnh Bắc",
+    "Xã Đức Hòa Thượng"
+   ]
+  },
+  "Phường Khánh Hậu": {
+   "Thành phố Tân An": [
+    "Phường Tân Khánh",
+    "Xã Lợi Bình Nhơn",
+    "Phường Khánh Hậu"
+   ]
+  },
+  "Phường Long An": {
+   "Thành phố Tân An": [
+    "Phường 5",
+    "Phường 4",
+    "Phường 1",
+    "Phường 3",
+    "Phường 6",
+    "Xã Hướng Thọ Phú"
+   ],
+   "Huyện Thủ Thừa": [
+    "Xã Bình Thạnh"
+   ]
+  },
+  "Phường Tân An": {
+   "Thành phố Tân An": [
+    "Phường 7",
+    "Xã Nhơn Thạnh Trung",
+    "Xã Bình Tâm",
+    "Xã An Vĩnh Ngãi"
+   ]
+  }
+ },
+ "nguon_ten_cu": "vietnamadminunits (sapnhap.bando.com.vn + danhmuchanhchinh.gso.gov.vn), NQ 1685/NQ-UBTVQH15",
+ "seo": {
+  "h2": "Lắp mạng FPT Tây Ninh: bảng giá theo phường, xã và cách đăng ký",
+  "tom_tat": "Lắp mạng FPT ở Tây Ninh (gồm cả Long An cũ) có gói Internet Sky từ 190.000đ/tháng, Combo Sky V.VIP 239.000đ/tháng. Tây Ninh cũ và Long An cũ dùng chung bảng giá, riêng 6 phường trung tâm có giá Sky 200.000đ, nên cần chọn đúng phường, xã để xem giá. Khi đăng ký chỉ đóng phí hoà mạng 300.000đ, công lắp đặt không tính phí, không đặt cọc, có modem WiFi 6. Tuỳ khu vực, có mạng ngay trong ngày hoặc trong 24 giờ. Gọi hoặc nhắn Zalo 0933 000 870 để kiểm tra hạ tầng và hẹn lịch lắp.",
+  "mo_dau": "Từ 01/07/2025, tỉnh Tây Ninh sáp nhập cùng tỉnh Long An, giữ tên Tây Ninh. Khách ở Tân Ninh, Hoà Thành, Trảng Bàng, Gò Dầu hay Tân An, Bến Lức, Đức Hoà, Cần Giuộc thường hỏi giá cước FPT ở vùng mình có khác vùng khác không, phường, xã mới của mình là phường, xã nào. Bài này tổng hợp giá từng gói, chi phí ban đầu, thủ tục và cách chọn gói, để anh/chị nắm rõ trước khi đăng ký lắp mạng FPT Tây Ninh.",
+  "gia_h3": "Giá lắp mạng FPT ở Tây Ninh cũ và Long An cũ có khác nhau không?",
+  "gia_intro": "Tây Ninh cũ và Long An cũ dùng chung một bảng giá; chỉ 6 phường trung tâm có giá gói Internet Sky cao hơn 10.000đ. Bảng dưới là cước tháng của các gói phổ biến theo bảng giá FPT Telecom hiện tại:",
+  "nhan_nhom": {
+   "N16": "6 phường trung tâm",
+   "N16B": "6 phường trung tâm"
+  },
+  "ghi_chu_gia": "Giá cập nhật 12/2026 theo bảng giá FPT Telecom, có thể thay đổi theo chương trình từng thời điểm. 6 phường có giá Sky 200.000đ: Tân Ninh, Long Hoa, Trảng Bàng (Tây Ninh cũ) và Tân An, Khánh Hậu, Long An (Long An cũ). Gói Sky An Tâm 7 tặng camera và gói Wi-Fi 7 SpeedX1 ở Tây Ninh hiện báo giá theo từng địa chỉ. Chọn đúng phường, xã ở bảng giá phía trên để xem đủ các gói tại địa chỉ của anh/chị.",
+  "phuong": [
+   "Sau sáp nhập, tìm phường, xã của mình ở đâu?",
+   "Tây Ninh hiện có 96 đơn vị hành chính cấp xã, gồm 14 phường và 82 xã. Trên bảng giá phía trên, ô Tây Ninh gồm các phường, xã thuộc TP. Tây Ninh, thị xã Hoà Thành, thị xã Trảng Bàng và các huyện Tân Biên, Tân Châu, Dương Minh Châu, Châu Thành, Gò Dầu, Bến Cầu cũ. Ô Long An gồm TP. Tân An, thị xã Kiến Tường và các huyện Bến Lức, Đức Hoà, Đức Huệ, Cần Giuộc, Cần Đước, Châu Thành, Tân Trụ, Thủ Thừa, Thạnh Hoá, Tân Thạnh, Mộc Hoá, Vĩnh Hưng, Tân Hưng cũ.",
+   "Ô chọn phường nhận cả tên cũ: gõ \"Trảng Bàng\" sẽ ra các phường Trảng Bàng, An Tịnh, Gia Lộc, Gò Dầu; gõ \"Tân An\" sẽ ra các phường Tân An, Khánh Hậu, Long An; gõ \"Bến Lức\" sẽ ra các xã Bến Lức, Thạnh Lợi, Lương Hoà, Bình Đức, Mỹ Yên. Không tìm thấy địa chỉ thì gọi hoặc nhắn Zalo {TEL}, em tra giúp."
+  ],
+  "faq": [
+   [
+    "Giá mạng FPT ở Long An cũ (Tân An, Bến Lức, Đức Hoà) có giống Tây Ninh cũ không?",
+    "Giống. Cả Tây Ninh cũ và Long An cũ đều có Internet Sky 190.000đ/tháng (200.000đ ở 6 phường trung tâm), Sky F1 220.000đ/tháng, Combo Sky V.VIP 239.000đ/tháng, F-Game 250.000đ/tháng. Chọn phường, xã ở bảng giá phía trên để xem đủ các gói tại địa chỉ của anh/chị."
+   ],
+   [
+    "Phường nào ở Tây Ninh có giá Internet Sky 200.000đ?",
+    "Theo bảng giá FPT Telecom, 6 phường Tân Ninh, Long Hoa, Trảng Bàng (Tây Ninh cũ) và Tân An, Khánh Hậu, Long An (Long An cũ) áp dụng giá Internet Sky 200.000đ/tháng; các gói khác giữ nguyên giá. Các phường, xã còn lại như Hoà Thành, Gò Dầu, Ninh Thạnh, Kiến Tường, Bến Lức, Cần Giuộc là 190.000đ/tháng."
+   ],
+   [
+    "Ở chung cư tại Tây Ninh lắp mạng FPT như thế nào?",
+    "Tây Ninh không nhiều chung cư, nên anh/chị báo tên toà nhà để em kiểm tra toà nhà đã có hạ tầng FPT chưa. Lắp mạng ở chung cư áp dụng hình thức trả trước 6 tháng. Gọi hoặc nhắn Zalo {TEL} để em báo giá đúng gói tại toà nhà."
+   ]
+  ],
+  "faq_ha_tang": "Các phường, xã có trong ô chọn phường ở bảng giá phía trên, từ Tân Ninh, Hoà Thành, Trảng Bàng đến Tân An, Đức Hoà, Cần Đước hay xã xa như Tân Hưng, Vĩnh Hưng, Tân Châu, đều đã có hạ tầng cáp quang FPT. Để biết chính xác tại nhà mình, anh/chị gọi hoặc nhắn Zalo {TEL} báo địa chỉ, em kiểm tra và hẹn khảo sát.",
+  "ket": "Cần lắp mạng FPT ở Tây Ninh, từ Tân Ninh, Hoà Thành, Trảng Bàng, Gò Dầu đến Tân An, Bến Lức, Đức Hoà, Cần Giuộc: gọi hoặc nhắn Zalo {TEL} để kiểm tra hạ tầng và được báo giá đúng địa chỉ, tư vấn miễn phí."
+ }
+}
