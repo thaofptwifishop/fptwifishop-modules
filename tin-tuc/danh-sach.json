@@ -47,5 +47,13 @@
     "url": "/lap-mang-fpt-hoi-nghia",
     "status": "Bài cũ 24/12/2025 đang lên top. Thân bài + mô tả viết lại, Claude dán 05/12/2026 (id 246320), GIỮ tiêu đề cũ. Schema Service như trang tỉnh. Giá {GIA:} nhóm N12 = phường Bình Cơ.",
     "giu_tieu_de": true
+  },
+  {
+    "file": "fpt-ra-mat-goi-cuoc-speedx-wi-fi-7.html",
+    "title": "FPT SpeedX: Gói cước Wi-Fi 7, giá và cách chọn gói phù hợp",
+    "desc": "FPT SpeedX dùng cáp quang XGS-PON và modem Wi-Fi 7, tốc độ đối xứng 1Gbps đến 10Gbps. Xem giá gói SpeedX1 tại TP.HCM, thiết bị đi kèm và cách chọn gói.",
+    "keyword": "FPT SpeedX",
+    "url": "/fpt-ra-mat-goi-cuoc-speedx-wi-fi-7",
+    "status": "Thao viết bằng Light AI 05/12 (3 ảnh); Claude sửa + chèn giá Wi-Fi 7 TP.HCM 05/12."
   }
 ]
