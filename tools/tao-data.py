@@ -14,7 +14,9 @@ from collections import Counter, OrderedDict as O
 R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 a = sys.argv[1:]
 opt = lambda k, d=None: a[a.index(k) + 1] if k in a else d
-slug = a[0]
+BGF_MA = {'hue': 'thua-thien-hue'}
+slug = {v: k for k, v in BGF_MA.items()}.get(a[0], a[0])
+ma_bgf = BGF_MA.get(slug, slug)
 LAP = opt('--lap')
 if LAP not in ('trong_ngay', '24h', 'hen_lich'):
     sys.exit('--lap trong_ngay | 24h | hen_lich')
@@ -44,12 +46,12 @@ def short(p):
 
 
 m = re.search(r'class="bgf__prov[^"]*" data-code="%s" data-value="([^"]+)"><span class="bgf__prov-name[^"]*">([^<]*)</span>'
-              r'<span class="bgf__prov-note[^"]*">[^<]*</span><span class="bgf__prov-wards">([^<]*)' % re.escape(slug), t)
+              r'<span class="bgf__prov-note[^"]*">[^<]*</span><span class="bgf__prov-wards">([^<]*)' % re.escape(ma_bgf), t)
 if not m:
-    sys.exit('khong thay tinh %s tren /bang-gia-fpt' % slug)
+    sys.exit('khong thay tinh %s tren /bang-gia-fpt (them vao BGF_MA neu ma khac ten tinh)' % ma_bgf)
 DEF, TEN, wards = m.group(1), H.unescape(m.group(2)), H.unescape(m.group(3)).split(';')
 over = O()
-for g, ws in re.findall(r'class="bgf__over[^"]*" data-code="%s" data-value="([^"]+)">([^<]*)' % re.escape(slug), t):
+for g, ws in re.findall(r'class="bgf__over[^"]*" data-code="%s" data-value="([^"]+)">([^<]*)' % re.escape(ma_bgf), t):
     for w in H.unescape(ws).split(';'):
         over[w] = g
 labels = {c: H.unescape(x) for c, x in re.findall(r'class="bgf__group[^"]*" data-code="([^"]+)">([^<]*)', t)}
@@ -103,9 +105,8 @@ def gname(p, g):
     base = short(p) + (' cũ' if merged else '')
     if g == DEF:
         return base
-    lb = labels.get(g, g).split('–')[-1].strip()
-    sk = re.search(r'SKY (\d+)k', lb, re.I)
-    return base + ' - ' + ('Sky %sk' % sk.group(1) if sk else lb)
+    sky = gia(g).get('SKY')
+    return base + ' - ' + ('Sky %dk' % (sky // 1000) if sky else labels.get(g, g).split('·')[-1].strip())
 
 
 nhom, vung, letters = O(), [], ['', 'B', 'C', 'D', 'E']
@@ -134,10 +135,11 @@ lap_txt = {'trong_ngay': 'lắp trong ngày, ', '24h': 'lắp trong ngày hoặc
 gom = (', gồm cả ' + ' và '.join(cu_names)) if merged else ''
 nn = O()
 for g in O.fromkeys(over.values()):
-    n = sum(1 for w in wards if over.get(w) == g)
+    ws = [w for w in wards if over.get(w) == g]
+    lab = ('%d phường trung tâm' if all(w.startswith('Phường') for w in ws) else '%d phường, xã') % len(ws)
     for code, grp in nhom.items():
         if grp.get('ma_bgf', code) == g and ' - ' in grp['ten']:
-            nn[code] = '%d phường trung tâm' % n
+            nn[code] = lab
 TODO = 'TODO'
 D = O(slug=slug, ten=TEN_N, ten_ngan=TEN_N, ten_hanh_chinh=HC,
       metatitle='Lắp Mạng FPT %s – Giá Theo Phường, %s' % (TEN_N, {'trong_ngay': 'Lắp Trong Ngày', '24h': 'Có Mạng Trong 24 Giờ', 'hen_lich': 'Đăng Ký Nhanh'}[LAP]),
