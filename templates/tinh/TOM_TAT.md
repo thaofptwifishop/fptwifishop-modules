@@ -1,10 +1,18 @@
-# TRANG TỈNH /lap-mang-fpt-<tinh> – tóm tắt để làm tiếp (04/12/2026, 17:10)
+# TRANG TỈNH /lap-mang-fpt-<tinh> – tóm tắt để làm tiếp (05/12/2026, 10:00)
 
 ---- COPY TỪ ĐÂY VÀO CHAT MỚI ----
-kết nối repo. Làm tiếp trang tỉnh /lap-mang-fpt-ho-chi-minh.
-Đọc trước: templates/tinh/TOM_TAT.md và README.md trong repo (không cần đọc lại chat cũ).
-Hôm nay làm: <ghi việc trong "Việc tiếp theo", kèm trả lời nếu việc đó đang chờ mình>
+kết nối repo. Làm trang tỉnh /lap-mang-fpt-<tinh>.
+Đọc trước: templates/tinh/TOM_TAT.md, templates/tinh/HOI_TINH.md, README.md trong repo (không đọc lại chat cũ).
+Trang Light: https://fptwifishop.vn/EditViewLight?url=lap-mang-fpt-<tinh> (đã nhân bản từ trang tỉnh khác)
+Phiếu hỏi (HOI_TINH.md): <trả lời 10 câu, hoặc để Claude hỏi>
+Hôm nay làm: <việc>
 ---- HẾT ----
+
+## Đã xong (05/12)
+- 3 trang: /lap-mang-fpt-ho-chi-minh, /lap-mang-fpt-dong-nai, /lap-mang-fpt-lam-dong — `trang-tinh.py` báo khớp hết. Còn chờ Thao: og:image cả 3 trang; Lâm Đồng thêm metatitle có dấu + mô tả trang (= `mo_ta`).
+- Quy trình nhanh: nhân bản trang → phiếu hỏi → data (`dong-bo-gia.py --nguon bgf.html --ghi`) → build → `__dang([...], SHA)` (không bấm chuột) → `__headFile` → `trang-tinh.py` trên Mac (`cd ~/repo && git pull -q && python3 tools/trang-tinh.py <tinh>`).
+- Cloud không tải được fptwifishop.vn: tải /bang-gia-fpt trên Mac (curl) → chép vào thư mục Google Ads/tam → stage sang cloud.
+- Tỉnh không lắp trong ngày: hero.h1 riêng, quy-trinh + vi-sao-chon bản riêng trong modules/<slug>/ (xem Lâm Đồng). Bài SEO sinh bằng script `tools/seo/seo-<tinh>.py` (mẫu: seo-lam-dong.py).
 
 ## Đã chốt
 - Schema head và câu FAQ của trang tỉnh: Thao duyệt sẵn (05/12) → sinh xong thì dán luôn, không cần hỏi lại.
