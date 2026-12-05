@@ -17,3 +17,4 @@
 - 04/12 17:10: bài SEO cop450 mục chi phí thêm phí hoà mạng Wi-Fi 7 750k + modem Wi-Fi 7; giữ "100 thiết bị" ở cop470.
 - 05/12: Đồng Nai cop474 Wi-Fi 7 đổi sang vị trí Đồng Nai (2 vùng), 4 gói Gọi báo giá.
 - 05/12: Đồng Nai dán schema head (Service, Breadcrumb, FAQPage 8 câu) vào Mã Code Riêng.
+- 05/12: thêm tools/trang-tinh.py (kiểm trang thật vs repo), light-tools __sel/__dang (dán không bấm chuột), phiếu HOI_TINH.md.
