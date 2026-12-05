@@ -812,7 +812,7 @@
   "tu_khoa_chinh": "đăng nhập modem FPT",
   "ads": false,
   "sitemap": false,
-  "quet": "chua quet / khong thay lan quet cuoi",
+  "robots": "index,follow",
   "sua_tay": []
  },
  {
@@ -823,7 +823,7 @@
   "tu_khoa_chinh": "đổi tên WiFi FPT",
   "ads": false,
   "sitemap": false,
-  "quet": "chua quet / khong thay lan quet cuoi",
+  "robots": "index,follow",
   "sua_tay": []
  },
  {
@@ -2030,7 +2030,7 @@
   "tu_khoa_chinh": "khuyến mãi FPT",
   "ads": false,
   "sitemap": false,
-  "quet": "chua quet / khong thay lan quet cuoi",
+  "robots": "index,follow",
   "sua_tay": []
  },
  {
@@ -3591,7 +3591,7 @@
   "tu_khoa_chinh": "reset modem FPT",
   "ads": false,
   "sitemap": false,
-  "quet": "chua quet / khong thay lan quet cuoi",
+  "robots": "index,follow",
   "sua_tay": []
  },
  {
