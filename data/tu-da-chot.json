@@ -1,0 +1,4 @@
+{
+ "_ghi_chu": "Tên riêng/thuật ngữ đã kiểm, check-bai.js không báo 'tên lạ'. Tên gói, thiết bị, khuyến mãi lấy thêm từ templates/tinh/*.json, data/chung.json, data/modem-*.json. Thêm tên mới vào đây chỉ sau khi Thao xác nhận.",
+ "tu": ["FPT", "FPT Telecom", "WiFi", "Wi-Fi", "Hi FPT", "FPT Play", "XGS-PON", "GPON", "PON", "MLO", "Multi-Link Operation", "4K-QAM", "QAM", "IEEE", "802.11be", "LAN", "CCCD", "TV", "Zalo", "TP.HCM", "Gbps", "Mbps", "GHz", "SSID", "Ethernet", "IP", "DNS", "OTT", "AI", "Cloud", "Mesh", "Access Point", "SpeedX", "SpeedX2", "SpeedX10", "4K", "PC", "USB", "Speedtest", "Ngoại Hạng Anh", "FA Cup", "V.VIP", "VIP"]
+}

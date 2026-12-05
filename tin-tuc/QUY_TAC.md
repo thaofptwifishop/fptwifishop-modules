@@ -4,11 +4,17 @@ Bản gốc đầy đủ (kỹ năng dán vào Light): Mac `Desktop/viet bai tin
 Bài là hướng dẫn, không phải trang bán hàng. Xưng "bạn". Mỗi bài 1 file HTML, dán nguyên khối vào nội dung Light.
 
 ## Quy trình
+0. Chọn đề tài: `python3 tools/trang.py kiem "<từ khoá>"` → có trang ≥80% trùng thì báo Thao trước (sửa bài cũ / đặt link qua lại thay vì viết mới). check-bai.js cũng tự nhắc.
 1. Thêm bài vào `danh-sach.json` (file, title, desc, keyword, url, status).
 2. Viết `bai/<slug>.html`. Chỗ ảnh để `<!-- ẢNH n -->`; báo Thao số ảnh cho Light tự tạo, ô "Yêu cầu về ảnh" để trống.
 3. `node tools/check-bai.js tin-tuc/bai/<slug>.html` → sửa hết LỖI, xem NHẮC.
 4. Báo cáo Lighthouse: `node tools/lighthouse.js <file1> [file2]`. Không đọc file báo cáo trực tiếp.
 5. Commit + push. Luôn lưu thêm file HTML vào Mac `~/Desktop/viet bai tin tuc/` (device_bash/device_commit_files; chưa gắn thư mục thì nhắc Thao gắn). Tiêu đề + mô tả gửi riêng trong chat.
+
+## Sửa bài Thao viết bằng Light AI (có ảnh sẵn)
+1. Mac: `curl -s https://fptwifishop.vn/<slug> -o "~/Desktop/viet bai tin tuc/tam/<slug>.html"` → stage → `python3 tools/lay-bai.py <file>` → `tin-tuc/nguon/<slug>.html` đúng nội dung Light (ảnh, ALT giữ nguyên) + dòng trong danh-sach.json.
+2. `node tools/check-bai.js tin-tuc/nguon/<slug>.html`: xem "Tên lạ" (AI hay tự thêm tên gói/thiết bị/tính năng) và "Tên gói combo thiếu chữ Combo" → bỏ hoặc hỏi Thao; đúng thì thêm `data/tu-da-chot.json`.
+3. Sửa theo quy tắc dưới, chèn giá bằng thẻ, ghi title/desc/keyword mới vào danh-sach.json → build → check → dán (`__baiDan` tự đổi cả Tên bài, Tiêu đề SEO, Mô tả theo danh-sach.json).
 
 ## Văn phong
 - Câu ≤20 chữ, 1 ý. Đoạn ≤2 câu, ≤40 chữ. Mở bài ≤50 chữ, câu đầu trả lời thẳng tiêu đề.
@@ -35,7 +41,8 @@ Bài là hướng dẫn, không phải trang bán hàng. Xưng "bạn". Mỗi b�
 ## Dán bài lên Light (1 lệnh, đã chạy 05/12 bài Hội Nghĩa id 246320)
 1. Commit + push bài, lấy SHA đầy đủ.
 2. Trình duyệt: mở `https://fptwifishop.vn/Light1Product/ManageProduct?type=blog&categoryID=0&take=100&nameSort=createDateDESC&name=<slug>`. Ô tìm kiếm lọc theo TÊN bài: nếu tên đã đổi khác slug thì `name=<1 từ trong tên>` (vd `name=SpeedX`), `__baiDan` vẫn tìm đúng dòng theo link /<slug>.
-3. 1 lệnh JS: nạp light-tools theo SHA (`eval(await (await fetch(raw/<SHA>/tools/light-tools.js)).text())`) → `await __baiDan('<slug>', SHA, {moTa:'...'})` (bỏ moTa nếu không đổi mô tả). Kết quả `live:true, h1:1, desc:true` là xong; tự sao lưu bản cũ, tự đồng ý hộp "lưu thay đổi".
+3. 1 lệnh JS: nạp light-tools theo SHA (`eval(await (await fetch(raw/<SHA>/tools/light-tools.js)).text())`) → `await __baiDan('<slug>', SHA)` — Tên bài + Tiêu đề SEO = `title`, Mô tả + Meta mô tả = `desc` trong danh-sach.json (ghi đè riêng: `{ten, tieuDeSeo, moTa}`). Kết quả `live, h1ok, titleOk, desc, faqSchema` đều true là xong; tự sao lưu bản cũ (nội dung + tên + mô tả), tự đồng ý hộp "lưu thay đổi". Bài không có trong danh sách tìm kiếm → lệnh tự tìm theo H1 rồi báo chạy lại.
+- build-bai.py tự thêm schema FAQPage từ mục "Câu hỏi thường gặp" (bỏ qua nếu nguồn đã có FAQPage).
 - Hoàn tác: mở form Sửa của bài → `__baiUndo('<slug>')`.
 - Không chụp màn hình, không bấm chuột; chỉ xem thêm khi kết quả báo lỗi.
 

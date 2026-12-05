@@ -5,6 +5,7 @@
 #   {GIA:<MA>@<tinh>/<noi>}         price at <noi> = group code (N13) or ward (phuong-tan-dinh | tan-dinh | Tân Định)
 #   {GIASO:...}                     same, plain number (schema)
 #   {BANG_GIA:<tinh>:<nhom>[:<noi>]} static price table, nhom = internet | combo | game | doanh-nghiep
+#   FAQPage schema: appended automatically from H2 "Câu hỏi thường gặp" + H3/<p> (skipped if the source already has FAQPage)
 #   {THE_WIFI7:<tinh>[:<noi>]}      4 static Wi-Fi 7 cards (templates/tinh/wifi7.json), call + Zalo buttons
 import glob
 import html
@@ -154,6 +155,23 @@ def the_wifi7(arg):
     return '<!--wf7--><div class="bai-wf7" style="display:flex;flex-wrap:wrap;gap:20px;justify-content:center;margin:20px 0;">%s</div><!--/wf7-->' % ''.join(out)
 
 
+def faq_schema(h):
+    if '"FAQPage"' in h:
+        return ''
+    m = re.search(r'<h2[^>]*>\s*Câu hỏi thường gặp\s*</h2>(.*?)(?=<h2|$)', h, re.S)
+    if not m:
+        return ''
+    txt = lambda x: re.sub(r'\s+', ' ', html.unescape(re.sub(r'<[^>]+>', ' ', x))).strip()
+    qa = []
+    for q, a in re.findall(r'<h3[^>]*>(.*?)</h3>(.*?)(?=<h3|$)', m.group(1), re.S):
+        ans = ' '.join(txt(p) for p in re.findall(r'<p[^>]*>(.*?)</p>', a, re.S))
+        if txt(q) and ans:
+            qa.append({'@type': 'Question', 'name': txt(q), 'acceptedAnswer': {'@type': 'Answer', 'text': ans}})
+    if not qa:
+        return ''
+    return '\n<script type="application/ld+json">%s</script>' % json.dumps({'@context': 'https://schema.org', '@type': 'FAQPage', 'mainEntity': qa}, ensure_ascii=False)
+
+
 def build(src):
     s = open(src, encoding='utf-8').read()
     loi = []
@@ -179,6 +197,7 @@ def build(src):
     out = re.sub(r'\{THE_WIFI7:([^}]+)\}', sub('THE_WIFI7', the_wifi7), out)
     out = re.sub(r'\{GIA:([^}]+)\}', sub('GIA', one(money)), out)
     out = re.sub(r'\{GIASO:([^}]+)\}', sub('GIASO', one(str)), out)
+    out = out.rstrip('\n') + faq_schema(out) + '\n'
     loi += ['the chua ho tro: ' + x for x in re.findall(r'\{[A-Z_]+:[^}]*\}', out) if not x.startswith(('{GIA:', '{GIASO:', '{BANG_GIA:', '{THE_WIFI7:'))]
     ts = set(m.split('/')[0].strip() for m in re.findall(r'\{GIA(?:SO)?:[^}@]+@([^}]+)\}', s))
     ts |= set(m.strip() for m in re.findall(r'\{(?:BANG_GIA|THE_WIFI7):([^:}]+)', s))

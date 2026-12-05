@@ -6,6 +6,20 @@ const { CHUNG, lech } = require('./check-chung');
 
 const ROOT = path.resolve(__dirname, '..');
 const LIST = JSON.parse(fs.readFileSync(path.join(ROOT, 'tin-tuc/danh-sach.json'), 'utf8'));
+const TU = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/tu-da-chot.json'), 'utf8')).tu;
+const KNOWN = ['data/chung.json', 'templates/tinh/cards.json', 'templates/tinh/wifi7.json', 'templates/tinh/antam.json', 'data/modem-fpt-ax3000cv2.json', 'data/modem-fpt-ax3000hv2.json']
+  .map(f => fs.readFileSync(path.join(ROOT, f), 'utf8')).join('\n') + '\n' + TU.join('\n');
+function tenLa(t) {
+  const tok = t.match(/[A-Za-z0-9][A-Za-z0-9.+-]*[A-Za-z0-9]/g) || [];
+  const odd = tok.filter(w => (/[A-Z].*[A-Z]/.test(w) || /[A-Za-z]\d|\d[A-Za-z]/.test(w)) && !/^\d+([.,]\d+)?(Gbps|Mbps|GHz|GB|MB|Mb|k|K|h|H)$/.test(w) && !KNOWN.includes(w));
+  const combo = (t.match(/(?<!Combo )\b(SpeedX\d+|Sky|Meta|Giga)( F\d)? V\.VIP/g) || []);
+  return { odd: [...new Set(odd)], combo: [...new Set(combo)] };
+}
+function trungChuDe(meta) {
+  if (!meta.keyword) return [];
+  const r = require('child_process').spawnSync('python3', [path.join(ROOT, 'tools/trang.py'), 'kiem', meta.keyword], { encoding: 'utf8' });
+  return (r.stdout || '').split('\n').map(l => l.match(/^\s*(\d+)%\s+\S+\s+(\S+)/)).filter(m => m && +m[1] >= 80 && m[2] !== meta.url).map(m => m[2]);
+}
 const LINKS = ['/lap-mang-fpt', '/cac-goi-mang-fpt', '/goi-cuoc-fpt-gia-re', '/khuyen-mai-lap-mang-fpt', '/lap-dat-fpt-play',
   '/lap-dat-camera-fpt', '/mang-fpt-cham-phai-lam-sao', '/doi-mat-khau-wifi-fpt', '/den-modem-fpt-bao-loi-y-nghia-tung-mau',
   '/cach-kiem-tra-goi-cuoc-fpt', '/cach-khieu-nai-mang-fpt', '/hi-fpt', '/mo-hinh-nha', '/so-sanh-fpt-viettel-binh-duong'];
@@ -71,7 +85,8 @@ function check(file) {
   const faq = html.match(/<h2[^>]*>\s*Câu hỏi thường gặp\s*<\/h2>\s*<(\w+)/);
   if (!faq) warn.push('Thiếu H2 "Câu hỏi thường gặp"');
   else if (faq[1] !== 'h3') err.push('Dưới H2 FAQ không vào thẳng H3');
-  if (faq && (h3.length < 4 || h3.length > 5)) warn.push(`FAQ có ${h3.length} câu (cần 4–5)`);
+  const faqQ = faq ? (html.split(/<h2[^>]*>\s*Câu hỏi thường gặp\s*<\/h2>/)[1].split(/<h2/)[0].match(/<h3/g) || []).length : 0;
+  if (faq && (faqQ < 4 || faqQ > 5)) warn.push(`FAQ có ${faqQ} câu (cần 4–5)`);
 
   const hrefs = [...html.matchAll(/href="([^"]+)"/g)].map(m => m[1]);
   const internal = hrefs.filter(h => h.startsWith('/'));
@@ -105,6 +120,11 @@ function check(file) {
   if (nodau) warn.push('Viết sai/không dấu: ' + [...new Set(nodau)].join(', ') + ' (đúng: lắp mạng FPT, WiFi)');
   if (/\bfpt\b/.test(body.replace(/https?:\S+/g, ''))) warn.push('Có chữ "fpt" viết thường');
   lech(html).forEach(x => warn.push('Lệch data/chung.json — ' + x));
+  const la = tenLa(body);
+  if (la.odd.length) warn.push('Tên lạ chưa có trong dữ liệu đã chốt (hỏi Thao, đúng thì thêm data/tu-da-chot.json): ' + la.odd.join(', '));
+  if (la.combo.length) warn.push('Tên gói combo thiếu chữ "Combo": ' + la.combo.join(', '));
+  const tr = trungChuDe(meta);
+  if (tr.length) warn.push('Trang cùng chủ đề "' + meta.keyword + '" (đặt link qua lại / tránh viết trùng): ' + tr.slice(0, 6).join(', '));
   for (const m of html.matchAll(/<img[^>]*>/g)) {
     const alt = (m[0].match(/alt="([^"]*)"/) || [])[1];
     if (!alt) err.push('Ảnh thiếu alt'); else if ([...alt].length > 125) warn.push('Alt quá 125 ký tự');
