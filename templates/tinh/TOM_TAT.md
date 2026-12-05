@@ -7,6 +7,7 @@ Hôm nay làm: <ghi việc trong "Việc tiếp theo", kèm trả lời nếu vi
 ---- HẾT ----
 
 ## Đã chốt
+- Schema head và câu FAQ của trang tỉnh: Thao duyệt sẵn (05/12) → sinh xong thì dán luôn, không cần hỏi lại.
 - 1 trang TP.HCM `/lap-mang-fpt-ho-chi-minh`, ô chọn phường gồm TP.HCM cũ + Bình Dương cũ + Vũng Tàu cũ (không làm trang Bình Dương riêng). Mẫu URL cố định `/lap-mang-fpt-{tinh}`.
 - Trang nhân bản từ /lap-mang-fpt trong Light, giữ các module chung, chỉ thay module khác. Làm 1 module/lần.
 - Giá ghi thẳng vào từng trang, KHÔNG tải trực tiếp từ /bang-gia-fpt (Thao xác nhận lại 04/12). Thao đổi giá trên /bang-gia-fpt rồi nói "đồng bộ giá TP.HCM" → `python3 tools/dong-bo-gia.py data/tinh-ho-chi-minh.json` (báo lệch) → `--ghi` → build.py → __ghPut cop464. 04/12 14:30: 60 giá khớp, 0 lệch (chỉ Sky An Tâm 7 chưa có trên /bang-gia-fpt).
@@ -49,7 +50,7 @@ Hôm nay làm: <ghi việc trong "Việc tiếp theo", kèm trả lời nếu vi
 ## Trang /lap-mang-fpt-dong-nai (05/12)
 - Nhân bản từ TP.HCM, cop471–489 (cùng thứ tự TP.HCM: 471 banner, 472 hero, 473 bảng giá, 474 Wi-Fi 7, 475 An Tâm, 476 quy trình, 477 SEO, 478 Để lại số, 479 vì sao chọn, 483 thiết bị, 484 footer, 485 Bé AI, 486/487 popup Zalo/Gọi, 488/489 nút nổi/thanh mobile). Data `data/tinh-dong-nai.json`: 2 vùng N6 Đồng Nai cũ / N6B Bình Phước cũ (cùng giá).
 - Wi-Fi 7 cop474 (05/12, Thao giữ module, đổi vị trí sang Đồng Nai): `wifi7_bao_gia: true` → cả 4 gói "Gọi báo giá" (thống nhất với SpeedX1 "Gọi báo giá" ở cop473). Muốn hiện giá: bỏ cờ, `dong-bo-gia.py --ghi`, build_wifi7.py, dán lại.
-- Còn thiếu: schema head riêng (`head/lap-mang-fpt-dong-nai.html`, FAQ 8 câu) chưa dán vào Mã Code Riêng; og:image (Thao).
+- Schema head (Service + Breadcrumb + FAQPage 8 câu) đã dán Mã Code Riêng 05/12. Còn thiếu: og:image (Thao).
 
 ## Việc tiếp theo
 1. Ảnh Internet Lux 800: CHỜ Thao up ảnh (vd /Files/224/tin-tuc/bang-gia-lux-800.webp) rồi gửi đường dẫn → thêm `img` vào thẻ `LUX 800` trong cards.json → build.py → dán cop464. (/bang-gia-fpt cũng chưa có ảnh Lux 800; thẻ Lux 500 ở đó ghi cao 380, ảnh thật 528×426.)
