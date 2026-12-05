@@ -81,7 +81,8 @@
     "Xã Tân Phú",
     "Xã Tân Thành",
     "Xã Tân Đông"
-   ]
+   ],
+   "tinh_cu": "Tỉnh Tây Ninh"
   },
   "N16": {
    "ten": "Tây Ninh cũ - Sky 200k",
@@ -102,7 +103,8 @@
     "Phường Long Hoa",
     "Phường Trảng Bàng",
     "Phường Tân Ninh"
-   ]
+   ],
+   "tinh_cu": "Tỉnh Tây Ninh"
   },
   "N11B": {
    "ten": "Long An cũ",
@@ -178,7 +180,8 @@
     "Xã Đức Hoà",
     "Xã Đức Huệ",
     "Xã Đức Lập"
-   ]
+   ],
+   "tinh_cu": "Tỉnh Long An"
   },
   "N16B": {
    "ten": "Long An cũ - Sky 200k",
@@ -200,7 +203,8 @@
     "Phường Khánh Hậu",
     "Phường Long An",
     "Phường Tân An"
-   ]
+   ],
+   "tinh_cu": "Tỉnh Long An"
   }
  },
  "goi_bao_gia": [

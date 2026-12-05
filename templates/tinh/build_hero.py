@@ -25,9 +25,12 @@ sky = [g['gia']['SKY'] for g in D['nhom'].values() if g['gia'].get('SKY')]
 if not sky:
     sys.exit('no SKY price in data')
 
+TT = D.get('thong_tin', {})
+LAP = TT.get('lap') or ('trong_ngay' if TT.get('lap_trong_ngay', True) else 'hen_lich')
+H1 = {'trong_ngay': ' – Có Mạng Ngay Trong Ngày', '24h': ' – Có Mạng Trong Ngày Hoặc 24 Giờ', 'hen_lich': ' – Giá Theo Phường, Đăng Ký Nhanh'}
 hero = open(os.path.join(T, 'hero.html'), encoding='utf-8').read()
 hero = (hero.replace('{{TAG}}', E(H.get('tag', 'Đăng ký Internet FPT • ' + D['ten'])))
-        .replace('{{H1}}', E(H.get('h1', 'Lắp Mạng FPT ' + D.get('ten_ngan', D['ten']) + ' – Có Mạng Ngay Trong Ngày')))
+        .replace('{{H1}}', E(H.get('h1', 'Lắp Mạng FPT ' + D.get('ten_ngan', D['ten']) + H1[LAP])))
         .replace('{{GIA}}', money(min(sky))))
 left = re.findall(r'\{\{\w+\}\}', hero)
 if left:

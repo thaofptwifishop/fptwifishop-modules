@@ -2,6 +2,7 @@
  "slug": "lam-dong",
  "ten": "Lâm Đồng",
  "ten_ngan": "Lâm Đồng",
+ "ten_hanh_chinh": "Tỉnh Lâm Đồng",
  "mo_ta": "Bảng giá lắp mạng FPT Lâm Đồng theo phường/xã mới, gồm cả Bình Thuận cũ và Đắk Nông cũ. Internet từ 190.000đ/tháng, modem WiFi 6. Gọi/Zalo 0933 000 870.",
  "khu_vuc_schema": {
   "@type": "AdministrativeArea",
@@ -41,6 +42,7 @@
  "nhom": {
   "N26": {
    "ten": "Lâm Đồng cũ",
+   "tinh_cu": "Tỉnh Lâm Đồng",
    "gia": {
     "SKY": 190000,
     "SKY F1": 220000,
@@ -105,6 +107,7 @@
   },
   "N27": {
    "ten": "Lâm Đồng cũ - Sky 200k",
+   "tinh_cu": "Tỉnh Lâm Đồng",
    "gia": {
     "SKY": 200000,
     "SKY F1": 220000,
@@ -129,6 +132,7 @@
   "N26B": {
    "ten": "Bình Thuận cũ",
    "ma_bgf": "N26",
+   "tinh_cu": "Tỉnh Bình Thuận",
    "gia": {
     "SKY": 190000,
     "SKY F1": 220000,
@@ -187,6 +191,7 @@
   "N27B": {
    "ten": "Bình Thuận cũ - Sky 200k",
    "ma_bgf": "N27",
+   "tinh_cu": "Tỉnh Bình Thuận",
    "gia": {
     "SKY": 200000,
     "SKY F1": 220000,
@@ -211,6 +216,7 @@
   },
   "N28": {
    "ten": "Đắk Nông cũ",
+   "tinh_cu": "Tỉnh Đắk Nông",
    "gia": {
     "SKY": 200000,
     "SKY F1": 210000,

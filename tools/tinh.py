@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-# python3 tools/tinh.py <tinh> [--nguon bgf.html] [--ten-cu convert_legacy_2025_simple.csv]
+# python3 tools/tinh.py <tinh> [--nguon bgf.html] [--ten-cu other.csv]
+# New province: python3 tools/tao-data.py <tinh> --nguon bgf.html --lap ... first, fill seo TODO.
 # Builds every module of /lap-mang-fpt-<tinh> from data/tinh-<tinh>.json in the right order.
 import json
 import os
@@ -15,9 +16,12 @@ dp = 'data/tinh-%s.json' % slug
 D = json.load(open(dp, encoding='utf-8'))
 TT = D.get('thong_tin', {})
 
-thieu = [k for k in ('mo_ta', 'khu_vuc_schema', 'seo') if k not in D] + [k for k in ('lap', 'vung_chu') if k not in TT]
+thieu = [k for k in ('mo_ta', 'khu_vuc_schema') if k not in D] + [k for k in ('lap', 'vung_chu') if k not in TT]
 if thieu:
     sys.exit('data thieu: ' + ', '.join(thieu))
+todo = [k for k, v in D.get('seo', {}).items() if 'TODO' in json.dumps(v, ensure_ascii=False)]
+if todo:
+    sys.exit('seo con TODO: ' + ', '.join(todo))
 
 
 def run(*cmd):
@@ -29,6 +33,8 @@ def run(*cmd):
 
 if opt('--ten-cu'):
     run('python3', 'tools/ten-cu.py', opt('--ten-cu'), dp, D.get('ten_hanh_chinh', 'Tỉnh ' + D['ten']))
+elif D.get('ten_hanh_chinh'):
+    run('python3', 'tools/ten-cu.py', dp)
 if opt('--nguon'):
     run('python3', 'tools/dong-bo-gia.py', dp, '--ghi', '--nguon', opt('--nguon'))
 run('python3', 'templates/tinh/build.py', dp)
@@ -36,7 +42,10 @@ run('python3', 'templates/tinh/build_antam.py', dp)
 run('python3', 'templates/tinh/build_dls.py', dp)
 if TT.get('wifi7', '') != 'khong':
     run('python3', 'templates/tinh/build_wifi7.py', dp)
-run('python3', 'tools/seo/seo-tinh.py', dp)
+if 'seo' in D:
+    run('python3', 'tools/seo/seo-tinh.py', dp)
+else:
+    print('(khong co seo trong data: giu m3-seo viet tay)')
 run('python3', 'templates/tinh/build_khung.py', dp)
 run('python3', 'templates/tinh/build_hero.py', dp)
 run('node', 'tools/lint.js')
