@@ -6,6 +6,7 @@ kết nối repo. Đọc KE_HOACH_CHUNG.md trong repo, làm từ bước 1 (khô
 
 Mục tiêu: kênh web + quảng cáo + bài viết + chặn click tặc dùng chung 1 nguồn sự thật.
 Bot 247 KHÔNG đưa lên repo (code có token) – Thao chốt.
+Chat làm kế hoạch này chỉ gắn thư mục Mac "viet bai tin tuc" (không gắn Google Ads): file tải tạm (bgf.html, sitemap) để ở `viet bai tin tuc/tam/` thay cho `Google Ads/tam/`.
 
 ## Đã chốt: làm 1, 2, 3, 4 (thứ tự: 3 → 1 → 2 → 4)
 
