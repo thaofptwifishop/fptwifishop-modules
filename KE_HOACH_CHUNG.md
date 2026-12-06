@@ -21,7 +21,7 @@ Chat làm kế hoạch này chỉ gắn thư mục Mac "viet bai tin tuc" (khôn
 - Lệnh "đồng bộ giá": cập nhật data tỉnh → build lại trang tỉnh + mọi bài có `{GIA:` → liệt kê trang/bài cần dán lại.
 - Dán bài lên Light: Thao duyệt THỬ 1 BÀI do Claude tự dán (EditViewLight?url=<slug>, cách giống `__dang`; bài có ảnh Light tạo → chỉ thay chữ/bảng, giữ ảnh + ALT). Thử xong báo Thao trước khi làm bài khác.
 
-### 2. Bảng giá nhúng vào bài — code XONG 05/12 (build-bai.py; chưa dán bài nào có bảng lên Light)
+### 2. Bảng giá nhúng vào bài — code XONG 05/12; dán bài đầu có bảng 06/12: /huong-dan-dang-ky-lap-mang-fpt-tai-nha-don-gian-va-nhanh-chong (id 152146)
 - Cú pháp trong bài: `{BANG_GIA:<tinh>:<nhom>}` – nhom = internet | combo | game | doanh-nghiep (đúng 4 nhóm thẻ ở `templates/tinh/cards.json`).
 - Sinh bảng tĩnh ≤4 cột theo QUY_TAC (không JS), giá nhóm mặc định của tỉnh, dòng cuối link "Xem giá theo phường" → /lap-mang-fpt-<tinh>. Gói không bán (ẩn) thì bỏ dòng; "Gọi báo giá" giữ nguyên chữ.
 
@@ -39,7 +39,6 @@ Chat làm kế hoạch này chỉ gắn thư mục Mac "viet bai tin tuc" (khôn
 
 ## Việc chờ
 - ~~Giá theo phường~~ XONG 05/12: `{GIA:MÃ@tinh/phuong}`, `{BANG_GIA:tinh:nhom:phuong}` (phường hoặc mã nhóm N13).
-- Thao duyệt chữ cột "Phù hợp" (`phu_hop` trong templates/tinh/cards.json) trước khi dán bài đầu tiên có bảng.
 - Skill seo-viet ghi 299.000đ: Thao tự sửa.
 - /hi-fpt thực ra là bài "Cách theo dõi tiến trình hỗ trợ trên Hi FPT", không phải trang giới thiệu app → Thao xem có cần trang Hi FPT riêng cho khách đang dùng không.
 - /doi-ten-wifi-fpt (bài mới) trùng chủ đề bài cũ /cach-doi-ten-wifi-fpt-bang-dien-thoai-may-tinh-app-hi-fpt (100%) → Thao chọn giữ/gộp/link qua lại.
