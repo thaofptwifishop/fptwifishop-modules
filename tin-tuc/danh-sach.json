@@ -95,5 +95,21 @@
     "keyword": "lắp mạng FPT cần giấy tờ gì",
     "url": "/lap-mang-fpt-can-giay-to-gi",
     "status": "Claude đăng 08/12/2026 (id 442704, danh mục Tin tức, tạo bằng __baiTao). 1 ảnh Light (Thao tạo) đã đưa vào nguồn bằng __baiAnh + them-anh.py."
+  },
+  {
+    "file": "huong-dan-dang-ky-fpt-play.html",
+    "title": "Hướng dẫn đăng ký FPT Play: tạo tài khoản, mua gói, combo",
+    "desc": "Hướng dẫn đăng ký FPT Play bằng số điện thoại, mua gói V.VIP 1, V.VIP 2 trên app hoặc lắp combo Internet và truyền hình FPT tại nhà. Xem từng bước chi tiết.",
+    "keyword": "hướng dẫn đăng ký FPT Play",
+    "url": "/huong-dan-dang-ky-fpt-play",
+    "status": "Claude viết, chưa đăng"
+  },
+  {
+    "file": "xem-vtvcab-tren-fpt.html",
+    "title": "Xem VTVcab trên FPT được không? Kênh FPT Play và cách xem",
+    "desc": "Xem VTVcab trên FPT được không? Danh sách kênh FPT Play áp dụng từ 22/10/2026 chưa có kênh VTVcab ON. Xem kênh có sẵn và cách xem VTVcab ON qua mạng FPT.",
+    "keyword": "xem VTVcab trên FPT",
+    "url": "/xem-vtvcab-tren-fpt",
+    "status": "Claude viết, chưa đăng"
   }
 ]
