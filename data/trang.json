@@ -4460,5 +4460,37 @@
    "tinh",
    "tu_khoa_chinh"
   ]
+ },
+ {
+  "url": "/camera-fpt-iq4s",
+  "title": "Camera FPT IQ4S ngoài trời",
+  "loai": "san-pham",
+  "tinh": null,
+  "tu_khoa_chinh": "Camera FPT IQ4S ngoài trời",
+  "ads": false,
+  "sitemap": false,
+  "robots": "index,follow",
+  "sua_tay": [
+   "title",
+   "loai",
+   "tinh",
+   "tu_khoa_chinh"
+  ]
+ },
+ {
+  "url": "/camera-fpt-play-4",
+  "title": "Camera FPT Play 4",
+  "loai": "san-pham",
+  "tinh": null,
+  "tu_khoa_chinh": "Camera FPT Play 4",
+  "ads": false,
+  "sitemap": false,
+  "robots": "index,follow",
+  "sua_tay": [
+   "title",
+   "loai",
+   "tinh",
+   "tu_khoa_chinh"
+  ]
  }
 ]
