@@ -1,63 +1,95 @@
 {
-  "_nguon": "Thao chốt — templates/tinh/HOI_TINH.md (Mặc định) + tin-tuc/QUY_TAC.md. Sửa sự thật ở đây trước, rồi mới sửa trang/bài.",
-  "phi_hoa_mang": 300000,
-  "phi_hoa_mang_wifi7": 750000,
-  "cong_lap": "miễn phí",
-  "dat_coc": "không đặt cọc, cước trả sau theo tháng",
-  "hotline": { "so": "0933 000 870", "tel": "0933000870", "goi_la": "Hotline tư vấn", "kenh": "gọi/Zalo" },
-  "khuyen_mai": {
-    "tra_truoc_12t": "tặng IQ4S hoặc Play 4 + Cloud 12 tháng",
-    "tra_sau": "Hoặc giảm 50K khi thanh toán trả sau",
-    "camera_tra_sau": "Thao 08/12/2026: trả trước 12 tháng tặng camera; trả sau tặng camera tuỳ khu vực, cước tháng +10.000đ (gia_chung Camera trả sau), chỉ Combo Giga V.VIP và Combo Sky V.VIP"
+ "_nguon": "Thao chốt — templates/tinh/HOI_TINH.md (Mặc định) + tin-tuc/QUY_TAC.md. Sửa sự thật ở đây trước, rồi mới sửa trang/bài.",
+ "phi_hoa_mang": 300000,
+ "phi_hoa_mang_wifi7": 750000,
+ "cong_lap": "miễn phí",
+ "dat_coc": "không đặt cọc, cước trả sau theo tháng",
+ "hotline": {
+  "so": "0933 000 870",
+  "tel": "0933000870",
+  "goi_la": "Hotline tư vấn",
+  "kenh": "gọi/Zalo"
+ },
+ "khuyen_mai": {
+  "tra_truoc_12t": "tặng IQ4S hoặc Play 4 + Cloud 12 tháng",
+  "tra_sau": "Hoặc giảm 50K khi thanh toán trả sau",
+  "camera_tra_sau": "Thao 08/12/2026: trả trước 12 tháng tặng camera; trả sau tặng camera tuỳ khu vực, cước tháng +10.000đ (gia_chung Camera trả sau), chỉ Combo Giga V.VIP và Combo Sky V.VIP"
+ },
+ "dot_khuyen_mai": [
+  {
+   "ma": "FTEL30",
+   "ten": "Mừng FPT 30 năm: giảm 30% cước 3 tháng đầu (Combo) hoặc tặng 30K FGold",
+   "tu": "2026-12-01",
+   "den": "2027-01-31",
+   "dau_hieu": "giảm\\s*30\\s*%|30\\s*%\\s*cước|FTEL\\s*30|FPT\\s*30\\s*năm|30K\\s*FGold",
+   "noi_dung": [
+    "tin-tuc/bai/khuyen-mai-fpt-giam-30-3-thang-dau.html (/khuyen-mai-fpt-giam-30-cuoc-3-thang-dau-den-31012027)",
+    "Google Ads: tiêu đề/mô tả RSA + tài sản KM + chú thích (Mac Google Ads/TOM_TAT.md mục Liên kết)"
+   ],
+   "het_han_lam": "01/02/2027: gỡ khỏi Ads + sửa/ẩn bài tin tức"
+  }
+ ],
+ "modem": "AX3000CV2",
+ "chung_cu": "trả trước 6 tháng",
+ "cccd": "địa chỉ cũ hay mới đều được",
+ "khach_dang_dung": {
+  "tong_dai": "1900 6600",
+  "app": "Hi FPT",
+  "url": "/hi-fpt"
+ },
+ "sai": [
+  {
+   "ten": "Phí hoà mạng",
+   "mau": "ph[íi]\\s+ho[àa]\\s*m[ạa]ng[^.<\\n\\d]{0,30}?(\\d{1,3}(?:[.,]\\d{3})+|\\d{2,3}\\s?[kK])",
+   "dung_so": [
+    300000,
+    750000
+   ],
+   "dung": "300.000đ (Wi-Fi 7: 750.000đ)"
   },
-  "dot_khuyen_mai": [
-    {
-      "ma": "FTEL30",
-      "ten": "Mừng FPT 30 năm: giảm 30% cước 3 tháng đầu (Combo) hoặc tặng 30K FGold",
-      "tu": "2026-12-01",
-      "den": "2027-01-31",
-      "dau_hieu": "giảm\\s*30\\s*%|30\\s*%\\s*cước|FTEL\\s*30|FPT\\s*30\\s*năm|30K\\s*FGold",
-      "noi_dung": ["tin-tuc/bai/khuyen-mai-fpt-giam-30-3-thang-dau.html (/khuyen-mai-fpt-giam-30-cuoc-3-thang-dau-den-31012027)", "Google Ads: tiêu đề/mô tả RSA + tài sản KM + chú thích (Mac Google Ads/TOM_TAT.md mục Liên kết)"],
-      "het_han_lam": "01/02/2027: gỡ khỏi Ads + sửa/ẩn bài tin tức"
-    }
-  ],
-  "modem": "AX3000CV2",
-  "chung_cu": "trả trước 6 tháng",
-  "cccd": "địa chỉ cũ hay mới đều được",
-  "khach_dang_dung": { "tong_dai": "1900 6600", "app": "Hi FPT", "url": "/hi-fpt" },
-  "sai": [
-    {
-      "ten": "Phí hoà mạng",
-      "mau": "ph[íi]\\s+ho[àa]\\s*m[ạa]ng[^.<\\n\\d]{0,30}?(\\d{1,3}(?:[.,]\\d{3})+|\\d{2,3}\\s?[kK])",
-      "dung_so": [300000, 750000],
-      "dung": "300.000đ (Wi-Fi 7: 750.000đ)"
-    },
-    {
-      "ten": "Phí hoà mạng",
-      "mau": "(\\d{1,3}(?:[.,]\\d{3})+|\\d{2,3}\\s?[kK])\\s?đ?\\s*(?:tiền\\s+|phí\\s+)?ho[àa]\\s*m[ạa]ng",
-      "dung_so": [300000, 750000],
-      "dung": "300.000đ (Wi-Fi 7: 750.000đ)"
-    },
-    {
-      "ten": "Ưu đãi tặng camera",
-      "mau": "(?:từ|trả\\s+trước)\\s+[1-9]\\s+tháng[^.<\\n]{0,40}camera|camera[^.<\\n]{0,40}(?:từ|trả\\s+trước)\\s+[1-9]\\s+tháng",
-      "dung": "Trả trước 12 tháng tặng camera; trả sau tặng camera tuỳ khu vực, cước +10.000đ/tháng (Combo Giga V.VIP, Combo Sky V.VIP) — Thao 08/12/2026"
-    },
-    {
-      "ten": "Gọi số 0933 là tổng đài",
-      "mau": "tổng\\s*đài[^.<\\n]{0,25}0933|0933[\\s.]?000[\\s.]?870\\s*\\(?\\s*tổng\\s*đài",
-      "dung": "\"Hotline tư vấn\" 0933 000 870 (tổng đài chỉ dùng cho 1900 6600)"
-    }
-  ],
-  "gia_chung": {
-    "_nguon": "fptwifishop.vn/lap-dat-fpt-play, lấy 08/12/2026 (giá app FPT Play không kèm Internet, toàn quốc; Camera trả sau = phần cước cộng thêm/tháng, Thao 08/12). Dùng {GIA:<MÃ>@chung}",
-    "V.VIP 1": 130000,
-    "V.VIP 2": 160000,
-    "FPT Play Box": 550000,
-    "Camera trả sau": 10000
+  {
+   "ten": "Phí hoà mạng",
+   "mau": "(\\d{1,3}(?:[.,]\\d{3})+|\\d{2,3}\\s?[kK])\\s?đ?\\s*(?:tiền\\s+|phí\\s+)?ho[àa]\\s*m[ạa]ng",
+   "dung_so": [
+    300000,
+    750000
+   ],
+   "dung": "300.000đ (Wi-Fi 7: 750.000đ)"
   },
-  "soi_bo_qua": [
-    {"ten": "Gọi số 0933 là tổng đài", "ly_do": "Thao 08/12/2026: trang đích cố ý ghi \"Tổng đài đăng ký\" để tăng điểm trải nghiệm trang đích (bài tin tức vẫn ghi Hotline tư vấn)"},
-    {"ten": "Ưu đãi tặng camera", "trang": "lap-dat-fpt-play", "ly_do": "Thao 08/12/2026: giữ nguyên câu ưu đãi camera trên /lap-dat-fpt-play"}
-  ]
+  {
+   "ten": "Ưu đãi tặng camera",
+   "mau": "(?:từ|trả\\s+trước)\\s+[1-9]\\s+tháng[^.<\\n]{0,40}camera|camera[^.<\\n]{0,40}(?:từ|trả\\s+trước)\\s+[1-9]\\s+tháng",
+   "dung": "Trả trước 12 tháng tặng camera; trả sau tặng camera tuỳ khu vực, cước +10.000đ/tháng (Combo Giga V.VIP, Combo Sky V.VIP) — Thao 08/12/2026"
+  },
+  {
+   "ten": "Gọi số 0933 là tổng đài",
+   "mau": "tổng\\s*đài[^.<\\n]{0,25}0933|0933[\\s.]?000[\\s.]?870\\s*\\(?\\s*tổng\\s*đài",
+   "dung": "\"Hotline tư vấn\" 0933 000 870 (tổng đài chỉ dùng cho 1900 6600)"
+  }
+ ],
+ "gia_chung": {
+  "_nguon": "fptwifishop.vn/lap-dat-fpt-play, lấy 08/12/2026 (giá app FPT Play không kèm Internet, toàn quốc; Camera trả sau = phần cước cộng thêm/tháng, Thao 08/12). Dùng {GIA:<MÃ>@chung}",
+  "V.VIP 1": 130000,
+  "V.VIP 2": 160000,
+  "FPT Play Box": 550000,
+  "Camera trả sau": 10000,
+  "_nguon_camera": "fptwifishop.vn/fpt-camera, lấy 08/12/2026: giá camera Play 4, IQ4S khi đăng ký Gói An Tâm; An Tâm 7/15/30 tính theo tháng mỗi camera",
+  "Camera Play 4": 500000,
+  "Camera IQ4S": 500000,
+  "An Tâm 7": 35000,
+  "An Tâm 15": 40000,
+  "An Tâm 30": 70000
+ },
+ "soi_bo_qua": [
+  {
+   "ten": "Gọi số 0933 là tổng đài",
+   "ly_do": "Thao 08/12/2026: trang đích cố ý ghi \"Tổng đài đăng ký\" để tăng điểm trải nghiệm trang đích (bài tin tức vẫn ghi Hotline tư vấn)"
+  },
+  {
+   "ten": "Ưu đãi tặng camera",
+   "trang": "lap-dat-fpt-play",
+   "ly_do": "Thao 08/12/2026: giữ nguyên câu ưu đãi camera trên /lap-dat-fpt-play"
+  }
+ ],
+ "camera_bao_hanh": "1 đổi 1 trọn đời khi duy trì Gói An Tâm (lỗi phần cứng, đổi cùng hoặc tương đương) — trang /fpt-camera 08/12/2026"
 }
