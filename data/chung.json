@@ -9,6 +9,17 @@
     "tra_truoc_12t": "tặng IQ4S hoặc Play 4 + Cloud 12 tháng",
     "tra_sau": "Hoặc giảm 50K khi thanh toán trả sau"
   },
+  "dot_khuyen_mai": [
+    {
+      "ma": "FTEL30",
+      "ten": "Mừng FPT 30 năm: giảm 30% cước 3 tháng đầu (Combo) hoặc tặng 30K FGold",
+      "tu": "2026-12-01",
+      "den": "2027-01-31",
+      "dau_hieu": "giảm\\s*30\\s*%|30\\s*%\\s*cước|FTEL\\s*30|FPT\\s*30\\s*năm|30K\\s*FGold",
+      "noi_dung": ["tin-tuc/bai/khuyen-mai-fpt-giam-30-3-thang-dau.html (/khuyen-mai-fpt-giam-30-cuoc-3-thang-dau-den-31012027)", "Google Ads: tiêu đề/mô tả RSA + tài sản KM + chú thích (Mac Google Ads/TOM_TAT.md mục Liên kết)"],
+      "het_han_lam": "01/02/2027: gỡ khỏi Ads + sửa/ẩn bài tin tức"
+    }
+  ],
   "modem": "AX3000CV2",
   "chung_cu": "trả trước 6 tháng",
   "cccd": "địa chỉ cũ hay mới đều được",

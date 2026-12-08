@@ -15,6 +15,12 @@ function lech(html) {
       out.push(`${r.ten}: "${m[0].trim()}" → đúng: ${r.dung}`);
     }
   }
+  const homNay = new Date().toISOString().slice(0, 10);
+  for (const k of CHUNG.dot_khuyen_mai || []) {
+    if (k.den >= homNay) continue;
+    const m = t.match(new RegExp(k.dau_hieu, 'iu'));
+    if (m) out.push(`Khuyến mãi ${k.ma} đã hết hạn ${k.den}: "${m[0]}" → ${k.het_han_lam}`);
+  }
   return [...new Set(out)];
 }
 

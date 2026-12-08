@@ -35,6 +35,8 @@ print('Trang tinh can dan lai: ' + (', '.join('/' + t for t in trang) or 'khong'
 for t in trang:
     print('  ' + t + ': ' + ', '.join(sorted(os.path.basename(f).replace('_copN.html', '') for f in doi if f.startswith('modules/' + t + '/'))))
 print('Bai tin tuc can dan lai: ' + (', '.join(bai) or 'khong'))
+if trang or bai:
+    print('NHAC: gia doi -> kiem gia tren quang cao Google Ads ("tu 195k/thang"...) - xem Mac Google Ads/TOM_TAT.md muc Lien ket')
 if loi:
     print('LOI (xem log tren): ' + ', '.join(loi))
     sys.exit(1)
