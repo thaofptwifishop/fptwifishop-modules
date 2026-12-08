@@ -4492,5 +4492,21 @@
    "tinh",
    "tu_khoa_chinh"
   ]
+ },
+ {
+  "url": "/goi-vvip-fpt-play",
+  "title": "Gói V.VIP FPT Play: giá V.VIP 1, V.VIP 2 và combo Internet",
+  "loai": "tin-tuc",
+  "tinh": null,
+  "tu_khoa_chinh": "Gói V.VIP FPT Play",
+  "ads": false,
+  "sitemap": false,
+  "robots": "index,follow",
+  "sua_tay": [
+   "title",
+   "loai",
+   "tinh",
+   "tu_khoa_chinh"
+  ]
  }
 ]

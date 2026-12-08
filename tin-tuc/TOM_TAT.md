@@ -28,6 +28,6 @@ Gắn thư mục Mac: "viet bai tin tuc" (lưu bản HTML mỗi bài + file tả
 2. /hi-fpt thực ra là bài "theo dõi tiến trình hỗ trợ trên Hi FPT" → có cần trang Hi FPT riêng cho khách đang dùng không?
 3. Sitemap thiếu 4 bài mới (đăng nhập modem, đổi tên WiFi, reset modem, KM giảm 30%) → kiểm cài đặt sitemap trong Light.
 4. Skill seo-viet ghi phí hoà mạng 299.000đ (sai, đúng 300.000đ) → Thao tự sửa skill.
-5. Bài /goi-vvip-fpt-play (08/12) đã push, chưa lên Light: Thao tạo bài trên Light rồi Claude chạy `__baiDan`.
+5. Bài /goi-vvip-fpt-play đã đăng (id 442686) → Thao cho Light tạo 2 ảnh, Claude đưa ảnh vào nguồn + width/height.
 6. Trang Light /lap-dat-fpt-play ghi phí lắp 299.000đ → sửa thành 300.000đ.
 7. Thẻ `{THE_GOI:tinh:nhom}` (thẻ gói thường trong bài): chờ mẫu giao diện.
