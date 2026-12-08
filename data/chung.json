@@ -7,7 +7,8 @@
   "hotline": { "so": "0933 000 870", "tel": "0933000870", "goi_la": "Hotline tư vấn", "kenh": "gọi/Zalo" },
   "khuyen_mai": {
     "tra_truoc_12t": "tặng IQ4S hoặc Play 4 + Cloud 12 tháng",
-    "tra_sau": "Hoặc giảm 50K khi thanh toán trả sau"
+    "tra_sau": "Hoặc giảm 50K khi thanh toán trả sau",
+    "camera_tra_sau": "Thao 08/12/2026: trả trước 12 tháng tặng camera; trả sau tặng camera tuỳ khu vực, cước tháng +10.000đ (gia_chung Camera trả sau), chỉ Combo Giga V.VIP và Combo Sky V.VIP"
   },
   "dot_khuyen_mai": [
     {
@@ -44,9 +45,10 @@
     }
   ],
   "gia_chung": {
-    "_nguon": "fptwifishop.vn/lap-dat-fpt-play, lấy 08/12/2026 (giá app FPT Play không kèm Internet, toàn quốc). Dùng {GIA:<MÃ>@chung}",
+    "_nguon": "fptwifishop.vn/lap-dat-fpt-play, lấy 08/12/2026 (giá app FPT Play không kèm Internet, toàn quốc; Camera trả sau = phần cước cộng thêm/tháng, Thao 08/12). Dùng {GIA:<MÃ>@chung}",
     "V.VIP 1": 130000,
     "V.VIP 2": 160000,
-    "FPT Play Box": 550000
+    "FPT Play Box": 550000,
+    "Camera trả sau": 10000
   }
 }
