@@ -39,6 +39,11 @@
       "dung": "300.000đ (Wi-Fi 7: 750.000đ)"
     },
     {
+      "ten": "Ưu đãi tặng camera",
+      "mau": "(?:từ|trả\\s+trước)\\s+[1-9]\\s+tháng[^.<\\n]{0,40}camera|camera[^.<\\n]{0,40}(?:từ|trả\\s+trước)\\s+[1-9]\\s+tháng",
+      "dung": "Trả trước 12 tháng tặng camera; trả sau tặng camera tuỳ khu vực, cước +10.000đ/tháng (Combo Giga V.VIP, Combo Sky V.VIP) — Thao 08/12/2026"
+    },
+    {
       "ten": "Gọi số 0933 là tổng đài",
       "mau": "tổng\\s*đài[^.<\\n]{0,25}0933|0933[\\s.]?000[\\s.]?870\\s*\\(?\\s*tổng\\s*đài",
       "dung": "\"Hotline tư vấn\" 0933 000 870 (tổng đài chỉ dùng cho 1900 6600)"
