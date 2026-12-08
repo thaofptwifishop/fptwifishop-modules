@@ -32,7 +32,7 @@ const short = s => s.length > 70 ? s.slice(0, 70) + '…' : s;
 function check(file) {
   const meta = LIST.find(x => x.file === path.basename(file)) || {};
   const src = fs.readFileSync(file, 'utf8');
-  const html = src.replace(/<!--wf7-->[\s\S]*?<!--\/wf7-->/g, '').replace(/<!--[\s\S]*?-->/g, '').replace(/<script[\s\S]*?<\/script>/g, '');
+  const html = src.replace(/<!--wf7-->[\s\S]*?<!--\/wf7-->/g, '').replace(/<!--[\s\S]*?-->/g, '').replace(/<script[\s\S]*?<\/script>/g, '').replace(/<style[\s\S]*?<\/style>/g, '');
   const body = text(html);
   const err = [], warn = [];
   const kw = (meta.keyword || '').toLowerCase();
