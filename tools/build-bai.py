@@ -3,6 +3,7 @@
 # tin-tuc/nguon/<slug>.html -> tin-tuc/bai/<slug>.html
 #   {GIA:<MA>@<tinh>}               price, province default group (data/tinh-<tinh>.json mac_dinh)
 #   {GIA:<MA>@<tinh>/<noi>}         price at <noi> = group code (N13) or ward (phuong-tan-dinh | tan-dinh | Tân Định)
+#   {GIA:<MA>@chung}               national price from data/chung.json gia_chung (FPT Play app V.VIP 1/2, box)
 #   {GIASO:...}                     same, plain number (schema)
 #   {BANG_GIA:<tinh>:<nhom>[:<noi>]} static price table, nhom = internet | combo | game | doanh-nghiep
 #   First <img> (usually the LCP): loading=lazy removed, fetchpriority=high added.
@@ -77,6 +78,11 @@ def noi(D, q):
 
 def gia_so(ma, where):
     t, _, q = where.partition('/')
+    if t.strip() == 'chung':
+        v = json.load(open(os.path.join(R, 'data', 'chung.json'), encoding='utf-8')).get('gia_chung', {}).get(ma)
+        if not v:
+            raise ValueError('%s khong co trong data/chung.json gia_chung' % ma)
+        return v
     D = tinh(t.strip())
     g, w, _ = noi(D, q.strip())
     if ma in D.get('goi_bao_gia', []):

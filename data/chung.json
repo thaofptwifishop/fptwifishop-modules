@@ -42,5 +42,11 @@
       "mau": "tổng\\s*đài[^.<\\n]{0,25}0933|0933[\\s.]?000[\\s.]?870\\s*\\(?\\s*tổng\\s*đài",
       "dung": "\"Hotline tư vấn\" 0933 000 870 (tổng đài chỉ dùng cho 1900 6600)"
     }
-  ]
+  ],
+  "gia_chung": {
+    "_nguon": "fptwifishop.vn/lap-dat-fpt-play, lấy 08/12/2026 (giá app FPT Play không kèm Internet, toàn quốc). Dùng {GIA:<MÃ>@chung}",
+    "V.VIP 1": 130000,
+    "V.VIP 2": 160000,
+    "FPT Play Box": 550000
+  }
 }

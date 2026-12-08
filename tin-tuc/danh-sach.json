@@ -79,5 +79,13 @@
     "keyword": "lắp mạng FPT tặng camera",
     "url": "/lap-mang-fpt-tang-camera",
     "status": "Claude đăng 08/12/2026 (id 442682). 4 thẻ {THE_ANTAM:ho-chi-minh:N12} = giá Bình Dương cũ; Thao duyệt."
+  },
+  {
+    "file": "goi-vvip-fpt-play.html",
+    "title": "Gói V.VIP FPT Play: giá V.VIP 1, V.VIP 2 và combo Internet",
+    "desc": "Gói V.VIP FPT Play có 2 mức: V.VIP 1 và V.VIP 2, xem 5 thiết bị, Ngoại hạng Anh 1 hoặc 2 thiết bị. Xem bảng giá, combo Internet V.VIP và cách chọn gói.",
+    "keyword": "gói V.VIP FPT Play",
+    "url": "/goi-vvip-fpt-play",
+    "status": "Claude viết 08/12/2026, chờ Thao duyệt. Giá V.VIP 1/2 lấy từ /lap-dat-fpt-play (data/chung.json gia_chung)."
   }
 ]
