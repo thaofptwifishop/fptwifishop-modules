@@ -23,6 +23,12 @@ Gắn thư mục Mac: "viet bai tin tuc" (lưu bản HTML mỗi bài + file tả
 ## Đề tài chờ chọn (từ truy vấn khách cũ ở Ads)
 - (trống)
 
+## Đề xuất chờ Thao duyệt (08/12)
+- A. Đưa sự thật giấy tờ vào chung.json (CCCD người đứng tên, không cần chủ nhà/hộ khẩu, DN cần GPKD + CCCD đại diện) + chung cư trả trước 6 tháng + lắp gấp trong ngày (Thao đã đồng ý 2 ý cuối).
+- B. Mở rộng soi-su-that: quét 328 bài tin tức cũ, liệt kê bài có giá gõ tay đã cũ (48 bài có giá trong tiêu đề) → Thao chọn bài chuyển sang thẻ giá.
+- C. Bỏ ô `<!-- ẢNH -->` (Light luôn đặt ảnh dưới H2), chỉ báo số ảnh.
+- Đề tài: Thao gửi danh sách câu khách hay hỏi → Claude kiểm trùng, xếp vào mục Đề tài.
+
 ## Còn chờ Thao
 1. /doi-ten-wifi-fpt trùng 100% chủ đề bài cũ /cach-doi-ten-wifi-fpt-bang-dien-thoai-may-tinh-app-hi-fpt → giữ / gộp / link qua lại?
 2. /hi-fpt thực ra là bài "theo dõi tiến trình hỗ trợ trên Hi FPT" → có cần trang Hi FPT riêng cho khách đang dùng không?
