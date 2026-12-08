@@ -55,5 +55,9 @@
     "V.VIP 2": 160000,
     "FPT Play Box": 550000,
     "Camera trả sau": 10000
-  }
+  },
+  "soi_bo_qua": [
+    {"ten": "Gọi số 0933 là tổng đài", "ly_do": "Thao 08/12/2026: trang đích cố ý ghi \"Tổng đài đăng ký\" để tăng điểm trải nghiệm trang đích (bài tin tức vẫn ghi Hotline tư vấn)"},
+    {"ten": "Ưu đãi tặng camera", "trang": "lap-dat-fpt-play", "ly_do": "Thao 08/12/2026: giữ nguyên câu ưu đãi camera trên /lap-dat-fpt-play"}
+  ]
 }

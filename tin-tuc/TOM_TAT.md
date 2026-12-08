@@ -28,4 +28,3 @@ Gắn thư mục Mac: "viet bai tin tuc" (lưu bản HTML mỗi bài + file tả
 2. /hi-fpt thực ra là bài "theo dõi tiến trình hỗ trợ trên Hi FPT" → có cần trang Hi FPT riêng cho khách đang dùng không?
 3. Sitemap thiếu 4 bài mới (đăng nhập modem, đổi tên WiFi, reset modem, KM giảm 30%) → kiểm cài đặt sitemap trong Light.
 4. Skill seo-viet ghi phí hoà mạng 299.000đ (sai, đúng 300.000đ) → Thao tự sửa skill.
-5. soi-su-that 08/12: /lap-dat-fpt-play ghi phí 299.000đ + "trả từ 3 tháng tặng Camera"; 7 trang (/, /lap-mang-fpt, /lap-dat-fpt-play, /fpt-camera, /fpt-doanh-nghiep, /modem-access-point-fpt…) ghi "Tổng đài đăng ký 0933" → Thao chọn sửa không.
