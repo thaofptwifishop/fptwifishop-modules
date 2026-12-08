@@ -4508,5 +4508,21 @@
    "tinh",
    "tu_khoa_chinh"
   ]
+ },
+ {
+  "url": "/lap-mang-fpt-can-giay-to-gi",
+  "title": "Lắp mạng FPT cần giấy tờ gì? Chỉ cần CCCD người đứng tên",
+  "loai": "tin-tuc",
+  "tinh": null,
+  "tu_khoa_chinh": "Lắp mạng FPT cần giấy tờ gì",
+  "ads": false,
+  "sitemap": false,
+  "robots": "index,follow",
+  "sua_tay": [
+   "title",
+   "loai",
+   "tinh",
+   "tu_khoa_chinh"
+  ]
  }
 ]
