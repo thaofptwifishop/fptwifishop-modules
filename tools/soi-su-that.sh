@@ -1,9 +1,9 @@
 #!/bin/bash
-# Run on the Mac (device_bash): bash soi-su-that.sh [url-path ...]
+# Run on the Mac (device_bash): [SHA=<commit>] bash soi-su-that.sh [url-path ...]   (SHA avoids GitHub raw cache of main)
 # Downloads the main live pages + every province page, checks them against data/chung.json (tools/check-chung.js from GitHub main).
 # Prints only pages with wrong facts (phi hoa mang, hotline, khuyen mai het han, uu dai camera...).
 S=https://fptwifishop.vn
-RAW=https://raw.githubusercontent.com/thaofptwifishop/fptwifishop-modules/main
+RAW=https://raw.githubusercontent.com/thaofptwifishop/fptwifishop-modules/${SHA:-main}
 D=$(mktemp -d); mkdir -p "$D/tools" "$D/data" "$D/trang"
 curl -s -m 30 "$RAW/tools/check-chung.js" -o "$D/tools/check-chung.js"
 curl -s -m 30 "$RAW/data/chung.json" -o "$D/data/chung.json"
