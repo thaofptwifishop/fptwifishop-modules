@@ -4,8 +4,8 @@ Mở chat mới: gắn đúng thư mục ở cột "Gắn", dán câu mở chat.
 
 | Việc | Tài liệu ở đâu | Gắn | Câu mở chat |
 |---|---|---|---|
-| Soi Ads | Mac `Google Ads/TOM_TAT.md` | thư mục "Google Ads" | đọc TOM_TAT.md, check hôm nay |
-| Chặn click tặc | Mac `bot canh bao 247/TOM_TAT.md` | "bot canh bao 247" (+ "Google Ads" nếu sửa tài khoản) | đọc TOM_TAT.md |
+| Soi Ads (gồm soi click tặc: gclid/IP lấy từ Google Sheet của bot, link ở TOM_TAT) | Mac `Google Ads/TOM_TAT.md` | CHỈ thư mục "Google Ads" | đọc TOM_TAT.md, check hôm nay |
+| Sửa code bot chặn click | Mac `bot canh bao 247/TOM_TAT.md` | "bot canh bao 247" | đọc TOM_TAT.md |
 | Bảng giá /bang-gia-fpt | repo `bang-gia/TOM_TAT.md` | repo + "viet bai tin tuc" | khối COPY trong file |
 | Giá tỉnh /lap-mang-fpt-<tinh> | repo `templates/tinh/TOM_TAT.md` | repo + "viet bai tin tuc" | khối COPY trong file |
 | Tin tức | repo `tin-tuc/TOM_TAT.md` | repo + "viet bai tin tuc" | khối COPY trong file |
