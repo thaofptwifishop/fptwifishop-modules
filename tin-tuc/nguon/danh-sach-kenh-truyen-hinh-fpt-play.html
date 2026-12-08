@@ -1,0 +1,944 @@
+<div class="fpt-wrapper">
+    <style>
+        /* --- GLOBAL STYLES --- */
+        .fpt-wrapper {
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            max-width: 1200px;
+            margin: 0 auto;
+            color: #444; /* Màu chữ mềm hơn */
+            line-height: 1.6;
+            background-color: #fff;
+            padding: 40px 20px; /* Tăng padding */
+        }
+
+        .fpt-wrapper * {
+            box-sizing: border-box;
+        }
+
+        /* --- HEADINGS WITH STYLE --- */
+        .fpt-title {
+            text-align: center;
+            background: linear-gradient(135deg, #f26f21 0%, #ff9a44 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent; /* Chữ gradient */
+            font-size: 32px;
+            font-weight: 900;
+            margin-bottom: 10px;
+            text-transform: uppercase;
+            letter-spacing: -0.5px;
+            padding-bottom: 5px;
+        }
+
+        .fpt-subtitle {
+            text-align: center;
+            font-style: italic;
+            color: #666;
+            margin-bottom: 40px;
+            position: relative;
+        }
+        
+        /* Đường gạch dưới trang trí cho subtitle */
+        .fpt-subtitle::after {
+            content: "";
+            display: block;
+            width: 60px;
+            height: 3px;
+            background: #f26f21;
+            margin: 15px auto 0;
+            border-radius: 2px;
+        }
+
+        .fpt-h2 {
+            color: #2f5496;
+            font-size: 24px;
+            font-weight: 700;
+            border-left: 5px solid #f26f21; /* Đổi từ gạch chân sang gạch dọc hiện đại */
+            padding-left: 15px;
+            margin-top: 50px;
+            margin-bottom: 25px;
+            background: linear-gradient(90deg, #f9f9f9 0%, #ffffff 100%);
+            padding-top: 5px;
+            padding-bottom: 5px;
+            border-radius: 0 8px 8px 0;
+        }
+
+        .fpt-h3 {
+            color: #333;
+            font-size: 19px;
+            font-weight: 700;
+            margin-top: 30px;
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+        }
+        
+        .fpt-h3::before {
+            content: "•";
+            color: #f26f21;
+            font-size: 30px;
+            line-height: 0;
+            margin-right: 10px;
+        }
+
+        /* --- MODERN TABLE STYLES --- */
+        .fpt-table-container {
+            overflow-x: auto;
+            margin-bottom: 40px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.05); /* Bóng mềm */
+            border-radius: 12px;
+            border: 1px solid #eee;
+        }
+
+        .fpt-table {
+            width: 100%;
+            border-collapse: collapse;
+            min-width: 600px;
+            background: white;
+        }
+
+        .fpt-table thead {
+            background: linear-gradient(90deg, #2f5496, #4169e1);
+            color: white;
+        }
+
+        .fpt-table th {
+            padding: 18px 15px;
+            text-align: left;
+            font-weight: 600;
+            text-transform: uppercase;
+            font-size: 14px;
+            letter-spacing: 0.5px;
+        }
+        
+        .fpt-table td {
+            padding: 16px 15px;
+            border-bottom: 1px solid #f0f0f0;
+            color: #555;
+        }
+
+        .fpt-table tbody tr {
+            transition: background-color 0.2s;
+        }
+
+        .fpt-table tbody tr:hover {
+            background-color: #f0f7ff; /* Highlight màu xanh nhạt khi hover */
+        }
+        
+        .fpt-table tbody tr:last-child td {
+            border-bottom: none;
+        }
+
+        /* --- STYLISH LISTS --- */
+        .fpt-list {
+            list-style: none;
+            padding-left: 0;
+        }
+
+        .fpt-list li {
+            position: relative;
+            padding-left: 30px;
+            margin-bottom: 12px;
+            line-height: 1.6;
+        }
+
+        .fpt-list li::before {
+            content: "✓";
+            color: #fff;
+            background: #f26f21;
+            font-weight: bold;
+            position: absolute;
+            left: 0;
+            top: 2px;
+            width: 20px;
+            height: 20px;
+            border-radius: 50%; /* Icon tròn */
+            font-size: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 2px 5px rgba(242, 111, 33, 0.3);
+        }
+        
+        /* --- MODERN FAQ ACCORDION --- */
+        .fpt-faq-item {
+            margin-bottom: 15px;
+            border: 1px solid #e0e0e0;
+            border-radius: 8px;
+            overflow: hidden;
+            background: #fff;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.02);
+            transition: box-shadow 0.3s, border-color 0.3s;
+        }
+
+        .fpt-faq-item:hover {
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            border-color: #bdc3c7;
+        }
+
+        .fpt-faq-summary {
+            padding: 18px 20px;
+            background-color: #fff;
+            cursor: pointer;
+            font-weight: 600;
+            color: #2c3e50;
+            list-style: none;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            transition: background 0.3s, color 0.3s;
+        }
+
+        .fpt-faq-summary:hover {
+            background-color: #fcfcfc;
+            color: #f26f21;
+        }
+
+        .fpt-faq-summary::-webkit-details-marker {
+            display: none;
+        }
+
+        .fpt-faq-summary::after {
+            content: '+';
+            font-size: 24px;
+            color: #95a5a6;
+            font-weight: 300;
+            transition: transform 0.3s;
+        }
+
+        details[open] .fpt-faq-summary {
+            border-bottom: 1px solid #eee;
+            color: #f26f21;
+        }
+
+        details[open] .fpt-faq-summary::after {
+            transform: rotate(45deg); /* Xoay dấu + thành dấu x */
+            color: #f26f21;
+        }
+
+        .fpt-faq-content {
+            padding: 20px;
+            background-color: #fafafa;
+            color: #666;
+            line-height: 1.7;
+            animation: fadeIn 0.4s ease-in-out;
+        }
+        
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(-10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* --- PREMIUM PRICING GRID --- */
+        #fpt-pricing-wrapper {
+            background-color: #f0f3f6; /* Nền tổng thể nhẹ nhàng */
+            padding: 30px;
+            border-radius: 16px;
+            margin: 30px 0;
+        }
+        
+        .pricing-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(270px, 1fr));
+            gap: 25px;
+            width: 100%;
+        }
+
+        .package-card {
+            background: #fff;
+            border-radius: 16px;
+            overflow: hidden;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.05); /* Bóng mềm hiện đại */
+            transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+            display: flex;
+            flex-direction: column;
+            border: 1px solid transparent;
+            height: 100%;
+            position: relative;
+        }
+
+        .package-card:hover {
+            transform: translateY(-10px); /* Bay lên khi hover */
+            box-shadow: 0 20px 40px rgba(0,0,0,0.12);
+            border-color: rgba(242, 111, 33, 0.3);
+        }
+
+        .package-card-header {
+            position: relative;
+            width: 100%;
+            padding-top: 56.25%;
+            overflow: hidden;
+        }
+        
+        /* Hiệu ứng zoom ảnh nhẹ khi hover card */
+        .package-card:hover .package-header-img {
+            transform: scale(1.05);
+        }
+
+        .package-header-img {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s ease;
+        }
+
+        .package-card-body {
+            padding: 20px;
+            flex-grow: 1;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .card-product-name {
+            margin: 0 0 10px 0;
+            font-size: 18px;
+            font-weight: 800;
+            color: #333;
+            min-height: 48px;
+            display: -webkit-box;
+            -webkit-line-clamp: 2;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+            transition: color 0.3s;
+        }
+        
+        .package-card:hover .card-product-name a {
+            color: #f26f21;
+        }
+        
+        .card-product-name a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        .card-price-block {
+            margin-bottom: 20px;
+            display: flex;
+            align-items: baseline;
+            flex-wrap: wrap;
+            padding-bottom: 15px;
+            border-bottom: 1px dashed #eee;
+        }
+
+        .price-value {
+            font-size: 26px;
+            font-weight: 800;
+            color: #f26f21;
+            letter-spacing: -0.5px;
+        }
+
+        .price-period {
+            font-size: 14px;
+            color: #888;
+            margin-left: 4px;
+            font-weight: 500;
+        }
+
+        /* Tooltip Icon */
+        .vat-icon-wrapper {
+            margin-left: auto;
+            position: relative;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+        }
+
+        .vat-icon-svg {
+            width: 18px;
+            height: 18px;
+            stroke: #bbb;
+            fill: none;
+            transition: stroke 0.3s;
+        }
+
+        .vat-icon-wrapper:hover .vat-icon-svg {
+            stroke: #f26f21;
+        }
+
+        .vat-tooltip {
+            visibility: hidden;
+            width: 180px;
+            background-color: rgba(33, 33, 33, 0.95);
+            color: #fff;
+            text-align: center;
+            border-radius: 6px;
+            padding: 8px 10px;
+            position: absolute;
+            z-index: 10;
+            bottom: 135%;
+            left: 50%;
+            transform: translateX(-100%);
+            font-size: 11px;
+            opacity: 0;
+            transition: all 0.3s;
+            pointer-events: none;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+        }
+        
+        .vat-tooltip::after {
+            content: "";
+            position: absolute;
+            top: 100%;
+            right: 10px; /* Căn chỉnh lại mũi tên */
+            border-width: 5px;
+            border-style: solid;
+            border-color: rgba(33, 33, 33, 0.95) transparent transparent transparent;
+        }
+
+        .vat-icon-wrapper:hover .vat-tooltip {
+            visibility: visible;
+            opacity: 1;
+            bottom: 125%;
+        }
+
+        /* Speed Box Stylized */
+        .card-speed-box {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: linear-gradient(to right, #f8f9fa, #e9ecef);
+            padding: 12px;
+            border-radius: 8px;
+            margin-bottom: 15px;
+            border: 1px solid #dee2e6;
+        }
+
+        .speed-info { flex: 1; }
+        .speed-label { font-size: 10px; text-transform: uppercase; color: #888; letter-spacing: 0.5px; font-weight: 600; margin-bottom: 4px; }
+        .speed-values { font-weight: 700; font-size: 14px; color: #2c3e50; }
+        .gauge { width: 50px; height: 30px; display: flex; align-items: center; justify-content: center; opacity: 0.8; }
+        .gauge svg { width: 100%; height: auto; }
+
+        /* Feature List */
+        .card-features-container {
+            flex-grow: 1;
+            margin-bottom: 25px;
+        }
+
+        .card-feature-item {
+            display: flex;
+            align-items: flex-start;
+            margin-bottom: 10px;
+            font-size: 13px;
+            color: #555;
+            line-height: 1.5;
+        }
+
+        .check-icon-svg {
+            width: 16px;
+            height: 16px;
+            margin-right: 10px;
+            flex-shrink: 0;
+            margin-top: 2px;
+            stroke: #27ae60; /* Màu xanh lá cho dấu tích tích cực */
+            fill: none;
+            stroke-width: 2.5;
+        }
+        
+        .card-feature-item p { margin: 0; }
+
+        /* Modern Button */
+        .package-card-footer {
+            padding: 20px;
+            background: #fff;
+            margin-top: auto;
+            border-top: none; /* Bỏ border cũ */
+        }
+
+        .btn-primary {
+            display: block;
+            width: 100%;
+            padding: 14px;
+            background: linear-gradient(90deg, #f26f21, #e65c0d);
+            color: white;
+            text-align: center;
+            text-decoration: none;
+            font-weight: 700;
+            border-radius: 8px;
+            transition: all 0.3s;
+            text-transform: uppercase;
+            font-size: 14px;
+            letter-spacing: 0.5px;
+            box-shadow: 0 4px 15px rgba(242, 111, 33, 0.3); /* Bóng nút màu cam */
+        }
+
+        .btn-primary:hover {
+            background: linear-gradient(90deg, #e65c0d, #d35400);
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(242, 111, 33, 0.5);
+        }
+
+        /* --- RESPONSIVE --- */
+        @media (max-width: 768px) {
+            .fpt-title { font-size: 24px; }
+            .pricing-grid { grid-template-columns: 1fr; }
+            #fpt-pricing-wrapper { padding: 15px; }
+            .fpt-table th, .fpt-table td { padding: 10px; font-size: 13px; }
+        }
+    </style>
+
+    <!-- HEADER -->
+    <h1 class="fpt-title">DANH SÁCH KÊNH TRUYỀN HÌNH FPT PLAY 2026</h1>
+    <p class="fpt-subtitle">(Áp dụng cho dịch vụ Internet FPT và các gói truyền hình tích hợp)</p>
+
+    <p>Danh sách kênh truyền hình FPT Play là hệ thống hơn 130 kênh trong nước và quốc tế, gồm các nhóm kênh thời sự, giải trí, phim truyện, thiếu nhi, khoa học – giáo dục và kênh địa phương. Tất cả được phát trên hạ tầng Internet FPT và nền tảng FPT Play, phù hợp cho gia đình, quán café và các điểm dịch vụ cần ổn định đường truyền.</p>
+
+    <!-- TABLE -->
+    <div class="fpt-table-container">
+        <table class="fpt-table">
+            <thead>
+                <tr>
+                    <th>Nhóm kênh</th>
+                    <th>Số lượng</th>
+                    <th>Chất lượng</th>
+                    <th>Ví dụ tiêu biểu</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Việt Nam</td>
+                    <td>60+</td>
+                    <td>HD</td>
+                    <td>VTV1, HTV7 HD, VTV3 HD</td>
+                </tr>
+                <tr>
+                    <td>Địa phương</td>
+                    <td>60+</td>
+                    <td>HD</td>
+                    <td>BTV Bình Dương, THVL</td>
+                </tr>
+                <tr>
+                    <td>Quốc tế</td>
+                    <td>40+</td>
+                    <td>HD – Full HD</td>
+                    <td>HBO, AXN, Discovery</td>
+                </tr>
+                <tr>
+                    <td>Mở rộng K+</td>
+                    <td>5</td>
+                    <td>HD</td>
+                    <td>K+ Cine, K+ Sport 1 HD</td>
+                </tr>
+                <tr>
+                    <td>Xem lại</td>
+                    <td>24–48 giờ</td>
+                    <td>Tùy kênh</td>
+                    <td>VTV, HTV</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <p style="text-align: center; font-weight: bold; margin-top: 30px; font-size: 18px; color: #333;">Các gói cước khuyến mãi truyền hình và Ngoại hạng Anh mới nhất 2026</p>
+
+    <!-- PRICING GRID RESTORED & ENHANCED -->
+    <div id="fpt-pricing-wrapper">
+        <div class="pricing-grid">
+            <!-- ITEM 1: Combo thể thao Sky -->
+            <div class="package-card">
+                <div class="package-card-header">
+                    <img src="https://fptwifishop.vn/Files/224/tin-tuc/combo-the-thao-sky.jpg" alt="Combo thể thao Sky" class="package-header-img">
+                </div>
+                <div class="package-card-body">
+                    <h4 class="card-product-name"><a href="#">Combo thể thao Sky</a></h4>
+                    <div class="card-price-block">
+                        <span class="price-value">210.000đ</span>
+                        <span class="price-period">/tháng</span>
+                        <span class="vat-icon-wrapper">
+                            <svg class="vat-icon-svg" viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <circle cx="12" cy="12" r="10"></circle><line x1="12" y1="16" x2="12" y2="12"></line><line x1="12" y1="8" x2="12.01" y2="8"></line>
+                            </svg>
+                            <div class="vat-tooltip">Giá đã bao gồm VAT. Chưa gồm phí hòa mạng.</div>
+                        </span>
+                    </div>
+                    <div class="card-speed-box">
+                        <div class="speed-info">
+                            <div class="speed-label">Download / Upload</div>
+                            <div class="speed-values">
+                                <span class="speed-item">1 Gbps / 300 Mbps</span>
+                            </div>
+                        </div>
+                        <div class="gauge">
+                            <svg viewBox="0 0 62 33">
+                                <defs>
+                                    <linearGradient id="gaugeGradient1" x1="31" y1="0" x2="31" y2="60" gradientUnits="userSpaceOnUse">
+                                        <stop stop-color="#FF9748"></stop><stop offset="1" stop-color="#EFFF14"></stop>
+                                    </linearGradient>
+                                </defs>
+                                <path d="M 6 30 A 25 25 0 0 1 56 30" fill="none" stroke="#D0D0D0" stroke-width="6" stroke-linecap="round"></path>
+                                <path d="M 6 30 A 25 25 0 0 1 56 30" fill="none" stroke="url(#gaugeGradient1)" stroke-width="6" stroke-linecap="round" stroke-dasharray="78.5" stroke-dashoffset="20"></path>
+                                <g style="transform-origin: 31px 30px; transform: rotate(45deg);">
+                                    <path d="M 31 14 L 35.5 30 A 4 4 0 1 1 27 30 Z" fill="#B0B0B0"></path>
+                                </g>
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="card-features-container">
+                        <div class="card-feature-item">
+                            <svg class="check-icon-svg" viewBox="0 0 24 24" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                            <p>Xem trọn vẹn Ngoại hạng Anh trên nhiều thiết bị</p>
+                        </div>
+                        <div class="card-feature-item">
+                            <svg class="check-icon-svg" viewBox="0 0 24 24" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                            <p>Xem các giải đấu thể thao hàng đầu Emirates FA Cup, V.League, SEA Games 33, Shopee Cup, NBA,...</p>
+                        </div>
+                        <div class="card-feature-item">
+                            <svg class="check-icon-svg" viewBox="0 0 24 24" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                            <p>130+ kênh giải trí, thể thao</p>
+                        </div>
+                        <div class="card-feature-item">
+                            <svg class="check-icon-svg" viewBox="0 0 24 24" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                            <p>Kết nối lên đến 15 thiết bị</p>
+                        </div>
+                        <div class="card-feature-item">
+                            <svg class="check-icon-svg" viewBox="0 0 24 24" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                            <p>Modem Wi-fi 6 và FPT Play Box</p>
+                        </div>
+                        <div class="card-feature-item">
+                            <svg class="check-icon-svg" viewBox="0 0 24 24" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                            <p>Tặng 1 tháng xem Ngoại Hạng Anh</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="package-card-footer">
+                    <a href="tel:0933000870" class="btn-primary">Đăng ký ngay</a>
+                </div>
+            </div>
+
+            <!-- ITEM 2: Combo thể thao Meta -->
+            <div class="package-card">
+                <div class="package-card-header">
+                    <img src="https://fptwifishop.vn/Files/224/tin-tuc/combo-the-thao-meta.jpg" alt="Combo thể thao Meta" class="package-header-img">
+                </div>
+                <div class="package-card-body">
+                    <h4 class="card-product-name"><a href="#">Combo thể thao Meta</a></h4>
+                    <div class="card-price-block">
+                        <span class="price-value">399.000đ</span>
+                        <span class="price-period">/tháng</span>
+                        <span class="vat-icon-wrapper">
+                            <svg class="vat-icon-svg" viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <circle cx="12" cy="12" r="10"></circle><line x1="12" y1="16" x2="12" y2="12"></line><line x1="12" y1="8" x2="12.01" y2="8"></line>
+                            </svg>
+                            <div class="vat-tooltip">Giá đã bao gồm VAT.</div>
+                        </span>
+                    </div>
+                    <div class="card-speed-box">
+                        <div class="speed-info">
+                            <div class="speed-label">Download / Upload</div>
+                            <div class="speed-values">
+                                <span class="speed-item">1 Gbps / 1 Gbps</span>
+                            </div>
+                        </div>
+                        <div class="gauge">
+                            <svg viewBox="0 0 62 33">
+                                <path d="M 6 30 A 25 25 0 0 1 56 30" fill="none" stroke="#D0D0D0" stroke-width="6" stroke-linecap="round"></path>
+                                <path d="M 6 30 A 25 25 0 0 1 56 30" fill="none" stroke="url(#gaugeGradient1)" stroke-width="6" stroke-linecap="round" stroke-dasharray="78.5" stroke-dashoffset="0"></path>
+                                <g style="transform-origin: 31px 30px; transform: rotate(90deg);">
+                                    <path d="M 31 14 L 35.5 30 A 4 4 0 1 1 27 30 Z" fill="#B0B0B0"></path>
+                                </g>
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="card-features-container">
+                        <div class="card-feature-item">
+                            <svg class="check-icon-svg" viewBox="0 0 24 24" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                            <p>Xem trọn vẹn Ngoại hạng Anh trên nhiều thiết bị</p>
+                        </div>
+                        <div class="card-feature-item">
+                            <svg class="check-icon-svg" viewBox="0 0 24 24" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                            <p>Xem các giải đấu thể thao hàng đầu Emirates FA Cup, V.League, SEA Games 33, Shopee Cup, NBA,...</p>
+                        </div>
+                        <div class="card-feature-item">
+                            <svg class="check-icon-svg" viewBox="0 0 24 24" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                            <p>130+ kênh giải trí, thể thao</p>
+                        </div>
+                        <div class="card-feature-item">
+                            <svg class="check-icon-svg" viewBox="0 0 24 24" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                            <p>Kết nối lên đến 25 thiết bị</p>
+                        </div>
+                        <div class="card-feature-item">
+                            <svg class="check-icon-svg" viewBox="0 0 24 24" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                            <p>Modem Wi-fi 6 và FPT Play Box</p>
+                        </div>
+                        <div class="card-feature-item">
+                            <svg class="check-icon-svg" viewBox="0 0 24 24" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                            <p>Tặng 1 tháng xem Ngoại Hạng Anh</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="package-card-footer">
+                    <a href="tel:0933000870" class="btn-primary">Đăng ký ngay</a>
+                </div>
+            </div>
+
+            <!-- ITEM 3: Combo thể thao Sky F1 -->
+            <div class="package-card">
+                <div class="package-card-header">
+                    <img src="https://fptwifishop.vn/Files/224/tin-tuc/combo-the-thao-sky-f1.jpg" alt="Combo Sky F1" class="package-header-img">
+                </div>
+                <div class="package-card-body">
+                    <h4 class="card-product-name"><a href="#">Combo thể thao Sky F1</a></h4>
+                    <div class="card-price-block">
+                        <span class="price-value">299.000đ</span>
+                        <span class="price-period">/tháng</span>
+                        <span class="vat-icon-wrapper">
+                            <svg class="vat-icon-svg" viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <circle cx="12" cy="12" r="10"></circle><line x1="12" y1="16" x2="12" y2="12"></line><line x1="12" y1="8" x2="12.01" y2="8"></line>
+                            </svg>
+                            <div class="vat-tooltip">Giá đã bao gồm VAT.</div>
+                        </span>
+                    </div>
+                    <div class="card-speed-box">
+                        <div class="speed-info">
+                            <div class="speed-label">Download / Upload</div>
+                            <div class="speed-values">
+                                <span class="speed-item">1 Gbps / 300 Mbps</span>
+                            </div>
+                        </div>
+                        <div class="gauge">
+                            <svg viewBox="0 0 62 33">
+                                <path d="M 6 30 A 25 25 0 0 1 56 30" fill="none" stroke="#D0D0D0" stroke-width="6" stroke-linecap="round"></path>
+                                <path d="M 6 30 A 25 25 0 0 1 56 30" fill="none" stroke="url(#gaugeGradient1)" stroke-width="6" stroke-linecap="round" stroke-dasharray="78.5" stroke-dashoffset="20"></path>
+                                <g style="transform-origin: 31px 30px; transform: rotate(45deg);">
+                                    <path d="M 31 14 L 35.5 30 A 4 4 0 1 1 27 30 Z" fill="#B0B0B0"></path>
+                                </g>
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="card-features-container">
+                        <div class="card-feature-item">
+                            <svg class="check-icon-svg" viewBox="0 0 24 24" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                            <p>Xem trọn vẹn Ngoại hạng Anh trên nhiều thiết bị</p>
+                        </div>
+                        <div class="card-feature-item">
+                            <svg class="check-icon-svg" viewBox="0 0 24 24" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                            <p>Xem các giải đấu thể thao hàng đầu Emirates FA Cup, V.League, SEA Games 33, Shopee Cup, NBA,...</p>
+                        </div>
+                        <div class="card-feature-item">
+                            <svg class="check-icon-svg" viewBox="0 0 24 24" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                            <p>130+ kênh giải trí, thể thao</p>
+                        </div>
+                        <div class="card-feature-item">
+                            <svg class="check-icon-svg" viewBox="0 0 24 24" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                            <p>Kết nối lên đến 15 thiết bị</p>
+                        </div>
+                        <div class="card-feature-item">
+                            <svg class="check-icon-svg" viewBox="0 0 24 24" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                            <p>Modem Wi-fi 6 và FPT Play Box</p>
+                        </div>
+                        <div class="card-feature-item">
+                            <svg class="check-icon-svg" viewBox="0 0 24 24" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                            <p>Tặng 1 tháng xem Ngoại Hạng Anh</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="package-card-footer">
+                    <a href="tel:0933000870" class="btn-primary">Đăng ký ngay</a>
+                </div>
+            </div>
+
+            <!-- ITEM 4: Combo thể thao Meta F1 -->
+            <div class="package-card">
+                <div class="package-card-header">
+                    <img src="https://fptwifishop.vn/Files/224/tin-tuc/combo-the-thao-meta-f1.jpg" alt="Combo Meta F1" class="package-header-img">
+                </div>
+                <div class="package-card-body">
+                    <h4 class="card-product-name"><a href="#">Combo thể thao Meta F1</a></h4>
+                    <div class="card-price-block">
+                        <span class="price-value">399.000đ</span>
+                        <span class="price-period">/tháng</span>
+                        <span class="vat-icon-wrapper">
+                            <svg class="vat-icon-svg" viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <circle cx="12" cy="12" r="10"></circle><line x1="12" y1="16" x2="12" y2="12"></line><line x1="12" y1="8" x2="12.01" y2="8"></line>
+                            </svg>
+                            <div class="vat-tooltip">Giá đã bao gồm VAT.</div>
+                        </span>
+                    </div>
+                    <div class="card-speed-box">
+                        <div class="speed-info">
+                            <div class="speed-label">Download / Upload</div>
+                            <div class="speed-values">
+                                <span class="speed-item">1 Gbps / 1 Gbps</span>
+                            </div>
+                        </div>
+                        <div class="gauge">
+                            <svg viewBox="0 0 62 33">
+                                <path d="M 6 30 A 25 25 0 0 1 56 30" fill="none" stroke="#D0D0D0" stroke-width="6" stroke-linecap="round"></path>
+                                <path d="M 6 30 A 25 25 0 0 1 56 30" fill="none" stroke="url(#gaugeGradient1)" stroke-width="6" stroke-linecap="round" stroke-dasharray="78.5" stroke-dashoffset="0"></path>
+                                <g style="transform-origin: 31px 30px; transform: rotate(90deg);">
+                                    <path d="M 31 14 L 35.5 30 A 4 4 0 1 1 27 30 Z" fill="#B0B0B0"></path>
+                                </g>
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="card-features-container">
+                        <div class="card-feature-item">
+                            <svg class="check-icon-svg" viewBox="0 0 24 24" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                            <p>Xem trọn vẹn Ngoại hạng Anh trên nhiều thiết bị</p>
+                        </div>
+                        <div class="card-feature-item">
+                            <svg class="check-icon-svg" viewBox="0 0 24 24" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                            <p>Xem các giải đấu thể thao hàng đầu Emirates FA Cup, V.League, SEA Games 33, Shopee Cup, NBA,...</p>
+                        </div>
+                        <div class="card-feature-item">
+                            <svg class="check-icon-svg" viewBox="0 0 24 24" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                            <p>130+ kênh giải trí, thể thao</p>
+                        </div>
+                        <div class="card-feature-item">
+                            <svg class="check-icon-svg" viewBox="0 0 24 24" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                            <p>Kết nối lên đến 25 thiết bị</p>
+                        </div>
+                        <div class="card-feature-item">
+                            <svg class="check-icon-svg" viewBox="0 0 24 24" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                            <p>Modem Wi-fi 6 và FPT Play Box</p>
+                        </div>
+                        <div class="card-feature-item">
+                            <svg class="check-icon-svg" viewBox="0 0 24 24" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                            <p>Tặng 1 tháng xem Ngoại Hạng Anh</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="package-card-footer">
+                    <a href="tel:0933000870" class="btn-primary">Đăng ký ngay</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- CONTENT BODY -->
+    <h2 class="fpt-h2">1. Tổng quan hệ thống truyền hình FPT Play</h2>
+    <p>FPT Play là nền tảng truyền hình Internet của FPT, cung cấp hơn 130 kênh truyền hình trong nước và quốc tế cùng kho nội dung đa dạng gồm phim truyện, thể thao, thiếu nhi và chương trình giải trí. Dịch vụ hỗ trợ nhiều thiết bị: Smart TV, FPT Play Box T650, điện thoại, máy tính bảng và máy tính.</p>
+    <p>Tại Bình Dương, FPT Play được sử dụng phổ biến tại:</p>
+    <ul class="fpt-list">
+        <li>Dĩ An: Tân Đông Hiệp, Tân Bình</li>
+        <li>Thuận An: Lái Thiêu, An Phú</li>
+        <li>Tân Uyên: Uyên Hưng, Tân Phước Khánh</li>
+        <li>Thủ Dầu Một</li>
+        <li>Bến Cát và Bàu Bàng</li>
+    </ul>
+    <p>Liên kết nội bộ: Ngoại hạng Anh: <a href="https://fptwifishop.vn/ngoai-hang-anh" target="_blank" style="color: #f26f21; text-decoration: none; font-weight: bold;">https://fptwifishop.vn/ngoai-hang-anh</a></p>
+
+    <h2 class="fpt-h2">2. Danh sách nhóm kênh truyền hình FPT Play 2026</h2>
+    <p style="font-style: italic;">(Dựa theo danh sách chính thức áp dụng từ 08.11.2025)</p>
+    <div style="text-align: center; margin: 20px 0;">
+        <img src="/Files/224/tin-tuc/danh-sach-kenh-iptv-08.11.png" alt="Danh sách nhóm kênh truyền hình FPT Play 2026" style="max-width: 100%; border-radius: 8px; box-shadow: 0 4px 8px rgba(0,0,0,0.1);">
+    </div>
+
+    <h3 class="fpt-h3">2.1. Nhóm kênh Việt Nam</h3>
+    
+    <p><b>Kênh thiết yếu</b></p>
+    <ul class="fpt-list">
+        <li>FPT Play, VTV1 HD, Quốc Phòng VN HD, ANTV HD</li>
+    </ul>
+
+    <p><b>Kênh VTV</b></p>
+    <ul class="fpt-list">
+        <li>VTV2 HD, VTV3 HD, VTV4 HD, VTV5 HD</li>
+        <li>VTV Cần Thơ, VTV7 HD, VTV8 HD, VTV9 HD, VTV5 Tây Nguyên</li>
+    </ul>
+
+    <p><b>Kênh HTV – HTVC</b></p>
+    <ul class="fpt-list">
+        <li>HTV7 HD, HTV9 HD, HTV Thể Thao HD, HTV1, HTV2 HD, HTV3</li>
+        <li>HTVC Phụ Nữ HD, HTVC Gia Đình HD, HTVC Thuần Việt HD, HTVC Phim HD, HTVC Ca Nhạc</li>
+    </ul>
+
+    <p><b>Kênh tổng hợp</b></p>
+    <ul class="fpt-list">
+        <li>Vĩnh Long 1 HD, Vĩnh Long 2 HD, SCTV6, BTV9, Hanoitv1, Hanoitv2 4K</li>
+    </ul>
+    <p>Danh sách chưa có kênh VTVcab (ON). Muốn xem VTVcab, xem bài <a href="/xem-vtvcab-tren-fpt">xem VTVcab trên FPT</a>.</p>
+
+    <h3 class="fpt-h3">2.2. Nhóm kênh địa phương</h3>
+    <p>Danh sách tiêu biểu trong hơn 60 kênh địa phương được phát sóng trên hệ thống FPT Play:</p>
+    <ul class="fpt-list">
+        <li>BTV Bình Dương (BTV1 – BTV2 – BTV9)</li>
+        <li>Vĩnh Long 1–3 HD, Đồng Nai 1–2</li>
+        <li>Đà Nẵng 1 HD, Đà Nẵng 2 HD, Khánh Hòa HD</li>
+        <li>Bắc Ninh HD, Hải Phòng HD, Thừa Thiên Huế</li>
+        <li>Cao Bằng, An Giang 1 HD, Ninh Thuận</li>
+        <li>Quảng Ngãi HD, Quảng Ninh 1–3, Lào Cai, Sơn La, Tuyên Quang HD</li>
+    </ul>
+    <p><i>Nhu cầu theo dõi kênh địa phương rất phổ biến tại Bình Dương do lượng lao động nhập cư lớn tại Thuận An, Tân Uyên và Bến Cát.</i></p>
+
+    <h3 class="fpt-h3">2.3. Nhóm kênh quốc tế</h3>
+    <ul class="fpt-list">
+        <li><b>Kênh phim:</b> HBO HD, Cinemax, Warner TV HD, Cinema World</li>
+        <li><b>Kênh thiếu nhi:</b> Cartoon Network HD, DreamWorks, CBeebies</li>
+        <li><b>Kênh giải trí:</b> AXN HD, Animax, Fashion TV HD, Outdoor Channel HD, Asia Food Network HD, TLC HD, BBC Lifestyle</li>
+        <li><b>Kênh tin tức:</b> France 24, CNA, DW HD, CNBC, Bloomberg, CNN, BBC News</li>
+        <li><b>Kênh giáo dục – khoa học:</b> Da Vinci, Animal Planet HD, Discovery Channel HD, Discovery Asia HD, BBC Earth HD</li>
+        <li><b>Kênh tổng hợp quốc tế:</b> Arirang, ABC Australia, NHK World HD, KBS World, KIX, TV5MONDE</li>
+    </ul>
+
+    <h2 class="fpt-h2">3. Tính năng nổi bật khi xem truyền hình FPT Play</h2>
+    <ul class="fpt-list">
+        <li><b>Xem lại chương trình:</b> Nhiều kênh hỗ trợ xem lại 24–48 giờ, đặc biệt hữu ích cho người bận rộn.</li>
+        <li><b>Đa nền tảng:</b> Smart TV, FPT Play Box T650, Điện thoại, Laptop và máy tính bảng.</li>
+        <li><b>Nội dung OTT:</b> Ngoại hạng Anh từ 2026, các giải thể thao quốc tế xem qua ứng dụng FPT Play.</li>
+    </ul>
+
+    <h2 class="fpt-h2">4. Truyền hình FPT Play cho quán café xem bóng đá</h2>
+    <p>Các quán café tại Bình Dương (Dĩ An, Thuận An, Tân Uyên, Thủ Dầu Một) có nhu cầu cao trong việc chiếu bóng đá. Chất lượng đường truyền ổn định là yếu tố quan trọng.</p>
+    
+    <h3 class="fpt-h3">4.1. Lý do quán café nên dùng Internet FPT + FPT Play</h3>
+    <ul class="fpt-list">
+        <li>Đảm bảo chất lượng phát bóng đá Full HD – 4K.</li>
+        <li>Hỗ trợ đa thiết bị mà không giảm chất lượng tín hiệu TV.</li>
+        <li>Ổn định khi nhiều khách cùng truy cập WiFi.</li>
+    </ul>
+
+    <h3 class="fpt-h3">4.2. Gợi ý gói Internet: Biz300</h3>
+    <p><b>Biz300</b> là gói Internet doanh nghiệp phù hợp với quán café quy mô 30–80 khách.</p>
+    <ul class="fpt-list">
+        <li>Băng thông lớn, hạn chế nghẽn mạng giờ cao điểm.</li>
+        <li>Tối ưu cho chiếu bóng đá trực tuyến trên Smart TV hoặc Box T650.</li>
+    </ul>
+
+    <h2 class="fpt-h2">5. Khi nào nên chọn truyền hình FPT Play?</h2>
+    <ul class="fpt-list">
+        <li>Hộ gia đình muốn xem truyền hình chất lượng cao.</li>
+        <li>Chung cư và khu dân cư đông đúc tại Bình Dương.</li>
+        <li>Quán café cần chiếu bóng đá ổn định.</li>
+        <li>Văn phòng nhỏ muốn có kênh thông tin cho khu vực tiếp khách.</li>
+    </ul>
+
+    <h2 class="fpt-h2">6. Câu hỏi thường gặp (FAQ)</h2>
+    
+    <!-- FAQ SECTION START -->
+    <details class="fpt-faq-item">
+        <summary class="fpt-faq-summary">FPT Play có bao nhiêu kênh truyền hình?</summary>
+        <div class="fpt-faq-content">
+            Hơn 180 kênh bao gồm kênh Việt Nam, quốc tế, thiếu nhi, khoa học và địa phương.
+        </div>
+    </details>
+
+    <details class="fpt-faq-item">
+        <summary class="fpt-faq-summary">Có xem Ngoại hạng Anh trong danh sách kênh không?</summary>
+        <div class="fpt-faq-content">
+            Ngoại hạng Anh được phát trên gói thể thao hoặc các gói tích hợp đặc quyền trên ứng dụng FPT Play, bạn cần đăng ký gói cước phù hợp (như gói Sky hoặc Meta) để theo dõi.
+        </div>
+    </details>
+
+    <details class="fpt-faq-item">
+        <summary class="fpt-faq-summary">Quán café có cần gói Biz300 không?</summary>
+        <div class="fpt-faq-content">
+            Có. Biz300 giúp đảm bảo đường truyền ổn định, không bị giật lag khi có nhiều khách hàng cùng truy cập WiFi trong lúc đang chiếu bóng đá.
+        </div>
+    </details>
+
+    <details class="fpt-faq-item">
+        <summary class="fpt-faq-summary">Có hỗ trợ xem trên Smart TV không?</summary>
+        <div class="fpt-faq-content">
+            Có, dịch vụ hỗ trợ đầy đủ trên Smart TV, FPT Play Box T650, điện thoại và máy tính bảng.
+        </div>
+    </details>
+    <!-- FAQ SECTION END -->
+
+    <h2 class="fpt-h2">7. Kết luận</h2>
+    <p>Danh sách kênh truyền hình FPT Play mang đến hệ thống nội dung đa dạng và chất lượng cao. Với hơn 180 kênh và khả năng xem lại 24–48 giờ, nền tảng giúp tối ưu trải nghiệm giải trí.</p>
+    <p>Để xem các nội dung chuyên sâu như Ngoại hạng Anh 2026: <a href="https://fptwifishop.vn/ngoai-hang-anh" target="_blank" style="color: #f26f21; font-weight: bold;">https://fptwifishop.vn/ngoai-hang-anh</a></p>
+    <p>Chưa có tài khoản, xem <a href="/huong-dan-dang-ky-fpt-play">hướng dẫn đăng ký FPT Play</a>.</p>
+</div>

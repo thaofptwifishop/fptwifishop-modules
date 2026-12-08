@@ -1,0 +1,1037 @@
+<!-- BẮT ĐẦU WIDGET HƯỚNG DẪN FPT LIFE (OPTIMIZED SEO IMAGES & UX) -->
+<div id="fpt-life-guide-container">
+
+    <!-- 1. Thư viện Font & Icon -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
+    
+    <!-- 2. Schema SEO (FAQ & HowTo) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "HowTo",
+      "name": "Hướng dẫn cài đặt và sử dụng Camera FPT trên App FPT Life",
+      "description": "Hướng dẫn chi tiết từng bước cài đặt Camera FPT, tạo tài khoản, xem lại video và chia sẻ thiết bị trên ứng dụng FPT Life.",
+      "totalTime": "PT10M",
+      "step": [
+        { "@type": "HowToStep", "name": "Tải App và Đăng ký tài khoản", "text": "Tải ứng dụng FPT Life trên App Store hoặc Google Play, sau đó đăng ký bằng số điện thoại." },
+        { "@type": "HowToStep", "name": "Thêm Camera vào ứng dụng", "text": "Quét mã QR trên thân thiết bị hoặc sử dụng Bluetooth để kết nối Camera với mạng Wi-Fi." },
+        { "@type": "HowToStep", "name": "Xem lại video", "text": "Truy cập tính năng Playback để xem lại dữ liệu lưu trữ trên Cloud hoặc thẻ nhớ." }
+      ]
+    }
+    </script>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Camera FPT có hỗ trợ thẻ nhớ không?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Camera FPT hỗ trợ cả lưu trữ thẻ nhớ (tối đa 256GB) và lưu trữ Cloud bảo mật của FPT." }
+        },
+        {
+          "@type": "Question",
+          "name": "Làm sao để chia sẻ Camera FPT cho người khác?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Bạn vào cài đặt Camera, chọn mục Chia sẻ, nhập số điện thoại người nhận (đã có tài khoản FPT Life) và cấp quyền truy cập." }
+        }
+      ]
+    }
+    </script>
+
+    <!-- 3. CSS Scoped & Optimized Images -->
+    <style>
+        #fpt-guide-wrapper {
+            --fpt-orange: #F26F21;
+            --fpt-orange-hover: #d35400;
+            --fpt-blue: #00539C;
+            --fpt-dark-blue: #0B2742;
+            --fpt-gray-bg: #F4F6F8;
+            --text-primary: #1F2937;
+            --text-secondary: #4B5563;
+            --success-green: #22C55E;
+            
+            font-family: 'Inter', 'Roboto', sans-serif;
+            background-color: var(--fpt-gray-bg);
+            color: var(--text-primary);
+            line-height: 1.6;
+            width: 100%;
+            box-sizing: border-box;
+            position: relative;
+            margin: 0 auto;
+            text-align: left;
+        }
+
+        #fpt-guide-wrapper *, #fpt-guide-wrapper *::before, #fpt-guide-wrapper *::after {
+            box-sizing: border-box;
+        }
+
+        #fpt-guide-wrapper h1, #fpt-guide-wrapper h2, #fpt-guide-wrapper h3, #fpt-guide-wrapper p, #fpt-guide-wrapper ul, #fpt-guide-wrapper li {
+            margin: 0; padding: 0;
+        }
+
+        #fpt-guide-wrapper a { text-decoration: none; color: inherit; transition: color 0.2s; box-shadow: none; border: none; }
+        #fpt-guide-wrapper ul { list-style: none; }
+        
+        /* IMAGE STYLES - SEO & RESPONSIVE OPTIMIZED */
+        #fpt-guide-wrapper figure.fpt-figure {
+            margin: 1.5rem 0;
+            width: 100%;
+            background-color: #fff;
+            border: 1px solid #E5E7EB;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+            display: flex;
+            flex-direction: column;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        #fpt-guide-wrapper figure.fpt-figure:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+        }
+
+        #fpt-guide-wrapper figure.fpt-figure img {
+            width: 100%;
+            height: auto; /* Auto height for mobile responsiveness */
+            max-height: 550px; /* Prevent too tall images on desktop */
+            object-fit: contain; /* Ensure image is fully visible */
+            display: block;
+            margin: 0 auto;
+            background-color: #F8FAFC; /* Light bg for transparent PNGs */
+        }
+
+        #fpt-guide-wrapper figcaption {
+            background-color: rgba(11, 39, 66, 0.95); /* Dark blue background */
+            color: #fff;
+            padding: 0.75rem 1rem;
+            text-align: center;
+            font-size: 0.9rem;
+            font-weight: 500;
+            border-top: 1px solid #1e3a8a;
+        }
+
+        /* Layout */
+        #fpt-guide-wrapper .fpt-container {
+            display: flex;
+            max-width: 1280px;
+            margin: 0 auto;
+            background: #fff;
+            box-shadow: 0 0 20px rgba(0,0,0,0.05);
+            border-radius: 8px;
+            overflow: hidden;
+        }
+
+        /* Sidebar */
+        #fpt-guide-wrapper .fpt-sidebar {
+            width: 300px;
+            background: #fff;
+            border-right: 1px solid #E5E7EB;
+            position: sticky;
+            top: 0;
+            height: 100vh;
+            max-height: 100vh; 
+            overflow-y: auto;
+            flex-shrink: 0;
+            z-index: 50;
+            transition: transform 0.3s ease;
+            display: flex;
+            flex-direction: column;
+        }
+
+        #fpt-guide-wrapper .fpt-sidebar-header {
+            padding: 1.5rem;
+            border-bottom: 2px solid var(--fpt-orange);
+            background: var(--fpt-dark-blue);
+            color: white;
+        }
+
+        #fpt-guide-wrapper .fpt-toc-title {
+            font-size: 0.75rem;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            color: #9CA3AF;
+            font-weight: 600;
+            margin: 1.5rem 1.5rem 0.5rem;
+        }
+
+        #fpt-guide-wrapper .fpt-nav-item {
+            display: flex;
+            align-items: center;
+            padding: 0.75rem 1.5rem;
+            color: var(--text-secondary);
+            font-size: 0.95rem;
+            border-left: 4px solid transparent;
+            transition: all 0.2s;
+            font-weight: 500;
+            cursor: pointer;
+        }
+        
+        #fpt-guide-wrapper .fpt-nav-item i {
+            width: 24px;
+            margin-right: 8px;
+            color: #9CA3AF;
+        }
+
+        #fpt-guide-wrapper .fpt-nav-item:hover, #fpt-guide-wrapper .fpt-nav-item.active {
+            background-color: #FFF7ED;
+            color: var(--fpt-orange);
+            border-left-color: var(--fpt-orange);
+            font-weight: 600;
+        }
+        
+        #fpt-guide-wrapper .fpt-nav-item:hover i, #fpt-guide-wrapper .fpt-nav-item.active i {
+            color: var(--fpt-orange);
+        }
+
+        /* Main Content */
+        #fpt-guide-wrapper .fpt-main {
+            flex: 1;
+            padding: 3rem 4rem;
+            width: 100%;
+        }
+        
+        #fpt-guide-wrapper .fpt-hero {
+            margin-bottom: 2rem;
+            border-bottom: 1px solid #E5E7EB;
+            padding-bottom: 2rem;
+        }
+        
+        #fpt-guide-wrapper .fpt-breadcrumb {
+            font-size: 0.875rem;
+            color: var(--text-secondary);
+            margin-bottom: 1rem;
+        }
+        
+        #fpt-guide-wrapper .fpt-breadcrumb span {
+            color: var(--fpt-orange);
+            font-weight: 500;
+        }
+
+        #fpt-guide-wrapper h1 {
+            font-size: 2.5rem;
+            font-weight: 800;
+            color: var(--fpt-dark-blue);
+            margin-bottom: 1rem;
+            line-height: 1.2;
+        }
+
+        #fpt-guide-wrapper section {
+            scroll-margin-top: 80px;
+            margin-bottom: 4rem;
+            position: relative;
+        }
+        
+        #fpt-guide-wrapper section::after {
+            content: "";
+            display: block;
+            width: 50px;
+            height: 4px;
+            background: #E5E7EB;
+            margin-top: 3rem;
+            border-radius: 2px;
+        }
+        
+        #fpt-guide-wrapper section:last-child::after { display: none; }
+
+        #fpt-guide-wrapper .fpt-section-header {
+            display: flex;
+            align-items: center;
+            margin-bottom: 1.5rem;
+        }
+
+        #fpt-guide-wrapper .fpt-num {
+            background: var(--fpt-orange);
+            color: white;
+            width: 40px; height: 40px;
+            border-radius: 8px;
+            display: flex; align-items: center; justify-content: center;
+            font-weight: 700;
+            font-size: 1.2rem;
+            margin-right: 1rem;
+            flex-shrink: 0;
+            box-shadow: 0 4px 6px -1px rgba(242, 111, 33, 0.3);
+        }
+
+        #fpt-guide-wrapper h2 {
+            font-size: 1.75rem;
+            font-weight: 700;
+            color: var(--fpt-dark-blue);
+            line-height: 1.3;
+        }
+
+        #fpt-guide-wrapper h3 {
+            font-size: 1.25rem;
+            font-weight: 600;
+            color: var(--text-primary);
+            margin-bottom: 0.75rem;
+            margin-top: 1.5rem;
+            padding-left: 1rem;
+            border-left: 3px solid var(--fpt-orange);
+        }
+
+        #fpt-guide-wrapper .fpt-step-list {
+            counter-reset: step;
+            margin-bottom: 1.5rem;
+        }
+
+        #fpt-guide-wrapper .fpt-step-list li {
+            position: relative;
+            padding-left: 2.5rem;
+            margin-bottom: 1rem;
+            color: var(--text-secondary);
+            font-size: 1rem;
+        }
+
+        #fpt-guide-wrapper .fpt-step-list li strong {
+            color: var(--fpt-dark-blue);
+            font-weight: 600;
+        }
+
+        #fpt-guide-wrapper .fpt-step-list li::before {
+            content: counter(step);
+            counter-increment: step;
+            position: absolute;
+            left: 0; top: 2px;
+            width: 24px; height: 24px;
+            background: #DBEAFE;
+            color: var(--fpt-blue);
+            font-size: 0.8rem;
+            border-radius: 50%;
+            text-align: center;
+            line-height: 24px;
+            font-weight: 700;
+        }
+
+        /* CTA Box (Conversion Booster) */
+        #fpt-guide-wrapper .fpt-cta-box {
+            background: linear-gradient(135deg, var(--fpt-dark-blue) 0%, var(--fpt-blue) 100%);
+            color: white;
+            padding: 2rem;
+            border-radius: 12px;
+            text-align: center;
+            margin: 3rem 0;
+            box-shadow: 0 10px 15px -3px rgba(0, 83, 156, 0.3);
+        }
+
+        #fpt-guide-wrapper .fpt-cta-btn {
+            display: inline-block;
+            background-color: var(--fpt-orange);
+            color: white;
+            padding: 0.8rem 2rem;
+            border-radius: 30px;
+            font-weight: 700;
+            margin-top: 1rem;
+            font-size: 1.1rem;
+            transition: background 0.3s;
+        }
+        
+        #fpt-guide-wrapper .fpt-cta-btn:hover {
+            background-color: white;
+            color: var(--fpt-orange);
+        }
+
+        /* App Download Section (Top 0 Strategy) */
+        #fpt-guide-wrapper .fpt-app-download-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 1.5rem;
+            margin-top: 1.5rem;
+        }
+        
+        @media (min-width: 768px) {
+            #fpt-guide-wrapper .fpt-app-download-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+
+        #fpt-guide-wrapper .fpt-app-card {
+            background: #F8FAFC;
+            border: 1px solid #E2E8F0;
+            border-radius: 12px;
+            padding: 1.5rem;
+            text-align: center;
+        }
+
+        #fpt-guide-wrapper .fpt-app-btn {
+            display: inline-flex;
+            align-items: center;
+            background: #1F2937;
+            color: white;
+            padding: 0.6rem 1.2rem;
+            border-radius: 8px;
+            margin-top: 1rem;
+            font-size: 0.9rem;
+            width: 100%;
+            justify-content: center;
+            max-width: 200px;
+        }
+        
+        #fpt-guide-wrapper .fpt-app-btn i {
+            font-size: 1.4rem;
+            margin-right: 0.5rem;
+        }
+
+        /* Author Box (E-E-A-T) */
+        #fpt-guide-wrapper .fpt-author-box {
+            border-top: 1px solid #E5E7EB;
+            margin-top: 4rem;
+            padding-top: 2rem;
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+        
+        #fpt-guide-wrapper .fpt-author-avatar {
+            width: 60px; height: 60px;
+            background: #E5E7EB;
+            border-radius: 50%;
+            display: flex; align-items: center; justify-content: center;
+            font-size: 1.5rem; color: #9CA3AF;
+        }
+
+        /* FAQ */
+        #fpt-guide-wrapper .fpt-faq {
+            background: #EFF6FF;
+            border-radius: 12px;
+            padding: 2rem;
+            margin-top: 4rem;
+        }
+        
+        #fpt-guide-wrapper .fpt-faq h2 { margin-bottom: 1.5rem; color: var(--fpt-blue); font-size: 1.5rem; }
+        #fpt-guide-wrapper .fpt-faq-item { background: white; padding: 1rem; border-radius: 8px; margin-bottom: 1rem; box-shadow: 0 1px 2px rgba(0,0,0,0.05); }
+        #fpt-guide-wrapper .fpt-faq-q { font-weight: 700; color: var(--text-primary); margin-bottom: 0.5rem; display: flex; align-items: center; }
+        #fpt-guide-wrapper .fpt-faq-q::before { content: "Q."; color: var(--fpt-orange); font-weight: 800; margin-right: 8px; }
+
+        /* Mobile Mobile Bar */
+        #fpt-guide-wrapper .fpt-mobile-bar {
+            display: none;
+            background: var(--fpt-dark-blue);
+            padding: 1rem;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+            position: sticky;
+            top: 0;
+            z-index: 60;
+            border-radius: 8px 8px 0 0;
+        }
+
+        @media (max-width: 1024px) {
+            #fpt-guide-wrapper .fpt-container { flex-direction: column; }
+            #fpt-guide-wrapper .fpt-sidebar { position: fixed; left: -320px; box-shadow: 5px 0 15px rgba(0,0,0,0.2); top: 0; height: 100vh; }
+            #fpt-guide-wrapper .fpt-sidebar.active { left: 0; }
+            #fpt-guide-wrapper .fpt-mobile-bar { display: flex; }
+            #fpt-guide-wrapper .fpt-main { padding: 1.5rem; }
+            #fpt-guide-wrapper h1 { font-size: 1.75rem; }
+            #fpt-guide-wrapper .fpt-num { width: 32px; height: 32px; font-size: 1rem; }
+            #fpt-guide-wrapper h2 { font-size: 1.4rem; }
+        }
+    </style>
+
+    <!-- 4. HTML Structure -->
+    <div id="fpt-guide-wrapper">
+        
+        <!-- Mobile Header -->
+        <div class="fpt-mobile-bar">
+            <div style="font-weight: 700; color: white; font-size: 1.1rem; display: flex; align-items: center;">
+                <i class="fas fa-wifi" style="margin-right: 8px; color: var(--fpt-orange);"></i> FPT Wifi Shop
+            </div>
+            <button id="fpt-toggle-menu" style="border:none; background:none; font-size: 1.5rem; color: white; cursor: pointer;" aria-label="Menu">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+
+        <div class="fpt-container">
+            <!-- Sidebar -->
+            <aside class="fpt-sidebar" id="fpt-sidebar">
+                <div class="fpt-sidebar-header">
+                    <h2 style="font-size: 1.4rem; color: white; display: flex; align-items: center; margin:0;" id="toc-0">
+                        <i class="fas fa-shield-alt" style="margin-right: 10px; color: var(--fpt-orange);"></i> FPT Life
+                    </h2>
+                    <p style="font-size: 0.85rem; color: #E5E7EB; margin-top: 5px; opacity: 0.8;">Cổng thông tin hỗ trợ kỹ thuật</p>
+                </div>
+                
+                <div class="fpt-toc-title">MỤC LỤC HƯỚNG DẪN</div>
+                
+                <nav style="padding-bottom: 2rem;">
+                    <a href="#section-1" class="fpt-nav-item active"><i class="fas fa-user-circle"></i> 1. Tài khoản &amp; Đăng nhập</a>
+                    <a href="#section-2" class="fpt-nav-item"><i class="fas fa-home"></i> 2. Tạo nhà</a>
+                    <a href="#section-3" class="fpt-nav-item"><i class="fas fa-plus-circle"></i> 3. Thêm Camera</a>
+                    <a href="#section-4" class="fpt-nav-item"><i class="fas fa-cog"></i> 4. Cài đặt thiết bị</a>
+                    <a href="#section-5" class="fpt-nav-item"><i class="fas fa-video"></i> 5. Xem Livestream</a>
+                    <a href="#section-6" class="fpt-nav-item"><i class="fas fa-phone-alt"></i> 6. Gọi từ Nút bấm</a>
+                    <a href="#section-7" class="fpt-nav-item"><i class="fas fa-history"></i> 7. Xem phát lại</a>
+                    <a href="#section-8" class="fpt-nav-item"><i class="fas fa-id-card"></i> 8. Xác thực tài khoản</a>
+                    <a href="#section-9" class="fpt-nav-item"><i class="fas fa-share-alt"></i> 9. Chia sẻ thiết bị</a>
+                    <a href="#section-10" class="fpt-nav-item active"><i class="fas fa-shopping-cart"></i> 10. Mua gói Cloud</a>
+                    <a href="#section-11" class="fpt-nav-item active"><i class="fas fa-check-circle"></i> 11. Kích hoạt gói</a>
+                    <a href="#section-12" class="fpt-nav-item active"><i class="fas fa-shield-alt"></i> 12. Quản lý đăng nhập</a>
+                    <a href="#section-13" class="fpt-nav-item active"><i class="fas fa-bell"></i> 13. Cảnh báo thông minh</a>
+                    <a href="#section-14" class="fpt-nav-item active"><i class="fas fa-download"></i> 14. Tải App FPT Life</a>
+                </nav>
+            </aside>
+
+            <!-- Main Content -->
+            <main class="fpt-main">
+                
+                <article class="fpt-hero">
+                    <div class="fpt-breadcrumb">Trang chủ / Hỗ trợ / <span>Hướng dẫn sử dụng App FPT Life</span></div>
+                    <h1>Hướng Dẫn Sử Dụng FPT Life Toàn Tập (Mới Nhất 2026)</h1>
+                    <p style="color: var(--text-secondary); font-size: 1.1rem; margin-top: 1rem;">
+                        Tổng hợp hướng dẫn chi tiết 13 tính năng quan trọng nhất trên ứng dụng FPT Life. Giúp bạn làm chủ hệ thống camera an ninh và các thiết bị Smart Home của FPT Telecom một cách dễ dàng.
+                    </p>
+                    
+                    <p style="margin-top: 1rem; font-size: 0.95rem;">
+                        <em>Tham khảo thêm: <a href="https://fptwifishop.vn/camera-fpt" style="color: var(--fpt-blue); text-decoration: underline;">Bảng giá Camera FPT mới nhất</a> và <a href="#" style="color: var(--fpt-blue); text-decoration: underline;">Gói cước Cloud</a>.</em>
+                    </p>
+
+                    <div style="margin-top: 1.5rem; display: flex; gap: 1rem;">
+                        <span style="background: #E0F2FE; color: #0284C7; padding: 4px 12px; border-radius: 20px; font-size: 0.85rem; font-weight: 600;"><i class="fas fa-clock"></i> Cập nhật: T1/2026</span>
+                        <span style="background: #DCFCE7; color: #16A34A; padding: 4px 12px; border-radius: 20px; font-size: 0.85rem; font-weight: 600;"><i class="fas fa-check"></i> Đã kiểm duyệt bởi FPT Wifi Shop</span>
+                    </div>
+                </article>
+
+                <!-- 1. Tài khoản -->
+                <section id="section-1">
+                    <div class="fpt-section-header">
+                        <div class="fpt-num">1</div>
+                        <h2 id="toc-1">Đăng ký &amp; Quản lý Tài khoản FPT Life</h2>
+                    </div>
+                    <p>Bước đầu tiên để sử dụng hệ sinh thái FPT Smart Home là tạo một tài khoản FPT ID.</p>
+                    <ul class="fpt-step-list">
+                        <li><strong>Đăng ký:</strong> Tải App FPT Life &gt; Nhập số điện thoại chính chủ &gt; Nhận mã OTP &gt; Tạo mật khẩu bảo mật.</li>
+                        <li><strong>Đăng nhập:</strong> Sử dụng số điện thoại và mật khẩu vừa tạo để truy cập.</li>
+                        <li><strong>Cập nhật hồ sơ:</strong> Vào mục Cài đặt cá nhân để đổi tên hiển thị và cập nhật Avatar.</li>
+                    </ul>
+                    <figure class="fpt-figure" style="background-image: url(&quot;/Files/224/z hdsd camera/hdsd-toan-trinh-app-fpt-life-250905.pptx.png&quot;);">
+                        <!-- Semantic HTML for Image SEO -->
+                        <img fetchpriority="high" src="/Files/224/z hdsd camera/hdsd-toan-trinh-app-fpt-life-250905.pptx.png" alt="Hướng dẫn đăng ký tài khoản FPT Life và đăng nhập" decoding="async">
+                        <figcaption>Hình 1: Quy trình Đăng ký và Thiết lập tài khoản FPT Life</figcaption>
+                    </figure>
+                </section>
+
+                <section id="section-2">
+                    <div class="fpt-section-header">
+                        <div class="fpt-num">2</div>
+                        <h2 id="toc-2">Tạo Nhà &amp; Quản lý Địa điểm</h2>
+                    </div>
+                    <p>Tính năng "Nhà" giúp bạn quản lý thiết bị khoa học theo từng khu vực (Ví dụ: Nhà riêng, Cửa hàng, Văn phòng).</p>
+                    <ul class="fpt-step-list">
+                        <li>Vào mục <strong>Cài đặt</strong> &gt; Chọn <strong>Quản lý nhà</strong>.</li>
+                        <li>Nhấn vào biểu tượng <strong>(+) Thêm nhà</strong> ở góc phải.</li>
+                        <li>Đặt tên Nhà và xác định vị trí chính xác trên bản đồ.</li>
+                    </ul>
+                    <figure class="fpt-figure">
+                        <img src="/Files/224/z hdsd camera/hdsd-toan-trinh-app-fpt-life-250905.pptx-1.png" alt="Cách tạo nhà và chọn vị trí trên App FPT Life" loading="lazy" decoding="async">
+                        <figcaption>Hình 2: Các bước tạo Nhà mới và định vị</figcaption>
+                    </figure>
+                </section>
+
+                <section id="section-3">
+                    <div class="fpt-section-header">
+                        <div class="fpt-num">3</div>
+                        <h2 id="toc-3">Thêm Camera (Kết nối Wi-Fi &amp; Bluetooth)</h2>
+                    </div>
+                    
+                    <!-- Cách 1 -->
+                    <div style="margin-bottom: 2.5rem;">
+                        <h3 style="margin-top: 0; border-left: 4px solid var(--fpt-orange); padding-left: 10px;" id="toc-4">Cách 1: Kết nối bằng Wi-Fi (Quét mã QR)</h3>
+                        <p style="margin-bottom: 1rem; color: var(--text-secondary);">Phương thức phổ biến nhất, áp dụng cho tất cả các dòng Camera FPT.</p>
+                        <ul class="fpt-step-list">
+                            <li>Tại màn hình chính, nhấn dấu <strong>(+)</strong> góc phải trên cùng &gt; Chọn <strong>"Quét mã QR"</strong>.</li>
+                            <li>Đưa camera điện thoại vào mã QR được dán trên thân hoặc chân đế của Camera FPT.</li>
+                            <li>Nhập mật khẩu Wi-Fi của nhà bạn (Lưu ý: Thiết bị chỉ hỗ trợ sóng <strong>Wi-Fi 2.4GHz</strong>).</li>
+                        </ul>
+                        <figure class="fpt-figure">
+                            <img src="/Files/224/z hdsd camera/phuong-thuc-wifi.jpg" alt="Hướng dẫn thêm camera FPT bằng cách quét mã QR Wifi" loading="lazy" decoding="async">
+                            <figcaption>Hình 3a: Thêm thiết bị bằng phương thức quét mã QR Wi-Fi</figcaption>
+                        </figure>
+                    </div>
+
+                    <!-- Cách 2 -->
+                    <div>
+                        <h3 style="margin-top: 0; border-left: 4px solid var(--fpt-blue); padding-left: 10px;" id="toc-5">Cách 2: Kết nối bằng Bluetooth (Quét tự động)</h3>
+                        <p style="margin-bottom: 1rem; color: var(--text-secondary);">Tính năng tiện lợi trên các dòng Camera thế hệ mới (Play, IQ3...).</p>
+                        <ul class="fpt-step-list">
+                            <li>Bật Bluetooth trên điện thoại của bạn.</li>
+                            <li>Cắm nguồn Camera và để điện thoại lại gần thiết bị (khoảng cách dưới 1m).</li>
+                            <li>Ứng dụng FPT Life sẽ tự động hiển thị thông báo tìm thấy thiết bị &gt; Nhấn <strong>"Kết nối ngay"</strong>.</li>
+                        </ul>
+                        <figure class="fpt-figure">
+                            <img src="/Files/224/z hdsd camera/buletooth.png" alt="Hướng dẫn thêm camera FPT bằng Bluetooth" loading="lazy" decoding="async">
+                            <figcaption>Hình 3b: Thêm thiết bị nhanh chóng qua kết nối Bluetooth</figcaption>
+                        </figure>
+                    </div>
+                </section>
+
+                <section id="section-4">
+                    <div class="fpt-section-header">
+                        <div class="fpt-num">4</div>
+                        <h2 id="toc-6">Cài đặt &amp; Tinh chỉnh Camera</h2>
+                    </div>
+                    <p>Trong giao diện xem camera, nhấn biểu tượng <strong>Bánh răng</strong> để truy cập các tùy chỉnh sâu:</p>
+                    <ul class="fpt-step-list">
+                        <li><strong>Thông tin thiết bị:</strong> Đổi tên camera, kiểm tra Firmware.</li>
+                        <li><strong>Hình ảnh &amp; Âm thanh:</strong> Xoay hình ảnh 180 độ (nếu treo ngược). Chỉnh âm lượng loa.</li>
+                        <li><strong>Cài đặt Mạng:</strong> Thay đổi kết nối Wi-Fi không cần reset cứng.</li>
+                    </ul>
+                    <figure class="fpt-figure">
+                        <img src="/Files/224/z hdsd camera/cai-dat-va-tinh-chinh-camera.png" alt="Menu cài đặt chi tiết camera FPT" loading="lazy" decoding="async">
+                        <figcaption>Hình 4: Menu cài đặt và các tùy chỉnh quan trọng</figcaption>
+                    </figure>
+                </section>
+
+                <section id="section-5">
+                    <div class="fpt-section-header">
+                        <div class="fpt-num">5</div>
+                        <h2 id="toc-7">Xem Trực tiếp (Livestream)</h2>
+                    </div>
+                    <p>Giao diện xem trực tiếp được tối ưu cho trải nghiệm mượt mà:</p>
+                    <ul class="fpt-step-list">
+                        <li><strong>Chất lượng:</strong> Chuyển đổi SD/HD/Full HD.</li>
+                        <li><strong>PTZ (Xoay):</strong> Vuốt màn hình để xoay camera 360 độ (Dòng Play, SE).</li>
+                        <li><strong>Đàm thoại 2 chiều:</strong> Nhấn giữ Micro để nói chuyện.</li>
+                    </ul>
+                    
+                    <!-- Bố cục 2 ảnh cho mục 5 -->
+                    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1.5rem; margin-top: 1.5rem;">
+                        <figure class="fpt-figure" style="margin-top: 0;">
+                            <img src="/Files/224/z hdsd camera/xem-live-stream.png" alt="Giao diện xem camera trực tiếp FPT Life - Màn hình chính" loading="lazy" decoding="async">
+                            <figcaption>Hình 5a: Giao diện xem chính</figcaption>
+                        </figure>
+                        <figure class="fpt-figure" style="margin-top: 0;">
+                            <img src="/Files/224/z hdsd camera/xem-live-2.png" alt="Các tính năng mở rộng khi xem camera FPT Life" loading="lazy" decoding="async">
+                            <figcaption>Hình 5b: Các tính năng mở rộng</figcaption>
+                        </figure>
+                    </div>
+                </section>
+
+                <!-- CTA BOX GIỮA BÀI ĐỂ TĂNG TỈ LỆ CHUYỂN ĐỔI -->
+                <div class="fpt-cta-box">
+                    <h3 style="color: white; border: none; margin: 0; padding: 0;" id="toc-8">Bạn gặp khó khăn khi cài đặt?</h3>
+                    <p style="margin-top: 0.5rem; opacity: 0.9;">Liên hệ ngay đội ngũ kỹ thuật FPT Wifi Shop để được hỗ trợ miễn phí.</p>
+                    <a href="tel:09xxxxxx" class="fpt-cta-btn"><i class="fas fa-phone-alt"></i> Gọi Kỹ Thuật Ngay</a>
+                </div>
+
+                <section id="section-6">
+                    <div class="fpt-section-header">
+                        <div class="fpt-num">6</div>
+                        <h2 id="toc-9">Cuộc gọi khẩn cấp từ Nút bấm</h2>
+                    </div>
+                    <p>Tính năng độc quyền giúp người già và trẻ nhỏ liên lạc nhanh chóng:</p>
+                    <ul class="fpt-step-list">
+                        <li><strong>Thao tác:</strong> Nhấn nút chức năng trên thân Camera FPT.</li>
+                        <li><strong>Phản hồi:</strong> Điện thoại sẽ đổ chuông như một cuộc gọi đến.</li>
+                        <li><strong>Kết nối:</strong> Nhấn "Nghe" để bắt đầu cuộc gọi video 2 chiều.</li>
+                    </ul>
+                    <figure class="fpt-figure">
+                        <img src="/Files/224/z hdsd camera/cuoc-goi.png" alt="Tính năng gọi điện từ camera FPT" loading="lazy" decoding="async">
+                        <figcaption>Hình 6: Thực hiện cuộc gọi video từ nút bấm trên Camera</figcaption>
+                    </figure>
+                </section>
+
+                <section id="section-7">
+                    <div class="fpt-section-header">
+                        <div class="fpt-num">7</div>
+                        <h2 id="toc-10">Xem Phát lại (Playback)</h2>
+                    </div>
+                    <ul class="fpt-step-list">
+                        <li>Chọn tính năng <strong>"Phát lại"</strong> dưới màn hình Live.</li>
+                        <li><strong>Cloud/Thẻ nhớ:</strong> Xem lại sự kiện chuyển động hoặc ghi hình 24/7.</li>
+                        <li><strong>Bộ lọc:</strong> Lọc theo ngày tháng và loại sự kiện (Người/Chuyển động).</li>
+                    </ul>
+                    
+                    <!-- Bố cục 2 ảnh cho mục 7 -->
+                    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1.5rem; margin-top: 1.5rem;">
+                        <figure class="fpt-figure" style="margin-top: 0;">
+                            <img src="/Files/224/z hdsd camera/xemlai1.png" alt="Giao diện xem lại video trên App FPT Life" loading="lazy" decoding="async">
+                            <figcaption>Hình 7a: Giao diện xem lại</figcaption>
+                        </figure>
+                        <figure class="fpt-figure" style="margin-top: 0;">
+                            <img src="/Files/224/z hdsd camera/xem-lai2.png" alt="Cách lọc sự kiện khi xem lại camera FPT" loading="lazy" decoding="async">
+                            <figcaption>Hình 7b: Lọc sự kiện thông minh</figcaption>
+                        </figure>
+                    </div>
+                </section>
+
+                <section id="section-8">
+                    <div class="fpt-section-header">
+                        <div class="fpt-num">8</div>
+                        <h2 id="toc-11">Xác thực Tài khoản (eKYC)</h2>
+                    </div>
+                    <p>Tăng cường bảo mật và khẳng định quyền sở hữu thiết bị:</p>
+                    <ul class="fpt-step-list">
+                        <li>Truy cập <strong>Tài khoản</strong> &gt; <strong>Thông tin cá nhân</strong>.</li>
+                        <li><strong>Email:</strong> Thêm email để nhận hóa đơn và khôi phục mật khẩu.</li>
+                        <li><strong>Xác thực:</strong> Cập nhật CCCD/CMND để bảo vệ tài khoản.</li>
+                    </ul>
+                    <figure class="fpt-figure">
+                        <img src="/Files/224/z hdsd camera/xac-thuc-tai-khoan.png" alt="Xác thực tài khoản FPT Life" loading="lazy" decoding="async">
+                        <figcaption>Hình 8: Cập nhật Email và thông tin định danh</figcaption>
+                    </figure>
+                </section>
+
+                <section id="section-9">
+                    <div class="fpt-section-header">
+                        <div class="fpt-num">9</div>
+                        <h2 id="toc-12">Chia sẻ Quyền truy cập Camera</h2>
+                    </div>
+                    <p style="margin-bottom: 1.5rem; color: var(--text-secondary);">Bạn có thể chia sẻ quyền xem camera cho người thân theo từng thiết bị riêng lẻ hoặc chia sẻ toàn bộ thiết bị trong nhà.</p>
+
+                    <!-- 9.1 Chia sẻ 1 thiết bị -->
+                    <div style="margin-bottom: 2.5rem;">
+                        <h3 style="margin-top: 0; border-left: 4px solid var(--fpt-orange); padding-left: 10px; font-size: 1.1rem;" id="toc-13">A. Chia sẻ 1 thiết bị cụ thể</h3>
+                        <ul class="fpt-step-list">
+                            <li>Nhấn giữ vào ô Camera cần chia sẻ tại trang chủ &gt; Chọn <strong>"Chia sẻ"</strong>.</li>
+                            <li>Nhập số điện thoại người nhận (đã có tài khoản FPT Life).</li>
+                            <li>Chọn quyền hạn: "Xem trực tiếp" hoặc "Toàn quyền" (Xem lại, Cài đặt).</li>
+                        </ul>
+                        <!-- Grid 2 ảnh -->
+                        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1rem; margin-top: 1rem;">
+                            <figure class="fpt-figure" style="margin-top: 0;">
+                                <img src="/Files/224/z hdsd camera/chi-se-1-thiet-bi.png" alt="Bước 1: Chọn thiết bị chia sẻ" loading="lazy" decoding="async">
+                                <figcaption>Hình 9a: Chọn thiết bị và nhập SĐT người nhận</figcaption>
+                            </figure>
+                            <figure class="fpt-figure" style="margin-top: 0;">
+                                <img src="/Files/224/z hdsd camera/chia-se-1-thiet-bi-2.png" alt="Bước 2: Phân quyền truy cập" loading="lazy" decoding="async">
+                                <figcaption>Hình 9b: Cấp quyền xem hoặc toàn quyền</figcaption>
+                            </figure>
+                        </div>
+                    </div>
+
+                    <!-- 9.2 Chia sẻ nhiều thiết bị -->
+                    <div style="margin-bottom: 2.5rem;">
+                        <h3 style="margin-top: 0; border-left: 4px solid var(--fpt-blue); padding-left: 10px; font-size: 1.1rem;" id="toc-14">B. Chia sẻ nhiều thiết bị (Chia sẻ Nhà)</h3>
+                        <ul class="fpt-step-list">
+                            <li>Vào <strong>Cài đặt</strong> &gt; <strong>Quản lý nhà</strong> &gt; Chọn nhà cần chia sẻ.</li>
+                            <li>Chọn <strong>"Thành viên trong nhà"</strong> &gt; Nhấn dấu <strong>(+)</strong>.</li>
+                            <li>Nhập số điện thoại thành viên mới để chia sẻ toàn bộ thiết bị trong nhà đó.</li>
+                        </ul>
+                        <!-- Grid 3 ảnh -->
+                        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1rem; margin-top: 1rem;">
+                            <figure class="fpt-figure" style="margin-top: 0;">
+                                <img src="/Files/224/z hdsd camera/chi-se-nhieu-thiet-bi-1.png" alt="Bước 1: Vào quản lý nhà" loading="lazy" decoding="async">
+                                <figcaption>Hình 9c: Vào quản lý nhà</figcaption>
+                            </figure>
+                            <figure class="fpt-figure" style="margin-top: 0;">
+                                <img src="/Files/224/z hdsd camera/chi-se-nhieu-thiet-bi-2.png" alt="Bước 2: Thêm thành viên" loading="lazy" decoding="async">
+                                <figcaption>Hình 9d: Thêm thành viên</figcaption>
+                            </figure>
+                            <figure class="fpt-figure" style="margin-top: 0;">
+                                <img src="/Files/224/z hdsd camera/chi-se-nhieu-thiet-bi-3.png" alt="Bước 3: Hoàn tất chia sẻ" loading="lazy" decoding="async">
+                                <figcaption>Hình 9e: Danh sách thành viên</figcaption>
+                            </figure>
+                        </div>
+                    </div>
+
+                    <!-- 9.3 Quản lý lời mời -->
+                    <div>
+                        <h3 style="margin-top: 0; border-left: 4px solid #22C55E; padding-left: 10px; font-size: 1.1rem;" id="toc-15">C. Quản lý Lời mời &amp; Chấp nhận</h3>
+                        <p style="margin-bottom: 1rem; color: var(--text-secondary);">Người được chia sẻ cần thực hiện bước này để hoàn tất:</p>
+                        <ul class="fpt-step-list">
+                            <li>Mở App FPT Life &gt; Vào mục <strong>Thông báo</strong> (biểu tượng chuông).</li>
+                            <li>Chọn tab <strong>"Hộp thư"</strong> hoặc <strong>"Lời mời"</strong>.</li>
+                            <li>Nhấn <strong>"Chấp nhận"</strong> để bắt đầu xem Camera.</li>
+                        </ul>
+                        <figure class="fpt-figure">
+                            <img src="/Files/224/z hdsd camera/quan-ly-loi-moi.png" alt="Giao diện chấp nhận lời mời chia sẻ camera" loading="lazy" decoding="async">
+                            <figcaption>Hình 9f: Người nhận kiểm tra thông báo và chấp nhận</figcaption>
+                        </figure>
+                    </div>
+                </section>
+
+                <section id="section-10">
+                    <div class="fpt-section-header">
+                        <div class="fpt-num">10</div>
+                        <h2 id="toc-16">Mua Gói dịch vụ Cloud (Payment)</h2>
+                    </div>
+                    
+                    <div style="background: #fff7ed; border-left: 4px solid #ea580c; padding: 1rem; margin-bottom: 2rem; border-radius: 0 8px 8px 0;">
+                        <h4 style="margin: 0 0 0.5rem 0; color: #9a3412;">Lưu ý quan trọng:</h4>
+                        <ul style="margin: 0; padding-left: 1.5rem; font-size: 0.95rem; color: #7c2d12;">
+                            <li><strong>Phạm vi:</strong> Từ phiên bản App <strong>2.6.1</strong> trở lên.</li>
+                            <li><strong>Nền tảng:</strong> Hiện chỉ hỗ trợ trên <strong>Android</strong> (Chưa hỗ trợ iOS).</li>
+                            <li><strong>Quyền hạn:</strong> Chỉ tài khoản <strong>"Chủ sở hữu"</strong> mới mua được gói. Tài khoản được chia sẻ không thể thao tác.</li>
+                            <li><strong>Điều kiện:</strong> Camera phải đang kết nối mạng và <strong>Trực tuyến (Online)</strong>.</li>
+                        </ul>
+                    </div>
+
+                    <!-- 10.1 Mua từ Cài đặt Camera -->
+                    <div style="margin-bottom: 3rem;">
+                        <h3 style="margin-top: 0; border-left: 4px solid var(--fpt-blue); padding-left: 10px; font-size: 1.1rem;" id="toc-17">A. Mua gói từ Cài đặt Camera (Cho 1 thiết bị)</h3>
+                        <p style="margin-bottom: 1rem; color: var(--text-secondary);">Thao tác khi bạn muốn mua gói dịch vụ cho một camera cụ thể đang xem.</p>
+                        
+                        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1rem;">
+                            <figure class="fpt-figure" style="margin-top: 0;">
+                                <img src="/Files/224/z hdsd camera/mua-goi-tu-cai-dat-camera.png" alt="Truy cập cài đặt camera để mua gói" loading="lazy" decoding="async">
+                                <figcaption>Hình 10a: Vào Cài đặt &gt; Gói dịch vụ</figcaption>
+                            </figure>
+                            <figure class="fpt-figure" style="margin-top: 0;">
+                                <img src="/Files/224/z hdsd camera/mua-goi-tu-cai-dat-camera-0.png" alt="Chọn gói cước và thanh toán" loading="lazy" decoding="async">
+                                <figcaption>Hình 10b: Chọn gói cước phù hợp</figcaption>
+                            </figure>
+                        </div>
+                    </div>
+
+                    <!-- 10.2 Mua từ Cài đặt chung -->
+                    <div style="margin-bottom: 3rem;">
+                        <h3 style="margin-top: 0; border-left: 4px solid var(--fpt-blue); padding-left: 10px; font-size: 1.1rem;" id="toc-18">B. Mua gói từ Cài đặt chung (Cho nhiều thiết bị)</h3>
+                        <p style="margin-bottom: 1rem; color: var(--text-secondary);">Cách này giúp bạn quản lý và mua gói cho nhiều camera cùng lúc.</p>
+                        
+                        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1rem;">
+                            <figure class="fpt-figure" style="margin-top: 0;">
+                                <img src="/Files/224/z hdsd camera/mua-goi-tu-cai-dat-chung-cua-ung-dung.png" alt="Vào cài đặt chung của ứng dụng" loading="lazy" decoding="async">
+                                <figcaption>Hình 10c: Menu Cài đặt chung</figcaption>
+                            </figure>
+                            <figure class="fpt-figure" style="margin-top: 0;">
+                                <img src="/Files/224/z hdsd camera/mua-goi-tu-cai-dat-chung-cua-ung-ung-0.png" alt="Danh sách dịch vụ Cloud" loading="lazy" decoding="async">
+                                <figcaption>Hình 10d: Danh sách Dịch vụ Cloud</figcaption>
+                            </figure>
+                            <figure class="fpt-figure" style="margin-top: 0;">
+                                <img src="/Files/224/z hdsd camera/mua-goi-tu-cai-dat-chung-cua-ung-dung-00.png" alt="Chọn camera cần mua gói" loading="lazy" decoding="async">
+                                <figcaption>Hình 10e: Chọn thiết bị áp dụng</figcaption>
+                            </figure>
+                        </div>
+                    </div>
+
+                    <!-- 10.3 Gia hạn từ Banner -->
+                    <div style="margin-bottom: 3rem;">
+                        <h3 style="margin-top: 0; border-left: 4px solid var(--fpt-blue); padding-left: 10px; font-size: 1.1rem;" id="toc-19">C. Gia hạn gói từ Banner Live View</h3>
+                        <p style="margin-bottom: 1rem; color: var(--text-secondary);">Khi gói cước sắp hết hạn, banner nhắc nhở sẽ xuất hiện ngay trên màn hình xem trực tiếp.</p>
+                        <figure class="fpt-figure">
+                            <img src="/Files/224/z hdsd camera/gia-han-goi-tu-banner-trong-live-view.png" alt="Gia hạn gói cước nhanh từ banner live view" loading="lazy" decoding="async">
+                            <figcaption>Hình 10f: Nhấn vào Banner để gia hạn nhanh</figcaption>
+                        </figure>
+                    </div>
+
+                    <!-- 10.4 Xem lịch sử đơn hàng -->
+                    <div>
+                        <h3 style="margin-top: 0; border-left: 4px solid var(--fpt-blue); padding-left: 10px; font-size: 1.1rem;" id="toc-20">D. Xem lịch sử đơn hàng đã mua</h3>
+                        <p style="margin-bottom: 1rem; color: var(--text-secondary);">Kiểm tra lại trạng thái thanh toán và các gói đã kích hoạt.</p>
+                        <figure class="fpt-figure">
+                            <img src="/Files/224/z hdsd camera/xem-lich-su-don-hang-da-mua.png" alt="Lịch sử đơn hàng FPT Camera" loading="lazy" decoding="async">
+                            <figcaption>Hình 10g: Danh sách lịch sử giao dịch</figcaption>
+                        </figure>
+                    </div>
+                </section>
+
+                <section id="section-11">
+                    <div class="fpt-section-header">
+                        <div class="fpt-num">11</div>
+                        <h2 id="toc-21">Kích hoạt Voucher / Review Đơn hàng</h2>
+                    </div>
+                    <ul class="fpt-step-list">
+                        <li><strong>Kiểm tra đơn hàng:</strong> Vào "Lịch sử giao dịch" để xem trạng thái.</li>
+                        <li><strong>Kích hoạt Voucher:</strong> Nếu có mã Code, chọn tab "Nhập mã kích hoạt".</li>
+                        <li>Dán mã Code &gt; Chọn Camera &gt; Nhấn <strong>Kích hoạt</strong>.</li>
+                    </ul>
+                    
+                    <!-- Grid 3 ảnh cho mục 11 -->
+                    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1rem; margin-top: 1.5rem;">
+                        <figure class="fpt-figure" style="margin-top: 0;">
+                            <img src="/Files/224/z hdsd camera/kich-hoat-ma-dich-vu-camera-only.png" alt="Bước 1: Chọn nhập mã kích hoạt" loading="lazy" decoding="async">
+                            <figcaption>Hình 11a: Chọn mục nhập mã</figcaption>
+                        </figure>
+                        <figure class="fpt-figure" style="margin-top: 0;">
+                            <img src="/Files/224/z hdsd camera/kich-hoat-ma-dich-vu-camera-only2.png" alt="Bước 2: Nhập mã Voucher" loading="lazy" decoding="async">
+                            <figcaption>Hình 11b: Nhập mã và áp dụng</figcaption>
+                        </figure>
+                        <figure class="fpt-figure" style="margin-top: 0;">
+                            <img src="/Files/224/z hdsd camera/kich-hoat-ma-dich-vu-camera-only3.png" alt="Bước 3: Chọn thiết bị kích hoạt" loading="lazy" decoding="async">
+                            <figcaption>Hình 11c: Chọn Camera cần kích hoạt</figcaption>
+                        </figure>
+                    </div>
+                </section>
+
+                <section id="section-12">
+                    <div class="fpt-section-header">
+                        <div class="fpt-num">12</div>
+                        <h2 id="toc-22">Quản lý Thiết bị Đăng nhập</h2>
+                    </div>
+                    <p>Kiểm soát các thiết bị đang truy cập tài khoản của bạn:</p>
+                    <ul class="fpt-step-list">
+                        <li>Vào <strong>Tài khoản</strong> &gt; <strong>Quản lý thiết bị đăng nhập</strong>.</li>
+                        <li>Xem danh sách điện thoại/iPad đang đăng nhập.</li>
+                        <li><strong>Đăng xuất từ xa:</strong> Nhấn biểu tượng thùng rác để xóa thiết bị lạ.</li>
+                    </ul>
+                    <figure class="fpt-figure">
+                        <img src="/Files/224/z hdsd camera/dang-xuat-thiet-bi.png" alt="Quản lý thiết bị đăng nhập và đăng xuất từ xa trên FPT Life" loading="lazy" decoding="async">
+                        <figcaption>Hình 12: Kiểm tra và xóa thiết bị lạ</figcaption>
+                    </figure>
+                </section>
+
+                <section id="section-13">
+                    <div class="fpt-section-header">
+                        <div class="fpt-num">13</div>
+                        <h2 id="toc-23">Cảnh báo Thông minh (AI)</h2>
+                    </div>
+                    <p>Thiết lập để chỉ nhận những cảnh báo thực sự quan trọng:</p>
+                    <ul class="fpt-step-list">
+                        <li>Vào cài đặt Camera &gt; <strong>Thông báo &amp; Cảnh báo</strong>.</li>
+                        <li><strong>Vùng cảnh báo:</strong> Vẽ vùng cần giám sát (VD: Cửa sổ, Cổng).</li>
+                        <li><strong>Phân loại AI:</strong> Bật <strong>"Phát hiện người"</strong> để lọc báo động giả.</li>
+                        <li><strong>Lịch thông báo:</strong> Cài đặt khung giờ nhận tin nhắn.</li>
+                    </ul>
+                    <figure class="fpt-figure">
+                        <img src="/Files/224/z hdsd camera/nhan-canh-bao-tu-camera.png" alt="Cài đặt cảnh báo AI camera FPT" loading="lazy" decoding="async">
+                        <figcaption>Hình 13: Thiết lập vùng an toàn và AI nhận diện người</figcaption>
+                    </figure>
+                </section>
+
+                <!-- SECTION 14: TẢI APP -->
+                <section id="section-14">
+                    <div class="fpt-section-header">
+                        <div class="fpt-num">14</div>
+                        <h2 id="toc-24">Hướng dẫn Tải App FPT Life (Android &amp; iOS)</h2>
+                    </div>
+                    <p>Để quản lý toàn bộ hệ sinh thái FPT Camera và Smart Home, bạn cần tải ứng dụng FPT Life về điện thoại thông minh. Dưới đây là link tải chính thức:</p>
+                    
+                    <div class="fpt-app-download-grid">
+                        <!-- iOS Column -->
+                        <div class="fpt-app-card">
+                            <h3 style="margin:0; border:none; padding:0; color:#1e293b; font-size:1.1rem;" id="toc-25">Dành cho iPhone/iPad</h3>
+                            <p style="color:#64748b; font-size:0.9rem; margin-top:0.5rem;">Yêu cầu iOS 12.0 trở lên</p>
+                            <a href="https://apps.apple.com/vn/app/fpt-life/id1617375239" class="fpt-app-btn" target="_blank" rel="nofollow">
+                                <i class="fab fa-apple"></i> Tải trên App Store
+                            </a>
+                            <div style="margin-top:1rem; text-align:left; font-size:0.9rem;">
+                                <strong>Cách tải:</strong>
+                                <ol style="margin: 0.5rem 0 0 1.2rem; color: #475569;">
+                                    <li>Mở <strong>App Store</strong>.</li>
+                                    <li>Tìm từ khóa <code>FPT Life</code>.</li>
+                                    <li>Nhấn <strong>Nhận</strong> để cài đặt.</li>
+                                </ol>
+                            </div>
+                        </div>
+
+                        <!-- Android Column -->
+                        <div class="fpt-app-card">
+                            <h3 style="margin:0; border:none; padding:0; color:#1e293b; font-size:1.1rem;" id="toc-26">Dành cho Android</h3>
+                            <p style="color:#64748b; font-size:0.9rem; margin-top:0.5rem;">Yêu cầu Android 6.0 trở lên</p>
+                            <a href="https://play.google.com/store/apps/details?id=com.fpt.life&amp;hl=vi" class="fpt-app-btn" target="_blank" rel="nofollow">
+                                <i class="fab fa-google-play"></i> Tải trên Google Play
+                            </a>
+                            <div style="margin-top:1rem; text-align:left; font-size:0.9rem;">
+                                <strong>Cách tải:</strong>
+                                <ol style="margin: 0.5rem 0 0 1.2rem; color: #475569;">
+                                    <li>Mở <strong>CH Play</strong>.</li>
+                                    <li>Tìm từ khóa <code>FPT Life</code>.</li>
+                                    <li>Nhấn <strong>Cài đặt</strong>.</li>
+                                </ol>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Bố cục 2 ảnh cho mục 14 -->
+                    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1.5rem; margin-top: 1.5rem;">
+                        <figure class="fpt-figure" style="margin-top: 0;">
+                            <img src="/Files/224/z hdsd camera/android.jpg" alt="Tải App FPT Life trên Android (CH Play)" loading="lazy" decoding="async">
+                            <figcaption>Hình 14a: Giao diện trên Google Play (Android)</figcaption>
+                        </figure>
+                        <figure class="fpt-figure" style="margin-top: 0;">
+                            <img src="/Files/224/z hdsd camera/app-ios.png" alt="Tải App FPT Life trên App Store (iOS)" loading="lazy" decoding="async">
+                            <figcaption>Hình 14b: Giao diện trên App Store (iOS)</figcaption>
+                        </figure>
+                    </div>
+                </section>
+
+                <!-- FAQ SECTION -->
+                <div class="fpt-faq">
+                    <h2 id="toc-27">Câu hỏi thường gặp về FPT Camera</h2>
+                    <div class="fpt-faq-item">
+                        <div class="fpt-faq-q">Tôi quên mật khẩu tài khoản FPT Life thì làm sao?</div>
+                        <div class="fpt-faq-a">Nhấn "Quên mật khẩu" tại màn hình đăng nhập &gt; Nhập SĐT &gt; Nhập OTP để tạo mật khẩu mới.</div>
+                    </div>
+                    <div class="fpt-faq-item">
+                        <div class="fpt-faq-q">Camera FPT có hoạt động khi mất mạng không?</div>
+                        <div class="fpt-faq-a">Camera vẫn ghi hình vào thẻ nhớ (nếu có). Tính năng xem trực tiếp và Cloud sẽ tạm ngưng đến khi có mạng.</div>
+                    </div>
+                    <p>Camera lỗi cần báo tổng đài, xem bài <a href="/tong-dai-camera-fpt">tổng đài camera FPT</a>.</p>
+                </div>
+
+                <!-- AUTHOR BOX (E-E-A-T Signal) -->
+                <div class="fpt-author-box">
+                    <div class="fpt-author-avatar"><i class="fas fa-user-shield"></i></div>
+                    <div>
+                        <div style="font-weight: 700; color: var(--fpt-dark-blue);">Ban Biên Tập Kỹ Thuật</div>
+                        <div style="font-size: 0.9rem; color: var(--text-secondary);">FPT Wifi Shop - Đối tác ủy quyền chính thức của FPT Telecom</div>
+                        <div style="margin-top: 5px; font-size: 0.85rem;"><em>Chuyên cung cấp giải pháp Camera an ninh &amp; Smart Home toàn diện.</em></div>
+                    </div>
+                </div>
+
+            </main>
+        </div>
+    </div>
+
+    <!-- 5. JS Scoped -->
+    <script>
+        (function(){
+            const wrapper = document.getElementById('fpt-guide-wrapper');
+            if(!wrapper) return;
+
+            const btnToggle = wrapper.querySelector('#fpt-toggle-menu');
+            const sidebar = wrapper.querySelector('#fpt-sidebar');
+            const navLinks = wrapper.querySelectorAll('.fpt-nav-item'); // Updated: Removed .fpt-toc-link
+            const sections = wrapper.querySelectorAll('section');
+
+            // Toggle Sidebar
+            if(btnToggle && sidebar) {
+                btnToggle.addEventListener('click', (e) => {
+                    e.stopPropagation();
+                    sidebar.classList.toggle('active');
+                    const icon = btnToggle.querySelector('i');
+                    if(sidebar.classList.contains('active')) {
+                        icon.classList.remove('fa-bars'); icon.classList.add('fa-times');
+                    } else {
+                        icon.classList.remove('fa-times'); icon.classList.add('fa-bars');
+                    }
+                });
+            }
+
+            // Close sidebar on link click (Mobile)
+            navLinks.forEach(link => {
+                link.addEventListener('click', () => {
+                    if(window.innerWidth <= 1024 && sidebar) {
+                        sidebar.classList.remove('active');
+                        const icon = btnToggle.querySelector('i');
+                        if(icon) { icon.classList.remove('fa-times'); icon.classList.add('fa-bars'); }
+                    }
+                });
+            });
+
+            // Close sidebar on outside click
+            document.addEventListener('click', (e) => {
+                if(window.innerWidth <= 1024 && sidebar && sidebar.classList.contains('active')) {
+                    if (!sidebar.contains(e.target) && !btnToggle.contains(e.target)) {
+                        sidebar.classList.remove('active');
+                        const icon = btnToggle.querySelector('i');
+                        if(icon) { icon.classList.remove('fa-times'); icon.classList.add('fa-bars'); }
+                    }
+                }
+            });
+
+            // Scroll Spy
+            window.addEventListener('scroll', () => {
+                let current = '';
+                sections.forEach(sec => {
+                    const secTop = sec.offsetTop;
+                    if(window.scrollY >= (secTop - 180)) {
+                        current = sec.getAttribute('id');
+                    }
+                });
+                
+                // Highlight Sidebar
+                const sidebarLinks = wrapper.querySelectorAll('.fpt-nav-item');
+                sidebarLinks.forEach(link => {
+                    link.classList.remove('active');
+                    if(link.getAttribute('href').includes('#' + current)) {
+                        link.classList.add('active');
+                    }
+                });
+            });
+        })();
+    </script>
+</div>
+<!-- KẾT THÚC WIDGET HƯỚNG DẪN FPT LIFE -->

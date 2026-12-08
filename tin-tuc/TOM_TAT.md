@@ -20,6 +20,9 @@ Gắn thư mục Mac: "viet bai tin tuc" (lưu bản HTML mỗi bài + file tả
 - Đổi giá: `dong-bo-tat-ca.py` liệt kê bài cần dán lại + nhắc kiểm giá trên quảng cáo.
 - ĐỂ SAU (Thao 08/12): đếm bài nào ra khách từ tab KhachDeLai của bot.
 
+## Theo dõi index (Thao 08/12)
+- `tin-tuc/can-index.csv` + Google Sheet cùng nội dung. Mỗi lần đăng bài mới / sửa → Claude thêm dòng ở cả 2. Thao gửi index trong Search Console rồi ghi ngày vào cột da_index (Sheet); Claude đồng bộ về csv khi mở việc tin tức.
+
 ## Nguồn đề tài hằng ngày
 - Thao gửi danh sách "Cụm từ tìm kiếm mới" của bot 247 mỗi ngày → Claude kiểm trùng, gợi ý cụm nên viết (ưu tiên ý định lắp mạng/camera), Thao chọn.
 
