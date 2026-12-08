@@ -3,7 +3,7 @@
 # tin-tuc/nguon/<slug>.html -> tin-tuc/bai/<slug>.html
 #   {GIA:<MA>@<tinh>}               price, province default group (data/tinh-<tinh>.json mac_dinh)
 #   {GIA:<MA>@<tinh>/<noi>}         price at <noi> = group code (N13) or ward (phuong-tan-dinh | tan-dinh | Tân Định)
-#   {THE_COMBO:<tinh>:<MA>,<MA>[:<noi>]} price cards for chosen combos (images from templates/tinh/cards.json)
+#   {THE_GOI:<tinh>:<MA>,<MA>[:<noi>]} price cards for any packages in templates/tinh/cards.json + area note
 #   {GIA:<MA>@chung}               national price from data/chung.json gia_chung (FPT Play app V.VIP 1/2, box)
 #   {GIASO:...}                     same, plain number (schema)
 #   {BANG_GIA:<tinh>:<nhom>[:<noi>]} static price table, nhom = internet | combo | game | doanh-nghiep
@@ -183,10 +183,14 @@ def the_antam(arg):
     W = {'the': [dict(c, down=dn, up=up, dt=[c['dt']] + AT['feats'][1:]) for c in AT['the']]}
     return _the(W, G, set(D.get('goi_bao_gia', [])), D['slug'] + ' Sky An Tam 7')
 
-def the_combo(arg):
+GHI_CHU_KV = ('<p style="flex:1 1 100%;margin:0;font-size:14px;color:#555;text-align:center;">Giá trên áp dụng cho khu vực tỉnh. '
+             'Nội thành TP.HCM và Hà Nội, gọi/Zalo <a href="tel:0933000870">0933 000 870</a> để nhân viên báo giá.</p>')
+
+
+def the_goi(arg):
     p = [x.strip() for x in arg.split(':')]
     if len(p) not in (2, 3):
-        raise ValueError('cu phap {THE_COMBO:<tinh>:<MA>,<MA>[:<noi>]}')
+        raise ValueError('cu phap {THE_GOI:<tinh>:<MA>,<MA>[:<noi>]}')
     D = tinh(p[0])
     g, w, ws = noi(D, p[2] if len(p) == 3 else '')
     G = D['nhom'][g]['gia']
@@ -200,7 +204,8 @@ def the_combo(arg):
         c = by[m]
         dt = [('Trả trước 12 tháng: tặng Camera IQ4S hoặc Play 4 + Cloud 12 tháng' if 'Camera' in txt(f) else txt(f)) for f in c['dt']]
         the.append(dict(c, dt=dt))
-    return _the({'the': the}, G, set(D.get('goi_bao_gia', [])), D['slug'] + ' combo')
+    out = _the({'the': the}, G, set(D.get('goi_bao_gia', [])), D['slug'] + ' goi')
+    return out[:-len('</div><!--/wf7-->')] + GHI_CHU_KV + '</div><!--/wf7-->'
 
 def faq_schema(h):
     if '"FAQPage"' in h:
@@ -253,13 +258,13 @@ def build(src):
     out = re.sub(r'\{BANG_GIA:([^}]+)\}', sub('BANG_GIA', bang), s)
     out = re.sub(r'\{THE_WIFI7:([^}]+)\}', sub('THE_WIFI7', the_wifi7), out)
     out = re.sub(r'\{THE_ANTAM:([^}]+)\}', sub('THE_ANTAM', the_antam), out)
-    out = re.sub(r'\{THE_COMBO:([^}]+)\}', sub('THE_COMBO', the_combo), out)
+    out = re.sub(r'\{THE_(?:GOI|COMBO):([^}]+)\}', sub('THE_GOI', the_goi), out)
     out = re.sub(r'\{GIA:([^}]+)\}', sub('GIA', one(money)), out)
     out = re.sub(r'\{GIASO:([^}]+)\}', sub('GIASO', one(str)), out)
     out = lcp_first(out.rstrip('\n')) + faq_schema(out) + '\n'
-    loi += ['the chua ho tro: ' + x for x in re.findall(r'\{[A-Z_]+:[^}]*\}', out) if not x.startswith(('{GIA:', '{GIASO:', '{BANG_GIA:', '{THE_WIFI7:', '{THE_ANTAM:', '{THE_COMBO:'))]
+    loi += ['the chua ho tro: ' + x for x in re.findall(r'\{[A-Z_]+:[^}]*\}', out) if not x.startswith(('{GIA:', '{GIASO:', '{BANG_GIA:', '{THE_WIFI7:', '{THE_ANTAM:', '{THE_GOI:', '{THE_COMBO:'))]
     ts = set(m.split('/')[0].strip() for m in re.findall(r'\{GIA(?:SO)?:[^}@]+@([^}]+)\}', s))
-    ts |= set(m.strip() for m in re.findall(r'\{(?:BANG_GIA|THE_WIFI7|THE_ANTAM|THE_COMBO):([^:}]+)', s))
+    ts |= set(m.strip() for m in re.findall(r'\{(?:BANG_GIA|THE_WIFI7|THE_ANTAM|THE_GOI|THE_COMBO):([^:}]+)', s))
     return out, loi, sorted(ts)
 
 
