@@ -21,7 +21,7 @@ Gắn thư mục Mac: "viet bai tin tuc" (lưu bản HTML mỗi bài + file tả
 - ĐỂ SAU (Thao 08/12): đếm bài nào ra khách từ tab KhachDeLai của bot.
 
 ## Theo dõi index (Thao 08/12)
-- `tin-tuc/can-index.csv` + Google Sheet cùng nội dung. Mỗi lần đăng bài mới / sửa → Claude thêm dòng ở cả 2. Thao gửi index trong Search Console rồi ghi ngày vào cột da_index (Sheet); Claude đồng bộ về csv khi mở việc tin tức.
+- `tin-tuc/can-index.csv` + Google Sheet "Theo dõi index bài fptwifishop.vn" (id 12oCRWRv9R9LMg-X6suxZ9jYgbRbo_DFvrvf-qpl_d78) cùng nội dung. Mỗi lần đăng bài mới / sửa → Claude thêm dòng ở cả 2. Thao gửi index trong Search Console rồi ghi ngày vào cột da_index (Sheet); Claude đồng bộ về csv khi mở việc tin tức.
 
 ## Nguồn đề tài hằng ngày
 - Thao gửi danh sách "Cụm từ tìm kiếm mới" của bot 247 mỗi ngày → Claude kiểm trùng, gợi ý cụm nên viết (ưu tiên ý định lắp mạng/camera), Thao chọn.
