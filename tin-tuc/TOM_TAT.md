@@ -10,9 +10,9 @@ Gắn thư mục Mac: "viet bai tin tuc" (lưu bản HTML mỗi bài + file tả
 ## File
 - `QUY_TAC.md` – quy trình + văn phong + cách dán (`__baiDan`)
 - `danh-sach.json` – tiêu đề, mô tả, URL, trạng thái từng bài
-- `nguon/<slug>.html` (có thẻ `{GIA:..}`, `{BANG_GIA:..}`) → `python3 tools/build-bai.py` → `bai/<slug>.html` (dán vào Light)
+- Viết bài: `bai.py moi` → viết `nguon/<slug>.html` → `bai.py xong` → `__baiTao`/`__baiDan` (chi tiết QUY_TAC)
 - Chấm bài: `node tools/check-bai.js`; trùng chủ đề: `python3 tools/trang.py kiem "<từ khoá>"`; link nội bộ: `data/trang.json`
-- Đổi giá: `python3 tools/dong-bo-tat-ca.py --nguon bgf.html` → danh sách trang/bài cần dán lại
+- Đổi giá: `dong-bo-tat-ca.py --nguon bgf.html --play lfp.html` → `__baiDanNhieu`. Soi sự thật trang đang chạy: `soi-su-that.sh` (Mac)
 
 ## Liên kết với việc khác
 - Nguồn đề tài: truy vấn KHÁCH CŨ bị phủ định ở Google Ads (đổi tên/mật khẩu wifi, tổng đài, Hi FPT…). Khi soi Ads mà phủ định loại này → Claude ghi vào danh sách đề tài dưới đây, Thao chọn viết hay không. Bài cho khách cũ: hướng dẫn + 1900 6600 / Hi FPT (`data/chung.json` khach_dang_dung).
@@ -28,6 +28,4 @@ Gắn thư mục Mac: "viet bai tin tuc" (lưu bản HTML mỗi bài + file tả
 2. /hi-fpt thực ra là bài "theo dõi tiến trình hỗ trợ trên Hi FPT" → có cần trang Hi FPT riêng cho khách đang dùng không?
 3. Sitemap thiếu 4 bài mới (đăng nhập modem, đổi tên WiFi, reset modem, KM giảm 30%) → kiểm cài đặt sitemap trong Light.
 4. Skill seo-viet ghi phí hoà mạng 299.000đ (sai, đúng 300.000đ) → Thao tự sửa skill.
-5. Bài /goi-vvip-fpt-play (id 442686): nguồn đã có ảnh + width/height → dán lại lên Light (`__baiDan`) khi Thao sửa xong trên Light.
-6. Trang Light /lap-dat-fpt-play ghi phí lắp 299.000đ → sửa thành 300.000đ.
-7. Thẻ `{THE_GOI:tinh:nhom}` (thẻ gói thường trong bài): chờ mẫu giao diện.
+5. soi-su-that 08/12: /lap-dat-fpt-play ghi phí 299.000đ + "trả từ 3 tháng tặng Camera"; 7 trang (/, /lap-mang-fpt, /lap-dat-fpt-play, /fpt-camera, /fpt-doanh-nghiep, /modem-access-point-fpt…) ghi "Tổng đài đăng ký 0933" → Thao chọn sửa không.
