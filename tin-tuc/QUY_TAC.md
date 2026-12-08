@@ -3,6 +3,7 @@
 Bài là hướng dẫn, không phải trang bán hàng. Xưng "bạn". Bản gốc kỹ năng: Mac `viet bai tin tuc/ky-nang-chuan-bai-fptwifishop-v2.txt`.
 
 ## Quy trình (Claude làm hết, kể cả tạo bài trên Light)
+0. Thao chốt 08/12: TRƯỚC khi viết, gửi Thao dàn ý + các ý cần anh xác nhận (sự thật chưa chắc, 1–2 kinh nghiệm thực tế anh bổ sung) → Thao trả lời mới viết. Site không dùng backlink, chỉ index thủ công → bài lên top nhờ chất lượng + chủ đề + link nội bộ.
 1. `python3 tools/bai.py moi <slug> "<title>" "<desc>" "<keyword>"` → khung `nguon/<slug>.html` + danh-sach.json + kiểm trùng (≥80% → báo Thao trước) + gợi ý link.
 2. Viết trong `nguon/<slug>.html`. Chỗ ảnh `<!-- ẢNH n -->`; báo Thao số ảnh (ô "Yêu cầu về ảnh" để trống).
 3. `python3 tools/bai.py xong <slug>` → build + check-bai + commit + push, in SHA và lệnh Light. Lưu `bai/<slug>.html` vào Mac `viet bai tin tuc`. Gửi tiêu đề + mô tả trong chat.
@@ -26,7 +27,7 @@ Sửa bài Light AI có sẵn: Mac curl trang về `tam/` → stage → `python3
 ## SEO
 - Tiêu đề 50–60 ký tự, từ khoá đầu. Mô tả 150–160 ký tự, có từ khoá.
 - Từ khoá ở câu đầu, ≥2 H2, ≥1 H3, alt 1 ảnh. Viết đúng FPT, WiFi, Hi FPT, FPT Play.
-- 3–5 link nội bộ, bắt buộc /lap-mang-fpt; chọn bằng `trang.py lien-ket`. Trang có thật mà thiếu: `trang.py them <url> <loai> "<tiêu đề>"`.
+- 3–5 link nội bộ, bắt buộc /lap-mang-fpt; chọn bằng `trang.py lien-ket`. Đăng xong: đề xuất 1–2 bài cũ cùng chủ đề thêm 1 câu link VỀ bài mới (Thao duyệt câu trước khi dán). Trang có thật mà thiếu: `trang.py them <url> <loai> "<tiêu đề>"`.
 
 ## Giá (không gõ số — check-bai báo LỖI; giá tự đổi khi chạy đồng bộ)
 - Gói có giá cụ thể → ưu tiên THẺ GIÁ (Thao 08/12): `{THE_GOI:<tinh>:<MÃ>,<MÃ>[:<phuong>]}` — mã trong templates/tinh/cards.json (vd `COMBO GIGA V.VIP,COMBO SKY V.VIP`, `SKY,SKY F1`), tự kèm ghi chú "Giá áp dụng khu vực tỉnh; nội thành TP.HCM, Hà Nội gọi báo giá". Wi-Fi 7: `{THE_WIFI7:<tinh>}`; tặng camera: `{THE_ANTAM:<tinh>}`.
