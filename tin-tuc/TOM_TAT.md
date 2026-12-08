@@ -1,0 +1,22 @@
+# TIN TỨC fptwifishop.vn – tóm tắt (cập nhật 08/12/2026)
+
+---- COPY VÀO CHAT MỚI ----
+kết nối repo. Viết bài tin tức: <đề tài / từ khoá> (hoặc: sửa bài Light AI <link>).
+Đọc trước: tin-tuc/TOM_TAT.md, tin-tuc/QUY_TAC.md (không đọc lại chat cũ).
+---- HẾT ----
+
+Gắn thư mục Mac: "viet bai tin tuc" (lưu bản HTML mỗi bài + file tải tạm ở `tam/`).
+
+## File
+- `QUY_TAC.md` – quy trình + văn phong + cách dán (`__baiDan`)
+- `danh-sach.json` – tiêu đề, mô tả, URL, trạng thái từng bài
+- `nguon/<slug>.html` (có thẻ `{GIA:..}`, `{BANG_GIA:..}`) → `python3 tools/build-bai.py` → `bai/<slug>.html` (dán vào Light)
+- Chấm bài: `node tools/check-bai.js`; trùng chủ đề: `python3 tools/trang.py kiem "<từ khoá>"`; link nội bộ: `data/trang.json`
+- Đổi giá: `python3 tools/dong-bo-tat-ca.py --nguon bgf.html` → danh sách trang/bài cần dán lại
+
+## Còn chờ Thao
+1. /doi-ten-wifi-fpt trùng 100% chủ đề bài cũ /cach-doi-ten-wifi-fpt-bang-dien-thoai-may-tinh-app-hi-fpt → giữ / gộp / link qua lại?
+2. /hi-fpt thực ra là bài "theo dõi tiến trình hỗ trợ trên Hi FPT" → có cần trang Hi FPT riêng cho khách đang dùng không?
+3. Sitemap thiếu 4 bài mới (đăng nhập modem, đổi tên WiFi, reset modem, KM giảm 30%) → kiểm cài đặt sitemap trong Light.
+4. Skill seo-viet ghi phí hoà mạng 299.000đ (sai, đúng 300.000đ) → Thao tự sửa skill.
+5. Thẻ `{THE_GOI:tinh:nhom}` (thẻ gói thường trong bài): chờ mẫu giao diện.

@@ -1,8 +1,6 @@
 # KẾ HOẠCH GOM DÙNG CHUNG – Thao chốt 05/12/2026
 
----- COPY VÀO CHAT MỚI ----
-kết nối repo. Đọc KE_HOACH_CHUNG.md trong repo, làm từ bước 1 (không đọc lại chat cũ).
----- HẾT ----
+**ĐÃ XONG 05/12 – file lưu để tra cứu, KHÔNG làm tiếp từ đây.** Việc còn chờ đã chuyển về TOM_TAT từng việc (08/12): `tin-tuc/TOM_TAT.md`, `templates/tinh/TOM_TAT.md`, `bang-gia/TOM_TAT.md`. Bắt đầu việc mới: `BAT_DAU.md`.
 
 Mục tiêu: kênh web + quảng cáo + bài viết + chặn click tặc dùng chung 1 nguồn sự thật.
 Bot 247 KHÔNG đưa lên repo (code có token) – Thao chốt.
@@ -38,13 +36,7 @@ Chat làm kế hoạch này chỉ gắn thư mục Mac "viet bai tin tuc" (khôn
 - Chưa làm: `{THE_GOI:tinh:nhom}` thẻ gói thường — chờ Thao gửi mẫu giao diện (không tự quyết giao diện).
 
 ## Việc chờ
-- ~~Giá theo phường~~ XONG 05/12: `{GIA:MÃ@tinh/phuong}`, `{BANG_GIA:tinh:nhom:phuong}` (phường hoặc mã nhóm N13).
-- Skill seo-viet ghi 299.000đ: Thao tự sửa.
-- /hi-fpt thực ra là bài "Cách theo dõi tiến trình hỗ trợ trên Hi FPT", không phải trang giới thiệu app → Thao xem có cần trang Hi FPT riêng cho khách đang dùng không.
-- /doi-ten-wifi-fpt (bài mới) trùng chủ đề bài cũ /cach-doi-ten-wifi-fpt-bang-dien-thoai-may-tinh-app-hi-fpt (100%) → Thao chọn giữ/gộp/link qua lại.
-- Sitemap (quét 05/12): THIẾU 14 trang tỉnh, /fpt-camera, /modem-access-point-fpt, 2 trang modem, 4 bài tin tức mới (đăng nhập modem, đổi tên WiFi, reset modem, KM giảm 30%) → Thao kiểm cài đặt sitemap trong Light.
-- Tiêu đề trang /lap-mang-fpt-ho-chi-minh đang là "Lắp mạng fpt hồ chí minh" (chữ thường, giống lỗi Lâm Đồng) → sửa metatitle.
-- Khối "Khu vực khác": chờ Thao gửi mẫu giao diện (dữ liệu sẵn: `trang.py khu-vuc <tinh>`).
+(08/12) Đã chuyển sang TOM_TAT từng việc – xem BAT_DAU.md.
 
 ## Chưa làm (để sau)
 - 5 bot 247 lên repo: KHÔNG (có token). 6 `data/ads.json`: chưa chốt. 7 file mục lục gốc: chưa chốt.
