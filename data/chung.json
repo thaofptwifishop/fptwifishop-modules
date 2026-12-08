@@ -11,7 +11,7 @@
   "kenh": "gọi/Zalo"
  },
  "khuyen_mai": {
-  "tra_truoc_12t": "tặng IQ4S hoặc Play 4 + Cloud 12 tháng",
+  "tra_truoc_12t": "Thao 08/12/2026: trả trước 12 tháng tặng 1 tháng cước + 01 Camera AI (trong nhà Play 4 hoặc ngoài trời IQ4S, khách chọn) + Cloud 12 tháng; cước giữ nguyên theo gói; không cộng dồn FTEL30",
   "tra_sau": "Hoặc giảm 50K khi thanh toán trả sau",
   "camera_tra_sau": "Thao 08/12/2026: trả trước 12 tháng tặng camera; trả sau tặng camera tuỳ khu vực, cước tháng +10.000đ (gia_chung Camera trả sau), chỉ Combo Giga V.VIP và Combo Sky V.VIP"
  },
@@ -78,7 +78,10 @@
   "Camera IQ4S": 500000,
   "An Tâm 7": 35000,
   "An Tâm 15": 40000,
-  "An Tâm 30": 70000
+  "An Tâm 30": 70000,
+  "Modem AX3000CV2": 880000,
+  "Modem AX3000HV2": 1400000,
+  "_nguon_modem": "data/modem-fpt-ax3000cv2.json, modem-fpt-ax3000hv2.json (giá mua lẻ trang sản phẩm)"
  },
  "soi_bo_qua": [
   {
