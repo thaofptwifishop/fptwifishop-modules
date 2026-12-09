@@ -1,7 +1,7 @@
 {
  "tinh": "Gia Lai",
  "ngay": "2026-12-09",
- "nguon": "fpt.vn /internet/ca-nhan đủ 25 phường + 2 xã mẫu Gia Lai cũ; CHƯA quét xã Bình Định cũ (Tuy Phước, Phù Cát); 5 điểm thiếu COMBO SKY F1 V.VIP – nghi đọc sót, cần quét lại riêng; bản đầy đủ: localStorage __qg_gialai",
+ "nguon": "fpt.vn /internet/ca-nhan đủ 25 phường + 4 xã mẫu (AlBá, Ia Khươl | Tuy Phước, Phù Cát – Bình Định cũ). Phường An Bình thiếu Combo Sky F1 do lỗi đọc trang dang-ky-wifi (2 lần) – coi như cùng giá. Bản đầy đủ: localStorage __qg_gialai",
  "gia": {
   "Phường An Khê": {
    "COMBO GIGA V.VIP": 220000,
@@ -287,7 +287,8 @@
    "SKY F1": 210000,
    "META F1": 330000,
    "SKY F2": 230000,
-   "FGAME": 240000
+   "FGAME": 240000,
+   "COMBO SKY F1 V.VIP": 249000
   },
   "Phường Hoài Nhơn Nam": {
    "COMBO GIGA V.VIP": 220000,
@@ -298,7 +299,8 @@
    "SKY F1": 210000,
    "META F1": 330000,
    "SKY F2": 230000,
-   "FGAME": 240000
+   "FGAME": 240000,
+   "COMBO SKY F1 V.VIP": 249000
   },
   "Phường Quy Nhơn Đông": {
    "COMBO GIGA V.VIP": 220000,
@@ -309,7 +311,8 @@
    "SKY F1": 210000,
    "META F1": 330000,
    "SKY F2": 230000,
-   "FGAME": 240000
+   "FGAME": 240000,
+   "COMBO SKY F1 V.VIP": 249000
   },
   "Xã AlBá": {
    "COMBO GIGA V.VIP": 220000,
@@ -320,7 +323,32 @@
    "SKY F1": 210000,
    "META F1": 330000,
    "SKY F2": 230000,
-   "FGAME": 240000
+   "FGAME": 240000,
+   "COMBO SKY F1 V.VIP": 249000
+  },
+  "Xã Tuy Phước": {
+   "COMBO GIGA V.VIP": 220000,
+   "COMBO SKY V.VIP": 239000,
+   "COMBO META V.VIP": 339000,
+   "SKY": 200000,
+   "GIGA F1": 205000,
+   "SKY F1": 210000,
+   "META F1": 330000,
+   "SKY F2": 230000,
+   "FGAME": 240000,
+   "COMBO SKY F1 V.VIP": 249000
+  },
+  "Xã Phù Cát": {
+   "COMBO GIGA V.VIP": 220000,
+   "COMBO SKY V.VIP": 239000,
+   "COMBO META V.VIP": 339000,
+   "SKY": 200000,
+   "GIGA F1": 205000,
+   "SKY F1": 210000,
+   "META F1": 330000,
+   "SKY F2": 230000,
+   "FGAME": 240000,
+   "COMBO SKY F1 V.VIP": 249000
   }
  }
 }

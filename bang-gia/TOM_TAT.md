@@ -15,14 +15,11 @@ Gắn thư mục Mac: "viet bai tin tuc" (file tải tạm để ở `viet bai t
 - Module: `modules/bang-gia-fpt/m1-bang-gia_copN.html` (cop422, `templates/bang-gia/`) – dán bằng __ghSwap, KHÔNG __ghPut
 - Dữ liệu quét: `data/gia-fptvn-<tinh>-<ngay>.json`; trang tỉnh lấy giá: `tools/dong-bo-gia.py`
 
-## ĐANG DỞ 09/12 (Thao tạm dừng 08:16 – làm tiếp ở công ty)
-Lô 4 tỉnh: Đắk Lắk, Gia Lai, Hà Tĩnh, Nghệ An (làm nối tiếp, 1 bảng duyệt chung).
-- Đắk Lắk: XONG quét (14 phường + 2 xã) – 1 giá: Giga F1 205k, Sky 200k, Sky F1 210k, Sky F2 230k, F-Game 240k, Meta F1 330k, Combo Giga 220k, Combo Sky 239k, Combo Sky F1 249k, Combo Meta 339k. Chưa đưa lên /bang-gia-fpt.
-- Gia Lai: ca-nhan xong 25 phường + 2 xã Gia Lai cũ, cùng giá Đắk Lắk; 5 điểm (An Bình, Hoài Nhơn, Hoài Nhơn Nam, Quy Nhơn Đông, xã AlBá) thiếu Combo Sky F1 → quét lại riêng. Còn: 2 xã Bình Định cũ (Tuy Phước, Phù Cát).
-- Hà Tĩnh, Nghệ An: chưa quét.
-- Kết quả gốc: localStorage `__qg_daklak`, `__qg_gialai` (tab fpt.vn trình duyệt Claude, máy Mac nhà); bản gọn: data/gia-fptvn-{dak-lak,gia-lai}-09-12.json.
-- Lưu ý: __qg.loi() in cả xã "chưa quét" rất dài → lọc `.filter(x=>!/chưa quét/.test(x))`. dang-ky-wifi quét đủ mọi điểm (chậm) – chỉ cần 3 điểm mẫu.
-Câu mở chat: "kết nối repo. Làm tiếp lô 4 tỉnh bảng giá (đọc mục ĐANG DỞ trong bang-gia/TOM_TAT.md)."
+## ĐANG DỞ 09/12 – quét xong 4 tỉnh, CHỜ THAO DUYỆT rồi mới lưu /bang-gia-fpt
+- Đắk Lắk, Gia Lai: 1 giá (Giga F1 205k, Sky 200k, Sky F1 210k, Sky F2 230k, F-Game 240k, Meta F1 330k, Combo Giga 220k, Combo Sky 239k, Combo Sky F1 249k, Combo Meta 339k; không Meta, Sky F3).
+- Hà Tĩnh, Nghệ An: 1 giá (Giga F1 205k, Sky 195k, Sky F1 205k, Sky F2 225k, Sky F3 245k, F-Game 235k, Meta 305k, Meta F1 325k, Combo Giga 220k, Combo Sky 239k, Combo Sky F1 259k, Combo Meta 339k).
+- Dự kiến nhóm: N34 Đắk Lắk, N35 Gia Lai, N36 Hà Tĩnh, N37 Nghệ An; tick đã duyệt. Data: data/gia-fptvn-{dak-lak,gia-lai,ha-tinh,nghe-an}-09-12.json.
+- Bài học: điểm thiếu Combo Sky F1/Sky F3 = lỗi đọc trang dang-ky-wifi ("lỗi city"), không phải khác giá.
 
 ## Tình trạng
 - 14/34 tỉnh đã duyệt giá fpt.vn: TP.HCM, Đồng Nai, Tây Ninh, An Giang N17, Cà Mau N18, Cần Thơ N19, Đồng Tháp N20, Vĩnh Long N21, Khánh Hòa N22–N25, Lâm Đồng N26–N28, Đà Nẵng N29–N30, Quảng Ngãi N31, Huế N32, Quảng Trị N33.
