@@ -28,6 +28,19 @@ c=await (await fetch('https://raw.githubusercontent.com/thaofptwifishop/fptwifis
 await __ghSwap('cop422','modules/bang-gia-fpt/m1-bang-gia_copN.html','<SHA>',{blob:'8 ký tự',dry:1}) → bỏ dry để dán (chỉ thay <style> + <script>, tự đổi copN, tự lưu). Sau đó tải lại trình sửa.
 KHÔNG dùng __ghPut cho trang này (đè mất giá Thao nhập). Bản lưu dự phòng trước khi dán: localStorage '__bgf_bak_0212' (trình duyệt Claude).
 
+## Ít token khi quét (rút kinh nghiệm 09/12, lô 4 tỉnh)
+- Chạy 2 lượt, không để dang-ky-wifi quét mọi điểm (chậm gấp đôi, gây "lỗi city" giả):
+  1) `__qg.run({pages:['ca-nhan'],wards:W})` (W = mọi phường + xã mẫu)
+  2) xong thì `__qg.run({pages:['dang-ky-wifi'],wards:W.slice(0,3)})` (Combo Sky F1, Sky F3 lấy từ trang này).
+- Xã mẫu: `__qg.mau()` chỉ ra 2 xã, có khi cùng 1 tỉnh cũ (Gia Lai) → tỉnh sáp nhập tự thêm 2 xã của tỉnh cũ kia ngay lượt đầu.
+- Chờ: ~15 giây/điểm/trang → `sleep` 1 lần đủ lâu (vd 16 điểm ≈ 4–5 phút) rồi mới hỏi status, không hỏi dồn.
+- Đọc kết quả 1 lệnh: `s=__qg.status(); s.busy?s:{loi:__qg.loi().filter(x=>!/chưa quét/.test(x)),g:__qg.groups()}` (KHÔNG in __qg.loi() thô: ~180 dòng "chưa quét").
+- Nhóm chỉ khác vì thiếu gói + có "lỗi city" ở dang-ky-wifi = lỗi đọc → coi như cùng giá, không quét lại.
+- Lưu data repo: KHÔNG in __qg.json() ra chat (11–14 KB/tỉnh). Lưu localStorage `__qg_<tinh>`, file repo viết gọn bằng python từ bảng groups (giá + danh sách phường).
+- `__qg.start` báo "no location dialog" → `__qg.stop()`, tải lại trang, nạp lại script rồi start (đừng chạy run khi start lỗi – nó quét lại tỉnh cũ).
+- Lưu /bang-gia-fpt: in bảng kiểm chỉ các cột nhóm mới (cắt cột theo chỉ số), không in cả export 37 cột. Chọn module trước __bgfSave: click thật vào vùng module bên phải (vd toạ độ 760,140 khung 800 rộng), tránh khung Quản trị bảng giá bên trái.
+- Lô 4 tỉnh ≈ 1 giờ quét → gần ngưỡng fpt.vn chặn; quét nối tiếp, mỗi lô nghỉ ~30 phút.
+
 ## Quét giá fpt.vn tự động (từ 03/12/2026) – tools/quet-gia-fptvn.js
 Thao nói "quét giá tỉnh X" → Claude:
 1. Mở fpt.vn/internet/ca-nhan (trình duyệt Claude), nạp script theo SHA:

@@ -22,3 +22,13 @@ Thao trả lời ngắn cạnh số câu. Tỉnh nào khác mặc định thì g
 5. `python3 tools/tinh.py <tinh> --nguon bgf.html` → tên cũ (lọc theo tỉnh cũ), đồng bộ giá, 8 module, bài SEO, head, lint. Commit + push.
 6. Dán: trình sửa Light, nạp light-tools theo SHA, `__dang(['m0-hero','m1-bang-gia','m5-wifi7','m2-an-tam','quy-trinh','m3-seo','m4-de-lai-so','vi-sao-chon'], SHA)`. Rồi `__quanTri()` → (trang quản trị, nạp lại light-tools) `__headTinh('<tinh>', SHA)` = mở Sửa + điền metatitle/mô tả (trang mới thì ghi đè tên tạm) + dán head + lưu.
 7. Kiểm (Claude tự chạy qua máy Mac): device_bash `cd $HOME && rm -rf kt && git clone -q --depth 1 https://github.com/thaofptwifishop/fptwifishop-modules kt && cd kt && python3 tools/trang-tinh.py <tinh>` — mọi dòng "khop", không còn tên tỉnh khác, schema đủ, og:image (chờ Thao).
+
+## Ít token (rút kinh nghiệm 09/12, lô 4 trang)
+- Hỏi phiếu 3 câu cho cả lô bằng 1 câu hỏi chọn (vùng mặc định / lắp / FAQ), không hỏi từng tỉnh.
+- bgf.html: device_bash curl vào `viet bai tin tuc/tam/` → stage → cp. Cần gắn thư mục "viet bai tin tuc" từ đầu.
+- Đọc bản nháp seo: chỉ in các ô tom_tat, mo_dau, phuong, faq, ket (không in cả file data). Sửa bằng python replace/insert, không viết lại cả ô.
+- `tinh.py`: chạy cả lô 1 lệnh, chỉ `tail` mỗi tỉnh; warning lint của trang khác (ho-chi-minh, modem) là cũ, bỏ qua.
+- Nhân bản: nguồn Vĩnh Long 94947; mỗi trang 3 bước (hàm __prep JS → find "Thêm mới" lấy ref → click ref thật → chờ 12s). Hàm __prep mất sau mỗi lần trang tải lại → gộp định nghĩa + gọi trong 1 lệnh. Kiểm cả lô 1 lệnh: status + số `<section` = 21.
+- `__dang` quá 45s → luôn chạy nền: `setTimeout(async()=>{window.__r=await __dang([...],SHA)},4000)`, chờ ~75s, đọc `JSON.stringify(__r).slice(-120)` (chỉ cần allLive). Module nào live:false → dán lại riêng `[['m1-bang-gia','copNNN']]`.
+- `__headTinh`: mở thẳng `ManageCategory?type=landing&name=<Lắp mạng FPT Tỉnh>` (lọc còn 1 dòng), chạy nền như trên, chờ 30s. Lỗi og:image + "img no alt w68-menu" là bình thường (chờ Thao).
+- Kiểm cuối: `trang-tinh.py <tinh> | grep -iv "khop\|chung, khong"` cho cả lô trong 1 lệnh device_bash.
