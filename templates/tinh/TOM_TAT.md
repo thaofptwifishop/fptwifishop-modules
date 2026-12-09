@@ -10,9 +10,9 @@ Mỗi tỉnh 1 dòng (đã nhân bản trang trong Light, hoặc bảo Claude t�
 Gắn thư mục Mac: "viet bai tin tuc" (file tải tạm ở `viet bai tin tuc/tam/`, vd bgf.html tải bằng curl trên Mac vì cloud không tải được fptwifishop.vn).
 Chi tiết đã chốt, code từng module, trạng thái từng trang: `CHI_TIET.md` (chỉ mở khi cần). Việc đã xong: `NHAT_KY.md`.
 
-## Đã xong (05/12) – 14 trang
-ho-chi-minh, dong-nai, lam-dong, tay-ninh, can-tho, an-giang, ca-mau, dong-thap, vinh-long, da-nang, hue, khanh-hoa, quang-ngai, quang-tri. `trang-tinh.py` khớp hết module, title, mô tả, FAQ.
-- Tỉnh làm được tiếp = tỉnh đã "đã duyệt" trên /bang-gia-fpt (xem `bang-gia/TOM_TAT.md`). 15 tỉnh Bắc/Bắc Trung Bộ/Tây Nguyên còn "chưa duyệt" → quét giá trước.
+## Đã xong – 18 trang
+dak-lak, gia-lai, ha-tinh, nghe-an (09/12), ho-chi-minh, dong-nai, lam-dong, tay-ninh, can-tho, an-giang, ca-mau, dong-thap, vinh-long, da-nang, hue, khanh-hoa, quang-ngai, quang-tri. `trang-tinh.py` khớp hết module, title, mô tả, FAQ.
+- Tỉnh làm được tiếp = tỉnh đã "đã duyệt" trên /bang-gia-fpt (xem `bang-gia/TOM_TAT.md`). 16 tỉnh còn "chưa duyệt" → quét giá trước (lô kế: Thanh Hóa, Ninh Bình, Hưng Yên, Hải Phòng).
 
 ## Quy trình nhanh (chi tiết `HOI_TINH.md`)
 Phiếu 3 câu → `tao-data.py` (data từ /bang-gia-fpt + CSV tỉnh cũ) → viết ô `seo` → `tinh.py <tinh>` → `__dang` → `__quanTri` + `__headTinh` (metatitle/mô tả/head) → `trang-tinh.py` chạy trên Mac. Thao chỉ: trả lời 3 câu, (nhân bản trang), up og:image.
@@ -25,11 +25,11 @@ Phiếu 3 câu → `tao-data.py` (data từ /bang-gia-fpt + CSV tỉnh cũ) → 
 - Wi-Fi 7: tỉnh nào làm thì kiểm fpt.vn có bán chưa.
 
 ## Còn chờ Thao
-1. og:image cả 14 trang (ô Img trang nhân bản đang chứa chữ "Light1Category/ManageCategory" → chọn ảnh lại).
+1. og:image cả 18 trang (ô Img trang nhân bản đang chứa chữ "Light1Category/ManageCategory" → chọn ảnh lại).
 2. Metatitle: /lap-mang-fpt-ho-chi-minh đang chữ thường "Lắp mạng fpt hồ chí minh"; Lâm Đồng không dấu + meta description = `mo_ta`.
-3. Miền Trung (Đà Nẵng, Huế, Khánh Hoà, Quảng Ngãi, Quảng Trị): Claude đặt `--lap hen_lich` (không cam kết trong ngày) – Thao xác nhận đúng chưa. Đà Nẵng: xem lại N29/Hoàng Sa (Thao: để sau).
+3. Miền Trung (Đà Nẵng, Huế, Khánh Hoà, Quảng Ngãi, Quảng Trị): Claude đặt `--lap hen_lich` (không cam kết trong ngày) – Thao xác nhận đúng chưa. Đà Nẵng: xem lại N29/Hoàng Sa (Thao: để sau). (Đắk Lắk, Gia Lai, Hà Tĩnh, Nghệ An: Thao chốt hen_lich 09/12.)
 4. Ảnh Internet Lux 800 → thêm `img` vào cards.json → build → dán.
 5. Cách kiểm "fpt.vn có bán Wi-Fi 7" cho tỉnh khác (dữ liệu 04/12 ở CHI_TIET.md "Việc tiếp theo").
 6. Khối "Khu vực khác" (link chéo trang tỉnh): chờ mẫu giao diện; dữ liệu sẵn `python3 tools/trang.py khu-vuc <tinh>`.
-7. Sitemap thiếu 14 trang tỉnh (quét 05/12) → Thao kiểm cài đặt sitemap trong Light.
+7. Sitemap thiếu các trang tỉnh (quét 05/12) → Thao kiểm cài đặt sitemap trong Light.
 8. Gửi thử 1 form Zalo/Gọi/Bé AI sau khi chọn phường xem mail có dòng tinhthanh.
