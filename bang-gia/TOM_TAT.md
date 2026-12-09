@@ -2,7 +2,7 @@
 
 ---- COPY VÀO CHAT MỚI ----
 kết nối repo. Làm bảng giá /bang-gia-fpt: quét giá 4 tỉnh [Tuyên Quang], [Lào Cai], [Lạng Sơn], [Cao Bằng] (nối tiếp, 1 bảng duyệt chung).
-Đọc trước: bang-gia/TOM_TAT.md, bang-gia/QUY_TRINH_GIA.md (không đọc lại chat cũ).
+Đọc trước: bang-gia/TOM_TAT.md, bang-gia/QUY_TRINH_GIA.md mục "QUÉT BẰNG API" (không đọc lại chat cũ).
 ---- HẾT ----
 (Xong lô thì sửa dòng trên sang lô kế tiếp.)
 
@@ -20,7 +20,11 @@ Gắn thư mục Mac: "viet bai tin tuc" (file tải tạm để ở `viet bai t
 - 8 tỉnh còn giá cũ fptisp. N1 còn 5 tỉnh, N2 còn 2 tỉnh; N3, N4, N5, N8, N10 còn 0 tỉnh (giữ). Nhóm mới bắt đầu từ N47; sao lưu dùng ngày mới (__bgf_bk_<ngày><chữ>).
 - Thứ tự còn lại (2 tỉnh/lần): Tuyên Quang + Lào Cai → Lạng Sơn + Cao Bằng → Sơn La + Điện Biên → Lai Châu. Hà Nội làm riêng sau cùng (kiểm kỹ cả xã).
 
-## Cách quét (Thao chốt)
+## Cách quét
+- TỪ 09/12 TỐI: dùng API `tools/api-gia-fptvn.js` (QUY_TRINH_GIA.md mục "QUÉT BẰNG API"): mọi phường + xã, 1 tỉnh vài phút, làm được nhiều tỉnh/lô. Các dòng dưới là cách cũ (__qg), chỉ dùng khi API hỏng.
+- Chờ Thao: có thêm Combo Meta F1 V.VIP 359k (API có, trước ẩn)? Quảng Ninh 3 xã Bình Liêu, Hoành Mô, Lục Hồn có Giga/Giga F1 → thêm giá riêng xã?
+
+## Cách quét cũ (Thao chốt)
 - Sau __qg.stop() lượt run kế tiếp bị dừng ngay (cờ treo) → kiểm status sau ~20s, run lại. Chậm dần → tải lại trang là nhanh lại.
 - Từ 09/12 Thao cho làm 4 tỉnh/lô, quét NỐI TIẾP (không song song). Điểm thiếu Combo Sky F1/Sky F3 kèm 'lỗi city' trang dang-ky-wifi = lỗi đọc, không phải khác giá. Lọc __qg.loi() bỏ dòng 'chưa quét'. __qg.start báo 'no location dialog' → __qg.stop, tải lại trang, nạp lại script.
 - Tab fpt.vn treo (JS timeout 45s) → navigate lại trang, nạp script, __qg.resume() rồi run phần còn lại (sessionStorage giữ kết quả). __qg.start chạy nền (.then) + chờ 30s, tránh timeout.

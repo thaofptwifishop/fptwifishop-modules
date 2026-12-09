@@ -28,7 +28,18 @@ c=await (await fetch('https://raw.githubusercontent.com/thaofptwifishop/fptwifis
 await __ghSwap('cop422','modules/bang-gia-fpt/m1-bang-gia_copN.html','<SHA>',{blob:'8 ký tự',dry:1}) → bỏ dry để dán (chỉ thay <style> + <script>, tự đổi copN, tự lưu). Sau đó tải lại trình sửa.
 KHÔNG dùng __ghPut cho trang này (đè mất giá Thao nhập). Bản lưu dự phòng trước khi dán: localStorage '__bgf_bak_0212' (trình duyệt Claude).
 
-## Ít token khi quét (rút kinh nghiệm 09/12, lô 4 tỉnh)
+## QUÉT BẰNG API (từ 09/12 tối – thay __qg, dùng cách này)
+Trình duyệt Claude mở https://fpt.vn/internet/ca-nhan, nạp: c=await (await fetch('https://raw.githubusercontent.com/thaofptwifishop/fptwifishop-modules/<SHA>/tools/api-gia-fptvn.js')).text(); eval(c)
+1. `await __ag.run('Tên tỉnh như fpt.vn')` → chạy nền, MỌI phường + xã (không cần xã mẫu), nghỉ 1s/lần, tự thử lại, checkpoint localStorage `__ag_<Tỉnh>` (dừng giữa chừng → run lại quét tiếp).
+2. Chờ ≈ số phường/xã × 1,2 giây (148 ≈ 3 phút) → `s=__ag.status(); s.busy?s:[s.xong,s.loi,__ag.bang()]` (1 lệnh, bảng gọn, nhóm 2+ chỉ in gói khác nhóm 1).
+3. Gửi Thao duyệt → __bgf như cũ. Data repo: `__ag.data()` (gọn: giá theo nhóm + mã phường).
+- API: POST apis.fpt.vn/ecp/public/v1/locations/provinces/list `{}`, …/wards/list `{location_id,page_size:1000}`, …/v1.1/packages/list `{location:{province_id,ward_id},page_size:100}` (KHÔNG truyền package_ids – sẽ thiếu Meta, Combo Sky F1). Header client-id: fptvn.
+- Mã gói API → mã /bang-gia-fpt ở bảng MAP trong script. Gói có dấu "+" = API có nhưng /bang-gia-fpt chưa có cột (Meta F2, Combo SpeedX2/X10, Combo Lux 800, An Tâm 7) – chỉ để tham khảo.
+- SKY F3 thường KHÔNG có trong API → script suy `~` = giá Sky F3 An Tâm 7 − (Sky F2 An Tâm 7 − Sky F2). Kiểm 09/12: Phú Thọ ~245, Quảng Ninh ~255 = đúng giá quét trang dang-ky-wifi.
+- Kiểm 09/12: Phú Thọ 148/148, Quảng Ninh 54/54 khớp giá đã duyệt N46/N43. API có "Combo Meta F1 V.VIP (có box)" 359k (trước đây ẩn vì trang ca-nhan không hiện) → hỏi Thao. Quảng Ninh: 3 xã Bình Liêu, Hoành Mô, Lục Hồn có Giga 190k / Giga F1 210k (quét mẫu cũ bỏ sót).
+- File Excel ChatGPT (fpt_prices_all_wards, 09/12): đủ 3.277 phường/xã nhưng thiếu tên phường + thiếu Meta, Combo Sky F1, Giga F1… → không dùng.
+
+## (CŨ) Ít token khi quét (rút kinh nghiệm 09/12, lô 4 tỉnh)
 - Chạy 2 lượt, không để dang-ky-wifi quét mọi điểm (chậm gấp đôi, gây "lỗi city" giả):
   1) `__qg.run({pages:['ca-nhan'],wards:W})` (W = mọi phường + xã mẫu)
   2) xong thì `__qg.run({pages:['dang-ky-wifi'],wards:W.slice(0,3)})` (Combo Sky F1, Sky F3 lấy từ trang này).
