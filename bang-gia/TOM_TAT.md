@@ -1,4 +1,4 @@
-# BẢNG GIÁ /bang-gia-fpt – tóm tắt (cập nhật 09/12/2026 tối)
+# BẢNG GIÁ /bang-gia-fpt – tóm tắt (cập nhật 09/12/2026 18:40)
 
 ---- COPY VÀO CHAT MỚI ----
 kết nối repo. Làm bảng giá /bang-gia-fpt bằng API (__ag): làm mục "VIỆC KẾ TIẾP" trong bang-gia/TOM_TAT.md, gửi 1 bảng duyệt chung, mình duyệt xong mới lưu.
@@ -8,15 +8,11 @@ kết nối repo. Làm bảng giá /bang-gia-fpt bằng API (__ag): làm mục "
 
 Gắn thư mục Mac: "viet bai tin tuc" (file tải tạm để ở `viet bai tin tuc/tam/`, vd bgf.html).
 
-## VIỆC KẾ TIẾP (Thao chốt 09/12 18:14)
-1. Quét API 8 tỉnh còn lại: Tuyên Quang, Lào Cai, Lạng Sơn, Cao Bằng, Sơn La, Điện Biên, Lai Châu + Hà Nội (Hà Nội đủ mọi phường/xã, xem nhóm nội/ngoại thành). Mỗi tỉnh nhóm mới từ N47, tick đã duyệt. Nhóm 2+ trong 1 tỉnh = giá riêng phường/xã (__bgf 'wards').
-2. Combo Meta F1 V.VIP: Thao ĐỒNG Ý HIỆN (API: "Combo Meta F1 V.VIP (có box)", 359k ở Phú Thọ/Quảng Ninh). Điền giá API cho MỌI nhóm/tỉnh đang để "-" ở cột COMBO META F1 V.VIP → quét lại API 26 tỉnh đã duyệt (chỉ cần __ag.run, so cột này + Giga/Giga F1, báo khác biệt khác nếu có).
-3. Quảng Ninh: Thao ĐỒNG Ý thêm giá riêng 3 xã Bình Liêu, Hoành Mô, Lục Hồn: Giga 190k, Giga F1 210k (nhóm mới, vd "Quảng Ninh – 3 xã có Giga"; các gói khác = N43).
-4. Sky An Tâm 7 + Super Biz: Thao ĐỒNG Ý dùng giá API thay "Gọi báo giá". API 09/12: Sky An Tâm 7 1 cam 230k, từ 2 cam 245k; Sky F1/F2/F3 An Tâm 7 250k/270k/290k; Super 300/500/600/800 BIZ 450k/1.400k/2.500k/3.400k, bản Plus 750k/1.700k/2.800k/3.800k; Lux 500 800k (giá chưa VAT/chu kỳ? kiểm trường price của API trước khi điền).
-   - Super Biz, LUX 500 đã có dòng trên /bang-gia-fpt → điền giá (cột Toàn quốc nếu mọi tỉnh giống nhau).
-   - Sky An Tâm 7 CHƯA có dòng trên /bang-gia-fpt; trên trang tỉnh lấy từ templates/tinh/antam.json (module m2-an-tam). Đề xuất cách thêm (dòng mới trên /bang-gia-fpt hay sửa antam.json) cho Thao chọn TRƯỚC khi sửa.
-   - Sau khi lưu: "đồng bộ giá" các trang tỉnh (templates/tinh/HOI_TINH.md: đổi mặc định "Sky An Tâm 7: Gọi báo giá") – làm ở chat trang tỉnh, không làm chung chat này.
-5. Xong: ghi 1 dòng KE_HOACH.md, cập nhật mục Tình trạng, xoá mục VIỆC KẾ TIẾP đã làm.
+## VIỆC KẾ TIẾP (cập nhật 09/12 18:40)
+1. Combo Meta F1 V.VIP: Thao ĐỒNG Ý HIỆN. Điền giá API cho mọi nhóm đang "-" ở cột COMBO META F1 V.VIP (26 tỉnh duyệt trước N6–N46). Quét lại API 26 tỉnh (localStorage `__ag_<Tỉnh>` trong trình duyệt Claude đã có dần từ 09/12 tối – run lại sẽ quét tiếp), so cột này + Giga/Giga F1, báo khác biệt khác nếu có. Hàm so sánh dùng lại: __REF (giá nhóm đã duyệt) + __cmp(tỉnh) – viết lại nếu tab đã tải lại.
+2. Sky An Tâm 7: Thao CHỌN cách (a) – thêm dòng Sky An Tâm 7 (1 cam / từ 2 cam, có thể cả Sky F1/F2/F3 An Tâm 7) trên /bang-gia-fpt, giá THEO NHÓM (không đồng giá: Tuyên Quang… 230/245, F1/F2/F3 250/270/290; Sơn La/Điện Biên/Lai Châu F1/F2/F3 240/260/280; Hà Nội lẻ 175/206,5 → giữ "Gọi báo giá"). Cần sửa code module (__bgf chưa có lệnh thêm gói) → làm 1 module, __ghSwap. Hỏi Thao vị trí dòng/khối trước khi làm.
+   - Sau khi lưu: "đồng bộ giá" trang tỉnh (templates/tinh/HOI_TINH.md) – làm ở chat trang tỉnh.
+3. Xong: ghi 1 dòng KE_HOACH.md, cập nhật Tình trạng, xoá mục đã làm.
 
 ## File
 - `QUY_TRINH_GIA.md` – lệnh __bgf (xem/sửa/lưu), __ghSwap, quét fpt.vn (__qg)
@@ -26,9 +22,9 @@ Gắn thư mục Mac: "viet bai tin tuc" (file tải tạm để ở `viet bai t
 - Dữ liệu quét: `data/gia-fptvn-<tinh>-<ngay>.json`; trang tỉnh lấy giá: `tools/dong-bo-gia.py`
 
 ## Tình trạng
-- 26/34 tỉnh đã duyệt giá fpt.vn: Quảng Ninh N43, Bắc Ninh N44, Thái Nguyên N45, Phú Thọ N46, Thanh Hóa N38, Ninh Bình N39, Hưng Yên N40, Hải Phòng N41+N42 (Hải Dương cũ), Đắk Lắk N34, Gia Lai N35, Hà Tĩnh N36, Nghệ An N37, TP.HCM, Đồng Nai, Tây Ninh, An Giang N17, Cà Mau N18, Cần Thơ N19, Đồng Tháp N20, Vĩnh Long N21, Khánh Hòa N22–N25, Lâm Đồng N26–N28, Đà Nẵng N29–N30, Quảng Ngãi N31, Huế N32, Quảng Trị N33.
-- 8 tỉnh còn giá cũ fptisp. N1 còn 5 tỉnh, N2 còn 2 tỉnh; N3, N4, N5, N8, N10 còn 0 tỉnh (giữ). Nhóm mới bắt đầu từ N47; sao lưu dùng ngày mới (__bgf_bk_<ngày><chữ>).
-- Thứ tự còn lại (2 tỉnh/lần): Tuyên Quang + Lào Cai → Lạng Sơn + Cao Bằng → Sơn La + Điện Biên → Lai Châu. Hà Nội làm riêng sau cùng (kiểm kỹ cả xã).
+- 34/34 tỉnh đã duyệt giá fpt.vn (09/12 18:40). Mới nhất: N47 Tuyên Quang, N48 Lào Cai, N49 Lạng Sơn, N50 Cao Bằng, N51 Sơn La, N52 Điện Biên, N53 Lai Châu, N54/N55 Hà Nội ngoại/nội thành, N56 Quảng Ninh 3 xã có Giga.
+- N1, N2, N3, N4, N5, N7, N8, N10 còn 0 tỉnh (giữ). Nhóm mới từ N57; sao lưu dùng ngày mới (__bgf_bk_<ngày><chữ>, 09/12 đã tới d).
+- Super Biz, LUX 500: Toàn quốc đã đúng giá API.
 
 ## Cách quét
 - TỪ 09/12 TỐI: dùng API `tools/api-gia-fptvn.js` (QUY_TRINH_GIA.md mục "QUÉT BẰNG API"): mọi phường + xã, 1 tỉnh vài phút, làm được nhiều tỉnh/lô. Các dòng dưới là cách cũ (__qg), chỉ dùng khi API hỏng.
