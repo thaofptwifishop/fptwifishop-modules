@@ -1,0 +1,390 @@
+{
+ "slug": "lai-chau",
+ "ten": "Lai Châu",
+ "ten_ngan": "Lai Châu",
+ "ten_hanh_chinh": "Tỉnh Lai Châu",
+ "metatitle": "Lắp Mạng FPT Lai Châu – Giá Theo Phường, Đăng Ký Nhanh",
+ "mo_ta": "Bảng giá lắp mạng FPT Lai Châu theo phường/xã mới. Internet từ 195.000đ/tháng, modem WiFi 6. Gọi/Zalo 0933 000 870.",
+ "khu_vuc_schema": {
+  "@type": "AdministrativeArea",
+  "name": "Tỉnh Lai Châu"
+ },
+ "mac_dinh": "N53",
+ "nguon": "/bang-gia-fpt N53 · Lai Châu (nhóm N53); tỉnh cũ theo vietnamadminunits; sinh bằng tools/tao-data.py",
+ "nhom": {
+  "N53": {
+   "ten": "Lai Châu",
+   "tinh_cu": "Tỉnh Lai Châu",
+   "gia": {
+    "SKY": 195000,
+    "SKY F1": 205000,
+    "SKY F2": 225000,
+    "SKY F3": 245000,
+    "COMBO GIGA V.VIP": 220000,
+    "COMBO SKY V.VIP": 239000,
+    "COMBO SKY F1 V.VIP": 259000,
+    "COMBO META V.VIP": 339000,
+    "FGAME": 235000,
+    "META": 305000,
+    "META F1": 325000,
+    "SpeedX1": 350000,
+    "SpeedX1 F1": 380000
+   },
+   "phuong_xa": [
+    "Phường Tân Phong",
+    "Phường Đoàn Kết",
+    "Xã Bum Nưa",
+    "Xã Bum Tở",
+    "Xã Bình Lư",
+    "Xã Bản Bo",
+    "Xã Dào San",
+    "Xã Hua Bum",
+    "Xã Hồng Thu",
+    "Xã Khoen On",
+    "Xã Khun Há",
+    "Xã Khổng Lào",
+    "Xã Lê Lợi",
+    "Xã Mù Cả",
+    "Xã Mường Khoa",
+    "Xã Mường Kim",
+    "Xã Mường Mô",
+    "Xã Mường Than",
+    "Xã Mường Tè",
+    "Xã Nậm Cuổi",
+    "Xã Nậm Hàng",
+    "Xã Nậm Mạ",
+    "Xã Nậm Sỏ",
+    "Xã Nậm Tăm",
+    "Xã Pa Tần",
+    "Xã Pa Ủ",
+    "Xã Phong Thổ",
+    "Xã Pu Sam Cáp",
+    "Xã Pắc Ta",
+    "Xã Sin Suối Hồ",
+    "Xã Sì Lở Lầu",
+    "Xã Sìn Hồ",
+    "Xã Than Uyên",
+    "Xã Thu Lũm",
+    "Xã Tà Tổng",
+    "Xã Tân Uyên",
+    "Xã Tả Lèng",
+    "Xã Tủa Sín Chải"
+   ]
+  }
+ },
+ "goi_bao_gia": [
+  "SpeedX1"
+ ],
+ "wifi7_bao_gia": true,
+ "thong_tin": {
+  "lap": "hen_lich",
+  "vung_chu": "Lai Châu",
+  "an_tam_7": "Gọi báo giá",
+  "wifi7": "giữ module, Gọi báo giá",
+  "vung": "1 vùng"
+ },
+ "seo": {
+  "h2": "Lắp mạng FPT Lai Châu: bảng giá theo phường, xã và cách đăng ký",
+  "tom_tat": "Lắp mạng FPT ở Lai Châu có gói Internet Sky {GIA:SKY}/tháng, Combo Sky V.VIP {GIA:COMBO SKY V.VIP}/tháng, cùng một bảng giá ở cả 38 phường, xã. Khi đăng ký chỉ đóng phí hoà mạng 300.000đ, công lắp đặt không tính phí, không đặt cọc, có modem WiFi 6. Gọi hoặc nhắn Zalo 0933 000 870 để kiểm tra hạ tầng và hẹn lịch lắp.",
+  "mo_dau": "Khách ở Lai Châu, Tam Đường, Phong Thổ hay Mường Tè thường hỏi giá cước FPT ở phường, xã mình là bao nhiêu, đăng ký cần gì và bao lâu có mạng. Bài này tổng hợp giá từng gói, chi phí ban đầu, thủ tục và cách chọn gói, để anh/chị nắm rõ trước khi đăng ký lắp mạng FPT Lai Châu.",
+  "gia_h3": "Giá lắp mạng FPT ở Lai Châu bao nhiêu?",
+  "gia_intro": "Mọi phường, xã ở Lai Châu dùng chung một bảng giá. Bảng dưới là cước tháng của các gói phổ biến theo bảng giá FPT Telecom hiện tại:",
+  "nhan_nhom": {},
+  "ghi_chu_gia": "Giá cập nhật 12/2026 theo bảng giá FPT Telecom, có thể thay đổi theo chương trình từng thời điểm. Nhà 1 trệt 3 lầu có thêm gói Internet Sky F3 {GIA:SKY F3}/tháng. Gói Sky An Tâm 7 tặng camera và gói Wi-Fi 7 SpeedX1 ở Lai Châu hiện báo giá theo từng địa chỉ. Chọn đúng phường, xã ở bảng giá phía trên để xem đủ các gói tại địa chỉ của anh/chị.",
+  "phuong": [
+   "Tìm phường, xã của mình ở đâu?",
+   "Lai Châu hiện có 38 đơn vị hành chính cấp xã, gồm 2 phường và 36 xã. Ô chọn phường ở bảng giá phía trên gồm các phường, xã thuộc TP. Lai Châu và các huyện Tam Đường, Phong Thổ, Mường Tè, Nậm Nhùn, Sìn Hồ, Than Uyên, Tân Uyên cũ.",
+   "Ô chọn phường nhận cả tên cũ: gõ \"Lai Châu\" sẽ ra các phường Tân Phong, Đoàn Kết. Không tìm thấy địa chỉ thì gọi hoặc nhắn Zalo {TEL}, em tra giúp."
+  ],
+  "faq": [
+   [
+    "Đăng ký lắp mạng FPT ở Lai Châu bao lâu thì có mạng?",
+    "Sau khi anh/chị gọi hoặc nhắn Zalo {TEL} báo địa chỉ, em kiểm tra hạ tầng FPT tại phường, xã đó rồi hẹn lịch kỹ thuật đến khảo sát và lắp theo giờ anh/chị thuận tiện. Thời gian lắp tuỳ hạ tầng từng khu vực, từ phường Tân Phong, Đoàn Kết đến các xã vùng núi; em báo rõ ngày lắp trước khi ký hợp đồng."
+   ],
+   [
+    "Ở Than Uyên, Tân Uyên, Mường Tè có lắp được mạng FPT không?",
+    "Các xã Than Uyên, Tân Uyên, Sìn Hồ, Mường Tè đều có trong bảng giá FPT, giá cước giống các phường ở trung tâm tỉnh. Nhà ở vùng cao, xa trục đường chính thì cần kỹ thuật khảo sát trước. Anh/chị gọi hoặc nhắn Zalo {TEL} báo thôn, bản để em kiểm tra hạ tầng và hẹn lịch."
+   ],
+   [
+    "Ở chung cư tại Lai Châu lắp mạng FPT như thế nào?",
+    "Anh/chị báo tên toà nhà để em kiểm tra toà nhà đã có hạ tầng FPT chưa. Lắp mạng ở chung cư áp dụng hình thức trả trước 6 tháng. Gọi hoặc nhắn Zalo {TEL} để em báo giá đúng gói tại toà nhà."
+   ]
+  ],
+  "ket": "Cần lắp mạng FPT ở Lai Châu, từ Lai Châu, Tam Đường đến Phong Thổ, Mường Tè: gọi hoặc nhắn Zalo {TEL} để kiểm tra hạ tầng và được báo giá đúng địa chỉ, tư vấn miễn phí.",
+  "faq_ha_tang": "Các phường, xã có trong ô chọn phường ở bảng giá phía trên, từ Lai Châu, Tam Đường, Phong Thổ đến Mường Tè, Nậm Nhùn, Sìn Hồ, Than Uyên, đều đã có hạ tầng cáp quang FPT. Để biết chính xác tại nhà mình, anh/chị gọi hoặc nhắn Zalo {TEL} báo địa chỉ, em kiểm tra và hẹn khảo sát.",
+  "chon_goi": "Nhà trệt, phòng trọ dùng <strong>Internet Sky</strong> là đủ; nhà 1 trệt 1 lầu chọn <strong>Internet Sky F1</strong>, nhà 1 trệt 2 lầu chọn <strong>Sky F2</strong>, nhà 1 trệt 3 lầu chọn <strong>Sky F3</strong> để tầng nào cũng có sóng WiFi Mesh. Nhà có người xem bóng đá, phim, truyền hình thì Combo Sky V.VIP ({GIA:COMBO SKY V.VIP}/tháng) đã gồm FPT Play có Ngoại hạng Anh 2026/27. Game thủ chọn F-Game; quán cafe, cửa hàng, nhà nghỉ cần upload nhiều chọn dòng Meta có tốc độ tải lên 1 Gbps."
+ },
+ "ten_cu": {
+  "Phường Tân Phong": {
+   "Thành phố Lai Châu": [
+    "Phường Tân Phong",
+    "Phường Đông Phong",
+    "Xã San Thàng"
+   ],
+   "Huyện Tam Đường": [
+    "Xã Nùng Nàng",
+    "Xã Bản Giang"
+   ]
+  },
+  "Phường Đoàn Kết": {
+   "Thành phố Lai Châu": [
+    "Phường Quyết Thắng",
+    "Phường Quyết Tiến",
+    "Phường Đoàn Kết",
+    "Xã Sùng Phài"
+   ],
+   "Huyện Phong Thổ": [
+    "Xã Lản Nhì Thàng"
+   ]
+  },
+  "Xã Bum Nưa": {
+   "Huyện Mường Tè": [
+    "Xã Pa Vệ Sủ",
+    "Xã Bum Nưa"
+   ]
+  },
+  "Xã Bum Tở": {
+   "Huyện Mường Tè": [
+    "Thị trấn Mường Tè",
+    "Xã Bum Tở",
+    "Xã Kan Hồ"
+   ]
+  },
+  "Xã Bình Lư": {
+   "Huyện Tam Đường": [
+    "Thị trấn Tam Đường",
+    "Xã Bình Lư",
+    "Xã Sơn Bình"
+   ]
+  },
+  "Xã Bản Bo": {
+   "Huyện Tam Đường": [
+    "Xã Bản Bo",
+    "Xã Nà Tăm"
+   ]
+  },
+  "Xã Dào San": {
+   "Huyện Phong Thổ": [
+    "Xã Tung Qua Lìn",
+    "Xã Mù Sang",
+    "Xã Dào San"
+   ]
+  },
+  "Xã Hua Bum": {
+   "Huyện Mường Tè": [
+    "Xã Vàng San"
+   ],
+   "Huyện Nậm Nhùn": [
+    "Xã Hua Bum"
+   ]
+  },
+  "Xã Hồng Thu": {
+   "Huyện Sìn Hồ": [
+    "Xã Phìn Hồ",
+    "Xã Hồng Thu",
+    "Xã Ma Quai"
+   ]
+  },
+  "Xã Khoen On": {
+   "Huyện Than Uyên": [
+    "Xã Ta Gia",
+    "Xã Khoen On"
+   ]
+  },
+  "Xã Khun Há": {
+   "Huyện Tam Đường": [
+    "Xã Bản Hon",
+    "Xã Khun Há"
+   ]
+  },
+  "Xã Khổng Lào": {
+   "Huyện Phong Thổ": [
+    "Xã Bản Lang",
+    "Xã Hoang Thèn",
+    "Xã Khổng Lào"
+   ]
+  },
+  "Xã Lê Lợi": {
+   "Huyện Sìn Hồ": [
+    "Xã Chăn Nưa"
+   ],
+   "Huyện Nậm Nhùn": [
+    "Xã Lê Lợi",
+    "Xã Pú Đao",
+    "Xã Nậm Pì"
+   ]
+  },
+  "Xã Mù Cả": {
+   "Huyện Mường Tè": [
+    "Xã Mù Cả"
+   ]
+  },
+  "Xã Mường Khoa": {
+   "Huyện Tân Uyên": [
+    "Xã Mường Khoa",
+    "Xã Phúc Khoa"
+   ]
+  },
+  "Xã Mường Kim": {
+   "Huyện Than Uyên": [
+    "Xã Pha Mu",
+    "Xã Tà Hừa",
+    "Xã Mường Kim",
+    "Xã Tà Mung"
+   ]
+  },
+  "Xã Mường Mô": {
+   "Huyện Nậm Nhùn": [
+    "Xã Mường Mô",
+    "Xã Nậm Chà"
+   ]
+  },
+  "Xã Mường Than": {
+   "Huyện Than Uyên": [
+    "Xã Phúc Than",
+    "Xã Mường Mít"
+   ]
+  },
+  "Xã Mường Tè": {
+   "Huyện Mường Tè": [
+    "Xã Mường Tè",
+    "Xã Nậm Khao"
+   ]
+  },
+  "Xã Nậm Cuổi": {
+   "Huyện Sìn Hồ": [
+    "Xã Nậm Cuổi",
+    "Xã Nậm Hăn"
+   ]
+  },
+  "Xã Nậm Hàng": {
+   "Huyện Nậm Nhùn": [
+    "Thị trấn Nậm Nhùn",
+    "Xã Nậm Manh",
+    "Xã Nậm Hàng"
+   ]
+  },
+  "Xã Nậm Mạ": {
+   "Huyện Sìn Hồ": [
+    "Xã Nậm Mạ",
+    "Xã Căn Co"
+   ]
+  },
+  "Xã Nậm Sỏ": {
+   "Huyện Tân Uyên": [
+    "Xã Nậm Sỏ",
+    "Xã Tà Mít"
+   ]
+  },
+  "Xã Nậm Tăm": {
+   "Huyện Sìn Hồ": [
+    "Xã Lùng Thàng",
+    "Xã Nậm Tăm",
+    "Xã Nậm Cha"
+   ]
+  },
+  "Xã Pa Tần": {
+   "Huyện Sìn Hồ": [
+    "Xã Pa Tần"
+   ],
+   "Huyện Nậm Nhùn": [
+    "Xã Nậm Ban",
+    "Xã Trung Chải"
+   ]
+  },
+  "Xã Pa Ủ": {
+   "Huyện Mường Tè": [
+    "Xã Tá Bạ",
+    "Xã Pa ủ"
+   ]
+  },
+  "Xã Phong Thổ": {
+   "Huyện Phong Thổ": [
+    "Xã Huổi Luông",
+    "Thị trấn Phong Thổ",
+    "Xã Ma Li Pho",
+    "Xã Mường So"
+   ]
+  },
+  "Xã Pu Sam Cáp": {
+   "Huyện Sìn Hồ": [
+    "Xã Pu Sam Cáp",
+    "Xã Pa Khóa",
+    "Xã Noong Hẻo"
+   ]
+  },
+  "Xã Pắc Ta": {
+   "Huyện Tân Uyên": [
+    "Xã Hố Mít",
+    "Xã Pắc Ta"
+   ]
+  },
+  "Xã Sin Suối Hồ": {
+   "Huyện Tam Đường": [
+    "Xã Thèn Sin"
+   ],
+   "Huyện Phong Thổ": [
+    "Xã Nậm Xe",
+    "Xã Sin Suối Hồ"
+   ]
+  },
+  "Xã Sì Lở Lầu": {
+   "Huyện Phong Thổ": [
+    "Xã Sì Lở Lầu",
+    "Xã Mồ Sì San",
+    "Xã Pa Vây Sử",
+    "Xã Vàng Ma Chải"
+   ]
+  },
+  "Xã Sìn Hồ": {
+   "Huyện Sìn Hồ": [
+    "Thị trấn Sìn Hồ",
+    "Xã Phăng Sô Lin",
+    "Xã Tả Phìn",
+    "Xã Sà Dề Phìn"
+   ]
+  },
+  "Xã Than Uyên": {
+   "Huyện Than Uyên": [
+    "Thị trấn Than Uyên",
+    "Xã Mường Than",
+    "Xã Mường Cang",
+    "Xã Hua Nà"
+   ]
+  },
+  "Xã Thu Lũm": {
+   "Huyện Mường Tè": [
+    "Xã Thu Lũm",
+    "Xã Ka Lăng"
+   ]
+  },
+  "Xã Tà Tổng": {
+   "Huyện Mường Tè": [
+    "Xã Tà Tổng"
+   ]
+  },
+  "Xã Tân Uyên": {
+   "Huyện Tân Uyên": [
+    "Thị trấn Tân Uyên",
+    "Xã Thân Thuộc",
+    "Xã Trung Đồng",
+    "Xã Nậm Cần"
+   ]
+  },
+  "Xã Tả Lèng": {
+   "Huyện Tam Đường": [
+    "Xã Tả Lèng",
+    "Xã Giang Ma",
+    "Xã Hồ Thầu"
+   ]
+  },
+  "Xã Tủa Sín Chải": {
+   "Huyện Sìn Hồ": [
+    "Xã Tả Ngảo",
+    "Xã Làng Mô",
+    "Xã Tủa Sín Chải"
+   ]
+  }
+ },
+ "nguon_ten_cu": "vietnamadminunits (sapnhap.bando.com.vn + danhmuchanhchinh.gso.gov.vn), NQ 1685/NQ-UBTVQH15"
+}

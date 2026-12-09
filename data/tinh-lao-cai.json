@@ -1,0 +1,965 @@
+{
+ "slug": "lao-cai",
+ "ten": "Lào Cai",
+ "ten_ngan": "Lào Cai",
+ "ten_hanh_chinh": "Tỉnh Lào Cai",
+ "metatitle": "Lắp Mạng FPT Lào Cai – Giá Theo Phường, Đăng Ký Nhanh",
+ "mo_ta": "Bảng giá lắp mạng FPT Lào Cai theo phường/xã mới, gồm cả Yên Bái cũ. Internet từ 195.000đ/tháng, modem WiFi 6. Gọi/Zalo 0933 000 870.",
+ "khu_vuc_schema": {
+  "@type": "AdministrativeArea",
+  "name": "Tỉnh Lào Cai"
+ },
+ "mac_dinh": "N48",
+ "vung": [
+  {
+   "nhan": "Lào Cai",
+   "ten": "Lào Cai cũ",
+   "nhom": [
+    "N48"
+   ],
+   "gia": "N48"
+  },
+  {
+   "nhan": "Yên Bái",
+   "ten": "Yên Bái cũ",
+   "nhom": [
+    "N48B"
+   ],
+   "gia": "N48B"
+  }
+ ],
+ "vung_mac_dinh": 0,
+ "nguon": "/bang-gia-fpt N48 · Lào Cai (nhóm N48); tỉnh cũ theo vietnamadminunits; sinh bằng tools/tao-data.py",
+ "nhom": {
+  "N48": {
+   "ten": "Lào Cai cũ",
+   "tinh_cu": "Tỉnh Lào Cai",
+   "gia": {
+    "SKY": 195000,
+    "SKY F1": 205000,
+    "SKY F2": 225000,
+    "SKY F3": 245000,
+    "COMBO GIGA V.VIP": 220000,
+    "COMBO SKY V.VIP": 239000,
+    "COMBO SKY F1 V.VIP": 259000,
+    "COMBO META V.VIP": 339000,
+    "FGAME": 235000,
+    "META": 295000,
+    "META F1": 315000,
+    "SpeedX1": 350000,
+    "SpeedX1 F1": 380000
+   },
+   "phuong_xa": [
+    "Phường Cam Đường",
+    "Phường Lào Cai",
+    "Phường Sa Pa",
+    "Xã A Mú Sung",
+    "Xã Bát Xát",
+    "Xã Bản Hồ",
+    "Xã Bản Liền",
+    "Xã Bản Lầu",
+    "Xã Bản Xèo",
+    "Xã Bảo Hà",
+    "Xã Bảo Nhai",
+    "Xã Bảo Thắng",
+    "Xã Bảo Yên",
+    "Xã Bắc Hà",
+    "Xã Cao Sơn",
+    "Xã Chiềng Ken",
+    "Xã Cốc Lầu",
+    "Xã Cốc San",
+    "Xã Dương Quỳ",
+    "Xã Dền Sáng",
+    "Xã Gia Phú",
+    "Xã Hợp Thành",
+    "Xã Khánh Yên",
+    "Xã Lùng Phình",
+    "Xã Minh Lương",
+    "Xã Mường Bo",
+    "Xã Mường Hum",
+    "Xã Mường Khương",
+    "Xã Nghĩa Đô",
+    "Xã Ngũ Chỉ Sơn",
+    "Xã Nậm Chày",
+    "Xã Nậm Xé",
+    "Xã Pha Long",
+    "Xã Phong Hải",
+    "Xã Phúc Khánh",
+    "Xã Si Ma Cai",
+    "Xã Sín Chéng",
+    "Xã Thượng Hà",
+    "Xã Trịnh Tường",
+    "Xã Tả Củ Tỷ",
+    "Xã Tả Phìn",
+    "Xã Tả Van",
+    "Xã Tằng Loỏng",
+    "Xã Võ Lao",
+    "Xã Văn Bàn",
+    "Xã Xuân Hoà",
+    "Xã Xuân Quang",
+    "Xã Y Tý"
+   ]
+  },
+  "N48B": {
+   "ten": "Yên Bái cũ",
+   "ma_bgf": "N48",
+   "tinh_cu": "Tỉnh Yên Bái",
+   "gia": {
+    "SKY": 195000,
+    "SKY F1": 205000,
+    "SKY F2": 225000,
+    "SKY F3": 245000,
+    "COMBO GIGA V.VIP": 220000,
+    "COMBO SKY V.VIP": 239000,
+    "COMBO SKY F1 V.VIP": 259000,
+    "COMBO META V.VIP": 339000,
+    "FGAME": 235000,
+    "META": 295000,
+    "META F1": 315000,
+    "SpeedX1": 350000,
+    "SpeedX1 F1": 380000
+   },
+   "phuong_xa": [
+    "Phường Cầu Thia",
+    "Phường Nam Cường",
+    "Phường Nghĩa Lộ",
+    "Phường Trung Tâm",
+    "Phường Văn Phú",
+    "Phường Yên Bái",
+    "Phường Âu Lâu",
+    "Xã Bảo Ái",
+    "Xã Châu Quế",
+    "Xã Chấn Thịnh",
+    "Xã Chế Tạo",
+    "Xã Cát Thịnh",
+    "Xã Cảm Nhân",
+    "Xã Gia Hội",
+    "Xã Hưng Khánh",
+    "Xã Hạnh Phúc",
+    "Xã Khao Mang",
+    "Xã Khánh Hoà",
+    "Xã Lao Chải",
+    "Xã Liên Sơn",
+    "Xã Lâm Giang",
+    "Xã Lâm Thượng",
+    "Xã Lương Thịnh",
+    "Xã Lục Yên",
+    "Xã Mù Cang Chải",
+    "Xã Mường Lai",
+    "Xã Mậu A",
+    "Xã Mỏ Vàng",
+    "Xã Nghĩa Tâm",
+    "Xã Nậm Có",
+    "Xã Phong Dụ Hạ",
+    "Xã Phong Dụ Thượng",
+    "Xã Phình Hồ",
+    "Xã Phúc Lợi",
+    "Xã Púng Luông",
+    "Xã Quy Mông",
+    "Xã Sơn Lương",
+    "Xã Thác Bà",
+    "Xã Thượng Bằng La",
+    "Xã Trạm Tấu",
+    "Xã Trấn Yên",
+    "Xã Tà Xi Láng",
+    "Xã Tân Hợp",
+    "Xã Tân Lĩnh",
+    "Xã Tú Lệ",
+    "Xã Việt Hồng",
+    "Xã Văn Chấn",
+    "Xã Xuân Ái",
+    "Xã Yên Bình",
+    "Xã Yên Thành",
+    "Xã Đông Cuông"
+   ]
+  }
+ },
+ "goi_bao_gia": [
+  "SpeedX1"
+ ],
+ "wifi7_bao_gia": true,
+ "thong_tin": {
+  "lap": "hen_lich",
+  "vung_chu": "Lào Cai và Yên Bái cũ",
+  "an_tam_7": "Gọi báo giá",
+  "wifi7": "giữ module, Gọi báo giá",
+  "vung": "2 vùng theo tỉnh cũ, mặc định Lào Cai cũ"
+ },
+ "seo": {
+  "h2": "Lắp mạng FPT Lào Cai: bảng giá theo phường, xã và cách đăng ký",
+  "tom_tat": "Lắp mạng FPT ở Lào Cai (gồm cả Yên Bái cũ) có gói Internet Sky {GIA:SKY}/tháng, Combo Sky V.VIP {GIA:COMBO SKY V.VIP}/tháng, cùng một bảng giá ở cả 99 phường, xã. Khi đăng ký chỉ đóng phí hoà mạng 300.000đ, công lắp đặt không tính phí, không đặt cọc, có modem WiFi 6. Gọi hoặc nhắn Zalo 0933 000 870 để kiểm tra hạ tầng và hẹn lịch lắp.",
+  "mo_dau": "Từ 01/07/2025, tỉnh Lào Cai sáp nhập cùng tỉnh Yên Bái, giữ tên Lào Cai. Khách ở Lào Cai, Sa Pa, Nghĩa Lộ hay Yên Bái thường hỏi giá cước FPT ở vùng mình có khác vùng khác không, phường, xã mới của mình là phường, xã nào. Bài này tổng hợp giá từng gói, chi phí ban đầu, thủ tục và cách chọn gói, để anh/chị nắm rõ trước khi đăng ký lắp mạng FPT Lào Cai.",
+  "gia_h3": "Giá lắp mạng FPT ở Lào Cai cũ và Yên Bái cũ có khác nhau không?",
+  "gia_intro": "Lào Cai cũ và Yên Bái cũ dùng chung một bảng giá. Bảng dưới là cước tháng của các gói phổ biến theo bảng giá FPT Telecom hiện tại:",
+  "nhan_nhom": {},
+  "ghi_chu_gia": "Giá cập nhật 12/2026 theo bảng giá FPT Telecom, có thể thay đổi theo chương trình từng thời điểm. Nhà 1 trệt 3 lầu có thêm gói Internet Sky F3 {GIA:SKY F3}/tháng. Gói Sky An Tâm 7 tặng camera và gói Wi-Fi 7 SpeedX1 ở Lào Cai hiện báo giá theo từng địa chỉ. Chọn đúng phường, xã ở bảng giá phía trên để xem đủ các gói tại địa chỉ của anh/chị.",
+  "phuong": [
+   "Sau sáp nhập, tìm phường, xã của mình ở đâu?",
+   "Lào Cai hiện có 99 đơn vị hành chính cấp xã, gồm 10 phường và 89 xã. Trên bảng giá phía trên, ô Lào Cai gồm các phường, xã thuộc TP. Lào Cai, thị xã Sa Pa và các huyện Bảo Thắng, Bát Xát, Bắc Hà, Mường Khương, Bảo Yên, Văn Bàn, Si Ma Cai cũ. Ô Yên Bái gồm các phường, xã thuộc TP. Yên Bái, thị xã Nghĩa Lộ và các huyện Trấn Yên, Văn Chấn, Yên Bình, Văn Yên, Mù Căng Chải, Trạm Tấu, Lục Yên cũ.",
+   "Ô chọn phường nhận cả tên cũ: gõ \"Lào Cai\" sẽ ra các phường Cam Đường, Lào Cai và các xã Cốc San, Gia Phú, Hợp Thành; gõ \"Nghĩa Lộ\" sẽ ra các phường Cầu Thia, Nghĩa Lộ, Trung Tâm và xã Liên Sơn. Không tìm thấy địa chỉ thì gọi hoặc nhắn Zalo {TEL}, em tra giúp."
+  ],
+  "faq": [
+   [
+    "Đăng ký lắp mạng FPT ở Lào Cai bao lâu thì có mạng?",
+    "Sau khi anh/chị gọi hoặc nhắn Zalo {TEL} báo địa chỉ, em kiểm tra hạ tầng FPT tại phường, xã đó rồi hẹn lịch kỹ thuật đến khảo sát và lắp theo giờ anh/chị thuận tiện. Thời gian lắp tuỳ hạ tầng từng khu vực, từ phường Lào Cai, Cam Đường, Yên Bái, Nghĩa Lộ đến các xã vùng núi; em báo rõ ngày lắp trước khi ký hợp đồng."
+   ],
+   [
+    "Giá mạng FPT ở Yên Bái cũ có giống Lào Cai cũ không?",
+    "Giống. Cả 99 phường, xã, từ Lào Cai, Sa Pa, Nghĩa Lộ đến Yên Bái, đều có Internet Sky {GIA:SKY}/tháng, Sky F1 {GIA:SKY F1}/tháng, Sky F2 {GIA:SKY F2}/tháng, Combo Sky V.VIP {GIA:COMBO SKY V.VIP}/tháng, F-Game {GIA:FGAME}/tháng. Chọn phường, xã ở bảng giá phía trên để xem đủ các gói tại địa chỉ của anh/chị."
+   ],
+   [
+    "Ở Sa Pa, Bắc Hà, Mù Cang Chải có lắp được mạng FPT không?",
+    "Phường Sa Pa và các xã Bắc Hà, Mù Cang Chải đều có trong bảng giá FPT, giá cước giống trung tâm Lào Cai và Yên Bái cũ. Homestay, nhà nghỉ ở Sa Pa cần nhiều thiết bị dùng cùng lúc thì nên chọn Sky F1 hoặc Sky F2 có thêm WiFi Mesh. Nhà ở vùng cao, xa trục đường chính cần kỹ thuật khảo sát trước; anh/chị gọi hoặc nhắn Zalo {TEL} báo địa chỉ để em kiểm tra hạ tầng."
+   ],
+   [
+    "Ở chung cư tại Lào Cai lắp mạng FPT như thế nào?",
+    "Anh/chị báo tên toà nhà để em kiểm tra toà nhà đã có hạ tầng FPT chưa. Lắp mạng ở chung cư áp dụng hình thức trả trước 6 tháng. Gọi hoặc nhắn Zalo {TEL} để em báo giá đúng gói tại toà nhà."
+   ]
+  ],
+  "ket": "Cần lắp mạng FPT ở Lào Cai, từ Lào Cai, Sa Pa đến Nghĩa Lộ, Yên Bái: gọi hoặc nhắn Zalo {TEL} để kiểm tra hạ tầng và được báo giá đúng địa chỉ, tư vấn miễn phí.",
+  "faq_ha_tang": "Các phường, xã có trong ô chọn phường ở bảng giá phía trên, từ Lào Cai, Sa Pa, Nghĩa Lộ đến Bảo Thắng, Bát Xát, Bắc Hà, Mường Khương, đều đã có hạ tầng cáp quang FPT. Để biết chính xác tại nhà mình, anh/chị gọi hoặc nhắn Zalo {TEL} báo địa chỉ, em kiểm tra và hẹn khảo sát.",
+  "chon_goi": "Nhà trệt, phòng trọ dùng <strong>Internet Sky</strong> là đủ; nhà 1 trệt 1 lầu chọn <strong>Internet Sky F1</strong>, nhà 1 trệt 2 lầu chọn <strong>Sky F2</strong>, nhà 1 trệt 3 lầu chọn <strong>Sky F3</strong> để tầng nào cũng có sóng WiFi Mesh. Nhà có người xem bóng đá, phim, truyền hình thì Combo Sky V.VIP ({GIA:COMBO SKY V.VIP}/tháng) đã gồm FPT Play có Ngoại hạng Anh 2026/27. Game thủ chọn F-Game; quán cafe, cửa hàng, nhà nghỉ cần upload nhiều chọn dòng Meta có tốc độ tải lên 1 Gbps."
+ },
+ "ten_cu": {
+  "Phường Cam Đường": {
+   "Thành phố Lào Cai": [
+    "Phường Bắc Lệnh",
+    "Phường Pom Hán",
+    "Phường Xuân Tăng",
+    "Phường Bình Minh",
+    "Phường Bắc Cường",
+    "Phường Nam Cường",
+    "Xã Cam Đường"
+   ]
+  },
+  "Phường Lào Cai": {
+   "Thành phố Lào Cai": [
+    "Phường Duyên Hải",
+    "Phường Lào Cai",
+    "Phường Cốc Lếu",
+    "Phường Kim Tân",
+    "Xã Vạn Hòa"
+   ],
+   "Huyện Bảo Thắng": [
+    "Xã Bản Phiệt"
+   ]
+  },
+  "Phường Sa Pa": {
+   "Thị xã Sa Pa": [
+    "Phường Sa Pa",
+    "Phường Sa Pả",
+    "Phường Ô Quý Hồ",
+    "Phường Phan Si Păng",
+    "Phường Hàm Rồng",
+    "Phường Cầu Mây"
+   ]
+  },
+  "Xã A Mú Sung": {
+   "Huyện Bát Xát": [
+    "Xã A Mú Sung",
+    "Xã Nậm Chạc"
+   ]
+  },
+  "Xã Bát Xát": {
+   "Huyện Bát Xát": [
+    "Thị trấn Bát Xát",
+    "Xã Bản Vược",
+    "Xã Bản Qua",
+    "Xã Quang Kim",
+    "Xã Phìn Ngan"
+   ]
+  },
+  "Xã Bản Hồ": {
+   "Thị xã Sa Pa": [
+    "Xã Thanh Bình",
+    "Xã Bản Hồ"
+   ]
+  },
+  "Xã Bản Liền": {
+   "Huyện Bắc Hà": [
+    "Xã Bản Liền",
+    "Xã Nậm Khánh"
+   ]
+  },
+  "Xã Bản Lầu": {
+   "Huyện Mường Khương": [
+    "Xã Lùng Vai",
+    "Xã Bản Lầu",
+    "Xã Bản Sen"
+   ]
+  },
+  "Xã Bản Xèo": {
+   "Huyện Bát Xát": [
+    "Xã Mường Vi",
+    "Xã Bản Xèo",
+    "Xã Pa Cheo"
+   ]
+  },
+  "Xã Bảo Hà": {
+   "Huyện Bảo Yên": [
+    "Xã Kim Sơn",
+    "Xã Cam Cọn",
+    "Xã Bảo Hà"
+   ],
+   "Huyện Văn Bàn": [
+    "Xã Tân Thượng",
+    "Xã Tân An"
+   ]
+  },
+  "Xã Bảo Nhai": {
+   "Huyện Bắc Hà": [
+    "Xã Cốc Ly",
+    "Xã Nậm Đét",
+    "Xã Bảo Nhai"
+   ]
+  },
+  "Xã Bảo Thắng": {
+   "Huyện Bảo Thắng": [
+    "Thị trấn Phố Lu",
+    "Xã Thái Niên",
+    "Xã Sơn Hải",
+    "Xã Sơn Hà"
+   ]
+  },
+  "Xã Bảo Yên": {
+   "Huyện Bảo Yên": [
+    "Thị trấn Phố Ràng",
+    "Xã Xuân Thượng",
+    "Xã Yên Sơn",
+    "Xã Lương Sơn"
+   ]
+  },
+  "Xã Bắc Hà": {
+   "Huyện Bắc Hà": [
+    "Thị trấn Bắc Hà",
+    "Xã Thải Giàng Phố",
+    "Xã Hoàng Thu Phố",
+    "Xã Bản Phố",
+    "Xã Na Hối",
+    "Xã Nậm Mòn"
+   ]
+  },
+  "Xã Cao Sơn": {
+   "Huyện Mường Khương": [
+    "Xã Lùng Khấu Nhin",
+    "Xã Cao Sơn",
+    "Xã La Pan Tẩn",
+    "Xã Tả Thàng"
+   ]
+  },
+  "Xã Chiềng Ken": {
+   "Huyện Văn Bàn": [
+    "Xã Chiềng Ken",
+    "Xã Nậm Tha"
+   ]
+  },
+  "Xã Cốc Lầu": {
+   "Huyện Bắc Hà": [
+    "Xã Nậm Lúc",
+    "Xã Cốc Lầu",
+    "Xã Bản Cái"
+   ]
+  },
+  "Xã Cốc San": {
+   "Thành phố Lào Cai": [
+    "Xã Đồng Tuyển",
+    "Xã Cốc San"
+   ],
+   "Huyện Bát Xát": [
+    "Xã Tòng Sành"
+   ]
+  },
+  "Xã Dương Quỳ": {
+   "Huyện Văn Bàn": [
+    "Xã Dương Quỳ",
+    "Xã Thẩm Dương"
+   ]
+  },
+  "Xã Dền Sáng": {
+   "Huyện Bát Xát": [
+    "Xã Dền Sáng",
+    "Xã Sàng Ma Sáo",
+    "Xã Dền Thàng"
+   ]
+  },
+  "Xã Gia Phú": {
+   "Thành phố Lào Cai": [
+    "Xã Thống Nhất"
+   ],
+   "Huyện Bảo Thắng": [
+    "Xã Gia Phú",
+    "Xã Xuân Giao"
+   ]
+  },
+  "Xã Hợp Thành": {
+   "Thành phố Lào Cai": [
+    "Xã Tả Phời",
+    "Xã Hợp Thành"
+   ]
+  },
+  "Xã Khánh Yên": {
+   "Huyện Văn Bàn": [
+    "Xã Khánh Yên Trung",
+    "Xã Khánh Yên Hạ",
+    "Xã Liêm Phú"
+   ]
+  },
+  "Xã Lùng Phình": {
+   "Huyện Si Ma Cai": [
+    "Xã Lùng Thẩn"
+   ],
+   "Huyện Bắc Hà": [
+    "Xã Lùng Phình",
+    "Xã Tả Van Chư"
+   ]
+  },
+  "Xã Minh Lương": {
+   "Huyện Văn Bàn": [
+    "Xã Minh Lương",
+    "Xã Nậm Xây"
+   ]
+  },
+  "Xã Mường Bo": {
+   "Thị xã Sa Pa": [
+    "Xã Mường Bo",
+    "Xã Liên Minh"
+   ]
+  },
+  "Xã Mường Hum": {
+   "Huyện Bát Xát": [
+    "Xã Mường Hum",
+    "Xã Trung Lèng Hồ",
+    "Xã Nậm Pung"
+   ]
+  },
+  "Xã Mường Khương": {
+   "Huyện Mường Khương": [
+    "Xã Tung Chung Phố",
+    "Thị trấn Mường Khương",
+    "Xã Nậm Chảy",
+    "Xã Nấm Lư",
+    "Xã Thanh Bình"
+   ]
+  },
+  "Xã Nghĩa Đô": {
+   "Huyện Bảo Yên": [
+    "Xã Tân Tiến",
+    "Xã Nghĩa Đô",
+    "Xã Vĩnh Yên"
+   ]
+  },
+  "Xã Ngũ Chỉ Sơn": {
+   "Thị xã Sa Pa": [
+    "Xã Ngũ Chỉ Sơn"
+   ]
+  },
+  "Xã Nậm Chày": {
+   "Huyện Văn Bàn": [
+    "Xã Nậm Chày",
+    "Xã Dần Thàng"
+   ]
+  },
+  "Xã Nậm Xé": {
+   "Huyện Văn Bàn": [
+    "Xã Nậm Xé"
+   ]
+  },
+  "Xã Pha Long": {
+   "Huyện Mường Khương": [
+    "Xã Pha Long",
+    "Xã Tả Ngài Chồ",
+    "Xã Dìn Chin",
+    "Xã Tả Gia Khâu"
+   ]
+  },
+  "Xã Phong Hải": {
+   "Huyện Bảo Thắng": [
+    "Thị trấn Nông trường Phong Hải",
+    "Xã Bản Cầm"
+   ]
+  },
+  "Xã Phúc Khánh": {
+   "Huyện Bảo Yên": [
+    "Xã Việt Tiến",
+    "Xã Phúc Khánh"
+   ]
+  },
+  "Xã Si Ma Cai": {
+   "Huyện Si Ma Cai": [
+    "Xã Nàn Sán",
+    "Thị trấn Si Ma Cai",
+    "Xã Sán Chải",
+    "Xã Cán Cấu",
+    "Xã Quan Hồ Thẩn"
+   ]
+  },
+  "Xã Sín Chéng": {
+   "Huyện Si Ma Cai": [
+    "Xã Thào Chư Phìn",
+    "Xã Bản Mế",
+    "Xã Sín Chéng",
+    "Xã Nàn Sín"
+   ]
+  },
+  "Xã Thượng Hà": {
+   "Huyện Bảo Yên": [
+    "Xã Điện Quan",
+    "Xã Thượng Hà",
+    "Xã Minh Tân"
+   ]
+  },
+  "Xã Trịnh Tường": {
+   "Huyện Bát Xát": [
+    "Xã Trịnh Tường",
+    "Xã Cốc Mỳ"
+   ]
+  },
+  "Xã Tả Củ Tỷ": {
+   "Huyện Bắc Hà": [
+    "Xã Lùng Cải",
+    "Xã Tả Củ Tỷ"
+   ]
+  },
+  "Xã Tả Phìn": {
+   "Thị xã Sa Pa": [
+    "Xã Trung Chải",
+    "Xã Tả Phìn"
+   ]
+  },
+  "Xã Tả Van": {
+   "Thị xã Sa Pa": [
+    "Xã Hoàng Liên",
+    "Xã Mường Hoa",
+    "Xã Tả Van"
+   ]
+  },
+  "Xã Tằng Loỏng": {
+   "Huyện Bảo Thắng": [
+    "Thị trấn Tằng Loỏng",
+    "Xã Phú Nhuận"
+   ]
+  },
+  "Xã Võ Lao": {
+   "Huyện Văn Bàn": [
+    "Xã Võ Lao",
+    "Xã Nậm Mả",
+    "Xã Nậm Dạng"
+   ]
+  },
+  "Xã Văn Bàn": {
+   "Huyện Văn Bàn": [
+    "Thị trấn Khánh Yên",
+    "Xã Sơn Thủy",
+    "Xã Khánh Yên Thượng",
+    "Xã Làng Giàng",
+    "Xã Hòa Mạc"
+   ]
+  },
+  "Xã Xuân Hoà": {
+   "Huyện Bảo Yên": [
+    "Xã Xuân Hòa",
+    "Xã Tân Dương"
+   ]
+  },
+  "Xã Xuân Quang": {
+   "Huyện Bảo Thắng": [
+    "Xã Phong Niên",
+    "Xã Xuân Quang",
+    "Xã Trì Quang"
+   ]
+  },
+  "Xã Y Tý": {
+   "Huyện Bát Xát": [
+    "Xã A Lù",
+    "Xã Y Tý"
+   ]
+  },
+  "Phường Cầu Thia": {
+   "Thị xã Nghĩa Lộ": [
+    "Phường Cầu Thia",
+    "Xã Thanh Lương",
+    "Xã Hạnh Sơn",
+    "Xã Phúc Sơn",
+    "Xã Thạch Lương"
+   ]
+  },
+  "Phường Nam Cường": {
+   "Thành phố Yên Bái": [
+    "Xã Minh Bảo",
+    "Phường Nam Cường",
+    "Xã Tuy Lộc"
+   ],
+   "Huyện Trấn Yên": [
+    "Xã Cường Thịnh"
+   ]
+  },
+  "Phường Nghĩa Lộ": {
+   "Thị xã Nghĩa Lộ": [
+    "Phường Pú Trạng",
+    "Phường Tân An",
+    "Xã Nghĩa An"
+   ],
+   "Huyện Văn Chấn": [
+    "Xã Nghĩa Sơn"
+   ]
+  },
+  "Phường Trung Tâm": {
+   "Thị xã Nghĩa Lộ": [
+    "Phường Trung Tâm",
+    "Xã Nghĩa Lợi",
+    "Xã Nghĩa Lộ",
+    "Xã Phù Nham"
+   ]
+  },
+  "Phường Văn Phú": {
+   "Thành phố Yên Bái": [
+    "Phường Yên Thịnh",
+    "Xã Tân Thịnh",
+    "Xã Văn Phú"
+   ],
+   "Huyện Yên Bình": [
+    "Xã Phú Thịnh"
+   ]
+  },
+  "Phường Yên Bái": {
+   "Thành phố Yên Bái": [
+    "Phường Yên Ninh",
+    "Phường Minh Tân",
+    "Phường Nguyễn Thái Học",
+    "Phường Đồng Tâm",
+    "Phường Hồng Hà"
+   ]
+  },
+  "Phường Âu Lâu": {
+   "Thành phố Yên Bái": [
+    "Xã Âu Lâu",
+    "Xã Giới Phiên",
+    "Phường Hợp Minh"
+   ],
+   "Huyện Trấn Yên": [
+    "Xã Minh Quân"
+   ]
+  },
+  "Xã Bảo Ái": {
+   "Huyện Yên Bình": [
+    "Xã Tân Nguyên",
+    "Xã Bảo Ái",
+    "Xã Mông Sơn",
+    "Xã Cảm Ân"
+   ]
+  },
+  "Xã Châu Quế": {
+   "Huyện Văn Yên": [
+    "Xã Châu Quế Thượng",
+    "Xã Châu Quế Hạ"
+   ]
+  },
+  "Xã Chấn Thịnh": {
+   "Huyện Văn Chấn": [
+    "Xã Đại Lịch",
+    "Xã Tân Thịnh",
+    "Xã Chấn Thịnh"
+   ]
+  },
+  "Xã Chế Tạo": {
+   "Huyện Mù Căng Chải": [
+    "Xã Chế Tạo"
+   ]
+  },
+  "Xã Cát Thịnh": {
+   "Huyện Văn Chấn": [
+    "Xã Cát Thịnh"
+   ]
+  },
+  "Xã Cảm Nhân": {
+   "Huyện Yên Bình": [
+    "Xã Xuân Long",
+    "Xã Cảm Nhân",
+    "Xã Ngọc Chấn"
+   ]
+  },
+  "Xã Gia Hội": {
+   "Huyện Văn Chấn": [
+    "Xã Nậm Búng",
+    "Xã Gia Hội",
+    "Xã Nậm Lành"
+   ]
+  },
+  "Xã Hưng Khánh": {
+   "Huyện Trấn Yên": [
+    "Xã Hồng Ca",
+    "Xã Hưng Khánh"
+   ]
+  },
+  "Xã Hạnh Phúc": {
+   "Huyện Trạm Tấu": [
+    "Thị trấn Trạm Tấu",
+    "Xã Xà Hồ",
+    "Xã Bản Công",
+    "Xã Hát Lừu"
+   ]
+  },
+  "Xã Khao Mang": {
+   "Huyện Mù Căng Chải": [
+    "Xã Hồ Bốn",
+    "Xã Khao Mang"
+   ]
+  },
+  "Xã Khánh Hoà": {
+   "Huyện Lục Yên": [
+    "Xã An Lạc",
+    "Xã Tô Mậu",
+    "Xã Khánh Hòa",
+    "Xã Động Quan"
+   ]
+  },
+  "Xã Lao Chải": {
+   "Huyện Mù Căng Chải": [
+    "Xã Lao Chải"
+   ]
+  },
+  "Xã Liên Sơn": {
+   "Thị xã Nghĩa Lộ": [
+    "Xã Nghĩa Phúc",
+    "Xã Sơn A"
+   ],
+   "Huyện Văn Chấn": [
+    "Thị trấn Nông trường Liên Sơn"
+   ]
+  },
+  "Xã Lâm Giang": {
+   "Huyện Văn Yên": [
+    "Xã Lang Thíp",
+    "Xã Lâm Giang"
+   ]
+  },
+  "Xã Lâm Thượng": {
+   "Huyện Lục Yên": [
+    "Xã Tân Phượng",
+    "Xã Lâm Thượng",
+    "Xã Khánh Thiện",
+    "Xã Mai Sơn"
+   ]
+  },
+  "Xã Lương Thịnh": {
+   "Huyện Trấn Yên": [
+    "Xã Lương Thịnh",
+    "Xã Hưng Thịnh"
+   ]
+  },
+  "Xã Lục Yên": {
+   "Huyện Lục Yên": [
+    "Thị trấn Yên Thế",
+    "Xã Minh Xuân",
+    "Xã Yên Thắng",
+    "Xã Liễu Đô"
+   ]
+  },
+  "Xã Mù Cang Chải": {
+   "Huyện Mù Căng Chải": [
+    "Thị trấn Mù Cang Chải",
+    "Xã Mồ Dề",
+    "Xã Chế Cu Nha",
+    "Xã Kim Nọi"
+   ]
+  },
+  "Xã Mường Lai": {
+   "Huyện Lục Yên": [
+    "Xã Mường Lai",
+    "Xã Vĩnh Lạc",
+    "Xã Minh Tiến",
+    "Xã An Phú"
+   ]
+  },
+  "Xã Mậu A": {
+   "Huyện Văn Yên": [
+    "Thị trấn Mậu A",
+    "Xã Mậu Đông",
+    "Xã Ngòi A",
+    "Xã An Thịnh",
+    "Xã Yên Thái"
+   ]
+  },
+  "Xã Mỏ Vàng": {
+   "Huyện Văn Yên": [
+    "Xã Mỏ Vàng"
+   ],
+   "Huyện Văn Chấn": [
+    "Xã An Lương"
+   ]
+  },
+  "Xã Nghĩa Tâm": {
+   "Huyện Văn Chấn": [
+    "Xã Bình Thuận",
+    "Xã Minh An",
+    "Xã Nghĩa Tâm"
+   ]
+  },
+  "Xã Nậm Có": {
+   "Huyện Mù Căng Chải": [
+    "Xã Nậm Có"
+   ]
+  },
+  "Xã Phong Dụ Hạ": {
+   "Huyện Văn Yên": [
+    "Xã Phong Dụ Hạ",
+    "Xã Xuân Tầm"
+   ]
+  },
+  "Xã Phong Dụ Thượng": {
+   "Huyện Văn Yên": [
+    "Xã Phong Dụ Thượng"
+   ]
+  },
+  "Xã Phình Hồ": {
+   "Huyện Trạm Tấu": [
+    "Xã Phình Hồ",
+    "Xã Làng Nhì",
+    "Xã Bản Mù"
+   ]
+  },
+  "Xã Phúc Lợi": {
+   "Huyện Lục Yên": [
+    "Xã Trúc Lâu",
+    "Xã Phúc Lợi",
+    "Xã Trung Tâm"
+   ]
+  },
+  "Xã Púng Luông": {
+   "Huyện Mù Căng Chải": [
+    "Xã La Pán Tẩn",
+    "Xã Dế Xu Phình",
+    "Xã Púng Luông",
+    "Xã Nậm Khắt"
+   ]
+  },
+  "Xã Quy Mông": {
+   "Huyện Trấn Yên": [
+    "Xã Quy Mông",
+    "Xã Kiên Thành",
+    "Xã Y Can"
+   ]
+  },
+  "Xã Sơn Lương": {
+   "Huyện Văn Chấn": [
+    "Xã Sùng Đô",
+    "Xã Nậm Mười",
+    "Xã Sơn Lương",
+    "Xã Suối Quyền"
+   ]
+  },
+  "Xã Thác Bà": {
+   "Huyện Yên Bình": [
+    "Thị trấn Thác Bà",
+    "Xã Bạch Hà",
+    "Xã Vũ Linh",
+    "Xã Vĩnh Kiên",
+    "Xã Hán Đà",
+    "Xã Đại Minh"
+   ]
+  },
+  "Xã Thượng Bằng La": {
+   "Huyện Văn Chấn": [
+    "Thị trấn Nông trường Trần Phú",
+    "Xã Thượng Bằng La"
+   ]
+  },
+  "Xã Trạm Tấu": {
+   "Huyện Trạm Tấu": [
+    "Xã Túc Đán",
+    "Xã Pá Lau",
+    "Xã Trạm Tấu",
+    "Xã Pá Hu"
+   ]
+  },
+  "Xã Trấn Yên": {
+   "Huyện Trấn Yên": [
+    "Thị trấn Cổ Phúc",
+    "Xã Tân Đồng",
+    "Xã Báo Đáp",
+    "Xã Thành Thịnh",
+    "Xã Hòa Cuông",
+    "Xã Minh Quán"
+   ]
+  },
+  "Xã Tà Xi Láng": {
+   "Huyện Trạm Tấu": [
+    "Xã Tà Si Láng"
+   ]
+  },
+  "Xã Tân Hợp": {
+   "Huyện Văn Yên": [
+    "Xã Tân Hợp",
+    "Xã Đại Sơn",
+    "Xã Nà Hẩu"
+   ]
+  },
+  "Xã Tân Lĩnh": {
+   "Huyện Lục Yên": [
+    "Xã Minh Chuẩn",
+    "Xã Khai Trung",
+    "Xã Tân Lĩnh",
+    "Xã Tân Lập",
+    "Xã Phan Thanh"
+   ]
+  },
+  "Xã Tú Lệ": {
+   "Huyện Mù Căng Chải": [
+    "Xã Cao Phạ"
+   ],
+   "Huyện Văn Chấn": [
+    "Xã Tú Lệ"
+   ]
+  },
+  "Xã Việt Hồng": {
+   "Huyện Trấn Yên": [
+    "Xã Việt Cường",
+    "Xã Việt Hồng",
+    "Xã Vân Hội"
+   ]
+  },
+  "Xã Văn Chấn": {
+   "Huyện Văn Chấn": [
+    "Xã Suối Giàng",
+    "Xã Suối Bu",
+    "Thị trấn Sơn Thịnh",
+    "Xã Đồng Khê"
+   ]
+  },
+  "Xã Xuân Ái": {
+   "Huyện Văn Yên": [
+    "Xã Yên Hợp",
+    "Xã Đại Phác",
+    "Xã Yên Phú",
+    "Xã Xuân Ái",
+    "Xã Viễn Sơn"
+   ]
+  },
+  "Xã Yên Bình": {
+   "Huyện Yên Bình": [
+    "Thị trấn Yên Bình",
+    "Xã Tân Hương",
+    "Xã Đại Đồng",
+    "Xã Thịnh Hưng"
+   ]
+  },
+  "Xã Yên Thành": {
+   "Huyện Yên Bình": [
+    "Xã Phúc Ninh",
+    "Xã Mỹ Gia",
+    "Xã Xuân Lai",
+    "Xã Yên Thành",
+    "Xã Phúc An"
+   ]
+  },
+  "Xã Đông Cuông": {
+   "Huyện Văn Yên": [
+    "Xã An Bình",
+    "Xã Quang Minh",
+    "Xã Đông An",
+    "Xã Đông Cuông"
+   ]
+  }
+ },
+ "nguon_ten_cu": "vietnamadminunits (sapnhap.bando.com.vn + danhmuchanhchinh.gso.gov.vn), NQ 1685/NQ-UBTVQH15"
+}

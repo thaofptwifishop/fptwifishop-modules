@@ -1,0 +1,1708 @@
+{
+ "slug": "ha-noi",
+ "ten": "Hà Nội",
+ "ten_ngan": "Hà Nội",
+ "ten_hanh_chinh": "Thành phố Hà Nội",
+ "metatitle": "Lắp Mạng FPT Hà Nội – Giá Theo Phường, Đăng Ký Nhanh",
+ "mo_ta": "Bảng giá lắp mạng FPT Hà Nội theo phường/xã mới. Internet từ 215.000đ/tháng, modem WiFi 6. Gọi/Zalo 0933 000 870.",
+ "khu_vuc_schema": {
+  "@type": "AdministrativeArea",
+  "name": "Thành phố Hà Nội"
+ },
+ "mac_dinh": "N54",
+ "nguon": "/bang-gia-fpt N54 · Hà Nội ngoại thành (nhóm N54, N55); tỉnh cũ theo vietnamadminunits; sinh bằng tools/tao-data.py",
+ "nhom": {
+  "N54": {
+   "ten": "Hà Nội ngoại thành",
+   "tinh_cu": "Thành phố Hà Nội",
+   "gia": {
+    "SKY": 215000,
+    "SKY F1": 235000,
+    "SKY F2": 255000,
+    "COMBO GIGA V.VIP": 220000,
+    "COMBO SKY V.VIP": 239000,
+    "COMBO SKY F1 V.VIP": 259000,
+    "COMBO META V.VIP": 339000,
+    "FGAME": 245000,
+    "META": 350000,
+    "META F1": 370000,
+    "SpeedX1": 350000,
+    "SpeedX1 F1": 380000,
+    "COMBO SPEEDX1 V.VIP": 369000,
+    "COMBO SPEEDX1 F1 V.VIP": 399000
+   },
+   "phuong_xa": [
+    "Phường Chương Mỹ",
+    "Phường Sơn Tây",
+    "Phường Tùng Thiện",
+    "Xã An Khánh",
+    "Xã Ba Vì",
+    "Xã Bát Tràng",
+    "Xã Bình Minh",
+    "Xã Bất Bạt",
+    "Xã Chuyên Mỹ",
+    "Xã Chương Dương",
+    "Xã Cổ Đô",
+    "Xã Dân Hoà",
+    "Xã Dương Hoà",
+    "Xã Gia Lâm",
+    "Xã Hoà Lạc",
+    "Xã Hoà Phú",
+    "Xã Hoà Xá",
+    "Xã Hoài Đức",
+    "Xã Hát Môn",
+    "Xã Hưng Đạo",
+    "Xã Hương Sơn",
+    "Xã Hạ Bằng",
+    "Xã Hồng Sơn",
+    "Xã Hồng Vân",
+    "Xã Kim Anh",
+    "Xã Kiều Phú",
+    "Xã Liên Minh",
+    "Xã Minh Châu",
+    "Xã Mê Linh",
+    "Xã Mỹ Đức",
+    "Xã Nam Phù",
+    "Xã Ngọc Hồi",
+    "Xã Nội Bài",
+    "Xã Phù Đổng",
+    "Xã Phú Cát",
+    "Xã Phú Nghĩa",
+    "Xã Phú Xuyên",
+    "Xã Phúc Lộc",
+    "Xã Phúc Sơn",
+    "Xã Phúc Thịnh",
+    "Xã Phúc Thọ",
+    "Xã Phượng Dực",
+    "Xã Quang Minh",
+    "Xã Quảng Bị",
+    "Xã Quảng Oai",
+    "Xã Quốc Oai",
+    "Xã Suối Hai",
+    "Xã Sóc Sơn",
+    "Xã Sơn Đồng",
+    "Xã Tam Hưng",
+    "Xã Thanh Oai",
+    "Xã Thanh Trì",
+    "Xã Thiên Lộc",
+    "Xã Thuận An",
+    "Xã Thư Lâm",
+    "Xã Thường Tín",
+    "Xã Thượng Phúc",
+    "Xã Thạch Thất",
+    "Xã Tiến Thắng",
+    "Xã Trung Giã",
+    "Xã Trần Phú",
+    "Xã Tây Phương",
+    "Xã Vân Đình",
+    "Xã Vĩnh Thanh",
+    "Xã Vật Lại",
+    "Xã Xuân Mai",
+    "Xã Yên Bài",
+    "Xã Yên Lãng",
+    "Xã Yên Xuân",
+    "Xã Ô Diên",
+    "Xã Đa Phúc",
+    "Xã Đan Phượng",
+    "Xã Đoài Phương",
+    "Xã Đông Anh",
+    "Xã Đại Thanh",
+    "Xã Đại Xuyên",
+    "Xã Ứng Hoà",
+    "Xã Ứng Thiên"
+   ]
+  },
+  "N55": {
+   "ten": "Hà Nội nội thành",
+   "tinh_cu": "Thành phố Hà Nội",
+   "gia": {
+    "SKY": 260000,
+    "SKY F1": 260000,
+    "SKY F2": 280000,
+    "COMBO SKY V.VIP": 269000,
+    "COMBO SKY F1 V.VIP": 289000,
+    "COMBO META V.VIP": 369000,
+    "FGAME": 270000,
+    "META": 350000,
+    "META F1": 370000,
+    "SpeedX1": 350000,
+    "SpeedX1 F1": 380000,
+    "COMBO SPEEDX1 V.VIP": 369000,
+    "COMBO SPEEDX1 F1 V.VIP": 399000
+   },
+   "phuong_xa": [
+    "Phường Ba Đình",
+    "Phường Bạch Mai",
+    "Phường Bồ Đề",
+    "Phường Cầu Giấy",
+    "Phường Cửa Nam",
+    "Phường Dương Nội",
+    "Phường Giảng Võ",
+    "Phường Hai Bà Trưng",
+    "Phường Hoàn Kiếm",
+    "Phường Hoàng Liệt",
+    "Phường Hoàng Mai",
+    "Phường Hà Đông",
+    "Phường Hồng Hà",
+    "Phường Khương Đình",
+    "Phường Kim Liên",
+    "Phường Kiến Hưng",
+    "Phường Long Biên",
+    "Phường Láng",
+    "Phường Lĩnh Nam",
+    "Phường Nghĩa Đô",
+    "Phường Ngọc Hà",
+    "Phường Phú Diễn",
+    "Phường Phú Lương",
+    "Phường Phú Thượng",
+    "Phường Phúc Lợi",
+    "Phường Phương Liệt",
+    "Phường Thanh Liệt",
+    "Phường Thanh Xuân",
+    "Phường Thượng Cát",
+    "Phường Tây Hồ",
+    "Phường Tây Mỗ",
+    "Phường Tây Tựu",
+    "Phường Tương Mai",
+    "Phường Từ Liêm",
+    "Phường Việt Hưng",
+    "Phường Văn Miếu - Quốc Tử Giám",
+    "Phường Vĩnh Hưng",
+    "Phường Vĩnh Tuy",
+    "Phường Xuân Phương",
+    "Phường Xuân Đỉnh",
+    "Phường Yên Hoà",
+    "Phường Yên Nghĩa",
+    "Phường Yên Sở",
+    "Phường Ô Chợ Dừa",
+    "Phường Đông Ngạc",
+    "Phường Đại Mỗ",
+    "Phường Định Công",
+    "Phường Đống Đa"
+   ]
+  }
+ },
+ "goi_bao_gia": [
+  "SpeedX1"
+ ],
+ "wifi7_bao_gia": true,
+ "thong_tin": {
+  "lap": "hen_lich",
+  "vung_chu": "Hà Nội",
+  "an_tam_7": "Gọi báo giá",
+  "wifi7": "giữ module, Gọi báo giá",
+  "vung": "1 vùng"
+ },
+ "seo": {
+  "h2": "Lắp mạng FPT Hà Nội: bảng giá theo phường, xã và cách đăng ký",
+  "tom_tat": "Lắp mạng FPT ở Hà Nội chia 2 mức giá: ngoại thành có Internet Sky {GIA:SKY@N54}/tháng, 48 phường nội thành có Internet Sky {GIA:SKY@N55}/tháng, nên cần chọn đúng phường, xã để xem giá. Khi đăng ký chỉ đóng phí hoà mạng 300.000đ, công lắp đặt không tính phí, không đặt cọc, có modem WiFi 6. Gọi hoặc nhắn Zalo 0933 000 870 để kiểm tra hạ tầng và hẹn lịch lắp.",
+  "mo_dau": "Khách ở Hà Đông, Sơn Tây, Long Biên hay Bắc Từ Liêm thường hỏi giá cước FPT ở phường, xã mình là bao nhiêu, đăng ký cần gì và bao lâu có mạng. Bài này tổng hợp giá từng gói, chi phí ban đầu, thủ tục và cách chọn gói, để anh/chị nắm rõ trước khi đăng ký lắp mạng FPT Hà Nội.",
+  "gia_h3": "Giá lắp mạng FPT ở Hà Nội bao nhiêu?",
+  "gia_intro": "Mọi phường, xã ở Hà Nội dùng chung một bảng giá; chỉ 48 phường trung tâm có giá gói Internet Sky {GIA:SKY@N55}. Bảng dưới là cước tháng của các gói phổ biến theo bảng giá FPT Telecom hiện tại:",
+  "nhan_nhom": {
+   "N55": "48 phường nội thành"
+  },
+  "ghi_chu_gia": "Giá cập nhật 12/2026 theo bảng giá FPT Telecom, có thể thay đổi theo chương trình từng thời điểm. 48 phường nội thành có giá Sky {GIA:SKY@N55}: Ba Đình, Bạch Mai, Bồ Đề, Cầu Giấy, Cửa Nam, Dương Nội, Giảng Võ, Hai Bà Trưng, Hoàn Kiếm, Hoàng Liệt, Hoàng Mai, Hà Đông, Hồng Hà, Khương Đình, Kim Liên, Kiến Hưng, Long Biên, Láng, Lĩnh Nam, Nghĩa Đô, Ngọc Hà, Phú Diễn, Phú Lương, Phú Thượng, Phúc Lợi, Phương Liệt, Thanh Liệt, Thanh Xuân, Thượng Cát, Tây Hồ, Tây Mỗ, Tây Tựu, Tương Mai, Từ Liêm, Việt Hưng, Văn Miếu - Quốc Tử Giám, Vĩnh Hưng, Vĩnh Tuy, Xuân Phương, Xuân Đỉnh, Yên Hoà, Yên Nghĩa, Yên Sở, Ô Chợ Dừa, Đông Ngạc, Đại Mỗ, Định Công, Đống Đa. Gói Sky An Tâm 7 tặng camera và gói Wi-Fi 7 SpeedX1 ở Hà Nội hiện báo giá theo từng địa chỉ. Chọn đúng phường, xã ở bảng giá phía trên để xem đủ các gói tại địa chỉ của anh/chị.",
+  "phuong": [
+   "Tìm phường, xã của mình ở đâu?",
+   "Hà Nội hiện có 126 đơn vị hành chính cấp xã, gồm 51 phường và 75 xã. Ô chọn phường ở bảng giá phía trên gồm các phường, xã thuộc các quận Hà Đông, Long Biên, Bắc Từ Liêm, Hoàng Mai, Ba Đình, Hoàn Kiếm, Tây Hồ, Đống Đa, Hai Bà Trưng, Cầu Giấy, Nam Từ Liêm, Thanh Xuân, thị xã Sơn Tây và các huyện Chương Mỹ, Hoài Đức, Ba Vì, Gia Lâm, Thanh Oai, Phú Xuyên, Thường Tín, Thạch Thất, Ứng Hòa, Đan Phượng, Phúc Thọ, Quốc Oai, Mỹ Đức, Thanh Trì, Sóc Sơn, Mê Linh, Đông Anh cũ.",
+   "Ô chọn phường nhận cả tên cũ: gõ \"Sơn Tây\" sẽ ra các phường Sơn Tây, Tùng Thiện và các xã Hoà Lạc, Đoài Phương. Không tìm thấy địa chỉ thì gọi hoặc nhắn Zalo {TEL}, em tra giúp."
+  ],
+  "faq": [
+   [
+    "Đăng ký lắp mạng FPT ở Hà Nội bao lâu thì có mạng?",
+    "Sau khi anh/chị gọi hoặc nhắn Zalo {TEL} báo địa chỉ, em kiểm tra hạ tầng FPT tại phường, xã đó rồi hẹn lịch kỹ thuật đến khảo sát và lắp theo giờ anh/chị thuận tiện. Thời gian lắp tuỳ hạ tầng từng khu vực, nội thành hay ngoại thành; em báo rõ ngày lắp trước khi ký hợp đồng."
+   ],
+   [
+    "Phường nào ở Hà Nội tính giá nội thành?",
+    "Theo bảng giá FPT Telecom, 48 phường nội thành gồm Ba Đình, Bạch Mai, Bồ Đề, Cầu Giấy, Cửa Nam, Dương Nội, Giảng Võ, Hai Bà Trưng, Hoàn Kiếm, Hoàng Liệt, Hoàng Mai, Hà Đông, Hồng Hà, Khương Đình, Kim Liên, Kiến Hưng, Long Biên, Láng, Lĩnh Nam, Nghĩa Đô, Ngọc Hà, Phú Diễn, Phú Lương, Phú Thượng, Phúc Lợi, Phương Liệt, Thanh Liệt, Thanh Xuân, Thượng Cát, Tây Hồ, Tây Mỗ, Tây Tựu, Tương Mai, Từ Liêm, Việt Hưng, Văn Miếu - Quốc Tử Giám, Vĩnh Hưng, Vĩnh Tuy, Xuân Phương, Xuân Đỉnh, Yên Hoà, Yên Nghĩa, Yên Sở, Ô Chợ Dừa, Đông Ngạc, Đại Mỗ, Định Công, Đống Đa áp dụng giá nội thành, Internet Sky {GIA:SKY@N55}/tháng; các phường, xã còn lại dùng giá ngoại thành, Internet Sky {GIA:SKY@N54}/tháng; các gói khác xem ở bảng giá phía trên."
+   ],
+   [
+    "Ở Đông Anh, Sóc Sơn, Ba Vì giá mạng FPT có khác nội thành không?",
+    "Có. Các xã ngoại thành như Đông Anh, Gia Lâm, Sóc Sơn, Mê Linh, Thường Tín, Ba Vì dùng giá ngoại thành: Internet Sky {GIA:SKY@N54}/tháng, Sky F1 {GIA:SKY F1@N54}/tháng, F-Game {GIA:FGAME@N54}/tháng. 48 phường nội thành có Internet Sky {GIA:SKY@N55}/tháng. Chọn phường, xã ở bảng giá phía trên để xem đúng giá tại địa chỉ của anh/chị."
+   ],
+   [
+    "Ở chung cư tại Hà Nội lắp mạng FPT như thế nào?",
+    "Anh/chị báo tên toà nhà để em kiểm tra toà nhà đã có hạ tầng FPT chưa. Lắp mạng ở chung cư áp dụng hình thức trả trước 6 tháng. Gọi hoặc nhắn Zalo {TEL} để em báo giá đúng gói tại toà nhà."
+   ]
+  ],
+  "ket": "Cần lắp mạng FPT ở Hà Nội, từ Hà Đông, Sơn Tây đến Long Biên, Bắc Từ Liêm: gọi hoặc nhắn Zalo {TEL} để kiểm tra hạ tầng và được báo giá đúng địa chỉ, tư vấn miễn phí.",
+  "faq_ha_tang": "Các phường, xã có trong ô chọn phường ở bảng giá phía trên, từ Hà Đông, Sơn Tây, Long Biên đến Bắc Từ Liêm, Hoàng Mai, Ba Đình, Hoàn Kiếm, đều đã có hạ tầng cáp quang FPT. Để biết chính xác tại nhà mình, anh/chị gọi hoặc nhắn Zalo {TEL} báo địa chỉ, em kiểm tra và hẹn khảo sát.",
+  "chon_goi": "Nhà trệt, phòng trọ dùng <strong>Internet Sky</strong> là đủ; nhà 1 trệt 1 lầu chọn <strong>Internet Sky F1</strong>, nhà 1 trệt 2 lầu chọn <strong>Sky F2</strong> để tầng nào cũng có sóng WiFi Mesh. Nhà có người xem bóng đá, phim, truyền hình thì Combo Sky V.VIP ({GIA:COMBO SKY V.VIP}/tháng) đã gồm FPT Play có Ngoại hạng Anh 2026/27. Game thủ chọn F-Game; quán cafe, cửa hàng, nhà nghỉ cần upload nhiều chọn dòng Meta có tốc độ tải lên 1 Gbps."
+ },
+ "ten_cu": {
+  "Phường Chương Mỹ": {
+   "Quận Hà Đông": [
+    "Phường Đồng Mai",
+    "Phường Biên Giang"
+   ],
+   "Huyện Chương Mỹ": [
+    "Thị trấn Chúc Sơn",
+    "Xã Phụng Châu",
+    "Xã Tiên Phương",
+    "Xã Ngọc Hòa",
+    "Xã Đại Yên",
+    "Xã Thụy Hương"
+   ]
+  },
+  "Phường Sơn Tây": {
+   "Thị xã Sơn Tây": [
+    "Phường Ngô Quyền",
+    "Phường Phú Thịnh",
+    "Phường Sơn Lộc",
+    "Xã Đường Lâm",
+    "Phường Viên Sơn",
+    "Phường Trung Hưng",
+    "Xã Thanh Mỹ"
+   ]
+  },
+  "Phường Tùng Thiện": {
+   "Thị xã Sơn Tây": [
+    "Phường Sơn Lộc",
+    "Phường Xuân Khanh",
+    "Xã Xuân Sơn",
+    "Phường Trung Hưng",
+    "Xã Thanh Mỹ",
+    "Phường Trung Sơn Trầm"
+   ]
+  },
+  "Xã An Khánh": {
+   "Quận Hà Đông": [
+    "Phường Dương Nội"
+   ],
+   "Huyện Hoài Đức": [
+    "Xã Song Phương",
+    "Xã An Khánh",
+    "Xã An Thượng",
+    "Xã Vân Côn",
+    "Xã La Phù",
+    "Xã Đông La"
+   ]
+  },
+  "Xã Ba Vì": {
+   "Huyện Ba Vì": [
+    "Xã Minh Quang",
+    "Xã Ba Vì",
+    "Xã Khánh Thượng"
+   ]
+  },
+  "Xã Bát Tràng": {
+   "Quận Long Biên": [
+    "Phường Thạch Bàn",
+    "Phường Cự Khối"
+   ],
+   "Huyện Gia Lâm": [
+    "Thị trấn Trâu Quỳ",
+    "Xã Đa Tốn",
+    "Xã Bát Tràng",
+    "Xã Kim Đức"
+   ]
+  },
+  "Xã Bình Minh": {
+   "Quận Hà Đông": [
+    "Phường Phú Lương"
+   ],
+   "Huyện Chương Mỹ": [
+    "Xã Lam Điền"
+   ],
+   "Huyện Thanh Oai": [
+    "Xã Cự Khê",
+    "Xã Bích Hòa",
+    "Xã Cao Viên",
+    "Xã Bình Minh",
+    "Xã Thanh Cao"
+   ]
+  },
+  "Xã Bất Bạt": {
+   "Huyện Ba Vì": [
+    "Xã Tòng Bạt",
+    "Xã Cẩm Lĩnh",
+    "Xã Sơn Đà",
+    "Xã Thuần Mỹ",
+    "Xã Minh Quang"
+   ]
+  },
+  "Xã Chuyên Mỹ": {
+   "Huyện Phú Xuyên": [
+    "Xã Tân Dân",
+    "Xã Chuyên Mỹ",
+    "Xã Vân Từ",
+    "Xã Phú Yên",
+    "Xã Châu Can"
+   ]
+  },
+  "Xã Chương Dương": {
+   "Huyện Thường Tín": [
+    "Xã Tự Nhiên",
+    "Xã Chương Dương",
+    "Xã Lê Lợi",
+    "Xã Thắng Lợi",
+    "Xã Tô Hiệu",
+    "Xã Vạn Nhất"
+   ]
+  },
+  "Xã Cổ Đô": {
+   "Huyện Ba Vì": [
+    "Xã Phú Cường",
+    "Xã Cổ Đô",
+    "Xã Vạn Thắng",
+    "Xã Phong Vân",
+    "Xã Phú Đông",
+    "Xã Phú Hồng"
+   ]
+  },
+  "Xã Dân Hoà": {
+   "Huyện Thanh Oai": [
+    "Xã Tân Ước",
+    "Xã Dân Hòa",
+    "Xã Liên Châu",
+    "Xã Cao Xuân Dương",
+    "Xã Hồng Dương"
+   ]
+  },
+  "Xã Dương Hoà": {
+   "Huyện Hoài Đức": [
+    "Xã Minh Khai",
+    "Xã Dương Liễu",
+    "Xã Cát Quế",
+    "Xã Yên Sở",
+    "Xã Đắc Sở"
+   ]
+  },
+  "Xã Gia Lâm": {
+   "Quận Long Biên": [
+    "Phường Thạch Bàn"
+   ],
+   "Huyện Gia Lâm": [
+    "Xã Cổ Bi",
+    "Xã Phú Sơn",
+    "Thị trấn Trâu Quỳ",
+    "Xã Dương Xá",
+    "Xã Đa Tốn",
+    "Xã Kiêu Kỵ",
+    "Xã Bát Tràng"
+   ]
+  },
+  "Xã Hoà Lạc": {
+   "Thị xã Sơn Tây": [
+    "Xã Cổ Đông"
+   ],
+   "Huyện Thạch Thất": [
+    "Xã Tiến Xuân",
+    "Xã Bình Yên",
+    "Xã Thạch Hòa",
+    "Xã Tân Xã",
+    "Xã Hạ Bằng"
+   ]
+  },
+  "Xã Hoà Phú": {
+   "Huyện Chương Mỹ": [
+    "Xã Thượng Vực",
+    "Xã Hồng Phú",
+    "Xã Văn Võ",
+    "Xã Đồng Lạc",
+    "Xã Hòa Phú"
+   ],
+   "Huyện Thanh Oai": [
+    "Xã Kim Thư"
+   ]
+  },
+  "Xã Hoà Xá": {
+   "Huyện Ứng Hòa": [
+    "Xã Thái Hòa",
+    "Xã Hòa Phú",
+    "Xã Phù Lưu",
+    "Xã Bình Lưu Quang"
+   ]
+  },
+  "Xã Hoài Đức": {
+   "Quận Bắc Từ Liêm": [
+    "Phường Tây Tựu"
+   ],
+   "Huyện Đan Phượng": [
+    "Xã Tân Lập"
+   ],
+   "Huyện Hoài Đức": [
+    "Thị trấn Trạm Trôi",
+    "Xã Đức Thượng",
+    "Xã Di Trạch",
+    "Xã Đức Giang",
+    "Xã Kim Chung"
+   ]
+  },
+  "Xã Hát Môn": {
+   "Huyện Phúc Thọ": [
+    "Xã Hát Môn",
+    "Xã Thanh Đa",
+    "Xã Ngọc Tảo",
+    "Xã Tam Thuấn",
+    "Xã Tam Hiệp",
+    "Xã Hiệp Thuận",
+    "Xã Liên Hiệp"
+   ]
+  },
+  "Xã Hưng Đạo": {
+   "Huyện Quốc Oai": [
+    "Xã Đồng Quang",
+    "Xã Cộng Hòa",
+    "Xã Hưng Đạo"
+   ]
+  },
+  "Xã Hương Sơn": {
+   "Huyện Mỹ Đức": [
+    "Xã Vạn Tín",
+    "Xã Hương Sơn",
+    "Xã Hùng Tiến",
+    "Xã An Tiến"
+   ]
+  },
+  "Xã Hạ Bằng": {
+   "Huyện Quốc Oai": [
+    "Xã Phú Cát"
+   ],
+   "Huyện Thạch Thất": [
+    "Xã Bình Yên",
+    "Xã Cần Kiệm",
+    "Xã Tân Xã",
+    "Xã Hạ Bằng",
+    "Xã Đồng Trúc"
+   ]
+  },
+  "Xã Hồng Sơn": {
+   "Huyện Mỹ Đức": [
+    "Xã An Mỹ",
+    "Xã Hồng Sơn",
+    "Xã Lê Thanh",
+    "Xã Xuy Xá",
+    "Xã Phùng Xá",
+    "Xã Hợp Tiến"
+   ]
+  },
+  "Xã Hồng Vân": {
+   "Huyện Thanh Trì": [
+    "Xã Đông Mỹ"
+   ],
+   "Huyện Thường Tín": [
+    "Xã Ninh Sở",
+    "Xã Duyên Thái",
+    "Xã Hồng Vân",
+    "Xã Vân Tảo",
+    "Xã Liên Phương",
+    "Xã Hà Hồi"
+   ]
+  },
+  "Xã Kim Anh": {
+   "Huyện Sóc Sơn": [
+    "Xã Minh Trí",
+    "Xã Minh Phú",
+    "Xã Tân Dân"
+   ]
+  },
+  "Xã Kiều Phú": {
+   "Huyện Quốc Oai": [
+    "Xã Ngọc Liệp",
+    "Xã Ngọc Mỹ",
+    "Xã Tuyết Nghĩa",
+    "Xã Liệp Nghĩa",
+    "Xã Cấn Hữu"
+   ],
+   "Huyện Thạch Thất": [
+    "Xã Quang Trung"
+   ]
+  },
+  "Xã Liên Minh": {
+   "Huyện Mê Linh": [
+    "Xã Tiến Thịnh"
+   ],
+   "Huyện Đan Phượng": [
+    "Xã Trung Châu",
+    "Xã Thọ An",
+    "Xã Thọ Xuân",
+    "Xã Hồng Hà",
+    "Xã Phương Đình"
+   ]
+  },
+  "Xã Minh Châu": {
+   "Huyện Ba Vì": [
+    "Thị trấn Tây Đằng",
+    "Xã Minh Châu",
+    "Xã Chu Minh"
+   ]
+  },
+  "Xã Mê Linh": {
+   "Huyện Đông Anh": [
+    "Xã Đại Mạch"
+   ],
+   "Huyện Mê Linh": [
+    "Xã Đại Thịnh",
+    "Xã Mê Linh",
+    "Xã Văn Khê",
+    "Xã Tiền Phong",
+    "Xã Tráng Việt"
+   ],
+   "Huyện Đan Phượng": [
+    "Xã Hồng Hà",
+    "Xã Liên Hồng",
+    "Xã Liên Hà",
+    "Xã Liên Trung"
+   ]
+  },
+  "Xã Mỹ Đức": {
+   "Huyện Mỹ Đức": [
+    "Thị trấn Đại Nghĩa",
+    "Xã Phù Lưu Tế",
+    "Xã Đại Hưng",
+    "Xã Hợp Thanh",
+    "Xã An Phú"
+   ]
+  },
+  "Xã Nam Phù": {
+   "Huyện Thanh Trì": [
+    "Xã Yên Mỹ",
+    "Xã Ngũ Hiệp",
+    "Xã Duyên Hà",
+    "Xã Vạn Phúc",
+    "Xã Liên Ninh",
+    "Xã Đông Mỹ"
+   ],
+   "Huyện Thường Tín": [
+    "Xã Ninh Sở",
+    "Xã Duyên Thái"
+   ]
+  },
+  "Xã Ngọc Hồi": {
+   "Huyện Thanh Trì": [
+    "Xã Ngọc Hồi",
+    "Xã Đại áng",
+    "Xã Liên Ninh"
+   ],
+   "Huyện Thường Tín": [
+    "Xã Duyên Thái",
+    "Xã Khánh Hà"
+   ]
+  },
+  "Xã Nội Bài": {
+   "Huyện Sóc Sơn": [
+    "Xã Quang Tiến",
+    "Xã Hiền Ninh",
+    "Xã Mai Đình",
+    "Xã Thanh Xuân",
+    "Xã Phú Cường",
+    "Xã Phú Minh"
+   ]
+  },
+  "Xã Phù Đổng": {
+   "Huyện Gia Lâm": [
+    "Thị trấn Yên Viên",
+    "Xã Yên Thường",
+    "Xã Yên Viên",
+    "Xã Ninh Hiệp",
+    "Xã Thiên Đức",
+    "Xã Phù Đổng",
+    "Xã Cổ Bi",
+    "Xã Đặng Xá"
+   ]
+  },
+  "Xã Phú Cát": {
+   "Huyện Quốc Oai": [
+    "Xã Phú Cát",
+    "Xã Phú Mãn",
+    "Xã Hòa Thạch",
+    "Xã Đông Yên"
+   ]
+  },
+  "Xã Phú Nghĩa": {
+   "Huyện Chương Mỹ": [
+    "Xã Đông Sơn",
+    "Xã Đông Phương Yên",
+    "Xã Phú Nghĩa",
+    "Xã Trường Yên",
+    "Xã Thanh Bình",
+    "Xã Trung Hòa"
+   ]
+  },
+  "Xã Phú Xuyên": {
+   "Huyện Thường Tín": [
+    "Xã Tô Hiệu",
+    "Xã Văn Tự",
+    "Xã Vạn Nhất",
+    "Xã Minh Cường"
+   ],
+   "Huyện Phú Xuyên": [
+    "Thị trấn Phú Minh",
+    "Thị trấn Phú Xuyên",
+    "Xã Nam Tiến",
+    "Xã Hồng Thái",
+    "Xã Nam Phong",
+    "Xã Quang Hà"
+   ]
+  },
+  "Xã Phúc Lộc": {
+   "Huyện Phúc Thọ": [
+    "Xã Vân Phúc",
+    "Xã Nam Hà",
+    "Xã Xuân Đình",
+    "Xã Sen Phương",
+    "Xã Võng Xuyên"
+   ]
+  },
+  "Xã Phúc Sơn": {
+   "Huyện Mỹ Đức": [
+    "Xã Đồng Tâm",
+    "Xã Thượng Lâm",
+    "Xã Tuy Lai",
+    "Xã Phúc Lâm",
+    "Xã Mỹ Xuyên"
+   ]
+  },
+  "Xã Phúc Thịnh": {
+   "Huyện Đông Anh": [
+    "Thị trấn Đông Anh",
+    "Xã Xuân Nộn",
+    "Xã Bắc Hồng",
+    "Xã Nguyên Khê",
+    "Xã Nam Hồng",
+    "Xã Tiên Dương",
+    "Xã Vân Nội",
+    "Xã Vĩnh Ngọc"
+   ]
+  },
+  "Xã Phúc Thọ": {
+   "Huyện Phúc Thọ": [
+    "Thị trấn Phúc Thọ",
+    "Xã Tích Lộc",
+    "Xã Long Thượng",
+    "Xã Trạch Mỹ Lộc",
+    "Xã Phúc Hòa",
+    "Xã Phụng Thượng"
+   ]
+  },
+  "Xã Phượng Dực": {
+   "Huyện Phú Xuyên": [
+    "Xã Hồng Minh",
+    "Xã Phượng Dực",
+    "Xã Văn Hoàng",
+    "Xã Phú Túc",
+    "Xã Hoàng Long"
+   ]
+  },
+  "Xã Quang Minh": {
+   "Huyện Mê Linh": [
+    "Thị trấn Chi Đông",
+    "Xã Đại Thịnh",
+    "Xã Kim Hoa",
+    "Thị trấn Quang Minh",
+    "Xã Thanh Lâm",
+    "Xã Mê Linh",
+    "Xã Tiền Phong"
+   ]
+  },
+  "Xã Quảng Bị": {
+   "Huyện Chương Mỹ": [
+    "Xã Tốt Động",
+    "Xã Lam Điền",
+    "Xã Hợp Đồng",
+    "Xã Hoàng Diệu",
+    "Xã Quảng Bị"
+   ]
+  },
+  "Xã Quảng Oai": {
+   "Huyện Ba Vì": [
+    "Thị trấn Tây Đằng",
+    "Xã Chu Minh",
+    "Xã Đông Quang",
+    "Xã Tiên Phong",
+    "Xã Thụy An",
+    "Xã Cam Thượng"
+   ]
+  },
+  "Xã Quốc Oai": {
+   "Huyện Quốc Oai": [
+    "Thị trấn Quốc Oai",
+    "Xã Sài Sơn",
+    "Xã Phượng Sơn",
+    "Xã Ngọc Mỹ",
+    "Xã Thạch Thán"
+   ]
+  },
+  "Xã Suối Hai": {
+   "Huyện Ba Vì": [
+    "Xã Cẩm Lĩnh",
+    "Xã Thụy An",
+    "Xã Tản Lĩnh",
+    "Xã Ba Trại"
+   ]
+  },
+  "Xã Sóc Sơn": {
+   "Huyện Sóc Sơn": [
+    "Thị trấn Sóc Sơn",
+    "Xã Phù Linh",
+    "Xã Tân Minh",
+    "Xã Quang Tiến",
+    "Xã Tiên Dược",
+    "Xã Mai Đình",
+    "Xã Đông Xuân",
+    "Xã Phú Minh",
+    "Xã Phù Lỗ"
+   ]
+  },
+  "Xã Sơn Đồng": {
+   "Huyện Hoài Đức": [
+    "Xã Sơn Đồng",
+    "Xã Vân Canh",
+    "Xã Lại Yên",
+    "Xã Tiền Yên",
+    "Xã Song Phương",
+    "Xã An Khánh",
+    "Xã An Thượng",
+    "Xã Vân Côn"
+   ]
+  },
+  "Xã Tam Hưng": {
+   "Huyện Thanh Oai": [
+    "Xã Mỹ Hưng",
+    "Xã Tam Hưng",
+    "Xã Thanh Thùy",
+    "Xã Thanh Văn"
+   ]
+  },
+  "Xã Thanh Oai": {
+   "Huyện Thanh Oai": [
+    "Thị trấn Kim Bài",
+    "Xã Thanh Mai",
+    "Xã Đỗ Động",
+    "Xã Kim An",
+    "Xã Kim Thư",
+    "Xã Phương Trung"
+   ]
+  },
+  "Xã Thanh Trì": {
+   "Quận Hoàng Mai": [
+    "Phường Yên Sở"
+   ],
+   "Huyện Thanh Trì": [
+    "Thị trấn Văn Điển",
+    "Xã Tứ Hiệp",
+    "Xã Yên Mỹ",
+    "Xã Vĩnh Quỳnh",
+    "Xã Ngũ Hiệp",
+    "Xã Duyên Hà"
+   ]
+  },
+  "Xã Thiên Lộc": {
+   "Huyện Đông Anh": [
+    "Xã Kim Nỗ",
+    "Xã Kim Chung",
+    "Xã Đại Mạch",
+    "Xã Hải Bối",
+    "Xã Võng La"
+   ],
+   "Huyện Mê Linh": [
+    "Xã Tiền Phong"
+   ]
+  },
+  "Xã Thuận An": {
+   "Huyện Gia Lâm": [
+    "Xã Lệ Chi",
+    "Xã Đặng Xá",
+    "Xã Phú Sơn",
+    "Xã Dương Quang"
+   ]
+  },
+  "Xã Thư Lâm": {
+   "Huyện Đông Anh": [
+    "Thị trấn Đông Anh",
+    "Xã Xuân Nộn",
+    "Xã Thụy Lâm",
+    "Xã Nguyên Khê",
+    "Xã Vân Hà",
+    "Xã Uy Nỗ",
+    "Xã Liên Hà",
+    "Xã Việt Hùng",
+    "Xã Dục Tú"
+   ]
+  },
+  "Xã Thường Tín": {
+   "Huyện Thanh Trì": [
+    "Xã Đại áng"
+   ],
+   "Huyện Thường Tín": [
+    "Thị trấn Thường Tín",
+    "Xã Nhị Khê",
+    "Xã Khánh Hà",
+    "Xã Hòa Bình",
+    "Xã Văn Bình",
+    "Xã Hiền Giang",
+    "Xã Văn Phú",
+    "Xã Tiền Phong"
+   ]
+  },
+  "Xã Thượng Phúc": {
+   "Huyện Thường Tín": [
+    "Xã Nguyễn Trãi",
+    "Xã Quất Động",
+    "Xã Tân Minh",
+    "Xã Dũng Tiến",
+    "Xã Nghiêm Xuyên"
+   ]
+  },
+  "Xã Thạch Thất": {
+   "Huyện Thạch Thất": [
+    "Thị trấn Liên Quan",
+    "Xã Đại Đồng",
+    "Xã Cẩm Yên",
+    "Xã Lại Thượng",
+    "Xã Phú Kim",
+    "Xã Kim Quan"
+   ]
+  },
+  "Xã Tiến Thắng": {
+   "Huyện Mê Linh": [
+    "Xã Đại Thịnh",
+    "Xã Kim Hoa",
+    "Xã Thạch Đà",
+    "Xã Tiến Thắng",
+    "Xã Tự Lập",
+    "Xã Thanh Lâm",
+    "Xã Tam Đồng",
+    "Xã Văn Khê"
+   ]
+  },
+  "Xã Trung Giã": {
+   "Huyện Sóc Sơn": [
+    "Xã Bắc Sơn",
+    "Xã Hồng Kỳ",
+    "Xã Nam Sơn",
+    "Xã Trung Giã"
+   ]
+  },
+  "Xã Trần Phú": {
+   "Huyện Chương Mỹ": [
+    "Xã Tân Tiến",
+    "Xã Hoàng Văn Thụ",
+    "Xã Hữu Văn",
+    "Xã Mỹ Lương",
+    "Xã Trần Phú"
+   ],
+   "Huyện Mỹ Đức": [
+    "Xã Đồng Tâm"
+   ]
+  },
+  "Xã Tây Phương": {
+   "Huyện Quốc Oai": [
+    "Thị trấn Quốc Oai",
+    "Xã Phượng Sơn",
+    "Xã Ngọc Liệp"
+   ],
+   "Huyện Thạch Thất": [
+    "Xã Hương Ngải",
+    "Xã Lam Sơn",
+    "Xã Phùng Xá",
+    "Xã Thạch Xá",
+    "Xã Quang Trung"
+   ]
+  },
+  "Xã Vân Đình": {
+   "Huyện Ứng Hòa": [
+    "Thị trấn Vân Đình",
+    "Xã Cao Sơn Tiến",
+    "Xã Phương Tú",
+    "Xã Tảo Dương Văn"
+   ]
+  },
+  "Xã Vĩnh Thanh": {
+   "Huyện Đông Anh": [
+    "Xã Kim Nỗ",
+    "Xã Kim Chung",
+    "Xã Vĩnh Ngọc",
+    "Xã Hải Bối",
+    "Xã Xuân Canh",
+    "Xã Tàm Xá"
+   ]
+  },
+  "Xã Vật Lại": {
+   "Huyện Ba Vì": [
+    "Xã Phú Châu",
+    "Xã Thái Hòa",
+    "Xã Đồng Thái",
+    "Xã Phú Sơn",
+    "Xã Vật Lại"
+   ]
+  },
+  "Xã Xuân Mai": {
+   "Huyện Chương Mỹ": [
+    "Thị trấn Xuân Mai",
+    "Xã Thủy Xuân Tiên",
+    "Xã Tân Tiến",
+    "Xã Nam Phương Tiến"
+   ]
+  },
+  "Xã Yên Bài": {
+   "Huyện Ba Vì": [
+    "Xã Vân Hòa",
+    "Xã Yên Bài"
+   ],
+   "Huyện Thạch Thất": [
+    "Xã Thạch Hòa"
+   ]
+  },
+  "Xã Yên Lãng": {
+   "Huyện Mê Linh": [
+    "Xã Thạch Đà",
+    "Xã Liên Mạc",
+    "Xã Chu Phan",
+    "Xã Tiến Thịnh",
+    "Xã Văn Khê",
+    "Xã Hoàng Kim"
+   ],
+   "Huyện Đan Phượng": [
+    "Xã Trung Châu",
+    "Xã Thọ An",
+    "Xã Thọ Xuân",
+    "Xã Hồng Hà"
+   ]
+  },
+  "Xã Yên Xuân": {
+   "Huyện Quốc Oai": [
+    "Xã Đông Xuân"
+   ],
+   "Huyện Thạch Thất": [
+    "Xã Yên Trung",
+    "Xã Yên Bình",
+    "Xã Tiến Xuân",
+    "Xã Thạch Hòa"
+   ]
+  },
+  "Xã Ô Diên": {
+   "Quận Bắc Từ Liêm": [
+    "Phường Tây Tựu"
+   ],
+   "Huyện Đan Phượng": [
+    "Xã Hồng Hà",
+    "Xã Liên Hồng",
+    "Xã Liên Hà",
+    "Xã Hạ Mỗ",
+    "Xã Liên Trung",
+    "Xã Tân Hội",
+    "Xã Tân Lập"
+   ]
+  },
+  "Xã Đa Phúc": {
+   "Huyện Sóc Sơn": [
+    "Xã Tân Hưng",
+    "Xã Bắc Phú",
+    "Xã Việt Long",
+    "Xã Xuân Giang",
+    "Xã Đức Hòa",
+    "Xã Kim Lũ",
+    "Xã Xuân Thu"
+   ]
+  },
+  "Xã Đan Phượng": {
+   "Huyện Đan Phượng": [
+    "Thị trấn Phùng",
+    "Xã Thượng Mỗ",
+    "Xã Đan Phượng",
+    "Xã Đồng Tháp",
+    "Xã Song Phượng"
+   ]
+  },
+  "Xã Đoài Phương": {
+   "Thị xã Sơn Tây": [
+    "Xã Kim Sơn",
+    "Xã Sơn Đông",
+    "Xã Cổ Đông"
+   ]
+  },
+  "Xã Đông Anh": {
+   "Huyện Đông Anh": [
+    "Thị trấn Đông Anh",
+    "Xã Tiên Dương",
+    "Xã Uy Nỗ",
+    "Xã Liên Hà",
+    "Xã Việt Hùng",
+    "Xã Dục Tú",
+    "Xã Vĩnh Ngọc",
+    "Xã Cổ Loa",
+    "Xã Xuân Canh",
+    "Xã Tàm Xá",
+    "Xã Mai Lâm",
+    "Xã Đông Hội"
+   ]
+  },
+  "Xã Đại Thanh": {
+   "Huyện Thanh Trì": [
+    "Thị trấn Văn Điển",
+    "Xã Tả Thanh Oai",
+    "Xã Hữu Hòa",
+    "Xã Tam Hiệp",
+    "Xã Vĩnh Quỳnh"
+   ],
+   "Quận Hà Đông": [
+    "Phường Kiến Hưng"
+   ]
+  },
+  "Xã Đại Xuyên": {
+   "Huyện Phú Xuyên": [
+    "Xã Khai Thái",
+    "Xã Phúc Tiến",
+    "Xã Tri Thủy",
+    "Xã Đại Xuyên",
+    "Xã Bạch Hạ",
+    "Xã Quang Lãng",
+    "Xã Minh Tân"
+   ]
+  },
+  "Xã Ứng Hoà": {
+   "Huyện Ứng Hòa": [
+    "Xã Trung Tú",
+    "Xã Đồng Tân",
+    "Xã Minh Đức",
+    "Xã Trầm Lộng",
+    "Xã Kim Đường",
+    "Xã Đại Hùng",
+    "Xã Đông Lỗ",
+    "Xã Đại Cường"
+   ]
+  },
+  "Xã Ứng Thiên": {
+   "Huyện Ứng Hòa": [
+    "Xã Hoa Viên",
+    "Xã Quảng Phú Cầu",
+    "Xã Trường Thịnh",
+    "Xã Liên Bạt"
+   ]
+  },
+  "Phường Ba Đình": {
+   "Quận Ba Đình": [
+    "Phường Trúc Bạch",
+    "Phường Quán Thánh",
+    "Phường Ngọc Hà",
+    "Phường Điện Biên",
+    "Phường Đội Cấn",
+    "Phường Kim Mã"
+   ],
+   "Quận Hoàn Kiếm": [
+    "Phường Đồng Xuân",
+    "Phường Cửa Đông",
+    "Phường Cửa Nam"
+   ],
+   "Quận Tây Hồ": [
+    "Phường Thụy Khuê"
+   ]
+  },
+  "Phường Bạch Mai": {
+   "Quận Đống Đa": [
+    "Phường Phương Mai"
+   ],
+   "Quận Hai Bà Trưng": [
+    "Phường Lê Đại Hành",
+    "Phường Thanh Nhàn",
+    "Phường Bách Khoa",
+    "Phường Đồng Tâm",
+    "Phường Quỳnh Mai",
+    "Phường Bạch Mai",
+    "Phường Minh Khai",
+    "Phường Trương Định"
+   ]
+  },
+  "Phường Bồ Đề": {
+   "Quận Long Biên": [
+    "Phường Thượng Thanh",
+    "Phường Ngọc Thụy",
+    "Phường Đức Giang",
+    "Phường Gia Thụy",
+    "Phường Ngọc Lâm",
+    "Phường Bồ Đề",
+    "Phường Long Biên",
+    "Phường Phúc Đồng"
+   ]
+  },
+  "Phường Cầu Giấy": {
+   "Quận Cầu Giấy": [
+    "Phường Dịch Vọng",
+    "Phường Dịch Vọng Hậu",
+    "Phường Quan Hoa",
+    "Phường Yên Hòa"
+   ],
+   "Quận Nam Từ Liêm": [
+    "Phường Mỹ Đình 1",
+    "Phường Mỹ Đình 2"
+   ]
+  },
+  "Phường Cửa Nam": {
+   "Quận Hoàn Kiếm": [
+    "Phường Hàng Trống",
+    "Phường Cửa Nam",
+    "Phường Hàng Bông",
+    "Phường Tràng Tiền",
+    "Phường Trần Hưng Đạo",
+    "Phường Phan Chu Trinh",
+    "Phường Hàng Bài"
+   ],
+   "Quận Hai Bà Trưng": [
+    "Phường Nguyễn Du",
+    "Phường Phạm Đình Hổ"
+   ]
+  },
+  "Phường Dương Nội": {
+   "Quận Nam Từ Liêm": [
+    "Phường Đại Mỗ"
+   ],
+   "Quận Hà Đông": [
+    "Phường La Khê",
+    "Phường Phú La",
+    "Phường Yên Nghĩa",
+    "Phường Dương Nội"
+   ],
+   "Huyện Hoài Đức": [
+    "Xã La Phù"
+   ]
+  },
+  "Phường Giảng Võ": {
+   "Quận Ba Đình": [
+    "Phường Cống Vị",
+    "Phường Ngọc Khánh",
+    "Phường Kim Mã",
+    "Phường Giảng Võ",
+    "Phường Thành Công"
+   ],
+   "Quận Đống Đa": [
+    "Phường Cát Linh",
+    "Phường Láng Hạ"
+   ]
+  },
+  "Phường Hai Bà Trưng": {
+   "Quận Hai Bà Trưng": [
+    "Phường Nguyễn Du",
+    "Phường Bạch Đằng",
+    "Phường Phạm Đình Hổ",
+    "Phường Lê Đại Hành",
+    "Phường Đồng Nhân",
+    "Phường Phố Huế",
+    "Phường Thanh Nhàn"
+   ]
+  },
+  "Phường Hoàn Kiếm": {
+   "Quận Ba Đình": [
+    "Phường Điện Biên"
+   ],
+   "Quận Hoàn Kiếm": [
+    "Phường Đồng Xuân",
+    "Phường Hàng Mã",
+    "Phường Hàng Buồm",
+    "Phường Hàng Đào",
+    "Phường Hàng Bồ",
+    "Phường Cửa Đông",
+    "Phường Lý Thái Tổ",
+    "Phường Hàng Bạc",
+    "Phường Hàng Gai",
+    "Phường Hàng Trống",
+    "Phường Cửa Nam",
+    "Phường Hàng Bông",
+    "Phường Tràng Tiền"
+   ]
+  },
+  "Phường Hoàng Liệt": {
+   "Quận Hoàng Mai": [
+    "Phường Đại Kim",
+    "Phường Hoàng Liệt"
+   ],
+   "Huyện Thanh Trì": [
+    "Thị trấn Văn Điển",
+    "Xã Thanh Liệt",
+    "Xã Tam Hiệp"
+   ]
+  },
+  "Phường Hoàng Mai": {
+   "Quận Hoàng Mai": [
+    "Phường Vĩnh Hưng",
+    "Phường Tương Mai",
+    "Phường Tân Mai",
+    "Phường Hoàng Văn Thụ",
+    "Phường Giáp Bát",
+    "Phường Lĩnh Nam",
+    "Phường Thịnh Liệt",
+    "Phường Trần Phú",
+    "Phường Hoàng Liệt",
+    "Phường Yên Sở"
+   ]
+  },
+  "Phường Hà Đông": {
+   "Quận Nam Từ Liêm": [
+    "Phường Đại Mỗ"
+   ],
+   "Huyện Thanh Trì": [
+    "Xã Tân Triều"
+   ],
+   "Quận Hà Đông": [
+    "Phường Quang Trung",
+    "Phường Mộ Lao",
+    "Phường Văn Quán",
+    "Phường Vạn Phúc",
+    "Phường La Khê",
+    "Phường Phúc La",
+    "Phường Hà Cầu"
+   ]
+  },
+  "Phường Hồng Hà": {
+   "Quận Ba Đình": [
+    "Phường Phúc Xá"
+   ],
+   "Quận Hoàn Kiếm": [
+    "Phường Phúc Tân",
+    "Phường Chương Dương"
+   ],
+   "Quận Tây Hồ": [
+    "Phường Phú Thượng",
+    "Phường Nhật Tân",
+    "Phường Tứ Liên",
+    "Phường Quảng An",
+    "Phường Yên Phụ"
+   ],
+   "Quận Long Biên": [
+    "Phường Ngọc Thụy",
+    "Phường Bồ Đề"
+   ],
+   "Quận Hai Bà Trưng": [
+    "Phường Bạch Đằng",
+    "Phường Thanh Lương"
+   ]
+  },
+  "Phường Khương Đình": {
+   "Quận Hoàng Mai": [
+    "Phường Đại Kim"
+   ],
+   "Quận Thanh Xuân": [
+    "Phường Thượng Đình",
+    "Phường Khương Trung",
+    "Phường Thanh Xuân Trung",
+    "Phường Khương Đình",
+    "Phường Hạ Đình"
+   ],
+   "Huyện Thanh Trì": [
+    "Xã Tân Triều"
+   ]
+  },
+  "Phường Kim Liên": {
+   "Quận Đống Đa": [
+    "Phường Nam Đồng",
+    "Phường Quang Trung",
+    "Phường Trung Liệt",
+    "Phường Phương Liên Trung Tự",
+    "Phường Kim Liên",
+    "Phường Phương Mai",
+    "Phường Khương Thượng"
+   ]
+  },
+  "Phường Kiến Hưng": {
+   "Quận Hà Đông": [
+    "Phường Quang Trung",
+    "Phường Phú La",
+    "Phường Hà Cầu",
+    "Phường Kiến Hưng",
+    "Phường Phú Lương"
+   ]
+  },
+  "Phường Long Biên": {
+   "Quận Long Biên": [
+    "Phường Gia Thụy",
+    "Phường Bồ Đề",
+    "Phường Long Biên",
+    "Phường Thạch Bàn",
+    "Phường Phúc Đồng",
+    "Phường Cự Khối"
+   ],
+   "Huyện Gia Lâm": [
+    "Xã Bát Tràng"
+   ]
+  },
+  "Phường Láng": {
+   "Quận Ba Đình": [
+    "Phường Ngọc Khánh"
+   ],
+   "Quận Đống Đa": [
+    "Phường Láng Thượng",
+    "Phường Láng Hạ"
+   ]
+  },
+  "Phường Lĩnh Nam": {
+   "Quận Hai Bà Trưng": [
+    "Phường Thanh Lương"
+   ],
+   "Quận Hoàng Mai": [
+    "Phường Thanh Trì",
+    "Phường Lĩnh Nam",
+    "Phường Trần Phú",
+    "Phường Yên Sở"
+   ]
+  },
+  "Phường Nghĩa Đô": {
+   "Quận Tây Hồ": [
+    "Phường Xuân La"
+   ],
+   "Quận Cầu Giấy": [
+    "Phường Nghĩa Đô",
+    "Phường Nghĩa Tân",
+    "Phường Mai Dịch",
+    "Phường Dịch Vọng",
+    "Phường Dịch Vọng Hậu",
+    "Phường Quan Hoa"
+   ],
+   "Quận Bắc Từ Liêm": [
+    "Phường Xuân Tảo",
+    "Phường Cổ Nhuế 1"
+   ]
+  },
+  "Phường Ngọc Hà": {
+   "Quận Ba Đình": [
+    "Phường Vĩnh Phúc",
+    "Phường Cống Vị",
+    "Phường Liễu Giai",
+    "Phường Ngọc Hà",
+    "Phường Đội Cấn",
+    "Phường Ngọc Khánh",
+    "Phường Kim Mã"
+   ],
+   "Quận Cầu Giấy": [
+    "Phường Nghĩa Đô"
+   ]
+  },
+  "Phường Phú Diễn": {
+   "Quận Cầu Giấy": [
+    "Phường Mai Dịch"
+   ],
+   "Quận Bắc Từ Liêm": [
+    "Phường Cổ Nhuế 1",
+    "Phường Phú Diễn",
+    "Phường Phúc Diễn"
+   ]
+  },
+  "Phường Phú Lương": {
+   "Huyện Thanh Trì": [
+    "Xã Hữu Hòa"
+   ],
+   "Quận Hà Đông": [
+    "Phường Kiến Hưng",
+    "Phường Phú Lãm",
+    "Phường Phú Lương"
+   ],
+   "Huyện Thanh Oai": [
+    "Xã Cự Khê"
+   ]
+  },
+  "Phường Phú Thượng": {
+   "Quận Tây Hồ": [
+    "Phường Phú Thượng",
+    "Phường Xuân La"
+   ],
+   "Quận Bắc Từ Liêm": [
+    "Phường Đông Ngạc",
+    "Phường Xuân Đỉnh",
+    "Phường Xuân Tảo"
+   ]
+  },
+  "Phường Phúc Lợi": {
+   "Quận Long Biên": [
+    "Phường Giang Biên",
+    "Phường Việt Hưng",
+    "Phường Phúc Lợi",
+    "Phường Thạch Bàn",
+    "Phường Phúc Đồng"
+   ],
+   "Huyện Gia Lâm": [
+    "Xã Cổ Bi"
+   ]
+  },
+  "Phường Phương Liệt": {
+   "Quận Hoàng Mai": [
+    "Phường Định Công",
+    "Phường Thịnh Liệt"
+   ],
+   "Quận Thanh Xuân": [
+    "Phường Khương Trung",
+    "Phường Khương Mai",
+    "Phường Phương Liệt",
+    "Phường Khương Đình"
+   ]
+  },
+  "Phường Thanh Liệt": {
+   "Quận Hoàng Mai": [
+    "Phường Đại Kim"
+   ],
+   "Quận Thanh Xuân": [
+    "Phường Thanh Xuân Bắc",
+    "Phường Hạ Đình"
+   ],
+   "Huyện Thanh Trì": [
+    "Xã Tân Triều",
+    "Xã Thanh Liệt",
+    "Xã Tả Thanh Oai"
+   ],
+   "Quận Hà Đông": [
+    "Phường Văn Quán"
+   ]
+  },
+  "Phường Thanh Xuân": {
+   "Quận Cầu Giấy": [
+    "Phường Trung Hòa"
+   ],
+   "Quận Thanh Xuân": [
+    "Phường Nhân Chính",
+    "Phường Thượng Đình",
+    "Phường Thanh Xuân Trung",
+    "Phường Thanh Xuân Bắc"
+   ],
+   "Quận Nam Từ Liêm": [
+    "Phường Trung Văn"
+   ]
+  },
+  "Phường Thượng Cát": {
+   "Quận Bắc Từ Liêm": [
+    "Phường Thượng Cát",
+    "Phường Liên Mạc",
+    "Phường Thụy Phương",
+    "Phường Tây Tựu",
+    "Phường Minh Khai",
+    "Phường Cổ Nhuế 2"
+   ]
+  },
+  "Phường Tây Hồ": {
+   "Quận Tây Hồ": [
+    "Phường Phú Thượng",
+    "Phường Nhật Tân",
+    "Phường Tứ Liên",
+    "Phường Quảng An",
+    "Phường Xuân La",
+    "Phường Yên Phụ",
+    "Phường Bưởi",
+    "Phường Thụy Khuê"
+   ],
+   "Quận Cầu Giấy": [
+    "Phường Nghĩa Đô"
+   ]
+  },
+  "Phường Tây Mỗ": {
+   "Quận Nam Từ Liêm": [
+    "Phường Tây Mỗ",
+    "Phường Đại Mỗ"
+   ],
+   "Quận Hà Đông": [
+    "Phường Dương Nội"
+   ],
+   "Huyện Hoài Đức": [
+    "Xã An Khánh"
+   ]
+  },
+  "Phường Tây Tựu": {
+   "Quận Bắc Từ Liêm": [
+    "Phường Tây Tựu",
+    "Phường Minh Khai"
+   ],
+   "Huyện Hoài Đức": [
+    "Xã Kim Chung"
+   ]
+  },
+  "Phường Tương Mai": {
+   "Quận Hai Bà Trưng": [
+    "Phường Đồng Tâm",
+    "Phường Minh Khai",
+    "Phường Trương Định"
+   ],
+   "Quận Hoàng Mai": [
+    "Phường Vĩnh Hưng",
+    "Phường Mai Động",
+    "Phường Tương Mai",
+    "Phường Tân Mai",
+    "Phường Hoàng Văn Thụ",
+    "Phường Giáp Bát"
+   ],
+   "Quận Thanh Xuân": [
+    "Phường Phương Liệt"
+   ]
+  },
+  "Phường Từ Liêm": {
+   "Quận Cầu Giấy": [
+    "Phường Mai Dịch"
+   ],
+   "Quận Nam Từ Liêm": [
+    "Phường Cầu Diễn",
+    "Phường Mỹ Đình 1",
+    "Phường Mỹ Đình 2",
+    "Phường Mễ Trì",
+    "Phường Phú Đô"
+   ]
+  },
+  "Phường Việt Hưng": {
+   "Quận Long Biên": [
+    "Phường Thượng Thanh",
+    "Phường Giang Biên",
+    "Phường Đức Giang",
+    "Phường Việt Hưng",
+    "Phường Gia Thụy",
+    "Phường Phúc Lợi",
+    "Phường Phúc Đồng"
+   ]
+  },
+  "Phường Văn Miếu - Quốc Tử Giám": {
+   "Quận Ba Đình": [
+    "Phường Điện Biên"
+   ],
+   "Quận Hoàn Kiếm": [
+    "Phường Cửa Nam"
+   ],
+   "Quận Đống Đa": [
+    "Phường Văn Miếu Quốc Tử Giám",
+    "Phường Văn Chương",
+    "Phường Hàng Bột",
+    "Phường Khâm Thiên",
+    "Phường Thổ Quan",
+    "Phường Nam Đồng",
+    "Phường Phương Liên Trung Tự"
+   ],
+   "Quận Hai Bà Trưng": [
+    "Phường Nguyễn Du",
+    "Phường Lê Đại Hành"
+   ]
+  },
+  "Phường Vĩnh Hưng": {
+   "Quận Hai Bà Trưng": [
+    "Phường Vĩnh Tuy"
+   ],
+   "Quận Hoàng Mai": [
+    "Phường Thanh Trì",
+    "Phường Vĩnh Hưng",
+    "Phường Lĩnh Nam"
+   ]
+  },
+  "Phường Vĩnh Tuy": {
+   "Quận Hai Bà Trưng": [
+    "Phường Thanh Lương",
+    "Phường Vĩnh Tuy"
+   ],
+   "Quận Hoàng Mai": [
+    "Phường Vĩnh Hưng",
+    "Phường Mai Động"
+   ]
+  },
+  "Phường Xuân Phương": {
+   "Quận Nam Từ Liêm": [
+    "Phường Xuân Phương",
+    "Phường Phương Canh",
+    "Phường Tây Mỗ",
+    "Phường Đại Mỗ"
+   ],
+   "Quận Bắc Từ Liêm": [
+    "Phường Minh Khai",
+    "Phường Phúc Diễn"
+   ],
+   "Huyện Hoài Đức": [
+    "Xã Vân Canh"
+   ]
+  },
+  "Phường Xuân Đỉnh": {
+   "Quận Tây Hồ": [
+    "Phường Xuân La"
+   ],
+   "Quận Bắc Từ Liêm": [
+    "Phường Xuân Đỉnh",
+    "Phường Xuân Tảo",
+    "Phường Cổ Nhuế 1"
+   ]
+  },
+  "Phường Yên Hoà": {
+   "Quận Cầu Giấy": [
+    "Phường Yên Hòa",
+    "Phường Trung Hòa"
+   ],
+   "Quận Thanh Xuân": [
+    "Phường Nhân Chính"
+   ],
+   "Quận Nam Từ Liêm": [
+    "Phường Mễ Trì"
+   ]
+  },
+  "Phường Yên Nghĩa": {
+   "Quận Hà Đông": [
+    "Phường Yên Nghĩa",
+    "Phường Đồng Mai"
+   ]
+  },
+  "Phường Yên Sở": {
+   "Quận Hoàng Mai": [
+    "Phường Thịnh Liệt",
+    "Phường Trần Phú",
+    "Phường Hoàng Liệt",
+    "Phường Yên Sở"
+   ],
+   "Huyện Thanh Trì": [
+    "Xã Tứ Hiệp"
+   ]
+  },
+  "Phường Ô Chợ Dừa": {
+   "Quận Ba Đình": [
+    "Phường Điện Biên",
+    "Phường Thành Công"
+   ],
+   "Quận Đống Đa": [
+    "Phường Cát Linh",
+    "Phường Văn Miếu Quốc Tử Giám",
+    "Phường Ô Chợ Dừa",
+    "Phường Hàng Bột",
+    "Phường Trung Liệt"
+   ]
+  },
+  "Phường Đông Ngạc": {
+   "Quận Bắc Từ Liêm": [
+    "Phường Đông Ngạc",
+    "Phường Đức Thắng",
+    "Phường Thụy Phương",
+    "Phường Xuân Đỉnh",
+    "Phường Minh Khai",
+    "Phường Cổ Nhuế 2"
+   ]
+  },
+  "Phường Đại Mỗ": {
+   "Quận Cầu Giấy": [
+    "Phường Trung Hòa"
+   ],
+   "Quận Thanh Xuân": [
+    "Phường Nhân Chính"
+   ],
+   "Quận Nam Từ Liêm": [
+    "Phường Mễ Trì",
+    "Phường Phú Đô",
+    "Phường Đại Mỗ",
+    "Phường Trung Văn"
+   ],
+   "Quận Hà Đông": [
+    "Phường Mộ Lao",
+    "Phường Dương Nội"
+   ]
+  },
+  "Phường Định Công": {
+   "Quận Hoàng Mai": [
+    "Phường Định Công",
+    "Phường Đại Kim",
+    "Phường Giáp Bát",
+    "Phường Thịnh Liệt",
+    "Phường Hoàng Liệt"
+   ],
+   "Huyện Thanh Trì": [
+    "Xã Tân Triều",
+    "Xã Thanh Liệt"
+   ]
+  },
+  "Phường Đống Đa": {
+   "Quận Đống Đa": [
+    "Phường Ô Chợ Dừa",
+    "Phường Láng Hạ",
+    "Phường Nam Đồng",
+    "Phường Quang Trung",
+    "Phường Trung Liệt",
+    "Phường Thịnh Quang"
+   ]
+  }
+ },
+ "nguon_ten_cu": "vietnamadminunits (sapnhap.bando.com.vn + danhmuchanhchinh.gso.gov.vn), NQ 1685/NQ-UBTVQH15"
+}

@@ -1,0 +1,659 @@
+{
+ "slug": "son-la",
+ "ten": "Sơn La",
+ "ten_ngan": "Sơn La",
+ "ten_hanh_chinh": "Tỉnh Sơn La",
+ "metatitle": "Lắp Mạng FPT Sơn La – Giá Theo Phường, Đăng Ký Nhanh",
+ "mo_ta": "Bảng giá lắp mạng FPT Sơn La theo phường/xã mới. Internet từ 195.000đ/tháng, modem WiFi 6. Gọi/Zalo 0933 000 870.",
+ "khu_vuc_schema": {
+  "@type": "AdministrativeArea",
+  "name": "Tỉnh Sơn La"
+ },
+ "mac_dinh": "N51",
+ "nguon": "/bang-gia-fpt N51 · Sơn La (nhóm N51); tỉnh cũ theo vietnamadminunits; sinh bằng tools/tao-data.py",
+ "nhom": {
+  "N51": {
+   "ten": "Sơn La",
+   "tinh_cu": "Tỉnh Sơn La",
+   "gia": {
+    "SKY": 195000,
+    "SKY F1": 205000,
+    "SKY F2": 225000,
+    "SKY F3": 245000,
+    "COMBO GIGA V.VIP": 220000,
+    "COMBO SKY V.VIP": 239000,
+    "COMBO SKY F1 V.VIP": 259000,
+    "COMBO META V.VIP": 339000,
+    "FGAME": 235000,
+    "META": 305000,
+    "META F1": 325000,
+    "SpeedX1": 350000,
+    "SpeedX1 F1": 380000
+   },
+   "phuong_xa": [
+    "Phường Chiềng An",
+    "Phường Chiềng Cơi",
+    "Phường Chiềng Sinh",
+    "Phường Mộc Châu",
+    "Phường Mộc Sơn",
+    "Phường Thảo Nguyên",
+    "Phường Tô Hiệu",
+    "Phường Vân Sơn",
+    "Xã Bình Thuận",
+    "Xã Bó Sinh",
+    "Xã Bắc Yên",
+    "Xã Chiềng Hoa",
+    "Xã Chiềng Hặc",
+    "Xã Chiềng Khoong",
+    "Xã Chiềng Khương",
+    "Xã Chiềng La",
+    "Xã Chiềng Lao",
+    "Xã Chiềng Mai",
+    "Xã Chiềng Mung",
+    "Xã Chiềng Sung",
+    "Xã Chiềng Sơ",
+    "Xã Chiềng Sơn",
+    "Xã Chiềng Sại",
+    "Xã Co Mạ",
+    "Xã Gia Phù",
+    "Xã Huổi Một",
+    "Xã Kim Bon",
+    "Xã Long Hẹ",
+    "Xã Lóng Phiêng",
+    "Xã Lóng Sập",
+    "Xã Mai Sơn",
+    "Xã Muổi Nọi",
+    "Xã Mường Bang",
+    "Xã Mường Bám",
+    "Xã Mường Bú",
+    "Xã Mường Chanh",
+    "Xã Mường Chiên",
+    "Xã Mường Cơi",
+    "Xã Mường Giôn",
+    "Xã Mường Hung",
+    "Xã Mường Khiêng",
+    "Xã Mường La",
+    "Xã Mường Lèo",
+    "Xã Mường Lạn",
+    "Xã Mường Lầm",
+    "Xã Mường Sại",
+    "Xã Mường É",
+    "Xã Ngọc Chiến",
+    "Xã Nậm Lầu",
+    "Xã Nậm Ty",
+    "Xã Phiêng Cằm",
+    "Xã Phiêng Khoài",
+    "Xã Phiêng Pằn",
+    "Xã Phù Yên",
+    "Xã Púng Bánh",
+    "Xã Pắc Ngà",
+    "Xã Quỳnh Nhai",
+    "Xã Song Khủa",
+    "Xã Suối Tọ",
+    "Xã Sông Mã",
+    "Xã Sốp Cộp",
+    "Xã Thuận Châu",
+    "Xã Tà Hộc",
+    "Xã Tà Xùa",
+    "Xã Tân Phong",
+    "Xã Tân Yên",
+    "Xã Tô Múa",
+    "Xã Tường Hạ",
+    "Xã Tạ Khoa",
+    "Xã Vân Hồ",
+    "Xã Xuân Nha",
+    "Xã Xím Vàng",
+    "Xã Yên Châu",
+    "Xã Yên Sơn",
+    "Xã Đoàn Kết"
+   ]
+  }
+ },
+ "goi_bao_gia": [
+  "SpeedX1"
+ ],
+ "wifi7_bao_gia": true,
+ "thong_tin": {
+  "lap": "hen_lich",
+  "vung_chu": "Sơn La",
+  "an_tam_7": "Gọi báo giá",
+  "wifi7": "giữ module, Gọi báo giá",
+  "vung": "1 vùng"
+ },
+ "seo": {
+  "h2": "Lắp mạng FPT Sơn La: bảng giá theo phường, xã và cách đăng ký",
+  "tom_tat": "Lắp mạng FPT ở Sơn La có gói Internet Sky {GIA:SKY}/tháng, Combo Sky V.VIP {GIA:COMBO SKY V.VIP}/tháng, cùng một bảng giá ở cả 75 phường, xã. Khi đăng ký chỉ đóng phí hoà mạng 300.000đ, công lắp đặt không tính phí, không đặt cọc, có modem WiFi 6. Gọi hoặc nhắn Zalo 0933 000 870 để kiểm tra hạ tầng và hẹn lịch lắp.",
+  "mo_dau": "Khách ở Sơn La, Mộc Châu, Thuận Châu hay Sông Mã thường hỏi giá cước FPT ở phường, xã mình là bao nhiêu, đăng ký cần gì và bao lâu có mạng. Bài này tổng hợp giá từng gói, chi phí ban đầu, thủ tục và cách chọn gói, để anh/chị nắm rõ trước khi đăng ký lắp mạng FPT Sơn La.",
+  "gia_h3": "Giá lắp mạng FPT ở Sơn La bao nhiêu?",
+  "gia_intro": "Mọi phường, xã ở Sơn La dùng chung một bảng giá. Bảng dưới là cước tháng của các gói phổ biến theo bảng giá FPT Telecom hiện tại:",
+  "nhan_nhom": {},
+  "ghi_chu_gia": "Giá cập nhật 12/2026 theo bảng giá FPT Telecom, có thể thay đổi theo chương trình từng thời điểm. Nhà 1 trệt 3 lầu có thêm gói Internet Sky F3 {GIA:SKY F3}/tháng. Gói Sky An Tâm 7 tặng camera và gói Wi-Fi 7 SpeedX1 ở Sơn La hiện báo giá theo từng địa chỉ. Chọn đúng phường, xã ở bảng giá phía trên để xem đủ các gói tại địa chỉ của anh/chị.",
+  "phuong": [
+   "Tìm phường, xã của mình ở đâu?",
+   "Sơn La hiện có 75 đơn vị hành chính cấp xã, gồm 8 phường và 67 xã. Ô chọn phường ở bảng giá phía trên gồm các phường, xã thuộc TP. Sơn La, thị xã Mộc Châu và các huyện Thuận Châu, Sông Mã, Bắc Yên, Mường La, Yên Châu, Mai Sơn, Vân Hồ, Phù Yên, Quỳnh Nhai, Sốp Cộp cũ.",
+   "Ô chọn phường nhận cả tên cũ: gõ \"Sơn La\" sẽ ra các phường Chiềng An, Chiềng Cơi, Chiềng Sinh, Tô Hiệu. Không tìm thấy địa chỉ thì gọi hoặc nhắn Zalo {TEL}, em tra giúp."
+  ],
+  "faq": [
+   [
+    "Đăng ký lắp mạng FPT ở Sơn La bao lâu thì có mạng?",
+    "Sau khi anh/chị gọi hoặc nhắn Zalo {TEL} báo địa chỉ, em kiểm tra hạ tầng FPT tại phường, xã đó rồi hẹn lịch kỹ thuật đến khảo sát và lắp theo giờ anh/chị thuận tiện. Thời gian lắp tuỳ hạ tầng từng khu vực, từ phường Tô Hiệu, Chiềng Sinh, Mộc Châu đến các xã vùng núi; em báo rõ ngày lắp trước khi ký hợp đồng."
+   ],
+   [
+    "Ở Mộc Châu, Mai Sơn, Phù Yên có lắp được mạng FPT không?",
+    "Phường Mộc Châu và các xã Mai Sơn, Phù Yên, Sông Mã đều có trong bảng giá FPT, giá cước giống các phường ở trung tâm Sơn La. Homestay, nhà nghỉ ở Mộc Châu cần nhiều thiết bị dùng cùng lúc thì nên chọn Sky F1 hoặc Sky F2 có thêm WiFi Mesh. Nhà xa trục đường chính cần kỹ thuật khảo sát trước; anh/chị gọi hoặc nhắn Zalo {TEL} báo địa chỉ để em kiểm tra hạ tầng."
+   ],
+   [
+    "Ở chung cư tại Sơn La lắp mạng FPT như thế nào?",
+    "Anh/chị báo tên toà nhà để em kiểm tra toà nhà đã có hạ tầng FPT chưa. Lắp mạng ở chung cư áp dụng hình thức trả trước 6 tháng. Gọi hoặc nhắn Zalo {TEL} để em báo giá đúng gói tại toà nhà."
+   ]
+  ],
+  "ket": "Cần lắp mạng FPT ở Sơn La, từ Sơn La, Mộc Châu đến Thuận Châu, Sông Mã: gọi hoặc nhắn Zalo {TEL} để kiểm tra hạ tầng và được báo giá đúng địa chỉ, tư vấn miễn phí.",
+  "faq_ha_tang": "Các phường, xã có trong ô chọn phường ở bảng giá phía trên, từ Sơn La, Mộc Châu, Thuận Châu đến Sông Mã, Bắc Yên, Mường La, Yên Châu, đều đã có hạ tầng cáp quang FPT. Để biết chính xác tại nhà mình, anh/chị gọi hoặc nhắn Zalo {TEL} báo địa chỉ, em kiểm tra và hẹn khảo sát.",
+  "chon_goi": "Nhà trệt, phòng trọ dùng <strong>Internet Sky</strong> là đủ; nhà 1 trệt 1 lầu chọn <strong>Internet Sky F1</strong>, nhà 1 trệt 2 lầu chọn <strong>Sky F2</strong>, nhà 1 trệt 3 lầu chọn <strong>Sky F3</strong> để tầng nào cũng có sóng WiFi Mesh. Nhà có người xem bóng đá, phim, truyền hình thì Combo Sky V.VIP ({GIA:COMBO SKY V.VIP}/tháng) đã gồm FPT Play có Ngoại hạng Anh 2026/27. Game thủ chọn F-Game; quán cafe, cửa hàng, nhà nghỉ cần upload nhiều chọn dòng Meta có tốc độ tải lên 1 Gbps."
+ },
+ "ten_cu": {
+  "Phường Chiềng An": {
+   "Thành phố Sơn La": [
+    "Xã Chiềng Đen",
+    "Xã Chiềng Xôm",
+    "Phường Chiềng An"
+   ]
+  },
+  "Phường Chiềng Cơi": {
+   "Thành phố Sơn La": [
+    "Xã Chiềng Cọ",
+    "Phường Chiềng Cơi",
+    "Xã Hua La"
+   ]
+  },
+  "Phường Chiềng Sinh": {
+   "Thành phố Sơn La": [
+    "Xã Chiềng Ngần",
+    "Phường Chiềng Sinh"
+   ]
+  },
+  "Phường Mộc Châu": {
+   "Thị xã Mộc Châu": [
+    "Phường Mộc Lỵ",
+    "Xã Chiềng Hắc",
+    "Phường Mường Sang"
+   ]
+  },
+  "Phường Mộc Sơn": {
+   "Thị xã Mộc Châu": [
+    "Phường Mộc Sơn",
+    "Phường Đông Sang"
+   ]
+  },
+  "Phường Thảo Nguyên": {
+   "Thị xã Mộc Châu": [
+    "Phường Thảo Nguyên",
+    "Phường Cờ Đỏ"
+   ]
+  },
+  "Phường Tô Hiệu": {
+   "Thành phố Sơn La": [
+    "Phường Chiềng Lề",
+    "Phường Tô Hiệu",
+    "Phường Quyết Thắng",
+    "Phường Quyết Tâm"
+   ]
+  },
+  "Phường Vân Sơn": {
+   "Thị xã Mộc Châu": [
+    "Phường Bình Minh",
+    "Phường Vân Sơn"
+   ]
+  },
+  "Xã Bình Thuận": {
+   "Huyện Thuận Châu": [
+    "Xã Phổng Lái",
+    "Xã Chiềng Pha"
+   ]
+  },
+  "Xã Bó Sinh": {
+   "Huyện Sông Mã": [
+    "Xã Bó Sinh",
+    "Xã Pú Bẩu",
+    "Xã Chiềng En"
+   ]
+  },
+  "Xã Bắc Yên": {
+   "Huyện Bắc Yên": [
+    "Thị trấn Bắc Yên",
+    "Xã Phiêng Ban",
+    "Xã Song Pe",
+    "Xã Hồng Ngài"
+   ]
+  },
+  "Xã Chiềng Hoa": {
+   "Huyện Mường La": [
+    "Xã Chiềng Ân",
+    "Xã Chiềng Công",
+    "Xã Chiềng Hoa"
+   ]
+  },
+  "Xã Chiềng Hặc": {
+   "Huyện Yên Châu": [
+    "Xã Chiềng Hặc",
+    "Xã Mường Lựm",
+    "Xã Tú Nang"
+   ]
+  },
+  "Xã Chiềng Khoong": {
+   "Huyện Sông Mã": [
+    "Xã Chiềng Khoong",
+    "Xã Mường Cai"
+   ]
+  },
+  "Xã Chiềng Khương": {
+   "Huyện Sông Mã": [
+    "Xã Mường Sai",
+    "Xã Chiềng Khương"
+   ]
+  },
+  "Xã Chiềng La": {
+   "Huyện Thuận Châu": [
+    "Xã Chiềng La",
+    "Xã Chiềng Ngàm",
+    "Xã Nong Lay",
+    "Xã Tông Cọ"
+   ]
+  },
+  "Xã Chiềng Lao": {
+   "Huyện Mường La": [
+    "Xã Nậm Giôn",
+    "Xã Chiềng Lao",
+    "Xã Hua Trai"
+   ]
+  },
+  "Xã Chiềng Mai": {
+   "Huyện Mai Sơn": [
+    "Xã Chiềng Ban",
+    "Xã Chiềng Mai",
+    "Xã Chiềng Dong",
+    "Xã Chiềng Kheo",
+    "Xã Chiềng Ve"
+   ]
+  },
+  "Xã Chiềng Mung": {
+   "Huyện Mai Sơn": [
+    "Xã Mường Bằng",
+    "Xã Chiềng Mung",
+    "Xã Mường Bon"
+   ]
+  },
+  "Xã Chiềng Sung": {
+   "Huyện Mai Sơn": [
+    "Xã Chiềng Sung",
+    "Xã Chiềng Chăn"
+   ]
+  },
+  "Xã Chiềng Sơ": {
+   "Huyện Sông Mã": [
+    "Xã Yên Hưng",
+    "Xã Chiềng Sơ"
+   ]
+  },
+  "Xã Chiềng Sơn": {
+   "Thị xã Mộc Châu": [
+    "Xã Chiềng Sơn"
+   ],
+   "Huyện Vân Hồ": [
+    "Xã Chiềng Xuân"
+   ]
+  },
+  "Xã Chiềng Sại": {
+   "Huyện Bắc Yên": [
+    "Xã Phiêng Côn",
+    "Xã Chiềng Sại"
+   ]
+  },
+  "Xã Co Mạ": {
+   "Huyện Thuận Châu": [
+    "Xã Co Mạ",
+    "Xã Co Tòng",
+    "Xã Pá Lông"
+   ]
+  },
+  "Xã Gia Phù": {
+   "Huyện Phù Yên": [
+    "Xã Gia Phù",
+    "Xã Tường Phù",
+    "Xã Suối Bau",
+    "Xã Sập Xa"
+   ]
+  },
+  "Xã Huổi Một": {
+   "Huyện Sông Mã": [
+    "Xã Nậm Mằn",
+    "Xã Huổi Một"
+   ]
+  },
+  "Xã Kim Bon": {
+   "Huyện Phù Yên": [
+    "Xã Kim Bon",
+    "Xã Đá Đỏ"
+   ]
+  },
+  "Xã Long Hẹ": {
+   "Huyện Thuận Châu": [
+    "Xã é Tòng",
+    "Xã Long Hẹ"
+   ]
+  },
+  "Xã Lóng Phiêng": {
+   "Huyện Yên Châu": [
+    "Xã Lóng Phiêng",
+    "Xã Chiềng Tương"
+   ]
+  },
+  "Xã Lóng Sập": {
+   "Thị xã Mộc Châu": [
+    "Xã Chiềng Khừa",
+    "Xã Lóng Sập"
+   ]
+  },
+  "Xã Mai Sơn": {
+   "Huyện Mai Sơn": [
+    "Thị trấn Hát Lót",
+    "Xã Hát Lót",
+    "Xã Cò Nòi"
+   ]
+  },
+  "Xã Muổi Nọi": {
+   "Huyện Thuận Châu": [
+    "Xã Bon Phặng",
+    "Xã Muổi Nọi",
+    "Xã Bản Lầm"
+   ]
+  },
+  "Xã Mường Bang": {
+   "Huyện Phù Yên": [
+    "Xã Mường Lang",
+    "Xã Mường Do",
+    "Xã Mường Bang"
+   ]
+  },
+  "Xã Mường Bám": {
+   "Huyện Thuận Châu": [
+    "Xã Mường Bám"
+   ]
+  },
+  "Xã Mường Bú": {
+   "Huyện Mường La": [
+    "Xã Tạ Bú",
+    "Xã Mường Bú",
+    "Xã Mường Chùm"
+   ]
+  },
+  "Xã Mường Chanh": {
+   "Huyện Mai Sơn": [
+    "Xã Mường Chanh",
+    "Xã Chiềng Chung"
+   ]
+  },
+  "Xã Mường Chiên": {
+   "Huyện Quỳnh Nhai": [
+    "Xã Mường Chiên",
+    "Xã Cà Nàng",
+    "Xã Chiềng Khay"
+   ]
+  },
+  "Xã Mường Cơi": {
+   "Huyện Phù Yên": [
+    "Xã Mường Thải",
+    "Xã Mường Cơi",
+    "Xã Tân Lang"
+   ]
+  },
+  "Xã Mường Giôn": {
+   "Huyện Quỳnh Nhai": [
+    "Xã Mường Giôn",
+    "Xã Pá Ma Pha Khinh"
+   ]
+  },
+  "Xã Mường Hung": {
+   "Huyện Sông Mã": [
+    "Xã Chiềng Cang",
+    "Xã Mường Hung"
+   ]
+  },
+  "Xã Mường Khiêng": {
+   "Huyện Thuận Châu": [
+    "Xã Liệp Tè",
+    "Xã Mường Khiêng",
+    "Xã Bó Mười"
+   ]
+  },
+  "Xã Mường La": {
+   "Huyện Mường La": [
+    "Thị trấn Ít Ong",
+    "Xã Mường Trai",
+    "Xã Nậm Păm",
+    "Xã Chiềng Muôn",
+    "Xã Pi Toong",
+    "Xã Chiềng San"
+   ]
+  },
+  "Xã Mường Lèo": {
+   "Huyện Sốp Cộp": [
+    "Xã Mường Lèo"
+   ]
+  },
+  "Xã Mường Lạn": {
+   "Huyện Sốp Cộp": [
+    "Xã Mường Lạn"
+   ]
+  },
+  "Xã Mường Lầm": {
+   "Huyện Sông Mã": [
+    "Xã Mường Lầm",
+    "Xã Đứa Mòn"
+   ]
+  },
+  "Xã Mường Sại": {
+   "Huyện Quỳnh Nhai": [
+    "Xã Mường Sại",
+    "Xã Nặm Ét"
+   ]
+  },
+  "Xã Mường É": {
+   "Huyện Thuận Châu": [
+    "Xã Mường é",
+    "Xã Phổng Lập"
+   ]
+  },
+  "Xã Ngọc Chiến": {
+   "Huyện Mường La": [
+    "Xã Ngọc Chiến"
+   ]
+  },
+  "Xã Nậm Lầu": {
+   "Huyện Thuận Châu": [
+    "Xã Chiềng Bôm",
+    "Xã Púng Tra",
+    "Xã Nậm Lầu"
+   ]
+  },
+  "Xã Nậm Ty": {
+   "Huyện Sông Mã": [
+    "Xã Chiềng Phung",
+    "Xã Nậm Ty"
+   ]
+  },
+  "Xã Phiêng Cằm": {
+   "Huyện Mai Sơn": [
+    "Xã Chiềng Nơi",
+    "Xã Phiêng Cằm"
+   ]
+  },
+  "Xã Phiêng Khoài": {
+   "Huyện Yên Châu": [
+    "Xã Phiêng Khoài"
+   ]
+  },
+  "Xã Phiêng Pằn": {
+   "Huyện Mai Sơn": [
+    "Xã Chiềng Lương",
+    "Xã Phiêng Pằn",
+    "Xã Nà Ớt"
+   ]
+  },
+  "Xã Phù Yên": {
+   "Huyện Phù Yên": [
+    "Thị trấn Quang Huy",
+    "Xã Huy Thượng",
+    "Xã Huy Hạ",
+    "Xã Huy Tân",
+    "Xã Huy Tường"
+   ]
+  },
+  "Xã Púng Bánh": {
+   "Huyện Sốp Cộp": [
+    "Xã Sam Kha",
+    "Xã Púng Bánh",
+    "Xã Dồm Cang"
+   ]
+  },
+  "Xã Pắc Ngà": {
+   "Huyện Bắc Yên": [
+    "Xã Pắc Ngà",
+    "Xã Chim Vàn"
+   ]
+  },
+  "Xã Quỳnh Nhai": {
+   "Huyện Quỳnh Nhai": [
+    "Xã Chiềng Ơn",
+    "Thị trấn Mường Giàng",
+    "Xã Chiềng Bằng",
+    "Xã Chiềng Khoang"
+   ]
+  },
+  "Xã Song Khủa": {
+   "Huyện Vân Hồ": [
+    "Xã Song Khủa",
+    "Xã Liên Hòa",
+    "Xã Mường Tè",
+    "Xã Quang Minh"
+   ]
+  },
+  "Xã Suối Tọ": {
+   "Huyện Phù Yên": [
+    "Xã Suối Tọ"
+   ]
+  },
+  "Xã Sông Mã": {
+   "Huyện Sông Mã": [
+    "Thị trấn Sông Mã",
+    "Xã Nà Nghịu"
+   ]
+  },
+  "Xã Sốp Cộp": {
+   "Huyện Sốp Cộp": [
+    "Xã Sốp Cộp",
+    "Xã Nậm Lạnh",
+    "Xã Mường Và"
+   ]
+  },
+  "Xã Thuận Châu": {
+   "Huyện Thuận Châu": [
+    "Thị trấn Thuận Châu",
+    "Xã Phổng Ly",
+    "Xã Thôm Mòn",
+    "Xã Tông Lạnh",
+    "Xã Chiềng Pấc"
+   ]
+  },
+  "Xã Tà Hộc": {
+   "Huyện Mai Sơn": [
+    "Xã Nà Bó",
+    "Xã Tà Hộc"
+   ]
+  },
+  "Xã Tà Xùa": {
+   "Huyện Bắc Yên": [
+    "Xã Tà Xùa",
+    "Xã Háng Đồng",
+    "Xã Làng Chếu"
+   ]
+  },
+  "Xã Tân Phong": {
+   "Huyện Phù Yên": [
+    "Xã Tân Phong",
+    "Xã Nam Phong",
+    "Xã Bắc Phong"
+   ]
+  },
+  "Xã Tân Yên": {
+   "Thị xã Mộc Châu": [
+    "Xã Tân Yên"
+   ]
+  },
+  "Xã Tô Múa": {
+   "Huyện Vân Hồ": [
+    "Xã Suối Bàng",
+    "Xã Tô Múa",
+    "Xã Chiềng Khoa"
+   ]
+  },
+  "Xã Tường Hạ": {
+   "Huyện Phù Yên": [
+    "Xã Tường Thượng",
+    "Xã Tường Tiến",
+    "Xã Tường Phong",
+    "Xã Tường Hạ"
+   ]
+  },
+  "Xã Tạ Khoa": {
+   "Huyện Bắc Yên": [
+    "Xã Mường Khoa",
+    "Xã Tạ Khoa",
+    "Xã Hua Nhàn"
+   ]
+  },
+  "Xã Vân Hồ": {
+   "Huyện Vân Hồ": [
+    "Xã Mường Men",
+    "Xã Vân Hồ",
+    "Xã Lóng Luông",
+    "Xã Chiềng Yên"
+   ]
+  },
+  "Xã Xuân Nha": {
+   "Huyện Vân Hồ": [
+    "Xã Xuân Nha",
+    "Xã Tân Xuân"
+   ]
+  },
+  "Xã Xím Vàng": {
+   "Huyện Bắc Yên": [
+    "Xã Hang Chú",
+    "Xã Xím Vàng"
+   ]
+  },
+  "Xã Yên Châu": {
+   "Huyện Yên Châu": [
+    "Xã Chiềng Đông",
+    "Xã Sặp Vạt",
+    "Xã Chiềng Sàng",
+    "Xã Chiềng Pằn",
+    "Thị trấn Yên Châu",
+    "Xã Chiềng Khoi"
+   ]
+  },
+  "Xã Yên Sơn": {
+   "Huyện Yên Châu": [
+    "Xã Chiềng On",
+    "Xã Yên Sơn"
+   ]
+  },
+  "Xã Đoàn Kết": {
+   "Thị xã Mộc Châu": [
+    "Xã Đoàn Kết",
+    "Xã Chiềng Chung"
+   ]
+  }
+ },
+ "nguon_ten_cu": "vietnamadminunits (sapnhap.bando.com.vn + danhmuchanhchinh.gso.gov.vn), NQ 1685/NQ-UBTVQH15"
+}

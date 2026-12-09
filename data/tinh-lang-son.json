@@ -1,0 +1,614 @@
+{
+ "slug": "lang-son",
+ "ten": "Lạng Sơn",
+ "ten_ngan": "Lạng Sơn",
+ "ten_hanh_chinh": "Tỉnh Lạng Sơn",
+ "metatitle": "Lắp Mạng FPT Lạng Sơn – Giá Theo Phường, Đăng Ký Nhanh",
+ "mo_ta": "Bảng giá lắp mạng FPT Lạng Sơn theo phường/xã mới. Internet từ 195.000đ/tháng, modem WiFi 6. Gọi/Zalo 0933 000 870.",
+ "khu_vuc_schema": {
+  "@type": "AdministrativeArea",
+  "name": "Tỉnh Lạng Sơn"
+ },
+ "mac_dinh": "N49",
+ "nguon": "/bang-gia-fpt N49 · Lạng Sơn (nhóm N49); tỉnh cũ theo vietnamadminunits; sinh bằng tools/tao-data.py",
+ "nhom": {
+  "N49": {
+   "ten": "Lạng Sơn",
+   "tinh_cu": "Tỉnh Lạng Sơn",
+   "gia": {
+    "SKY": 195000,
+    "SKY F1": 205000,
+    "SKY F2": 225000,
+    "SKY F3": 245000,
+    "COMBO GIGA V.VIP": 220000,
+    "COMBO SKY V.VIP": 239000,
+    "COMBO SKY F1 V.VIP": 259000,
+    "COMBO META V.VIP": 339000,
+    "FGAME": 235000,
+    "META": 295000,
+    "META F1": 315000,
+    "SpeedX1": 350000,
+    "SpeedX1 F1": 380000
+   },
+   "phuong_xa": [
+    "Phường Kỳ Lừa",
+    "Phường Lương Văn Tri",
+    "Phường Tam Thanh",
+    "Phường Đông Kinh",
+    "Xã Ba Sơn",
+    "Xã Bình Gia",
+    "Xã Bắc Sơn",
+    "Xã Bằng Mạc",
+    "Xã Cai Kinh",
+    "Xã Cao Lộc",
+    "Xã Chi Lăng",
+    "Xã Chiến Thắng",
+    "Xã Châu Sơn",
+    "Xã Công Sơn",
+    "Xã Hoa Thám",
+    "Xã Hoàng Văn Thụ",
+    "Xã Hưng Vũ",
+    "Xã Hồng Phong",
+    "Xã Hội Hoan",
+    "Xã Hữu Liên",
+    "Xã Hữu Lũng",
+    "Xã Khuất Xá",
+    "Xã Kháng Chiến",
+    "Xã Khánh Khê",
+    "Xã Kiên Mộc",
+    "Xã Lộc Bình",
+    "Xã Lợi Bác",
+    "Xã Mẫu Sơn",
+    "Xã Na Dương",
+    "Xã Na Sầm",
+    "Xã Nhân Lý",
+    "Xã Nhất Hoà",
+    "Xã Quan Sơn",
+    "Xã Quý Hoà",
+    "Xã Quốc Khánh",
+    "Xã Quốc Việt",
+    "Xã Thiện Hoà",
+    "Xã Thiện Long",
+    "Xã Thiện Thuật",
+    "Xã Thiện Tân",
+    "Xã Thuỵ Hùng",
+    "Xã Thái Bình",
+    "Xã Thất Khê",
+    "Xã Thống Nhất",
+    "Xã Tri Lễ",
+    "Xã Tràng Định",
+    "Xã Tuấn Sơn",
+    "Xã Tân Thành",
+    "Xã Tân Tiến",
+    "Xã Tân Tri",
+    "Xã Tân Văn",
+    "Xã Tân Đoàn",
+    "Xã Vân Nham",
+    "Xã Văn Lãng",
+    "Xã Văn Quan",
+    "Xã Vũ Lăng",
+    "Xã Vũ Lễ",
+    "Xã Vạn Linh",
+    "Xã Xuân Dương",
+    "Xã Yên Bình",
+    "Xã Yên Phúc",
+    "Xã Điềm He",
+    "Xã Đoàn Kết",
+    "Xã Đình Lập",
+    "Xã Đồng Đăng"
+   ]
+  }
+ },
+ "goi_bao_gia": [
+  "SpeedX1"
+ ],
+ "wifi7_bao_gia": true,
+ "thong_tin": {
+  "lap": "hen_lich",
+  "vung_chu": "Lạng Sơn",
+  "an_tam_7": "Gọi báo giá",
+  "wifi7": "giữ module, Gọi báo giá",
+  "vung": "1 vùng"
+ },
+ "seo": {
+  "h2": "Lắp mạng FPT Lạng Sơn: bảng giá theo phường, xã và cách đăng ký",
+  "tom_tat": "Lắp mạng FPT ở Lạng Sơn có gói Internet Sky {GIA:SKY}/tháng, Combo Sky V.VIP {GIA:COMBO SKY V.VIP}/tháng, cùng một bảng giá ở cả 65 phường, xã. Khi đăng ký chỉ đóng phí hoà mạng 300.000đ, công lắp đặt không tính phí, không đặt cọc, có modem WiFi 6. Gọi hoặc nhắn Zalo 0933 000 870 để kiểm tra hạ tầng và hẹn lịch lắp.",
+  "mo_dau": "Khách ở Lạng Sơn, Cao Lộc, Bình Gia hay Bắc Sơn thường hỏi giá cước FPT ở phường, xã mình là bao nhiêu, đăng ký cần gì và bao lâu có mạng. Bài này tổng hợp giá từng gói, chi phí ban đầu, thủ tục và cách chọn gói, để anh/chị nắm rõ trước khi đăng ký lắp mạng FPT Lạng Sơn.",
+  "gia_h3": "Giá lắp mạng FPT ở Lạng Sơn bao nhiêu?",
+  "gia_intro": "Mọi phường, xã ở Lạng Sơn dùng chung một bảng giá. Bảng dưới là cước tháng của các gói phổ biến theo bảng giá FPT Telecom hiện tại:",
+  "nhan_nhom": {},
+  "ghi_chu_gia": "Giá cập nhật 12/2026 theo bảng giá FPT Telecom, có thể thay đổi theo chương trình từng thời điểm. Nhà 1 trệt 3 lầu có thêm gói Internet Sky F3 {GIA:SKY F3}/tháng. Gói Sky An Tâm 7 tặng camera và gói Wi-Fi 7 SpeedX1 ở Lạng Sơn hiện báo giá theo từng địa chỉ. Chọn đúng phường, xã ở bảng giá phía trên để xem đủ các gói tại địa chỉ của anh/chị.",
+  "phuong": [
+   "Tìm phường, xã của mình ở đâu?",
+   "Lạng Sơn hiện có 65 đơn vị hành chính cấp xã, gồm 4 phường và 61 xã. Ô chọn phường ở bảng giá phía trên gồm các phường, xã thuộc TP. Lạng Sơn và các huyện Cao Lộc, Bình Gia, Bắc Sơn, Chi Lăng, Hữu Lũng, Đình Lập, Văn Lãng, Lộc Bình, Tràng Định, Văn Quan cũ.",
+   "Ô chọn phường nhận cả tên cũ: gõ \"Lạng Sơn\" sẽ ra các phường Kỳ Lừa, Lương Văn Tri, Tam Thanh, Đông Kinh. Không tìm thấy địa chỉ thì gọi hoặc nhắn Zalo {TEL}, em tra giúp."
+  ],
+  "faq": [
+   [
+    "Đăng ký lắp mạng FPT ở Lạng Sơn bao lâu thì có mạng?",
+    "Sau khi anh/chị gọi hoặc nhắn Zalo {TEL} báo địa chỉ, em kiểm tra hạ tầng FPT tại phường, xã đó rồi hẹn lịch kỹ thuật đến khảo sát và lắp theo giờ anh/chị thuận tiện. Thời gian lắp tuỳ hạ tầng từng khu vực, từ phường Đông Kinh, Kỳ Lừa, Lương Văn Tri, Tam Thanh đến các xã vùng núi; em báo rõ ngày lắp trước khi ký hợp đồng."
+   ],
+   [
+    "Ở Đồng Đăng, Hữu Lũng, Lộc Bình có lắp được mạng FPT không?",
+    "Các xã Đồng Đăng, Hữu Lũng, Chi Lăng, Lộc Bình đều có trong bảng giá FPT, giá cước giống các phường ở trung tâm tỉnh. Nhà ở vùng cao, xa trục đường chính thì cần kỹ thuật khảo sát trước. Anh/chị gọi hoặc nhắn Zalo {TEL} báo thôn, bản để em kiểm tra hạ tầng và hẹn lịch."
+   ],
+   [
+    "Ở chung cư tại Lạng Sơn lắp mạng FPT như thế nào?",
+    "Anh/chị báo tên toà nhà để em kiểm tra toà nhà đã có hạ tầng FPT chưa. Lắp mạng ở chung cư áp dụng hình thức trả trước 6 tháng. Gọi hoặc nhắn Zalo {TEL} để em báo giá đúng gói tại toà nhà."
+   ]
+  ],
+  "ket": "Cần lắp mạng FPT ở Lạng Sơn, từ Lạng Sơn, Cao Lộc đến Bình Gia, Bắc Sơn: gọi hoặc nhắn Zalo {TEL} để kiểm tra hạ tầng và được báo giá đúng địa chỉ, tư vấn miễn phí.",
+  "faq_ha_tang": "Các phường, xã có trong ô chọn phường ở bảng giá phía trên, từ Lạng Sơn, Cao Lộc, Bình Gia đến Bắc Sơn, Chi Lăng, Hữu Lũng, Đình Lập, đều đã có hạ tầng cáp quang FPT. Để biết chính xác tại nhà mình, anh/chị gọi hoặc nhắn Zalo {TEL} báo địa chỉ, em kiểm tra và hẹn khảo sát.",
+  "chon_goi": "Nhà trệt, phòng trọ dùng <strong>Internet Sky</strong> là đủ; nhà 1 trệt 1 lầu chọn <strong>Internet Sky F1</strong>, nhà 1 trệt 2 lầu chọn <strong>Sky F2</strong>, nhà 1 trệt 3 lầu chọn <strong>Sky F3</strong> để tầng nào cũng có sóng WiFi Mesh. Nhà có người xem bóng đá, phim, truyền hình thì Combo Sky V.VIP ({GIA:COMBO SKY V.VIP}/tháng) đã gồm FPT Play có Ngoại hạng Anh 2026/27. Game thủ chọn F-Game; quán cafe, cửa hàng, nhà nghỉ cần upload nhiều chọn dòng Meta có tốc độ tải lên 1 Gbps."
+ },
+ "ten_cu": {
+  "Phường Kỳ Lừa": {
+   "Thành phố Lạng Sơn": [
+    "Phường Hoàng Văn Thụ"
+   ],
+   "Huyện Cao Lộc": [
+    "Thị trấn Cao Lộc",
+    "Xã Hợp Thành",
+    "Xã Gia Cát",
+    "Xã Tân Liên"
+   ]
+  },
+  "Phường Lương Văn Tri": {
+   "Thành phố Lạng Sơn": [
+    "Phường Chi Lăng",
+    "Xã Quảng Lạc"
+   ]
+  },
+  "Phường Tam Thanh": {
+   "Thành phố Lạng Sơn": [
+    "Phường Tam Thanh",
+    "Xã Hoàng Đồng"
+   ]
+  },
+  "Phường Đông Kinh": {
+   "Thành phố Lạng Sơn": [
+    "Phường Vĩnh Trại",
+    "Phường Đông Kinh",
+    "Xã Mai Pha"
+   ],
+   "Huyện Cao Lộc": [
+    "Xã Yên Trạch"
+   ]
+  },
+  "Xã Ba Sơn": {
+   "Huyện Cao Lộc": [
+    "Xã Cao Lâu",
+    "Xã Xuất Lễ",
+    "Xã Mẫu Sơn"
+   ]
+  },
+  "Xã Bình Gia": {
+   "Huyện Bình Gia": [
+    "Xã Hoàng Văn Thụ",
+    "Xã Mông Ân",
+    "Thị trấn Bình Gia"
+   ]
+  },
+  "Xã Bắc Sơn": {
+   "Huyện Bắc Sơn": [
+    "Thị trấn Bắc Sơn",
+    "Xã Long Đống",
+    "Xã Bắc Quỳnh"
+   ]
+  },
+  "Xã Bằng Mạc": {
+   "Huyện Chi Lăng": [
+    "Xã Gia Lộc",
+    "Xã Bằng Hữu",
+    "Xã Thượng Cường",
+    "Xã Bằng Mạc"
+   ]
+  },
+  "Xã Cai Kinh": {
+   "Huyện Hữu Lũng": [
+    "Xã Yên Sơn",
+    "Xã Yên Vượng",
+    "Xã Cai Kinh"
+   ]
+  },
+  "Xã Cao Lộc": {
+   "Huyện Cao Lộc": [
+    "Xã Thanh Lòa",
+    "Xã Thạch Đạn",
+    "Xã Lộc Yên"
+   ]
+  },
+  "Xã Chi Lăng": {
+   "Huyện Chi Lăng": [
+    "Thị trấn Đồng Mỏ",
+    "Thị trấn Chi Lăng",
+    "Xã Chi Lăng"
+   ]
+  },
+  "Xã Chiến Thắng": {
+   "Huyện Chi Lăng": [
+    "Xã Vân An",
+    "Xã Vân Thủy",
+    "Xã Chiến Thắng",
+    "Xã Liên Sơn"
+   ]
+  },
+  "Xã Châu Sơn": {
+   "Huyện Đình Lập": [
+    "Xã Kiên Mộc",
+    "Xã Cường Lợi",
+    "Xã Châu Sơn",
+    "Xã Đồng Thắng",
+    "Xã Bắc Lãng"
+   ]
+  },
+  "Xã Công Sơn": {
+   "Huyện Cao Lộc": [
+    "Xã Hải Yến",
+    "Xã Hòa Cư",
+    "Xã Công Sơn"
+   ]
+  },
+  "Xã Hoa Thám": {
+   "Huyện Bình Gia": [
+    "Xã Hưng Đạo",
+    "Xã Hoa Thám"
+   ]
+  },
+  "Xã Hoàng Văn Thụ": {
+   "Huyện Văn Lãng": [
+    "Xã Tân Thanh",
+    "Xã Tân Mỹ",
+    "Xã Hồng Thái",
+    "Xã Hoàng Văn Thụ",
+    "Xã Nhạc Kỳ"
+   ]
+  },
+  "Xã Hưng Vũ": {
+   "Huyện Bắc Sơn": [
+    "Xã Hưng Vũ",
+    "Xã Trấn Yên"
+   ]
+  },
+  "Xã Hồng Phong": {
+   "Huyện Bình Gia": [
+    "Xã Hồng Phong",
+    "Xã Minh Khai"
+   ]
+  },
+  "Xã Hội Hoan": {
+   "Huyện Văn Lãng": [
+    "Xã Hội Hoan",
+    "Xã Gia Miễn"
+   ]
+  },
+  "Xã Hữu Liên": {
+   "Huyện Hữu Lũng": [
+    "Xã Hữu Liên",
+    "Xã Yên Thịnh"
+   ]
+  },
+  "Xã Hữu Lũng": {
+   "Huyện Hữu Lũng": [
+    "Thị trấn Hữu Lũng",
+    "Xã Đồng Tân",
+    "Xã Hồ Sơn"
+   ]
+  },
+  "Xã Khuất Xá": {
+   "Huyện Lộc Bình": [
+    "Xã Tam Gia",
+    "Xã Khuất Xá"
+   ]
+  },
+  "Xã Kháng Chiến": {
+   "Huyện Tràng Định": [
+    "Xã Tân Minh",
+    "Xã Trung Thành",
+    "Xã Kháng Chiến"
+   ]
+  },
+  "Xã Khánh Khê": {
+   "Huyện Cao Lộc": [
+    "Xã Bình Trung",
+    "Xã Xuân Long"
+   ],
+   "Huyện Văn Quan": [
+    "Xã Khánh Khê"
+   ]
+  },
+  "Xã Kiên Mộc": {
+   "Huyện Đình Lập": [
+    "Xã Bắc Xa",
+    "Xã Bính Xá",
+    "Xã Kiên Mộc"
+   ]
+  },
+  "Xã Lộc Bình": {
+   "Huyện Lộc Bình": [
+    "Thị trấn Lộc Bình",
+    "Xã Khánh Xuân",
+    "Xã Hữu Khánh",
+    "Xã Đồng Bục"
+   ]
+  },
+  "Xã Lợi Bác": {
+   "Huyện Lộc Bình": [
+    "Xã Sàn Viên",
+    "Xã Lợi Bác"
+   ]
+  },
+  "Xã Mẫu Sơn": {
+   "Huyện Lộc Bình": [
+    "Xã Mẫu Sơn",
+    "Xã Yên Khoái",
+    "Xã Tú Mịch"
+   ]
+  },
+  "Xã Na Dương": {
+   "Huyện Lộc Bình": [
+    "Thị trấn Na Dương",
+    "Xã Tú Đoạn",
+    "Xã Đông Quan"
+   ]
+  },
+  "Xã Na Sầm": {
+   "Huyện Văn Lãng": [
+    "Thị trấn Na Sầm",
+    "Xã Bắc Hùng",
+    "Xã Hoàng Việt"
+   ]
+  },
+  "Xã Nhân Lý": {
+   "Huyện Chi Lăng": [
+    "Xã Bắc Thủy",
+    "Xã Mai Sao",
+    "Xã Nhân Lý",
+    "Xã Lâm Sơn"
+   ]
+  },
+  "Xã Nhất Hoà": {
+   "Huyện Bắc Sơn": [
+    "Xã Nhất Hòa",
+    "Xã Tân Thành",
+    "Xã Nhất Tiến"
+   ]
+  },
+  "Xã Quan Sơn": {
+   "Huyện Chi Lăng": [
+    "Xã Hữu Kiên",
+    "Xã Quan Sơn"
+   ]
+  },
+  "Xã Quý Hoà": {
+   "Huyện Bình Gia": [
+    "Xã Vĩnh Yên",
+    "Xã Quý Hòa"
+   ]
+  },
+  "Xã Quốc Khánh": {
+   "Huyện Tràng Định": [
+    "Xã Quốc Khánh",
+    "Xã Tri Phương",
+    "Xã Đội Cấn"
+   ]
+  },
+  "Xã Quốc Việt": {
+   "Huyện Tràng Định": [
+    "Xã Đào Viên",
+    "Xã Quốc Việt"
+   ]
+  },
+  "Xã Thiện Hoà": {
+   "Huyện Bình Gia": [
+    "Xã Yên Lỗ",
+    "Xã Thiện Hòa"
+   ]
+  },
+  "Xã Thiện Long": {
+   "Huyện Bình Gia": [
+    "Xã Thiện Long",
+    "Xã Hòa Bình",
+    "Xã Tân Hòa"
+   ]
+  },
+  "Xã Thiện Thuật": {
+   "Huyện Bình Gia": [
+    "Xã Quang Trung",
+    "Xã Thiện Thuật"
+   ]
+  },
+  "Xã Thiện Tân": {
+   "Huyện Hữu Lũng": [
+    "Xã Thiện Tân",
+    "Xã Thanh Sơn",
+    "Xã Đồng Tiến"
+   ]
+  },
+  "Xã Thuỵ Hùng": {
+   "Huyện Văn Lãng": [
+    "Xã Trùng Khánh",
+    "Xã Thụy Hùng",
+    "Xã Thanh Long"
+   ]
+  },
+  "Xã Thái Bình": {
+   "Huyện Đình Lập": [
+    "Thị trấn Nông trường Thái Bình",
+    "Xã Thái Bình",
+    "Xã Lâm Ca"
+   ]
+  },
+  "Xã Thất Khê": {
+   "Huyện Tràng Định": [
+    "Xã Chí Minh",
+    "Xã Chi Lăng",
+    "Thị trấn Thất Khê"
+   ]
+  },
+  "Xã Thống Nhất": {
+   "Huyện Lộc Bình": [
+    "Xã Thống Nhất",
+    "Xã Minh Hiệp",
+    "Xã Hữu Lân"
+   ]
+  },
+  "Xã Tri Lễ": {
+   "Huyện Văn Quan": [
+    "Xã Lương Năng",
+    "Xã Tri Lễ",
+    "Xã Hữu Lễ"
+   ]
+  },
+  "Xã Tràng Định": {
+   "Huyện Tràng Định": [
+    "Xã Đề Thám",
+    "Xã Hùng Sơn",
+    "Xã Hùng Việt"
+   ]
+  },
+  "Xã Tuấn Sơn": {
+   "Huyện Hữu Lũng": [
+    "Xã Minh Sơn",
+    "Xã Minh Hòa",
+    "Xã Hòa Thắng"
+   ]
+  },
+  "Xã Tân Thành": {
+   "Huyện Hữu Lũng": [
+    "Xã Hòa Lạc",
+    "Xã Tân Thành",
+    "Xã Hòa Sơn"
+   ]
+  },
+  "Xã Tân Tiến": {
+   "Huyện Tràng Định": [
+    "Xã Tân Tiến",
+    "Xã Tân Yên",
+    "Xã Kim Đồng"
+   ]
+  },
+  "Xã Tân Tri": {
+   "Huyện Bắc Sơn": [
+    "Xã Vạn Thủy",
+    "Xã Đồng ý",
+    "Xã Tân Tri"
+   ]
+  },
+  "Xã Tân Văn": {
+   "Huyện Bình Gia": [
+    "Xã Hồng Thái",
+    "Xã Bình La",
+    "Xã Tân Văn"
+   ]
+  },
+  "Xã Tân Đoàn": {
+   "Huyện Cao Lộc": [
+    "Xã Tân Thành"
+   ],
+   "Huyện Văn Quan": [
+    "Xã Tân Đoàn",
+    "Xã Tràng Phái"
+   ]
+  },
+  "Xã Vân Nham": {
+   "Huyện Hữu Lũng": [
+    "Xã Minh Tiến",
+    "Xã Nhật Tiến",
+    "Xã Vân Nham"
+   ]
+  },
+  "Xã Văn Lãng": {
+   "Huyện Văn Lãng": [
+    "Xã Bắc La",
+    "Xã Tân Tác",
+    "Xã Bắc Việt",
+    "Xã Thành Hòa"
+   ]
+  },
+  "Xã Văn Quan": {
+   "Huyện Văn Quan": [
+    "Thị trấn Văn Quan",
+    "Xã Hòa Bình",
+    "Xã Tú Xuyên"
+   ]
+  },
+  "Xã Vũ Lăng": {
+   "Huyện Bắc Sơn": [
+    "Xã Tân Lập",
+    "Xã Chiêu Vũ",
+    "Xã Tân Hương",
+    "Xã Vũ Lăng"
+   ]
+  },
+  "Xã Vũ Lễ": {
+   "Huyện Bắc Sơn": [
+    "Xã Vũ Sơn",
+    "Xã Chiến Thắng",
+    "Xã Vũ Lễ"
+   ]
+  },
+  "Xã Vạn Linh": {
+   "Huyện Chi Lăng": [
+    "Xã Vạn Linh",
+    "Xã Hòa Bình",
+    "Xã Y Tịch"
+   ]
+  },
+  "Xã Xuân Dương": {
+   "Huyện Lộc Bình": [
+    "Xã Nam Quan",
+    "Xã Xuân Dương",
+    "Xã Ái Quốc"
+   ]
+  },
+  "Xã Yên Bình": {
+   "Huyện Hữu Lũng": [
+    "Xã Yên Bình",
+    "Xã Quyết Thắng",
+    "Xã Hòa Bình"
+   ]
+  },
+  "Xã Yên Phúc": {
+   "Huyện Văn Quan": [
+    "Xã An Sơn",
+    "Xã Bình Phúc",
+    "Xã Yên Phúc"
+   ]
+  },
+  "Xã Điềm He": {
+   "Huyện Văn Quan": [
+    "Xã Trấn Ninh",
+    "Xã Liên Hội",
+    "Xã Điềm He"
+   ]
+  },
+  "Xã Đoàn Kết": {
+   "Huyện Tràng Định": [
+    "Xã Khánh Long",
+    "Xã Đoàn Kết",
+    "Xã Cao Minh"
+   ]
+  },
+  "Xã Đình Lập": {
+   "Huyện Đình Lập": [
+    "Thị trấn Đình Lập",
+    "Xã Bính Xá",
+    "Xã Đình Lập"
+   ]
+  },
+  "Xã Đồng Đăng": {
+   "Huyện Bình Gia": [
+    "Xã Hồng Phong"
+   ],
+   "Huyện Cao Lộc": [
+    "Thị trấn Đồng Đăng",
+    "Xã Bảo Lâm",
+    "Xã Hồng Phong",
+    "Xã Thụy Hùng",
+    "Xã Phú Xá"
+   ]
+  }
+ },
+ "nguon_ten_cu": "vietnamadminunits (sapnhap.bando.com.vn + danhmuchanhchinh.gso.gov.vn), NQ 1685/NQ-UBTVQH15"
+}
