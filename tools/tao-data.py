@@ -88,6 +88,15 @@ for r in rows:
     by.setdefault(key(r['newWard']), []).append(r['province'])
     if r['isDividedWard'] != 'True':
         whole.setdefault(key(r['newWard']), []).append(r['province'])
+def _doi(w):
+    for a, b in (('Phường ', 'Xã '), ('Xã ', 'Phường ')):
+        if w.startswith(a) and key(b + w[len(a):]) in by:
+            return b + w[len(a):]
+    return w
+doi = {w: _doi(w) for w in wards if key(w) not in by and _doi(w) != w}
+if doi:
+    print('doi loai phuong/xa theo CSV (/bang-gia-fpt ghi sai):', doi)
+    wards = [doi.get(w, w) for w in wards]
 miss = [w for w in wards if key(w) not in by]
 if miss:
     sys.exit('phuong/xa khong co trong CSV: %s' % miss)

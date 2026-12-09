@@ -1,0 +1,548 @@
+{
+ "slug": "quang-ninh",
+ "ten": "Quảng Ninh",
+ "ten_ngan": "Quảng Ninh",
+ "ten_hanh_chinh": "Tỉnh Quảng Ninh",
+ "metatitle": "Lắp Mạng FPT Quảng Ninh – Giá Theo Phường, Đăng Ký Nhanh",
+ "mo_ta": "Bảng giá lắp mạng FPT Quảng Ninh theo phường/xã mới. Internet từ 195.000đ/tháng, modem WiFi 6. Gọi/Zalo 0933 000 870.",
+ "khu_vuc_schema": {
+  "@type": "AdministrativeArea",
+  "name": "Tỉnh Quảng Ninh"
+ },
+ "mac_dinh": "N43",
+ "nguon": "/bang-gia-fpt N43 · Quảng Ninh (nhóm N43); tỉnh cũ theo vietnamadminunits; sinh bằng tools/tao-data.py",
+ "nhom": {
+  "N43": {
+   "ten": "Quảng Ninh",
+   "tinh_cu": "Tỉnh Quảng Ninh",
+   "gia": {
+    "SKY": 195000,
+    "SKY F1": 215000,
+    "SKY F2": 235000,
+    "SKY F3": 255000,
+    "COMBO GIGA V.VIP": 220000,
+    "COMBO SKY V.VIP": 239000,
+    "COMBO SKY F1 V.VIP": 259000,
+    "COMBO META V.VIP": 339000,
+    "FGAME": 235000,
+    "META": 295000,
+    "META F1": 315000,
+    "SpeedX1": 350000,
+    "SpeedX1 F1": 380000
+   },
+   "phuong_xa": [
+    "Phường An Sinh",
+    "Phường Bãi Cháy",
+    "Phường Bình Khê",
+    "Phường Cao Xanh",
+    "Phường Cẩm Phả",
+    "Phường Cửa Ông",
+    "Phường Hiệp Hoà",
+    "Phường Hoàng Quế",
+    "Phường Hoành Bồ",
+    "Phường Hà An",
+    "Phường Hà Lầm",
+    "Phường Hà Tu",
+    "Phường Hạ Long",
+    "Phường Hồng Gai",
+    "Phường Liên Hoà",
+    "Phường Móng Cái 1",
+    "Phường Móng Cái 2",
+    "Phường Móng Cái 3",
+    "Phường Mông Dương",
+    "Phường Mạo Khê",
+    "Phường Phong Cốc",
+    "Phường Quang Hanh",
+    "Phường Quảng Yên",
+    "Phường Tuần Châu",
+    "Phường Uông Bí",
+    "Phường Việt Hưng",
+    "Phường Vàng Danh",
+    "Phường Yên Tử",
+    "Phường Đông Mai",
+    "Phường Đông Triều",
+    "Xã Ba Chẽ",
+    "Xã Bình Liêu",
+    "Xã Cái Chiên",
+    "Xã Hoành Mô",
+    "Xã Hải Hoà",
+    "Xã Hải Lạng",
+    "Xã Hải Ninh",
+    "Xã Hải Sơn",
+    "Xã Kỳ Thượng",
+    "Xã Lương Minh",
+    "Xã Lục Hồn",
+    "Xã Quảng Hà",
+    "Xã Quảng La",
+    "Xã Quảng Tân",
+    "Xã Quảng Đức",
+    "Xã Thống Nhất",
+    "Xã Tiên Yên",
+    "Xã Vĩnh Thực",
+    "Xã Điền Xá",
+    "Xã Đông Ngũ",
+    "Xã Đường Hoa",
+    "Xã Đầm Hà",
+    "Đặc khu Cô Tô",
+    "Đặc khu Vân Đồn"
+   ]
+  }
+ },
+ "goi_bao_gia": [
+  "SpeedX1"
+ ],
+ "wifi7_bao_gia": true,
+ "thong_tin": {
+  "lap": "hen_lich",
+  "vung_chu": "Quảng Ninh",
+  "an_tam_7": "Gọi báo giá",
+  "wifi7": "giữ module, Gọi báo giá",
+  "vung": "1 vùng"
+ },
+ "seo": {
+  "h2": "Lắp mạng FPT Quảng Ninh: bảng giá theo phường, xã và cách đăng ký",
+  "tom_tat": "Lắp mạng FPT ở Quảng Ninh có gói Internet Sky {GIA:SKY}/tháng, Combo Sky V.VIP {GIA:COMBO SKY V.VIP}/tháng, cùng một bảng giá ở cả 54 phường, xã. Khi đăng ký chỉ đóng phí hoà mạng 300.000đ, công lắp đặt không tính phí, không đặt cọc, có modem WiFi 6. Gọi hoặc nhắn Zalo 0933 000 870 để kiểm tra hạ tầng và hẹn lịch lắp.",
+  "mo_dau": "Khách ở Đông Triều, Hạ Long, Cẩm Phả hay Quảng Yên thường hỏi giá cước FPT ở phường, xã mình là bao nhiêu, đăng ký cần gì và bao lâu có mạng. Bài này tổng hợp giá từng gói, chi phí ban đầu, thủ tục và cách chọn gói, để anh/chị nắm rõ trước khi đăng ký lắp mạng FPT Quảng Ninh.",
+  "gia_h3": "Giá lắp mạng FPT ở Quảng Ninh bao nhiêu?",
+  "gia_intro": "Mọi phường, xã ở Quảng Ninh dùng chung một bảng giá. Bảng dưới là cước tháng của các gói phổ biến theo bảng giá FPT Telecom hiện tại:",
+  "nhan_nhom": {},
+  "ghi_chu_gia": "Giá cập nhật 12/2026 theo bảng giá FPT Telecom, có thể thay đổi theo chương trình từng thời điểm. Nhà 1 trệt 3 lầu có thêm gói Internet Sky F3 {GIA:SKY F3}/tháng. Gói Sky An Tâm 7 tặng camera và gói Wi-Fi 7 SpeedX1 ở Quảng Ninh hiện báo giá theo từng địa chỉ. Chọn đúng phường, xã ở bảng giá phía trên để xem đủ các gói tại địa chỉ của anh/chị.",
+  "phuong": [
+   "Tìm phường, xã của mình ở đâu?",
+   "Quảng Ninh hiện có 54 đơn vị hành chính cấp xã, gồm 30 phường, 22 xã và Đặc khu Cô Tô và Đặc khu Vân Đồn. Ô chọn phường ở bảng giá phía trên gồm các phường, xã thuộc TP. Đông Triều, TP. Hạ Long, TP. Cẩm Phả, TP. Móng Cái, TP. Uông Bí, thị xã Quảng Yên và các huyện Tiên Yên, Ba Chẽ, Bình Liêu, Hải Hà, Đầm Hà, Cô Tô, Vân Đồn cũ.",
+   "Ô chọn phường nhận cả tên cũ: gõ \"Đông Triều\" sẽ ra các phường An Sinh, Bình Khê, Hoàng Quế, Mạo Khê, Đông Triều. Không tìm thấy địa chỉ thì gọi hoặc nhắn Zalo {TEL}, em tra giúp."
+  ],
+  "faq": [
+   [
+    "Ở Vân Đồn, Cô Tô có lắp được mạng FPT không?",
+    "Bảng giá FPT tại Quảng Ninh có cả đặc khu Vân Đồn và Cô Tô, giá các gói giống các phường, xã khác trong tỉnh. Hạ tầng ở từng thôn, từng đảo khác nhau, anh/chị gọi hoặc nhắn Zalo {TEL} báo địa chỉ để em kiểm tra trước khi đăng ký."
+   ],
+   [
+    "Đăng ký lắp mạng FPT ở Quảng Ninh bao lâu thì có mạng?",
+    "Sau khi anh/chị gọi hoặc nhắn Zalo {TEL} báo địa chỉ, em kiểm tra hạ tầng FPT tại phường, xã đó rồi hẹn lịch kỹ thuật đến khảo sát và lắp theo giờ anh/chị thuận tiện. Thời gian lắp tuỳ hạ tầng từng khu vực, từ Hạ Long, Cẩm Phả, Uông Bí đến Móng Cái, Đông Triều; em báo rõ ngày lắp trước khi ký hợp đồng."
+   ],
+   [
+    "Ở chung cư tại Quảng Ninh lắp mạng FPT như thế nào?",
+    "Anh/chị báo tên toà nhà để em kiểm tra toà nhà đã có hạ tầng FPT chưa. Lắp mạng ở chung cư áp dụng hình thức trả trước 6 tháng. Gọi hoặc nhắn Zalo {TEL} để em báo giá đúng gói tại toà nhà."
+   ]
+  ],
+  "ket": "Cần lắp mạng FPT ở Quảng Ninh, từ Đông Triều, Hạ Long đến Cẩm Phả, Quảng Yên: gọi hoặc nhắn Zalo {TEL} để kiểm tra hạ tầng và được báo giá đúng địa chỉ, tư vấn miễn phí.",
+  "faq_ha_tang": "Các phường, xã có trong ô chọn phường ở bảng giá phía trên, từ Đông Triều, Hạ Long, Cẩm Phả đến Quảng Yên, Móng Cái, Uông Bí, Tiên Yên, đều đã có hạ tầng cáp quang FPT. Để biết chính xác tại nhà mình, anh/chị gọi hoặc nhắn Zalo {TEL} báo địa chỉ, em kiểm tra và hẹn khảo sát.",
+  "chon_goi": "Nhà trệt, phòng trọ dùng <strong>Internet Sky</strong> là đủ; nhà 1 trệt 1 lầu chọn <strong>Internet Sky F1</strong>, nhà 1 trệt 2 lầu chọn <strong>Sky F2</strong>, nhà 1 trệt 3 lầu chọn <strong>Sky F3</strong> để tầng nào cũng có sóng WiFi Mesh. Nhà có người xem bóng đá, phim, truyền hình thì Combo Sky V.VIP ({GIA:COMBO SKY V.VIP}/tháng) đã gồm FPT Play có Ngoại hạng Anh 2026/27. Game thủ chọn F-Game; quán cafe, cửa hàng, nhà nghỉ cần upload nhiều chọn dòng Meta có tốc độ tải lên 1 Gbps."
+ },
+ "ten_cu": {
+  "Phường An Sinh": {
+   "Thành phố Đông Triều": [
+    "Xã An Sinh",
+    "Xã Việt Dân",
+    "Phường Bình Dương",
+    "Phường Đức Chính"
+   ]
+  },
+  "Phường Bãi Cháy": {
+   "Thành phố Hạ Long": [
+    "Phường Bãi Cháy",
+    "Phường Hùng Thắng"
+   ]
+  },
+  "Phường Bình Khê": {
+   "Thành phố Đông Triều": [
+    "Xã Tràng Lương",
+    "Phường Bình Khê",
+    "Phường Tràng An"
+   ]
+  },
+  "Phường Cao Xanh": {
+   "Thành phố Hạ Long": [
+    "Phường Hà Khánh",
+    "Phường Cao Xanh"
+   ]
+  },
+  "Phường Cẩm Phả": {
+   "Thành phố Cẩm Phả": [
+    "Phường Cẩm Đông",
+    "Phường Cẩm Tây",
+    "Phường Cẩm Thành",
+    "Phường Cẩm Trung",
+    "Phường Cẩm Bình"
+   ]
+  },
+  "Phường Cửa Ông": {
+   "Thành phố Cẩm Phả": [
+    "Phường Cửa Ông",
+    "Phường Cẩm Sơn",
+    "Phường Cẩm Phú",
+    "Phường Cẩm Thịnh"
+   ]
+  },
+  "Phường Hiệp Hoà": {
+   "Thị xã Quảng Yên": [
+    "Xã Sông Khoai",
+    "Xã Hiệp Hòa",
+    "Phường Cộng Hòa"
+   ]
+  },
+  "Phường Hoàng Quế": {
+   "Thành phố Đông Triều": [
+    "Xã Hồng Thái Tây",
+    "Xã Hồng Thái Đông",
+    "Phường Hoàng Quế",
+    "Phường Yên Đức"
+   ]
+  },
+  "Phường Hoành Bồ": {
+   "Thành phố Hạ Long": [
+    "Phường Hoành Bồ",
+    "Xã Đồng Lâm",
+    "Xã Sơn Dương",
+    "Xã Lê Lợi"
+   ]
+  },
+  "Phường Hà An": {
+   "Thị xã Quảng Yên": [
+    "Xã Hoàng Tân",
+    "Phường Tân An",
+    "Phường Hà An",
+    "Xã Liên Hòa"
+   ]
+  },
+  "Phường Hà Lầm": {
+   "Thành phố Hạ Long": [
+    "Phường Hà Trung",
+    "Phường Hà Lầm",
+    "Phường Cao Thắng"
+   ]
+  },
+  "Phường Hà Tu": {
+   "Thành phố Hạ Long": [
+    "Phường Hà Phong",
+    "Phường Hà Tu"
+   ]
+  },
+  "Phường Hạ Long": {
+   "Thành phố Hạ Long": [
+    "Phường Hồng Hải",
+    "Phường Hồng Hà"
+   ]
+  },
+  "Phường Hồng Gai": {
+   "Thành phố Hạ Long": [
+    "Phường Trần Hưng Đạo",
+    "Phường Hồng Gai",
+    "Phường Bạch Đằng"
+   ]
+  },
+  "Phường Liên Hoà": {
+   "Thị xã Quảng Yên": [
+    "Phường Phong Hải",
+    "Xã Liên Hòa",
+    "Xã Liên Vị",
+    "Xã Tiền Phong"
+   ]
+  },
+  "Phường Móng Cái 1": {
+   "Thành phố Móng Cái": [
+    "Phường Trần Phú",
+    "Phường Trà Cổ",
+    "Phường Hải Hòa",
+    "Xã Hải Xuân",
+    "Phường Bình Ngọc"
+   ]
+  },
+  "Phường Móng Cái 2": {
+   "Thành phố Móng Cái": [
+    "Phường Ka Long",
+    "Phường Ninh Dương",
+    "Xã Vạn Ninh"
+   ]
+  },
+  "Phường Móng Cái 3": {
+   "Thành phố Móng Cái": [
+    "Xã Hải Đông",
+    "Phường Hải Yên"
+   ]
+  },
+  "Phường Mông Dương": {
+   "Thành phố Cẩm Phả": [
+    "Phường Mông Dương",
+    "Xã Dương Huy"
+   ]
+  },
+  "Phường Mạo Khê": {
+   "Thành phố Đông Triều": [
+    "Phường Mạo Khê",
+    "Phường Xuân Sơn",
+    "Phường Yên Thọ",
+    "Phường Kim Sơn"
+   ]
+  },
+  "Phường Phong Cốc": {
+   "Thị xã Quảng Yên": [
+    "Phường Nam Hòa",
+    "Xã Cẩm La",
+    "Phường Yên Hải",
+    "Phường Phong Cốc"
+   ]
+  },
+  "Phường Quang Hanh": {
+   "Thành phố Cẩm Phả": [
+    "Phường Quang Hanh",
+    "Phường Cẩm Thủy",
+    "Phường Cẩm Thạch"
+   ]
+  },
+  "Phường Quảng Yên": {
+   "Thị xã Quảng Yên": [
+    "Phường Quảng Yên",
+    "Xã Tiền An",
+    "Phường Yên Giang"
+   ]
+  },
+  "Phường Tuần Châu": {
+   "Thành phố Hạ Long": [
+    "Phường Hà Khẩu",
+    "Phường Tuần Châu",
+    "Phường Đại Yên"
+   ]
+  },
+  "Phường Uông Bí": {
+   "Thành phố Uông Bí": [
+    "Phường Thanh Sơn",
+    "Phường Quang Trung",
+    "Phường Trưng Vương",
+    "Phường Yên Thanh"
+   ]
+  },
+  "Phường Việt Hưng": {
+   "Thành phố Hạ Long": [
+    "Phường Hà Khẩu",
+    "Phường Giếng Đáy",
+    "Phường Việt Hưng"
+   ]
+  },
+  "Phường Vàng Danh": {
+   "Thành phố Uông Bí": [
+    "Phường Vàng Danh",
+    "Phường Bắc Sơn",
+    "Phường Trưng Vương",
+    "Phường Nam Khê"
+   ]
+  },
+  "Phường Yên Tử": {
+   "Thành phố Uông Bí": [
+    "Xã Thượng Yên Công",
+    "Phường Phương Đông",
+    "Phường Phương Nam"
+   ]
+  },
+  "Phường Đông Mai": {
+   "Thị xã Quảng Yên": [
+    "Phường Đông Mai",
+    "Phường Minh Thành"
+   ]
+  },
+  "Phường Đông Triều": {
+   "Thành phố Đông Triều": [
+    "Phường Đức Chính",
+    "Xã Nguyễn Huệ",
+    "Phường Thủy An",
+    "Phường Hồng Phong",
+    "Phường Hưng Đạo"
+   ]
+  },
+  "Xã Ba Chẽ": {
+   "Huyện Tiên Yên": [
+    "Xã Hải Lạng"
+   ],
+   "Huyện Ba Chẽ": [
+    "Thị trấn Ba Chẽ",
+    "Xã Thanh Sơn",
+    "Xã Nam Sơn",
+    "Xã Đồn Đạc"
+   ]
+  },
+  "Xã Bình Liêu": {
+   "Huyện Bình Liêu": [
+    "Thị trấn Bình Liêu",
+    "Xã Vô Ngại",
+    "Xã Húc Động"
+   ]
+  },
+  "Xã Cái Chiên": {
+   "Huyện Hải Hà": [
+    "Xã Cái Chiên"
+   ]
+  },
+  "Xã Hoành Mô": {
+   "Huyện Bình Liêu": [
+    "Xã Hoành Mô",
+    "Xã Đồng Văn"
+   ]
+  },
+  "Xã Hải Hoà": {
+   "Thành phố Cẩm Phả": [
+    "Xã Hải Hòa"
+   ],
+   "Huyện Tiên Yên": [
+    "Xã Hải Lạng"
+   ]
+  },
+  "Xã Hải Lạng": {
+   "Thành phố Cẩm Phả": [
+    "Xã Hải Hòa"
+   ],
+   "Huyện Tiên Yên": [
+    "Xã Hải Lạng",
+    "Xã Đồng Rui"
+   ]
+  },
+  "Xã Hải Ninh": {
+   "Thành phố Móng Cái": [
+    "Xã Hải Tiến",
+    "Xã Quảng Nghĩa"
+   ]
+  },
+  "Xã Hải Sơn": {
+   "Thành phố Móng Cái": [
+    "Xã Hải Sơn",
+    "Xã Bắc Sơn"
+   ]
+  },
+  "Xã Kỳ Thượng": {
+   "Thành phố Hạ Long": [
+    "Xã Kỳ Thượng"
+   ],
+   "Huyện Ba Chẽ": [
+    "Xã Thanh Lâm",
+    "Xã Đạp Thanh"
+   ]
+  },
+  "Xã Lương Minh": {
+   "Thành phố Hạ Long": [
+    "Xã Đồng Sơn"
+   ],
+   "Huyện Ba Chẽ": [
+    "Xã Lương Minh"
+   ]
+  },
+  "Xã Lục Hồn": {
+   "Huyện Bình Liêu": [
+    "Xã Đồng Tâm",
+    "Xã Lục Hồn"
+   ]
+  },
+  "Xã Quảng Hà": {
+   "Huyện Hải Hà": [
+    "Thị trấn Quảng Hà",
+    "Xã Quảng Minh",
+    "Xã Quảng Chính",
+    "Xã Quảng Long",
+    "Xã Quảng Phong"
+   ]
+  },
+  "Xã Quảng La": {
+   "Thành phố Hạ Long": [
+    "Xã Tân Dân",
+    "Xã Dân Chủ",
+    "Xã Quảng La",
+    "Xã Bằng Cả"
+   ]
+  },
+  "Xã Quảng Tân": {
+   "Huyện Đầm Hà": [
+    "Xã Quảng Lâm",
+    "Xã Quảng An",
+    "Xã Dực Yên",
+    "Xã Quảng Tân"
+   ]
+  },
+  "Xã Quảng Đức": {
+   "Huyện Hải Hà": [
+    "Xã Quảng Đức",
+    "Xã Quảng Thành",
+    "Xã Quảng Thịnh"
+   ]
+  },
+  "Xã Thống Nhất": {
+   "Thành phố Hạ Long": [
+    "Xã Đồng Lâm",
+    "Xã Hòa Bình",
+    "Xã Vũ Oai",
+    "Xã Thống Nhất"
+   ]
+  },
+  "Xã Tiên Yên": {
+   "Huyện Bình Liêu": [
+    "Xã Vô Ngại"
+   ],
+   "Huyện Tiên Yên": [
+    "Thị trấn Tiên Yên",
+    "Xã Đại Dực",
+    "Xã Phong Dụ",
+    "Xã Đông Ngũ",
+    "Xã Yên Than",
+    "Xã Tiên Lãng"
+   ]
+  },
+  "Xã Vĩnh Thực": {
+   "Thành phố Móng Cái": [
+    "Xã Vĩnh Trung",
+    "Xã Vĩnh Thực"
+   ]
+  },
+  "Xã Điền Xá": {
+   "Huyện Tiên Yên": [
+    "Xã Hà Lâu",
+    "Xã Điền Xá",
+    "Xã Yên Than"
+   ]
+  },
+  "Xã Đông Ngũ": {
+   "Huyện Tiên Yên": [
+    "Xã Đại Dực",
+    "Xã Đông Ngũ",
+    "Xã Đông Hải"
+   ]
+  },
+  "Xã Đường Hoa": {
+   "Huyện Hải Hà": [
+    "Xã Quảng Sơn",
+    "Xã Quảng Long",
+    "Xã Đường Hoa"
+   ]
+  },
+  "Xã Đầm Hà": {
+   "Huyện Đầm Hà": [
+    "Thị trấn Đầm Hà",
+    "Xã Tân Bình",
+    "Xã Đầm Hà",
+    "Xã Tân Lập",
+    "Xã Đại Bình"
+   ]
+  },
+  "Đặc khu Cô Tô": {
+   "Huyện Cô Tô": [
+    "Thị trấn Cô Tô",
+    "Xã Đồng Tiến",
+    "Xã Thanh Lân"
+   ]
+  },
+  "Đặc khu Vân Đồn": {
+   "Huyện Vân Đồn": [
+    "Thị trấn Cái Rồng",
+    "Xã Đài Xuyên",
+    "Xã Bình Dân",
+    "Xã Vạn Yên",
+    "Xã Minh Châu",
+    "Xã Đoàn Kết",
+    "Xã Hạ Long",
+    "Xã Đông Xá",
+    "Xã Bản Sen",
+    "Xã Thắng Lợi",
+    "Xã Quan Lạn",
+    "Xã Ngọc Vừng"
+   ]
+  }
+ },
+ "nguon_ten_cu": "vietnamadminunits (sapnhap.bando.com.vn + danhmuchanhchinh.gso.gov.vn), NQ 1685/NQ-UBTVQH15"
+}
