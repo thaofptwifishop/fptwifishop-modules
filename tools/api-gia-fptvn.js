@@ -19,7 +19,7 @@
     105: '+AN TAM 7 SKY 1CAM', 83: '+AN TAM 7 SKY 2CAM', 107: '+AN TAM 7 SKY F1', 117: '+AN TAM 7 SKY F2', 119: '+AN TAM 7 SKY F3',
     84: '+AN TAM 7 GIGA 2CAM'
   };
-  var ORDER = Object.keys(MAP).map(function (k) { return MAP[k] }).concat(['SKY F3']);
+  var ORDER = [42, 5, 1, 16, 17, 'SKY F3', 8, 4, 18, 15, 28, 34, 7, 6, 77, 89, 90, 79, 80, 82, 87, 88, 91, 93, 94, 95, 22, 109, 108, 110, 111, 112, 113, 114, 115, 105, 83, 107, 117, 119, 84].map(function (k) { return MAP[k] || k });
   var sl = function (ms) { return new Promise(function (r) { setTimeout(r, ms) }) };
   async function post(path, body) {
     for (var t = 0; t < 5; t++) {
