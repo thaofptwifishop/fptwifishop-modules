@@ -1,0 +1,645 @@
+{
+ "slug": "ha-tinh",
+ "ten": "Hà Tĩnh",
+ "ten_ngan": "Hà Tĩnh",
+ "ten_hanh_chinh": "Tỉnh Hà Tĩnh",
+ "metatitle": "Lắp Mạng FPT Hà Tĩnh – Giá Theo Phường, Đăng Ký Nhanh",
+ "mo_ta": "Bảng giá lắp mạng FPT Hà Tĩnh theo phường/xã mới. Internet từ 195.000đ/tháng, modem WiFi 6. Gọi/Zalo 0933 000 870.",
+ "khu_vuc_schema": {
+  "@type": "AdministrativeArea",
+  "name": "Tỉnh Hà Tĩnh"
+ },
+ "mac_dinh": "N36",
+ "nguon": "/bang-gia-fpt N36 · Hà Tĩnh (nhóm N36); tỉnh cũ theo vietnamadminunits; sinh bằng tools/tao-data.py",
+ "nhom": {
+  "N36": {
+   "ten": "Hà Tĩnh",
+   "tinh_cu": "Tỉnh Hà Tĩnh",
+   "gia": {
+    "SKY": 195000,
+    "SKY F1": 205000,
+    "SKY F2": 225000,
+    "SKY F3": 245000,
+    "COMBO GIGA V.VIP": 220000,
+    "COMBO SKY V.VIP": 239000,
+    "COMBO SKY F1 V.VIP": 259000,
+    "COMBO META V.VIP": 339000,
+    "FGAME": 235000,
+    "META": 305000,
+    "META F1": 325000,
+    "SpeedX1": 350000,
+    "SpeedX1 F1": 380000
+   },
+   "phuong_xa": [
+    "Phường Bắc Hồng Lĩnh",
+    "Phường Hoành Sơn",
+    "Phường Hà Huy Tập",
+    "Phường Hải Ninh",
+    "Phường Nam Hồng Lĩnh",
+    "Phường Sông Trí",
+    "Phường Thành Sen",
+    "Phường Trần Phú",
+    "Phường Vũng Áng",
+    "Xã Can Lộc",
+    "Xã Cẩm Bình",
+    "Xã Cẩm Duệ",
+    "Xã Cẩm Hưng",
+    "Xã Cẩm Lạc",
+    "Xã Cẩm Trung",
+    "Xã Cẩm Xuyên",
+    "Xã Cổ Đạm",
+    "Xã Gia Hanh",
+    "Xã Hà Linh",
+    "Xã Hương Bình",
+    "Xã Hương Khê",
+    "Xã Hương Phố",
+    "Xã Hương Sơn",
+    "Xã Hương Xuân",
+    "Xã Hương Đô",
+    "Xã Hồng Lộc",
+    "Xã Kim Hoa",
+    "Xã Kỳ Anh",
+    "Xã Kỳ Hoa",
+    "Xã Kỳ Khang",
+    "Xã Kỳ Lạc",
+    "Xã Kỳ Thượng",
+    "Xã Kỳ Văn",
+    "Xã Kỳ Xuân",
+    "Xã Lộc Hà",
+    "Xã Mai Hoa",
+    "Xã Mai Phụ",
+    "Xã Nghi Xuân",
+    "Xã Phúc Trạch",
+    "Xã Sơn Giang",
+    "Xã Sơn Hồng",
+    "Xã Sơn Kim 1",
+    "Xã Sơn Kim 2",
+    "Xã Sơn Tiến",
+    "Xã Sơn Tây",
+    "Xã Thiên Cầm",
+    "Xã Thượng Đức",
+    "Xã Thạch Hà",
+    "Xã Thạch Khê",
+    "Xã Thạch Lạc",
+    "Xã Thạch Xuân",
+    "Xã Tiên Điền",
+    "Xã Toàn Lưu",
+    "Xã Trường Lưu",
+    "Xã Tùng Lộc",
+    "Xã Tứ Mỹ",
+    "Xã Việt Xuyên",
+    "Xã Vũ Quang",
+    "Xã Xuân Lộc",
+    "Xã Yên Hoà",
+    "Xã Đan Hải",
+    "Xã Đông Kinh",
+    "Xã Đồng Lộc",
+    "Xã Đồng Tiến",
+    "Xã Đức Minh",
+    "Xã Đức Quang",
+    "Xã Đức Thịnh",
+    "Xã Đức Thọ",
+    "Xã Đức Đồng"
+   ]
+  }
+ },
+ "goi_bao_gia": [
+  "SpeedX1"
+ ],
+ "wifi7_bao_gia": true,
+ "thong_tin": {
+  "lap": "hen_lich",
+  "vung_chu": "Hà Tĩnh",
+  "an_tam_7": "Gọi báo giá",
+  "wifi7": "giữ module, Gọi báo giá",
+  "vung": "1 vùng"
+ },
+ "seo": {
+  "h2": "Lắp mạng FPT Hà Tĩnh: bảng giá theo phường, xã và cách đăng ký",
+  "tom_tat": "Lắp mạng FPT ở Hà Tĩnh có gói Internet Sky {GIA:SKY}/tháng, Combo Sky V.VIP {GIA:COMBO SKY V.VIP}/tháng, cùng một bảng giá ở cả 69 phường, xã. Khi đăng ký chỉ đóng phí hoà mạng 300.000đ, công lắp đặt không tính phí, không đặt cọc, có modem WiFi 6. Gọi hoặc nhắn Zalo 0933 000 870 để kiểm tra hạ tầng và hẹn lịch lắp.",
+  "mo_dau": "Khách ở Hồng Lĩnh, Kỳ Anh, TP. Hà Tĩnh hay Nghi Xuân thường hỏi giá cước FPT ở phường, xã mình là bao nhiêu, đăng ký cần gì và bao lâu có mạng. Bài này tổng hợp giá từng gói, chi phí ban đầu, thủ tục và cách chọn gói, để anh/chị nắm rõ trước khi đăng ký lắp mạng FPT Hà Tĩnh.",
+  "gia_h3": "Giá lắp mạng FPT ở Hà Tĩnh bao nhiêu?",
+  "gia_intro": "Mọi phường, xã ở Hà Tĩnh dùng chung một bảng giá. Bảng dưới là cước tháng của các gói phổ biến theo bảng giá FPT Telecom hiện tại:",
+  "nhan_nhom": {},
+  "ghi_chu_gia": "Giá cập nhật 12/2026 theo bảng giá FPT Telecom, có thể thay đổi theo chương trình từng thời điểm. Nhà 1 trệt 3 lầu có thêm gói Internet Sky F3 {GIA:SKY F3}/tháng. Gói Sky An Tâm 7 tặng camera và gói Wi-Fi 7 SpeedX1 ở Hà Tĩnh hiện báo giá theo từng địa chỉ. Chọn đúng phường, xã ở bảng giá phía trên để xem đủ các gói tại địa chỉ của anh/chị.",
+  "phuong": [
+   "Tìm phường, xã của mình ở đâu?",
+   "Hà Tĩnh hiện có 69 đơn vị hành chính cấp xã, gồm 9 phường và 60 xã. Ô chọn phường ở bảng giá phía trên gồm các phường, xã thuộc TP. Hà Tĩnh, thị xã Hồng Lĩnh, Kỳ Anh và các huyện Nghi Xuân, Kỳ Anh, Can Lộc, Cẩm Xuyên, Hương Khê, Hương Sơn, Thạch Hà, Vũ Quang, Đức Thọ cũ.",
+   "Ô chọn phường nhận cả tên cũ: gõ \"Hồng Lĩnh\" sẽ ra các phường Bắc Hồng Lĩnh, Nam Hồng Lĩnh. Không tìm thấy địa chỉ thì gọi hoặc nhắn Zalo {TEL}, em tra giúp."
+  ],
+  "faq": [
+   [
+    "Nhà 3–4 tầng ở Hà Tĩnh nên chọn gói FPT nào?",
+    "Nhà nhiều tầng nên chọn Internet Sky F3 ({GIA:SKY F3}/tháng), có thêm thiết bị WiFi Mesh để tầng trên vẫn có sóng mạnh. Nhà 1 trệt 1 lầu dùng Sky F1 ({GIA:SKY F1}/tháng) là đủ. Gọi hoặc nhắn Zalo {TEL}, em tư vấn theo diện tích và số tầng nhà mình."
+   ],
+   [
+    "Ở chung cư tại Hà Tĩnh lắp mạng FPT như thế nào?",
+    "Anh/chị báo tên toà nhà để em kiểm tra toà nhà đã có hạ tầng FPT chưa. Lắp mạng ở chung cư áp dụng hình thức trả trước 6 tháng. Gọi hoặc nhắn Zalo {TEL} để em báo giá đúng gói tại toà nhà."
+   ]
+  ],
+  "ket": "Cần lắp mạng FPT ở Hà Tĩnh, từ Hồng Lĩnh, Kỳ Anh đến TP. Hà Tĩnh, Nghi Xuân: gọi hoặc nhắn Zalo {TEL} để kiểm tra hạ tầng và được báo giá đúng địa chỉ, tư vấn miễn phí.",
+  "faq_ha_tang": "Các phường, xã có trong ô chọn phường ở bảng giá phía trên, từ Hồng Lĩnh, Kỳ Anh, TP. Hà Tĩnh đến Nghi Xuân, Can Lộc, Cẩm Xuyên, Hương Khê, đều đã có hạ tầng cáp quang FPT. Để biết chính xác tại nhà mình, anh/chị gọi hoặc nhắn Zalo {TEL} báo địa chỉ, em kiểm tra và hẹn khảo sát.",
+  "chon_goi": "Nhà trệt, phòng trọ dùng <strong>Internet Sky</strong> là đủ; nhà 1 trệt 1 lầu chọn <strong>Internet Sky F1</strong>, nhà 1 trệt 2 lầu chọn <strong>Sky F2</strong>, nhà 1 trệt 3 lầu chọn <strong>Sky F3</strong> để tầng nào cũng có sóng WiFi Mesh. Nhà có người xem bóng đá, phim, truyền hình thì Combo Sky V.VIP ({GIA:COMBO SKY V.VIP}/tháng) đã gồm FPT Play có Ngoại hạng Anh 2026/27. Game thủ chọn F-Game; quán cafe, cửa hàng, nhà nghỉ cần upload nhiều chọn dòng Meta có tốc độ tải lên 1 Gbps."
+ },
+ "ten_cu": {
+  "Phường Bắc Hồng Lĩnh": {
+   "Thị xã Hồng Lĩnh": [
+    "Phường Bắc Hồng",
+    "Phường Trung Lương",
+    "Phường Đức Thuận"
+   ],
+   "Huyện Nghi Xuân": [
+    "Xã Xuân Lam"
+   ]
+  },
+  "Phường Hoành Sơn": {
+   "Thị xã Kỳ Anh": [
+    "Xã Kỳ Lợi",
+    "Phường Kỳ Phương",
+    "Phường Kỳ Liên",
+    "Phường Kỳ Nam"
+   ]
+  },
+  "Phường Hà Huy Tập": {
+   "Thành phố Hà Tĩnh": [
+    "Phường Đại Nài",
+    "Xã Thạch Đài",
+    "Xã Tân Lâm Hương"
+   ]
+  },
+  "Phường Hải Ninh": {
+   "Huyện Kỳ Anh": [
+    "Xã Kỳ Hải"
+   ],
+   "Thị xã Kỳ Anh": [
+    "Phường Kỳ Ninh",
+    "Xã Kỳ Hà"
+   ]
+  },
+  "Phường Nam Hồng Lĩnh": {
+   "Thị xã Hồng Lĩnh": [
+    "Phường Nam Hồng",
+    "Phường Đậu Liêu",
+    "Xã Thuận Lộc"
+   ]
+  },
+  "Phường Sông Trí": {
+   "Huyện Kỳ Anh": [
+    "Xã Kỳ Châu"
+   ],
+   "Thị xã Kỳ Anh": [
+    "Phường Hưng Trí",
+    "Xã Kỳ Lợi",
+    "Phường Kỳ Trinh"
+   ]
+  },
+  "Phường Thành Sen": {
+   "Thành phố Hà Tĩnh": [
+    "Phường Nam Hà",
+    "Phường Bắc Hà",
+    "Phường Tân Giang",
+    "Phường Đại Nài",
+    "Phường Hà Huy Tập",
+    "Phường Thạch Quý",
+    "Phường Trần Phú",
+    "Phường Văn Yên",
+    "Phường Thạch Hưng"
+   ]
+  },
+  "Phường Trần Phú": {
+   "Thành phố Hà Tĩnh": [
+    "Phường Thạch Trung",
+    "Phường Thạch Hạ",
+    "Phường Đồng Môn",
+    "Xã Hộ Độ"
+   ]
+  },
+  "Phường Vũng Áng": {
+   "Thị xã Kỳ Anh": [
+    "Xã Kỳ Lợi",
+    "Phường Kỳ Thịnh",
+    "Phường Kỳ Long"
+   ]
+  },
+  "Xã Can Lộc": {
+   "Huyện Can Lộc": [
+    "Thị trấn Nghèn",
+    "Xã Thiên Lộc",
+    "Xã Vượng Lộc"
+   ]
+  },
+  "Xã Cẩm Bình": {
+   "Thành phố Hà Tĩnh": [
+    "Xã Thạch Bình",
+    "Xã Cẩm Bình",
+    "Xã Cẩm Vịnh"
+   ],
+   "Huyện Cẩm Xuyên": [
+    "Xã Cẩm Thành"
+   ]
+  },
+  "Xã Cẩm Duệ": {
+   "Huyện Cẩm Xuyên": [
+    "Xã Cẩm Thạch",
+    "Xã Cẩm Duệ",
+    "Xã Cẩm Mỹ"
+   ]
+  },
+  "Xã Cẩm Hưng": {
+   "Huyện Cẩm Xuyên": [
+    "Xã Cẩm Hà",
+    "Xã Cẩm Hưng",
+    "Xã Cẩm Thịnh"
+   ]
+  },
+  "Xã Cẩm Lạc": {
+   "Huyện Cẩm Xuyên": [
+    "Xã Cẩm Sơn",
+    "Xã Cẩm Lạc",
+    "Xã Cẩm Minh"
+   ]
+  },
+  "Xã Cẩm Trung": {
+   "Huyện Cẩm Xuyên": [
+    "Xã Cẩm Lĩnh",
+    "Xã Cẩm Lộc",
+    "Xã Cẩm Trung"
+   ]
+  },
+  "Xã Cẩm Xuyên": {
+   "Huyện Cẩm Xuyên": [
+    "Thị trấn Cẩm Xuyên",
+    "Xã Cẩm Quang",
+    "Xã Cẩm Quan"
+   ]
+  },
+  "Xã Cổ Đạm": {
+   "Huyện Nghi Xuân": [
+    "Xã Cổ Đạm",
+    "Xã Xuân Liên",
+    "Xã Cương Gián"
+   ]
+  },
+  "Xã Gia Hanh": {
+   "Huyện Can Lộc": [
+    "Xã Thanh Lộc",
+    "Xã Gia Hanh",
+    "Xã Khánh Vĩnh Yên"
+   ]
+  },
+  "Xã Hà Linh": {
+   "Huyện Hương Khê": [
+    "Xã Điền Mỹ",
+    "Xã Hà Linh"
+   ]
+  },
+  "Xã Hương Bình": {
+   "Huyện Hương Khê": [
+    "Xã Hòa Hải",
+    "Xã Phúc Đồng",
+    "Xã Hương Bình"
+   ]
+  },
+  "Xã Hương Khê": {
+   "Huyện Hương Khê": [
+    "Thị trấn Hương Khê",
+    "Xã Hương Long",
+    "Xã Phú Gia"
+   ]
+  },
+  "Xã Hương Phố": {
+   "Huyện Hương Khê": [
+    "Xã Hương Thủy",
+    "Xã Hương Giang",
+    "Xã Gia Phố"
+   ]
+  },
+  "Xã Hương Sơn": {
+   "Huyện Hương Sơn": [
+    "Thị trấn Phố Châu",
+    "Xã Sơn Ninh",
+    "Xã Sơn Trung",
+    "Xã Sơn Bằng",
+    "Xã Sơn Phú"
+   ]
+  },
+  "Xã Hương Xuân": {
+   "Huyện Hương Khê": [
+    "Xã Hương Vĩnh",
+    "Xã Hương Xuân",
+    "Xã Hương Lâm"
+   ]
+  },
+  "Xã Hương Đô": {
+   "Huyện Hương Khê": [
+    "Xã Lộc Yên",
+    "Xã Hương Đô",
+    "Xã Hương Trà"
+   ]
+  },
+  "Xã Hồng Lộc": {
+   "Huyện Thạch Hà": [
+    "Xã Tân Lộc",
+    "Xã Hồng Lộc"
+   ]
+  },
+  "Xã Kim Hoa": {
+   "Huyện Hương Sơn": [
+    "Xã Kim Hoa",
+    "Xã Hàm Trường"
+   ]
+  },
+  "Xã Kỳ Anh": {
+   "Huyện Kỳ Anh": [
+    "Xã Kỳ Phú",
+    "Xã Kỳ Tiến",
+    "Xã Kỳ Giang",
+    "Thị trấn Kỳ Đồng"
+   ]
+  },
+  "Xã Kỳ Hoa": {
+   "Huyện Kỳ Anh": [
+    "Xã Kỳ Tân"
+   ],
+   "Thị xã Kỳ Anh": [
+    "Xã Kỳ Hoa"
+   ]
+  },
+  "Xã Kỳ Khang": {
+   "Huyện Kỳ Anh": [
+    "Xã Kỳ Khang",
+    "Xã Kỳ Thọ",
+    "Xã Kỳ Thư"
+   ]
+  },
+  "Xã Kỳ Lạc": {
+   "Huyện Kỳ Anh": [
+    "Xã Lâm Hợp",
+    "Xã Kỳ Lạc"
+   ]
+  },
+  "Xã Kỳ Thượng": {
+   "Huyện Kỳ Anh": [
+    "Xã Kỳ Thượng",
+    "Xã Kỳ Sơn"
+   ]
+  },
+  "Xã Kỳ Văn": {
+   "Huyện Kỳ Anh": [
+    "Xã Kỳ Văn",
+    "Xã Kỳ Trung",
+    "Xã Kỳ Tây"
+   ]
+  },
+  "Xã Kỳ Xuân": {
+   "Huyện Kỳ Anh": [
+    "Xã Kỳ Xuân",
+    "Xã Kỳ Bắc",
+    "Xã Kỳ Phong"
+   ]
+  },
+  "Xã Lộc Hà": {
+   "Huyện Thạch Hà": [
+    "Xã Thịnh Lộc",
+    "Xã Bình An",
+    "Thị trấn Lộc Hà",
+    "Xã Thạch Kim"
+   ]
+  },
+  "Xã Mai Hoa": {
+   "Huyện Vũ Quang": [
+    "Xã Ân Phú",
+    "Xã Đức Giang",
+    "Xã Đức Lĩnh"
+   ]
+  },
+  "Xã Mai Phụ": {
+   "Huyện Thạch Hà": [
+    "Xã Phù Lưu",
+    "Xã Thạch Mỹ",
+    "Xã Thạch Châu",
+    "Xã Mai Phụ"
+   ]
+  },
+  "Xã Nghi Xuân": {
+   "Huyện Nghi Xuân": [
+    "Thị trấn Xuân An",
+    "Xã Xuân Giang",
+    "Xã Xuân Viên",
+    "Xã Xuân Hồng",
+    "Xã Xuân Lĩnh"
+   ]
+  },
+  "Xã Phúc Trạch": {
+   "Huyện Hương Khê": [
+    "Xã Phúc Trạch",
+    "Xã Hương Trạch",
+    "Xã Hương Liên"
+   ]
+  },
+  "Xã Sơn Giang": {
+   "Huyện Hương Sơn": [
+    "Xã Sơn Lâm",
+    "Xã Sơn Giang",
+    "Xã Quang Diệm"
+   ]
+  },
+  "Xã Sơn Hồng": {
+   "Huyện Hương Sơn": [
+    "Xã Sơn Hồng",
+    "Xã Sơn Lĩnh"
+   ]
+  },
+  "Xã Sơn Kim 1": {
+   "Huyện Hương Sơn": [
+    "Xã Sơn Kim 1"
+   ]
+  },
+  "Xã Sơn Kim 2": {
+   "Huyện Hương Sơn": [
+    "Xã Sơn Kim 2"
+   ]
+  },
+  "Xã Sơn Tiến": {
+   "Huyện Hương Sơn": [
+    "Xã Sơn Tiến",
+    "Xã Sơn Lễ",
+    "Xã An Hòa Thịnh"
+   ]
+  },
+  "Xã Sơn Tây": {
+   "Huyện Hương Sơn": [
+    "Thị trấn Tây Sơn",
+    "Xã Sơn Tây"
+   ]
+  },
+  "Xã Thiên Cầm": {
+   "Huyện Cẩm Xuyên": [
+    "Thị trấn Thiên Cầm",
+    "Xã Cẩm Nhượng",
+    "Xã Nam Phúc Thăng"
+   ]
+  },
+  "Xã Thượng Đức": {
+   "Huyện Vũ Quang": [
+    "Xã Đức Hương",
+    "Xã Đức Bồng",
+    "Xã Đức Liên"
+   ]
+  },
+  "Xã Thạch Hà": {
+   "Huyện Thạch Hà": [
+    "Thị trấn Thạch Hà",
+    "Xã Thạch Sơn",
+    "Xã Thạch Long"
+   ]
+  },
+  "Xã Thạch Khê": {
+   "Thành phố Hà Tĩnh": [
+    "Xã Thạch Hải",
+    "Xã Đỉnh Bàn",
+    "Xã Thạch Khê"
+   ]
+  },
+  "Xã Thạch Lạc": {
+   "Thành phố Hà Tĩnh": [
+    "Xã Thạch Lạc",
+    "Xã Tượng Sơn",
+    "Xã Thạch Thắng"
+   ]
+  },
+  "Xã Thạch Xuân": {
+   "Huyện Thạch Hà": [
+    "Xã Thạch Xuân",
+    "Xã Nam Điền"
+   ]
+  },
+  "Xã Tiên Điền": {
+   "Huyện Nghi Xuân": [
+    "Thị trấn Tiên Điền",
+    "Xã Xuân Yên",
+    "Xã Xuân Mỹ",
+    "Xã Xuân Thành"
+   ]
+  },
+  "Xã Toàn Lưu": {
+   "Huyện Thạch Hà": [
+    "Xã Ngọc Sơn",
+    "Xã Lưu Vĩnh Sơn"
+   ]
+  },
+  "Xã Trường Lưu": {
+   "Huyện Can Lộc": [
+    "Xã Kim Song Trường",
+    "Xã Thường Nga",
+    "Xã Phú Lộc"
+   ]
+  },
+  "Xã Tùng Lộc": {
+   "Huyện Can Lộc": [
+    "Xã Thuần Thiện",
+    "Xã Tùng Lộc"
+   ]
+  },
+  "Xã Tứ Mỹ": {
+   "Huyện Hương Sơn": [
+    "Xã Châu Bình",
+    "Xã Tân Mỹ Hà",
+    "Xã Mỹ Long"
+   ]
+  },
+  "Xã Việt Xuyên": {
+   "Huyện Thạch Hà": [
+    "Xã Việt Tiến",
+    "Xã Thạch Ngọc"
+   ]
+  },
+  "Xã Vũ Quang": {
+   "Huyện Vũ Quang": [
+    "Thị trấn Vũ Quang",
+    "Xã Thọ Điền",
+    "Xã Hương Minh",
+    "Xã Quang Thọ"
+   ]
+  },
+  "Xã Xuân Lộc": {
+   "Huyện Can Lộc": [
+    "Xã Xuân Lộc",
+    "Xã Quang Lộc",
+    "Xã Sơn Lộc"
+   ]
+  },
+  "Xã Yên Hoà": {
+   "Huyện Cẩm Xuyên": [
+    "Xã Yên Hòa",
+    "Xã Cẩm Dương"
+   ]
+  },
+  "Xã Đan Hải": {
+   "Huyện Nghi Xuân": [
+    "Xã Xuân Hội",
+    "Xã Đan Trường",
+    "Xã Xuân Phổ",
+    "Xã Xuân Hải"
+   ]
+  },
+  "Xã Đông Kinh": {
+   "Huyện Thạch Hà": [
+    "Xã Ích Hậu",
+    "Xã Thạch Kênh",
+    "Xã Thạch Liên"
+   ]
+  },
+  "Xã Đồng Lộc": {
+   "Huyện Can Lộc": [
+    "Xã Thượng Lộc",
+    "Thị trấn Đồng Lộc",
+    "Xã Mỹ Lộc"
+   ]
+  },
+  "Xã Đồng Tiến": {
+   "Thành phố Hà Tĩnh": [
+    "Xã Thạch Trị",
+    "Xã Thạch Văn",
+    "Xã Thạch Hội"
+   ]
+  },
+  "Xã Đức Minh": {
+   "Huyện Đức Thọ": [
+    "Xã Tùng Châu",
+    "Xã Trường Sơn",
+    "Xã Liên Minh"
+   ]
+  },
+  "Xã Đức Quang": {
+   "Huyện Đức Thọ": [
+    "Xã Quang Vĩnh",
+    "Xã Yên Hồ",
+    "Xã Bùi La Nhân"
+   ]
+  },
+  "Xã Đức Thịnh": {
+   "Huyện Đức Thọ": [
+    "Xã Thanh Bình Thịnh",
+    "Xã Lâm Trung Thủy",
+    "Xã An Dũng"
+   ]
+  },
+  "Xã Đức Thọ": {
+   "Huyện Đức Thọ": [
+    "Thị trấn Đức Thọ",
+    "Xã Tùng Ảnh",
+    "Xã Hòa Lạc",
+    "Xã Tân Dân"
+   ]
+  },
+  "Xã Đức Đồng": {
+   "Huyện Đức Thọ": [
+    "Xã Đức Đồng",
+    "Xã Đức Lạng",
+    "Xã Tân Hương"
+   ]
+  }
+ },
+ "nguon_ten_cu": "vietnamadminunits (sapnhap.bando.com.vn + danhmuchanhchinh.gso.gov.vn), NQ 1685/NQ-UBTVQH15"
+}

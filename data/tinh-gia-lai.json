@@ -1,0 +1,1180 @@
+{
+ "slug": "gia-lai",
+ "ten": "Gia Lai",
+ "ten_ngan": "Gia Lai",
+ "ten_hanh_chinh": "Tỉnh Gia Lai",
+ "metatitle": "Lắp Mạng FPT Gia Lai – Giá Theo Phường, Đăng Ký Nhanh",
+ "mo_ta": "Bảng giá lắp mạng FPT Gia Lai theo phường/xã mới, gồm cả Bình Định cũ. Internet từ 200.000đ/tháng, modem WiFi 6. Gọi/Zalo 0933 000 870.",
+ "khu_vuc_schema": {
+  "@type": "AdministrativeArea",
+  "name": "Tỉnh Gia Lai"
+ },
+ "mac_dinh": "N35",
+ "vung": [
+  {
+   "nhan": "Gia Lai",
+   "ten": "Gia Lai cũ",
+   "nhom": [
+    "N35"
+   ],
+   "gia": "N35"
+  },
+  {
+   "nhan": "Bình Định",
+   "ten": "Bình Định cũ",
+   "nhom": [
+    "N35B"
+   ],
+   "gia": "N35B"
+  }
+ ],
+ "vung_mac_dinh": 0,
+ "nguon": "/bang-gia-fpt N35 · Gia Lai (nhóm N35); tỉnh cũ theo vietnamadminunits; sinh bằng tools/tao-data.py",
+ "nhom": {
+  "N35": {
+   "ten": "Gia Lai cũ",
+   "tinh_cu": "Tỉnh Gia Lai",
+   "gia": {
+    "SKY": 200000,
+    "SKY F1": 210000,
+    "SKY F2": 230000,
+    "COMBO GIGA V.VIP": 220000,
+    "COMBO SKY V.VIP": 239000,
+    "COMBO SKY F1 V.VIP": 249000,
+    "COMBO META V.VIP": 339000,
+    "FGAME": 240000,
+    "META F1": 330000,
+    "SpeedX1": 350000,
+    "SpeedX1 F1": 380000
+   },
+   "phuong_xa": [
+    "Phường An Bình",
+    "Phường An Khê",
+    "Phường An Phú",
+    "Phường Ayun Pa",
+    "Phường Diên Hồng",
+    "Phường Hội Phú",
+    "Phường Pleiku",
+    "Phường Thống Nhất",
+    "Xã Al Bá",
+    "Xã Ayun",
+    "Xã Biển Hồ",
+    "Xã Bàu Cạn",
+    "Xã Bờ Ngoong",
+    "Xã Chơ Long",
+    "Xã Chư A Thai",
+    "Xã Chư Krey",
+    "Xã Chư Prông",
+    "Xã Chư Păh",
+    "Xã Chư Pưh",
+    "Xã Chư Sê",
+    "Xã Cửu An",
+    "Xã Gào",
+    "Xã Hra",
+    "Xã Ia Boòng",
+    "Xã Ia Băng",
+    "Xã Ia Chia",
+    "Xã Ia Dom",
+    "Xã Ia Dreh",
+    "Xã Ia Dơk",
+    "Xã Ia Grai",
+    "Xã Ia Hiao",
+    "Xã Ia Hrung",
+    "Xã Ia Hrú",
+    "Xã Ia Khươl",
+    "Xã Ia Ko",
+    "Xã Ia Krái",
+    "Xã Ia Krêl",
+    "Xã Ia Le",
+    "Xã Ia Ly",
+    "Xã Ia Lâu",
+    "Xã Ia Mơ",
+    "Xã Ia Nan",
+    "Xã Ia O",
+    "Xã Ia Pa",
+    "Xã Ia Phí",
+    "Xã Ia Pia",
+    "Xã Ia Pnôn",
+    "Xã Ia Púch",
+    "Xã Ia Rbol",
+    "Xã Ia Rsai",
+    "Xã Ia Sao",
+    "Xã Ia Tul",
+    "Xã Ia Tôr",
+    "Xã Kbang",
+    "Xã KDang",
+    "Xã Kon Chiêng",
+    "Xã Kon Gang",
+    "Xã Krong",
+    "Xã Kông Bơ La",
+    "Xã Kông Chro",
+    "Xã Lơ Pang",
+    "Xã Mang Yang",
+    "Xã Phú Thiện",
+    "Xã Phú Túc",
+    "Xã Pờ Tó",
+    "Xã SRó",
+    "Xã Sơn Lang",
+    "Xã Tơ Tung",
+    "Xã Uar",
+    "Xã Ya Hội",
+    "Xã Ya Ma",
+    "Xã Đak Pơ",
+    "Xã Đak Rong",
+    "Xã Đak Sơmei",
+    "Xã Đak Đoa",
+    "Xã Đăk Song",
+    "Xã Đức Cơ"
+   ]
+  },
+  "N35B": {
+   "ten": "Bình Định cũ",
+   "ma_bgf": "N35",
+   "tinh_cu": "Tỉnh Bình Định",
+   "gia": {
+    "SKY": 200000,
+    "SKY F1": 210000,
+    "SKY F2": 230000,
+    "COMBO GIGA V.VIP": 220000,
+    "COMBO SKY V.VIP": 239000,
+    "COMBO SKY F1 V.VIP": 249000,
+    "COMBO META V.VIP": 339000,
+    "FGAME": 240000,
+    "META F1": 330000,
+    "SpeedX1": 350000,
+    "SpeedX1 F1": 380000
+   },
+   "phuong_xa": [
+    "Phường An Nhơn",
+    "Phường An Nhơn Bắc",
+    "Phường An Nhơn Nam",
+    "Phường An Nhơn Đông",
+    "Phường Bình Định",
+    "Phường Bồng Sơn",
+    "Phường Hoài Nhơn",
+    "Phường Hoài Nhơn Bắc",
+    "Phường Hoài Nhơn Nam",
+    "Phường Hoài Nhơn Tây",
+    "Phường Hoài Nhơn Đông",
+    "Phường Quy Nhơn",
+    "Phường Quy Nhơn Bắc",
+    "Phường Quy Nhơn Nam",
+    "Phường Quy Nhơn Tây",
+    "Phường Quy Nhơn Đông",
+    "Phường Tam Quan",
+    "Xã An Hoà",
+    "Xã An Lão",
+    "Xã An Lương",
+    "Xã An Nhơn Tây",
+    "Xã An Toàn",
+    "Xã An Vinh",
+    "Xã Bình An",
+    "Xã Bình Dương",
+    "Xã Bình Hiệp",
+    "Xã Bình Khê",
+    "Xã Bình Phú",
+    "Xã Canh Liên",
+    "Xã Canh Vinh",
+    "Xã Cát Tiến",
+    "Xã Hoà Hội",
+    "Xã Hoài Ân",
+    "Xã Hội Sơn",
+    "Xã Kim Sơn",
+    "Xã Ngô Mây",
+    "Xã Nhơn Châu",
+    "Xã Phù Cát",
+    "Xã Phù Mỹ",
+    "Xã Phù Mỹ Bắc",
+    "Xã Phù Mỹ Nam",
+    "Xã Phù Mỹ Tây",
+    "Xã Phù Mỹ Đông",
+    "Xã Tuy Phước",
+    "Xã Tuy Phước Bắc",
+    "Xã Tuy Phước Tây",
+    "Xã Tuy Phước Đông",
+    "Xã Tây Sơn",
+    "Xã Vân Canh",
+    "Xã Vĩnh Quang",
+    "Xã Vĩnh Sơn",
+    "Xã Vĩnh Thạnh",
+    "Xã Vĩnh Thịnh",
+    "Xã Vạn Đức",
+    "Xã Xuân An",
+    "Xã Ân Hảo",
+    "Xã Ân Tường",
+    "Xã Đề Gi"
+   ]
+  }
+ },
+ "goi_bao_gia": [
+  "SpeedX1"
+ ],
+ "wifi7_bao_gia": true,
+ "thong_tin": {
+  "lap": "hen_lich",
+  "vung_chu": "Gia Lai và Bình Định cũ",
+  "an_tam_7": "Gọi báo giá",
+  "wifi7": "giữ module, Gọi báo giá",
+  "vung": "2 vùng theo tỉnh cũ, mặc định Gia Lai cũ"
+ },
+ "seo": {
+  "h2": "Lắp mạng FPT Gia Lai: bảng giá theo phường, xã và cách đăng ký",
+  "tom_tat": "Lắp mạng FPT ở Gia Lai (gồm cả Bình Định cũ) có gói Internet Sky {GIA:SKY}/tháng, Combo Sky V.VIP {GIA:COMBO SKY V.VIP}/tháng, cùng một bảng giá ở cả 135 phường, xã. Khi đăng ký chỉ đóng phí hoà mạng 300.000đ, công lắp đặt không tính phí, không đặt cọc, có modem WiFi 6. Gọi hoặc nhắn Zalo 0933 000 870 để kiểm tra hạ tầng và hẹn lịch lắp.",
+  "mo_dau": "Từ 01/07/2025, tỉnh Gia Lai sáp nhập cùng tỉnh Bình Định, giữ tên Gia Lai. Khách ở An Khê, Pleiku, An Nhơn hay Hoài Nhơn thường hỏi giá cước FPT ở vùng mình có khác vùng khác không, phường, xã mới của mình là phường, xã nào. Bài này tổng hợp giá từng gói, chi phí ban đầu, thủ tục và cách chọn gói, để anh/chị nắm rõ trước khi đăng ký lắp mạng FPT Gia Lai.",
+  "gia_h3": "Giá lắp mạng FPT ở Gia Lai cũ và Bình Định cũ có khác nhau không?",
+  "gia_intro": "Gia Lai cũ và Bình Định cũ dùng chung một bảng giá. Bảng dưới là cước tháng của các gói phổ biến theo bảng giá FPT Telecom hiện tại:",
+  "nhan_nhom": {},
+  "ghi_chu_gia": "Giá cập nhật 12/2026 theo bảng giá FPT Telecom, có thể thay đổi theo chương trình từng thời điểm. Gói Sky An Tâm 7 tặng camera và gói Wi-Fi 7 SpeedX1 ở Gia Lai hiện báo giá theo từng địa chỉ. Chọn đúng phường, xã ở bảng giá phía trên để xem đủ các gói tại địa chỉ của anh/chị.",
+  "phuong": [
+   "Sau sáp nhập, tìm phường, xã của mình ở đâu?",
+   "Gia Lai hiện có 135 đơn vị hành chính cấp xã, gồm 25 phường và 110 xã. Trên bảng giá phía trên, ô Gia Lai cũ gồm các phường, xã thuộc TP. Pleiku, thị xã An Khê, Ayun Pa và các huyện Đăk Pơ, Chư Sê, Mang Yang, Đak Đoa, Chư Păh, Chư Prông, Kông Chro, Phú Thiện, Chư Pưh, Ia Grai, Đức Cơ, Krông Pa, Ia Pa, KBang cũ. Ô Bình Định cũ gồm các phường, xã thuộc TP. Quy Nhơn, thị xã An Nhơn, Hoài Nhơn và các huyện An Lão, Phù Mỹ, Tây Sơn, Vân Canh, Phù Cát, Hoài Ân, Tuy Phước, Vĩnh Thạnh cũ.",
+   "Ô chọn phường nhận cả tên cũ: gõ \"An Khê\" sẽ ra các phường An Bình, An Khê và xã Cửu An; gõ \"An Nhơn\" sẽ ra các phường An Nhơn, An Nhơn Bắc, An Nhơn Nam, An Nhơn Đông, Bình Định và xã An Nhơn Tây. Không tìm thấy địa chỉ thì gọi hoặc nhắn Zalo {TEL}, em tra giúp."
+  ],
+  "faq": [
+   [
+    "Giá mạng FPT ở Bình Định cũ có giống Gia Lai cũ không?",
+    "Giống. Cả 135 phường, xã, từ An Khê, Pleiku, An Nhơn đến Hoài Nhơn, đều có Internet Sky {GIA:SKY}/tháng, Sky F1 {GIA:SKY F1}/tháng, Sky F2 {GIA:SKY F2}/tháng, Combo Sky V.VIP {GIA:COMBO SKY V.VIP}/tháng, F-Game {GIA:FGAME}/tháng. Chọn phường, xã ở bảng giá phía trên để xem đủ các gói tại địa chỉ của anh/chị."
+   ],
+   [
+    "Ở chung cư tại Gia Lai lắp mạng FPT như thế nào?",
+    "Anh/chị báo tên toà nhà để em kiểm tra toà nhà đã có hạ tầng FPT chưa. Lắp mạng ở chung cư áp dụng hình thức trả trước 6 tháng. Gọi hoặc nhắn Zalo {TEL} để em báo giá đúng gói tại toà nhà."
+   ]
+  ],
+  "ket": "Cần lắp mạng FPT ở Gia Lai, từ An Khê, Pleiku đến An Nhơn, Hoài Nhơn: gọi hoặc nhắn Zalo {TEL} để kiểm tra hạ tầng và được báo giá đúng địa chỉ, tư vấn miễn phí.",
+  "faq_ha_tang": "Các phường, xã có trong ô chọn phường ở bảng giá phía trên, từ An Khê, Pleiku, An Nhơn đến Ayun Pa, Đăk Pơ, Chư Sê, Mang Yang, đều đã có hạ tầng cáp quang FPT. Để biết chính xác tại nhà mình, anh/chị gọi hoặc nhắn Zalo {TEL} báo địa chỉ, em kiểm tra và hẹn khảo sát.",
+  "chon_goi": "Nhà trệt, phòng trọ dùng <strong>Internet Sky</strong> là đủ; nhà 1 trệt 1 lầu chọn <strong>Internet Sky F1</strong>, nhà 1 trệt 2 lầu chọn <strong>Sky F2</strong> để tầng nào cũng có sóng WiFi Mesh. Nhà có người xem bóng đá, phim, truyền hình thì Combo Sky V.VIP ({GIA:COMBO SKY V.VIP}/tháng) đã gồm FPT Play có Ngoại hạng Anh 2026/27. Game thủ chọn F-Game; quán cafe, cửa hàng, nhà nghỉ cần upload nhiều chọn dòng Meta có tốc độ tải lên 1 Gbps."
+ },
+ "ten_cu": {
+  "Phường An Bình": {
+   "Thị xã An Khê": [
+    "Phường An Bình"
+   ],
+   "Huyện Đăk Pơ": [
+    "Xã Cư An",
+    "Xã Tân An"
+   ]
+  },
+  "Phường An Khê": {
+   "Thị xã An Khê": [
+    "Phường Tây Sơn",
+    "Phường An Phú",
+    "Phường An Tân",
+    "Phường An Phước",
+    "Phường Ngô Mây",
+    "Xã Thành An"
+   ]
+  },
+  "Phường An Phú": {
+   "Thành phố Pleiku": [
+    "Phường Thắng Lợi",
+    "Xã Chư Á",
+    "Xã An Phú"
+   ]
+  },
+  "Phường Ayun Pa": {
+   "Thị xã Ayun Pa": [
+    "Phường Cheo Reo",
+    "Phường Hòa Bình",
+    "Phường Đoàn Kết",
+    "Phường Sông Bờ"
+   ]
+  },
+  "Phường Diên Hồng": {
+   "Thành phố Pleiku": [
+    "Phường Yên Đỗ",
+    "Phường Diên Hồng",
+    "Phường Ia Kring",
+    "Xã Diên Phú"
+   ]
+  },
+  "Phường Hội Phú": {
+   "Thành phố Pleiku": [
+    "Phường Hội Phú",
+    "Phường Trà Bá",
+    "Phường Chi Lăng"
+   ]
+  },
+  "Phường Pleiku": {
+   "Thành phố Pleiku": [
+    "Phường Hội Thương",
+    "Phường Phù Đổng",
+    "Phường Hoa Lư",
+    "Phường Tây Sơn",
+    "Xã Trà Đa"
+   ]
+  },
+  "Phường Thống Nhất": {
+   "Thành phố Pleiku": [
+    "Phường Thống Nhất",
+    "Phường Đống Đa",
+    "Phường Yên Thế"
+   ]
+  },
+  "Xã Al Bá": {
+   "Huyện Chư Sê": [
+    "Xã AL Bá",
+    "Xã Kông HTok",
+    "Xã AYun"
+   ]
+  },
+  "Xã Ayun": {
+   "Huyện Mang Yang": [
+    "Xã Ayun",
+    "Xã Đak Jơ Ta"
+   ]
+  },
+  "Xã Biển Hồ": {
+   "Thành phố Pleiku": [
+    "Xã Biển Hồ"
+   ],
+   "Huyện Đak Đoa": [
+    "Xã Hà Bầu"
+   ],
+   "Huyện Chư Păh": [
+    "Xã Chư Đang Ya",
+    "Xã Nghĩa Hưng"
+   ]
+  },
+  "Xã Bàu Cạn": {
+   "Huyện Chư Prông": [
+    "Xã Bình Giáo",
+    "Xã Thăng Hưng",
+    "Xã Bàu Cạn"
+   ]
+  },
+  "Xã Bờ Ngoong": {
+   "Huyện Chư Sê": [
+    "Xã Ia Tiêm",
+    "Xã Chư Pơng",
+    "Xã Bar Măih",
+    "Xã Bờ Ngoong"
+   ]
+  },
+  "Xã Chơ Long": {
+   "Huyện Kông Chro": [
+    "Xã Đăk Pơ Pho",
+    "Xã Chơ Long"
+   ]
+  },
+  "Xã Chư A Thai": {
+   "Huyện Phú Thiện": [
+    "Xã Chư A Thai",
+    "Xã Ayun Hạ",
+    "Xã Ia Ake"
+   ]
+  },
+  "Xã Chư Krey": {
+   "Huyện Kông Chro": [
+    "Xã Chư Krey",
+    "Xã An Trung"
+   ]
+  },
+  "Xã Chư Prông": {
+   "Huyện Chư Prông": [
+    "Thị trấn Chư Prông",
+    "Xã Ia Kly",
+    "Xã Ia Drăng",
+    "Xã Ia Phìn"
+   ]
+  },
+  "Xã Chư Păh": {
+   "Huyện Chư Păh": [
+    "Thị trấn Phú Hòa",
+    "Xã Hòa Phú",
+    "Xã Nghĩa Hòa"
+   ]
+  },
+  "Xã Chư Pưh": {
+   "Huyện Chư Pưh": [
+    "Thị trấn Nhơn Hòa",
+    "Xã Chư Don",
+    "Xã Ia Phang"
+   ]
+  },
+  "Xã Chư Sê": {
+   "Huyện Chư Sê": [
+    "Thị trấn Chư Sê",
+    "Xã Ia Glai",
+    "Xã Ia Blang",
+    "Xã Dun",
+    "Xã Ia Pal"
+   ]
+  },
+  "Xã Cửu An": {
+   "Thị xã An Khê": [
+    "Xã Tú An",
+    "Xã Xuân An",
+    "Xã Cửu An",
+    "Xã Song An"
+   ]
+  },
+  "Xã Gào": {
+   "Thành phố Pleiku": [
+    "Xã Ia Kênh",
+    "Xã Gào"
+   ],
+   "Huyện Ia Grai": [
+    "Xã Ia Pếch"
+   ]
+  },
+  "Xã Hra": {
+   "Huyện Mang Yang": [
+    "Xã Đak Ta Ley",
+    "Xã Hra"
+   ]
+  },
+  "Xã Ia Boòng": {
+   "Huyện Chư Prông": [
+    "Xã Ia Boòng",
+    "Xã Ia O",
+    "Xã Ia Me"
+   ]
+  },
+  "Xã Ia Băng": {
+   "Huyện Đak Đoa": [
+    "Xã A Dơk",
+    "Xã Ia Pết",
+    "Xã Ia Băng"
+   ]
+  },
+  "Xã Ia Chia": {
+   "Huyện Ia Grai": [
+    "Xã Ia Chia"
+   ]
+  },
+  "Xã Ia Dom": {
+   "Huyện Đức Cơ": [
+    "Xã Ia Dom"
+   ]
+  },
+  "Xã Ia Dreh": {
+   "Huyện Krông Pa": [
+    "Xã Ia HDreh",
+    "Xã Ia RMok",
+    "Xã Krông Năng"
+   ]
+  },
+  "Xã Ia Dơk": {
+   "Huyện Đức Cơ": [
+    "Xã Ia Dơk",
+    "Xã Ia Kla"
+   ]
+  },
+  "Xã Ia Grai": {
+   "Huyện Ia Grai": [
+    "Thị trấn Ia Kha",
+    "Xã Ia Bă",
+    "Xã Ia Grăng"
+   ]
+  },
+  "Xã Ia Hiao": {
+   "Huyện Phú Thiện": [
+    "Xã Ia Peng",
+    "Xã Chrôh Pơnan",
+    "Xã Ia Hiao"
+   ]
+  },
+  "Xã Ia Hrung": {
+   "Huyện Ia Grai": [
+    "Xã Ia Sao",
+    "Xã Ia Yok",
+    "Xã Ia Hrung",
+    "Xã Ia Dêr"
+   ]
+  },
+  "Xã Ia Hrú": {
+   "Huyện Chư Sê": [
+    "Xã HBông"
+   ],
+   "Huyện Chư Pưh": [
+    "Xã Ia Hrú",
+    "Xã Ia Rong",
+    "Xã Ia Dreng"
+   ]
+  },
+  "Xã Ia Khươl": {
+   "Huyện Chư Păh": [
+    "Xã Hà Tây",
+    "Xã Ia Khươl",
+    "Xã Đăk Tơ Ver"
+   ]
+  },
+  "Xã Ia Ko": {
+   "Huyện Chư Sê": [
+    "Xã Ia HLốp",
+    "Xã Ia Ko"
+   ],
+   "Huyện Chư Pưh": [
+    "Xã Ia Hla"
+   ]
+  },
+  "Xã Ia Krái": {
+   "Huyện Ia Grai": [
+    "Xã Ia Khai",
+    "Xã Ia Krăi",
+    "Xã Ia Tô"
+   ]
+  },
+  "Xã Ia Krêl": {
+   "Huyện Đức Cơ": [
+    "Xã Ia Krêl",
+    "Xã Ia Din",
+    "Xã Ia Lang"
+   ]
+  },
+  "Xã Ia Le": {
+   "Huyện Chư Pưh": [
+    "Xã Ia Le",
+    "Xã Ia BLứ"
+   ]
+  },
+  "Xã Ia Ly": {
+   "Huyện Chư Păh": [
+    "Thị trấn Ia Ly",
+    "Xã Ia Mơ Nông",
+    "Xã Ia Kreng"
+   ]
+  },
+  "Xã Ia Lâu": {
+   "Huyện Chư Prông": [
+    "Xã Ia Lâu",
+    "Xã Ia Piơr"
+   ]
+  },
+  "Xã Ia Mơ": {
+   "Huyện Chư Prông": [
+    "Xã Ia Mơ"
+   ]
+  },
+  "Xã Ia Nan": {
+   "Huyện Đức Cơ": [
+    "Xã Ia Nan"
+   ]
+  },
+  "Xã Ia O": {
+   "Huyện Ia Grai": [
+    "Xã Ia O"
+   ]
+  },
+  "Xã Ia Pa": {
+   "Huyện Ia Pa": [
+    "Xã Kim Tân",
+    "Xã Ia Mrơn",
+    "Xã Ia Trok"
+   ]
+  },
+  "Xã Ia Phí": {
+   "Huyện Chư Păh": [
+    "Xã Ia Phí",
+    "Xã Ia Ka",
+    "Xã Ia Nhin"
+   ]
+  },
+  "Xã Ia Pia": {
+   "Huyện Chư Prông": [
+    "Xã Ia Vê",
+    "Xã Ia Pia",
+    "Xã Ia Ga"
+   ]
+  },
+  "Xã Ia Pnôn": {
+   "Huyện Đức Cơ": [
+    "Xã Ia Pnôn"
+   ]
+  },
+  "Xã Ia Púch": {
+   "Huyện Chư Prông": [
+    "Xã Ia Púch"
+   ]
+  },
+  "Xã Ia Rbol": {
+   "Thị xã Ayun Pa": [
+    "Xã Ia RBol",
+    "Xã Chư Băh"
+   ]
+  },
+  "Xã Ia Rsai": {
+   "Huyện Krông Pa": [
+    "Xã Ia RSai",
+    "Xã Chư Gu",
+    "Xã Chư Rcăm"
+   ]
+  },
+  "Xã Ia Sao": {
+   "Thị xã Ayun Pa": [
+    "Xã Ia RTô",
+    "Xã Ia Sao"
+   ]
+  },
+  "Xã Ia Tul": {
+   "Huyện Ia Pa": [
+    "Xã Ia KDăm",
+    "Xã Chư Mố",
+    "Xã Ia Tul",
+    "Xã Ia Broăi"
+   ]
+  },
+  "Xã Ia Tôr": {
+   "Huyện Chư Prông": [
+    "Xã Ia Băng",
+    "Xã Ia Tôr",
+    "Xã Ia Bang"
+   ]
+  },
+  "Xã Kbang": {
+   "Huyện KBang": [
+    "Thị trấn KBang",
+    "Xã Lơ Ku",
+    "Xã Đak SMar"
+   ]
+  },
+  "Xã KDang": {
+   "Huyện Đak Đoa": [
+    "Xã KDang",
+    "Xã Trang",
+    "Xã HNol"
+   ]
+  },
+  "Xã Kon Chiêng": {
+   "Huyện Mang Yang": [
+    "Xã Kon Chiêng",
+    "Xã Đăk Trôi"
+   ]
+  },
+  "Xã Kon Gang": {
+   "Huyện Đak Đoa": [
+    "Xã Đak Krong",
+    "Xã Kon Gang",
+    "Xã Nam Yang",
+    "Xã Hneng"
+   ]
+  },
+  "Xã Krong": {
+   "Huyện KBang": [
+    "Xã KRong"
+   ]
+  },
+  "Xã Kông Bơ La": {
+   "Huyện KBang": [
+    "Xã Đông",
+    "Xã Nghĩa An",
+    "Xã Kông Bơ La"
+   ]
+  },
+  "Xã Kông Chro": {
+   "Huyện Kông Chro": [
+    "Thị trấn Kông Chro",
+    "Xã Yang Trung",
+    "Xã Yang Nam"
+   ]
+  },
+  "Xã Lơ Pang": {
+   "Huyện Mang Yang": [
+    "Xã Lơ Pang",
+    "Xã Kon Thụp",
+    "Xã Đê Ar"
+   ]
+  },
+  "Xã Mang Yang": {
+   "Huyện Đak Đoa": [
+    "Xã Hải Yang"
+   ],
+   "Huyện Mang Yang": [
+    "Thị trấn Kon Dơng",
+    "Xã Đăk Yă",
+    "Xã Đak Djrăng"
+   ]
+  },
+  "Xã Phú Thiện": {
+   "Huyện Phú Thiện": [
+    "Thị trấn Phú Thiện",
+    "Xã Ia Sol",
+    "Xã Ia Piar",
+    "Xã Ia Yeng"
+   ]
+  },
+  "Xã Phú Túc": {
+   "Huyện Krông Pa": [
+    "Thị trấn Phú Túc",
+    "Xã Đất Bằng",
+    "Xã Ia Mlăh",
+    "Xã Phú Cần",
+    "Xã Chư Ngọc"
+   ]
+  },
+  "Xã Pờ Tó": {
+   "Huyện Ia Pa": [
+    "Xã Pờ Tó",
+    "Xã Chư Răng"
+   ]
+  },
+  "Xã SRó": {
+   "Huyện Kông Chro": [
+    "Xã SRó",
+    "Xã Đăk Kơ Ning"
+   ]
+  },
+  "Xã Sơn Lang": {
+   "Huyện KBang": [
+    "Xã Sơn Lang",
+    "Xã Sơ Pai"
+   ]
+  },
+  "Xã Tơ Tung": {
+   "Huyện KBang": [
+    "Xã Tơ Tung",
+    "Xã Kông Lơng Khơng"
+   ]
+  },
+  "Xã Uar": {
+   "Huyện Krông Pa": [
+    "Xã Ia RSươm",
+    "Xã Chư Drăng",
+    "Xã Uar"
+   ]
+  },
+  "Xã Ya Hội": {
+   "Huyện Đăk Pơ": [
+    "Xã Phú An",
+    "Xã Ya Hội"
+   ]
+  },
+  "Xã Ya Ma": {
+   "Huyện Kông Chro": [
+    "Xã Kông Yang",
+    "Xã Đăk Tơ Pang",
+    "Xã Ya Ma"
+   ]
+  },
+  "Xã Đak Pơ": {
+   "Huyện Đăk Pơ": [
+    "Xã Hà Tam",
+    "Xã An Thành",
+    "Thị trấn Đak Pơ",
+    "Xã Yang Bắc"
+   ]
+  },
+  "Xã Đak Rong": {
+   "Huyện KBang": [
+    "Xã Kon Pne",
+    "Xã Đăk Rong"
+   ]
+  },
+  "Xã Đak Sơmei": {
+   "Huyện Đak Đoa": [
+    "Xã Hà Đông",
+    "Xã Đak Sơmei"
+   ]
+  },
+  "Xã Đak Đoa": {
+   "Huyện Đak Đoa": [
+    "Thị trấn Đak Đoa",
+    "Xã Tân Bình",
+    "Xã Glar"
+   ]
+  },
+  "Xã Đăk Song": {
+   "Huyện Kông Chro": [
+    "Xã Đăk Song",
+    "Xã Đăk Pling"
+   ]
+  },
+  "Xã Đức Cơ": {
+   "Huyện Đức Cơ": [
+    "Thị trấn Chư Ty",
+    "Xã Ia Kriêng"
+   ]
+  },
+  "Phường An Nhơn": {
+   "Thị xã An Nhơn": [
+    "Phường Đập Đá",
+    "Xã Nhơn Mỹ",
+    "Xã Nhơn Hậu"
+   ]
+  },
+  "Phường An Nhơn Bắc": {
+   "Thị xã An Nhơn": [
+    "Phường Nhơn Thành",
+    "Xã Nhơn Hạnh",
+    "Xã Nhơn Phong"
+   ]
+  },
+  "Phường An Nhơn Nam": {
+   "Thị xã An Nhơn": [
+    "Phường Nhơn Hòa",
+    "Xã Nhơn Thọ"
+   ]
+  },
+  "Phường An Nhơn Đông": {
+   "Thị xã An Nhơn": [
+    "Xã Nhơn An",
+    "Phường Nhơn Hưng"
+   ]
+  },
+  "Phường Bình Định": {
+   "Thị xã An Nhơn": [
+    "Phường Bình Định",
+    "Xã Nhơn Phúc",
+    "Xã Nhơn Khánh"
+   ]
+  },
+  "Phường Bồng Sơn": {
+   "Thị xã Hoài Nhơn": [
+    "Phường Bồng Sơn",
+    "Phường Hoài Đức"
+   ]
+  },
+  "Phường Hoài Nhơn": {
+   "Thị xã Hoài Nhơn": [
+    "Phường Tam Quan Nam",
+    "Phường Hoài Thanh Tây",
+    "Phường Hoài Thanh"
+   ]
+  },
+  "Phường Hoài Nhơn Bắc": {
+   "Thị xã Hoài Nhơn": [
+    "Xã Hoài Sơn",
+    "Xã Hoài Châu Bắc",
+    "Phường Tam Quan Bắc"
+   ]
+  },
+  "Phường Hoài Nhơn Nam": {
+   "Thị xã Hoài Nhơn": [
+    "Phường Hoài Tân",
+    "Phường Hoài Xuân"
+   ]
+  },
+  "Phường Hoài Nhơn Tây": {
+   "Thị xã Hoài Nhơn": [
+    "Xã Hoài Phú",
+    "Phường Hoài Hảo"
+   ]
+  },
+  "Phường Hoài Nhơn Đông": {
+   "Thị xã Hoài Nhơn": [
+    "Phường Hoài Hương",
+    "Xã Hoài Hải",
+    "Xã Hoài Mỹ"
+   ]
+  },
+  "Phường Quy Nhơn": {
+   "Thành phố Quy Nhơn": [
+    "Phường Đống Đa",
+    "Phường Hải Cảng",
+    "Phường Trần Phú",
+    "Phường Thị Nại"
+   ]
+  },
+  "Phường Quy Nhơn Bắc": {
+   "Thành phố Quy Nhơn": [
+    "Phường Nhơn Phú",
+    "Phường Trần Quang Diệu"
+   ]
+  },
+  "Phường Quy Nhơn Nam": {
+   "Thành phố Quy Nhơn": [
+    "Phường Quang Trung",
+    "Phường Ngô Mây",
+    "Phường Nguyễn Văn Cừ",
+    "Phường Ghềnh Ráng"
+   ]
+  },
+  "Phường Quy Nhơn Tây": {
+   "Thành phố Quy Nhơn": [
+    "Phường Bùi Thị Xuân",
+    "Xã Phước Mỹ"
+   ]
+  },
+  "Phường Quy Nhơn Đông": {
+   "Thành phố Quy Nhơn": [
+    "Phường Nhơn Bình",
+    "Xã Nhơn Lý",
+    "Xã Nhơn Hội",
+    "Xã Nhơn Hải"
+   ]
+  },
+  "Phường Tam Quan": {
+   "Thị xã Hoài Nhơn": [
+    "Phường Tam Quan",
+    "Xã Hoài Châu"
+   ]
+  },
+  "Xã An Hoà": {
+   "Huyện An Lão": [
+    "Xã An Hòa",
+    "Xã An Quang",
+    "Xã An Nghĩa"
+   ]
+  },
+  "Xã An Lão": {
+   "Huyện An Lão": [
+    "Thị trấn An Lão",
+    "Xã An Hưng",
+    "Xã An Tân"
+   ]
+  },
+  "Xã An Lương": {
+   "Huyện Phù Mỹ": [
+    "Xã Mỹ Thành",
+    "Xã Mỹ Chánh",
+    "Xã Mỹ Cát"
+   ]
+  },
+  "Xã An Nhơn Tây": {
+   "Thị xã An Nhơn": [
+    "Xã Nhơn Lộc",
+    "Xã Nhơn Tân"
+   ]
+  },
+  "Xã An Toàn": {
+   "Huyện An Lão": [
+    "Xã An Toàn",
+    "Xã An Nghĩa"
+   ]
+  },
+  "Xã An Vinh": {
+   "Huyện An Lão": [
+    "Xã An Trung",
+    "Xã An Dũng",
+    "Xã An Vinh"
+   ]
+  },
+  "Xã Bình An": {
+   "Huyện Tây Sơn": [
+    "Xã Bình Thành",
+    "Xã Bình Hòa",
+    "Xã Tây Bình",
+    "Xã Tây Vinh"
+   ]
+  },
+  "Xã Bình Dương": {
+   "Huyện Phù Mỹ": [
+    "Thị trấn Bình Dương",
+    "Xã Mỹ Lợi",
+    "Xã Mỹ Phong"
+   ]
+  },
+  "Xã Bình Hiệp": {
+   "Huyện Tây Sơn": [
+    "Xã Bình Tân",
+    "Xã Bình Thuận",
+    "Xã Tây An"
+   ]
+  },
+  "Xã Bình Khê": {
+   "Huyện Tây Sơn": [
+    "Xã Tây Thuận",
+    "Xã Tây Giang"
+   ]
+  },
+  "Xã Bình Phú": {
+   "Huyện Tây Sơn": [
+    "Xã Bình Tường",
+    "Xã Vĩnh An",
+    "Xã Tây Phú"
+   ]
+  },
+  "Xã Canh Liên": {
+   "Huyện Vân Canh": [
+    "Xã Canh Liên"
+   ]
+  },
+  "Xã Canh Vinh": {
+   "Huyện Vân Canh": [
+    "Xã Canh Liên",
+    "Xã Canh Hiệp",
+    "Xã Canh Vinh",
+    "Xã Canh Hiển"
+   ]
+  },
+  "Xã Cát Tiến": {
+   "Huyện Phù Cát": [
+    "Xã Cát Thành",
+    "Xã Cát Hải",
+    "Thị trấn Cát Tiến"
+   ]
+  },
+  "Xã Hoà Hội": {
+   "Huyện Phù Cát": [
+    "Xã Cát Hanh",
+    "Xã Cát Hiệp"
+   ]
+  },
+  "Xã Hoài Ân": {
+   "Huyện Hoài Ân": [
+    "Thị trấn Tăng Bạt Hổ",
+    "Xã Ân Phong",
+    "Xã Ân Đức",
+    "Xã Ân Tường Đông"
+   ]
+  },
+  "Xã Hội Sơn": {
+   "Huyện Phù Cát": [
+    "Xã Cát Sơn",
+    "Xã Cát Lâm"
+   ]
+  },
+  "Xã Kim Sơn": {
+   "Huyện Hoài Ân": [
+    "Xã Bok Tới",
+    "Xã Ân Nghĩa"
+   ]
+  },
+  "Xã Ngô Mây": {
+   "Huyện Phù Cát": [
+    "Xã Cát Hưng",
+    "Xã Cát Thắng",
+    "Xã Cát Chánh"
+   ]
+  },
+  "Xã Nhơn Châu": {
+   "Thành phố Quy Nhơn": [
+    "Xã Nhơn Châu"
+   ]
+  },
+  "Xã Phù Cát": {
+   "Huyện Phù Cát": [
+    "Thị trấn Ngô Mây",
+    "Xã Cát Trinh",
+    "Xã Cát Tân"
+   ]
+  },
+  "Xã Phù Mỹ": {
+   "Huyện Phù Mỹ": [
+    "Thị trấn Phù Mỹ",
+    "Xã Mỹ Quang",
+    "Xã Mỹ Chánh Tây"
+   ]
+  },
+  "Xã Phù Mỹ Bắc": {
+   "Huyện Phù Mỹ": [
+    "Xã Mỹ Đức",
+    "Xã Mỹ Châu",
+    "Xã Mỹ Lộc"
+   ]
+  },
+  "Xã Phù Mỹ Nam": {
+   "Huyện Phù Mỹ": [
+    "Xã Mỹ Hiệp",
+    "Xã Mỹ Tài"
+   ]
+  },
+  "Xã Phù Mỹ Tây": {
+   "Huyện Phù Mỹ": [
+    "Xã Mỹ Trinh",
+    "Xã Mỹ Hòa"
+   ]
+  },
+  "Xã Phù Mỹ Đông": {
+   "Huyện Phù Mỹ": [
+    "Xã Mỹ Thắng",
+    "Xã Mỹ An",
+    "Xã Mỹ Thọ"
+   ]
+  },
+  "Xã Tuy Phước": {
+   "Huyện Tuy Phước": [
+    "Thị trấn Tuy Phước",
+    "Thị trấn Diêu Trì",
+    "Xã Phước Lộc",
+    "Xã Phước Nghĩa",
+    "Xã Phước Thuận"
+   ]
+  },
+  "Xã Tuy Phước Bắc": {
+   "Huyện Tuy Phước": [
+    "Xã Phước Hưng",
+    "Xã Phước Quang",
+    "Xã Phước Hiệp"
+   ]
+  },
+  "Xã Tuy Phước Tây": {
+   "Huyện Tuy Phước": [
+    "Xã Phước An",
+    "Xã Phước Thành"
+   ]
+  },
+  "Xã Tuy Phước Đông": {
+   "Huyện Tuy Phước": [
+    "Xã Phước Thắng",
+    "Xã Phước Hòa",
+    "Xã Phước Sơn"
+   ]
+  },
+  "Xã Tây Sơn": {
+   "Huyện Tây Sơn": [
+    "Thị trấn Phú Phong",
+    "Xã Tây Xuân",
+    "Xã Bình Nghi"
+   ]
+  },
+  "Xã Vân Canh": {
+   "Huyện Vân Canh": [
+    "Thị trấn Vân Canh",
+    "Xã Canh Hiệp",
+    "Xã Canh Thuận",
+    "Xã Canh Hòa"
+   ]
+  },
+  "Xã Vĩnh Quang": {
+   "Huyện Vĩnh Thạnh": [
+    "Xã Vĩnh Hòa",
+    "Xã Vĩnh Thuận",
+    "Xã Vĩnh Quang"
+   ]
+  },
+  "Xã Vĩnh Sơn": {
+   "Huyện Vĩnh Thạnh": [
+    "Xã Vĩnh Sơn",
+    "Xã Vĩnh Kim"
+   ]
+  },
+  "Xã Vĩnh Thạnh": {
+   "Huyện Vĩnh Thạnh": [
+    "Thị trấn Vĩnh Thạnh",
+    "Xã Vĩnh Hảo"
+   ]
+  },
+  "Xã Vĩnh Thịnh": {
+   "Huyện Vĩnh Thạnh": [
+    "Xã Vĩnh Hiệp",
+    "Xã Vĩnh Thịnh"
+   ]
+  },
+  "Xã Vạn Đức": {
+   "Huyện Hoài Ân": [
+    "Xã Ân Sơn",
+    "Xã Ân Tín",
+    "Xã Ân Thạnh"
+   ]
+  },
+  "Xã Xuân An": {
+   "Huyện Phù Cát": [
+    "Xã Cát Nhơn",
+    "Xã Cát Tường"
+   ]
+  },
+  "Xã Ân Hảo": {
+   "Huyện Hoài Ân": [
+    "Xã Ân Hảo Tây",
+    "Xã Ân Hảo Đông",
+    "Xã Ân Mỹ"
+   ]
+  },
+  "Xã Ân Tường": {
+   "Huyện Hoài Ân": [
+    "Xã Đak Mang",
+    "Xã Ân Hữu",
+    "Xã Ân Tường Tây"
+   ]
+  },
+  "Xã Đề Gi": {
+   "Huyện Phù Cát": [
+    "Xã Cát Minh",
+    "Thị trấn Cát Khánh",
+    "Xã Cát Tài"
+   ]
+  }
+ },
+ "nguon_ten_cu": "vietnamadminunits (sapnhap.bando.com.vn + danhmuchanhchinh.gso.gov.vn), NQ 1685/NQ-UBTVQH15"
+}
