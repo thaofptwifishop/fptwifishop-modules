@@ -1,10 +1,10 @@
 # BẢNG GIÁ /bang-gia-fpt – tóm tắt (cập nhật 08/12/2026)
 
 ---- COPY VÀO CHAT MỚI ----
-kết nối repo. Làm bảng giá /bang-gia-fpt: quét giá 2 tỉnh [Đắk Lắk] và [Gia Lai].
+kết nối repo. Làm bảng giá /bang-gia-fpt: quét giá 4 tỉnh [Thanh Hóa], [Ninh Bình], [Hưng Yên], [Hải Phòng] (nối tiếp, 1 bảng duyệt chung).
 Đọc trước: bang-gia/TOM_TAT.md, bang-gia/QUY_TRINH_GIA.md (không đọc lại chat cũ).
 ---- HẾT ----
-(Xong 2 tỉnh thì sửa dòng trên sang 2 tỉnh kế tiếp.)
+(Xong lô thì sửa dòng trên sang lô kế tiếp.)
 
 Gắn thư mục Mac: "viet bai tin tuc" (file tải tạm để ở `viet bai tin tuc/tam/`, vd bgf.html).
 
@@ -15,18 +15,13 @@ Gắn thư mục Mac: "viet bai tin tuc" (file tải tạm để ở `viet bai t
 - Module: `modules/bang-gia-fpt/m1-bang-gia_copN.html` (cop422, `templates/bang-gia/`) – dán bằng __ghSwap, KHÔNG __ghPut
 - Dữ liệu quét: `data/gia-fptvn-<tinh>-<ngay>.json`; trang tỉnh lấy giá: `tools/dong-bo-gia.py`
 
-## ĐANG DỞ 09/12 – quét xong 4 tỉnh, CHỜ THAO DUYỆT rồi mới lưu /bang-gia-fpt
-- Đắk Lắk, Gia Lai: 1 giá (Giga F1 205k, Sky 200k, Sky F1 210k, Sky F2 230k, F-Game 240k, Meta F1 330k, Combo Giga 220k, Combo Sky 239k, Combo Sky F1 249k, Combo Meta 339k; không Meta, Sky F3).
-- Hà Tĩnh, Nghệ An: 1 giá (Giga F1 205k, Sky 195k, Sky F1 205k, Sky F2 225k, Sky F3 245k, F-Game 235k, Meta 305k, Meta F1 325k, Combo Giga 220k, Combo Sky 239k, Combo Sky F1 259k, Combo Meta 339k).
-- Dự kiến nhóm: N34 Đắk Lắk, N35 Gia Lai, N36 Hà Tĩnh, N37 Nghệ An; tick đã duyệt. Data: data/gia-fptvn-{dak-lak,gia-lai,ha-tinh,nghe-an}-09-12.json.
-- Bài học: điểm thiếu Combo Sky F1/Sky F3 = lỗi đọc trang dang-ky-wifi ("lỗi city"), không phải khác giá.
-
 ## Tình trạng
-- 14/34 tỉnh đã duyệt giá fpt.vn: TP.HCM, Đồng Nai, Tây Ninh, An Giang N17, Cà Mau N18, Cần Thơ N19, Đồng Tháp N20, Vĩnh Long N21, Khánh Hòa N22–N25, Lâm Đồng N26–N28, Đà Nẵng N29–N30, Quảng Ngãi N31, Huế N32, Quảng Trị N33.
-- 20 tỉnh còn giá cũ fptisp. N3 còn 2 tỉnh (Gia Lai, Đắk Lắk); N4, N5 còn 0 tỉnh (giữ). Nhóm mới bắt đầu từ N34; sao lưu dùng ngày mới (__bgf_bk_<ngày><chữ>).
-- Thứ tự còn lại (2 tỉnh/lần): Đắk Lắk + Gia Lai → Hà Tĩnh + Nghệ An → Thanh Hóa + Ninh Bình → Hưng Yên + Hải Phòng → Quảng Ninh + Bắc Ninh → Thái Nguyên + Phú Thọ → Tuyên Quang + Lào Cai → Lạng Sơn + Cao Bằng → Sơn La + Điện Biên → Lai Châu. Hà Nội làm riêng sau cùng (kiểm kỹ cả xã).
+- 18/34 tỉnh đã duyệt giá fpt.vn: Đắk Lắk N34, Gia Lai N35, Hà Tĩnh N36, Nghệ An N37, TP.HCM, Đồng Nai, Tây Ninh, An Giang N17, Cà Mau N18, Cần Thơ N19, Đồng Tháp N20, Vĩnh Long N21, Khánh Hòa N22–N25, Lâm Đồng N26–N28, Đà Nẵng N29–N30, Quảng Ngãi N31, Huế N32, Quảng Trị N33.
+- 16 tỉnh còn giá cũ fptisp. N2 còn 5 tỉnh; N3, N4, N5 còn 0 tỉnh (giữ). Nhóm mới bắt đầu từ N38; sao lưu dùng ngày mới (__bgf_bk_<ngày><chữ>).
+- Thứ tự còn lại (2 tỉnh/lần): Thanh Hóa + Ninh Bình → Hưng Yên + Hải Phòng → Quảng Ninh + Bắc Ninh → Thái Nguyên + Phú Thọ → Tuyên Quang + Lào Cai → Lạng Sơn + Cao Bằng → Sơn La + Điện Biên → Lai Châu. Hà Nội làm riêng sau cùng (kiểm kỹ cả xã).
 
 ## Cách quét (Thao chốt)
+- Từ 09/12 Thao cho làm 4 tỉnh/lô, quét NỐI TIẾP (không song song). Điểm thiếu Combo Sky F1/Sky F3 kèm 'lỗi city' trang dang-ky-wifi = lỗi đọc, không phải khác giá. Lọc __qg.loi() bỏ dòng 'chưa quét'. __qg.start báo 'no location dialog' → __qg.stop, tải lại trang, nạp lại script.
 - Trình duyệt Claude, fpt.vn/internet/ca-nhan, `tools/quet-gia-fptvn.js` SHA 18291dd. Nhắc Thao bấm Cmd+Shift+B cho hiện khung trình duyệt (ẩn thì chậm/treo).
 - Quét ĐỦ mọi phường + 2 xã mẫu (tỉnh sáp nhập: 2 xã mẫu cho MỖI tỉnh cũ, danh sách `data/phuong-xa-34-tinh.json`). Trang dang-ky-wifi (SKY F3, Combo SKY F1) quét mẫu 3 điểm.
 - __qg.start ra 0 phường: chọn tay 1 phường trong "Chọn địa chỉ lắp đặt" + Xác nhận rồi start lại. Chậm dần/nhiều phường trống: __qg.stop(), lưu __qg.json() vào localStorage, tải lại trang, quét tiếp. Phường lỗi đọc thì quét lại riêng, không kết luận khác giá.
