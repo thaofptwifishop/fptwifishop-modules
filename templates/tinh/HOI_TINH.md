@@ -31,4 +31,5 @@ Thao trả lời ngắn cạnh số câu. Tỉnh nào khác mặc định thì g
 - Nhân bản: nguồn Vĩnh Long 94947; mỗi trang 3 bước (hàm __prep JS → find "Thêm mới" lấy ref → click ref thật → chờ 12s). Hàm __prep mất sau mỗi lần trang tải lại → gộp định nghĩa + gọi trong 1 lệnh. Kiểm cả lô 1 lệnh: status + số `<section` = 21.
 - `__dang` quá 45s → luôn chạy nền: `setTimeout(async()=>{window.__r=await __dang([...],SHA)},4000)`, chờ ~75s, đọc `JSON.stringify(__r).slice(-120)` (chỉ cần allLive). Module nào live:false → dán lại riêng `[['m1-bang-gia','copNNN']]`.
 - `__headTinh`: mở thẳng `ManageCategory?type=landing&name=<Lắp mạng FPT Tỉnh>` (lọc còn 1 dòng), chạy nền như trên, chờ 30s. Lỗi og:image + "img no alt w68-menu" là bình thường (chờ Thao).
+- `__headTinh`: lọc theo tên có thể ra 2 dòng (Phú Thọ → thêm Cần Thơ) → xoá dòng thừa khỏi DOM (`tr[data-id]`) rồi mới chạy.
 - Kiểm cuối: `trang-tinh.py <tinh> | grep -iv "khop\|chung, khong"` cho cả lô trong 1 lệnh device_bash.
