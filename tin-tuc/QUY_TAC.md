@@ -17,6 +17,7 @@ Bài là hướng dẫn, không phải trang bán hàng. Xưng "bạn". Bản g�
 Sửa bài Light AI có sẵn: Mac curl trang về `tam/` → stage → `python3 tools/lay-bai.py <file>` → check-bai xem "Tên lạ" (hỏi Thao, đúng thì thêm `data/tu-da-chot.json`) → sửa → bước 3–4.
 
 ## Văn phong
+- Thao 09/12: quy tắc dưới đây không cứng cho mọi bài. Bài nào thấy quy tắc làm bài kém đi (vd top 0 cần đoạn trả lời 2 câu dưới H2) → hỏi Thao, anh duyệt thì làm khác.
 - Câu ≤20 chữ. Đoạn ≤2 câu, ≤40 chữ. Mở bài ≤50 chữ, câu đầu trả lời thẳng tiêu đề.
 - Dưới H2: 1 câu rồi danh sách/bảng/thẻ giá; sau đó không tóm tắt lại. 5–7 H2, tổng ≤1.500 chữ.
 - FAQ: H2 "Câu hỏi thường gặp" → 4–5 H3, trả lời 25–50 chữ (build tự thêm schema FAQPage). Kết luận ≤3 câu.
