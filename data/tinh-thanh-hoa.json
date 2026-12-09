@@ -1,0 +1,1480 @@
+{
+ "slug": "thanh-hoa",
+ "ten": "Thanh Hóa",
+ "ten_ngan": "Thanh Hóa",
+ "ten_hanh_chinh": "Tỉnh Thanh Hóa",
+ "metatitle": "Lắp Mạng FPT Thanh Hóa – Giá Theo Phường, Đăng Ký Nhanh",
+ "mo_ta": "Bảng giá lắp mạng FPT Thanh Hóa theo phường/xã mới. Internet từ 195.000đ/tháng, modem WiFi 6. Gọi/Zalo 0933 000 870.",
+ "khu_vuc_schema": {
+  "@type": "AdministrativeArea",
+  "name": "Tỉnh Thanh Hóa"
+ },
+ "mac_dinh": "N38",
+ "nguon": "/bang-gia-fpt N38 · Thanh Hóa (nhóm N38); tỉnh cũ theo vietnamadminunits; sinh bằng tools/tao-data.py",
+ "nhom": {
+  "N38": {
+   "ten": "Thanh Hóa",
+   "tinh_cu": "Tỉnh Thanh Hóa",
+   "gia": {
+    "SKY": 195000,
+    "SKY F1": 205000,
+    "SKY F2": 225000,
+    "SKY F3": 245000,
+    "COMBO GIGA V.VIP": 220000,
+    "COMBO SKY V.VIP": 239000,
+    "COMBO SKY F1 V.VIP": 259000,
+    "COMBO META V.VIP": 339000,
+    "FGAME": 235000,
+    "META": 305000,
+    "META F1": 325000,
+    "SpeedX1": 350000,
+    "SpeedX1 F1": 380000
+   },
+   "phuong_xa": [
+    "Phường Bỉm Sơn",
+    "Phường Hàm Rồng",
+    "Phường Hạc Thành",
+    "Phường Hải Bình",
+    "Phường Hải Lĩnh",
+    "Phường Nam Sầm Sơn",
+    "Phường Nghi Sơn",
+    "Phường Nguyệt Viên",
+    "Phường Ngọc Sơn",
+    "Phường Quang Trung",
+    "Phường Quảng Phú",
+    "Phường Sầm Sơn",
+    "Phường Trúc Lâm",
+    "Phường Tân Dân",
+    "Phường Tĩnh Gia",
+    "Phường Đào Duy Từ",
+    "Phường Đông Quang",
+    "Phường Đông Sơn",
+    "Phường Đông Tiến",
+    "Xã An Nông",
+    "Xã Ba Đình",
+    "Xã Biện Thượng",
+    "Xã Bá Thước",
+    "Xã Bát Mọt",
+    "Xã Các Sơn",
+    "Xã Công Chính",
+    "Xã Cẩm Thuỷ",
+    "Xã Cẩm Thạch",
+    "Xã Cẩm Tân",
+    "Xã Cẩm Tú",
+    "Xã Cẩm Vân",
+    "Xã Cổ Lũng",
+    "Xã Giao An",
+    "Xã Hiền Kiệt",
+    "Xã Hoa Lộc",
+    "Xã Hoá Quỳ",
+    "Xã Hoạt Giang",
+    "Xã Hoằng Châu",
+    "Xã Hoằng Giang",
+    "Xã Hoằng Hoá",
+    "Xã Hoằng Lộc",
+    "Xã Hoằng Phú",
+    "Xã Hoằng Sơn",
+    "Xã Hoằng Thanh",
+    "Xã Hoằng Tiến",
+    "Xã Hà Long",
+    "Xã Hà Trung",
+    "Xã Hậu Lộc",
+    "Xã Hồ Vương",
+    "Xã Hồi Xuân",
+    "Xã Hợp Tiến",
+    "Xã Kim Tân",
+    "Xã Kiên Thọ",
+    "Xã Lam Sơn",
+    "Xã Linh Sơn",
+    "Xã Luận Thành",
+    "Xã Lĩnh Toại",
+    "Xã Lưu Vệ",
+    "Xã Lương Sơn",
+    "Xã Minh Sơn",
+    "Xã Mường Chanh",
+    "Xã Mường Lát",
+    "Xã Mường Lý",
+    "Xã Mường Mìn",
+    "Xã Mậu Lâm",
+    "Xã Na Mèo",
+    "Xã Nam Xuân",
+    "Xã Nga An",
+    "Xã Nga Sơn",
+    "Xã Nga Thắng",
+    "Xã Nguyệt Ấn",
+    "Xã Ngọc Liên",
+    "Xã Ngọc Lặc",
+    "Xã Ngọc Trạo",
+    "Xã Nhi Sơn",
+    "Xã Như Thanh",
+    "Xã Như Xuân",
+    "Xã Nông Cống",
+    "Xã Phú Lệ",
+    "Xã Phú Xuân",
+    "Xã Pù Luông",
+    "Xã Pù Nhi",
+    "Xã Quan Sơn",
+    "Xã Quang Chiểu",
+    "Xã Quý Lương",
+    "Xã Quý Lộc",
+    "Xã Quảng Bình",
+    "Xã Quảng Chính",
+    "Xã Quảng Ngọc",
+    "Xã Quảng Ninh",
+    "Xã Quảng Yên",
+    "Xã Sao Vàng",
+    "Xã Sơn Thuỷ",
+    "Xã Sơn Điện",
+    "Xã Tam Chung",
+    "Xã Tam Lư",
+    "Xã Tam Thanh",
+    "Xã Thanh Kỳ",
+    "Xã Thanh Phong",
+    "Xã Thanh Quân",
+    "Xã Thiên Phủ",
+    "Xã Thiết Ống",
+    "Xã Thiệu Hoá",
+    "Xã Thiệu Quang",
+    "Xã Thiệu Tiến",
+    "Xã Thiệu Toán",
+    "Xã Thiệu Trung",
+    "Xã Thành Vinh",
+    "Xã Thăng Bình",
+    "Xã Thường Xuân",
+    "Xã Thượng Ninh",
+    "Xã Thạch Bình",
+    "Xã Thạch Lập",
+    "Xã Thạch Quảng",
+    "Xã Thắng Lộc",
+    "Xã Thắng Lợi",
+    "Xã Thọ Bình",
+    "Xã Thọ Long",
+    "Xã Thọ Lập",
+    "Xã Thọ Ngọc",
+    "Xã Thọ Phú",
+    "Xã Thọ Xuân",
+    "Xã Tiên Trang",
+    "Xã Triệu Lộc",
+    "Xã Triệu Sơn",
+    "Xã Trung Chính",
+    "Xã Trung Hạ",
+    "Xã Trung Lý",
+    "Xã Trung Sơn",
+    "Xã Trung Thành",
+    "Xã Trường Lâm",
+    "Xã Trường Văn",
+    "Xã Tân Ninh",
+    "Xã Tân Thành",
+    "Xã Tân Tiến",
+    "Xã Tây Đô",
+    "Xã Tượng Lĩnh",
+    "Xã Tống Sơn",
+    "Xã Vân Du",
+    "Xã Văn Nho",
+    "Xã Văn Phú",
+    "Xã Vĩnh Lộc",
+    "Xã Vạn Lộc",
+    "Xã Vạn Xuân",
+    "Xã Xuân Bình",
+    "Xã Xuân Chinh",
+    "Xã Xuân Du",
+    "Xã Xuân Hoà",
+    "Xã Xuân Lập",
+    "Xã Xuân Thái",
+    "Xã Xuân Tín",
+    "Xã Yên Khương",
+    "Xã Yên Nhân",
+    "Xã Yên Ninh",
+    "Xã Yên Phú",
+    "Xã Yên Thắng",
+    "Xã Yên Thọ",
+    "Xã Yên Trường",
+    "Xã Yên Định",
+    "Xã Điền Lư",
+    "Xã Điền Quang",
+    "Xã Đông Thành",
+    "Xã Định Hoà",
+    "Xã Định Tân",
+    "Xã Đồng Lương",
+    "Xã Đồng Tiến"
+   ]
+  }
+ },
+ "goi_bao_gia": [
+  "SpeedX1"
+ ],
+ "wifi7_bao_gia": true,
+ "thong_tin": {
+  "lap": "hen_lich",
+  "vung_chu": "Thanh Hóa",
+  "an_tam_7": "Gọi báo giá",
+  "wifi7": "giữ module, Gọi báo giá",
+  "vung": "1 vùng"
+ },
+ "seo": {
+  "h2": "Lắp mạng FPT Thanh Hóa: bảng giá theo phường, xã và cách đăng ký",
+  "tom_tat": "Lắp mạng FPT ở Thanh Hóa có gói Internet Sky {GIA:SKY}/tháng, Combo Sky V.VIP {GIA:COMBO SKY V.VIP}/tháng, cùng một bảng giá ở cả 166 phường, xã. Khi đăng ký chỉ đóng phí hoà mạng 300.000đ, công lắp đặt không tính phí, không đặt cọc, có modem WiFi 6. Gọi hoặc nhắn Zalo 0933 000 870 để kiểm tra hạ tầng và hẹn lịch lắp.",
+  "mo_dau": "Khách ở Hạc Thành, Sầm Sơn, Bỉm Sơn hay Nghi Sơn thường hỏi giá cước FPT ở phường, xã mình là bao nhiêu, đăng ký cần gì và bao lâu có mạng. Bài này tổng hợp giá từng gói, chi phí ban đầu, thủ tục và cách chọn gói, để anh/chị nắm rõ trước khi đăng ký lắp mạng FPT Thanh Hóa.",
+  "gia_h3": "Giá lắp mạng FPT ở Thanh Hóa bao nhiêu?",
+  "gia_intro": "Mọi phường, xã ở Thanh Hóa dùng chung một bảng giá. Bảng dưới là cước tháng của các gói phổ biến theo bảng giá FPT Telecom hiện tại:",
+  "nhan_nhom": {},
+  "ghi_chu_gia": "Giá cập nhật 12/2026 theo bảng giá FPT Telecom, có thể thay đổi theo chương trình từng thời điểm. Nhà 1 trệt 3 lầu có thêm gói Internet Sky F3 {GIA:SKY F3}/tháng. Gói Sky An Tâm 7 tặng camera và gói Wi-Fi 7 SpeedX1 ở Thanh Hóa hiện báo giá theo từng địa chỉ. Chọn đúng phường, xã ở bảng giá phía trên để xem đủ các gói tại địa chỉ của anh/chị.",
+  "phuong": [
+   "Tìm phường, xã của mình ở đâu?",
+   "Thanh Hóa hiện có 166 đơn vị hành chính cấp xã, gồm 19 phường và 147 xã. Ô chọn phường ở bảng giá phía trên gồm các phường, xã thuộc TP. Thanh Hóa, TP. Sầm Sơn, thị xã Bỉm Sơn, Nghi Sơn và các huyện Hà Trung, Quảng Xương, Thiệu Hóa, Triệu Sơn, Nga Sơn, Vĩnh Lộc, Bá Thước, Thường Xuân, Như Thanh, Nông Cống, Cẩm Thủy, Lang Chánh, Quan Hóa, Hậu Lộc, Như Xuân, Hoằng Hóa, Thạch Thành, Ngọc Lặc, Thọ Xuân, Mường Lát, Quan Sơn, Yên Định cũ.",
+   "Ô chọn phường nhận cả tên cũ: gõ \"Bỉm Sơn\" sẽ ra các phường Bỉm Sơn, Quang Trung. Không tìm thấy địa chỉ thì gọi hoặc nhắn Zalo {TEL}, em tra giúp."
+  ],
+  "faq": [
+   [
+    "Nhà 3–4 tầng ở Hạc Thành, Hàm Rồng, Sầm Sơn nên chọn gói FPT nào?",
+    "Nhà nhiều tầng nên chọn Internet Sky F3 ({GIA:SKY F3}/tháng), có thêm thiết bị WiFi Mesh để tầng trên vẫn có sóng mạnh. Nhà 1 trệt 1 lầu dùng Sky F1 ({GIA:SKY F1}/tháng) là đủ. Gọi hoặc nhắn Zalo {TEL}, em tư vấn theo diện tích và số tầng nhà mình."
+   ],
+   [
+    "Giá mạng FPT ở xã vùng núi Thanh Hóa có cao hơn ở phường không?",
+    "Không. Theo bảng giá FPT Telecom, cả 166 phường, xã ở Thanh Hóa, từ Hạc Thành, Đông Quang đến các xã miền núi, đều chung một mức: Internet Sky {GIA:SKY}/tháng, Sky F1 {GIA:SKY F1}/tháng, Combo Sky V.VIP {GIA:COMBO SKY V.VIP}/tháng. Xã nào đã có hạ tầng hay chưa thì anh/chị gọi hoặc nhắn Zalo {TEL} để em kiểm tra trước khi hẹn lịch lắp."
+   ],
+   [
+    "Ở chung cư tại Thanh Hóa lắp mạng FPT như thế nào?",
+    "Anh/chị báo tên toà nhà để em kiểm tra toà nhà đã có hạ tầng FPT chưa. Lắp mạng ở chung cư áp dụng hình thức trả trước 6 tháng. Gọi hoặc nhắn Zalo {TEL} để em báo giá đúng gói tại toà nhà."
+   ]
+  ],
+  "ket": "Cần lắp mạng FPT ở Thanh Hóa, từ Hạc Thành, Hàm Rồng, Sầm Sơn đến Bỉm Sơn, Nghi Sơn: gọi hoặc nhắn Zalo {TEL} để kiểm tra hạ tầng và được báo giá đúng địa chỉ, tư vấn miễn phí.",
+  "faq_ha_tang": "Các phường, xã có trong ô chọn phường ở bảng giá phía trên, từ Bỉm Sơn, Thanh Hóa, Nghi Sơn đến Sầm Sơn, Hà Trung, Quảng Xương, Thiệu Hóa, đều đã có hạ tầng cáp quang FPT. Để biết chính xác tại nhà mình, anh/chị gọi hoặc nhắn Zalo {TEL} báo địa chỉ, em kiểm tra và hẹn khảo sát.",
+  "chon_goi": "Nhà trệt, phòng trọ dùng <strong>Internet Sky</strong> là đủ; nhà 1 trệt 1 lầu chọn <strong>Internet Sky F1</strong>, nhà 1 trệt 2 lầu chọn <strong>Sky F2</strong>, nhà 1 trệt 3 lầu chọn <strong>Sky F3</strong> để tầng nào cũng có sóng WiFi Mesh. Nhà có người xem bóng đá, phim, truyền hình thì Combo Sky V.VIP ({GIA:COMBO SKY V.VIP}/tháng) đã gồm FPT Play có Ngoại hạng Anh 2026/27. Game thủ chọn F-Game; quán cafe, cửa hàng, nhà nghỉ cần upload nhiều chọn dòng Meta có tốc độ tải lên 1 Gbps."
+ },
+ "ten_cu": {
+  "Phường Bỉm Sơn": {
+   "Thị xã Bỉm Sơn": [
+    "Phường Ba Đình",
+    "Phường Lam Sơn",
+    "Phường Đông Sơn"
+   ],
+   "Huyện Hà Trung": [
+    "Xã Hà Vinh"
+   ]
+  },
+  "Phường Hàm Rồng": {
+   "Thành phố Thanh Hóa": [
+    "Phường Hàm Rồng",
+    "Phường Đông Thọ",
+    "Phường Nam Ngạn",
+    "Phường Đông Cương",
+    "Phường Thiệu Dương"
+   ]
+  },
+  "Phường Hạc Thành": {
+   "Thành phố Thanh Hóa": [
+    "Phường Đông Thọ",
+    "Phường Trường Thi",
+    "Phường Điện Biên",
+    "Phường Phú Sơn",
+    "Phường Lam Sơn",
+    "Phường Ba Đình",
+    "Phường Ngọc Trạo",
+    "Phường Đông Vệ",
+    "Phường Đông Sơn",
+    "Phường Đông Hương",
+    "Phường Đông Hải",
+    "Phường An Hưng"
+   ]
+  },
+  "Phường Hải Bình": {
+   "Thị xã Nghi Sơn": [
+    "Phường Hải Bình",
+    "Phường Tĩnh Hải",
+    "Phường Mai Lâm"
+   ]
+  },
+  "Phường Hải Lĩnh": {
+   "Thị xã Nghi Sơn": [
+    "Phường Hải Lĩnh",
+    "Xã Định Hải",
+    "Phường Ninh Hải"
+   ]
+  },
+  "Phường Nam Sầm Sơn": {
+   "Thành phố Sầm Sơn": [
+    "Xã Quảng Minh",
+    "Xã Đại Hùng",
+    "Phường Quảng Vinh"
+   ],
+   "Huyện Quảng Xương": [
+    "Xã Quảng Giao"
+   ]
+  },
+  "Phường Nghi Sơn": {
+   "Thị xã Nghi Sơn": [
+    "Phường Hải Thượng",
+    "Xã Nghi Sơn",
+    "Xã Hải Hà"
+   ]
+  },
+  "Phường Nguyệt Viên": {
+   "Thành phố Thanh Hóa": [
+    "Phường Tào Xuyên",
+    "Phường Long Anh",
+    "Phường Hoằng Quang",
+    "Phường Hoằng Đại"
+   ]
+  },
+  "Phường Ngọc Sơn": {
+   "Thị xã Nghi Sơn": [
+    "Phường Hải Châu",
+    "Xã Thanh Thủy",
+    "Xã Thanh Sơn",
+    "Phường Hải Ninh"
+   ]
+  },
+  "Phường Quang Trung": {
+   "Thị xã Bỉm Sơn": [
+    "Phường Bắc Sơn",
+    "Phường Ngọc Trạo",
+    "Phường Phú Sơn",
+    "Xã Quang Trung"
+   ]
+  },
+  "Phường Quảng Phú": {
+   "Thành phố Thanh Hóa": [
+    "Phường Quảng Hưng",
+    "Phường Quảng Thành",
+    "Phường Quảng Thịnh",
+    "Phường Quảng Đông",
+    "Phường Quảng Cát",
+    "Phường Quảng Phú",
+    "Phường Quảng Tâm"
+   ]
+  },
+  "Phường Sầm Sơn": {
+   "Thành phố Sầm Sơn": [
+    "Phường Trung Sơn",
+    "Phường Bắc Sơn",
+    "Phường Trường Sơn",
+    "Phường Quảng Cư",
+    "Phường Quảng Tiến",
+    "Phường Quảng Thọ",
+    "Phường Quảng Châu"
+   ]
+  },
+  "Phường Trúc Lâm": {
+   "Thị xã Nghi Sơn": [
+    "Xã Phú Sơn",
+    "Xã Phú Lâm",
+    "Phường Trúc Lâm",
+    "Xã Tùng Lâm"
+   ]
+  },
+  "Phường Tân Dân": {
+   "Thị xã Nghi Sơn": [
+    "Xã Ngọc Lĩnh",
+    "Phường Hải An",
+    "Phường Tân Dân"
+   ]
+  },
+  "Phường Tĩnh Gia": {
+   "Thị xã Nghi Sơn": [
+    "Phường Hải Hòa",
+    "Xã Hải Nhân",
+    "Phường Bình Minh",
+    "Phường Hải Thanh"
+   ]
+  },
+  "Phường Đào Duy Từ": {
+   "Thị xã Nghi Sơn": [
+    "Phường Nguyên Bình",
+    "Phường Xuân Lâm"
+   ]
+  },
+  "Phường Đông Quang": {
+   "Thành phố Thanh Hóa": [
+    "Phường Quảng Thắng",
+    "Xã Đông Yên",
+    "Xã Đông Văn",
+    "Xã Đông Phú",
+    "Xã Đông Nam",
+    "Xã Đông Quang",
+    "Xã Đông Vinh",
+    "Phường An Hưng"
+   ]
+  },
+  "Phường Đông Sơn": {
+   "Thành phố Thanh Hóa": [
+    "Phường Rừng Thông",
+    "Xã Đông Hoàng",
+    "Xã Đông Ninh",
+    "Xã Đông Hòa",
+    "Xã Đông Minh",
+    "Xã Đông Khê",
+    "Phường Đông Thịnh",
+    "Phường Đông Tân"
+   ]
+  },
+  "Phường Đông Tiến": {
+   "Thành phố Thanh Hóa": [
+    "Xã Thiệu Vân",
+    "Phường Thiệu Khánh",
+    "Phường Đông Lĩnh",
+    "Xã Đông Thanh",
+    "Xã Đông Tiến"
+   ],
+   "Huyện Thiệu Hóa": [
+    "Xã Tân Châu",
+    "Xã Thiệu Giao"
+   ]
+  },
+  "Xã An Nông": {
+   "Huyện Triệu Sơn": [
+    "Xã An Nông",
+    "Xã Tiến Nông",
+    "Xã Khuyến Nông",
+    "Xã Nông Trường"
+   ]
+  },
+  "Xã Ba Đình": {
+   "Huyện Nga Sơn": [
+    "Xã Ba Đình",
+    "Xã Nga Vịnh",
+    "Xã Nga Thiện",
+    "Xã Nga Trường"
+   ]
+  },
+  "Xã Biện Thượng": {
+   "Huyện Vĩnh Lộc": [
+    "Xã Vĩnh Hùng",
+    "Xã Minh Tân",
+    "Xã Vĩnh Thịnh",
+    "Xã Vĩnh An"
+   ]
+  },
+  "Xã Bá Thước": {
+   "Huyện Bá Thước": [
+    "Thị trấn Cành Nàng",
+    "Xã Hạ Trung",
+    "Xã Ban Công"
+   ]
+  },
+  "Xã Bát Mọt": {
+   "Huyện Thường Xuân": [
+    "Xã Bát Mọt"
+   ]
+  },
+  "Xã Các Sơn": {
+   "Thị xã Nghi Sơn": [
+    "Xã Anh Sơn",
+    "Xã Các Sơn"
+   ]
+  },
+  "Xã Công Chính": {
+   "Huyện Như Thanh": [
+    "Xã Thanh Tân"
+   ],
+   "Huyện Nông Cống": [
+    "Xã Công Liêm",
+    "Xã Công Chính",
+    "Xã Yên Mỹ"
+   ]
+  },
+  "Xã Cẩm Thuỷ": {
+   "Huyện Cẩm Thủy": [
+    "Thị trấn Phong Sơn",
+    "Xã Cẩm Ngọc"
+   ]
+  },
+  "Xã Cẩm Thạch": {
+   "Huyện Cẩm Thủy": [
+    "Xã Cẩm Thành",
+    "Xã Cẩm Thạch",
+    "Xã Cẩm Liên",
+    "Xã Cẩm Bình"
+   ]
+  },
+  "Xã Cẩm Tân": {
+   "Huyện Cẩm Thủy": [
+    "Xã Cẩm Long",
+    "Xã Cẩm Tân",
+    "Xã Cẩm Phú"
+   ]
+  },
+  "Xã Cẩm Tú": {
+   "Huyện Cẩm Thủy": [
+    "Xã Cẩm Quý",
+    "Xã Cẩm Lương",
+    "Xã Cẩm Giang",
+    "Xã Cẩm Tú"
+   ]
+  },
+  "Xã Cẩm Vân": {
+   "Huyện Cẩm Thủy": [
+    "Xã Cẩm Châu",
+    "Xã Cẩm Tâm",
+    "Xã Cẩm Yên",
+    "Xã Cẩm Vân"
+   ]
+  },
+  "Xã Cổ Lũng": {
+   "Huyện Bá Thước": [
+    "Xã Lũng Cao",
+    "Xã Cổ Lũng"
+   ]
+  },
+  "Xã Giao An": {
+   "Huyện Lang Chánh": [
+    "Xã Giao An",
+    "Xã Giao Thiện"
+   ]
+  },
+  "Xã Hiền Kiệt": {
+   "Huyện Quan Hóa": [
+    "Xã Hiền Chung",
+    "Xã Hiền Kiệt"
+   ]
+  },
+  "Xã Hoa Lộc": {
+   "Huyện Hậu Lộc": [
+    "Xã Xuân Lộc",
+    "Xã Hoa Lộc",
+    "Xã Liên Lộc",
+    "Xã Quang Lộc",
+    "Xã Phú Lộc",
+    "Xã Hòa Lộc"
+   ]
+  },
+  "Xã Hoá Quỳ": {
+   "Huyện Như Xuân": [
+    "Xã Hóa Quỳ",
+    "Xã Bình Lương"
+   ]
+  },
+  "Xã Hoạt Giang": {
+   "Huyện Hà Trung": [
+    "Thị trấn Hà Trung",
+    "Xã Hoạt Giang",
+    "Xã Yên Dương",
+    "Xã Hà Bình"
+   ]
+  },
+  "Xã Hoằng Châu": {
+   "Huyện Hoằng Hóa": [
+    "Xã Hoằng Thắng",
+    "Xã Hoằng Phong",
+    "Xã Hoằng Lưu",
+    "Xã Hoằng Châu"
+   ]
+  },
+  "Xã Hoằng Giang": {
+   "Huyện Hoằng Hóa": [
+    "Xã Hoằng Xuân",
+    "Xã Hoằng Giang",
+    "Xã Hoằng Quỳ",
+    "Xã Hoằng Hợp"
+   ]
+  },
+  "Xã Hoằng Hoá": {
+   "Huyện Hoằng Hóa": [
+    "Thị trấn Bút Sơn",
+    "Xã Hoằng Đức",
+    "Xã Hoằng Hà",
+    "Xã Hoằng Đạt",
+    "Xã Hoằng Đạo",
+    "Xã Hoằng Đồng"
+   ]
+  },
+  "Xã Hoằng Lộc": {
+   "Huyện Hoằng Hóa": [
+    "Xã Hoằng Thái",
+    "Xã Hoằng Thịnh",
+    "Xã Hoằng Thành",
+    "Xã Hoằng Lộc",
+    "Xã Hoằng Trạch",
+    "Xã Hoằng Tân"
+   ]
+  },
+  "Xã Hoằng Phú": {
+   "Huyện Hoằng Hóa": [
+    "Xã Hoằng Phú",
+    "Xã Hoằng Kim",
+    "Xã Hoằng Trung",
+    "Xã Hoằng Quý"
+   ]
+  },
+  "Xã Hoằng Sơn": {
+   "Huyện Hoằng Hóa": [
+    "Xã Hoằng Trinh",
+    "Xã Hoằng Sơn",
+    "Xã Hoằng Cát",
+    "Xã Hoằng Xuyên"
+   ]
+  },
+  "Xã Hoằng Thanh": {
+   "Huyện Hoằng Hóa": [
+    "Xã Hoằng Ngọc",
+    "Xã Hoằng Đông",
+    "Xã Hoằng Thanh",
+    "Xã Hoằng Phụ"
+   ]
+  },
+  "Xã Hoằng Tiến": {
+   "Huyện Hoằng Hóa": [
+    "Xã Hoằng Yến",
+    "Xã Hoằng Tiến",
+    "Xã Hoằng Hải",
+    "Xã Hoằng Trường"
+   ]
+  },
+  "Xã Hà Long": {
+   "Huyện Hà Trung": [
+    "Thị trấn Hà Long",
+    "Xã Hà Bắc",
+    "Xã Hà Giang"
+   ]
+  },
+  "Xã Hà Trung": {
+   "Huyện Hà Trung": [
+    "Thị trấn Hà Trung",
+    "Xã Hà Ngọc",
+    "Xã Yến Sơn",
+    "Xã Hà Đông",
+    "Xã Hà Bình"
+   ]
+  },
+  "Xã Hậu Lộc": {
+   "Huyện Hậu Lộc": [
+    "Thị trấn Hậu Lộc",
+    "Xã Lộc Sơn",
+    "Xã Mỹ Lộc",
+    "Xã Thuần Lộc"
+   ]
+  },
+  "Xã Hồ Vương": {
+   "Huyện Nga Sơn": [
+    "Xã Nga Giáp",
+    "Xã Nga Hải",
+    "Xã Nga Thành",
+    "Xã Nga Liên"
+   ]
+  },
+  "Xã Hồi Xuân": {
+   "Huyện Quan Hóa": [
+    "Thị trấn Hồi Xuân",
+    "Xã Phú Nghiêm"
+   ]
+  },
+  "Xã Hợp Tiến": {
+   "Huyện Triệu Sơn": [
+    "Xã Hợp Lý",
+    "Xã Hợp Tiến",
+    "Xã Hợp Thành",
+    "Xã Triệu Thành",
+    "Xã Hợp Thắng"
+   ]
+  },
+  "Xã Kim Tân": {
+   "Huyện Thạch Thành": [
+    "Thị trấn Kim Tân",
+    "Xã Thạch Định",
+    "Xã Thành Trực",
+    "Xã Thành Thọ",
+    "Xã Thành Tiến",
+    "Xã Thành Hưng"
+   ]
+  },
+  "Xã Kiên Thọ": {
+   "Huyện Ngọc Lặc": [
+    "Xã Phùng Minh",
+    "Xã Phúc Thịnh",
+    "Xã Kiên Thọ"
+   ]
+  },
+  "Xã Lam Sơn": {
+   "Huyện Thọ Xuân": [
+    "Xã Thọ Xương",
+    "Xã Xuân Bái",
+    "Thị trấn Lam Sơn"
+   ]
+  },
+  "Xã Linh Sơn": {
+   "Huyện Lang Chánh": [
+    "Xã Trí Nang",
+    "Thị trấn Lang Chánh"
+   ]
+  },
+  "Xã Luận Thành": {
+   "Huyện Thường Xuân": [
+    "Xã Xuân Cao",
+    "Xã Luận Thành",
+    "Xã Luận Khê"
+   ]
+  },
+  "Xã Lĩnh Toại": {
+   "Huyện Hà Trung": [
+    "Xã Lĩnh Toại",
+    "Xã Thái Lai",
+    "Xã Hà Châu",
+    "Xã Hà Hải"
+   ]
+  },
+  "Xã Lưu Vệ": {
+   "Huyện Quảng Xương": [
+    "Thị trấn Tân Phong",
+    "Xã Quảng Đức",
+    "Xã Quảng Định"
+   ]
+  },
+  "Xã Lương Sơn": {
+   "Huyện Thường Xuân": [
+    "Xã Lương Sơn"
+   ]
+  },
+  "Xã Minh Sơn": {
+   "Huyện Ngọc Lặc": [
+    "Xã Lam Sơn",
+    "Xã Cao Ngọc",
+    "Xã Minh Tiến",
+    "Xã Minh Sơn"
+   ]
+  },
+  "Xã Mường Chanh": {
+   "Huyện Mường Lát": [
+    "Xã Mường Chanh"
+   ]
+  },
+  "Xã Mường Lát": {
+   "Huyện Mường Lát": [
+    "Thị trấn Mường Lát"
+   ]
+  },
+  "Xã Mường Lý": {
+   "Huyện Mường Lát": [
+    "Xã Mường Lý"
+   ]
+  },
+  "Xã Mường Mìn": {
+   "Huyện Quan Sơn": [
+    "Xã Mường Mìn"
+   ]
+  },
+  "Xã Mậu Lâm": {
+   "Huyện Như Thanh": [
+    "Xã Mậu Lâm",
+    "Xã Phú Nhuận"
+   ]
+  },
+  "Xã Na Mèo": {
+   "Huyện Quan Sơn": [
+    "Xã Na Mèo"
+   ]
+  },
+  "Xã Nam Xuân": {
+   "Huyện Quan Hóa": [
+    "Xã Nam Tiến",
+    "Xã Nam Xuân"
+   ]
+  },
+  "Xã Nga An": {
+   "Huyện Nga Sơn": [
+    "Xã Nga An",
+    "Xã Nga Phú",
+    "Xã Nga Điền"
+   ]
+  },
+  "Xã Nga Sơn": {
+   "Huyện Nga Sơn": [
+    "Thị trấn Nga Sơn",
+    "Xã Nga Hiệp",
+    "Xã Nga Thanh",
+    "Xã Nga Yên",
+    "Xã Nga Thủy"
+   ]
+  },
+  "Xã Nga Thắng": {
+   "Huyện Nga Sơn": [
+    "Xã Nga Văn",
+    "Xã Nga Phượng",
+    "Xã Nga Thạch",
+    "Xã Nga Thắng"
+   ]
+  },
+  "Xã Nguyệt Ấn": {
+   "Huyện Ngọc Lặc": [
+    "Xã Vân Am",
+    "Xã Phùng Giáo",
+    "Xã Nguyệt Ấn"
+   ]
+  },
+  "Xã Ngọc Liên": {
+   "Huyện Ngọc Lặc": [
+    "Xã Ngọc Liên",
+    "Xã Ngọc Sơn",
+    "Xã Lộc Thịnh",
+    "Xã Cao Thịnh",
+    "Xã Ngọc Trung"
+   ]
+  },
+  "Xã Ngọc Lặc": {
+   "Huyện Ngọc Lặc": [
+    "Thị trấn Ngọc Lặc",
+    "Xã Mỹ Tân",
+    "Xã Thúy Sơn"
+   ]
+  },
+  "Xã Ngọc Trạo": {
+   "Huyện Thạch Thành": [
+    "Xã Thành Tâm",
+    "Xã Thành An",
+    "Xã Thành Long",
+    "Xã Ngọc Trạo"
+   ]
+  },
+  "Xã Nhi Sơn": {
+   "Huyện Mường Lát": [
+    "Xã Nhi Sơn"
+   ]
+  },
+  "Xã Như Thanh": {
+   "Huyện Như Thanh": [
+    "Thị trấn Bến Sung",
+    "Xã Xuân Khang",
+    "Xã Hải Long",
+    "Xã Yên Thọ"
+   ]
+  },
+  "Xã Như Xuân": {
+   "Huyện Như Xuân": [
+    "Thị trấn Yên Cát",
+    "Xã Tân Bình"
+   ]
+  },
+  "Xã Nông Cống": {
+   "Huyện Nông Cống": [
+    "Thị trấn Nông Cống",
+    "Xã Minh Nghĩa",
+    "Xã Minh Khôi",
+    "Xã Vạn Hòa",
+    "Xã Vạn Thắng",
+    "Xã Vạn Thiện"
+   ]
+  },
+  "Xã Phú Lệ": {
+   "Huyện Quan Hóa": [
+    "Xã Phú Thanh",
+    "Xã Phú Lệ",
+    "Xã Phú Sơn"
+   ]
+  },
+  "Xã Phú Xuân": {
+   "Huyện Quan Hóa": [
+    "Xã Phú Xuân"
+   ]
+  },
+  "Xã Pù Luông": {
+   "Huyện Bá Thước": [
+    "Xã Thành Sơn",
+    "Xã Lũng Niêm",
+    "Xã Thành Lâm"
+   ]
+  },
+  "Xã Pù Nhi": {
+   "Huyện Mường Lát": [
+    "Xã Pù Nhi"
+   ]
+  },
+  "Xã Quan Sơn": {
+   "Huyện Quan Sơn": [
+    "Xã Trung Thượng",
+    "Thị trấn Sơn Lư"
+   ]
+  },
+  "Xã Quang Chiểu": {
+   "Huyện Mường Lát": [
+    "Xã Quang Chiểu"
+   ]
+  },
+  "Xã Quý Lương": {
+   "Huyện Bá Thước": [
+    "Xã Lương Ngoại",
+    "Xã Lương Nội",
+    "Xã Lương Trung"
+   ]
+  },
+  "Xã Quý Lộc": {
+   "Huyện Yên Định": [
+    "Thị trấn Yên Lâm",
+    "Thị trấn Quý Lộc",
+    "Xã Yên Thọ"
+   ]
+  },
+  "Xã Quảng Bình": {
+   "Huyện Quảng Xương": [
+    "Xã Quảng Bình",
+    "Xã Quảng Lưu",
+    "Xã Quảng Lộc",
+    "Xã Quảng Thái"
+   ]
+  },
+  "Xã Quảng Chính": {
+   "Huyện Quảng Xương": [
+    "Xã Quảng Khê",
+    "Xã Quảng Trung",
+    "Xã Quảng Chính",
+    "Xã Quảng Trường"
+   ]
+  },
+  "Xã Quảng Ngọc": {
+   "Huyện Quảng Xương": [
+    "Xã Quảng Hợp",
+    "Xã Quảng Văn",
+    "Xã Quảng Ngọc",
+    "Xã Quảng Phúc"
+   ]
+  },
+  "Xã Quảng Ninh": {
+   "Huyện Quảng Xương": [
+    "Xã Quảng Nhân",
+    "Xã Quảng Ninh",
+    "Xã Quảng Hải"
+   ]
+  },
+  "Xã Quảng Yên": {
+   "Huyện Quảng Xương": [
+    "Xã Quảng Trạch",
+    "Xã Quảng Long",
+    "Xã Quảng Yên",
+    "Xã Quảng Hòa"
+   ]
+  },
+  "Xã Sao Vàng": {
+   "Huyện Thọ Xuân": [
+    "Xã Xuân Sinh",
+    "Xã Thọ Lâm",
+    "Xã Xuân Phú",
+    "Thị trấn Sao Vàng"
+   ]
+  },
+  "Xã Sơn Thuỷ": {
+   "Huyện Quan Sơn": [
+    "Xã Sơn Thủy"
+   ]
+  },
+  "Xã Sơn Điện": {
+   "Huyện Quan Sơn": [
+    "Xã Sơn Điện"
+   ]
+  },
+  "Xã Tam Chung": {
+   "Huyện Mường Lát": [
+    "Xã Tam Chung"
+   ]
+  },
+  "Xã Tam Lư": {
+   "Huyện Quan Sơn": [
+    "Xã Sơn Hà",
+    "Thị trấn Sơn Lư",
+    "Xã Tam Lư"
+   ]
+  },
+  "Xã Tam Thanh": {
+   "Huyện Quan Sơn": [
+    "Xã Tam Thanh"
+   ]
+  },
+  "Xã Thanh Kỳ": {
+   "Huyện Như Thanh": [
+    "Xã Thanh Tân",
+    "Xã Thanh Kỳ"
+   ]
+  },
+  "Xã Thanh Phong": {
+   "Huyện Như Xuân": [
+    "Xã Thanh Hòa",
+    "Xã Thanh Phong",
+    "Xã Thanh Lâm"
+   ]
+  },
+  "Xã Thanh Quân": {
+   "Huyện Như Xuân": [
+    "Xã Thanh Quân",
+    "Xã Thanh Xuân",
+    "Xã Thanh Sơn"
+   ]
+  },
+  "Xã Thiên Phủ": {
+   "Huyện Quan Hóa": [
+    "Xã Thiên Phủ",
+    "Xã Nam Động"
+   ]
+  },
+  "Xã Thiết Ống": {
+   "Huyện Bá Thước": [
+    "Xã Thiết Ống",
+    "Xã Thiết Kế"
+   ]
+  },
+  "Xã Thiệu Hoá": {
+   "Huyện Thiệu Hóa": [
+    "Thị trấn Thiệu Hóa",
+    "Xã Thiệu Phúc",
+    "Xã Thiệu Công",
+    "Xã Thiệu Long",
+    "Xã Thiệu Nguyên"
+   ]
+  },
+  "Xã Thiệu Quang": {
+   "Huyện Thiệu Hóa": [
+    "Thị trấn Thiệu Hóa",
+    "Xã Thiệu Giang",
+    "Xã Thiệu Duy",
+    "Xã Thiệu Hợp",
+    "Xã Thiệu Thịnh",
+    "Xã Thiệu Quang"
+   ]
+  },
+  "Xã Thiệu Tiến": {
+   "Huyện Thiệu Hóa": [
+    "Xã Thiệu Ngọc",
+    "Xã Thiệu Vũ",
+    "Xã Thiệu Tiến",
+    "Xã Thiệu Thành"
+   ]
+  },
+  "Xã Thiệu Toán": {
+   "Huyện Thiệu Hóa": [
+    "Xã Thiệu Toán",
+    "Xã Thiệu Chính",
+    "Xã Thiệu Hòa",
+    "Thị trấn Hậu Hiền"
+   ]
+  },
+  "Xã Thiệu Trung": {
+   "Huyện Thiệu Hóa": [
+    "Thị trấn Thiệu Hóa",
+    "Xã Thiệu Viên",
+    "Xã Thiệu Lý",
+    "Xã Thiệu Vận",
+    "Xã Thiệu Trung"
+   ]
+  },
+  "Xã Thành Vinh": {
+   "Huyện Thạch Thành": [
+    "Xã Thành Mỹ",
+    "Xã Thành Yên",
+    "Xã Thành Vinh",
+    "Xã Thành Minh"
+   ]
+  },
+  "Xã Thăng Bình": {
+   "Huyện Nông Cống": [
+    "Xã Thăng Long",
+    "Xã Thăng Bình",
+    "Xã Thăng Thọ"
+   ]
+  },
+  "Xã Thường Xuân": {
+   "Huyện Thường Xuân": [
+    "Thị trấn Thường Xuân",
+    "Xã Xuân Dương",
+    "Xã Thọ Thanh",
+    "Xã Ngọc Phụng"
+   ]
+  },
+  "Xã Thượng Ninh": {
+   "Huyện Như Xuân": [
+    "Xã Cát Vân",
+    "Xã Cát Tân",
+    "Xã Thượng Ninh"
+   ]
+  },
+  "Xã Thạch Bình": {
+   "Huyện Thạch Thành": [
+    "Xã Thạch Cẩm",
+    "Xã Thạch Sơn",
+    "Xã Thạch Bình",
+    "Xã Thạch Long"
+   ]
+  },
+  "Xã Thạch Lập": {
+   "Huyện Ngọc Lặc": [
+    "Xã Thạch Lập",
+    "Xã Quang Trung",
+    "Xã Đồng Thịnh"
+   ]
+  },
+  "Xã Thạch Quảng": {
+   "Huyện Thạch Thành": [
+    "Xã Thạch Lâm",
+    "Xã Thạch Quảng",
+    "Xã Thạch Tượng"
+   ]
+  },
+  "Xã Thắng Lộc": {
+   "Huyện Thường Xuân": [
+    "Xã Xuân Thắng",
+    "Xã Xuân Lộc"
+   ]
+  },
+  "Xã Thắng Lợi": {
+   "Huyện Nông Cống": [
+    "Xã Trung Thành",
+    "Xã Tế Thắng",
+    "Xã Tế Lợi",
+    "Xã Tế Nông"
+   ]
+  },
+  "Xã Thọ Bình": {
+   "Huyện Triệu Sơn": [
+    "Xã Thọ Sơn",
+    "Xã Thọ Bình",
+    "Xã Bình Sơn"
+   ]
+  },
+  "Xã Thọ Long": {
+   "Huyện Thọ Xuân": [
+    "Xã Bắc Lương",
+    "Xã Nam Giang",
+    "Xã Xuân Phong",
+    "Xã Thọ Lộc",
+    "Xã Tây Hồ"
+   ]
+  },
+  "Xã Thọ Lập": {
+   "Huyện Thọ Xuân": [
+    "Xã Xuân Thiên",
+    "Xã Thuận Minh",
+    "Xã Thọ Lập"
+   ]
+  },
+  "Xã Thọ Ngọc": {
+   "Huyện Triệu Sơn": [
+    "Xã Thọ Tiến",
+    "Xã Xuân Thọ",
+    "Xã Thọ Ngọc",
+    "Xã Thọ Cường"
+   ]
+  },
+  "Xã Thọ Phú": {
+   "Huyện Triệu Sơn": [
+    "Xã Xuân Lộc",
+    "Xã Thọ Dân",
+    "Xã Thọ Tân",
+    "Xã Thọ Phú",
+    "Xã Thọ Thế"
+   ]
+  },
+  "Xã Thọ Xuân": {
+   "Huyện Thọ Xuân": [
+    "Xã Xuân Hồng",
+    "Thị trấn Thọ Xuân",
+    "Xã Xuân Trường",
+    "Xã Xuân Giang"
+   ]
+  },
+  "Xã Tiên Trang": {
+   "Huyện Quảng Xương": [
+    "Xã Tiên Trang",
+    "Xã Quảng Nham",
+    "Xã Quảng Thạch"
+   ]
+  },
+  "Xã Triệu Lộc": {
+   "Huyện Hậu Lộc": [
+    "Xã Đại Lộc",
+    "Xã Triệu Lộc",
+    "Xã Tiến Lộc"
+   ]
+  },
+  "Xã Triệu Sơn": {
+   "Huyện Triệu Sơn": [
+    "Thị trấn Triệu Sơn",
+    "Xã Minh Sơn",
+    "Xã Dân Lực",
+    "Xã Dân Lý",
+    "Xã Dân Quyền"
+   ]
+  },
+  "Xã Trung Chính": {
+   "Huyện Nông Cống": [
+    "Xã Tân Phúc",
+    "Xã Tân Thọ",
+    "Xã Hoàng Sơn",
+    "Xã Tân Khang",
+    "Xã Hoàng Giang",
+    "Xã Trung Chính"
+   ]
+  },
+  "Xã Trung Hạ": {
+   "Huyện Quan Sơn": [
+    "Xã Trung Xuân",
+    "Xã Trung Tiến",
+    "Xã Trung Hạ"
+   ]
+  },
+  "Xã Trung Lý": {
+   "Huyện Mường Lát": [
+    "Xã Trung Lý"
+   ]
+  },
+  "Xã Trung Sơn": {
+   "Huyện Quan Hóa": [
+    "Xã Trung Sơn"
+   ]
+  },
+  "Xã Trung Thành": {
+   "Huyện Quan Hóa": [
+    "Xã Thành Sơn",
+    "Xã Trung Thành"
+   ]
+  },
+  "Xã Trường Lâm": {
+   "Thị xã Nghi Sơn": [
+    "Xã Tân Trường",
+    "Xã Trường Lâm"
+   ]
+  },
+  "Xã Trường Văn": {
+   "Huyện Nông Cống": [
+    "Xã Trường Trung",
+    "Xã Trường Giang",
+    "Xã Trường Minh",
+    "Xã Trường Sơn"
+   ]
+  },
+  "Xã Tân Ninh": {
+   "Huyện Triệu Sơn": [
+    "Xã Vân Sơn",
+    "Xã Thái Hòa",
+    "Thị trấn Nưa"
+   ]
+  },
+  "Xã Tân Thành": {
+   "Huyện Thường Xuân": [
+    "Xã Luận Khê",
+    "Xã Tân Thành"
+   ]
+  },
+  "Xã Tân Tiến": {
+   "Huyện Nga Sơn": [
+    "Xã Nga Tiến",
+    "Xã Nga Tân",
+    "Xã Nga Thái"
+   ]
+  },
+  "Xã Tây Đô": {
+   "Huyện Vĩnh Lộc": [
+    "Xã Vĩnh Quang",
+    "Xã Vĩnh Yên",
+    "Xã Vĩnh Tiến",
+    "Xã Vĩnh Long"
+   ]
+  },
+  "Xã Tượng Lĩnh": {
+   "Huyện Nông Cống": [
+    "Xã Tượng Văn",
+    "Xã Tượng Lĩnh",
+    "Xã Tượng Sơn"
+   ]
+  },
+  "Xã Tống Sơn": {
+   "Huyện Hà Trung": [
+    "Xã Hà Sơn",
+    "Thị trấn Hà Lĩnh",
+    "Xã Hà Tân",
+    "Xã Hà Tiến"
+   ]
+  },
+  "Xã Vân Du": {
+   "Huyện Thạch Thành": [
+    "Thị trấn Vân Du",
+    "Xã Thành Công",
+    "Xã Thành Tân"
+   ]
+  },
+  "Xã Văn Nho": {
+   "Huyện Bá Thước": [
+    "Xã Kỳ Tân",
+    "Xã Văn Nho"
+   ]
+  },
+  "Xã Văn Phú": {
+   "Huyện Lang Chánh": [
+    "Xã Tam Văn",
+    "Xã Lâm Phú"
+   ]
+  },
+  "Xã Vĩnh Lộc": {
+   "Huyện Vĩnh Lộc": [
+    "Thị trấn Vĩnh Lộc",
+    "Xã Vĩnh Phúc",
+    "Xã Vĩnh Hưng",
+    "Xã Vĩnh Hòa",
+    "Xã Ninh Khang"
+   ]
+  },
+  "Xã Vạn Lộc": {
+   "Huyện Hậu Lộc": [
+    "Xã Minh Lộc",
+    "Xã Hưng Lộc",
+    "Xã Hải Lộc",
+    "Xã Đa Lộc",
+    "Xã Ngư Lộc"
+   ]
+  },
+  "Xã Vạn Xuân": {
+   "Huyện Thường Xuân": [
+    "Xã Vạn Xuân"
+   ]
+  },
+  "Xã Xuân Bình": {
+   "Huyện Như Xuân": [
+    "Xã Bãi Trành",
+    "Xã Xuân Hòa",
+    "Xã Xuân Bình"
+   ]
+  },
+  "Xã Xuân Chinh": {
+   "Huyện Thường Xuân": [
+    "Xã Xuân Lẹ",
+    "Xã Xuân Chinh"
+   ]
+  },
+  "Xã Xuân Du": {
+   "Huyện Như Thanh": [
+    "Xã Cán Khê",
+    "Xã Xuân Du",
+    "Xã Phượng Nghi"
+   ]
+  },
+  "Xã Xuân Hoà": {
+   "Huyện Thọ Xuân": [
+    "Xã Xuân Hòa",
+    "Xã Thọ Hải",
+    "Xã Xuân Hưng",
+    "Xã Thọ Diên"
+   ]
+  },
+  "Xã Xuân Lập": {
+   "Huyện Thọ Xuân": [
+    "Xã Xuân Lai",
+    "Xã Xuân Lập",
+    "Xã Xuân Minh",
+    "Xã Trường Xuân"
+   ]
+  },
+  "Xã Xuân Thái": {
+   "Huyện Như Thanh": [
+    "Xã Xuân Thái"
+   ]
+  },
+  "Xã Xuân Tín": {
+   "Huyện Thọ Xuân": [
+    "Xã Quảng Phú",
+    "Xã Xuân Tín",
+    "Xã Phú Xuân"
+   ]
+  },
+  "Xã Yên Khương": {
+   "Huyện Lang Chánh": [
+    "Xã Yên Khương"
+   ]
+  },
+  "Xã Yên Nhân": {
+   "Huyện Thường Xuân": [
+    "Xã Yên Nhân"
+   ]
+  },
+  "Xã Yên Ninh": {
+   "Huyện Yên Định": [
+    "Xã Yên Hùng",
+    "Xã Yên Thịnh",
+    "Xã Yên Ninh"
+   ]
+  },
+  "Xã Yên Phú": {
+   "Huyện Yên Định": [
+    "Thị trấn Thống Nhất",
+    "Xã Yên Tâm",
+    "Xã Yên Phú"
+   ]
+  },
+  "Xã Yên Thắng": {
+   "Huyện Lang Chánh": [
+    "Xã Yên Thắng"
+   ]
+  },
+  "Xã Yên Thọ": {
+   "Huyện Như Thanh": [
+    "Xã Xuân Phúc",
+    "Xã Yên Thọ",
+    "Xã Yên Lạc"
+   ]
+  },
+  "Xã Yên Trường": {
+   "Huyện Yên Định": [
+    "Xã Yên Trung",
+    "Xã Yên Trường",
+    "Xã Yên Phong",
+    "Xã Yên Thái"
+   ]
+  },
+  "Xã Yên Định": {
+   "Huyện Yên Định": [
+    "Xã Định Tăng",
+    "Xã Định Long",
+    "Xã Định Liên",
+    "Thị trấn Quán Lào"
+   ]
+  },
+  "Xã Điền Lư": {
+   "Huyện Bá Thước": [
+    "Xã Điền Trung",
+    "Xã Ái Thượng",
+    "Xã Điền Lư"
+   ]
+  },
+  "Xã Điền Quang": {
+   "Huyện Bá Thước": [
+    "Xã Điền Thượng",
+    "Xã Điền Hạ",
+    "Xã Điền Quang"
+   ]
+  },
+  "Xã Đông Thành": {
+   "Huyện Hậu Lộc": [
+    "Xã Đồng Lộc",
+    "Xã Cầu Lộc",
+    "Xã Thành Lộc",
+    "Xã Tuy Lộc"
+   ]
+  },
+  "Xã Định Hoà": {
+   "Huyện Yên Định": [
+    "Xã Định Hòa",
+    "Xã Định Thành",
+    "Xã Định Công",
+    "Xã Định Bình"
+   ],
+   "Huyện Thiệu Hóa": [
+    "Xã Thiệu Long"
+   ]
+  },
+  "Xã Định Tân": {
+   "Huyện Yên Định": [
+    "Xã Định Tân",
+    "Xã Định Tiến",
+    "Xã Định Hưng",
+    "Xã Định Hải"
+   ]
+  },
+  "Xã Đồng Lương": {
+   "Huyện Lang Chánh": [
+    "Xã Tân Phúc",
+    "Xã Đồng Lương"
+   ]
+  },
+  "Xã Đồng Tiến": {
+   "Huyện Triệu Sơn": [
+    "Xã Đồng Lợi",
+    "Xã Đồng Tiến",
+    "Xã Đồng Thắng"
+   ]
+  }
+ },
+ "nguon_ten_cu": "vietnamadminunits (sapnhap.bando.com.vn + danhmuchanhchinh.gso.gov.vn), NQ 1685/NQ-UBTVQH15"
+}

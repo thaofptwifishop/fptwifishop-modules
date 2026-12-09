@@ -1,0 +1,1224 @@
+{
+ "slug": "ninh-binh",
+ "ten": "Ninh Bình",
+ "ten_ngan": "Ninh Bình",
+ "ten_hanh_chinh": "Tỉnh Ninh Bình",
+ "metatitle": "Lắp Mạng FPT Ninh Bình – Giá Theo Phường, Đăng Ký Nhanh",
+ "mo_ta": "Bảng giá lắp mạng FPT Ninh Bình theo phường/xã mới, gồm cả Nam Định cũ và Hà Nam cũ. Internet từ 195.000đ/tháng, modem WiFi 6. Gọi/Zalo 0933 000 870.",
+ "khu_vuc_schema": {
+  "@type": "AdministrativeArea",
+  "name": "Tỉnh Ninh Bình"
+ },
+ "mac_dinh": "N39",
+ "vung": [
+  {
+   "nhan": "Ninh Bình",
+   "ten": "Ninh Bình cũ",
+   "nhom": [
+    "N39"
+   ],
+   "gia": "N39"
+  },
+  {
+   "nhan": "Nam Định",
+   "ten": "Nam Định cũ",
+   "nhom": [
+    "N39B"
+   ],
+   "gia": "N39B"
+  },
+  {
+   "nhan": "Hà Nam",
+   "ten": "Hà Nam cũ",
+   "nhom": [
+    "N39C"
+   ],
+   "gia": "N39C"
+  }
+ ],
+ "vung_mac_dinh": 0,
+ "nguon": "/bang-gia-fpt N39 · Ninh Bình (nhóm N39); tỉnh cũ theo vietnamadminunits; sinh bằng tools/tao-data.py",
+ "nhom": {
+  "N39": {
+   "ten": "Ninh Bình cũ",
+   "tinh_cu": "Tỉnh Ninh Bình",
+   "gia": {
+    "SKY": 195000,
+    "SKY F1": 205000,
+    "SKY F2": 225000,
+    "SKY F3": 245000,
+    "COMBO GIGA V.VIP": 220000,
+    "COMBO SKY V.VIP": 239000,
+    "COMBO SKY F1 V.VIP": 259000,
+    "COMBO META V.VIP": 339000,
+    "FGAME": 235000,
+    "META": 305000,
+    "META F1": 325000,
+    "SpeedX1": 350000,
+    "SpeedX1 F1": 380000
+   },
+   "phuong_xa": [
+    "Phường Hoa Lư",
+    "Phường Nam Hoa Lư",
+    "Phường Tam Điệp",
+    "Phường Trung Sơn",
+    "Phường Tây Hoa Lư",
+    "Phường Yên Sơn",
+    "Phường Yên Thắng",
+    "Phường Đông Hoa Lư",
+    "Xã Bình Minh",
+    "Xã Chất Bình",
+    "Xã Cúc Phương",
+    "Xã Gia Hưng",
+    "Xã Gia Lâm",
+    "Xã Gia Phong",
+    "Xã Gia Trấn",
+    "Xã Gia Tường",
+    "Xã Gia Viễn",
+    "Xã Gia Vân",
+    "Xã Khánh Hội",
+    "Xã Khánh Nhạc",
+    "Xã Khánh Thiện",
+    "Xã Khánh Trung",
+    "Xã Kim Sơn",
+    "Xã Kim Đông",
+    "Xã Lai Thành",
+    "Xã Nho Quan",
+    "Xã Phát Diệm",
+    "Xã Phú Long",
+    "Xã Phú Sơn",
+    "Xã Quang Thiện",
+    "Xã Quỳnh Lưu",
+    "Xã Thanh Sơn",
+    "Xã Yên Khánh",
+    "Xã Yên Mô",
+    "Xã Yên Mạc",
+    "Xã Yên Từ",
+    "Xã Đại Hoàng",
+    "Xã Định Hoá",
+    "Xã Đồng Thái"
+   ]
+  },
+  "N39B": {
+   "ten": "Nam Định cũ",
+   "ma_bgf": "N39",
+   "tinh_cu": "Tỉnh Nam Định",
+   "gia": {
+    "SKY": 195000,
+    "SKY F1": 205000,
+    "SKY F2": 225000,
+    "SKY F3": 245000,
+    "COMBO GIGA V.VIP": 220000,
+    "COMBO SKY V.VIP": 239000,
+    "COMBO SKY F1 V.VIP": 259000,
+    "COMBO META V.VIP": 339000,
+    "FGAME": 235000,
+    "META": 305000,
+    "META F1": 325000,
+    "SpeedX1": 350000,
+    "SpeedX1 F1": 380000
+   },
+   "phuong_xa": [
+    "Phường Hồng Quang",
+    "Phường Mỹ Lộc",
+    "Phường Nam Định",
+    "Phường Thiên Trường",
+    "Phường Thành Nam",
+    "Phường Trường Thi",
+    "Phường Vị Khê",
+    "Phường Đông A",
+    "Xã Cát Thành",
+    "Xã Cổ Lễ",
+    "Xã Giao Bình",
+    "Xã Giao Hoà",
+    "Xã Giao Hưng",
+    "Xã Giao Minh",
+    "Xã Giao Ninh",
+    "Xã Giao Phúc",
+    "Xã Giao Thuỷ",
+    "Xã Hiển Khánh",
+    "Xã Hải An",
+    "Xã Hải Anh",
+    "Xã Hải Hưng",
+    "Xã Hải Hậu",
+    "Xã Hải Quang",
+    "Xã Hải Thịnh",
+    "Xã Hải Tiến",
+    "Xã Hải Xuân",
+    "Xã Hồng Phong",
+    "Xã Liên Minh",
+    "Xã Minh Thái",
+    "Xã Minh Tân",
+    "Xã Nam Hồng",
+    "Xã Nam Minh",
+    "Xã Nam Ninh",
+    "Xã Nam Trực",
+    "Xã Nam Đồng",
+    "Xã Nghĩa Hưng",
+    "Xã Nghĩa Lâm",
+    "Xã Nghĩa Sơn",
+    "Xã Ninh Cường",
+    "Xã Ninh Giang",
+    "Xã Phong Doanh",
+    "Xã Quang Hưng",
+    "Xã Quỹ Nhất",
+    "Xã Rạng Đông",
+    "Xã Trực Ninh",
+    "Xã Tân Minh",
+    "Xã Vũ Dương",
+    "Xã Vạn Thắng",
+    "Xã Vụ Bản",
+    "Xã Xuân Giang",
+    "Xã Xuân Hưng",
+    "Xã Xuân Hồng",
+    "Xã Xuân Trường",
+    "Xã Yên Cường",
+    "Xã Yên Đồng",
+    "Xã Ý Yên",
+    "Xã Đồng Thịnh"
+   ]
+  },
+  "N39C": {
+   "ten": "Hà Nam cũ",
+   "ma_bgf": "N39",
+   "tinh_cu": "Tỉnh Hà Nam",
+   "gia": {
+    "SKY": 195000,
+    "SKY F1": 205000,
+    "SKY F2": 225000,
+    "SKY F3": 245000,
+    "COMBO GIGA V.VIP": 220000,
+    "COMBO SKY V.VIP": 239000,
+    "COMBO SKY F1 V.VIP": 259000,
+    "COMBO META V.VIP": 339000,
+    "FGAME": 235000,
+    "META": 305000,
+    "META F1": 325000,
+    "SpeedX1": 350000,
+    "SpeedX1 F1": 380000
+   },
+   "phuong_xa": [
+    "Phường Châu Sơn",
+    "Phường Duy Hà",
+    "Phường Duy Tiên",
+    "Phường Duy Tân",
+    "Phường Hà Nam",
+    "Phường Kim Bảng",
+    "Phường Kim Thanh",
+    "Phường Liêm Tuyền",
+    "Phường Lê Hồ",
+    "Phường Lý Thường Kiệt",
+    "Phường Nguyễn Úy",
+    "Phường Phù Vân",
+    "Phường Phủ Lý",
+    "Phường Tam Chúc",
+    "Phường Tiên Sơn",
+    "Phường Đồng Văn",
+    "Xã Bình An",
+    "Xã Bình Giang",
+    "Xã Bình Lục",
+    "Xã Bình Mỹ",
+    "Xã Bình Sơn",
+    "Xã Bắc Lý",
+    "Xã Liêm Hà",
+    "Xã Lý Nhân",
+    "Xã Nam Lý",
+    "Xã Nam Xang",
+    "Xã Nhân Hà",
+    "Xã Thanh Bình",
+    "Xã Thanh Liêm",
+    "Xã Thanh Lâm",
+    "Xã Trần Thương",
+    "Xã Tân Thanh",
+    "Xã Vĩnh Trụ"
+   ]
+  }
+ },
+ "goi_bao_gia": [
+  "SpeedX1"
+ ],
+ "wifi7_bao_gia": true,
+ "thong_tin": {
+  "lap": "hen_lich",
+  "vung_chu": "Ninh Bình, Nam Định cũ và Hà Nam cũ",
+  "an_tam_7": "Gọi báo giá",
+  "wifi7": "giữ module, Gọi báo giá",
+  "vung": "3 vùng theo tỉnh cũ, mặc định Ninh Bình cũ"
+ },
+ "seo": {
+  "h2": "Lắp mạng FPT Ninh Bình: bảng giá theo phường, xã và cách đăng ký",
+  "tom_tat": "Lắp mạng FPT ở Ninh Bình (gồm cả Nam Định cũ và Hà Nam cũ) có gói Internet Sky {GIA:SKY}/tháng, Combo Sky V.VIP {GIA:COMBO SKY V.VIP}/tháng, cùng một bảng giá ở cả 129 phường, xã. Khi đăng ký chỉ đóng phí hoà mạng 300.000đ, công lắp đặt không tính phí, không đặt cọc, có modem WiFi 6. Gọi hoặc nhắn Zalo 0933 000 870 để kiểm tra hạ tầng và hẹn lịch lắp.",
+  "mo_dau": "Từ 01/07/2025, tỉnh Ninh Bình sáp nhập cùng tỉnh Nam Định và tỉnh Hà Nam, giữ tên Ninh Bình. Khách ở Hoa Lư, Tam Điệp, Nam Định, Nam Trực, Phủ Lý hay Duy Tiên thường hỏi giá cước FPT ở vùng mình có khác vùng khác không, phường, xã mới của mình là phường, xã nào. Bài này tổng hợp giá từng gói, chi phí ban đầu, thủ tục và cách chọn gói, để anh/chị nắm rõ trước khi đăng ký lắp mạng FPT Ninh Bình.",
+  "gia_h3": "Giá lắp mạng FPT ở Ninh Bình cũ, Nam Định cũ và Hà Nam cũ có khác nhau không?",
+  "gia_intro": "Ninh Bình cũ, Nam Định cũ và Hà Nam cũ dùng chung một bảng giá. Bảng dưới là cước tháng của các gói phổ biến theo bảng giá FPT Telecom hiện tại:",
+  "nhan_nhom": {},
+  "ghi_chu_gia": "Giá cập nhật 12/2026 theo bảng giá FPT Telecom, có thể thay đổi theo chương trình từng thời điểm. Nhà 1 trệt 3 lầu có thêm gói Internet Sky F3 {GIA:SKY F3}/tháng. Gói Sky An Tâm 7 tặng camera và gói Wi-Fi 7 SpeedX1 ở Ninh Bình hiện báo giá theo từng địa chỉ. Chọn đúng phường, xã ở bảng giá phía trên để xem đủ các gói tại địa chỉ của anh/chị.",
+  "phuong": [
+   "Sau sáp nhập, tìm phường, xã của mình ở đâu?",
+   "Ninh Bình hiện có 129 đơn vị hành chính cấp xã, gồm 32 phường và 97 xã. Trên bảng giá phía trên, ô Ninh Bình gồm các phường, xã thuộc TP. Hoa Lư, TP. Tam Điệp và các huyện Nho Quan, Gia Viễn, Yên Mô, Yên Khánh, Kim Sơn cũ. Ô Nam Định gồm các phường, xã thuộc TP. Nam Định và các huyện Nam Trực, Vụ Bản, Trực Ninh, Giao Thủy, Hải Hậu, Nghĩa Hưng, Ý Yên, Xuân Trường cũ. Ô Hà Nam gồm các phường, xã thuộc TP. Phủ Lý, thị xã Duy Tiên, Kim Bảng và các huyện Thanh Liêm, Bình Lục, Lý Nhân cũ.",
+   "Ô chọn phường nhận cả tên cũ: gõ \"Hoa Lư\" sẽ ra các phường Hoa Lư, Nam Hoa Lư, Tây Hoa Lư, Đông Hoa Lư; gõ \"Phủ Lý\" sẽ ra các phường Châu Sơn, Hà Nam, Liêm Tuyền, Phù Vân, Phủ Lý. Không tìm thấy địa chỉ thì gọi hoặc nhắn Zalo {TEL}, em tra giúp."
+  ],
+  "faq": [
+   [
+    "Giá mạng FPT ở Nam Định cũ và Hà Nam cũ có giống Ninh Bình cũ không?",
+    "Giống. Cả 129 phường, xã, từ Hoa Lư, Tam Điệp, Nam Định, Nam Trực, Phủ Lý đến Duy Tiên, đều có Internet Sky {GIA:SKY}/tháng, Sky F1 {GIA:SKY F1}/tháng, Sky F2 {GIA:SKY F2}/tháng, Combo Sky V.VIP {GIA:COMBO SKY V.VIP}/tháng, F-Game {GIA:FGAME}/tháng. Chọn phường, xã ở bảng giá phía trên để xem đủ các gói tại địa chỉ của anh/chị."
+   ],
+   [
+    "Nhà 3–4 tầng ở Hoa Lư, Nam Định, Phủ Lý nên chọn gói FPT nào?",
+    "Nhà nhiều tầng nên chọn Internet Sky F3 ({GIA:SKY F3}/tháng), có thêm thiết bị WiFi Mesh để tầng trên vẫn có sóng mạnh. Nhà 1 trệt 1 lầu dùng Sky F1 ({GIA:SKY F1}/tháng) là đủ. Gọi hoặc nhắn Zalo {TEL}, em tư vấn theo diện tích và số tầng nhà mình."
+   ],
+   [
+    "Ở chung cư tại Ninh Bình lắp mạng FPT như thế nào?",
+    "Anh/chị báo tên toà nhà để em kiểm tra toà nhà đã có hạ tầng FPT chưa. Lắp mạng ở chung cư áp dụng hình thức trả trước 6 tháng. Gọi hoặc nhắn Zalo {TEL} để em báo giá đúng gói tại toà nhà."
+   ]
+  ],
+  "ket": "Cần lắp mạng FPT ở Ninh Bình, từ Hoa Lư, Tam Điệp, Nam Định đến Nam Trực, Phủ Lý, Duy Tiên: gọi hoặc nhắn Zalo {TEL} để kiểm tra hạ tầng và được báo giá đúng địa chỉ, tư vấn miễn phí.",
+  "faq_ha_tang": "Các phường, xã có trong ô chọn phường ở bảng giá phía trên, từ Hoa Lư, Tam Điệp, Nam Định đến Nho Quan, Gia Viễn, Yên Mô, Yên Khánh, đều đã có hạ tầng cáp quang FPT. Để biết chính xác tại nhà mình, anh/chị gọi hoặc nhắn Zalo {TEL} báo địa chỉ, em kiểm tra và hẹn khảo sát.",
+  "chon_goi": "Nhà trệt, phòng trọ dùng <strong>Internet Sky</strong> là đủ; nhà 1 trệt 1 lầu chọn <strong>Internet Sky F1</strong>, nhà 1 trệt 2 lầu chọn <strong>Sky F2</strong>, nhà 1 trệt 3 lầu chọn <strong>Sky F3</strong> để tầng nào cũng có sóng WiFi Mesh. Nhà có người xem bóng đá, phim, truyền hình thì Combo Sky V.VIP ({GIA:COMBO SKY V.VIP}/tháng) đã gồm FPT Play có Ngoại hạng Anh 2026/27. Game thủ chọn F-Game; quán cafe, cửa hàng, nhà nghỉ cần upload nhiều chọn dòng Meta có tốc độ tải lên 1 Gbps."
+ },
+ "ten_cu": {
+  "Phường Hoa Lư": {
+   "Thành phố Hoa Lư": [
+    "Phường Đông Thành",
+    "Phường Tân Thành",
+    "Phường Vân Giang",
+    "Phường Bích Đào",
+    "Phường Nam Bình",
+    "Phường Nam Thành",
+    "Phường Ninh Khánh",
+    "Xã Ninh Nhất",
+    "Xã Ninh Tiến",
+    "Phường Ninh Mỹ",
+    "Xã Ninh Khang"
+   ]
+  },
+  "Phường Nam Hoa Lư": {
+   "Thành phố Hoa Lư": [
+    "Phường Ninh Sơn",
+    "Phường Ninh Phong",
+    "Xã Ninh Hải",
+    "Xã Ninh Vân",
+    "Xã Ninh An"
+   ]
+  },
+  "Phường Tam Điệp": {
+   "Thành phố Tam Điệp": [
+    "Phường Bắc Sơn",
+    "Phường Tây Sơn",
+    "Xã Quang Sơn"
+   ]
+  },
+  "Phường Trung Sơn": {
+   "Thành phố Tam Điệp": [
+    "Phường Trung Sơn",
+    "Phường Nam Sơn",
+    "Xã Đông Sơn"
+   ]
+  },
+  "Phường Tây Hoa Lư": {
+   "Huyện Nho Quan": [
+    "Xã Phúc Sơn"
+   ],
+   "Huyện Gia Viễn": [
+    "Xã Gia Tân",
+    "Xã Gia Sinh"
+   ],
+   "Thành phố Hoa Lư": [
+    "Phường Ninh Giang",
+    "Xã Trường Yên",
+    "Xã Ninh Hòa"
+   ]
+  },
+  "Phường Yên Sơn": {
+   "Thành phố Tam Điệp": [
+    "Xã Yên Sơn",
+    "Phường Tân Bình"
+   ],
+   "Huyện Nho Quan": [
+    "Xã Quảng Lạc"
+   ]
+  },
+  "Phường Yên Thắng": {
+   "Thành phố Tam Điệp": [
+    "Phường Yên Bình"
+   ],
+   "Huyện Yên Mô": [
+    "Xã Khánh Thượng",
+    "Xã Yên Thắng"
+   ]
+  },
+  "Phường Đông Hoa Lư": {
+   "Thành phố Hoa Lư": [
+    "Phường Ninh Phúc"
+   ],
+   "Huyện Yên Khánh": [
+    "Xã Khánh Phú",
+    "Xã Khánh Hòa",
+    "Xã Khánh An"
+   ]
+  },
+  "Xã Bình Minh": {
+   "Huyện Kim Sơn": [
+    "Thị trấn Bình Minh",
+    "Xã Kim Mỹ",
+    "Xã Cồn Thoi"
+   ]
+  },
+  "Xã Chất Bình": {
+   "Huyện Kim Sơn": [
+    "Xã Hồi Ninh",
+    "Xã Xuân Chính",
+    "Xã Chất Bình"
+   ]
+  },
+  "Xã Cúc Phương": {
+   "Huyện Nho Quan": [
+    "Xã Cúc Phương",
+    "Xã Văn Phương"
+   ]
+  },
+  "Xã Gia Hưng": {
+   "Huyện Gia Viễn": [
+    "Xã Gia Hưng",
+    "Xã Liên Sơn",
+    "Xã Gia Phú"
+   ]
+  },
+  "Xã Gia Lâm": {
+   "Huyện Nho Quan": [
+    "Xã Xích Thổ",
+    "Xã Gia Lâm",
+    "Xã Gia Sơn"
+   ]
+  },
+  "Xã Gia Phong": {
+   "Huyện Gia Viễn": [
+    "Xã Gia Minh",
+    "Xã Gia Lạc",
+    "Xã Gia Phong"
+   ]
+  },
+  "Xã Gia Trấn": {
+   "Huyện Gia Viễn": [
+    "Xã Gia Thanh",
+    "Xã Gia Xuân",
+    "Xã Gia Trấn"
+   ]
+  },
+  "Xã Gia Tường": {
+   "Huyện Nho Quan": [
+    "Xã Gia Thủy",
+    "Xã Gia Tường",
+    "Xã Đức Long"
+   ]
+  },
+  "Xã Gia Viễn": {
+   "Huyện Gia Viễn": [
+    "Thị trấn Thịnh Vượng",
+    "Xã Gia Hòa"
+   ]
+  },
+  "Xã Gia Vân": {
+   "Huyện Gia Viễn": [
+    "Xã Gia Vân",
+    "Xã Gia Lập",
+    "Xã Gia Tân"
+   ]
+  },
+  "Xã Khánh Hội": {
+   "Huyện Yên Khánh": [
+    "Xã Khánh Mậu",
+    "Xã Khánh Hội",
+    "Xã Khánh Thủy"
+   ]
+  },
+  "Xã Khánh Nhạc": {
+   "Huyện Yên Khánh": [
+    "Xã Khánh Nhạc",
+    "Xã Khánh Hồng"
+   ]
+  },
+  "Xã Khánh Thiện": {
+   "Huyện Yên Khánh": [
+    "Xã Khánh Thiện",
+    "Xã Khánh Lợi",
+    "Xã Khánh Cường"
+   ]
+  },
+  "Xã Khánh Trung": {
+   "Huyện Yên Khánh": [
+    "Xã Khánh Trung",
+    "Xã Khánh Công",
+    "Xã Khánh Thành"
+   ]
+  },
+  "Xã Kim Sơn": {
+   "Huyện Kim Sơn": [
+    "Xã Kim Định",
+    "Xã Ân Hòa",
+    "Xã Hùng Tiến"
+   ]
+  },
+  "Xã Kim Đông": {
+   "Huyện Kim Sơn": [
+    "Xã Kim Trung",
+    "Xã Kim Đông"
+   ]
+  },
+  "Xã Lai Thành": {
+   "Huyện Kim Sơn": [
+    "Xã Tân Thành",
+    "Xã Yên Lộc",
+    "Xã Lai Thành"
+   ]
+  },
+  "Xã Nho Quan": {
+   "Huyện Nho Quan": [
+    "Xã Đồng Phong",
+    "Xã Yên Quang",
+    "Thị trấn Nho Quan"
+   ]
+  },
+  "Xã Phát Diệm": {
+   "Huyện Kim Sơn": [
+    "Thị trấn Phát Diệm",
+    "Xã Kim Chính",
+    "Xã Thượng Kiệm"
+   ]
+  },
+  "Xã Phú Long": {
+   "Huyện Nho Quan": [
+    "Xã Kỳ Phú",
+    "Xã Phú Long"
+   ]
+  },
+  "Xã Phú Sơn": {
+   "Huyện Nho Quan": [
+    "Xã Thạch Bình",
+    "Xã Phú Sơn",
+    "Xã Lạc Vân"
+   ]
+  },
+  "Xã Quang Thiện": {
+   "Huyện Kim Sơn": [
+    "Xã Quang Thiện",
+    "Xã Như Hòa",
+    "Xã Đồng Hướng"
+   ]
+  },
+  "Xã Quỳnh Lưu": {
+   "Huyện Nho Quan": [
+    "Xã Phú Lộc",
+    "Xã Quỳnh Lưu"
+   ]
+  },
+  "Xã Thanh Sơn": {
+   "Huyện Nho Quan": [
+    "Xã Thượng Hòa",
+    "Xã Thanh Sơn",
+    "Xã Văn Phú"
+   ]
+  },
+  "Xã Yên Khánh": {
+   "Huyện Yên Khánh": [
+    "Thị trấn Yên Ninh",
+    "Xã Khánh Cư",
+    "Xã Khánh Hải",
+    "Xã Khánh Vân"
+   ]
+  },
+  "Xã Yên Mô": {
+   "Huyện Yên Mô": [
+    "Thị trấn Yên Thịnh",
+    "Xã Khánh Dương",
+    "Xã Yên Hòa"
+   ]
+  },
+  "Xã Yên Mạc": {
+   "Huyện Yên Mô": [
+    "Xã Yên Mỹ",
+    "Xã Yên Mạc",
+    "Xã Yên Lâm"
+   ]
+  },
+  "Xã Yên Từ": {
+   "Huyện Yên Mô": [
+    "Xã Yên Phong",
+    "Xã Yên Từ",
+    "Xã Yên Nhân"
+   ]
+  },
+  "Xã Đại Hoàng": {
+   "Huyện Gia Viễn": [
+    "Xã Gia Phương",
+    "Xã Tiến Thắng",
+    "Xã Gia Trung"
+   ]
+  },
+  "Xã Định Hoá": {
+   "Huyện Kim Sơn": [
+    "Xã Định Hóa",
+    "Xã Văn Hải",
+    "Xã Kim Tân"
+   ]
+  },
+  "Xã Đồng Thái": {
+   "Huyện Yên Mô": [
+    "Xã Yên Thành",
+    "Xã Yên Đồng",
+    "Xã Yên Thái"
+   ]
+  },
+  "Phường Hồng Quang": {
+   "Thành phố Nam Định": [
+    "Phường Nam Vân"
+   ],
+   "Huyện Nam Trực": [
+    "Xã Nghĩa An",
+    "Xã Hồng Quang"
+   ]
+  },
+  "Phường Mỹ Lộc": {
+   "Thành phố Nam Định": [
+    "Phường Hưng Lộc",
+    "Xã Mỹ Thuận",
+    "Xã Mỹ Lộc"
+   ]
+  },
+  "Phường Nam Định": {
+   "Thành phố Nam Định": [
+    "Phường Vị Xuyên",
+    "Phường Trần Hưng Đạo",
+    "Phường Cửa Bắc",
+    "Phường Năng Tĩnh",
+    "Phường Quang Trung",
+    "Phường Lộc Vượng",
+    "Phường Cửa Nam",
+    "Xã Mỹ Phúc"
+   ]
+  },
+  "Phường Thiên Trường": {
+   "Thành phố Nam Định": [
+    "Phường Lộc Hạ",
+    "Xã Mỹ Trung",
+    "Xã Mỹ Tân"
+   ]
+  },
+  "Phường Thành Nam": {
+   "Thành phố Nam Định": [
+    "Phường Mỹ Xá"
+   ],
+   "Huyện Vụ Bản": [
+    "Xã Đại An"
+   ]
+  },
+  "Phường Trường Thi": {
+   "Thành phố Nam Định": [
+    "Phường Trường Thi"
+   ],
+   "Huyện Vụ Bản": [
+    "Xã Thành Lợi"
+   ]
+  },
+  "Phường Vị Khê": {
+   "Thành phố Nam Định": [
+    "Phường Nam Phong"
+   ],
+   "Huyện Nam Trực": [
+    "Xã Nam Điền"
+   ]
+  },
+  "Phường Đông A": {
+   "Thành phố Nam Định": [
+    "Phường Lộc Hòa",
+    "Xã Mỹ Hà",
+    "Xã Mỹ Thắng"
+   ]
+  },
+  "Xã Cát Thành": {
+   "Huyện Trực Ninh": [
+    "Xã Việt Hùng",
+    "Xã Trực Đạo",
+    "Thị trấn Cát Thành"
+   ]
+  },
+  "Xã Cổ Lễ": {
+   "Huyện Trực Ninh": [
+    "Thị trấn Cổ Lễ",
+    "Xã Trung Đông",
+    "Xã Trực Tuấn"
+   ]
+  },
+  "Xã Giao Bình": {
+   "Huyện Giao Thủy": [
+    "Xã Giao Tân",
+    "Xã Giao Yến",
+    "Xã Bạch Long"
+   ]
+  },
+  "Xã Giao Hoà": {
+   "Huyện Giao Thủy": [
+    "Xã Hồng Thuận",
+    "Xã Giao An",
+    "Xã Giao Lạc"
+   ]
+  },
+  "Xã Giao Hưng": {
+   "Huyện Giao Thủy": [
+    "Xã Giao Nhân",
+    "Xã Giao Châu",
+    "Xã Giao Long"
+   ]
+  },
+  "Xã Giao Minh": {
+   "Huyện Giao Thủy": [
+    "Xã Giao Hương",
+    "Xã Giao Thiện",
+    "Xã Giao Thanh"
+   ]
+  },
+  "Xã Giao Ninh": {
+   "Huyện Giao Thủy": [
+    "Thị trấn Quất Lâm",
+    "Xã Giao Thịnh",
+    "Xã Giao Phong"
+   ]
+  },
+  "Xã Giao Phúc": {
+   "Huyện Giao Thủy": [
+    "Xã Giao Hà",
+    "Xã Giao Xuân",
+    "Xã Giao Hải"
+   ]
+  },
+  "Xã Giao Thuỷ": {
+   "Huyện Giao Thủy": [
+    "Thị trấn Giao Thủy",
+    "Xã Bình Hòa"
+   ]
+  },
+  "Xã Hiển Khánh": {
+   "Huyện Vụ Bản": [
+    "Xã Hiển Khánh",
+    "Xã Hợp Hưng",
+    "Xã Trung Thành",
+    "Xã Quang Trung"
+   ]
+  },
+  "Xã Hải An": {
+   "Huyện Hải Hậu": [
+    "Xã Hải Phong",
+    "Xã Hải An",
+    "Xã Hải Giang"
+   ]
+  },
+  "Xã Hải Anh": {
+   "Huyện Hải Hậu": [
+    "Xã Hải Minh",
+    "Xã Hải Anh",
+    "Xã Hải Đường"
+   ]
+  },
+  "Xã Hải Hưng": {
+   "Huyện Hải Hậu": [
+    "Xã Hải Nam",
+    "Xã Hải Hưng",
+    "Xã Hải Lộc"
+   ]
+  },
+  "Xã Hải Hậu": {
+   "Huyện Hải Hậu": [
+    "Thị trấn Yên Định",
+    "Xã Hải Trung",
+    "Xã Hải Long"
+   ]
+  },
+  "Xã Hải Quang": {
+   "Huyện Hải Hậu": [
+    "Xã Hải Quang",
+    "Xã Hải Đông",
+    "Xã Hải Tây"
+   ]
+  },
+  "Xã Hải Thịnh": {
+   "Huyện Hải Hậu": [
+    "Thị trấn Thịnh Long",
+    "Xã Hải Ninh",
+    "Xã Hải Châu"
+   ]
+  },
+  "Xã Hải Tiến": {
+   "Huyện Hải Hậu": [
+    "Thị trấn Cồn",
+    "Xã Hải Sơn",
+    "Xã Hải Tân"
+   ]
+  },
+  "Xã Hải Xuân": {
+   "Huyện Hải Hậu": [
+    "Xã Hải Phú",
+    "Xã Hải Xuân",
+    "Xã Hải Hòa"
+   ]
+  },
+  "Xã Hồng Phong": {
+   "Huyện Nghĩa Hưng": [
+    "Xã Nghĩa Hồng",
+    "Xã Nghĩa Phong",
+    "Xã Nghĩa Phú"
+   ]
+  },
+  "Xã Liên Minh": {
+   "Huyện Vụ Bản": [
+    "Xã Liên Minh",
+    "Xã Đại Thắng",
+    "Xã Vĩnh Hào"
+   ]
+  },
+  "Xã Minh Thái": {
+   "Huyện Trực Ninh": [
+    "Xã Trực Đại",
+    "Xã Trực Thái",
+    "Xã Trực Thắng"
+   ]
+  },
+  "Xã Minh Tân": {
+   "Huyện Vụ Bản": [
+    "Xã Minh Tân",
+    "Xã Cộng Hòa"
+   ]
+  },
+  "Xã Nam Hồng": {
+   "Huyện Nam Trực": [
+    "Xã Nam Thắng",
+    "Xã Tân Thịnh",
+    "Xã Nam Hồng"
+   ]
+  },
+  "Xã Nam Minh": {
+   "Huyện Nam Trực": [
+    "Xã Nam Dương",
+    "Xã Bình Minh",
+    "Xã Nam Tiến"
+   ]
+  },
+  "Xã Nam Ninh": {
+   "Huyện Nam Trực": [
+    "Xã Nam Hoa",
+    "Xã Nam Thanh",
+    "Xã Nam Lợi",
+    "Xã Nam Hải"
+   ]
+  },
+  "Xã Nam Trực": {
+   "Huyện Nam Trực": [
+    "Thị trấn Nam Giang",
+    "Xã Nam Cường",
+    "Xã Nam Hùng"
+   ]
+  },
+  "Xã Nam Đồng": {
+   "Huyện Nam Trực": [
+    "Xã Đồng Sơn",
+    "Xã Nam Thái"
+   ]
+  },
+  "Xã Nghĩa Hưng": {
+   "Huyện Nghĩa Hưng": [
+    "Thị trấn Liễu Đề",
+    "Xã Nghĩa Thái",
+    "Xã Nghĩa Châu",
+    "Xã Nghĩa Trung"
+   ]
+  },
+  "Xã Nghĩa Lâm": {
+   "Huyện Nghĩa Hưng": [
+    "Xã Nghĩa Hùng",
+    "Xã Nghĩa Lâm",
+    "Xã Nghĩa Hải"
+   ]
+  },
+  "Xã Nghĩa Sơn": {
+   "Huyện Nghĩa Hưng": [
+    "Xã Nghĩa Sơn",
+    "Xã Nghĩa Lạc"
+   ]
+  },
+  "Xã Ninh Cường": {
+   "Huyện Trực Ninh": [
+    "Xã Trực Cường",
+    "Thị trấn Ninh Cường",
+    "Xã Trực Hùng"
+   ]
+  },
+  "Xã Ninh Giang": {
+   "Huyện Trực Ninh": [
+    "Xã Phương Định",
+    "Xã Trực Chính",
+    "Xã Liêm Hải"
+   ]
+  },
+  "Xã Phong Doanh": {
+   "Huyện Ý Yên": [
+    "Xã Yên Thọ",
+    "Xã Phú Hưng",
+    "Xã Yên Chính"
+   ]
+  },
+  "Xã Quang Hưng": {
+   "Huyện Trực Ninh": [
+    "Xã Trực Khang",
+    "Xã Trực Thuận",
+    "Xã Trực Mỹ"
+   ]
+  },
+  "Xã Quỹ Nhất": {
+   "Huyện Nghĩa Hưng": [
+    "Thị trấn Quỹ Nhất",
+    "Xã Nghĩa Thành",
+    "Xã Nghĩa Lợi"
+   ]
+  },
+  "Xã Rạng Đông": {
+   "Huyện Nghĩa Hưng": [
+    "Thị trấn Rạng Đông",
+    "Xã Phúc Thắng",
+    "Xã Nam Điền"
+   ]
+  },
+  "Xã Trực Ninh": {
+   "Huyện Trực Ninh": [
+    "Xã Trực Hưng",
+    "Xã Trực Nội",
+    "Xã Trực Thanh"
+   ]
+  },
+  "Xã Tân Minh": {
+   "Huyện Ý Yên": [
+    "Xã Trung Nghĩa",
+    "Xã Tân Minh"
+   ]
+  },
+  "Xã Vũ Dương": {
+   "Huyện Ý Yên": [
+    "Xã Yên Bình",
+    "Xã Yên Mỹ",
+    "Xã Yên Dương",
+    "Xã Yên Ninh"
+   ]
+  },
+  "Xã Vạn Thắng": {
+   "Huyện Ý Yên": [
+    "Xã Yên Lương",
+    "Xã Yên Tiến",
+    "Xã Yên Thắng"
+   ]
+  },
+  "Xã Vụ Bản": {
+   "Huyện Vụ Bản": [
+    "Thị trấn Gôi",
+    "Xã Kim Thái",
+    "Xã Tam Thanh"
+   ]
+  },
+  "Xã Xuân Giang": {
+   "Huyện Xuân Trường": [
+    "Xã Xuân Giang",
+    "Xã Xuân Tân",
+    "Xã Xuân Phú"
+   ]
+  },
+  "Xã Xuân Hưng": {
+   "Huyện Xuân Trường": [
+    "Xã Trà Lũ",
+    "Xã Thọ Nghiệp",
+    "Xã Xuân Vinh"
+   ]
+  },
+  "Xã Xuân Hồng": {
+   "Huyện Xuân Trường": [
+    "Xã Xuân Châu",
+    "Xã Xuân Hồng",
+    "Xã Xuân Thành",
+    "Xã Xuân Thượng"
+   ]
+  },
+  "Xã Xuân Trường": {
+   "Huyện Xuân Trường": [
+    "Thị trấn Xuân Trường",
+    "Xã Xuân Ngọc",
+    "Xã Xuân Ninh",
+    "Xã Xuân Phúc"
+   ]
+  },
+  "Xã Yên Cường": {
+   "Huyện Ý Yên": [
+    "Xã Yên Phúc",
+    "Xã Yên Cường",
+    "Xã Yên Lộc",
+    "Xã Yên Nhân"
+   ]
+  },
+  "Xã Yên Đồng": {
+   "Huyện Ý Yên": [
+    "Xã Yên Đồng",
+    "Xã Yên Khang",
+    "Xã Yên Trị"
+   ]
+  },
+  "Xã Ý Yên": {
+   "Huyện Ý Yên": [
+    "Thị trấn Lâm",
+    "Xã Yên Khánh",
+    "Xã Yên Phong",
+    "Xã Hồng Quang"
+   ]
+  },
+  "Xã Đồng Thịnh": {
+   "Huyện Nghĩa Hưng": [
+    "Xã Đồng Thịnh",
+    "Xã Hoàng Nam"
+   ]
+  },
+  "Phường Châu Sơn": {
+   "Thành phố Phủ Lý": [
+    "Phường Châu Sơn",
+    "Phường Thanh Tuyền"
+   ],
+   "Huyện Thanh Liêm": [
+    "Thị trấn Kiện Khê"
+   ]
+  },
+  "Phường Duy Hà": {
+   "Thị xã Duy Tiên": [
+    "Phường Duy Minh",
+    "Phường Duy Hải",
+    "Phường Hoàng Đông"
+   ]
+  },
+  "Phường Duy Tiên": {
+   "Thị xã Duy Tiên": [
+    "Phường Hòa Mạc",
+    "Xã Chuyên Ngoại",
+    "Xã Trác Văn",
+    "Xã Yên Nam"
+   ]
+  },
+  "Phường Duy Tân": {
+   "Thị xã Duy Tiên": [
+    "Phường Hòa Mạc",
+    "Xã Mộc Hoàn",
+    "Phường Châu Giang"
+   ]
+  },
+  "Phường Hà Nam": {
+   "Thành phố Phủ Lý": [
+    "Phường Quang Trung",
+    "Phường Lam Hạ",
+    "Phường Tân Hiệp"
+   ],
+   "Thị xã Duy Tiên": [
+    "Phường Tiên Nội",
+    "Phường Hoàng Đông",
+    "Xã Tiên Ngoại"
+   ]
+  },
+  "Phường Kim Bảng": {
+   "Thị xã Kim Bảng": [
+    "Phường Quế",
+    "Xã Văn Xá",
+    "Phường Ngọc Sơn"
+   ]
+  },
+  "Phường Kim Thanh": {
+   "Thị xã Kim Bảng": [
+    "Phường Tân Tựu",
+    "Xã Hoàng Tây"
+   ]
+  },
+  "Phường Liêm Tuyền": {
+   "Thành phố Phủ Lý": [
+    "Phường Tân Liêm",
+    "Xã Đinh Xá",
+    "Xã Trịnh Xá"
+   ]
+  },
+  "Phường Lê Hồ": {
+   "Thị xã Kim Bảng": [
+    "Phường Đại Cương",
+    "Phường Lê Hồ",
+    "Phường Đồng Hóa"
+   ]
+  },
+  "Phường Lý Thường Kiệt": {
+   "Thị xã Kim Bảng": [
+    "Xã Liên Sơn",
+    "Phường Thi Sơn",
+    "Xã Thanh Sơn"
+   ]
+  },
+  "Phường Nguyễn Úy": {
+   "Thị xã Kim Bảng": [
+    "Xã Nguyễn Úy",
+    "Phường Tượng Lĩnh",
+    "Phường Tân Sơn"
+   ]
+  },
+  "Phường Phù Vân": {
+   "Thành phố Phủ Lý": [
+    "Phường Lê Hồng Phong",
+    "Xã Phù Vân",
+    "Xã Kim Bình"
+   ]
+  },
+  "Phường Phủ Lý": {
+   "Thành phố Phủ Lý": [
+    "Phường Quang Trung",
+    "Phường Châu Cầu",
+    "Phường Liêm Chính",
+    "Phường Thanh Châu"
+   ]
+  },
+  "Phường Tam Chúc": {
+   "Thị xã Kim Bảng": [
+    "Xã Thụy Lôi",
+    "Xã Khả Phong",
+    "Phường Ba Sao"
+   ]
+  },
+  "Phường Tiên Sơn": {
+   "Thị xã Duy Tiên": [
+    "Phường Tiên Nội",
+    "Xã Tiên Ngoại",
+    "Xã Tiên Sơn"
+   ]
+  },
+  "Phường Đồng Văn": {
+   "Thị xã Duy Tiên": [
+    "Phường Đồng Văn",
+    "Phường Bạch Thượng",
+    "Phường Yên Bắc"
+   ]
+  },
+  "Xã Bình An": {
+   "Huyện Bình Lục": [
+    "Xã Ngọc Lũ",
+    "Xã Bình An",
+    "Xã Trung Lương"
+   ]
+  },
+  "Xã Bình Giang": {
+   "Huyện Bình Lục": [
+    "Xã An Ninh",
+    "Xã Bồ Đề",
+    "Xã Vũ Bản"
+   ]
+  },
+  "Xã Bình Lục": {
+   "Huyện Bình Lục": [
+    "Xã Bình Nghĩa",
+    "Xã Tràng An",
+    "Xã Đồng Du"
+   ]
+  },
+  "Xã Bình Mỹ": {
+   "Huyện Bình Lục": [
+    "Thị trấn Bình Mỹ",
+    "Xã Đồn Xá",
+    "Xã La Sơn"
+   ]
+  },
+  "Xã Bình Sơn": {
+   "Huyện Bình Lục": [
+    "Xã An Đổ",
+    "Xã Tiêu Động",
+    "Xã An Lão"
+   ]
+  },
+  "Xã Bắc Lý": {
+   "Huyện Lý Nhân": [
+    "Xã Chân Lý",
+    "Xã Đạo Lý",
+    "Xã Bắc Lý"
+   ]
+  },
+  "Xã Liêm Hà": {
+   "Huyện Thanh Liêm": [
+    "Xã Liêm Phong",
+    "Xã Thanh Hà",
+    "Xã Liêm Cần"
+   ]
+  },
+  "Xã Lý Nhân": {
+   "Huyện Lý Nhân": [
+    "Xã Hợp Lý",
+    "Xã Chính Lý",
+    "Xã Văn Lý"
+   ]
+  },
+  "Xã Nam Lý": {
+   "Huyện Lý Nhân": [
+    "Xã Phú Phúc",
+    "Xã Tiến Thắng",
+    "Xã Hòa Hậu"
+   ]
+  },
+  "Xã Nam Xang": {
+   "Huyện Lý Nhân": [
+    "Xã Nguyên Lý",
+    "Xã Công Lý",
+    "Xã Đức Lý"
+   ]
+  },
+  "Xã Nhân Hà": {
+   "Huyện Lý Nhân": [
+    "Xã Nhân Thịnh",
+    "Xã Nhân Mỹ",
+    "Xã Xuân Khê"
+   ]
+  },
+  "Xã Thanh Bình": {
+   "Huyện Thanh Liêm": [
+    "Xã Liêm Thuận",
+    "Xã Liêm Túc",
+    "Xã Liêm Sơn"
+   ]
+  },
+  "Xã Thanh Liêm": {
+   "Huyện Thanh Liêm": [
+    "Xã Thanh Hương",
+    "Xã Thanh Tâm",
+    "Xã Thanh Nguyên"
+   ]
+  },
+  "Xã Thanh Lâm": {
+   "Huyện Thanh Liêm": [
+    "Xã Thanh Tân",
+    "Xã Thanh Nghị",
+    "Xã Thanh Hải"
+   ]
+  },
+  "Xã Trần Thương": {
+   "Huyện Lý Nhân": [
+    "Xã Trần Hưng Đạo",
+    "Xã Nhân Nghĩa",
+    "Xã Nhân Bình"
+   ]
+  },
+  "Xã Tân Thanh": {
+   "Huyện Thanh Liêm": [
+    "Xã Thanh Thủy",
+    "Xã Thanh Phong",
+    "Thị trấn Tân Thanh"
+   ]
+  },
+  "Xã Vĩnh Trụ": {
+   "Huyện Lý Nhân": [
+    "Thị trấn Vĩnh Trụ",
+    "Xã Nhân Khang",
+    "Xã Nhân Chính"
+   ]
+  }
+ },
+ "nguon_ten_cu": "vietnamadminunits (sapnhap.bando.com.vn + danhmuchanhchinh.gso.gov.vn), NQ 1685/NQ-UBTVQH15"
+}
