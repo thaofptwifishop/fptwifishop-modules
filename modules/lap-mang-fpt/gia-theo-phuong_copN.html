@@ -1,7 +1,7 @@
 <input type="hidden" class="display-none preventedit" data-ws1light1class="w1-freecustom-copN">
 <div class="lmfgeo">
 <div class="lmfgeo__container ws1DefaultWidth">
-<p class="lmfgeo__line"><span class="lmfgeo__label allowedit">Bạn đang xem giá tại</span> <span class="lmfgeo__place"></span></p>
+<p class="lmfgeo__line"><span class="lmfgeo__label allowedit">Bạn đang xem giá tại</span><span class="lmfgeo__place"></span></p>
 </div>
 </div>
 <style>
@@ -9,7 +9,7 @@
 .w1-freecustom-copN .lmfgeo__container{max-width:120rem;margin-left:auto;margin-right:auto;padding-left:1.6rem;padding-right:1.6rem;box-sizing:border-box}
 .w1-freecustom-copN .lmfgeo__line{display:none;margin:0;padding:1.2rem 0;text-align:center;font-size:1.5rem;line-height:1.5;color:#333333}
 .w1-freecustom-copN .lmfgeo__line--js-on{display:block}
-.w1-freecustom-copN .lmfgeo__place{font-weight:700}
+.w1-freecustom-copN .lmfgeo__place{margin-left:0.4rem;font-weight:700}
 </style>
 <script>
 (function(){
@@ -83,7 +83,7 @@ function init(){
 var list = document.querySelectorAll('.lmfgeo');
 for(var i = 0; i < list.length; i++){
 var root = list[i]; reset(root);
-if(isEdit(root)){ show(root, 'Phường …'); store.set(root, true); continue; }
+if(isEdit(root)){ continue; }
 var p = place(); if(!p){ continue; }
 apply(p); show(root, p[0]); store.set(root, true);
 }
