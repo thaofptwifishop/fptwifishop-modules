@@ -1,8 +1,9 @@
 # BẢNG GIÁ /bang-gia-fpt – tóm tắt (cập nhật 10/12/2026 11:50)
 
 ---- COPY VÀO CHAT MỚI ----
-kết nối repo. Làm bảng giá /bang-gia-fpt bằng API (__ag): làm mục "VIỆC KẾ TIẾP" trong bang-gia/TOM_TAT.md, gửi 1 bảng duyệt chung, mình duyệt xong mới lưu.
-Đọc trước: bang-gia/TOM_TAT.md, bang-gia/QUY_TRINH_GIA.md mục "QUÉT BẰNG API" (không đọc lại chat cũ, không đọc mục cách quét cũ).
+kết nối repo. Đồng bộ giá các trang tỉnh sau đợt cập nhật /bang-gia-fpt 10/12 (Combo Meta F1 V.VIP, Giga, bỏ Combo SpeedX1 ở N6/N12/N14, N14 Sky 195, nhóm mới N57–N59, khối Sky An Tâm 7 có giá theo nhóm).
+Đọc trước: bang-gia/TOM_TAT.md mục "VIỆC KẾ TIẾP", templates/tinh/HOI_TINH.md (không đọc lại chat cũ). Gắn thư mục Mac "viet bai tin tuc".
+Báo trước danh sách tỉnh lệch giá + hỏi mình: trang tỉnh có hiện giá Sky An Tâm 7 không (HOI_TINH đang ghi "Gọi báo giá"). Mình duyệt xong mới dán.
 ---- HẾT ----
 (Xong lô thì sửa dòng trên sang lô kế tiếp.)
 
