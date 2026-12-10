@@ -1,0 +1,27 @@
+{
+ "trang": "/lap-mang-fpt",
+ "ghi_chu": "Trang dich Google Ads duy nhat. Gia = nhom Binh Duong cu (N12) trong data/tinh-ho-chi-minh.json; goi doanh nghiep = gia chung trong templates/tinh/cards.json.",
+ "tinh": "ho-chi-minh",
+ "nhom": "N12",
+ "ten_goi": {
+  "Internet Sky": "SKY",
+  "Internet Sky F1": "SKY F1",
+  "Internet Sky F2": "SKY F2",
+  "Internet Sky F3": "SKY F3",
+  "Internet Meta": "META",
+  "Internet Meta F1": "META F1",
+  "F-Game": "FGAME",
+  "Internet F-Game": "FGAME",
+  "Combo Giga V.VIP": "COMBO GIGA V.VIP",
+  "Combo Sky V.VIP": "COMBO SKY V.VIP",
+  "Combo Sky F1 V.VIP": "COMBO SKY F1 V.VIP",
+  "Combo Meta V.VIP": "COMBO META V.VIP",
+  "Sky An Tâm 7 - IQ4S (1 cam)": "SKY AN TAM 7",
+  "Sky An Tâm 7 - Play4 (1 cam)": "SKY AN TAM 7",
+  "Sky An Tâm 7 - IQ4S (từ 2 cam)": "SKY AN TAM 7 2CAM",
+  "Sky An Tâm 7 - Play4 (từ 2 cam)": "SKY AN TAM 7 2CAM",
+  "Super300 Biz": "Super 300 BIZ",
+  "Super300 Biz Plus": "Super 300 BIZ Plus"
+ },
+ "khong_nguon": ["Combo Lux 500 V.VIP", "Combo Lux 800 V.VIP"]
+}

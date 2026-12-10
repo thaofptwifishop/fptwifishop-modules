@@ -12,7 +12,7 @@ Gắn thư mục Mac: "viet bai tin tuc" (lưu bản HTML mỗi bài + file tả
 - `danh-sach.json` – tiêu đề, mô tả, URL, trạng thái từng bài
 - Viết bài: `bai.py moi` → viết `nguon/<slug>.html` → `bai.py xong` → `__baiTao`/`__baiDan` (chi tiết QUY_TAC)
 - Chấm bài: `node tools/check-bai.js`; trùng chủ đề: `python3 tools/trang.py kiem "<từ khoá>"`; link nội bộ: `data/trang.json`
-- Đổi giá: `dong-bo-tat-ca.py --nguon bgf.html --play lfp.html` → `__baiDanNhieu`. Soi sự thật trang đang chạy: `soi-su-that.sh` (Mac)
+- Đổi giá: `dong-bo-tat-ca.py --nguon bgf.html --play lfp.html --lmf lmf.html` → `__baiDanNhieu`. Soi sự thật trang đang chạy: `soi-su-that.sh` (Mac)
 
 ## Liên kết với việc khác
 - Nguồn đề tài: truy vấn KHÁCH CŨ bị phủ định ở Google Ads (đổi tên/mật khẩu wifi, tổng đài, Hi FPT…). Khi soi Ads mà phủ định loại này → Claude ghi vào danh sách đề tài dưới đây, Thao chọn viết hay không. Bài cho khách cũ: hướng dẫn + 1900 6600 / Hi FPT (`data/chung.json` khach_dang_dung).

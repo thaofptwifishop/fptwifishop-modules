@@ -35,7 +35,7 @@ Sửa bài Light AI có sẵn: Mac curl trang về `tam/` → stage → `python3
 - Giá trong câu: `{GIA:<MÃ>@<tinh>[/<phuong>]}`. Bảng nhiều gói: `{BANG_GIA:<tinh>:<nhom>[:<phuong>]}` (internet | combo | game | doanh-nghiep).
 - Giá app FPT Play, box, cước cộng camera: `{GIA:V.VIP 1@chung}`, `{GIA:FPT Play Box@chung}`, `{GIA:Camera trả sau@chung}` (data/chung.json gia_chung).
 - Không ghi giá sau giảm ("chỉ còn…"), không nói giá khuyến mãi "mãi mãi".
-- Đổi giá: Mac curl `/bang-gia-fpt` → `tam/bgf.html` và `/lap-dat-fpt-play` → `tam/lfp.html`, stage → `python3 tools/dong-bo-tat-ca.py --nguon bgf.html --play lfp.html` → commit + push → `await __baiDanNhieu([slug...], SHA)` (lệnh in sẵn danh sách; trang tải lại giữa các bài, chạy lại `__baiDanNhieu()` đến khi `xong`).
+- Đổi giá: Mac curl `/bang-gia-fpt` → `tam/bgf.html` và `/lap-dat-fpt-play` → `tam/lfp.html`, `/lap-mang-fpt` → `tam/lmf.html`, stage → `python3 tools/dong-bo-tat-ca.py --nguon bgf.html --play lfp.html --lmf lmf.html` → commit + push → `await __baiDanNhieu([slug...], SHA)` (lệnh in sẵn danh sách; trang tải lại giữa các bài, chạy lại `__baiDanNhieu()` đến khi `xong`).
 
 ## Sự thật (data/chung.json — sửa ở đó trước)
 - Phí hoà mạng 300.000đ (luôn ghi 300.000đ, kể cả trang nào ghi 299.000đ), Wi-Fi 7: 750.000đ; công lắp miễn phí; không đặt cọc, cước trả sau theo tháng; gói Internet có modem WiFi 6.

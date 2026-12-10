@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-# "dong bo gia": python3 tools/dong-bo-tat-ca.py --nguon bgf.html [--play lfp.html]
+# "dong bo gia": python3 tools/dong-bo-tat-ca.py --nguon bgf.html [--play lfp.html] [--lmf lmf.html]
+#   lmf.html = /lap-mang-fpt (trang dich Google Ads, gia nhom N12) -> tools/lap-mang-fpt.py --ghi
 #   bgf.html = /bang-gia-fpt, lfp.html = /lap-dat-fpt-play (gia app V.VIP 1/2, FPT Play Box -> data/chung.json gia_chung)
 # /bang-gia-fpt -> every data/tinh-*.json -> rebuild province pages (tinh.py) + every article with {GIA:
 # -> lists pages/articles that changed and must be re-pasted on Light.
@@ -52,6 +53,12 @@ for p in sorted(glob.glob('data/tinh-*.json')):
     print('%-12s %s' % (slug, ' | '.join(keep) or 'ok'))
     if r.returncode:
         loi.append(slug)
+if '--lmf' in sys.argv:
+    print('\n=== /lap-mang-fpt')
+    if subprocess.run(['python3', 'tools/lap-mang-fpt.py', '--html', os.path.abspath(sys.argv[sys.argv.index('--lmf') + 1]), '--ghi']).returncode:
+        loi.append('lap-mang-fpt')
+else:
+    print('NHAC: khong co --lmf lmf.html -> gia /lap-mang-fpt (trang dich Ads) KHONG duoc kiem')
 print('\n=== tin tuc')
 if subprocess.run(['python3', 'tools/build-bai.py']).returncode:
     loi.append('tin-tuc')
