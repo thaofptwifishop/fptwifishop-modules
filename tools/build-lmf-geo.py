@@ -66,35 +66,50 @@ def data():
 HTML = '''<input type="hidden" class="display-none preventedit" data-ws1light1class="w1-freecustom-copN">
 <div class="lmfgeo">
 <div class="lmfgeo__container ws1DefaultWidth">
+<div class="lmfgeo__card">
 <div class="lmfgeo__bar">
-<span class="lmfgeo__ask allowedit">Xem giá theo nơi bạn ở:</span>
+<span class="lmfgeo__ask"><i class="lmfgeo__pin fas fa-map-marker-alt"></i><span class="allowedit">Xem giá theo nơi bạn ở:</span></span>
 <details class="lmfgeo__picker"><summary class="lmfgeo__head"><span class="lmfgeo__cur">Chọn tỉnh / thành</span><i class="lmfgeo__icon fas fa-chevron-down"></i></summary><div class="lmfgeo__box"><input type="text" class="lmfgeo__search" placeholder="Gõ tên tỉnh / thành..." autocomplete="off" aria-label="Tìm tỉnh / thành"><ul class="lmfgeo__list"></ul></div></details>
 <details class="lmfgeo__picker"><summary class="lmfgeo__head"><span class="lmfgeo__cur">Chọn phường / xã</span><i class="lmfgeo__icon fas fa-chevron-down"></i></summary><div class="lmfgeo__box"><input type="text" class="lmfgeo__search" placeholder="Gõ phường / xã, hoặc quận / huyện cũ..." autocomplete="off" aria-label="Tìm phường / xã"><ul class="lmfgeo__list"></ul></div></details>
 </div>
-<p class="lmfgeo__line"><span class="lmfgeo__label allowedit">Bạn đang xem giá tại</span><span class="lmfgeo__place"></span><a class="lmfgeo__more ws1Link" href="tel:0933000870"></a></p>
+<p class="lmfgeo__line"><span class="lmfgeo__label allowedit">Bạn đang xem giá tại</span><span class="lmfgeo__place"></span><a class="lmfgeo__more ws1Link" href="tel:0933000870"></a><button type="button" class="lmfgeo__chg">Đổi khu vực</button></p>
+</div>
 </div>
 </div>
 <style>
 .w1-freecustom-copN .lmfgeo{position:relative;z-index:1;width:100%}
 .w1-freecustom-copN .lmfgeo__container{max-width:120rem;margin-left:auto;margin-right:auto;padding-left:1.6rem;padding-right:1.6rem;box-sizing:border-box}
+.w1-freecustom-copN .lmfgeo__card{max-width:80rem;margin:1.6rem auto;padding:0.4rem 1.2rem;border:0.2rem solid #fdba8c;border-radius:1.6rem;background:#fff7f0;box-shadow:0 0.6rem 1.8rem rgba(194,65,12,0.12);box-sizing:border-box}
 .w1-freecustom-copN .lmfgeo__bar{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;padding:1.2rem 0 0}
-.w1-freecustom-copN .lmfgeo__ask{margin:0.4rem 0.8rem;color:#1d1d1d;font-size:1.5rem;font-weight:700}
+.w1-freecustom-copN .lmfgeo__ask{display:flex;align-items:center;margin:0.4rem 0.8rem;color:#c2410c;font-size:1.7rem;font-weight:800}
+.w1-freecustom-copN .lmfgeo__pin{margin-right:0.8rem;font-size:1.8rem}
 .w1-freecustom-copN .lmfgeo__picker{position:relative;width:28rem;max-width:100%;margin:0.4rem}
-.w1-freecustom-copN .lmfgeo__head{box-sizing:border-box;display:flex;align-items:center;justify-content:space-between;padding:1rem 1.4rem;border:0.2rem solid #4a63e0;border-radius:1rem;background:#ffffff;color:#1d1d1d;font-size:1.5rem;font-weight:700;cursor:pointer;list-style:none}
+.w1-freecustom-copN .lmfgeo__head{box-sizing:border-box;display:flex;align-items:center;justify-content:space-between;padding:1rem 1.4rem;border:0.2rem solid #c2410c;border-radius:1rem;background:#ffffff;color:#1d1d1d;font-size:1.5rem;font-weight:700;cursor:pointer;list-style:none}
 .w1-freecustom-copN .lmfgeo__cur{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-.w1-freecustom-copN .lmfgeo__icon{margin-left:1rem;color:#4a63e0;font-size:1.3rem}
+.w1-freecustom-copN .lmfgeo__icon{margin-left:1rem;color:#c2410c;font-size:1.3rem}
 .w1-freecustom-copN .lmfgeo__box{box-sizing:border-box;position:absolute;top:100%;left:0;right:0;z-index:2;margin-top:0.4rem;padding:1rem;border:0.1rem solid #e3e6ee;border-radius:1rem;background:#ffffff;box-shadow:0 0.8rem 2.4rem rgba(30,50,120,0.18)}
 .w1-freecustom-copN .lmfgeo__search{display:block;width:100%;padding:1rem 1.2rem;border:0.1rem solid #cfd5e3;border-radius:0.8rem;box-sizing:border-box;color:#1d1d1d;font-size:1.5rem}
 .w1-freecustom-copN .lmfgeo__list{max-height:28rem;margin:0.8rem 0 0;padding:0;overflow-y:auto;list-style:none}
 .w1-freecustom-copN .lmfgeo__item{margin:0;padding:0.9rem 1rem;border-radius:0.6rem;color:#1d1d1d;font-size:1.4rem;line-height:1.4;cursor:pointer;list-style:none}
-.w1-freecustom-copN .lmfgeo__item:hover{background:#eef1fc}
+.w1-freecustom-copN .lmfgeo__item:hover{background:#fff1e6}
 .w1-freecustom-copN .lmfgeo__old{display:block;margin-top:0.2rem;color:#6b6f7b;font-size:1.25rem;line-height:1.4}
-.w1-freecustom-copN .lmfgeo__line{display:none;margin:0;padding:1rem 0 1.2rem;text-align:center;font-size:1.5rem;line-height:1.5;color:#333333}
+.w1-freecustom-copN .lmfgeo__line{display:none;margin:0;padding:0.8rem 0 1.2rem;text-align:center;font-size:1.5rem;line-height:1.5;color:#1f2a44}
 .w1-freecustom-copN .lmfgeo__line--js-on{display:block}
-.w1-freecustom-copN .lmfgeo__place{margin-left:0.4rem;font-weight:700}
+.w1-freecustom-copN .lmfgeo__place{margin-left:0.4rem;color:#c2410c;font-weight:800}
 .w1-freecustom-copN .lmfgeo__more{display:none;margin-left:0.6rem;color:#4564ed;font-weight:600;text-decoration:underline}
 .w1-freecustom-copN .lmfgeo__more--js-on{display:inline}
 .w1-freecustom-copN .lmfgeo__picker--js-off{display:none}
+.w1-freecustom-copN .lmfgeo__chg{display:none;margin-left:0.8rem;padding:0.4rem 1.2rem;border:0.15rem solid #c2410c;border-radius:10rem;background:#ffffff;color:#c2410c;font-size:1.4rem;font-weight:700;cursor:pointer}
+.lmfgeo-hero{display:block;margin-top:0.4rem;color:#1f2a44;font-size:1.4rem;font-weight:600}
+.lmfgeo-hero__place{color:#c2410c;font-weight:800}
+.lmfgeo-hero__chg{margin-left:0.6rem;color:#0068ff;font-weight:700;text-decoration:underline;cursor:pointer}
+@media (max-width:767px){
+.w1-freecustom-copN .lmfgeo__card{margin:1.2rem auto}
+.w1-freecustom-copN .lmfgeo__picker{width:100%}
+.w1-freecustom-copN .lmfgeo--set:not(.lmfgeo--open) .lmfgeo__bar{display:none}
+.w1-freecustom-copN .lmfgeo--set:not(.lmfgeo--open) .lmfgeo__chg{display:inline-block}
+.w1-freecustom-copN .lmfgeo--set:not(.lmfgeo--open) .lmfgeo__line{padding-top:1.2rem}
+}
 </style>
 <script>
 (function(){
@@ -169,13 +184,16 @@ function apply(grp){ var g = D.g[grp]; if(!g){ return false; } cards(g); table(g
 function parts(root){ var pk = root.querySelectorAll('.lmfgeo__picker'); return { tinh: pk[0], phuong: pk[1], line: root.querySelector('.lmfgeo__line'), place: root.querySelector('.lmfgeo__place'), more: root.querySelector('.lmfgeo__more') }; }
 function setCur(pk, text){ var c = pk && pk.querySelector('.lmfgeo__cur'); if(c){ c.textContent = text; } }
 function line(root, place, more, href){ var p = parts(root); if(!p.line){ return; } p.place.textContent = place; if(more){ p.more.textContent = more; p.more.setAttribute('href', href); p.more.classList.add('lmfgeo__more--js-on'); } else { p.more.textContent = ''; p.more.setAttribute('href', TEL); p.more.classList.remove('lmfgeo__more--js-on'); } p.line.classList.add('lmfgeo__line--js-on'); }
+function hero(place){ var h = document.querySelectorAll('.cop41-hero__item-hl'); for(var i = 0; i < h.length; i++){ var t = h[i].parentNode; if(!/^Chỉ từ/i.test(txt(t))){ continue; } var e = t.querySelector('.lmfgeo-hero'); if(!place){ if(e){ e.parentNode.removeChild(e); } continue; } if(!e){ e = document.createElement('span'); e.className = 'lmfgeo-hero'; e.innerHTML = '<i class="fas fa-map-marker-alt"></i> Giá tại <b class="lmfgeo-hero__place"></b><a class="lmfgeo-hero__chg">Đổi</a>'; e.querySelector('.lmfgeo-hero__chg').addEventListener('click', toPicker); t.appendChild(e); } e.querySelector('.lmfgeo-hero__place').textContent = place; } }
+function toPicker(e){ if(e){ e.preventDefault(); } var root = document.querySelector('.lmfgeo'); if(!root){ return; } root.classList.add('lmfgeo--open'); root.scrollIntoView({ behavior: 'smooth', block: 'center' }); }
+function done(root, place){ root.classList.add('lmfgeo--set'); root.classList.remove('lmfgeo--open'); hero(place); }
 function hcm(){ for(var i = 0; i < D.p.length; i++){ if(!D.p[i][2]){ return D.p[i]; } } return null; }
-function chooseWard(root, wi){ var w = D.w[wi]; if(!w){ return; } var p = parts(root); var h = hcm(); setCur(p.tinh, h ? h[1] : ''); setCur(p.phuong, w[0]); p.phuong.classList.remove('lmfgeo__picker--js-off'); if(apply(w[1])){ line(root, w[0], '', ''); } }
+function chooseWard(root, wi){ var w = D.w[wi]; if(!w){ return; } var p = parts(root); var h = hcm(); setCur(p.tinh, h ? h[1] : ''); setCur(p.phuong, w[0]); p.phuong.classList.remove('lmfgeo__picker--js-off'); if(apply(w[1])){ line(root, w[0], '', ''); done(root, w[0]); } }
 function chooseProv(root, pi){
 var v = D.p[pi]; if(!v){ return; } var p = parts(root); setCur(p.tinh, v[1]);
-if(!v[2]){ p.phuong.classList.remove('lmfgeo__picker--js-off'); setCur(p.phuong, 'Chọn phường / xã'); p.phuong.open = true; fill(root, p.phuong); return; }
+if(!v[2]){ root.classList.add('lmfgeo--open'); p.phuong.classList.remove('lmfgeo__picker--js-off'); setCur(p.phuong, 'Chọn phường / xã'); p.phuong.open = true; fill(root, p.phuong); return; }
 p.phuong.classList.add('lmfgeo__picker--js-off');
-if(apply(v[2])){ if(v[3]){ line(root, v[1] + ' (giá tham khảo)', 'Xem giá theo phường / xã', '/lap-mang-fpt-' + v[0]); } else { line(root, v[1] + ' (giá tham khảo)', 'Gọi báo giá theo phường / xã', TEL); } }
+if(apply(v[2])){ if(v[3]){ line(root, v[1] + ' (giá tham khảo)', 'Xem giá theo phường / xã', '/lap-mang-fpt-' + v[0]); } else { line(root, v[1] + ' (giá tham khảo)', 'Gọi báo giá theo phường / xã', TEL); } done(root, v[1]); }
 }
 function fill(root, pk){
 var p = parts(root); var ul = pk.querySelector('.lmfgeo__list'); var q = fold(pk.querySelector('.lmfgeo__search').value).trim(); var out = [];
@@ -184,13 +202,13 @@ else { for(var j = 0; j < D.w.length; j++){ var w = D.w[j]; var old = []; for(va
 ul.innerHTML = out.length ? out.join('') : '<li class="lmfgeo__item">Không tìm thấy, gọi 0933 000 870 để được báo giá</li>';
 }
 function onClick(e){
-var root = e.currentTarget; var it = e.target.closest ? e.target.closest('.lmfgeo__item') : null;
+var root = e.currentTarget; if(e.target.closest && e.target.closest('.lmfgeo__chg')){ root.classList.add('lmfgeo--open'); return; } var it = e.target.closest ? e.target.closest('.lmfgeo__item') : null;
 if(it){ var v = it.getAttribute('data-value') || ''; var pk = it.closest('.lmfgeo__picker'); if(pk){ pk.open = false; } if(v.charAt(0) === 'p'){ chooseProv(root, +v.slice(1)); } else if(v.charAt(0) === 'w'){ chooseWard(root, +v.slice(1)); } }
 }
 function onToggle(e){ var pk = e.target; if(!pk.classList || !pk.classList.contains('lmfgeo__picker') || !pk.open){ return; } var root = pk.closest('.lmfgeo'); var all = root.querySelectorAll('.lmfgeo__picker'); for(var i = 0; i < all.length; i++){ if(all[i] !== pk){ all[i].open = false; } } fill(root, pk); }
 function onInput(e){ if(!e.target.classList.contains('lmfgeo__search')){ return; } fill(e.currentTarget, e.target.closest('.lmfgeo__picker')); }
 function onDoc(e){ if(e.target && e.target.closest && e.target.closest('.lmfgeo')){ return; } var l = document.querySelectorAll('.lmfgeo__picker'); for(var i = 0; i < l.length; i++){ if(l[i].open && !l[i].contains(e.target)){ l[i].open = false; } } }
-function reset(root){ var p = parts(root); if(p.line){ p.line.classList.remove('lmfgeo__line--js-on'); } if(p.place){ p.place.textContent = ''; } if(p.more){ p.more.textContent = ''; p.more.classList.remove('lmfgeo__more--js-on'); } var pk = root.querySelectorAll('.lmfgeo__picker'); for(var i = 0; i < pk.length; i++){ pk[i].open = false; pk[i].classList.remove('lmfgeo__picker--js-off'); var ul = pk[i].querySelector('.lmfgeo__list'); if(ul){ ul.innerHTML = ''; } var s = pk[i].querySelector('.lmfgeo__search'); if(s){ s.value = ''; } } setCur(pk[0], 'Chọn tỉnh / thành'); setCur(pk[1], 'Chọn phường / xã'); }
+function reset(root){ root.classList.remove('lmfgeo--set', 'lmfgeo--open'); hero(''); var p = parts(root); if(p.line){ p.line.classList.remove('lmfgeo__line--js-on'); } if(p.place){ p.place.textContent = ''; } if(p.more){ p.more.textContent = ''; p.more.classList.remove('lmfgeo__more--js-on'); } var pk = root.querySelectorAll('.lmfgeo__picker'); for(var i = 0; i < pk.length; i++){ pk[i].open = false; pk[i].classList.remove('lmfgeo__picker--js-off'); var ul = pk[i].querySelector('.lmfgeo__list'); if(ul){ ul.innerHTML = ''; } var s = pk[i].querySelector('.lmfgeo__search'); if(s){ s.value = ''; } } setCur(pk[0], 'Chọn tỉnh / thành'); setCur(pk[1], 'Chọn phường / xã'); }
 function init(){
 var list = document.querySelectorAll('.lmfgeo');
 for(var i = 0; i < list.length; i++){
