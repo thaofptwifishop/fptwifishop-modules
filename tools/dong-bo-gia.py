@@ -119,5 +119,6 @@ if lech and ghi:
     if any(x[0] == 'chung' for x in lech):
         json.dump(C, open(cpath, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     print('Da ghi. Chay tiep: python3 templates/tinh/build.py %s' % dpath)
+    print('BAT BUOC (gia theo vi tri khach Ads tren /lap-mang-fpt): bash tools/dong-bo-geo.sh  -> dan lai cop1098')
 elif lech:
     print('Chua ghi (them --ghi de cap nhat).')

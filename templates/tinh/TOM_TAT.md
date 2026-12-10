@@ -19,7 +19,7 @@ Phiếu 3 câu → `tao-data.py` (data từ /bang-gia-fpt + CSV tỉnh cũ) → 
 
 ## Quy tắc chốt (chính – đủ hơn ở CHI_TIET.md)
 - Schema head + FAQ: Thao duyệt sẵn → sinh xong dán luôn.
-- Giá ghi thẳng vào trang, KHÔNG tải sống từ /bang-gia-fpt; đổi giá → "đồng bộ giá <tỉnh>" (`dong-bo-gia.py` → `--ghi` → build → dán). Gói không bán thì ẩn; thiếu giá → "Gọi báo giá".
+- Giá ghi thẳng vào trang, KHÔNG tải sống từ /bang-gia-fpt; đổi giá → "đồng bộ giá <tỉnh>" (`dong-bo-gia.py` → `--ghi` → build → dán) → LUÔN chạy tiếp `bash tools/dong-bo-geo.sh` + dán cop1098 /lap-mang-fpt nếu script báo (Claude tự làm, Thao không phải nhớ). Gói không bán thì ẩn; thiếu giá → "Gọi báo giá".
 - Phí hoà mạng 300.000đ (Wi-Fi 7: 750.000đ); hotline 0933 000 870 = "Hotline tư vấn", KHÔNG "tổng đài"; sự thật chung ở `data/chung.json`.
 - Trang tỉnh chưa chạy Ads → chữ theo SEO. Không đưa link Font Awesome vào module. Làm 1 module/lần khi sửa giao diện; không tự quyết giao diện mới.
 - Wi-Fi 7: tỉnh nào làm thì kiểm fpt.vn có bán chưa.

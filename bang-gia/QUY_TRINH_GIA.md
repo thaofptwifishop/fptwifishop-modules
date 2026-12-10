@@ -3,6 +3,11 @@
 Thao gửi giá / ảnh / cấu hình (chat / ảnh / Excel / câu ngắn) → Claude mở trình sửa EditViewLight?url=bang-gia-fpt (trình duyệt Claude), nạp light-tools, gọi lệnh, đưa bảng trước→sau, rồi `await __bgfSave()`.
 Chỉ đổi đúng ô được gọi – phần Thao sửa tay giữ nguyên.
 
+## ⚠️ SAU MỖI LẦN `__bgfSave()` (Claude TỰ làm, không chờ Thao nhắc)
+Giá trên /bang-gia-fpt đổi → 3 nơi phải theo: trang tỉnh, bài tin tức, VÀ /lap-mang-fpt (giá theo vị trí khách Ads mọi tỉnh).
+→ chạy "đồng bộ giá" (`tools/dong-bo-tat-ca.py`, đã gồm bước 3) hoặc tối thiểu `bash tools/dong-bo-geo.sh` → dán cop1098 theo lệnh `__dang` script in ra.
+Kết thúc buổi đổi giá: báo Thao đủ 3 mục "trang tỉnh / tin tức / /lap-mang-fpt" đã dán hay "không đổi".
+
 ## Nạp công cụ (mỗi lần mở trình sửa)
 c=await (await fetch('https://raw.githubusercontent.com/thaofptwifishop/fptwifishop-modules/<SHA>/tools/light-tools.js')).text(); localStorage.setItem('__lt',c); eval(c)
 

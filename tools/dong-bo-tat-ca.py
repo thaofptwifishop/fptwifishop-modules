@@ -75,6 +75,9 @@ print('Bai tin tuc can dan lai: ' + (', '.join(bai) or 'khong'))
 if bai:
     sl = ', '.join("'%s'" % os.path.basename(f)[:-5] for f in bai)
     print('  -> commit + push, roi tren Light (ManageProduct?type=blog): nap light-tools theo SHA; await __baiDanNhieu([%s], SHA)' % sl)
+print('\n=== gia theo vi tri khach Ads (/lap-mang-fpt cop1098)')
+if subprocess.run(['bash', 'tools/dong-bo-geo.sh']).returncode:
+    loi.append('dong-bo-geo')
 if trang or bai:
     print('NHAC: gia doi -> kiem gia tren quang cao Google Ads ("tu 195k/thang"...) - xem Mac Google Ads/TOM_TAT.md muc Lien ket')
 if loi:
