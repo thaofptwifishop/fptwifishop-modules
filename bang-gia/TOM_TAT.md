@@ -1,4 +1,4 @@
-# BẢNG GIÁ /bang-gia-fpt – tóm tắt (cập nhật 09/12/2026 18:40)
+# BẢNG GIÁ /bang-gia-fpt – tóm tắt (cập nhật 10/12/2026 11:50)
 
 ---- COPY VÀO CHAT MỚI ----
 kết nối repo. Làm bảng giá /bang-gia-fpt bằng API (__ag): làm mục "VIỆC KẾ TIẾP" trong bang-gia/TOM_TAT.md, gửi 1 bảng duyệt chung, mình duyệt xong mới lưu.
@@ -8,12 +8,12 @@ kết nối repo. Làm bảng giá /bang-gia-fpt bằng API (__ag): làm mục "
 
 Gắn thư mục Mac: "viet bai tin tuc" (file tải tạm để ở `viet bai tin tuc/tam/`, vd bgf.html).
 
-## VIỆC KẾ TIẾP (cập nhật 10/12 10:40)
-1. Combo Meta F1 V.VIP: Thao ĐỒNG Ý HIỆN. Điền giá API cho mọi nhóm đang "-" ở cột COMBO META F1 V.VIP (26 tỉnh duyệt trước N6–N46). Quét lại API 26 tỉnh (localStorage `__ag_<Tỉnh>` trong trình duyệt Claude đã có dần từ 09/12 tối – run lại sẽ quét tiếp), so cột này + Giga/Giga F1, báo khác biệt khác nếu có. Hàm so sánh dùng lại: __REF (giá nhóm đã duyệt) + __cmp(tỉnh) – viết lại nếu tab đã tải lại.
-2. Sky An Tâm 7: Thao CHỌN cách (a) – thêm dòng Sky An Tâm 7 (1 cam / từ 2 cam, có thể cả Sky F1/F2/F3 An Tâm 7) trên /bang-gia-fpt, giá THEO NHÓM (không đồng giá: Tuyên Quang… 230/245, F1/F2/F3 250/270/290; Sơn La/Điện Biên/Lai Châu F1/F2/F3 240/260/280; Hà Nội lẻ 175/206,5 → giữ "Gọi báo giá"). Cần sửa code module (__bgf chưa có lệnh thêm gói) → làm 1 module, __ghSwap. Hỏi Thao vị trí dòng/khối trước khi làm.
-   - Sau khi lưu: "đồng bộ giá" trang tỉnh (templates/tinh/HOI_TINH.md) – làm ở chat trang tỉnh.
-3. Nếu giá TP.HCM (data/tinh-ho-chi-minh.json, nhóm N12 Bình Dương cũ) đổi hoặc `dong_bo_gia` đổi ngày: chạy `python3 tools/build-lmf-geo.py` rồi dán lại cop1098 trên /lap-mang-fpt (__ghPut, SHA 40 ký tự + blob + len). Module gắn sẵn giá + dòng "Bảng giá FPT tháng … · cập nhật …" lấy ngày từ `dong_bo_gia`.
-4. Xong: ghi 1 dòng KE_HOACH.md, cập nhật Tình trạng, xoá mục đã làm.
+## VIỆC KẾ TIẾP (cập nhật 10/12 11:50)
+1. lap-mang-fpt: Thao chọn GIÁ XÃ cho BD cũ (24 phường N57 vẫn để N12 trong data/tinh-ho-chi-minh.json). Đã chạy dong-bo-gia --ghi + build-lmf-geo (10/12) → còn dán cop1098 trên /lap-mang-fpt (__ghPut, SHA commit 10/12 + blob + len). Thẻ An Tâm 7 bang-gia mã "SKY AN TAM 7" (1 cam) / "SKY AN TAM 7 2CAM" khớp data.
+2. Ảnh + tính năng thẻ An Tâm 7 (5 thẻ khối "Combo Internet + Camera An Tâm 7", mã SKY AN TAM 7 1CAM/2CAM, SKY F1/F2/F3 AN TAM 7): đang tạm ảnh Combo Sky – chờ Thao gửi ảnh → __bgf('card',...).
+3. "Đồng bộ giá" trang tỉnh (templates/tinh/HOI_TINH.md) – làm ở chat trang tỉnh (Combo Meta F1, Giga, An Tâm 7, N57–N59 mới).
+4. Thao chốt (10/12): Cà Mau 62 xã + Trà Vinh 3 xã API giá lạ (Giga 132/Sky 151) = lỗi API → giữ giá cũ, không sửa. Lẻ 1 xã (Công Hải, Bác Ái, Phước Hà, Hoàng Sa, Hậu Nghĩa) chưa xử lý.
+5. Xong: ghi 1 dòng KE_HOACH.md, cập nhật Tình trạng, xoá mục đã làm.
 
 ## File
 - `QUY_TRINH_GIA.md` – lệnh __bgf (xem/sửa/lưu), __ghSwap, quét fpt.vn (__qg)
@@ -24,7 +24,9 @@ Gắn thư mục Mac: "viet bai tin tuc" (file tải tạm để ở `viet bai t
 
 ## Tình trạng
 - 34/34 tỉnh đã duyệt giá fpt.vn (09/12 18:40). Mới nhất: N47 Tuyên Quang, N48 Lào Cai, N49 Lạng Sơn, N50 Cao Bằng, N51 Sơn La, N52 Điện Biên, N53 Lai Châu, N54/N55 Hà Nội ngoại/nội thành, N56 Quảng Ninh 3 xã có Giga.
-- N1, N2, N3, N4, N5, N7, N8, N10 còn 0 tỉnh (giữ). Nhóm mới từ N57; sao lưu dùng ngày mới (__bgf_bk_<ngày><chữ>, 09/12 đã tới d).
+- 10/12: quét API đủ 34 tỉnh; điền Combo Meta F1 V.VIP + Giga mọi nhóm; bỏ Combo SpeedX1 ở N6/N12/N14; N14 Sky 195; nhóm mới N57 (BD cũ 24 phường), N58 (BR-VT 9 phường có Giga), N59 (Phước Thắng, Tân Thành); khối mới "Combo Internet + Camera An Tâm 7" (5 thẻ, giá lẻ ở N6/N14/N54/N55/N58/N59 để trống = gọi báo giá).
+- N1, N2, N3, N4, N5, N7, N8, N10 còn 0 tỉnh (giữ). Nhóm mới từ N60; sao lưu dùng ngày mới (__bgf_bk_<ngày><chữ>, 10/12 đã tới a).
+- Nhóm riêng (giá phường/xã) KHÔNG có giá ô nào sẽ lấy giá nhóm tỉnh → nhóm mới phải điền đủ, gói không bán ghi "-".
 - Super Biz, LUX 500: Toàn quốc đã đúng giá API.
 
 ## Cách quét

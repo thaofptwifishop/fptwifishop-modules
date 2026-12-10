@@ -58,7 +58,9 @@
     "SpeedX1": 350000,
     "SpeedX1 F1": 380000,
     "COMBO SPEEDX1 V.VIP": 369000,
-    "COMBO SPEEDX1 F1 V.VIP": 399000
+    "COMBO SPEEDX1 F1 V.VIP": 399000,
+    "SKY AN TAM 7": 240000,
+    "SKY AN TAM 7 2CAM": 255000
    },
    "phuong_xa": [
     "Phường An Phú Đông",
@@ -138,7 +140,9 @@
     "SpeedX1": 350000,
     "SpeedX1 F1": 380000,
     "COMBO SPEEDX1 V.VIP": 369000,
-    "COMBO SPEEDX1 F1 V.VIP": 399000
+    "COMBO SPEEDX1 F1 V.VIP": 399000,
+    "SKY AN TAM 7": 300000,
+    "SKY AN TAM 7 2CAM": 315000
    },
    "phuong_xa": [
     "Phường Tân Định",
@@ -202,7 +206,9 @@
     "SKY F3": 285000,
     "COMBO SKY F1 V.VIP": 269000,
     "SpeedX1": 350000,
-    "SpeedX1 F1": 380000
+    "SpeedX1 F1": 380000,
+    "SKY AN TAM 7": 230000,
+    "SKY AN TAM 7 2CAM": 245000
    },
    "phuong_xa": [
     "Xã Thạnh An"
@@ -223,12 +229,10 @@
     "COMBO META V.VIP": 339000,
     "SKY F3": 285000,
     "COMBO SKY F1 V.VIP": 269000,
-    "SKY AN TAM 7": 205000,
+    "SKY AN TAM 7": 230000,
     "SKY AN TAM 7 2CAM": 245000,
     "SpeedX1": 350000,
-    "SpeedX1 F1": 380000,
-    "COMBO SPEEDX1 V.VIP": 369000,
-    "COMBO SPEEDX1 F1 V.VIP": 399000
+    "SpeedX1 F1": 380000
    },
    "phuong_xa": [
     "Phường Bình Dương",
@@ -273,7 +277,7 @@
    "ten": "Vũng Tàu cũ",
    "tinh_cu": "Tỉnh Bà Rịa - Vũng Tàu",
    "gia": {
-    "SKY": 205000,
+    "SKY": 195000,
     "SKY F1": 225000,
     "FGAME": 250000,
     "META": 250000,
@@ -283,9 +287,7 @@
     "COMBO META V.VIP": 339000,
     "COMBO SKY F1 V.VIP": 259000,
     "SpeedX1": 350000,
-    "SpeedX1 F1": 380000,
-    "COMBO SPEEDX1 V.VIP": 369000,
-    "COMBO SPEEDX1 F1 V.VIP": 399000
+    "SpeedX1 F1": 380000
    },
    "phuong_xa": [
     "Phường Vũng Tàu",
@@ -1523,7 +1525,7 @@
   }
  },
  "nguon_ten_cu": "vietnamadminunits (sapnhap.bando.com.vn + danhmuchanhchinh.gso.gov.vn), NQ 1685/NQ-UBTVQH15",
- "dong_bo_gia": "/bang-gia-fpt 04/12/2026 14:32",
+ "dong_bo_gia": "/bang-gia-fpt 10/12/2026 11:34",
  "thong_tin": {
   "lap": "trong_ngay",
   "vung_chu": "TP.HCM, Bình Dương, Vũng Tàu cũ"
