@@ -8,8 +8,8 @@ import html
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..'))
 
 MIEN = [
-    ('nam', 'Miền Nam', 'fa-sun', ['ho-chi-minh', 'dong-nai', 'tay-ninh', 'can-tho', 'an-giang', 'dong-thap', 'vinh-long', 'ca-mau']),
-    ('trung', 'Miền Trung', 'fa-umbrella-beach', ['da-nang', 'hue', 'khanh-hoa', 'lam-dong', 'gia-lai', 'dak-lak', 'quang-ngai', 'quang-tri', 'ha-tinh', 'nghe-an', 'thanh-hoa']),
+    ('nam', 'Miền Nam', 'fa-sun', ['ho-chi-minh', 'dong-nai', 'tay-ninh', 'can-tho', 'an-giang', 'dong-thap', 'vinh-long', 'ca-mau', 'lam-dong']),
+    ('trung', 'Miền Trung', 'fa-umbrella-beach', ['da-nang', 'hue', 'khanh-hoa', 'gia-lai', 'dak-lak', 'quang-ngai', 'quang-tri', 'ha-tinh', 'nghe-an', 'thanh-hoa']),
     ('bac', 'Miền Bắc', 'fa-mountain', ['ha-noi', 'hai-phong', 'quang-ninh', 'bac-ninh', 'hung-yen', 'ninh-binh', 'thai-nguyen', 'phu-tho', 'tuyen-quang', 'lao-cai', 'lang-son', 'cao-bang', 'son-la', 'dien-bien', 'lai-chau']),
 ]
 MAC_DINH = 'nam'
