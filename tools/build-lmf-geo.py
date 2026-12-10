@@ -74,6 +74,7 @@ HTML = '''<input type="hidden" class="display-none preventedit" data-ws1light1cl
 </div>
 <p class="lmfgeo__line"><span class="lmfgeo__label allowedit">Bạn đang xem giá tại</span><span class="lmfgeo__place"></span><a class="lmfgeo__more ws1Link" href="tel:0933000870"></a><button type="button" class="lmfgeo__chg">Đổi khu vực</button></p>
 </div>
+<p class="lmfgeo__date">Bảng giá FPT tháng __THANG__ · cập nhật <time datetime="__ISO__">__NGAY__</time></p>
 </div>
 </div>
 <style>
@@ -99,6 +100,7 @@ HTML = '''<input type="hidden" class="display-none preventedit" data-ws1light1cl
 .w1-freecustom-copN .lmfgeo__more{display:none;margin-left:0.6rem;color:#4564ed;font-weight:600;text-decoration:underline}
 .w1-freecustom-copN .lmfgeo__more--js-on{display:inline}
 .w1-freecustom-copN .lmfgeo__picker--js-off{display:none}
+.w1-freecustom-copN .lmfgeo__date{margin:0 0 1.2rem;text-align:center;color:#5b6475;font-size:1.3rem;line-height:1.5}
 .w1-freecustom-copN .lmfgeo__chg{display:none;margin-left:0.8rem;padding:0.4rem 1.2rem;border:0.15rem solid #c2410c;border-radius:10rem;background:#ffffff;color:#c2410c;font-size:1.4rem;font-weight:700;cursor:pointer}
 .lmfgeo-hero{display:block;margin-top:0.4rem;color:#1f2a44;font-size:1.4rem;font-weight:600}
 .lmfgeo-hero__place{color:#c2410c;font-weight:800}
@@ -230,9 +232,18 @@ if(document.readyState === 'loading'){ document.addEventListener('DOMContentLoad
 '''
 
 
+def updated():
+    cfg = load('data/lap-mang-fpt.json')
+    m = re.search(r'(\d{2})/(\d{2})/(\d{4})', load('data/tinh-%s.json' % cfg['tinh'])['dong_bo_gia'])
+    dd, mm, yy = m.groups()
+    return {'__THANG__': '%s/%s' % (mm, yy), '__NGAY__': '%s/%s/%s' % (dd, mm, yy), '__ISO__': '%s-%s-%s' % (yy, mm, dd)}
+
+
 def main():
     d = json.dumps(data(), ensure_ascii=False, separators=(',', ':'))
     out = HTML.replace('__DATA__', d)
+    for k, v in updated().items():
+        out = out.replace(k, v)
     p = os.path.join(R, 'modules', 'lap-mang-fpt')
     os.makedirs(p, exist_ok=True)
     f = os.path.join(p, 'gia-theo-phuong_copN.html')
