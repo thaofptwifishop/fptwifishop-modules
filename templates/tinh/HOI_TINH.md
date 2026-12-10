@@ -23,6 +23,9 @@ Thao trả lời ngắn cạnh số câu. Tỉnh nào khác mặc định thì g
 6. Dán: trình sửa Light, nạp light-tools theo SHA, `__dang(['m0-hero','m1-bang-gia','m5-wifi7','m2-an-tam','quy-trinh','m3-seo','m4-de-lai-so','vi-sao-chon'], SHA)`. Rồi `__quanTri()` → (trang quản trị, nạp lại light-tools) `__headTinh('<tinh>', SHA)` = mở Sửa + điền metatitle/mô tả (trang mới thì ghi đè tên tạm) + dán head + lưu.
 7. Kiểm (Claude tự chạy qua máy Mac): device_bash `cd $HOME && rm -rf kt && git clone -q --depth 1 https://github.com/thaofptwifishop/fptwifishop-modules kt && cd kt && python3 tools/trang-tinh.py <tinh>` — mọi dòng "khop", không còn tên tỉnh khác, schema đủ, og:image (chờ Thao).
 
+## Đồng bộ giá
+`dong-bo-gia.py` nay báo thêm 2 CẢNH BÁO: gói có trên /bang-gia-fpt nhưng trang tỉnh không có thẻ, và phường/xã đổi nhóm (--ghi không sửa 2 phần này → hỏi Thao). Lệch An Tâm 7 bỏ qua.
+
 ## Ít token (rút kinh nghiệm 09/12, lô 4 trang)
 - Hỏi phiếu 3 câu cho cả lô bằng 1 câu hỏi chọn (vùng mặc định / lắp / FAQ), không hỏi từng tỉnh.
 - bgf.html: device_bash curl vào `viet bai tin tuc/tam/` → stage → cp. Cần gắn thư mục "viet bai tin tuc" từ đầu.

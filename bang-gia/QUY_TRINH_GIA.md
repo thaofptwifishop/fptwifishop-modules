@@ -6,6 +6,18 @@ Chỉ đổi đúng ô được gọi – phần Thao sửa tay giữ nguyên.
 ## Nạp công cụ (mỗi lần mở trình sửa)
 c=await (await fetch('https://raw.githubusercontent.com/thaofptwifishop/fptwifishop-modules/<SHA>/tools/light-tools.js')).text(); localStorage.setItem('__lt',c); eval(c)
 
+## Sao lưu (trước MỌI lần sửa)
+`__bgfBk()` → lưu html + giá + tỉnh vào localStorage `__bgf_bk_<ngày><chữ>` (tự lấy chữ kế tiếp), trả {key}. Ghi key vào KE_HOACH.
+
+## Kiểm chéo API (rút kinh nghiệm 10/12 – N57 sai)
+- API có thể lệch trang fpt.vn: N57 (24 phường BD cũ) API 265k, trang 195k; Giga lẻ Vũng Tàu API còn giá cũ dù ngưng bán.
+- Nhóm MỚI tách hoặc giá nhảy lớn (≥ 20k) → trước khi lưu, kiểm 2 điểm trên trang fpt.vn/internet/ca-nhan bằng `__qg` (SHA 18291dd): `await __qg.start('<Tỉnh>')`, `__qg.run({pages:['ca-nhan'],wards:[...]})` (không trả Promise → chờ ~10s/điểm), đọc `__qg.groups()`. Lệch → theo trang, không theo API.
+- Trang ca-nhan KHÔNG hiện Giga lẻ, Sky F2 → Giga lẻ hỏi Thao (đang bán dạng combo là chính).
+- Gọi API tay: `data` là mảng; tỉnh/phường dùng `.text`, `.id`; giá gói ở `x.price.price`. HCM province_id 8.
+
+## Ô trống khác "-"
+Nhóm phường/xã riêng: ô TRỐNG = lấy giá nhóm tỉnh (vd Vũng Tàu sẽ hiện Giga N9). Gói không bán → luôn `'-'`.
+
 ## Xem (ít token)
 - __bgf('export')            → bảng giá TSV: Mã gói × Toàn quốc / N1..N12
 - __bgf('export','nhom')     → mã nhóm, tên, số tỉnh
@@ -22,7 +34,7 @@ c=await (await fetch('https://raw.githubusercontent.com/thaofptwifishop/fptwifis
   Phường/xã đang ở giá riêng khác của tỉnh sẽ tự chuyển sang nhóm mới; giá riêng rỗng tự xoá.
   Sai tên → báo "khongThay", không sửa gì.
 - Ảnh / cấu hình gói: __bgf('card','SKY',{img:'/Files/224/tin-tuc/bang-gia-sky.webp',alt:'...',feats:['dòng 1','dòng 2']})  (thêm được name, tagline, badge, unit, down, up; nhiều gói: __bgf('card',[[goi,{...}],...]))
-- LƯU: chọn module (bấm vào module) → await __bgfSave()   — __save() thường KHÔNG giữ thay đổi từ API (đã thử 02/12).
+- LƯU: chọn module (bấm vào module) → await __bgfSave(). Khi gửi Thao bảng trước–sau thì hỏi luôn "lưu lên trang không?" (lệnh lưu cần Thao đồng ý rõ ràng).   — __save() thường KHÔNG giữ thay đổi từ API (đã thử 02/12).
 
 ## Sửa code module mà GIỮ dữ liệu
 await __ghSwap('cop422','modules/bang-gia-fpt/m1-bang-gia_copN.html','<SHA>',{blob:'8 ký tự',dry:1}) → bỏ dry để dán (chỉ thay <style> + <script>, tự đổi copN, tự lưu). Sau đó tải lại trình sửa.

@@ -76,12 +76,43 @@ for c in the:
                 grp['gia'][ma] = moi
 
 f = lambda v: '-' if v is None else '{:,}'.format(v).replace(',', '.')
+
+# canh bao 1: goi co tren /bang-gia-fpt (co gia o nhom cua tinh) nhung trang tinh khong co the
+ma_trang = set(c['ma'] for c in the)
+ma_nhom = set(grp.get('ma_bgf', g) for g, grp in D['nhom'].items())
+thieu_the = sorted(m for m, p in B.items() if m not in ma_trang and 'all' not in p and any(p.get(x) is not None for x in ma_nhom))
+
+# canh bao 2: phuong/xa doi nhom so voi data
+nf = lambda x: re.sub(r'o([àáảãạ])', lambda m: {'à': 'ò', 'á': 'ó', 'ả': 'ỏ', 'ã': 'õ', 'ạ': 'ọ'}[m.group(1)] + 'a', x.strip().lower())
+BGF_MA = {'hue': 'thua-thien-hue'}
+tm = BGF_MA.get(D.get('slug', ''), D.get('slug', ''))
+T = load_bgf(src)
+mp = re.search(r'class="bgf__prov[^"]*" data-code="%s" data-value="([^"]+)"' % re.escape(tm), T)
+mac_dinh = mp.group(1) if mp else None
+rieng = {}
+for g, txt in re.findall(r'class="bgf__over[^"]*" data-code="%s" data-value="([^"]+)">([^<]*)<' % re.escape(tm), T):
+    for w in H.unescape(txt).split(';'):
+        if w.strip():
+            rieng[nf(w)] = g
+doi = []
+for g, grp in D['nhom'].items():
+    cu = grp.get('ma_bgf', g)
+    for w in grp.get('phuong_xa', []):
+        moi = rieng.get(nf(w), mac_dinh)
+        if mac_dinh and moi != cu:
+            doi.append((w, cu, moi))
 print('Da so %d gia voi /bang-gia-fpt' % n)
 print('Lech: %d' % len(lech))
 for g, ma, cu, moi in lech:
     print('  %-6s %-22s %s -> %s' % (g, ma, f(cu), f(moi)))
 if khong_co:
     print('Khong co tren /bang-gia-fpt (giu nguyen):', ', '.join(sorted(set(khong_co))))
+if thieu_the:
+    print('CANH BAO goi co gia tren /bang-gia-fpt nhung trang tinh KHONG co the (hoi Thao co them the khong):', ', '.join(thieu_the))
+if doi:
+    print('CANH BAO %d phuong/xa doi nhom tren /bang-gia-fpt (data chua theo, --ghi KHONG sua phan nay):' % len(doi))
+    for w, cu, moi in doi:
+        print('  %-28s %s -> %s' % (w, cu, moi))
 if lech and ghi:
     D['dong_bo_gia'] = '/bang-gia-fpt ' + time.strftime('%d/%m/%Y %H:%M')
     json.dump(D, open(dpath, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
