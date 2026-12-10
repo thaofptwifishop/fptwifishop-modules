@@ -8,11 +8,12 @@ kết nối repo. Làm bảng giá /bang-gia-fpt bằng API (__ag): làm mục "
 
 Gắn thư mục Mac: "viet bai tin tuc" (file tải tạm để ở `viet bai tin tuc/tam/`, vd bgf.html).
 
-## VIỆC KẾ TIẾP (cập nhật 09/12 18:40)
+## VIỆC KẾ TIẾP (cập nhật 10/12 10:40)
 1. Combo Meta F1 V.VIP: Thao ĐỒNG Ý HIỆN. Điền giá API cho mọi nhóm đang "-" ở cột COMBO META F1 V.VIP (26 tỉnh duyệt trước N6–N46). Quét lại API 26 tỉnh (localStorage `__ag_<Tỉnh>` trong trình duyệt Claude đã có dần từ 09/12 tối – run lại sẽ quét tiếp), so cột này + Giga/Giga F1, báo khác biệt khác nếu có. Hàm so sánh dùng lại: __REF (giá nhóm đã duyệt) + __cmp(tỉnh) – viết lại nếu tab đã tải lại.
 2. Sky An Tâm 7: Thao CHỌN cách (a) – thêm dòng Sky An Tâm 7 (1 cam / từ 2 cam, có thể cả Sky F1/F2/F3 An Tâm 7) trên /bang-gia-fpt, giá THEO NHÓM (không đồng giá: Tuyên Quang… 230/245, F1/F2/F3 250/270/290; Sơn La/Điện Biên/Lai Châu F1/F2/F3 240/260/280; Hà Nội lẻ 175/206,5 → giữ "Gọi báo giá"). Cần sửa code module (__bgf chưa có lệnh thêm gói) → làm 1 module, __ghSwap. Hỏi Thao vị trí dòng/khối trước khi làm.
    - Sau khi lưu: "đồng bộ giá" trang tỉnh (templates/tinh/HOI_TINH.md) – làm ở chat trang tỉnh.
-3. Xong: ghi 1 dòng KE_HOACH.md, cập nhật Tình trạng, xoá mục đã làm.
+3. Nếu giá TP.HCM (data/tinh-ho-chi-minh.json, nhóm N12 Bình Dương cũ) đổi hoặc `dong_bo_gia` đổi ngày: chạy `python3 tools/build-lmf-geo.py` rồi dán lại cop1098 trên /lap-mang-fpt (__ghPut, SHA 40 ký tự + blob + len). Module gắn sẵn giá + dòng "Bảng giá FPT tháng … · cập nhật …" lấy ngày từ `dong_bo_gia`.
+4. Xong: ghi 1 dòng KE_HOACH.md, cập nhật Tình trạng, xoá mục đã làm.
 
 ## File
 - `QUY_TRINH_GIA.md` – lệnh __bgf (xem/sửa/lưu), __ghSwap, quét fpt.vn (__qg)
