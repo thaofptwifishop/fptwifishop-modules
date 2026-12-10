@@ -12,7 +12,7 @@ Chi tiết đã chốt, code từng module, trạng thái từng trang: `CHI_TIE
 
 ## Đã xong – 34/34 trang
 tuyen-quang, lao-cai, lang-son, cao-bang, son-la, dien-bien, lai-chau, ha-noi (09/12, hen_lich; Hà Nội 2 nhóm: mặc định N54 ngoại thành, 48 phường N55 nội thành), quang-ninh, bac-ninh, thai-nguyen, phu-tho (09/12), thanh-hoa, ninh-binh, hung-yen, hai-phong (09/12), dak-lak, gia-lai, ha-tinh, nghe-an (09/12), ho-chi-minh, dong-nai, lam-dong, tay-ninh, can-tho, an-giang, ca-mau, dong-thap, vinh-long, da-nang, hue, khanh-hoa, quang-ngai, quang-tri. `trang-tinh.py` khớp hết module, title, mô tả, FAQ.
-- Đủ 34 tỉnh. Việc kế: "đồng bộ giá <tỉnh>" sau khi /bang-gia-fpt thêm Combo Meta F1 V.VIP + Sky An Tâm 7 theo nhóm (bang-gia/TOM_TAT.md).
+- Đủ 34 tỉnh. Đồng bộ giá đợt 10/12 xong (NHAT_KY).
 
 ## Quy trình nhanh (chi tiết `HOI_TINH.md`)
 Phiếu 3 câu → `tao-data.py` (data từ /bang-gia-fpt + CSV tỉnh cũ) → viết ô `seo` → `tinh.py <tinh>` → `__dang` → `__quanTri` + `__headTinh` (metatitle/mô tả/head) → `trang-tinh.py` chạy trên Mac. Thao chỉ: trả lời 3 câu, (nhân bản trang), up og:image.
@@ -33,3 +33,4 @@ Phiếu 3 câu → `tao-data.py` (data từ /bang-gia-fpt + CSV tỉnh cũ) → 
 6. Khối "Khu vực khác" (link chéo trang tỉnh): chờ mẫu giao diện; dữ liệu sẵn `python3 tools/trang.py khu-vuc <tinh>`.
 7. Sitemap thiếu các trang tỉnh (quét 05/12) → Thao kiểm cài đặt sitemap trong Light.
 8. Gửi thử 1 form Zalo/Gọi/Bé AI sau khi chọn phường xem mail có dòng tinhthanh.
+9. (Thao: để sau, 10/12) HCM tách N57 (24 phường BD cũ, đang N12), N58/N59 (BR-VT, đang N14). Thêm thẻ Combo Meta F1 V.VIP, Giga/Giga F1/Combo Giga F1, Sky F1/F2/F3 An Tâm 7 (chưa có thẻ trên trang tỉnh).

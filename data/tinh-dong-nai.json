@@ -46,9 +46,7 @@
     "COMBO SKY F1 V.VIP": 269000,
     "COMBO META V.VIP": 339000,
     "SpeedX1": 350000,
-    "SpeedX1 F1": 380000,
-    "COMBO SPEEDX1 V.VIP": 369000,
-    "COMBO SPEEDX1 F1 V.VIP": 399000
+    "SpeedX1 F1": 380000
    },
    "phuong_xa": [
     "Phường Bảo Vinh",
@@ -125,9 +123,7 @@
     "COMBO SKY F1 V.VIP": 269000,
     "COMBO META V.VIP": 339000,
     "SpeedX1": 350000,
-    "SpeedX1 F1": 380000,
-    "COMBO SPEEDX1 V.VIP": 369000,
-    "COMBO SPEEDX1 F1 V.VIP": 399000
+    "SpeedX1 F1": 380000
    },
    "phuong_xa": [
     "Phường An Lộc",
@@ -863,5 +859,5 @@
   "lap": "trong_ngay",
   "vung_chu": "Đồng Nai và Bình Phước cũ"
  },
- "dong_bo_gia": "/bang-gia-fpt 05/12/2026 10:29"
+ "dong_bo_gia": "/bang-gia-fpt 10/12/2026 11:52"
 }

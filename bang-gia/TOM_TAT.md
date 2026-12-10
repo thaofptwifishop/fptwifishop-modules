@@ -1,9 +1,7 @@
 # BẢNG GIÁ /bang-gia-fpt – tóm tắt (cập nhật 10/12/2026 11:50)
 
 ---- COPY VÀO CHAT MỚI ----
-kết nối repo. Đồng bộ giá các trang tỉnh sau đợt cập nhật /bang-gia-fpt 10/12 (Combo Meta F1 V.VIP, Giga, bỏ Combo SpeedX1 ở N6/N12/N14, N14 Sky 195, nhóm mới N57–N59, khối Sky An Tâm 7 có giá theo nhóm).
-Đọc trước: bang-gia/TOM_TAT.md mục "VIỆC KẾ TIẾP", templates/tinh/HOI_TINH.md (không đọc lại chat cũ). Gắn thư mục Mac "viet bai tin tuc".
-Báo trước danh sách tỉnh lệch giá + hỏi mình: trang tỉnh có hiện giá Sky An Tâm 7 không (HOI_TINH đang ghi "Gọi báo giá"). Mình duyệt xong mới dán.
+(chưa có lô kế tiếp)
 ---- HẾT ----
 (Xong lô thì sửa dòng trên sang lô kế tiếp.)
 
@@ -11,7 +9,6 @@ Gắn thư mục Mac: "viet bai tin tuc" (file tải tạm để ở `viet bai t
 
 ## VIỆC KẾ TIẾP (cập nhật 10/12 11:50)
 2. Ảnh + tính năng thẻ An Tâm 7 (5 thẻ khối "Combo Internet + Camera An Tâm 7", mã SKY AN TAM 7, SKY AN TAM 7 2CAM, SKY F1/F2/F3 AN TAM 7): đang tạm ảnh Combo Sky – chờ Thao gửi ảnh → __bgf('card',...).
-3. "Đồng bộ giá" trang tỉnh (templates/tinh/HOI_TINH.md) – làm ở chat trang tỉnh (Combo Meta F1, Giga, An Tâm 7, N57–N59 mới).
 4. Thao chốt (10/12): Cà Mau 62 xã + Trà Vinh 3 xã API giá lạ (Giga 132/Sky 151) = lỗi API → giữ giá cũ, không sửa. Lẻ 1 xã (Công Hải, Bác Ái, Phước Hà, Hoàng Sa, Hậu Nghĩa) chưa xử lý.
 5. Xong: ghi 1 dòng KE_HOACH.md, cập nhật Tình trạng, xoá mục đã làm.
 

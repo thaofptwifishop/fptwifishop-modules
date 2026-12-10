@@ -8,7 +8,7 @@ Thao trả lời ngắn cạnh số câu. Tỉnh nào khác mặc định thì g
 
 ## Mặc định (không hỏi lại, đã chốt)
 - Gói chưa có giá ở tỉnh (SpeedX1…): "Gọi báo giá". Gói fpt.vn không bán (giá "-"): ẩn.
-- Wi-Fi 7: giữ module, "Gọi báo giá". Sky An Tâm 7: "Gọi báo giá".
+- Wi-Fi 7: giữ module, "Gọi báo giá". Sky An Tâm 7: "Gọi báo giá" (Thao chốt lại 10/12 dù /bang-gia-fpt đã có giá theo nhóm → dong-bo-gia báo lệch An Tâm thì bỏ qua, không --ghi).
 - Hạ tầng: phường/xã có trong bảng giá FPT = đã có hạ tầng, vẫn liên hệ khảo sát.
 - Chung cư: trả trước 6 tháng. CCCD địa chỉ cũ hay mới đều được.
 - Phí hoà mạng 300.000đ (Wi-Fi 7: 750.000đ); 0933 000 870 = "Hotline tư vấn"; khuyến mãi trả trước 12T tặng IQ4S hoặc Play 4 + Cloud, trả sau giảm 50K; modem AX3000CV2; chữ theo hướng SEO; schema + FAQ sinh xong dán luôn.
