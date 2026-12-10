@@ -2,10 +2,13 @@
 # Build the /lap-mang-fpt "price by location" module from repo data.
 #   python3 tools/build-lmf-geo.py  -> modules/lap-mang-fpt/gia-theo-phuong_copN.html
 # Reads: data/geo-phuong-hcm.json, data/tinh-*.json, data/lap-mang-fpt.json, data/trang.json
+# Codes outside TP.HCM: page lazy-loads data/geo-vn.json (tools/build-geo-vn.py) pinned to the last commit that changed it -
+# commit geo-vn.json first, then run this.
 import glob
 import json
 import os
 import re
+import subprocess
 
 R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 FIRST = ['ho-chi-minh', 'dong-nai']
@@ -116,6 +119,7 @@ HTML = '''<input type="hidden" class="display-none preventedit" data-ws1light1cl
 <script>
 (function(){
 var D = __DATA__;
+var GEO = '__GEO__';
 var EDIT_URL = /EditViewLight/i;
 var EDIT_FRAME = '.divWs1LightMainFrame';
 var CALL = 'Gọi báo giá';
@@ -211,6 +215,19 @@ function onToggle(e){ var pk = e.target; if(!pk.classList || !pk.classList.conta
 function onInput(e){ if(!e.target.classList.contains('lmfgeo__search')){ return; } fill(e.currentTarget, e.target.closest('.lmfgeo__picker')); }
 function onDoc(e){ if(e.target && e.target.closest && e.target.closest('.lmfgeo')){ return; } var l = document.querySelectorAll('.lmfgeo__picker'); for(var i = 0; i < l.length; i++){ if(l[i].open && !l[i].contains(e.target)){ l[i].open = false; } } }
 function reset(root){ root.classList.remove('lmfgeo--set', 'lmfgeo--open'); hero(''); var p = parts(root); if(p.line){ p.line.classList.remove('lmfgeo__line--js-on'); } if(p.place){ p.place.textContent = ''; } if(p.more){ p.more.textContent = ''; p.more.classList.remove('lmfgeo__more--js-on'); } var pk = root.querySelectorAll('.lmfgeo__picker'); for(var i = 0; i < pk.length; i++){ pk[i].open = false; pk[i].classList.remove('lmfgeo__picker--js-off'); var ul = pk[i].querySelector('.lmfgeo__list'); if(ul){ ul.innerHTML = ''; } var s = pk[i].querySelector('.lmfgeo__search'); if(s){ s.value = ''; } } setCur(pk[0], 'Chọn tỉnh / thành'); setCur(pk[1], 'Chọn phường / xã'); }
+var far = { p: null };
+function loadFar(){ if(far.p){ return far.p; } var u = ['https://cdn.jsdelivr.net/gh/' + GEO, 'https://raw.githubusercontent.com/' + GEO.replace('@', '/')]; far.p = (function next(i){ if(i >= u.length || !window.fetch){ return Promise.resolve(null); } return fetch(u[i]).then(function(r){ if(!r.ok){ throw 0; } return r.json(); }).catch(function(){ return next(i + 1); }); })(0); return far.p; }
+function chooseFar(root, id){
+loadFar().then(function(G){
+if(!G || !G.m || !G.m.hasOwnProperty(id) || root.classList.contains('lmfgeo--set')){ return; }
+var e = G.m[id]; var pv = G.p[e[0]]; if(!pv || !G.g[e[2]]){ return; }
+D.g[e[2]] = G.g[e[2]]; var p = parts(root); setCur(p.tinh, pv[1]); p.phuong.classList.add('lmfgeo__picker--js-off');
+if(!apply(e[2])){ return; }
+var place = e[1] ? e[1] + ', ' + pv[1] : pv[1] + ' (giá tham khảo)';
+if(pv[2]){ line(root, place, 'Xem giá theo phường / xã', '/lap-mang-fpt-' + pv[0]); } else if(e[1]){ line(root, place, '', ''); } else { line(root, place, 'Gọi báo giá theo phường / xã', TEL); }
+done(root, e[1] || pv[1]);
+});
+}
 function init(){
 var list = document.querySelectorAll('.lmfgeo');
 for(var i = 0; i < list.length; i++){
@@ -219,7 +236,7 @@ if(isEdit(root) || store.has(root)){ continue; }
 root.addEventListener('click', onClick); root.addEventListener('toggle', onToggle, true); root.addEventListener('input', onInput);
 store.set(root, true);
 var m = /[?&]cq_loc=(\\d+)/.exec(location.search);
-if(m && D.m.hasOwnProperty(m[1])){ chooseWard(root, D.m[m[1]]); }
+if(m && D.m.hasOwnProperty(m[1])){ chooseWard(root, D.m[m[1]]); } else if(m){ chooseFar(root, m[1]); }
 }
 if(!docBound.v){ document.addEventListener('click', onDoc); docBound.v = true; }
 }
@@ -241,7 +258,10 @@ def updated():
 
 def main():
     d = json.dumps(data(), ensure_ascii=False, separators=(',', ':'))
-    out = HTML.replace('__DATA__', d)
+    sha = subprocess.check_output(['git', '-C', R, 'log', '-1', '--format=%H', '--', 'data/geo-vn.json']).decode().strip()
+    if not sha:
+        raise SystemExit('commit data/geo-vn.json first')
+    out = HTML.replace('__DATA__', d).replace('__GEO__', 'thaofptwifishop/fptwifishop-modules@%s/data/geo-vn.json' % sha)
     for k, v in updated().items():
         out = out.replace(k, v)
     p = os.path.join(R, 'modules', 'lap-mang-fpt')
