@@ -23,6 +23,8 @@ Module Light cho fptwifishop.vn
   - Đồng bộ giá từ /bang-gia-fpt: `python3 tools/dong-bo-gia.py data/tinh-<tinh>.json` (chỉ báo lệch) → thêm `--ghi` để cập nhật data (+ cards.json cho gói giá chung) → `build.py` → dán module bảng giá
   - Tìm phường theo tên cũ: `python3 tools/ten-cu.py <convert_legacy_2025_simple.csv> data/tinh-<tinh>.json "<Tỉnh mới>"` ghi `ten_cu` vào data (chạy trước build.py)
 
+- Giá theo vị trí trên /lap-mang-fpt (cop1098): mã Google Ads `cq_loc` TP.HCM nằm sẵn trong module (`data/geo-phuong-hcm.json`); mã tỉnh khác trang tải `data/geo-vn.json` (jsDelivr, ghim SHA). Sau khi đổi giá/phường bất kỳ tỉnh: `python3 tools/build-geo-vn.py` → commit → `python3 tools/build-lmf-geo.py` → commit + push → `__dang([['modules/lap-mang-fpt/gia-theo-phuong_copN.html','cop1098']], SHA)`
+
 ## Dùng chung
 - `data/chung.json` – sự thật đã chốt (phí hoà mạng, hotline, khuyến mãi, modem…) + mẫu chữ sai; `node tools/check-chung.js <file|thư mục>` báo chữ lệch (check-bai.js, tinh.py tự gọi)
 
