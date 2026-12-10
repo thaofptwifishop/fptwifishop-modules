@@ -1,12 +1,14 @@
 #!/usr/bin/env python3
-# Build the /lap-mang-fpt "price by ward" module from repo data.
+# Build the /lap-mang-fpt "price by location" module from repo data.
 #   python3 tools/build-lmf-geo.py  -> modules/lap-mang-fpt/gia-theo-phuong_copN.html
-# Reads: data/geo-phuong-hcm.json, data/tinh-ho-chi-minh.json, data/lap-mang-fpt.json
+# Reads: data/geo-phuong-hcm.json, data/tinh-*.json, data/lap-mang-fpt.json, data/trang.json
+import glob
 import json
 import os
 import re
 
 R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+FIRST = ['ho-chi-minh', 'dong-nai']
 
 
 def load(p):
@@ -20,28 +22,79 @@ def norm(s):
 
 
 def data():
-    geo = load('data/geo-phuong-hcm.json')['ma']
-    tinh = load('data/tinh-ho-chi-minh.json')
     cfg = load('data/lap-mang-fpt.json')
-    base = tinh['nhom'][cfg['nhom']]['gia']
+    hcm = load('data/tinh-%s.json' % cfg['tinh'])
+    base = hcm['nhom'][cfg['nhom']]['gia']
     k = {norm(n): c for n, c in cfg['ten_goi'].items() if c in base}
     codes = sorted(set(k.values()))
-    g = {n: {c: v['gia'][c] for c in codes if v['gia'].get(c)} for n, v in tinh['nhom'].items()}
-    return {'k': k, 'g': g, 'm': geo}
+
+    def pick(gia):
+        return {c: gia[c] for c in codes if gia.get(c)}
+
+    g = {n: pick(v['gia']) for n, v in hcm['nhom'].items()}
+    olds, oi = [], {}
+    w = []
+    for grp, v in hcm['nhom'].items():
+        for name in v['phuong_xa']:
+            ds = []
+            for d in sorted((hcm.get('ten_cu') or {}).get(name, {})):
+                if d not in oi:
+                    oi[d] = len(olds)
+                    olds.append(d)
+                ds.append(oi[d])
+            w.append([name, grp, ds])
+    w.sort(key=lambda x: x[0])
+    wi = {x[0]: i for i, x in enumerate(w)}
+    m = {gid: wi[v[0]] for gid, v in load('data/geo-phuong-hcm.json')['ma'].items() if v[0] in wi}
+    pages = {x['tinh'] for x in load('data/trang.json') if x.get('loai') == 'tinh'}
+    p = []
+    for f in glob.glob(os.path.join(R, 'data', 'tinh-*.json')):
+        d = json.load(open(f, encoding='utf-8'))
+        s = d['slug']
+        if s == hcm['slug']:
+            p.append([s, d['ten'], '', 0])
+            continue
+        md = d.get('mac_dinh')
+        if not md or md not in d['nhom']:
+            continue
+        g[md] = pick(d['nhom'][md]['gia'])
+        p.append([s, d['ten'], md, 1 if s in pages else 0])
+    p.sort(key=lambda x: (FIRST.index(x[0]) if x[0] in FIRST else len(FIRST), x[1]))
+    return {'k': k, 'g': g, 'w': w, 'o': olds, 'm': m, 'p': p}
 
 
 HTML = '''<input type="hidden" class="display-none preventedit" data-ws1light1class="w1-freecustom-copN">
 <div class="lmfgeo">
 <div class="lmfgeo__container ws1DefaultWidth">
-<p class="lmfgeo__line"><span class="lmfgeo__label allowedit">Bạn đang xem giá tại</span><span class="lmfgeo__place"></span></p>
+<div class="lmfgeo__bar">
+<span class="lmfgeo__ask allowedit">Xem giá theo nơi bạn ở:</span>
+<details class="lmfgeo__picker"><summary class="lmfgeo__head"><span class="lmfgeo__cur">Chọn tỉnh / thành</span><i class="lmfgeo__icon fas fa-chevron-down"></i></summary><div class="lmfgeo__box"><input type="text" class="lmfgeo__search" placeholder="Gõ tên tỉnh / thành..." autocomplete="off" aria-label="Tìm tỉnh / thành"><ul class="lmfgeo__list"></ul></div></details>
+<details class="lmfgeo__picker"><summary class="lmfgeo__head"><span class="lmfgeo__cur">Chọn phường / xã</span><i class="lmfgeo__icon fas fa-chevron-down"></i></summary><div class="lmfgeo__box"><input type="text" class="lmfgeo__search" placeholder="Gõ phường / xã, hoặc quận / huyện cũ..." autocomplete="off" aria-label="Tìm phường / xã"><ul class="lmfgeo__list"></ul></div></details>
+</div>
+<p class="lmfgeo__line"><span class="lmfgeo__label allowedit">Bạn đang xem giá tại</span><span class="lmfgeo__place"></span><a class="lmfgeo__more ws1Link" href="tel:0933000870"></a></p>
 </div>
 </div>
 <style>
-.w1-freecustom-copN .lmfgeo{width:100%}
+.w1-freecustom-copN .lmfgeo{position:relative;z-index:1;width:100%}
 .w1-freecustom-copN .lmfgeo__container{max-width:120rem;margin-left:auto;margin-right:auto;padding-left:1.6rem;padding-right:1.6rem;box-sizing:border-box}
-.w1-freecustom-copN .lmfgeo__line{display:none;margin:0;padding:1.2rem 0;text-align:center;font-size:1.5rem;line-height:1.5;color:#333333}
+.w1-freecustom-copN .lmfgeo__bar{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;padding:1.2rem 0 0}
+.w1-freecustom-copN .lmfgeo__ask{margin:0.4rem 0.8rem;color:#1d1d1d;font-size:1.5rem;font-weight:700}
+.w1-freecustom-copN .lmfgeo__picker{position:relative;width:28rem;max-width:100%;margin:0.4rem}
+.w1-freecustom-copN .lmfgeo__head{box-sizing:border-box;display:flex;align-items:center;justify-content:space-between;padding:1rem 1.4rem;border:0.2rem solid #4a63e0;border-radius:1rem;background:#ffffff;color:#1d1d1d;font-size:1.5rem;font-weight:700;cursor:pointer;list-style:none}
+.w1-freecustom-copN .lmfgeo__cur{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.w1-freecustom-copN .lmfgeo__icon{margin-left:1rem;color:#4a63e0;font-size:1.3rem}
+.w1-freecustom-copN .lmfgeo__box{box-sizing:border-box;position:absolute;top:100%;left:0;right:0;z-index:2;margin-top:0.4rem;padding:1rem;border:0.1rem solid #e3e6ee;border-radius:1rem;background:#ffffff;box-shadow:0 0.8rem 2.4rem rgba(30,50,120,0.18)}
+.w1-freecustom-copN .lmfgeo__search{display:block;width:100%;padding:1rem 1.2rem;border:0.1rem solid #cfd5e3;border-radius:0.8rem;box-sizing:border-box;color:#1d1d1d;font-size:1.5rem}
+.w1-freecustom-copN .lmfgeo__list{max-height:28rem;margin:0.8rem 0 0;padding:0;overflow-y:auto;list-style:none}
+.w1-freecustom-copN .lmfgeo__item{margin:0;padding:0.9rem 1rem;border-radius:0.6rem;color:#1d1d1d;font-size:1.4rem;line-height:1.4;cursor:pointer;list-style:none}
+.w1-freecustom-copN .lmfgeo__item:hover{background:#eef1fc}
+.w1-freecustom-copN .lmfgeo__old{display:block;margin-top:0.2rem;color:#6b6f7b;font-size:1.25rem;line-height:1.4}
+.w1-freecustom-copN .lmfgeo__line{display:none;margin:0;padding:1rem 0 1.2rem;text-align:center;font-size:1.5rem;line-height:1.5;color:#333333}
 .w1-freecustom-copN .lmfgeo__line--js-on{display:block}
 .w1-freecustom-copN .lmfgeo__place{margin-left:0.4rem;font-weight:700}
+.w1-freecustom-copN .lmfgeo__more{display:none;margin-left:0.6rem;color:#4564ed;font-weight:600;text-decoration:underline}
+.w1-freecustom-copN .lmfgeo__more--js-on{display:inline}
+.w1-freecustom-copN .lmfgeo__picker--js-off{display:none}
 </style>
 <script>
 (function(){
@@ -49,22 +102,25 @@ var D = __DATA__;
 var EDIT_URL = /EditViewLight/i;
 var EDIT_FRAME = '.divWs1LightMainFrame';
 var CALL = 'Gọi báo giá';
+var TEL = 'tel:0933000870';
 var NUM = /\\d{1,3}(?:\\.\\d{3})+đ/;
 var CARDS = [
-{ card: '.cop47-price__card', name: '.cop47-price__name', price: '.cop47-price__price', unit: '.cop47-price__unit', btn: '.cop47-price__btn-reg', note: 'data-cop47-note' },
+{ card: '.cop47-price__card', name: '.cop47-price__name', price: '.cop47-price__price', unit: '.cop47-price__unit', btn: '.cop47-price__btn-reg', note: 'data-cop47-note', form: 'data-cop47-form' },
 { card: '.cop42-price__card, .cop42-price__more', name: '.cop42-price__name', price: '.cop42-price__amount', unit: '.cop42-price__unit', btn: '.cop42-price__btn', call: '.cop42-price__call' },
 { card: '.cam-price__card', name: '.cam-price__name', price: '.cam-price__amount', unit: '.cam-price__unit', btn: '.cam-price__btn', call: '.cam-price__call' },
 { card: '.bai__pkg', name: '.bai__pkg-name', price: '.bai__pkg-price', tail: '/tháng' }
 ];
 var store = new WeakMap();
-var done = { v: false };
+var orig = new WeakMap();
+var docBound = { v: false };
 function isEdit(root){ if(EDIT_URL.test(location.href)){ return true; } try { if(window.top && window.top !== window && EDIT_URL.test(window.top.location.href)){ return true; } } catch(e){ } return !!(root.closest && root.closest(EDIT_FRAME)); }
 function fmt(v){ return String(v).replace(/\\B(?=(\\d{3})+(?!\\d))/g, '.') + 'đ'; }
 function norm(s){ return String(s || '').replace(/–/g, '-').replace(/\\s+/g, ' ').trim().replace(/\\s+-\\s+V\\.VIP$/, ' V.VIP'); }
+function fold(s){ return String(s || '').toLowerCase().replace(/đ/g, 'd').normalize('NFD').replace(/[\\u0300-\\u036f]/g, '').replace(/^(phuong|xa|dac khu|thanh pho|tp\\.?|tinh)\\s+/, ''); }
 function txt(el){ return el ? norm(el.textContent) : ''; }
-function place(){ var m = /[?&]cq_loc=(\\d+)/.exec(location.search); return m && D.m[m[1]] ? D.m[m[1]] : null; }
 function low(g){ var v = 0; for(var c in g){ if(g.hasOwnProperty(c) && (!v || g[c] < v)){ v = g[c]; } } return v; }
 function swapText(el, re, val){ if(!el){ return; } var w = document.createTreeWalker(el, NodeFilter.SHOW_TEXT, null, false); var n = w.nextNode(); while(n){ if(re.test(n.nodeValue)){ n.nodeValue = n.nodeValue.replace(re, val); return; } n = w.nextNode(); } }
+function keep(bt, c){ if(orig.has(bt)){ return orig.get(bt); } var s = bt.querySelector('span'); var o = { text: s ? s.textContent : '', form: c.form ? bt.getAttribute(c.form) : null }; orig.set(bt, o); return o; }
 function cards(g){
 for(var i = 0; i < CARDS.length; i++){
 var c = CARDS[i]; var list = document.querySelectorAll(c.card);
@@ -72,15 +128,21 @@ for(var j = 0; j < list.length; j++){
 var el = list[j]; var name = txt(el.querySelector(c.name)); var code = D.k[name];
 if(!code){ continue; }
 var pe = el.querySelector(c.price); var v = g[code];
+var u = c.unit ? el.querySelector(c.unit) : null;
+var bt = c.btn ? el.querySelector(c.btn) : null;
+var ca = c.call ? el.querySelector(c.call) : null;
+var o = bt && c.form ? keep(bt, c) : null;
+var s = bt && c.form ? bt.querySelector('span') : null;
 if(v){
 if(pe){ pe.textContent = fmt(v) + (c.tail || ''); }
-if(c.note){ var b = el.querySelector(c.btn); if(b && b.getAttribute(c.note)){ b.setAttribute(c.note, 'Đăng ký gói ' + name + ' - ' + fmt(v) + '/tháng'); } }
+if(u){ u.style.display = ''; }
+if(bt && ca){ bt.style.display = ''; ca.style.display = ''; }
+if(o){ if(o.form){ bt.setAttribute(c.form, o.form); } bt.setAttribute(c.note, 'Đăng ký gói ' + name + ' - ' + fmt(v) + '/tháng'); if(s){ s.textContent = o.text; } }
 } else {
 if(pe){ pe.textContent = CALL; }
-var u = c.unit ? el.querySelector(c.unit) : null; if(u){ u.style.display = 'none'; }
-var bt = c.btn ? el.querySelector(c.btn) : null;
-if(c.call){ var ca = el.querySelector(c.call); if(bt && ca){ bt.style.display = 'none'; ca.style.display = 'flex'; } }
-else if(bt){ bt.removeAttribute('data-cop47-form'); if(c.note){ bt.removeAttribute(c.note); } var s = bt.querySelector('span'); if(s){ s.textContent = CALL; } }
+if(u){ u.style.display = 'none'; }
+if(bt && ca){ bt.style.display = 'none'; ca.style.display = 'flex'; }
+if(o){ bt.removeAttribute(c.form); bt.removeAttribute(c.note); if(s){ s.textContent = CALL; } }
 }
 }
 }
@@ -94,33 +156,54 @@ td[2].textContent = g[code] ? fmt(g[code]) : CALL;
 }
 }
 function prose(g){
-var min = low(g); var sky = g.SKY;
+var min = low(g); var sky = g.SKY; var at = g['SKY AN TAM 7'];
 var t = document.querySelectorAll('.cop47-price__title'); for(var i = 0; i < t.length; i++){ swapText(t[i], NUM, fmt(min)); }
 var h = document.querySelectorAll('.cop41-hero__item-hl'); for(var j = 0; j < h.length; j++){ if(/^Chỉ từ/i.test(txt(h[j].parentNode))){ swapText(h[j], NUM, fmt(min)); } }
 var p = document.querySelectorAll('.cam-price__sub, .cam-price__note, .cam-price__q, .cam-price__a');
 for(var k = 0; k < p.length; k++){
 if(sky){ swapText(p[k], /Sky \\d{1,3}(?:\\.\\d{3})+đ/, 'Sky ' + fmt(sky)); swapText(p[k], /Sky \\d{1,3}(?:\\.\\d{3})+đ/, 'Sky ' + fmt(sky)); }
-swapText(p[k], /\\(từ \\d{1,3}(?:\\.\\d{3})+đ\\/tháng\\)/, g['SKY AN TAM 7'] ? '(từ ' + fmt(g['SKY AN TAM 7']) + '/tháng)' : '(gọi báo giá)');
+swapText(p[k], /\\((?:từ \\d{1,3}(?:\\.\\d{3})+đ\\/tháng|gọi báo giá)\\)/, at ? '(từ ' + fmt(at) + '/tháng)' : '(gọi báo giá)');
 }
 }
-function apply(p){
-if(done.v){ return; }
-var g = D.g[p[1]]; if(!g){ return; }
-done.v = true;
-cards(g); table(g); prose(g);
+function apply(grp){ var g = D.g[grp]; if(!g){ return false; } cards(g); table(g); prose(g); return true; }
+function parts(root){ var pk = root.querySelectorAll('.lmfgeo__picker'); return { tinh: pk[0], phuong: pk[1], line: root.querySelector('.lmfgeo__line'), place: root.querySelector('.lmfgeo__place'), more: root.querySelector('.lmfgeo__more') }; }
+function setCur(pk, text){ var c = pk && pk.querySelector('.lmfgeo__cur'); if(c){ c.textContent = text; } }
+function line(root, place, more, href){ var p = parts(root); if(!p.line){ return; } p.place.textContent = place; if(more){ p.more.textContent = more; p.more.setAttribute('href', href); p.more.classList.add('lmfgeo__more--js-on'); } else { p.more.textContent = ''; p.more.setAttribute('href', TEL); p.more.classList.remove('lmfgeo__more--js-on'); } p.line.classList.add('lmfgeo__line--js-on'); }
+function hcm(){ for(var i = 0; i < D.p.length; i++){ if(!D.p[i][2]){ return D.p[i]; } } return null; }
+function chooseWard(root, wi){ var w = D.w[wi]; if(!w){ return; } var p = parts(root); var h = hcm(); setCur(p.tinh, h ? h[1] : ''); setCur(p.phuong, w[0]); p.phuong.classList.remove('lmfgeo__picker--js-off'); if(apply(w[1])){ line(root, w[0], '', ''); } }
+function chooseProv(root, pi){
+var v = D.p[pi]; if(!v){ return; } var p = parts(root); setCur(p.tinh, v[1]);
+if(!v[2]){ p.phuong.classList.remove('lmfgeo__picker--js-off'); setCur(p.phuong, 'Chọn phường / xã'); p.phuong.open = true; fill(root, p.phuong); return; }
+p.phuong.classList.add('lmfgeo__picker--js-off');
+if(apply(v[2])){ if(v[3]){ line(root, v[1] + ' (giá tham khảo)', 'Xem giá theo phường / xã', '/lap-mang-fpt-' + v[0]); } else { line(root, v[1] + ' (giá tham khảo)', 'Gọi báo giá theo phường / xã', TEL); } }
 }
-function show(root, text){ var line = root.querySelector('.lmfgeo__line'); var pl = root.querySelector('.lmfgeo__place'); if(!line || !pl){ return; } pl.textContent = text; line.classList.add('lmfgeo__line--js-on'); }
-function reset(root){ var line = root.querySelector('.lmfgeo__line'); var pl = root.querySelector('.lmfgeo__place'); if(line){ line.classList.remove('lmfgeo__line--js-on'); } if(pl){ pl.textContent = ''; } }
+function fill(root, pk){
+var p = parts(root); var ul = pk.querySelector('.lmfgeo__list'); var q = fold(pk.querySelector('.lmfgeo__search').value).trim(); var out = [];
+if(pk === p.tinh){ for(var i = 0; i < D.p.length; i++){ if(!q || fold(D.p[i][1]).indexOf(q) >= 0){ out.push('<li class="lmfgeo__item" data-value="p' + i + '">' + D.p[i][1] + '</li>'); } } }
+else { for(var j = 0; j < D.w.length; j++){ var w = D.w[j]; var old = []; for(var k = 0; k < w[2].length; k++){ old.push(D.o[w[2][k]]); } var hay = fold(w[0] + ' ' + old.join(' ')); if(!q || hay.indexOf(q) >= 0){ out.push('<li class="lmfgeo__item" data-value="w' + j + '">' + w[0] + (old.length ? '<span class="lmfgeo__old">' + old.join(', ') + ' (cũ)</span>' : '') + '</li>'); } } }
+ul.innerHTML = out.length ? out.join('') : '<li class="lmfgeo__item">Không tìm thấy, gọi 0933 000 870 để được báo giá</li>';
+}
+function onClick(e){
+var root = e.currentTarget; var it = e.target.closest ? e.target.closest('.lmfgeo__item') : null;
+if(it){ var v = it.getAttribute('data-value') || ''; var pk = it.closest('.lmfgeo__picker'); if(pk){ pk.open = false; } if(v.charAt(0) === 'p'){ chooseProv(root, +v.slice(1)); } else if(v.charAt(0) === 'w'){ chooseWard(root, +v.slice(1)); } }
+}
+function onToggle(e){ var pk = e.target; if(!pk.classList || !pk.classList.contains('lmfgeo__picker') || !pk.open){ return; } var root = pk.closest('.lmfgeo'); var all = root.querySelectorAll('.lmfgeo__picker'); for(var i = 0; i < all.length; i++){ if(all[i] !== pk){ all[i].open = false; } } fill(root, pk); }
+function onInput(e){ if(!e.target.classList.contains('lmfgeo__search')){ return; } fill(e.currentTarget, e.target.closest('.lmfgeo__picker')); }
+function onDoc(e){ if(e.target && e.target.closest && e.target.closest('.lmfgeo')){ return; } var l = document.querySelectorAll('.lmfgeo__picker'); for(var i = 0; i < l.length; i++){ if(l[i].open && !l[i].contains(e.target)){ l[i].open = false; } } }
+function reset(root){ var p = parts(root); if(p.line){ p.line.classList.remove('lmfgeo__line--js-on'); } if(p.place){ p.place.textContent = ''; } if(p.more){ p.more.textContent = ''; p.more.classList.remove('lmfgeo__more--js-on'); } var pk = root.querySelectorAll('.lmfgeo__picker'); for(var i = 0; i < pk.length; i++){ pk[i].open = false; pk[i].classList.remove('lmfgeo__picker--js-off'); var ul = pk[i].querySelector('.lmfgeo__list'); if(ul){ ul.innerHTML = ''; } var s = pk[i].querySelector('.lmfgeo__search'); if(s){ s.value = ''; } } setCur(pk[0], 'Chọn tỉnh / thành'); setCur(pk[1], 'Chọn phường / xã'); }
 function init(){
 var list = document.querySelectorAll('.lmfgeo');
 for(var i = 0; i < list.length; i++){
 var root = list[i]; reset(root);
-if(isEdit(root)){ continue; }
-var p = place(); if(!p){ continue; }
-apply(p); show(root, p[0]); store.set(root, true);
+if(isEdit(root) || store.has(root)){ continue; }
+root.addEventListener('click', onClick); root.addEventListener('toggle', onToggle, true); root.addEventListener('input', onInput);
+store.set(root, true);
+var m = /[?&]cq_loc=(\\d+)/.exec(location.search);
+if(m && D.m.hasOwnProperty(m[1])){ chooseWard(root, D.m[m[1]]); }
 }
+if(!docBound.v){ document.addEventListener('click', onDoc); docBound.v = true; }
 }
-function destroy(){ var list = document.querySelectorAll('.lmfgeo'); for(var i = 0; i < list.length; i++){ reset(list[i]); store.delete(list[i]); } }
+function destroy(){ var list = document.querySelectorAll('.lmfgeo'); for(var i = 0; i < list.length; i++){ var root = list[i]; if(store.has(root)){ root.removeEventListener('click', onClick); root.removeEventListener('toggle', onToggle, true); root.removeEventListener('input', onInput); store.delete(root); } reset(root); } if(docBound.v){ document.removeEventListener('click', onDoc); docBound.v = false; } }
 window.lmfGeo = { init: init, destroy: destroy };
 function run(){ setTimeout(init, 0); }
 if(document.readyState === 'loading'){ document.addEventListener('DOMContentLoaded', run); } else { run(); }
