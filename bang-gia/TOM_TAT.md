@@ -10,7 +10,7 @@ Gắn thư mục Mac: "viet bai tin tuc" (file tải tạm để ở `viet bai t
 
 ## VIỆC KẾ TIẾP (cập nhật 10/12 11:50)
 1. lap-mang-fpt: Thao chọn GIÁ XÃ cho BD cũ (24 phường N57 vẫn để N12 trong data/tinh-ho-chi-minh.json). Đã chạy dong-bo-gia --ghi + build-lmf-geo (10/12) → còn dán cop1098 trên /lap-mang-fpt (__ghPut, SHA commit 10/12 + blob + len). Thẻ An Tâm 7 bang-gia mã "SKY AN TAM 7" (1 cam) / "SKY AN TAM 7 2CAM" khớp data.
-2. Ảnh + tính năng thẻ An Tâm 7 (5 thẻ khối "Combo Internet + Camera An Tâm 7", mã SKY AN TAM 7 1CAM/2CAM, SKY F1/F2/F3 AN TAM 7): đang tạm ảnh Combo Sky – chờ Thao gửi ảnh → __bgf('card',...).
+2. Ảnh + tính năng thẻ An Tâm 7 (5 thẻ khối "Combo Internet + Camera An Tâm 7", mã SKY AN TAM 7, SKY AN TAM 7 2CAM, SKY F1/F2/F3 AN TAM 7): đang tạm ảnh Combo Sky – chờ Thao gửi ảnh → __bgf('card',...).
 3. "Đồng bộ giá" trang tỉnh (templates/tinh/HOI_TINH.md) – làm ở chat trang tỉnh (Combo Meta F1, Giga, An Tâm 7, N57–N59 mới).
 4. Thao chốt (10/12): Cà Mau 62 xã + Trà Vinh 3 xã API giá lạ (Giga 132/Sky 151) = lỗi API → giữ giá cũ, không sửa. Lẻ 1 xã (Công Hải, Bác Ái, Phước Hà, Hoàng Sa, Hậu Nghĩa) chưa xử lý.
 5. Xong: ghi 1 dòng KE_HOACH.md, cập nhật Tình trạng, xoá mục đã làm.
