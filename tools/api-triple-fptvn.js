@@ -22,7 +22,9 @@
   async function post(path, body) {
     for (var t = 0; t < 5; t++) {
       try {
-        var r = await fetch('/shop/api/selfservice' + path, { method: 'POST', headers: H(), body: JSON.stringify(body) });
+        var ac = new AbortController(), to = setTimeout(function () { ac.abort() }, 20000);
+        var r = await fetch('/shop/api/selfservice' + path, { method: 'POST', headers: H(), body: JSON.stringify(body), signal: ac.signal });
+        clearTimeout(to);
         if (r.status === 429 || r.status >= 500) throw new Error('http ' + r.status);
         return await r.json();
       } catch (e) { if (t === 4) throw e; await sl(2000 * Math.pow(2, t)) }

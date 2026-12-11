@@ -56,6 +56,15 @@ Trình duyệt Claude mở https://fpt.vn/internet/ca-nhan, nạp: c=await (awai
 - Kiểm 09/12: Phú Thọ 148/148, Quảng Ninh 54/54 khớp giá đã duyệt N46/N43. API có "Combo Meta F1 V.VIP (có box)" 359k (trước đây ẩn vì trang ca-nhan không hiện) → hỏi Thao. Quảng Ninh: 3 xã Bình Liêu, Hoành Mô, Lục Hồn có Giga 190k / Giga F1 210k (quét mẫu cũ bỏ sót).
 - File Excel ChatGPT (fpt_prices_all_wards, 09/12): đủ 3.277 phường/xã nhưng thiếu tên phường + thiếu Meta, Combo Sky F1, Giga F1… → không dùng.
 
+## QUÉT GÓI TRIPLE TẶNG CAM (từ 11/12) – tools/api-triple-fptvn.js
+Gói Triple (Internet + FPT Play V.VIP + 1 Camera + Cloud An Tâm 7) KHÔNG có trong API apis.fpt.vn ở trên. Giá lấy theo link AM fpt.vn/sale/thaodd3-16.
+Trình duyệt Claude mở 1 trang fpt.vn/shop/... (cần CSRF của trang), nạp: c=await (await fetch('https://raw.githubusercontent.com/thaofptwifishop/fptwifishop-modules/<SHA>/tools/api-triple-fptvn.js')).text(); eval(c)
+1. `await __tr.tinh()` xem tên/id tỉnh (id hệ selfservice: HCM 8 gồm cả BD cũ #65 + BR-VT cũ #64). Muốn lấy danh sách gói mới: mở /dang-ky-wifi qua link AM → `__tr.slugs()`.
+2. `await __tr.run('Tên tỉnh')` → nền, mọi phường/xã × mọi gói, 0,3s/lần, checkpoint localStorage `__tr_<Tỉnh>`. HCM 167 × 4 ≈ 6 phút.
+3. `__tr.status()` → xong thì `__tr.bang()`; data repo `__tr.data()` → data/gia-fptvn-triple-<tinh>-<dd-mm>.json.
+- API: POST fpt.vn/shop/api/selfservice/package/get-by-route `{SaleTeamId, LocationId, DistrictId, WardId, BuildingId:0, RouteName:<slug>}`; phường: …/v2/location/get-district `{LocationId}`.
+- SaleTeamId 31 = giá AM (khớp trang). Mặc định web 29 → cao hơn 25k (chính sách khác). Giá 0 / "-" = gói không bán ở phường đó.
+
 ## (CŨ) Ít token khi quét (rút kinh nghiệm 09/12, lô 4 tỉnh)
 - Chạy 2 lượt, không để dang-ky-wifi quét mọi điểm (chậm gấp đôi, gây "lỗi city" giả):
   1) `__qg.run({pages:['ca-nhan'],wards:W})` (W = mọi phường + xã mẫu)
