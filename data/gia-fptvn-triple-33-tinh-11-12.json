@@ -1,0 +1,990 @@
+{
+ "ngay": "2026-12-11",
+ "nguon": "fpt.vn /shop/api/selfservice/package/get-by-route, SaleTeamId 31 (giá link AM fpt.vn/sale/thaodd3-16); giá nghìn đồng/tháng; '-' = không bán. Quét tools/api-triple-fptvn.js mọi phường/xã 33 tỉnh (trừ HCM, xem file hcm). bgf = nhóm trên /bang-gia-fpt.",
+ "goi": [
+  "Triple V.VIP App Giga An Tâm 7 - Play 4 ( 1 Cam)",
+  "Triple V.VIP App Sky An Tâm 7 - Play 4 (1 Cam)",
+  "Triple Giga F1 An Tâm 7 - Play 4 - VVIP (1 Cam)",
+  "Triple Meta An Tâm 7 - IQ4S - VVIP (1 Cam)"
+ ],
+ "tinh": [
+  {
+   "tinh": "Bắc Ninh",
+   "so": 98,
+   "nhom": [
+    {
+     "gia": [
+      230,
+      249,
+      250,
+      349
+     ],
+     "chinh_sach": "TBB-HPG F0 Nobox",
+     "so": 98,
+     "bgf": "N44",
+     "phuong": "tất cả"
+    }
+   ]
+  },
+  {
+   "tinh": "Lai Châu",
+   "so": 35,
+   "nhom": [
+    {
+     "gia": [
+      230,
+      249,
+      250,
+      349
+     ],
+     "chinh_sach": "F0 Nobox",
+     "so": 35,
+     "bgf": "N53",
+     "phuong": "tất cả"
+    }
+   ]
+  },
+  {
+   "tinh": "Điện Biên",
+   "so": 45,
+   "nhom": [
+    {
+     "gia": [
+      230,
+      249,
+      250,
+      349
+     ],
+     "chinh_sach": "F0 Nobox",
+     "so": 45,
+     "bgf": "N52",
+     "phuong": "tất cả"
+    }
+   ]
+  },
+  {
+   "tinh": "Phú Thọ",
+   "so": 148,
+   "nhom": [
+    {
+     "gia": [
+      230,
+      249,
+      250,
+      349
+     ],
+     "chinh_sach": "TBB-HPG F0 Nobox",
+     "so": 148,
+     "bgf": "N46",
+     "phuong": "tất cả"
+    }
+   ]
+  },
+  {
+   "tinh": "An Giang",
+   "so": 100,
+   "nhom": [
+    {
+     "gia": [
+      230,
+      249,
+      260,
+      349
+     ],
+     "chinh_sach": "F0 Nobox",
+     "so": 100,
+     "bgf": "N17",
+     "phuong": "tất cả"
+    }
+   ]
+  },
+  {
+   "tinh": "Vĩnh Long",
+   "so": 125,
+   "nhom": [
+    {
+     "gia": [
+      230,
+      249,
+      260,
+      349
+     ],
+     "chinh_sach": "F0 Nobox",
+     "so": 125,
+     "bgf": "N21",
+     "phuong": "tất cả"
+    }
+   ]
+  },
+  {
+   "tinh": "Đồng Tháp",
+   "so": 102,
+   "nhom": [
+    {
+     "gia": [
+      230,
+      249,
+      260,
+      349
+     ],
+     "chinh_sach": "F0 Nobox",
+     "so": 102,
+     "bgf": "N20",
+     "phuong": "tất cả"
+    }
+   ]
+  },
+  {
+   "tinh": "Tây Ninh",
+   "so": 96,
+   "nhom": [
+    {
+     "gia": [
+      230,
+      249,
+      250,
+      349
+     ],
+     "chinh_sach": "2. Đông Nam Bộ (Nobox)",
+     "so": 96,
+     "bgf": "N11",
+     "phuong": "tất cả"
+    }
+   ]
+  },
+  {
+   "tinh": "Hà Tĩnh",
+   "so": 69,
+   "nhom": [
+    {
+     "gia": [
+      230,
+      249,
+      250,
+      349
+     ],
+     "chinh_sach": "F0 Nobox",
+     "so": 69,
+     "bgf": "N36",
+     "phuong": "tất cả"
+    }
+   ]
+  },
+  {
+   "tinh": "Nghệ An",
+   "so": 130,
+   "nhom": [
+    {
+     "gia": [
+      230,
+      249,
+      250,
+      349
+     ],
+     "chinh_sach": "F0 Nobox",
+     "so": 130,
+     "bgf": "N37",
+     "phuong": "tất cả"
+    }
+   ]
+  },
+  {
+   "tinh": "Thanh Hóa",
+   "so": 166,
+   "nhom": [
+    {
+     "gia": [
+      230,
+      249,
+      250,
+      349
+     ],
+     "chinh_sach": "F0 Nobox",
+     "so": 166,
+     "bgf": "N38",
+     "phuong": "tất cả"
+    }
+   ]
+  },
+  {
+   "tinh": "Hưng Yên",
+   "so": 104,
+   "nhom": [
+    {
+     "gia": [
+      230,
+      249,
+      250,
+      349
+     ],
+     "chinh_sach": "F0 Nobox",
+     "so": 104,
+     "bgf": "N40",
+     "phuong": "tất cả"
+    }
+   ]
+  },
+  {
+   "tinh": "Quảng Ninh",
+   "so": 54,
+   "nhom": [
+    {
+     "gia": [
+      230,
+      249,
+      250,
+      349
+     ],
+     "chinh_sach": "F0 Nobox - AT7",
+     "so": 54,
+     "bgf": "N43",
+     "phuong": "tất cả"
+    }
+   ]
+  },
+  {
+   "tinh": "Hải Phòng",
+   "so": 114,
+   "nhom": [
+    {
+     "gia": [
+      230,
+      249,
+      250,
+      349
+     ],
+     "chinh_sach": "F0 Nobox / TBB-HPG F0 Nobox",
+     "so": 114,
+     "bgf": "N41",
+     "phuong": "tất cả"
+    }
+   ]
+  },
+  {
+   "tinh": "Ninh Bình",
+   "so": 129,
+   "nhom": [
+    {
+     "gia": [
+      230,
+      249,
+      250,
+      349
+     ],
+     "chinh_sach": "F0 Nobox",
+     "so": 129,
+     "bgf": "N39",
+     "phuong": "tất cả"
+    }
+   ]
+  },
+  {
+   "tinh": "Tuyên Quang",
+   "so": 124,
+   "nhom": [
+    {
+     "gia": [
+      230,
+      249,
+      250,
+      349
+     ],
+     "chinh_sach": "TBB-HPG F0 Nobox",
+     "so": 124,
+     "bgf": "N47",
+     "phuong": "tất cả"
+    }
+   ]
+  },
+  {
+   "tinh": "Cao Bằng",
+   "so": 56,
+   "nhom": [
+    {
+     "gia": [
+      230,
+      249,
+      250,
+      349
+     ],
+     "chinh_sach": "TBB-HPG F0 Nobox",
+     "so": 56,
+     "bgf": "N50",
+     "phuong": "tất cả"
+    }
+   ]
+  },
+  {
+   "tinh": "Lạng Sơn",
+   "so": 65,
+   "nhom": [
+    {
+     "gia": [
+      230,
+      249,
+      250,
+      349
+     ],
+     "chinh_sach": "TBB-HPG F0 Nobox",
+     "so": 65,
+     "bgf": "N49",
+     "phuong": "tất cả"
+    }
+   ]
+  },
+  {
+   "tinh": "Thái Nguyên",
+   "so": 92,
+   "nhom": [
+    {
+     "gia": [
+      230,
+      249,
+      250,
+      349
+     ],
+     "chinh_sach": "TBB-HPG F0 Nobox",
+     "so": 92,
+     "bgf": "N45",
+     "phuong": "tất cả"
+    }
+   ]
+  },
+  {
+   "tinh": "Cần Thơ",
+   "so": 109,
+   "nhom": [
+    {
+     "gia": [
+      230,
+      249,
+      260,
+      349
+     ],
+     "chinh_sach": "F0 Nobox",
+     "so": 109,
+     "bgf": "N19",
+     "phuong": "tất cả"
+    }
+   ]
+  },
+  {
+   "tinh": "Sơn La",
+   "so": 75,
+   "nhom": [
+    {
+     "gia": [
+      230,
+      249,
+      250,
+      349
+     ],
+     "chinh_sach": "F0 Nobox",
+     "so": 75,
+     "bgf": "N51",
+     "phuong": "tất cả"
+    }
+   ]
+  },
+  {
+   "tinh": "Lào Cai",
+   "so": 99,
+   "nhom": [
+    {
+     "gia": [
+      230,
+      249,
+      250,
+      349
+     ],
+     "chinh_sach": "TBB-HPG F0 Nobox",
+     "so": 99,
+     "bgf": "N48",
+     "phuong": "tất cả"
+    }
+   ]
+  },
+  {
+   "tinh": "Cà Mau",
+   "so": 64,
+   "nhom": [
+    {
+     "gia": [
+      230,
+      249,
+      260,
+      349
+     ],
+     "chinh_sach": "F0 Nobox",
+     "so": 64,
+     "bgf": "N18",
+     "phuong": "tất cả"
+    }
+   ]
+  },
+  {
+   "tinh": "Hà Nội",
+   "so": 126,
+   "nhom": [
+    {
+     "gia": [
+      230,
+      249,
+      250,
+      349
+     ],
+     "chinh_sach": "HNI - Ngoại thành - No box",
+     "so": 78,
+     "bgf": "N54",
+     "phuong": "còn lại"
+    },
+    {
+     "gia": [
+      255,
+      289,
+      "-",
+      389
+     ],
+     "chinh_sach": "HNI - Nội thành - No box",
+     "so": 48,
+     "bgf": "N55",
+     "phuong": "= 48 phường N55"
+    }
+   ]
+  },
+  {
+   "tinh": "Đà Nẵng",
+   "so": 94,
+   "nhom": [
+    {
+     "gia": [
+      230,
+      249,
+      240,
+      349
+     ],
+     "chinh_sach": "1. TNMT, KHA, DNG (Nobox)",
+     "so": 72,
+     "bgf": "N29 (N30 kế thừa)",
+     "phuong": "còn lại"
+    },
+    {
+     "gia": [
+      220,
+      239,
+      230,
+      339
+     ],
+     "chinh_sach": "1. TNMT (Nobox)",
+     "so": 22,
+     "bgf": "N60",
+     "phuong": [
+      "Chiên Đàn",
+      "Đại Lộc",
+      "Điện Bàn Tây",
+      "Duy Nghĩa",
+      "Duy Xuyên",
+      "Gò Nổi",
+      "Hà Nha",
+      "Nam Phước",
+      "Núi Thành",
+      "Phú Ninh",
+      "Phú Thuận",
+      "Quế Sơn Trung",
+      "Tam Anh",
+      "Tam Mỹ",
+      "Tam Xuân",
+      "Tây Hồ",
+      "Thăng An",
+      "Thăng Bình",
+      "Thăng Trường",
+      "Thu Bồn",
+      "Vu Gia",
+      "Xuân Phú"
+     ]
+    }
+   ]
+  },
+  {
+   "tinh": "Đắk Lắk",
+   "so": 102,
+   "nhom": [
+    {
+     "gia": [
+      230,
+      249,
+      240,
+      349
+     ],
+     "chinh_sach": "1. TNMT, KHA, DNG (Nobox)",
+     "so": 57,
+     "bgf": "N34",
+     "phuong": "còn lại"
+    },
+    {
+     "gia": [
+      220,
+      239,
+      230,
+      339
+     ],
+     "chinh_sach": "1. TNMT (Nobox)",
+     "so": 45,
+     "bgf": "N61",
+     "phuong": [
+      "Bình Kiến",
+      "Buôn Hồ",
+      "Đông Hòa",
+      "Hòa Hiệp",
+      "Sông Cầu",
+      "Xuân Đài",
+      "Cư M'gar",
+      "Cư Pui",
+      "Cuôr Đăng",
+      "Dang Kang",
+      "Dray Bhăng",
+      "Dur Kmăl",
+      "Ea Drăng",
+      "Ea Drông",
+      "Ea Kar",
+      "Ea Kly",
+      "Ea Knốp",
+      "Ea Knuếc",
+      "Ea Ktur",
+      "Ea M'Droh",
+      "Ea Na",
+      "Ea Ning",
+      "Ea Nuôl",
+      "Ea Phê",
+      "Ea Tul",
+      "Hòa Mỹ",
+      "Hòa Phú",
+      "Hòa Sơn",
+      "Hòa Thịnh",
+      "Hòa Xuân",
+      "Krông Ana",
+      "Krông Bông",
+      "Krông Năng",
+      "Krông Pắc",
+      "Ô Loan",
+      "Phú Hòa 1",
+      "Phú Hòa 2",
+      "Pơng Drang",
+      "Quảng Phú",
+      "Sơn Thành",
+      "Tây Hòa",
+      "Tuy An Bắc",
+      "Tuy An Đông",
+      "Tuy An Nam",
+      "Xuân Thọ"
+     ]
+    }
+   ]
+  },
+  {
+   "tinh": "Lâm Đồng",
+   "so": 113,
+   "nhom": [
+    {
+     "gia": [
+      230,
+      249,
+      250,
+      349
+     ],
+     "chinh_sach": "2. Đông Nam Bộ (Nobox)",
+     "so": 85,
+     "bgf": "N26 (N27 kế thừa)",
+     "phuong": "còn lại"
+    },
+    {
+     "gia": [
+      230,
+      249,
+      240,
+      349
+     ],
+     "chinh_sach": "1. TNMT, KHA, DNG (Nobox)",
+     "so": 20,
+     "bgf": "N28",
+     "phuong": "20 xã còn lại của N28 (Đắk Nông cũ)"
+    },
+    {
+     "gia": [
+      220,
+      239,
+      230,
+      339
+     ],
+     "chinh_sach": "1. TNMT (Nobox)",
+     "so": 8,
+     "bgf": "N62",
+     "phuong": [
+      "Cư Jút",
+      "Đắk Mil",
+      "Đắk Sắk",
+      "Đắk Song",
+      "Đắk Wil",
+      "Đức Lập",
+      "Nam Dong",
+      "Thuận An"
+     ]
+    }
+   ]
+  },
+  {
+   "tinh": "Đồng Nai",
+   "so": 95,
+   "nhom": [
+    {
+     "gia": [
+      220,
+      249,
+      250,
+      349
+     ],
+     "chinh_sach": "DNI2345 - Giga An Tâm 7 220K + free cam - Nobox",
+     "so": 73,
+     "bgf": "N6",
+     "phuong": "còn lại"
+    },
+    {
+     "gia": [
+      230,
+      249,
+      260,
+      349
+     ],
+     "chinh_sach": "DNI, BPC - mới 6.8 --> NoBox",
+     "so": 22,
+     "bgf": "N63",
+     "phuong": [
+      "Biên Hòa",
+      "Hố Nai",
+      "Long Bình",
+      "Long Hưng",
+      "Phước Tân",
+      "Tam Hiệp",
+      "Tam Phước",
+      "Tân Triều",
+      "Trấn Biên",
+      "Trảng Dài",
+      "An Viễn",
+      "Bình An",
+      "Bình Minh",
+      "Đại Phước",
+      "Hưng Thịnh",
+      "Long Phước",
+      "Nhơn Trạch",
+      "Phú Lý",
+      "Phước An",
+      "Phước Thái",
+      "Trảng Bom",
+      "Trị An"
+     ]
+    }
+   ]
+  },
+  {
+   "tinh": "Huế",
+   "so": 40,
+   "nhom": [
+    {
+     "gia": [
+      230,
+      249,
+      240,
+      349
+     ],
+     "chinh_sach": "1. TNMT, KHA, DNG (Nobox)",
+     "so": 20,
+     "bgf": "N32",
+     "phuong": "còn lại"
+    },
+    {
+     "gia": [
+      220,
+      239,
+      230,
+      339
+     ],
+     "chinh_sach": "1. TNMT (Nobox)",
+     "so": 20,
+     "bgf": "N64",
+     "phuong": [
+      "An Cựu",
+      "Dương Nỗ",
+      "Hóa Châu",
+      "Hương An",
+      "Hương Thủy",
+      "Hương Trà",
+      "Kim Long",
+      "Kim Trà",
+      "Mỹ Thượng",
+      "Phong Điền",
+      "Phong Dinh",
+      "Phong Phú",
+      "Phú Bài",
+      "Thanh Thủy",
+      "Thuận An",
+      "Thủy Xuân",
+      "Chân Mây - Lăng Cô",
+      "Hưng Lộc",
+      "Lộc An",
+      "Phú Lộc"
+     ]
+    }
+   ]
+  },
+  {
+   "tinh": "Quảng Trị",
+   "so": 78,
+   "nhom": [
+    {
+     "gia": [
+      230,
+      249,
+      240,
+      349
+     ],
+     "chinh_sach": "1. TNMT, KHA, DNG (Nobox)",
+     "so": 45,
+     "bgf": "N33",
+     "phuong": "còn lại"
+    },
+    {
+     "gia": [
+      220,
+      239,
+      230,
+      339
+     ],
+     "chinh_sach": "1. TNMT (Nobox)",
+     "so": 33,
+     "bgf": "N65",
+     "phuong": [
+      "Ái Tử",
+      "Bắc Trạch",
+      "Bố Trạch",
+      "Cam Lộ",
+      "Diên Sanh",
+      "Đông Trạch",
+      "Gio Linh",
+      "Hải Lăng",
+      "Hiếu Giang",
+      "Hòa Trạch",
+      "Hoàn Lão",
+      "Khe Sanh",
+      "Lao Bảo",
+      "Lệ Thủy",
+      "Mỹ Thủy",
+      "Nam Ba Đồn",
+      "Nam Gianh",
+      "Nam Hải Lăng",
+      "Nam Trạch",
+      "Ninh Châu",
+      "Phú Trạch",
+      "Quảng Ninh",
+      "Quảng Trạch",
+      "Tân Gianh",
+      "Tân Mỹ",
+      "Triệu Bình",
+      "Triệu Cơ",
+      "Triệu Phong",
+      "Trung Thuần",
+      "Trường Ninh",
+      "Trường Phú",
+      "Tuyên Hóa",
+      "Vĩnh Định"
+     ]
+    }
+   ]
+  },
+  {
+   "tinh": "Khánh Hòa",
+   "so": 65,
+   "nhom": [
+    {
+     "gia": [
+      230,
+      249,
+      240,
+      349
+     ],
+     "chinh_sach": "1. TNMT, KHA, DNG (Nobox)",
+     "so": 25,
+     "bgf": "N22 (N23 kế thừa) + N66 Công Hải",
+     "phuong": "còn lại"
+    },
+    {
+     "gia": [
+      230,
+      249,
+      250,
+      349
+     ],
+     "chinh_sach": "2. Đông Nam Bộ (Nobox)",
+     "so": 23,
+     "bgf": "N24 + N25",
+     "phuong": "Ninh Thuận cũ trừ Công Hải"
+    },
+    {
+     "gia": [
+      220,
+      239,
+      230,
+      339
+     ],
+     "chinh_sach": "1. TNMT (Nobox)",
+     "so": 17,
+     "bgf": "N67",
+     "phuong": [
+      "Bắc Cam Ranh",
+      "Ninh Hòa",
+      "Cam Hiệp",
+      "Cam Lâm",
+      "Diên Lâm",
+      "Hòa Trí",
+      "Khánh Vĩnh",
+      "Nam Cam Ranh",
+      "Nam Khánh Vĩnh",
+      "Nam Ninh Hòa",
+      "Suối Dầu",
+      "Tân Định",
+      "Tây Khánh Vĩnh",
+      "Trung Khánh Vĩnh",
+      "Tu Bông",
+      "Vạn Ninh",
+      "Vạn Thắng"
+     ]
+    }
+   ]
+  },
+  {
+   "tinh": "Quảng Ngãi",
+   "so": 96,
+   "nhom": [
+    {
+     "gia": [
+      230,
+      249,
+      240,
+      349
+     ],
+     "chinh_sach": "1. TNMT, KHA, DNG (Nobox)",
+     "so": 69,
+     "bgf": "N31",
+     "phuong": "còn lại"
+    },
+    {
+     "gia": [
+      220,
+      239,
+      230,
+      339
+     ],
+     "chinh_sach": "1. TNMT (Nobox)",
+     "so": 27,
+     "bgf": "N68",
+     "phuong": [
+      "Đăk Bla",
+      "Đức Phổ",
+      "Ba Gia",
+      "Bình Chương",
+      "Bờ Y",
+      "Đăk Hà",
+      "Đăk Mar",
+      "Đăk Rơ Wa",
+      "Đăk Tô",
+      "Đình Cương",
+      "Đông Sơn",
+      "Ia Chim",
+      "Khánh Cường",
+      "Kon Braih",
+      "Lân Phong",
+      "Long Phụng",
+      "Măng Đen",
+      "Mỏ Cày",
+      "Mộ Đức",
+      "Nghĩa Giang",
+      "Nghĩa Hành",
+      "Ngọk Bay",
+      "Sa Loong",
+      "Sơn Tịnh",
+      "Thọ Phong",
+      "Trường Giang",
+      "Vạn Tường"
+     ]
+    }
+   ]
+  },
+  {
+   "tinh": "Gia Lai",
+   "so": 103,
+   "nhom": [
+    {
+     "gia": [
+      220,
+      239,
+      230,
+      339
+     ],
+     "chinh_sach": "1. TNMT (Nobox)",
+     "so": 66,
+     "bgf": "N35",
+     "phuong": "còn lại"
+    },
+    {
+     "gia": [
+      230,
+      249,
+      240,
+      349
+     ],
+     "chinh_sach": "1. TNMT, KHA, DNG (Nobox)",
+     "so": 37,
+     "bgf": "N69",
+     "phuong": [
+      "An Nhơn Đông",
+      "Diên Hồng",
+      "Hội Phú",
+      "Pleiku",
+      "Quy Nhơn",
+      "Quy Nhơn Bắc",
+      "Quy Nhơn Nam",
+      "Thống Nhất",
+      "Ân Hảo",
+      "An Hòa",
+      "Ân Tường",
+      "Bình An",
+      "Bình Hiệp",
+      "Bình Khê",
+      "Bình Phú",
+      "Chư Prông",
+      "Đức Cơ",
+      "Hra",
+      "Ia Boòng",
+      "Ia Hrú",
+      "Ia Krái",
+      "Ia Lâu",
+      "Ia Ly",
+      "Ia Púch",
+      "Kbang",
+      "Kim Sơn",
+      "Kon Chiêng",
+      "Kông Bơ La",
+      "Lơ Pang",
+      "Ngô Mây",
+      "Nhơn Châu",
+      "Phù Mỹ Bắc",
+      "Phù Mỹ Nam",
+      "Phù Mỹ Tây",
+      "Uar",
+      "Vân Canh",
+      "Vạn Đức"
+     ]
+    }
+   ]
+  }
+ ]
+}
