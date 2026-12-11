@@ -43,7 +43,8 @@ if not B:
 
 A = json.load(open(os.path.join(ROOT, 'templates', 'tinh', 'antam.json'), encoding='utf-8'))
 W7 = json.load(open(os.path.join(ROOT, 'templates', 'tinh', 'wifi7.json'), encoding='utf-8'))
-the = [c for s in C['sec'] for c in s['the']] + [{'ma': m} for m in OrderedDict.fromkeys([c['ma'] for c in A['the']] + [c['ma'] for c in W7['the']])]
+TR = json.load(open(os.path.join(ROOT, 'templates', 'tinh', 'triple.json'), encoding='utf-8'))
+the = [c for s in C['sec'] for c in s['the']] + [{'ma': m} for m in OrderedDict.fromkeys([c['ma'] for c in A['the']] + [c['ma'] for c in W7['the']] + [c['ma'] for c in TR['the']])]
 lech, khong_co, n = [], [], 0
 for c in the:
     ma = c['ma']

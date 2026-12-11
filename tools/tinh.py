@@ -45,6 +45,8 @@ if opt('--nguon'):
     run('python3', 'tools/dong-bo-gia.py', dp, '--ghi', '--nguon', opt('--nguon'))
 run('python3', 'templates/tinh/build.py', dp)
 run('python3', 'templates/tinh/build_antam.py', dp)
+if any(k.startswith('TRIPLE ') for g in D['nhom'].values() for k in g.get('gia', {})):
+    run('python3', 'templates/tinh/build_antam.py', dp, '--cfg', 'triple.json')
 run('python3', 'templates/tinh/build_dls.py', dp)
 if TT.get('wifi7', '') != 'khong':
     run('python3', 'templates/tinh/build_wifi7.py', dp)
@@ -59,7 +61,7 @@ run('node', 'tools/check-chung.js', 'modules/lap-mang-fpt-%s' % slug, 'head/lap-
 
 m = 'modules/lap-mang-fpt-%s/' % slug
 print('\nXong. File de dan (theo thu tu tren trang):')
-for f in ['m0-hero', 'm1-bang-gia', 'm5-wifi7', 'm2-an-tam', 'quy-trinh', 'm3-seo', 'm4-de-lai-so', 'vi-sao-chon']:
+for f in ['m0-hero', 'm1-bang-gia', 'm5-wifi7', 'm2-an-tam', 'm6-triple', 'quy-trinh', 'm3-seo', 'm4-de-lai-so', 'vi-sao-chon']:
     p = m + f + '_copN.html'
     if os.path.exists(p):
         print('  ' + p)
