@@ -1,7 +1,7 @@
 # BẢNG GIÁ /bang-gia-fpt – tóm tắt (cập nhật 10/12/2026 11:50)
 
 ---- COPY VÀO CHAT MỚI ----
-(chưa có lô kế tiếp)
+kết nối repo. Đọc bang-gia/TOM_TAT.md mục "TRIPLE". Quét giá gói Triple tặng cam cho tỉnh: <tên tỉnh>, rồi điền vào khối Triple trên /bang-gia-fpt (gửi mình duyệt trước khi lưu).
 ---- HẾT ----
 (Xong lô thì sửa dòng trên sang lô kế tiếp.)
 
@@ -11,6 +11,12 @@ Gắn thư mục Mac: "viet bai tin tuc" (file tải tạm để ở `viet bai t
 2. Ảnh + tính năng thẻ An Tâm 7 (5 thẻ khối "Combo Internet + Camera An Tâm 7", mã SKY AN TAM 7, SKY AN TAM 7 2CAM, SKY F1/F2/F3 AN TAM 7): đang tạm ảnh Combo Sky – chờ Thao gửi ảnh → __bgf('card',...).
 4. Thao chốt (10/12): Cà Mau 62 xã + Trà Vinh 3 xã API giá lạ (Giga 132/Sky 151) = lỗi API → giữ giá cũ, không sửa. Lẻ 1 xã (Công Hải, Bác Ái, Phước Hà, Hoàng Sa, Hậu Nghĩa) chưa xử lý.
 5. Xong: ghi 1 dòng KE_HOACH.md, cập nhật Tình trạng, xoá mục đã làm.
+
+## TRIPLE tặng cam (11/12)
+- Khối "Combo Internet + Truyền hình + Camera (Triple)" trên /bang-gia-fpt: 4 thẻ TRIPLE GIGA / SKY / GIGA F1 / META AN TAM 7, ảnh /Files/224/triple-*.webp. Mới có giá HCM: N9 230/249/250/349, N12 230/249/260/349, N13 255/304/-/404, N14/N58/N59 = N9. Tỉnh khác trống = gọi báo giá.
+- Quét: tools/api-triple-fptvn.js (__tr), SaleTeamId 31 = giá link AM thaodd3-16 – cách dùng ở QUY_TRINH_GIA.md mục "QUÉT GÓI TRIPLE". Data: data/gia-fptvn-triple-<tinh>-<dd-mm>.json. Tỉnh mới có nhóm riêng → điền đủ, gói không bán "-".
+- Trang tỉnh: module Triple chỉ có ở /lap-mang-fpt-ho-chi-minh (cop1100, templates/tinh/triple.json). Tỉnh khác có giá Triple → tinh.py tự build m6-triple → __add + __dang + __move sau khối An Tâm.
+- Sky An Tâm 7: trang tỉnh/tin tức//lap-mang-fpt giữ "Gọi báo giá" (Thao 11/12) → dong-bo-tat-ca sẽ kéo giá An Tâm sang 31 tỉnh: KHÔNG dán phần đó.
 
 ## File
 - `QUY_TRINH_GIA.md` – lệnh __bgf (xem/sửa/lưu), __ghSwap, quét fpt.vn (__qg)
