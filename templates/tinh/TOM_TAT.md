@@ -34,4 +34,5 @@ Phiếu 3 câu → `tao-data.py` (data từ /bang-gia-fpt + CSV tỉnh cũ) → 
 7. Sitemap thiếu các trang tỉnh (quét 05/12) → Thao kiểm cài đặt sitemap trong Light.
 8. Gửi thử 1 form Zalo/Gọi/Bé AI sau khi chọn phường xem mail có dòng tinhthanh.
 9. (Thao: để sau, 10/12) HCM mục Vũng Tàu: 9 phường N58 giá thật SKY 205 (trang đang 195 theo N14) + N59; N57 đã bỏ (lỗi API). Thêm thẻ Combo Meta F1 V.VIP, Giga/Giga F1/Combo Giga F1, Sky F1/F2/F3 An Tâm 7 (chưa có thẻ trên trang tỉnh).
+11. Ảnh 4 thẻ Triple trên /lap-mang-fpt-ho-chi-minh (cop1100, đang tạm ảnh Sky An Tâm 7) → sửa img trong templates/tinh/triple.json → build_antam.py --cfg triple.json → __dang. Khi đồng bộ giá: Sky An Tâm 7 các tỉnh giữ "Gọi báo giá" (Thao 11/12) – đừng dán m2-an-tam tỉnh khác.
 10. Quảng Ninh: dong-bo-gia báo 3 xã đổi nhóm (N56 Giga: Bình Liêu, Hoành Mô, Lục Hồn) – data trang tỉnh chưa theo.
