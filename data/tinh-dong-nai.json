@@ -14,7 +14,8 @@
    "nhan": "Đồng Nai",
    "ten": "Đồng Nai cũ",
    "nhom": [
-    "N6"
+    "N6",
+    "N63"
    ],
    "gia": "N6"
   },
@@ -46,55 +47,37 @@
     "COMBO SKY F1 V.VIP": 269000,
     "COMBO META V.VIP": 339000,
     "SpeedX1": 350000,
-    "SpeedX1 F1": 380000
+    "SpeedX1 F1": 380000,
+    "TRIPLE GIGA AN TAM 7": 220000,
+    "TRIPLE SKY AN TAM 7": 249000,
+    "TRIPLE GIGA F1 AN TAM 7": 250000,
+    "TRIPLE META AN TAM 7": 349000
    },
    "phuong_xa": [
     "Phường Bảo Vinh",
-    "Phường Biên Hòa",
     "Phường Bình Lộc",
     "Phường Hàng Gòn",
-    "Phường Hố Nai",
-    "Phường Long Bình",
-    "Phường Long Hưng",
     "Phường Long Khánh",
-    "Phường Phước Tân",
-    "Phường Tam Hiệp",
-    "Phường Tam Phước",
-    "Phường Tân Triều",
-    "Phường Trấn Biên",
-    "Phường Trảng Dài",
     "Phường Xuân Lập",
     "Xã An Phước",
-    "Xã An Viễn",
     "Xã Bàu Hàm",
-    "Xã Bình An",
-    "Xã Bình Minh",
     "Xã Cẩm Mỹ",
-    "Xã Đại Phước",
     "Xã Đak Lua",
     "Xã Dầu Giây",
     "Xã Định Quán",
     "Xã Gia Kiệm",
-    "Xã Hưng Thịnh",
     "Xã La Ngà",
-    "Xã Long Phước",
     "Xã Long Thành",
     "Xã Nam Cát Tiên",
-    "Xã Nhơn Trạch",
     "Xã Phú Hòa",
     "Xã Phú Lâm",
-    "Xã Phú Lý",
     "Xã Phú Vinh",
-    "Xã Phước An",
-    "Xã Phước Thái",
     "Xã Sông Ray",
     "Xã Tà Lài",
     "Xã Tân An",
     "Xã Tân Phú",
     "Xã Thanh Sơn",
     "Xã Thống Nhất",
-    "Xã Trảng Bom",
-    "Xã Trị An",
     "Xã Xuân Bắc",
     "Xã Xuân Định",
     "Xã Xuân Đông",
@@ -123,7 +106,11 @@
     "COMBO SKY F1 V.VIP": 269000,
     "COMBO META V.VIP": 339000,
     "SpeedX1": 350000,
-    "SpeedX1 F1": 380000
+    "SpeedX1 F1": 380000,
+    "TRIPLE GIGA AN TAM 7": 220000,
+    "TRIPLE SKY AN TAM 7": 249000,
+    "TRIPLE GIGA F1 AN TAM 7": 250000,
+    "TRIPLE META AN TAM 7": 349000
    },
    "phuong_xa": [
     "Phường An Lộc",
@@ -167,6 +154,53 @@
     "Xã Thọ Sơn",
     "Xã Thuận Lợi"
    ]
+  },
+  "N63": {
+   "ten": "Đồng Nai cũ",
+   "tinh_cu": "Tỉnh Đồng Nai",
+   "gia": {
+    "SKY": 195000,
+    "SKY F1": 225000,
+    "SKY F2": 255000,
+    "SKY F3": 285000,
+    "FGAME": 225000,
+    "META": 300000,
+    "META F1": 330000,
+    "COMBO GIGA V.VIP": 220000,
+    "COMBO SKY V.VIP": 239000,
+    "COMBO SKY F1 V.VIP": 269000,
+    "COMBO META V.VIP": 339000,
+    "SpeedX1": 350000,
+    "SpeedX1 F1": 380000,
+    "TRIPLE GIGA AN TAM 7": 230000,
+    "TRIPLE SKY AN TAM 7": 249000,
+    "TRIPLE GIGA F1 AN TAM 7": 260000,
+    "TRIPLE META AN TAM 7": 349000
+   },
+   "phuong_xa": [
+    "Phường Biên Hòa",
+    "Phường Hố Nai",
+    "Phường Long Bình",
+    "Phường Long Hưng",
+    "Phường Phước Tân",
+    "Phường Tam Hiệp",
+    "Phường Tam Phước",
+    "Phường Tân Triều",
+    "Phường Trấn Biên",
+    "Phường Trảng Dài",
+    "Xã An Viễn",
+    "Xã Bình An",
+    "Xã Bình Minh",
+    "Xã Đại Phước",
+    "Xã Hưng Thịnh",
+    "Xã Long Phước",
+    "Xã Nhơn Trạch",
+    "Xã Phú Lý",
+    "Xã Phước An",
+    "Xã Phước Thái",
+    "Xã Trảng Bom",
+    "Xã Trị An"
+   ]
   }
  },
  "ten_cu": {
@@ -174,14 +208,6 @@
    "Thành phố Long Khánh": [
     "Xã Bảo Quang",
     "Phường Bảo Vinh"
-   ]
-  },
-  "Phường Biên Hòa": {
-   "Thành phố Biên Hòa": [
-    "Phường Bửu Hòa",
-    "Phường Tân Vạn",
-    "Phường Tân Hạnh",
-    "Phường Hóa An"
    ]
   },
   "Phường Bình Lộc": {
@@ -199,28 +225,6 @@
     "Xã Hàng Gòn"
    ]
   },
-  "Phường Hố Nai": {
-   "Thành phố Biên Hòa": [
-    "Phường Tân Hòa"
-   ],
-   "Huyện Trảng Bom": [
-    "Xã Hố Nai 3"
-   ]
-  },
-  "Phường Long Bình": {
-   "Thành phố Biên Hòa": [
-    "Phường Tân Biên",
-    "Phường Hố Nai",
-    "Phường Long Bình"
-   ]
-  },
-  "Phường Long Hưng": {
-   "Thành phố Biên Hòa": [
-    "Phường Long Bình Tân",
-    "Phường An Hòa",
-    "Xã Long Hưng"
-   ]
-  },
   "Phường Long Khánh": {
    "Thành phố Long Khánh": [
     "Phường Xuân Bình",
@@ -228,52 +232,6 @@
     "Phường Xuân Hòa",
     "Phường Phú Bình",
     "Xã Bàu Trâm"
-   ]
-  },
-  "Phường Phước Tân": {
-   "Thành phố Biên Hòa": [
-    "Phường Phước Tân"
-   ]
-  },
-  "Phường Tam Hiệp": {
-   "Thành phố Biên Hòa": [
-    "Phường Tân Hiệp",
-    "Phường Tân Mai",
-    "Phường Tam Hiệp",
-    "Phường Bình Đa"
-   ]
-  },
-  "Phường Tam Phước": {
-   "Thành phố Biên Hòa": [
-    "Phường Tam Phước"
-   ]
-  },
-  "Phường Tân Triều": {
-   "Thành phố Biên Hòa": [
-    "Phường Tân Phong"
-   ],
-   "Huyện Vĩnh Cửu": [
-    "Xã Bình Lợi",
-    "Xã Thạnh Phú",
-    "Xã Tân Bình"
-   ]
-  },
-  "Phường Trấn Biên": {
-   "Thành phố Biên Hòa": [
-    "Phường Bửu Long",
-    "Phường Quang Vinh",
-    "Phường Thống Nhất",
-    "Phường Trung Dũng",
-    "Phường An Bình",
-    "Phường Hiệp Hòa"
-   ]
-  },
-  "Phường Trảng Dài": {
-   "Thành phố Biên Hòa": [
-    "Phường Trảng Dài"
-   ],
-   "Huyện Vĩnh Cửu": [
-    "Xã Thiện Tân"
    ]
   },
   "Phường Xuân Lập": {
@@ -288,12 +246,6 @@
     "Xã Tam An"
    ]
   },
-  "Xã An Viễn": {
-   "Huyện Trảng Bom": [
-    "Xã Đồi 61",
-    "Xã An Viễn"
-   ]
-  },
   "Xã Bàu Hàm": {
    "Huyện Trảng Bom": [
     "Xã Thanh Bình",
@@ -302,32 +254,12 @@
     "Xã Sông Thao"
    ]
   },
-  "Xã Bình An": {
-   "Huyện Long Thành": [
-    "Xã Bình An",
-    "Xã Long Đức"
-   ]
-  },
-  "Xã Bình Minh": {
-   "Huyện Trảng Bom": [
-    "Xã Bắc Sơn",
-    "Xã Bình Minh"
-   ]
-  },
   "Xã Cẩm Mỹ": {
    "Huyện Cẩm Mỹ": [
     "Xã Nhân Nghĩa",
     "Thị trấn Long Giao",
     "Xã Xuân Mỹ",
     "Xã Bảo Bình"
-   ]
-  },
-  "Xã Đại Phước": {
-   "Huyện Nhơn Trạch": [
-    "Xã Đại Phước",
-    "Xã Phú Hữu",
-    "Xã Phú Đông",
-    "Xã Phước Khánh"
    ]
   },
   "Xã Đak Lua": {
@@ -358,24 +290,10 @@
     "Xã Quang Trung"
    ]
   },
-  "Xã Hưng Thịnh": {
-   "Huyện Trảng Bom": [
-    "Xã Đông Hòa",
-    "Xã Tây Hòa",
-    "Xã Trung Hòa",
-    "Xã Hưng Thịnh"
-   ]
-  },
   "Xã La Ngà": {
    "Huyện Định Quán": [
     "Xã La Ngà",
     "Xã Túc Trưng"
-   ]
-  },
-  "Xã Long Phước": {
-   "Huyện Long Thành": [
-    "Xã Bàu Cạn",
-    "Xã Long Phước"
    ]
   },
   "Xã Long Thành": {
@@ -390,15 +308,6 @@
    "Huyện Tân Phú": [
     "Xã Nam Cát Tiên",
     "Xã Phú An"
-   ]
-  },
-  "Xã Nhơn Trạch": {
-   "Huyện Nhơn Trạch": [
-    "Xã Phước Thiền",
-    "Xã Long Tân",
-    "Thị trấn Hiệp Phước",
-    "Xã Phú Hội",
-    "Xã Phú Thạnh"
    ]
   },
   "Xã Phú Hòa": {
@@ -418,29 +327,10 @@
     "Xã Phú Bình"
    ]
   },
-  "Xã Phú Lý": {
-   "Huyện Vĩnh Cửu": [
-    "Xã Phú Lý"
-   ]
-  },
   "Xã Phú Vinh": {
    "Huyện Định Quán": [
     "Xã Phú Tân",
     "Xã Phú Vinh"
-   ]
-  },
-  "Xã Phước An": {
-   "Huyện Nhơn Trạch": [
-    "Xã Long Thọ",
-    "Xã Vĩnh Thanh",
-    "Xã Phước An"
-   ]
-  },
-  "Xã Phước Thái": {
-   "Huyện Long Thành": [
-    "Xã Phước Bình",
-    "Xã Tân Hiệp",
-    "Xã Phước Thái"
    ]
   },
   "Xã Sông Ray": {
@@ -484,21 +374,6 @@
    "Huyện Thống Nhất": [
     "Xã Gia Tân 1",
     "Xã Gia Tân 2"
-   ]
-  },
-  "Xã Trảng Bom": {
-   "Huyện Trảng Bom": [
-    "Thị trấn Trảng Bom",
-    "Xã Sông Trầu",
-    "Xã Quảng Tiến",
-    "Xã Giang Điền"
-   ]
-  },
-  "Xã Trị An": {
-   "Huyện Vĩnh Cửu": [
-    "Thị trấn Vĩnh An",
-    "Xã Trị An",
-    "Xã Mã Đà"
    ]
   },
   "Xã Xuân Bắc": {
@@ -847,6 +722,165 @@
    "Huyện Đồng Phú": [
     "Xã Thuận Lợi",
     "Xã Thuận Phú"
+   ]
+  },
+  "Phường Biên Hòa": {
+   "Thành phố Biên Hòa": [
+    "Phường Bửu Hòa",
+    "Phường Tân Vạn",
+    "Phường Tân Hạnh",
+    "Phường Hóa An"
+   ]
+  },
+  "Phường Hố Nai": {
+   "Thành phố Biên Hòa": [
+    "Phường Tân Hòa"
+   ],
+   "Huyện Trảng Bom": [
+    "Xã Hố Nai 3"
+   ]
+  },
+  "Phường Long Bình": {
+   "Thành phố Biên Hòa": [
+    "Phường Tân Biên",
+    "Phường Hố Nai",
+    "Phường Long Bình"
+   ]
+  },
+  "Phường Long Hưng": {
+   "Thành phố Biên Hòa": [
+    "Phường Long Bình Tân",
+    "Phường An Hòa",
+    "Xã Long Hưng"
+   ]
+  },
+  "Phường Phước Tân": {
+   "Thành phố Biên Hòa": [
+    "Phường Phước Tân"
+   ]
+  },
+  "Phường Tam Hiệp": {
+   "Thành phố Biên Hòa": [
+    "Phường Tân Hiệp",
+    "Phường Tân Mai",
+    "Phường Tam Hiệp",
+    "Phường Bình Đa"
+   ]
+  },
+  "Phường Tam Phước": {
+   "Thành phố Biên Hòa": [
+    "Phường Tam Phước"
+   ]
+  },
+  "Phường Tân Triều": {
+   "Thành phố Biên Hòa": [
+    "Phường Tân Phong"
+   ],
+   "Huyện Vĩnh Cửu": [
+    "Xã Bình Lợi",
+    "Xã Thạnh Phú",
+    "Xã Tân Bình"
+   ]
+  },
+  "Phường Trấn Biên": {
+   "Thành phố Biên Hòa": [
+    "Phường Bửu Long",
+    "Phường Quang Vinh",
+    "Phường Thống Nhất",
+    "Phường Trung Dũng",
+    "Phường An Bình",
+    "Phường Hiệp Hòa"
+   ]
+  },
+  "Phường Trảng Dài": {
+   "Thành phố Biên Hòa": [
+    "Phường Trảng Dài"
+   ],
+   "Huyện Vĩnh Cửu": [
+    "Xã Thiện Tân"
+   ]
+  },
+  "Xã An Viễn": {
+   "Huyện Trảng Bom": [
+    "Xã Đồi 61",
+    "Xã An Viễn"
+   ]
+  },
+  "Xã Bình An": {
+   "Huyện Long Thành": [
+    "Xã Bình An",
+    "Xã Long Đức"
+   ]
+  },
+  "Xã Bình Minh": {
+   "Huyện Trảng Bom": [
+    "Xã Bắc Sơn",
+    "Xã Bình Minh"
+   ]
+  },
+  "Xã Đại Phước": {
+   "Huyện Nhơn Trạch": [
+    "Xã Đại Phước",
+    "Xã Phú Hữu",
+    "Xã Phú Đông",
+    "Xã Phước Khánh"
+   ]
+  },
+  "Xã Hưng Thịnh": {
+   "Huyện Trảng Bom": [
+    "Xã Đông Hòa",
+    "Xã Tây Hòa",
+    "Xã Trung Hòa",
+    "Xã Hưng Thịnh"
+   ]
+  },
+  "Xã Long Phước": {
+   "Huyện Long Thành": [
+    "Xã Bàu Cạn",
+    "Xã Long Phước"
+   ]
+  },
+  "Xã Nhơn Trạch": {
+   "Huyện Nhơn Trạch": [
+    "Xã Phước Thiền",
+    "Xã Long Tân",
+    "Thị trấn Hiệp Phước",
+    "Xã Phú Hội",
+    "Xã Phú Thạnh"
+   ]
+  },
+  "Xã Phú Lý": {
+   "Huyện Vĩnh Cửu": [
+    "Xã Phú Lý"
+   ]
+  },
+  "Xã Phước An": {
+   "Huyện Nhơn Trạch": [
+    "Xã Long Thọ",
+    "Xã Vĩnh Thanh",
+    "Xã Phước An"
+   ]
+  },
+  "Xã Phước Thái": {
+   "Huyện Long Thành": [
+    "Xã Phước Bình",
+    "Xã Tân Hiệp",
+    "Xã Phước Thái"
+   ]
+  },
+  "Xã Trảng Bom": {
+   "Huyện Trảng Bom": [
+    "Thị trấn Trảng Bom",
+    "Xã Sông Trầu",
+    "Xã Quảng Tiến",
+    "Xã Giang Điền"
+   ]
+  },
+  "Xã Trị An": {
+   "Huyện Vĩnh Cửu": [
+    "Thị trấn Vĩnh An",
+    "Xã Trị An",
+    "Xã Mã Đà"
    ]
   }
  },

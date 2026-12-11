@@ -15,7 +15,8 @@
    "nhan": "Quảng Trị",
    "ten": "Quảng Trị cũ",
    "nhom": [
-    "N33"
+    "N33",
+    "N65"
    ],
    "gia": "N33"
   },
@@ -23,7 +24,8 @@
    "nhan": "Quảng Bình",
    "ten": "Quảng Bình cũ",
    "nhom": [
-    "N33B"
+    "N33B",
+    "N65B"
    ],
    "gia": "N33B"
   }
@@ -45,7 +47,11 @@
     "FGAME": 240000,
     "META F1": 330000,
     "SpeedX1": 350000,
-    "SpeedX1 F1": 380000
+    "SpeedX1 F1": 380000,
+    "TRIPLE GIGA AN TAM 7": 230000,
+    "TRIPLE SKY AN TAM 7": 249000,
+    "TRIPLE GIGA F1 AN TAM 7": 240000,
+    "TRIPLE META AN TAM 7": 349000
    },
    "phuong_xa": [
     "Phường Nam Đông Hà",
@@ -55,34 +61,20 @@
     "Xã Ba Lòng",
     "Xã Bến Hải",
     "Xã Bến Quan",
-    "Xã Cam Lộ",
     "Xã Cồn Tiên",
     "Xã Cửa Tùng",
     "Xã Cửa Việt",
-    "Xã Diên Sanh",
-    "Xã Gio Linh",
-    "Xã Hiếu Giang",
     "Xã Hướng Hiệp",
     "Xã Hướng Lập",
     "Xã Hướng Phùng",
-    "Xã Hải Lăng",
-    "Xã Khe Sanh",
     "Xã La Lay",
-    "Xã Lao Bảo",
     "Xã Lìa",
-    "Xã Mỹ Thuỷ",
     "Xã Nam Cửa Việt",
-    "Xã Nam Hải Lăng",
-    "Xã Triệu Bình",
-    "Xã Triệu Cơ",
-    "Xã Triệu Phong",
     "Xã Tà Rụt",
     "Xã Tân Lập",
     "Xã Vĩnh Hoàng",
     "Xã Vĩnh Linh",
     "Xã Vĩnh Thuỷ",
-    "Xã Vĩnh Định",
-    "Xã Ái Tử",
     "Xã Đakrông",
     "Đặc khu Cồn Cỏ"
    ]
@@ -102,7 +94,11 @@
     "FGAME": 240000,
     "META F1": 330000,
     "SpeedX1": 350000,
-    "SpeedX1 F1": 380000
+    "SpeedX1 F1": 380000,
+    "TRIPLE GIGA AN TAM 7": 230000,
+    "TRIPLE SKY AN TAM 7": 249000,
+    "TRIPLE GIGA F1 AN TAM 7": 240000,
+    "TRIPLE META AN TAM 7": 349000
    },
    "phuong_xa": [
     "Phường Ba Đồn",
@@ -110,42 +106,103 @@
     "Phường Đồng Hới",
     "Phường Đồng Sơn",
     "Phường Đồng Thuận",
-    "Xã Bắc Trạch",
-    "Xã Bố Trạch",
     "Xã Cam Hồng",
     "Xã Dân Hoá",
-    "Xã Hoà Trạch",
-    "Xã Hoàn Lão",
     "Xã Kim Ngân",
     "Xã Kim Phú",
     "Xã Kim Điền",
     "Xã Lệ Ninh",
-    "Xã Lệ Thuỷ",
     "Xã Minh Hoá",
+    "Xã Phong Nha",
+    "Xã Sen Ngư",
+    "Xã Thượng Trạch",
+    "Xã Trường Sơn",
+    "Xã Tuyên Bình",
+    "Xã Tuyên Lâm",
+    "Xã Tuyên Phú",
+    "Xã Tuyên Sơn",
+    "Xã Tân Thành",
+    "Xã Đồng Lê"
+   ]
+  },
+  "N65": {
+   "ten": "Quảng Trị cũ",
+   "tinh_cu": "Tỉnh Quảng Trị",
+   "gia": {
+    "SKY": 200000,
+    "SKY F1": 210000,
+    "SKY F2": 230000,
+    "COMBO GIGA V.VIP": 220000,
+    "COMBO SKY V.VIP": 239000,
+    "COMBO SKY F1 V.VIP": 249000,
+    "COMBO META V.VIP": 339000,
+    "FGAME": 240000,
+    "META F1": 330000,
+    "SpeedX1": 350000,
+    "SpeedX1 F1": 380000,
+    "TRIPLE GIGA AN TAM 7": 220000,
+    "TRIPLE SKY AN TAM 7": 239000,
+    "TRIPLE GIGA F1 AN TAM 7": 230000,
+    "TRIPLE META AN TAM 7": 339000
+   },
+   "phuong_xa": [
+    "Xã Cam Lộ",
+    "Xã Diên Sanh",
+    "Xã Gio Linh",
+    "Xã Hiếu Giang",
+    "Xã Hải Lăng",
+    "Xã Khe Sanh",
+    "Xã Lao Bảo",
+    "Xã Mỹ Thuỷ",
+    "Xã Nam Hải Lăng",
+    "Xã Triệu Bình",
+    "Xã Triệu Cơ",
+    "Xã Triệu Phong",
+    "Xã Vĩnh Định",
+    "Xã Ái Tử"
+   ]
+  },
+  "N65B": {
+   "ten": "Quảng Bình cũ",
+   "ma_bgf": "N65",
+   "tinh_cu": "Tỉnh Quảng Bình",
+   "gia": {
+    "SKY": 200000,
+    "SKY F1": 210000,
+    "SKY F2": 230000,
+    "COMBO GIGA V.VIP": 220000,
+    "COMBO SKY V.VIP": 239000,
+    "COMBO SKY F1 V.VIP": 249000,
+    "COMBO META V.VIP": 339000,
+    "FGAME": 240000,
+    "META F1": 330000,
+    "SpeedX1": 350000,
+    "SpeedX1 F1": 380000,
+    "TRIPLE GIGA AN TAM 7": 220000,
+    "TRIPLE SKY AN TAM 7": 239000,
+    "TRIPLE GIGA F1 AN TAM 7": 230000,
+    "TRIPLE META AN TAM 7": 339000
+   },
+   "phuong_xa": [
+    "Xã Bắc Trạch",
+    "Xã Bố Trạch",
+    "Xã Hoà Trạch",
+    "Xã Hoàn Lão",
+    "Xã Lệ Thuỷ",
     "Xã Nam Ba Đồn",
     "Xã Nam Gianh",
     "Xã Nam Trạch",
     "Xã Ninh Châu",
-    "Xã Phong Nha",
     "Xã Phú Trạch",
     "Xã Quảng Ninh",
     "Xã Quảng Trạch",
-    "Xã Sen Ngư",
-    "Xã Thượng Trạch",
     "Xã Trung Thuần",
     "Xã Trường Ninh",
     "Xã Trường Phú",
-    "Xã Trường Sơn",
-    "Xã Tuyên Bình",
     "Xã Tuyên Hoá",
-    "Xã Tuyên Lâm",
-    "Xã Tuyên Phú",
-    "Xã Tuyên Sơn",
     "Xã Tân Gianh",
     "Xã Tân Mỹ",
-    "Xã Tân Thành",
-    "Xã Đông Trạch",
-    "Xã Đồng Lê"
+    "Xã Đông Trạch"
    ]
   }
  },
@@ -247,14 +304,6 @@
     "Xã Vĩnh Ô"
    ]
   },
-  "Xã Cam Lộ": {
-   "Huyện Cam Lộ": [
-    "Thị trấn Cam Lộ",
-    "Xã Cam Thành",
-    "Xã Cam Chính",
-    "Xã Cam Nghĩa"
-   ]
-  },
   "Xã Cồn Tiên": {
    "Huyện Gio Linh": [
     "Xã Gio An",
@@ -278,29 +327,6 @@
     "Xã Gio Mai"
    ]
   },
-  "Xã Diên Sanh": {
-   "Huyện Hải Lăng": [
-    "Thị trấn Diên Sanh",
-    "Xã Hải Định",
-    "Xã Hải Trường"
-   ]
-  },
-  "Xã Gio Linh": {
-   "Huyện Gio Linh": [
-    "Thị trấn Gio Linh",
-    "Xã Phong Bình",
-    "Xã Gio Mỹ",
-    "Xã Gio Quang"
-   ]
-  },
-  "Xã Hiếu Giang": {
-   "Huyện Cam Lộ": [
-    "Xã Cam Tuyền",
-    "Xã Thanh An",
-    "Xã Cam Thủy",
-    "Xã Cam Hiếu"
-   ]
-  },
   "Xã Hướng Hiệp": {
    "Huyện Đa Krông": [
     "Thị trấn Krông Klang",
@@ -321,32 +347,10 @@
     "Xã Hướng Linh"
    ]
   },
-  "Xã Hải Lăng": {
-   "Huyện Hải Lăng": [
-    "Xã Hải Phú",
-    "Xã Hải Thượng",
-    "Xã Hải Lâm"
-   ]
-  },
-  "Xã Khe Sanh": {
-   "Huyện Hướng Hóa": [
-    "Thị trấn Khe Sanh",
-    "Xã Tân Hợp",
-    "Xã Hướng Tân",
-    "Xã Húc"
-   ]
-  },
   "Xã La Lay": {
    "Huyện Đa Krông": [
     "Xã A Bung",
     "Xã A Ngo"
-   ]
-  },
-  "Xã Lao Bảo": {
-   "Huyện Hướng Hóa": [
-    "Thị trấn Lao Bảo",
-    "Xã Tân Thành",
-    "Xã Tân Long"
    ]
   },
   "Xã Lìa": {
@@ -356,47 +360,11 @@
     "Xã Lìa"
    ]
   },
-  "Xã Mỹ Thuỷ": {
-   "Huyện Hải Lăng": [
-    "Xã Hải An",
-    "Xã Hải Dương",
-    "Xã Hải Khê"
-   ]
-  },
   "Xã Nam Cửa Việt": {
    "Huyện Triệu Phong": [
     "Xã Triệu Tân",
     "Xã Triệu Phước",
     "Xã Triệu Trạch"
-   ]
-  },
-  "Xã Nam Hải Lăng": {
-   "Huyện Hải Lăng": [
-    "Xã Hải Phong",
-    "Xã Hải Sơn",
-    "Xã Hải Chánh"
-   ]
-  },
-  "Xã Triệu Bình": {
-   "Huyện Triệu Phong": [
-    "Xã Triệu Độ",
-    "Xã Triệu Thuận",
-    "Xã Triệu Đại",
-    "Xã Triệu Hòa"
-   ]
-  },
-  "Xã Triệu Cơ": {
-   "Huyện Triệu Phong": [
-    "Xã Triệu Cơ",
-    "Xã Triệu Tài",
-    "Xã Triệu Trung"
-   ]
-  },
-  "Xã Triệu Phong": {
-   "Huyện Triệu Phong": [
-    "Thị Trấn Ái Tử",
-    "Xã Triệu Thượng",
-    "Xã Triệu Thành"
    ]
   },
   "Xã Tà Rụt": {
@@ -433,20 +401,6 @@
     "Xã Vĩnh Thủy",
     "Xã Vĩnh Lâm",
     "Xã Vĩnh Sơn"
-   ]
-  },
-  "Xã Vĩnh Định": {
-   "Huyện Hải Lăng": [
-    "Xã Hải Bình",
-    "Xã Hải Quy",
-    "Xã Hải Hưng"
-   ]
-  },
-  "Xã Ái Tử": {
-   "Huyện Triệu Phong": [
-    "Xã Triệu Long",
-    "Xã Triệu Ái",
-    "Xã Triệu Giang"
    ]
   },
   "Xã Đakrông": {
@@ -501,22 +455,6 @@
     "Xã Lộc Ninh"
    ]
   },
-  "Xã Bắc Trạch": {
-   "Huyện Bố Trạch": [
-    "Xã Hạ Mỹ",
-    "Xã Bắc Trạch",
-    "Xã Thanh Trạch",
-    "Xã Liên Trạch"
-   ]
-  },
-  "Xã Bố Trạch": {
-   "Huyện Bố Trạch": [
-    "Xã Cự Nẫm",
-    "Xã Hưng Trạch",
-    "Xã Vạn Trạch",
-    "Xã Phú Định"
-   ]
-  },
   "Xã Cam Hồng": {
    "Huyện Lệ Thủy": [
     "Xã Hồng Thủy",
@@ -529,22 +467,6 @@
    "Huyện Minh Hóa": [
     "Xã Dân Hóa",
     "Xã Trọng Hóa"
-   ]
-  },
-  "Xã Hoà Trạch": {
-   "Huyện Quảng Trạch": [
-    "Xã Quảng Châu",
-    "Xã Quảng Tùng",
-    "Xã Cảnh Dương"
-   ]
-  },
-  "Xã Hoàn Lão": {
-   "Huyện Bố Trạch": [
-    "Thị trấn Hoàn Lão",
-    "Xã Trung Trạch",
-    "Xã Tây Trạch",
-    "Xã Hòa Trạch",
-    "Xã Đại Trạch"
    ]
   },
   "Xã Kim Ngân": {
@@ -575,6 +497,216 @@
     "Xã Sơn Thủy"
    ]
   },
+  "Xã Minh Hoá": {
+   "Huyện Minh Hóa": [
+    "Thị trấn Quy Đạt",
+    "Xã Hồng Hóa",
+    "Xã Xuân Hóa",
+    "Xã Yên Hóa"
+   ]
+  },
+  "Xã Phong Nha": {
+   "Huyện Bố Trạch": [
+    "Xã Xuân Trạch",
+    "Xã Lâm Trạch",
+    "Xã Phúc Trạch",
+    "Thị trấn Phong Nha"
+   ]
+  },
+  "Xã Sen Ngư": {
+   "Huyện Lệ Thủy": [
+    "Xã Hưng Thủy",
+    "Xã Ngư Thủy",
+    "Xã Sen Thủy"
+   ]
+  },
+  "Xã Thượng Trạch": {
+   "Huyện Bố Trạch": [
+    "Xã Thượng Trạch",
+    "Xã Tân Trạch"
+   ]
+  },
+  "Xã Trường Sơn": {
+   "Huyện Quảng Ninh": [
+    "Xã Trường Sơn",
+    "Xã Trường Xuân"
+   ]
+  },
+  "Xã Tuyên Bình": {
+   "Huyện Tuyên Hóa": [
+    "Xã Ngư Hóa",
+    "Xã Phong Hóa",
+    "Xã Mai Hóa"
+   ]
+  },
+  "Xã Tuyên Lâm": {
+   "Huyện Tuyên Hóa": [
+    "Xã Thanh Hóa",
+    "Xã Lâm Hóa"
+   ]
+  },
+  "Xã Tuyên Phú": {
+   "Huyện Tuyên Hóa": [
+    "Xã Đồng Hóa",
+    "Xã Thạch Hóa",
+    "Xã Đức Hóa"
+   ]
+  },
+  "Xã Tuyên Sơn": {
+   "Huyện Tuyên Hóa": [
+    "Xã Hương Hóa",
+    "Xã Thanh Thạch"
+   ]
+  },
+  "Xã Tân Thành": {
+   "Huyện Minh Hóa": [
+    "Xã Tân Thành"
+   ]
+  },
+  "Xã Đồng Lê": {
+   "Huyện Tuyên Hóa": [
+    "Thị trấn Đồng Lê",
+    "Xã Kim Hóa",
+    "Xã Thuận Hóa",
+    "Xã Lê Hóa",
+    "Xã Sơn Hóa"
+   ]
+  },
+  "Xã Cam Lộ": {
+   "Huyện Cam Lộ": [
+    "Thị trấn Cam Lộ",
+    "Xã Cam Thành",
+    "Xã Cam Chính",
+    "Xã Cam Nghĩa"
+   ]
+  },
+  "Xã Diên Sanh": {
+   "Huyện Hải Lăng": [
+    "Thị trấn Diên Sanh",
+    "Xã Hải Định",
+    "Xã Hải Trường"
+   ]
+  },
+  "Xã Gio Linh": {
+   "Huyện Gio Linh": [
+    "Thị trấn Gio Linh",
+    "Xã Phong Bình",
+    "Xã Gio Mỹ",
+    "Xã Gio Quang"
+   ]
+  },
+  "Xã Hiếu Giang": {
+   "Huyện Cam Lộ": [
+    "Xã Cam Tuyền",
+    "Xã Thanh An",
+    "Xã Cam Thủy",
+    "Xã Cam Hiếu"
+   ]
+  },
+  "Xã Hải Lăng": {
+   "Huyện Hải Lăng": [
+    "Xã Hải Phú",
+    "Xã Hải Thượng",
+    "Xã Hải Lâm"
+   ]
+  },
+  "Xã Khe Sanh": {
+   "Huyện Hướng Hóa": [
+    "Thị trấn Khe Sanh",
+    "Xã Tân Hợp",
+    "Xã Hướng Tân",
+    "Xã Húc"
+   ]
+  },
+  "Xã Lao Bảo": {
+   "Huyện Hướng Hóa": [
+    "Thị trấn Lao Bảo",
+    "Xã Tân Thành",
+    "Xã Tân Long"
+   ]
+  },
+  "Xã Mỹ Thuỷ": {
+   "Huyện Hải Lăng": [
+    "Xã Hải An",
+    "Xã Hải Dương",
+    "Xã Hải Khê"
+   ]
+  },
+  "Xã Nam Hải Lăng": {
+   "Huyện Hải Lăng": [
+    "Xã Hải Phong",
+    "Xã Hải Sơn",
+    "Xã Hải Chánh"
+   ]
+  },
+  "Xã Triệu Bình": {
+   "Huyện Triệu Phong": [
+    "Xã Triệu Độ",
+    "Xã Triệu Thuận",
+    "Xã Triệu Đại",
+    "Xã Triệu Hòa"
+   ]
+  },
+  "Xã Triệu Cơ": {
+   "Huyện Triệu Phong": [
+    "Xã Triệu Cơ",
+    "Xã Triệu Tài",
+    "Xã Triệu Trung"
+   ]
+  },
+  "Xã Triệu Phong": {
+   "Huyện Triệu Phong": [
+    "Thị Trấn Ái Tử",
+    "Xã Triệu Thượng",
+    "Xã Triệu Thành"
+   ]
+  },
+  "Xã Vĩnh Định": {
+   "Huyện Hải Lăng": [
+    "Xã Hải Bình",
+    "Xã Hải Quy",
+    "Xã Hải Hưng"
+   ]
+  },
+  "Xã Ái Tử": {
+   "Huyện Triệu Phong": [
+    "Xã Triệu Long",
+    "Xã Triệu Ái",
+    "Xã Triệu Giang"
+   ]
+  },
+  "Xã Bắc Trạch": {
+   "Huyện Bố Trạch": [
+    "Xã Hạ Mỹ",
+    "Xã Bắc Trạch",
+    "Xã Thanh Trạch",
+    "Xã Liên Trạch"
+   ]
+  },
+  "Xã Bố Trạch": {
+   "Huyện Bố Trạch": [
+    "Xã Cự Nẫm",
+    "Xã Hưng Trạch",
+    "Xã Vạn Trạch",
+    "Xã Phú Định"
+   ]
+  },
+  "Xã Hoà Trạch": {
+   "Huyện Quảng Trạch": [
+    "Xã Quảng Châu",
+    "Xã Quảng Tùng",
+    "Xã Cảnh Dương"
+   ]
+  },
+  "Xã Hoàn Lão": {
+   "Huyện Bố Trạch": [
+    "Thị trấn Hoàn Lão",
+    "Xã Trung Trạch",
+    "Xã Tây Trạch",
+    "Xã Hòa Trạch",
+    "Xã Đại Trạch"
+   ]
+  },
   "Xã Lệ Thuỷ": {
    "Huyện Lệ Thủy": [
     "Thị trấn Kiến Giang",
@@ -583,14 +715,6 @@
     "Xã Lộc Thủy",
     "Xã Liên Thủy",
     "Xã Xuân Thủy"
-   ]
-  },
-  "Xã Minh Hoá": {
-   "Huyện Minh Hóa": [
-    "Thị trấn Quy Đạt",
-    "Xã Hồng Hóa",
-    "Xã Xuân Hóa",
-    "Xã Yên Hóa"
    ]
   },
   "Xã Nam Ba Đồn": {
@@ -625,14 +749,6 @@
     "Xã Tân Ninh"
    ]
   },
-  "Xã Phong Nha": {
-   "Huyện Bố Trạch": [
-    "Xã Xuân Trạch",
-    "Xã Lâm Trạch",
-    "Xã Phúc Trạch",
-    "Thị trấn Phong Nha"
-   ]
-  },
   "Xã Phú Trạch": {
    "Huyện Quảng Trạch": [
     "Xã Quảng Hợp",
@@ -654,19 +770,6 @@
     "Xã Quảng Hưng",
     "Xã Quảng Xuân",
     "Xã Quảng Phương"
-   ]
-  },
-  "Xã Sen Ngư": {
-   "Huyện Lệ Thủy": [
-    "Xã Hưng Thủy",
-    "Xã Ngư Thủy",
-    "Xã Sen Thủy"
-   ]
-  },
-  "Xã Thượng Trạch": {
-   "Huyện Bố Trạch": [
-    "Xã Thượng Trạch",
-    "Xã Tân Trạch"
    ]
   },
   "Xã Trung Thuần": {
@@ -691,44 +794,12 @@
     "Xã Trường Thủy"
    ]
   },
-  "Xã Trường Sơn": {
-   "Huyện Quảng Ninh": [
-    "Xã Trường Sơn",
-    "Xã Trường Xuân"
-   ]
-  },
-  "Xã Tuyên Bình": {
-   "Huyện Tuyên Hóa": [
-    "Xã Ngư Hóa",
-    "Xã Phong Hóa",
-    "Xã Mai Hóa"
-   ]
-  },
   "Xã Tuyên Hoá": {
    "Huyện Tuyên Hóa": [
     "Xã Tiến Hóa",
     "Xã Châu Hóa",
     "Xã Cao Quảng",
     "Xã Văn Hóa"
-   ]
-  },
-  "Xã Tuyên Lâm": {
-   "Huyện Tuyên Hóa": [
-    "Xã Thanh Hóa",
-    "Xã Lâm Hóa"
-   ]
-  },
-  "Xã Tuyên Phú": {
-   "Huyện Tuyên Hóa": [
-    "Xã Đồng Hóa",
-    "Xã Thạch Hóa",
-    "Xã Đức Hóa"
-   ]
-  },
-  "Xã Tuyên Sơn": {
-   "Huyện Tuyên Hóa": [
-    "Xã Hương Hóa",
-    "Xã Thanh Thạch"
    ]
   },
   "Xã Tân Gianh": {
@@ -746,26 +817,12 @@
     "Xã Thái Thủy"
    ]
   },
-  "Xã Tân Thành": {
-   "Huyện Minh Hóa": [
-    "Xã Tân Thành"
-   ]
-  },
   "Xã Đông Trạch": {
    "Huyện Bố Trạch": [
     "Xã Hải Phú",
     "Xã Sơn Lộc",
     "Xã Đồng Trạch",
     "Xã Đức Trạch"
-   ]
-  },
-  "Xã Đồng Lê": {
-   "Huyện Tuyên Hóa": [
-    "Thị trấn Đồng Lê",
-    "Xã Kim Hóa",
-    "Xã Thuận Hóa",
-    "Xã Lê Hóa",
-    "Xã Sơn Hóa"
    ]
   }
  },

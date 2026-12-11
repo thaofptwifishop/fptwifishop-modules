@@ -15,7 +15,8 @@
    "nhan": "Đắk Lắk",
    "ten": "Đắk Lắk cũ",
    "nhom": [
-    "N34"
+    "N34",
+    "N61"
    ],
    "gia": "N34"
   },
@@ -23,7 +24,8 @@
    "nhan": "Phú Yên",
    "ten": "Phú Yên cũ",
    "nhom": [
-    "N34B"
+    "N34B",
+    "N61B"
    ],
    "gia": "N34B"
   }
@@ -45,10 +47,13 @@
     "FGAME": 240000,
     "META F1": 330000,
     "SpeedX1": 350000,
-    "SpeedX1 F1": 380000
+    "SpeedX1 F1": 380000,
+    "TRIPLE GIGA AN TAM 7": 230000,
+    "TRIPLE SKY AN TAM 7": 249000,
+    "TRIPLE GIGA F1 AN TAM 7": 240000,
+    "TRIPLE META AN TAM 7": 349000
    },
    "phuong_xa": [
-    "Phường Buôn Hồ",
     "Phường Buôn Ma Thuột",
     "Phường Cư Bao",
     "Phường Ea Kao",
@@ -56,60 +61,33 @@
     "Phường Tân An",
     "Phường Tân Lập",
     "Xã Buôn Đôn",
-    "Xã Cuôr Đăng",
-    "Xã Cư M'gar",
     "Xã Cư M'ta",
     "Xã Cư Prao",
-    "Xã Cư Pui",
     "Xã Cư Pơng",
     "Xã Cư Yang",
-    "Xã Dang Kang",
     "Xã Dliê Ya",
-    "Xã Dray Bhăng",
-    "Xã Dur Kmăl",
     "Xã Ea Bung",
-    "Xã Ea Drông",
-    "Xã Ea Drăng",
     "Xã Ea H'Leo",
     "Xã Ea Hiao",
-    "Xã Ea Kar",
     "Xã Ea Khăl",
     "Xã Ea Kiết",
-    "Xã Ea Kly",
-    "Xã Ea Knuếc",
-    "Xã Ea Knốp",
-    "Xã Ea Ktur",
-    "Xã Ea M'Droh",
-    "Xã Ea Na",
-    "Xã Ea Ning",
-    "Xã Ea Nuôl",
-    "Xã Ea Phê",
     "Xã Ea Păl",
     "Xã Ea Riêng",
     "Xã Ea Rốk",
     "Xã Ea Súp",
     "Xã Ea Trang",
-    "Xã Ea Tul",
     "Xã Ea Wer",
     "Xã Ea Wy",
     "Xã Ea Ô",
-    "Xã Hoà Phú",
-    "Xã Hoà Sơn",
     "Xã Ia Lốp",
     "Xã Ia Rvê",
-    "Xã Krông Ana",
-    "Xã Krông Bông",
     "Xã Krông Búk",
     "Xã Krông Nô",
-    "Xã Krông Năng",
-    "Xã Krông Pắc",
     "Xã Krông Á",
     "Xã Liên Sơn Lắk",
     "Xã M'Drắk",
     "Xã Nam Ka",
     "Xã Phú Xuân",
-    "Xã Pơng Drang",
-    "Xã Quảng Phú",
     "Xã Tam Giang",
     "Xã Tân Tiến",
     "Xã Vụ Bổn",
@@ -133,43 +111,122 @@
     "FGAME": 240000,
     "META F1": 330000,
     "SpeedX1": 350000,
-    "SpeedX1 F1": 380000
+    "SpeedX1 F1": 380000,
+    "TRIPLE GIGA AN TAM 7": 230000,
+    "TRIPLE SKY AN TAM 7": 249000,
+    "TRIPLE GIGA F1 AN TAM 7": 240000,
+    "TRIPLE META AN TAM 7": 349000
    },
    "phuong_xa": [
-    "Phường Bình Kiến",
-    "Phường Hoà Hiệp",
     "Phường Phú Yên",
-    "Phường Sông Cầu",
     "Phường Tuy Hoà",
-    "Phường Xuân Đài",
-    "Phường Đông Hoà",
     "Xã Ea Bá",
     "Xã Ea Ly",
-    "Xã Hoà Mỹ",
-    "Xã Hoà Thịnh",
-    "Xã Hoà Xuân",
-    "Xã Phú Hoà 1",
-    "Xã Phú Hoà 2",
     "Xã Phú Mỡ",
     "Xã Suối Trai",
     "Xã Sông Hinh",
     "Xã Sơn Hoà",
-    "Xã Sơn Thành",
-    "Xã Tuy An Bắc",
-    "Xã Tuy An Nam",
     "Xã Tuy An Tây",
-    "Xã Tuy An Đông",
-    "Xã Tây Hoà",
     "Xã Tây Sơn",
     "Xã Vân Hoà",
     "Xã Xuân Cảnh",
     "Xã Xuân Lãnh",
     "Xã Xuân Lộc",
     "Xã Xuân Phước",
-    "Xã Xuân Thọ",
-    "Xã Ô Loan",
     "Xã Đồng Xuân",
     "Xã Đức Bình"
+   ]
+  },
+  "N61": {
+   "ten": "Đắk Lắk cũ",
+   "tinh_cu": "Tỉnh Đắk Lắk",
+   "gia": {
+    "SKY": 200000,
+    "SKY F1": 210000,
+    "SKY F2": 230000,
+    "COMBO GIGA V.VIP": 220000,
+    "COMBO SKY V.VIP": 239000,
+    "COMBO SKY F1 V.VIP": 249000,
+    "COMBO META V.VIP": 339000,
+    "FGAME": 240000,
+    "META F1": 330000,
+    "SpeedX1": 350000,
+    "SpeedX1 F1": 380000,
+    "TRIPLE GIGA AN TAM 7": 220000,
+    "TRIPLE SKY AN TAM 7": 239000,
+    "TRIPLE GIGA F1 AN TAM 7": 230000,
+    "TRIPLE META AN TAM 7": 339000
+   },
+   "phuong_xa": [
+    "Phường Buôn Hồ",
+    "Xã Cuôr Đăng",
+    "Xã Cư M'gar",
+    "Xã Cư Pui",
+    "Xã Dang Kang",
+    "Xã Dray Bhăng",
+    "Xã Dur Kmăl",
+    "Xã Ea Drông",
+    "Xã Ea Drăng",
+    "Xã Ea Kar",
+    "Xã Ea Kly",
+    "Xã Ea Knuếc",
+    "Xã Ea Knốp",
+    "Xã Ea Ktur",
+    "Xã Ea M'Droh",
+    "Xã Ea Na",
+    "Xã Ea Ning",
+    "Xã Ea Nuôl",
+    "Xã Ea Phê",
+    "Xã Ea Tul",
+    "Xã Hoà Phú",
+    "Xã Hoà Sơn",
+    "Xã Krông Ana",
+    "Xã Krông Bông",
+    "Xã Krông Năng",
+    "Xã Krông Pắc",
+    "Xã Pơng Drang",
+    "Xã Quảng Phú"
+   ]
+  },
+  "N61B": {
+   "ten": "Phú Yên cũ",
+   "ma_bgf": "N61",
+   "tinh_cu": "Tỉnh Phú Yên",
+   "gia": {
+    "SKY": 200000,
+    "SKY F1": 210000,
+    "SKY F2": 230000,
+    "COMBO GIGA V.VIP": 220000,
+    "COMBO SKY V.VIP": 239000,
+    "COMBO SKY F1 V.VIP": 249000,
+    "COMBO META V.VIP": 339000,
+    "FGAME": 240000,
+    "META F1": 330000,
+    "SpeedX1": 350000,
+    "SpeedX1 F1": 380000,
+    "TRIPLE GIGA AN TAM 7": 220000,
+    "TRIPLE SKY AN TAM 7": 239000,
+    "TRIPLE GIGA F1 AN TAM 7": 230000,
+    "TRIPLE META AN TAM 7": 339000
+   },
+   "phuong_xa": [
+    "Phường Bình Kiến",
+    "Phường Hoà Hiệp",
+    "Phường Sông Cầu",
+    "Phường Xuân Đài",
+    "Phường Đông Hoà",
+    "Xã Hoà Mỹ",
+    "Xã Hoà Thịnh",
+    "Xã Hoà Xuân",
+    "Xã Phú Hoà 1",
+    "Xã Phú Hoà 2",
+    "Xã Sơn Thành",
+    "Xã Tuy An Bắc",
+    "Xã Tuy An Nam",
+    "Xã Tuy An Đông",
+    "Xã Tây Hoà",
+    "Xã Xuân Thọ",
+    "Xã Ô Loan"
    ]
   }
  },
@@ -212,16 +269,6 @@
   "chon_goi": "Nhà trệt, phòng trọ dùng <strong>Internet Sky</strong> là đủ; nhà 1 trệt 1 lầu chọn <strong>Internet Sky F1</strong>, nhà 1 trệt 2 lầu chọn <strong>Sky F2</strong> để tầng nào cũng có sóng WiFi Mesh. Nhà có người xem bóng đá, phim, truyền hình thì Combo Sky V.VIP ({GIA:COMBO SKY V.VIP}/tháng) đã gồm FPT Play có Ngoại hạng Anh 2026/27. Game thủ chọn F-Game; quán cafe, cửa hàng, nhà nghỉ cần upload nhiều chọn dòng Meta có tốc độ tải lên 1 Gbps."
  },
  "ten_cu": {
-  "Phường Buôn Hồ": {
-   "Thị Xã Buôn Hồ": [
-    "Phường An Lạc",
-    "Phường An Bình",
-    "Phường Thiện An",
-    "Phường Đạt Hiếu",
-    "Phường Đoàn Kết",
-    "Phường Thống Nhất"
-   ]
-  },
   "Phường Buôn Ma Thuột": {
    "Thành phố Buôn Ma Thuột": [
     "Phường Thành Công",
@@ -270,19 +317,6 @@
     "Xã Krông Na"
    ]
   },
-  "Xã Cuôr Đăng": {
-   "Huyện Cư M'gar": [
-    "Xã Ea Drơng",
-    "Xã Cuôr Đăng"
-   ]
-  },
-  "Xã Cư M'gar": {
-   "Huyện Cư M'gar": [
-    "Xã Ea H'đing",
-    "Xã Ea KPam",
-    "Xã Cư M'gar"
-   ]
-  },
   "Xã Cư M'ta": {
    "Huyện M'Đrắk": [
     "Xã Cư M'ta",
@@ -293,12 +327,6 @@
    "Huyện M'Đrắk": [
     "Xã Cư Prao",
     "Xã Ea Pil"
-   ]
-  },
-  "Xã Cư Pui": {
-   "Huyện Krông Bông": [
-    "Xã Hòa Phong",
-    "Xã Cư Pui"
    ]
   },
   "Xã Cư Pơng": {
@@ -313,18 +341,354 @@
     "Xã Cư Yang"
    ]
   },
-  "Xã Dang Kang": {
-   "Huyện Krông Bông": [
-    "Xã Dang Kang",
-    "Xã Cư KTy",
-    "Xã Hòa Thành"
-   ]
-  },
   "Xã Dliê Ya": {
    "Huyện Krông Năng": [
     "Xã Dliê Ya",
     "Xã Ea Tóh",
     "Xã Ea Tân"
+   ]
+  },
+  "Xã Ea Bung": {
+   "Huyện Ea Súp": [
+    "Xã Ya Tờ Mốt",
+    "Xã Ea Bung"
+   ]
+  },
+  "Xã Ea H'Leo": {
+   "Huyện Ea H'leo": [
+    "Xã Ea H'leo"
+   ]
+  },
+  "Xã Ea Hiao": {
+   "Huyện Ea H'leo": [
+    "Xã Ea Sol",
+    "Xã Ea Hiao"
+   ]
+  },
+  "Xã Ea Khăl": {
+   "Huyện Ea H'leo": [
+    "Xã Ea Khal",
+    "Xã Ea Tir",
+    "Xã Ea Nam"
+   ]
+  },
+  "Xã Ea Kiết": {
+   "Huyện Cư M'gar": [
+    "Xã Ea Kuêh",
+    "Xã Ea Kiết"
+   ]
+  },
+  "Xã Ea Păl": {
+   "Huyện Ea Kar": [
+    "Xã Ea Păl",
+    "Xã Cư Prông"
+   ]
+  },
+  "Xã Ea Riêng": {
+   "Huyện M'Đrắk": [
+    "Xã Ea H'MLay",
+    "Xã Ea M'Doal",
+    "Xã Ea Riêng"
+   ]
+  },
+  "Xã Ea Rốk": {
+   "Huyện Ea Súp": [
+    "Xã Ia JLơi",
+    "Xã Ea Rốk",
+    "Xã Cư KBang"
+   ]
+  },
+  "Xã Ea Súp": {
+   "Huyện Ea Súp": [
+    "Thị trấn Ea Súp",
+    "Xã Ea Lê",
+    "Xã Cư M'Lan"
+   ]
+  },
+  "Xã Ea Trang": {
+   "Huyện M'Đrắk": [
+    "Xã Ea Trang"
+   ]
+  },
+  "Xã Ea Wer": {
+   "Huyện Buôn Đôn": [
+    "Xã Ea Huar",
+    "Xã Ea Wer",
+    "Xã Tân Hòa"
+   ]
+  },
+  "Xã Ea Wy": {
+   "Huyện Ea H'leo": [
+    "Xã Ea Wy",
+    "Xã Cư A Mung",
+    "Xã Cư Mốt"
+   ]
+  },
+  "Xã Ea Ô": {
+   "Huyện Ea Kar": [
+    "Xã Ea Ô",
+    "Xã Cư ELang"
+   ]
+  },
+  "Xã Ia Lốp": {
+   "Huyện Ea Súp": [
+    "Xã Ia Lốp"
+   ]
+  },
+  "Xã Ia Rvê": {
+   "Huyện Ea Súp": [
+    "Xã Ia RVê"
+   ]
+  },
+  "Xã Krông Búk": {
+   "Huyện Krông Búk": [
+    "Xã Cư Né",
+    "Xã Chứ Kbô"
+   ]
+  },
+  "Xã Krông Nô": {
+   "Huyện Lắk": [
+    "Xã Krông Nô"
+   ]
+  },
+  "Xã Krông Á": {
+   "Huyện M'Đrắk": [
+    "Xã Krông Á",
+    "Xã Cư San"
+   ]
+  },
+  "Xã Liên Sơn Lắk": {
+   "Huyện Lắk": [
+    "Thị trấn Liên Sơn",
+    "Xã Yang Tao",
+    "Xã Bông Krang"
+   ]
+  },
+  "Xã M'Drắk": {
+   "Huyện M'Đrắk": [
+    "Thị trấn M'Drắk",
+    "Xã Ea Lai",
+    "Xã Krông Jing"
+   ]
+  },
+  "Xã Nam Ka": {
+   "Huyện Lắk": [
+    "Xã Nam Ka",
+    "Xã Ea Rbin"
+   ]
+  },
+  "Xã Phú Xuân": {
+   "Huyện Krông Năng": [
+    "Xã Ea Púk",
+    "Xã Ea Dăh",
+    "Xã Phú Xuân"
+   ]
+  },
+  "Xã Tam Giang": {
+   "Huyện Krông Năng": [
+    "Xã Ea Tam",
+    "Xã Tam Giang",
+    "Xã Cư Klông"
+   ]
+  },
+  "Xã Tân Tiến": {
+   "Huyện Krông Pắc": [
+    "Xã Tân Tiến",
+    "Xã Ea Uy",
+    "Xã Ea Yiêng"
+   ]
+  },
+  "Xã Vụ Bổn": {
+   "Huyện Krông Pắc": [
+    "Xã Vụ Bổn"
+   ]
+  },
+  "Xã Yang Mao": {
+   "Huyện Krông Bông": [
+    "Xã Cư Drăm",
+    "Xã Yang Mao"
+   ]
+  },
+  "Xã Đắk Liêng": {
+   "Huyện Lắk": [
+    "Xã Đắk Liêng",
+    "Xã Buôn Triết",
+    "Xã Buôn Tría"
+   ]
+  },
+  "Xã Đắk Phơi": {
+   "Huyện Lắk": [
+    "Xã Đắk Phơi",
+    "Xã Đắk Nuê"
+   ]
+  },
+  "Phường Phú Yên": {
+   "Thành phố Tuy Hòa": [
+    "Phường Phú Thạnh",
+    "Phường Phú Đông",
+    "Phường Phú Lâm"
+   ],
+   "Huyện Tây Hòa": [
+    "Xã Hòa Bình 1"
+   ],
+   "Thị xã Đông Hòa": [
+    "Xã Hòa Thành",
+    "Phường Hòa Hiệp Bắc"
+   ]
+  },
+  "Phường Tuy Hoà": {
+   "Thành phố Tuy Hòa": [
+    "Phường 1",
+    "Phường 2",
+    "Phường 9",
+    "Phường 4",
+    "Phường 5",
+    "Phường 7"
+   ],
+   "Huyện Phú Hòa": [
+    "Xã Hòa Trị",
+    "Xã Hòa An"
+   ]
+  },
+  "Xã Ea Bá": {
+   "Huyện Sông Hinh": [
+    "Xã Ea Bá",
+    "Xã Ea Bar"
+   ]
+  },
+  "Xã Ea Ly": {
+   "Huyện Sông Hinh": [
+    "Xã Ea Lâm",
+    "Xã Ea Bar",
+    "Xã Ea Ly"
+   ]
+  },
+  "Xã Phú Mỡ": {
+   "Huyện Đồng Xuân": [
+    "Xã Phú Mỡ",
+    "Xã Xuân Quang 1"
+   ]
+  },
+  "Xã Suối Trai": {
+   "Huyện Sơn Hòa": [
+    "Xã Ea Chà Rang",
+    "Xã Krông Pa",
+    "Xã Suối Trai"
+   ]
+  },
+  "Xã Sông Hinh": {
+   "Huyện Sông Hinh": [
+    "Thị trấn Hai Riêng",
+    "Xã Ea Bia",
+    "Xã Ea Trol",
+    "Xã Sông Hinh"
+   ]
+  },
+  "Xã Sơn Hoà": {
+   "Huyện Sơn Hòa": [
+    "Thị trấn Củng Sơn",
+    "Xã Sơn Phước",
+    "Xã Sơn Nguyên",
+    "Xã Suối Bạc",
+    "Xã Sơn Hà"
+   ]
+  },
+  "Xã Tuy An Tây": {
+   "Huyện Tuy An": [
+    "Xã An Nghiệp",
+    "Xã An Xuân",
+    "Xã An Lĩnh"
+   ]
+  },
+  "Xã Tây Sơn": {
+   "Huyện Sơn Hòa": [
+    "Xã Phước Tân",
+    "Xã Sơn Hội",
+    "Xã Cà Lúi"
+   ]
+  },
+  "Xã Vân Hoà": {
+   "Huyện Sơn Hòa": [
+    "Xã Sơn Định",
+    "Xã Sơn Long",
+    "Xã Sơn Xuân"
+   ]
+  },
+  "Xã Xuân Cảnh": {
+   "Thị xã Sông Cầu": [
+    "Xã Xuân Bình",
+    "Xã Xuân Cảnh"
+   ]
+  },
+  "Xã Xuân Lãnh": {
+   "Huyện Đồng Xuân": [
+    "Xã Đa Lộc",
+    "Xã Xuân Lãnh"
+   ]
+  },
+  "Xã Xuân Lộc": {
+   "Thị xã Sông Cầu": [
+    "Xã Xuân Hải",
+    "Xã Xuân Lộc"
+   ]
+  },
+  "Xã Xuân Phước": {
+   "Huyện Đồng Xuân": [
+    "Xã Xuân Quang 3",
+    "Xã Xuân Phước"
+   ]
+  },
+  "Xã Đồng Xuân": {
+   "Huyện Đồng Xuân": [
+    "Thị trấn La Hai",
+    "Xã Xuân Long",
+    "Xã Xuân Sơn Bắc",
+    "Xã Xuân Quang 2",
+    "Xã Xuân Sơn Nam"
+   ]
+  },
+  "Xã Đức Bình": {
+   "Huyện Sông Hinh": [
+    "Xã Đức Bình Tây",
+    "Xã Sơn Giang",
+    "Xã Đức Bình Đông",
+    "Xã Ea Bia"
+   ]
+  },
+  "Phường Buôn Hồ": {
+   "Thị Xã Buôn Hồ": [
+    "Phường An Lạc",
+    "Phường An Bình",
+    "Phường Thiện An",
+    "Phường Đạt Hiếu",
+    "Phường Đoàn Kết",
+    "Phường Thống Nhất"
+   ]
+  },
+  "Xã Cuôr Đăng": {
+   "Huyện Cư M'gar": [
+    "Xã Ea Drơng",
+    "Xã Cuôr Đăng"
+   ]
+  },
+  "Xã Cư M'gar": {
+   "Huyện Cư M'gar": [
+    "Xã Ea H'đing",
+    "Xã Ea KPam",
+    "Xã Cư M'gar"
+   ]
+  },
+  "Xã Cư Pui": {
+   "Huyện Krông Bông": [
+    "Xã Hòa Phong",
+    "Xã Cư Pui"
+   ]
+  },
+  "Xã Dang Kang": {
+   "Huyện Krông Bông": [
+    "Xã Dang Kang",
+    "Xã Cư KTy",
+    "Xã Hòa Thành"
    ]
   },
   "Xã Dray Bhăng": {
@@ -340,12 +704,6 @@
     "Xã Dur KMăl"
    ]
   },
-  "Xã Ea Bung": {
-   "Huyện Ea Súp": [
-    "Xã Ya Tờ Mốt",
-    "Xã Ea Bung"
-   ]
-  },
   "Xã Ea Drông": {
    "Thị Xã Buôn Hồ": [
     "Xã Ea Drông",
@@ -359,17 +717,6 @@
     "Xã Dliê Yang"
    ]
   },
-  "Xã Ea H'Leo": {
-   "Huyện Ea H'leo": [
-    "Xã Ea H'leo"
-   ]
-  },
-  "Xã Ea Hiao": {
-   "Huyện Ea H'leo": [
-    "Xã Ea Sol",
-    "Xã Ea Hiao"
-   ]
-  },
   "Xã Ea Kar": {
    "Huyện Ea Kar": [
     "Thị trấn Ea Kar",
@@ -378,19 +725,6 @@
     "Xã Ea Đar",
     "Xã Ea Kmút",
     "Xã Cư Ni"
-   ]
-  },
-  "Xã Ea Khăl": {
-   "Huyện Ea H'leo": [
-    "Xã Ea Khal",
-    "Xã Ea Tir",
-    "Xã Ea Nam"
-   ]
-  },
-  "Xã Ea Kiết": {
-   "Huyện Cư M'gar": [
-    "Xã Ea Kuêh",
-    "Xã Ea Kiết"
    ]
   },
   "Xã Ea Kly": {
@@ -456,63 +790,11 @@
     "Xã Ea Hiu"
    ]
   },
-  "Xã Ea Păl": {
-   "Huyện Ea Kar": [
-    "Xã Ea Păl",
-    "Xã Cư Prông"
-   ]
-  },
-  "Xã Ea Riêng": {
-   "Huyện M'Đrắk": [
-    "Xã Ea H'MLay",
-    "Xã Ea M'Doal",
-    "Xã Ea Riêng"
-   ]
-  },
-  "Xã Ea Rốk": {
-   "Huyện Ea Súp": [
-    "Xã Ia JLơi",
-    "Xã Ea Rốk",
-    "Xã Cư KBang"
-   ]
-  },
-  "Xã Ea Súp": {
-   "Huyện Ea Súp": [
-    "Thị trấn Ea Súp",
-    "Xã Ea Lê",
-    "Xã Cư M'Lan"
-   ]
-  },
-  "Xã Ea Trang": {
-   "Huyện M'Đrắk": [
-    "Xã Ea Trang"
-   ]
-  },
   "Xã Ea Tul": {
    "Huyện Cư M'gar": [
     "Xã Ea Tar",
     "Xã Cư Dliê M'nông",
     "Xã Ea Tul"
-   ]
-  },
-  "Xã Ea Wer": {
-   "Huyện Buôn Đôn": [
-    "Xã Ea Huar",
-    "Xã Ea Wer",
-    "Xã Tân Hòa"
-   ]
-  },
-  "Xã Ea Wy": {
-   "Huyện Ea H'leo": [
-    "Xã Ea Wy",
-    "Xã Cư A Mung",
-    "Xã Cư Mốt"
-   ]
-  },
-  "Xã Ea Ô": {
-   "Huyện Ea Kar": [
-    "Xã Ea Ô",
-    "Xã Cư ELang"
    ]
   },
   "Xã Hoà Phú": {
@@ -529,16 +811,6 @@
     "Xã Hòa Sơn"
    ]
   },
-  "Xã Ia Lốp": {
-   "Huyện Ea Súp": [
-    "Xã Ia Lốp"
-   ]
-  },
-  "Xã Ia Rvê": {
-   "Huyện Ea Súp": [
-    "Xã Ia RVê"
-   ]
-  },
   "Xã Krông Ana": {
    "Huyện Krông A Na": [
     "Thị trấn Buôn Trấp",
@@ -551,17 +823,6 @@
     "Thị trấn Krông Kmar",
     "Xã Hòa Lễ",
     "Xã Khuê Ngọc Điền"
-   ]
-  },
-  "Xã Krông Búk": {
-   "Huyện Krông Búk": [
-    "Xã Cư Né",
-    "Xã Chứ Kbô"
-   ]
-  },
-  "Xã Krông Nô": {
-   "Huyện Lắk": [
-    "Xã Krông Nô"
    ]
   },
   "Xã Krông Năng": {
@@ -579,39 +840,6 @@
     "Xã Hòa Tiến"
    ]
   },
-  "Xã Krông Á": {
-   "Huyện M'Đrắk": [
-    "Xã Krông Á",
-    "Xã Cư San"
-   ]
-  },
-  "Xã Liên Sơn Lắk": {
-   "Huyện Lắk": [
-    "Thị trấn Liên Sơn",
-    "Xã Yang Tao",
-    "Xã Bông Krang"
-   ]
-  },
-  "Xã M'Drắk": {
-   "Huyện M'Đrắk": [
-    "Thị trấn M'Drắk",
-    "Xã Ea Lai",
-    "Xã Krông Jing"
-   ]
-  },
-  "Xã Nam Ka": {
-   "Huyện Lắk": [
-    "Xã Nam Ka",
-    "Xã Ea Rbin"
-   ]
-  },
-  "Xã Phú Xuân": {
-   "Huyện Krông Năng": [
-    "Xã Ea Púk",
-    "Xã Ea Dăh",
-    "Xã Phú Xuân"
-   ]
-  },
   "Xã Pơng Drang": {
    "Huyện Krông Búk": [
     "Thị trấn Pơng Drang",
@@ -625,44 +853,6 @@
     "Thị trấn Quảng Phú",
     "Xã Quảng Tiến",
     "Xã Cư Suê"
-   ]
-  },
-  "Xã Tam Giang": {
-   "Huyện Krông Năng": [
-    "Xã Ea Tam",
-    "Xã Tam Giang",
-    "Xã Cư Klông"
-   ]
-  },
-  "Xã Tân Tiến": {
-   "Huyện Krông Pắc": [
-    "Xã Tân Tiến",
-    "Xã Ea Uy",
-    "Xã Ea Yiêng"
-   ]
-  },
-  "Xã Vụ Bổn": {
-   "Huyện Krông Pắc": [
-    "Xã Vụ Bổn"
-   ]
-  },
-  "Xã Yang Mao": {
-   "Huyện Krông Bông": [
-    "Xã Cư Drăm",
-    "Xã Yang Mao"
-   ]
-  },
-  "Xã Đắk Liêng": {
-   "Huyện Lắk": [
-    "Xã Đắk Liêng",
-    "Xã Buôn Triết",
-    "Xã Buôn Tría"
-   ]
-  },
-  "Xã Đắk Phơi": {
-   "Huyện Lắk": [
-    "Xã Đắk Phơi",
-    "Xã Đắk Nuê"
    ]
   },
   "Phường Bình Kiến": {
@@ -680,40 +870,12 @@
     "Phường Hòa Hiệp Nam"
    ]
   },
-  "Phường Phú Yên": {
-   "Thành phố Tuy Hòa": [
-    "Phường Phú Thạnh",
-    "Phường Phú Đông",
-    "Phường Phú Lâm"
-   ],
-   "Huyện Tây Hòa": [
-    "Xã Hòa Bình 1"
-   ],
-   "Thị xã Đông Hòa": [
-    "Xã Hòa Thành",
-    "Phường Hòa Hiệp Bắc"
-   ]
-  },
   "Phường Sông Cầu": {
    "Thị xã Sông Cầu": [
     "Phường Xuân Phú",
     "Xã Xuân Thịnh",
     "Xã Xuân Phương",
     "Phường Xuân Yên"
-   ]
-  },
-  "Phường Tuy Hoà": {
-   "Thành phố Tuy Hòa": [
-    "Phường 1",
-    "Phường 2",
-    "Phường 9",
-    "Phường 4",
-    "Phường 5",
-    "Phường 7"
-   ],
-   "Huyện Phú Hòa": [
-    "Xã Hòa Trị",
-    "Xã Hòa An"
    ]
   },
   "Phường Xuân Đài": {
@@ -727,19 +889,6 @@
     "Phường Hòa Vinh",
     "Xã Hòa Tân Đông",
     "Phường Hòa Xuân Tây"
-   ]
-  },
-  "Xã Ea Bá": {
-   "Huyện Sông Hinh": [
-    "Xã Ea Bá",
-    "Xã Ea Bar"
-   ]
-  },
-  "Xã Ea Ly": {
-   "Huyện Sông Hinh": [
-    "Xã Ea Lâm",
-    "Xã Ea Bar",
-    "Xã Ea Ly"
    ]
   },
   "Xã Hoà Mỹ": {
@@ -778,36 +927,6 @@
     "Xã Hòa Trị"
    ]
   },
-  "Xã Phú Mỡ": {
-   "Huyện Đồng Xuân": [
-    "Xã Phú Mỡ",
-    "Xã Xuân Quang 1"
-   ]
-  },
-  "Xã Suối Trai": {
-   "Huyện Sơn Hòa": [
-    "Xã Ea Chà Rang",
-    "Xã Krông Pa",
-    "Xã Suối Trai"
-   ]
-  },
-  "Xã Sông Hinh": {
-   "Huyện Sông Hinh": [
-    "Thị trấn Hai Riêng",
-    "Xã Ea Bia",
-    "Xã Ea Trol",
-    "Xã Sông Hinh"
-   ]
-  },
-  "Xã Sơn Hoà": {
-   "Huyện Sơn Hòa": [
-    "Thị trấn Củng Sơn",
-    "Xã Sơn Phước",
-    "Xã Sơn Nguyên",
-    "Xã Suối Bạc",
-    "Xã Sơn Hà"
-   ]
-  },
   "Xã Sơn Thành": {
    "Huyện Tây Hòa": [
     "Xã Sơn Thành Tây",
@@ -829,13 +948,6 @@
     "Xã An Thọ"
    ]
   },
-  "Xã Tuy An Tây": {
-   "Huyện Tuy An": [
-    "Xã An Nghiệp",
-    "Xã An Xuân",
-    "Xã An Lĩnh"
-   ]
-  },
   "Xã Tuy An Đông": {
    "Huyện Tuy An": [
     "Xã An Ninh Tây",
@@ -851,44 +963,6 @@
     "Xã Hòa Tân Tây"
    ]
   },
-  "Xã Tây Sơn": {
-   "Huyện Sơn Hòa": [
-    "Xã Phước Tân",
-    "Xã Sơn Hội",
-    "Xã Cà Lúi"
-   ]
-  },
-  "Xã Vân Hoà": {
-   "Huyện Sơn Hòa": [
-    "Xã Sơn Định",
-    "Xã Sơn Long",
-    "Xã Sơn Xuân"
-   ]
-  },
-  "Xã Xuân Cảnh": {
-   "Thị xã Sông Cầu": [
-    "Xã Xuân Bình",
-    "Xã Xuân Cảnh"
-   ]
-  },
-  "Xã Xuân Lãnh": {
-   "Huyện Đồng Xuân": [
-    "Xã Đa Lộc",
-    "Xã Xuân Lãnh"
-   ]
-  },
-  "Xã Xuân Lộc": {
-   "Thị xã Sông Cầu": [
-    "Xã Xuân Hải",
-    "Xã Xuân Lộc"
-   ]
-  },
-  "Xã Xuân Phước": {
-   "Huyện Đồng Xuân": [
-    "Xã Xuân Quang 3",
-    "Xã Xuân Phước"
-   ]
-  },
   "Xã Xuân Thọ": {
    "Thị xã Sông Cầu": [
     "Xã Xuân Lâm",
@@ -901,23 +975,6 @@
     "Xã An Cư",
     "Xã An Hòa Hải",
     "Xã An Hiệp"
-   ]
-  },
-  "Xã Đồng Xuân": {
-   "Huyện Đồng Xuân": [
-    "Thị trấn La Hai",
-    "Xã Xuân Long",
-    "Xã Xuân Sơn Bắc",
-    "Xã Xuân Quang 2",
-    "Xã Xuân Sơn Nam"
-   ]
-  },
-  "Xã Đức Bình": {
-   "Huyện Sông Hinh": [
-    "Xã Đức Bình Tây",
-    "Xã Sơn Giang",
-    "Xã Đức Bình Đông",
-    "Xã Ea Bia"
    ]
   }
  },

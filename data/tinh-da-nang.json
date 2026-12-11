@@ -24,7 +24,8 @@
    "nhan": "Quảng Nam",
    "ten": "Quảng Nam cũ",
    "nhom": [
-    "N29B"
+    "N29B",
+    "N60B"
    ],
    "gia": "N29B"
   }
@@ -46,7 +47,11 @@
     "FGAME": 240000,
     "META F1": 330000,
     "SpeedX1": 350000,
-    "SpeedX1 F1": 380000
+    "SpeedX1 F1": 380000,
+    "TRIPLE GIGA AN TAM 7": 230000,
+    "TRIPLE SKY AN TAM 7": 249000,
+    "TRIPLE GIGA F1 AN TAM 7": 240000,
+    "TRIPLE META AN TAM 7": 349000
    },
    "phuong_xa": [
     "Đặc khu Hoàng Sa"
@@ -66,7 +71,11 @@
     "FGAME": 245000,
     "META F1": 340000,
     "SpeedX1": 350000,
-    "SpeedX1 F1": 380000
+    "SpeedX1 F1": 380000,
+    "TRIPLE GIGA AN TAM 7": 230000,
+    "TRIPLE SKY AN TAM 7": 249000,
+    "TRIPLE GIGA F1 AN TAM 7": 240000,
+    "TRIPLE META AN TAM 7": 349000
    },
    "phuong_xa": [
     "Phường An Hải",
@@ -101,7 +110,11 @@
     "FGAME": 240000,
     "META F1": 330000,
     "SpeedX1": 350000,
-    "SpeedX1 F1": 380000
+    "SpeedX1 F1": 380000,
+    "TRIPLE GIGA AN TAM 7": 230000,
+    "TRIPLE SKY AN TAM 7": 249000,
+    "TRIPLE GIGA F1 AN TAM 7": 240000,
+    "TRIPLE META AN TAM 7": 349000
    },
    "phuong_xa": [
     "Phường An Thắng",
@@ -118,24 +131,15 @@
     "Xã Avương",
     "Xã Bến Giằng",
     "Xã Bến Hiên",
-    "Xã Chiên Đàn",
-    "Xã Duy Nghĩa",
-    "Xã Duy Xuyên",
-    "Xã Gò Nổi",
     "Xã Hiệp Đức",
-    "Xã Hà Nha",
     "Xã Hùng Sơn",
     "Xã Khâm Đức",
     "Xã La Dêê",
     "Xã La Êê",
     "Xã Lãnh Ngọc",
     "Xã Nam Giang",
-    "Xã Nam Phước",
     "Xã Nam Trà My",
     "Xã Nông Sơn",
-    "Xã Núi Thành",
-    "Xã Phú Ninh",
-    "Xã Phú Thuận",
     "Xã Phước Chánh",
     "Xã Phước Hiệp",
     "Xã Phước Năng",
@@ -143,19 +147,11 @@
     "Xã Phước Trà",
     "Xã Quế Phước",
     "Xã Quế Sơn",
-    "Xã Quế Sơn Trung",
     "Xã Sông Kôn",
     "Xã Sông Vàng",
     "Xã Sơn Cẩm Hà",
-    "Xã Tam Anh",
     "Xã Tam Hải",
-    "Xã Tam Mỹ",
-    "Xã Tam Xuân",
-    "Xã Thu Bồn",
-    "Xã Thăng An",
-    "Xã Thăng Bình",
     "Xã Thăng Phú",
-    "Xã Thăng Trường",
     "Xã Thăng Điền",
     "Xã Thượng Đức",
     "Xã Thạnh Bình",
@@ -172,16 +168,57 @@
     "Xã Trà Đốc",
     "Xã Tân Hiệp",
     "Xã Tây Giang",
-    "Xã Tây Hồ",
     "Xã Việt An",
-    "Xã Vu Gia",
-    "Xã Xuân Phú",
-    "Xã Điện Bàn Tây",
     "Xã Đông Giang",
-    "Xã Đại Lộc",
     "Xã Đắc Pring",
     "Xã Đồng Dương",
     "Xã Đức Phú"
+   ]
+  },
+  "N60B": {
+   "ten": "Quảng Nam cũ",
+   "ma_bgf": "N60",
+   "tinh_cu": "Tỉnh Quảng Nam",
+   "gia": {
+    "SKY": 200000,
+    "SKY F1": 210000,
+    "SKY F2": 230000,
+    "COMBO GIGA V.VIP": 220000,
+    "COMBO SKY V.VIP": 239000,
+    "COMBO SKY F1 V.VIP": 249000,
+    "COMBO META V.VIP": 339000,
+    "FGAME": 240000,
+    "META F1": 330000,
+    "SpeedX1": 350000,
+    "SpeedX1 F1": 380000,
+    "TRIPLE GIGA AN TAM 7": 220000,
+    "TRIPLE SKY AN TAM 7": 239000,
+    "TRIPLE GIGA F1 AN TAM 7": 230000,
+    "TRIPLE META AN TAM 7": 339000
+   },
+   "phuong_xa": [
+    "Xã Chiên Đàn",
+    "Xã Duy Nghĩa",
+    "Xã Duy Xuyên",
+    "Xã Gò Nổi",
+    "Xã Hà Nha",
+    "Xã Nam Phước",
+    "Xã Núi Thành",
+    "Xã Phú Ninh",
+    "Xã Phú Thuận",
+    "Xã Quế Sơn Trung",
+    "Xã Tam Anh",
+    "Xã Tam Mỹ",
+    "Xã Tam Xuân",
+    "Xã Thu Bồn",
+    "Xã Thăng An",
+    "Xã Thăng Bình",
+    "Xã Thăng Trường",
+    "Xã Tây Hồ",
+    "Xã Vu Gia",
+    "Xã Xuân Phú",
+    "Xã Điện Bàn Tây",
+    "Xã Đại Lộc"
    ]
   }
  },
@@ -453,46 +490,11 @@
     "Xã Kà Dăng"
    ]
   },
-  "Xã Chiên Đàn": {
-   "Huyện Phú Ninh": [
-    "Thị trấn Phú Thịnh",
-    "Xã Tam Đàn",
-    "Xã Tam Thái"
-   ]
-  },
-  "Xã Duy Nghĩa": {
-   "Huyện Duy Xuyên": [
-    "Xã Duy Thành",
-    "Xã Duy Nghĩa",
-    "Xã Duy Hải"
-   ]
-  },
-  "Xã Duy Xuyên": {
-   "Huyện Duy Xuyên": [
-    "Xã Duy Trinh",
-    "Xã Duy Sơn",
-    "Xã Duy Trung"
-   ]
-  },
-  "Xã Gò Nổi": {
-   "Thị xã Điện Bàn": [
-    "Xã Điện Quang",
-    "Xã Điện Trung",
-    "Xã Điện Phong"
-   ]
-  },
   "Xã Hiệp Đức": {
    "Huyện Hiệp Đức": [
     "Xã Quế Tân",
     "Thị trấn Tân Bình",
     "Xã Quế Lưu"
-   ]
-  },
-  "Xã Hà Nha": {
-   "Huyện Đại Lộc": [
-    "Xã Đại Hồng",
-    "Xã Đại Đồng",
-    "Xã Đại Quang"
    ]
   },
   "Xã Hùng Sơn": {
@@ -534,13 +536,6 @@
     "Xã Chà Vàl"
    ]
   },
-  "Xã Nam Phước": {
-   "Huyện Duy Xuyên": [
-    "Thị trấn Nam Phước",
-    "Xã Duy Phước",
-    "Xã Duy Vinh"
-   ]
-  },
   "Xã Nam Trà My": {
    "Huyện Nam Trà My": [
     "Xã Trà Mai",
@@ -551,30 +546,6 @@
    "Huyện Quế Sơn": [
     "Thị trấn Trung Phước",
     "Xã Quế Lộc"
-   ]
-  },
-  "Xã Núi Thành": {
-   "Huyện Núi Thành": [
-    "Thị trấn Núi Thành",
-    "Xã Tam Hiệp",
-    "Xã Tam Giang",
-    "Xã Tam Quang",
-    "Xã Tam Nghĩa"
-   ]
-  },
-  "Xã Phú Ninh": {
-   "Huyện Phú Ninh": [
-    "Xã Tam Đại",
-    "Xã Tam Dân",
-    "Xã Tam Lãnh"
-   ]
-  },
-  "Xã Phú Thuận": {
-   "Huyện Đại Lộc": [
-    "Xã Đại Thạnh",
-    "Xã Đại Chánh",
-    "Xã Đại Tân",
-    "Xã Đại Thắng"
    ]
   },
   "Xã Phước Chánh": {
@@ -626,14 +597,6 @@
     "Xã Quế Minh"
    ]
   },
-  "Xã Quế Sơn Trung": {
-   "Huyện Quế Sơn": [
-    "Xã Quế Hiệp",
-    "Xã Quế Thuận",
-    "Xã Quế Mỹ",
-    "Xã Quế Châu"
-   ]
-  },
   "Xã Sông Kôn": {
    "Huyện Đông Giang": [
     "Xã Sông Kôn",
@@ -654,68 +617,15 @@
     "Xã Tiên Châu"
    ]
   },
-  "Xã Tam Anh": {
-   "Huyện Núi Thành": [
-    "Xã Tam Anh Bắc",
-    "Xã Tam Anh Nam",
-    "Xã Tam Hòa"
-   ]
-  },
   "Xã Tam Hải": {
    "Huyện Núi Thành": [
     "Xã Tam Hải"
-   ]
-  },
-  "Xã Tam Mỹ": {
-   "Huyện Núi Thành": [
-    "Xã Tam Mỹ Tây",
-    "Xã Tam Mỹ Đông",
-    "Xã Tam Trà"
-   ]
-  },
-  "Xã Tam Xuân": {
-   "Huyện Núi Thành": [
-    "Xã Tam Xuân I",
-    "Xã Tam Xuân II",
-    "Xã Tam Tiến"
-   ]
-  },
-  "Xã Thu Bồn": {
-   "Huyện Duy Xuyên": [
-    "Xã Duy Phú",
-    "Xã Duy Tân",
-    "Xã Duy Hòa",
-    "Xã Duy Châu"
-   ]
-  },
-  "Xã Thăng An": {
-   "Huyện Thăng Bình": [
-    "Xã Bình Dương",
-    "Xã Bình Giang",
-    "Xã Bình Triều",
-    "Xã Bình Đào",
-    "Xã Bình Minh"
-   ]
-  },
-  "Xã Thăng Bình": {
-   "Huyện Thăng Bình": [
-    "Thị trấn Hà Lam",
-    "Xã Bình Nguyên",
-    "Xã Bình Phục",
-    "Xã Bình Quý"
    ]
   },
   "Xã Thăng Phú": {
    "Huyện Thăng Bình": [
     "Xã Bình Phú",
     "Xã Bình Quế"
-   ]
-  },
-  "Xã Thăng Trường": {
-   "Huyện Thăng Bình": [
-    "Xã Bình Sa",
-    "Xã Bình Hải",
-    "Xã Bình Nam"
    ]
   },
   "Xã Thăng Điền": {
@@ -823,20 +733,174 @@
     "Xã Dang"
    ]
   },
-  "Xã Tây Hồ": {
-   "Huyện Phú Ninh": [
-    "Xã Tam Thành",
-    "Xã Tam An",
-    "Xã Tam Lộc",
-    "Xã Tam Phước"
-   ]
-  },
   "Xã Việt An": {
    "Huyện Hiệp Đức": [
     "Xã Quế Thọ",
     "Xã Bình Lâm",
     "Xã Thăng Phước",
     "Xã Bình Sơn"
+   ]
+  },
+  "Xã Đông Giang": {
+   "Huyện Đông Giang": [
+    "Thị Trấn Prao",
+    "Xã Tà Lu",
+    "Xã A Rooi",
+    "Xã Zà Hung"
+   ]
+  },
+  "Xã Đắc Pring": {
+   "Huyện Nam Giang": [
+    "Xã Đắc Pre",
+    "Xã Đắc Pring"
+   ]
+  },
+  "Xã Đồng Dương": {
+   "Huyện Thăng Bình": [
+    "Xã Bình Lãnh",
+    "Xã Bình Trị",
+    "Xã Bình Định"
+   ]
+  },
+  "Xã Đức Phú": {
+   "Huyện Núi Thành": [
+    "Xã Tam Sơn",
+    "Xã Tam Thạnh"
+   ]
+  },
+  "Xã Chiên Đàn": {
+   "Huyện Phú Ninh": [
+    "Thị trấn Phú Thịnh",
+    "Xã Tam Đàn",
+    "Xã Tam Thái"
+   ]
+  },
+  "Xã Duy Nghĩa": {
+   "Huyện Duy Xuyên": [
+    "Xã Duy Thành",
+    "Xã Duy Nghĩa",
+    "Xã Duy Hải"
+   ]
+  },
+  "Xã Duy Xuyên": {
+   "Huyện Duy Xuyên": [
+    "Xã Duy Trinh",
+    "Xã Duy Sơn",
+    "Xã Duy Trung"
+   ]
+  },
+  "Xã Gò Nổi": {
+   "Thị xã Điện Bàn": [
+    "Xã Điện Quang",
+    "Xã Điện Trung",
+    "Xã Điện Phong"
+   ]
+  },
+  "Xã Hà Nha": {
+   "Huyện Đại Lộc": [
+    "Xã Đại Hồng",
+    "Xã Đại Đồng",
+    "Xã Đại Quang"
+   ]
+  },
+  "Xã Nam Phước": {
+   "Huyện Duy Xuyên": [
+    "Thị trấn Nam Phước",
+    "Xã Duy Phước",
+    "Xã Duy Vinh"
+   ]
+  },
+  "Xã Núi Thành": {
+   "Huyện Núi Thành": [
+    "Thị trấn Núi Thành",
+    "Xã Tam Hiệp",
+    "Xã Tam Giang",
+    "Xã Tam Quang",
+    "Xã Tam Nghĩa"
+   ]
+  },
+  "Xã Phú Ninh": {
+   "Huyện Phú Ninh": [
+    "Xã Tam Đại",
+    "Xã Tam Dân",
+    "Xã Tam Lãnh"
+   ]
+  },
+  "Xã Phú Thuận": {
+   "Huyện Đại Lộc": [
+    "Xã Đại Thạnh",
+    "Xã Đại Chánh",
+    "Xã Đại Tân",
+    "Xã Đại Thắng"
+   ]
+  },
+  "Xã Quế Sơn Trung": {
+   "Huyện Quế Sơn": [
+    "Xã Quế Hiệp",
+    "Xã Quế Thuận",
+    "Xã Quế Mỹ",
+    "Xã Quế Châu"
+   ]
+  },
+  "Xã Tam Anh": {
+   "Huyện Núi Thành": [
+    "Xã Tam Anh Bắc",
+    "Xã Tam Anh Nam",
+    "Xã Tam Hòa"
+   ]
+  },
+  "Xã Tam Mỹ": {
+   "Huyện Núi Thành": [
+    "Xã Tam Mỹ Tây",
+    "Xã Tam Mỹ Đông",
+    "Xã Tam Trà"
+   ]
+  },
+  "Xã Tam Xuân": {
+   "Huyện Núi Thành": [
+    "Xã Tam Xuân I",
+    "Xã Tam Xuân II",
+    "Xã Tam Tiến"
+   ]
+  },
+  "Xã Thu Bồn": {
+   "Huyện Duy Xuyên": [
+    "Xã Duy Phú",
+    "Xã Duy Tân",
+    "Xã Duy Hòa",
+    "Xã Duy Châu"
+   ]
+  },
+  "Xã Thăng An": {
+   "Huyện Thăng Bình": [
+    "Xã Bình Dương",
+    "Xã Bình Giang",
+    "Xã Bình Triều",
+    "Xã Bình Đào",
+    "Xã Bình Minh"
+   ]
+  },
+  "Xã Thăng Bình": {
+   "Huyện Thăng Bình": [
+    "Thị trấn Hà Lam",
+    "Xã Bình Nguyên",
+    "Xã Bình Phục",
+    "Xã Bình Quý"
+   ]
+  },
+  "Xã Thăng Trường": {
+   "Huyện Thăng Bình": [
+    "Xã Bình Sa",
+    "Xã Bình Hải",
+    "Xã Bình Nam"
+   ]
+  },
+  "Xã Tây Hồ": {
+   "Huyện Phú Ninh": [
+    "Xã Tam Thành",
+    "Xã Tam An",
+    "Xã Tam Lộc",
+    "Xã Tam Phước"
    ]
   },
   "Xã Vu Gia": {
@@ -861,14 +925,6 @@
     "Xã Điện Phước"
    ]
   },
-  "Xã Đông Giang": {
-   "Huyện Đông Giang": [
-    "Thị Trấn Prao",
-    "Xã Tà Lu",
-    "Xã A Rooi",
-    "Xã Zà Hung"
-   ]
-  },
   "Xã Đại Lộc": {
    "Huyện Đại Lộc": [
     "Thị trấn Ái Nghĩa",
@@ -876,25 +932,6 @@
     "Xã Đại Hiệp",
     "Xã Đại An",
     "Xã Đại Hòa"
-   ]
-  },
-  "Xã Đắc Pring": {
-   "Huyện Nam Giang": [
-    "Xã Đắc Pre",
-    "Xã Đắc Pring"
-   ]
-  },
-  "Xã Đồng Dương": {
-   "Huyện Thăng Bình": [
-    "Xã Bình Lãnh",
-    "Xã Bình Trị",
-    "Xã Bình Định"
-   ]
-  },
-  "Xã Đức Phú": {
-   "Huyện Núi Thành": [
-    "Xã Tam Sơn",
-    "Xã Tam Thạnh"
    ]
   }
  },

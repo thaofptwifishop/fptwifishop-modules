@@ -16,7 +16,8 @@
    "ten": "Khánh Hòa cũ",
    "nhom": [
     "N22",
-    "N23"
+    "N23",
+    "N67"
    ],
    "gia": "N22"
   },
@@ -25,7 +26,8 @@
    "ten": "Ninh Thuận cũ",
    "nhom": [
     "N24",
-    "N25"
+    "N25",
+    "N66"
    ],
    "gia": "N24"
   }
@@ -47,44 +49,31 @@
     "FGAME": 240000,
     "META F1": 330000,
     "SpeedX1": 350000,
-    "SpeedX1 F1": 380000
+    "SpeedX1 F1": 380000,
+    "TRIPLE GIGA AN TAM 7": 230000,
+    "TRIPLE SKY AN TAM 7": 249000,
+    "TRIPLE GIGA F1 AN TAM 7": 240000,
+    "TRIPLE META AN TAM 7": 349000
    },
    "phuong_xa": [
     "Phường Ba Ngòi",
-    "Phường Bắc Cam Ranh",
     "Phường Cam Linh",
     "Phường Cam Ranh",
     "Phường Hoà Thắng",
-    "Phường Ninh Hoà",
     "Phường Tây Nha Trang",
     "Phường Đông Ninh Hoà",
     "Xã Bắc Khánh Vĩnh",
     "Xã Bắc Ninh Hoà",
     "Xã Cam An",
-    "Xã Cam Hiệp",
-    "Xã Cam Lâm",
     "Xã Diên Khánh",
-    "Xã Diên Lâm",
     "Xã Diên Lạc",
     "Xã Diên Thọ",
     "Xã Diên Điền",
-    "Xã Hoà Trí",
     "Xã Khánh Sơn",
-    "Xã Khánh Vĩnh",
-    "Xã Nam Cam Ranh",
-    "Xã Nam Khánh Vĩnh",
-    "Xã Nam Ninh Hoà",
-    "Xã Suối Dầu",
     "Xã Suối Hiệp",
-    "Xã Trung Khánh Vĩnh",
-    "Xã Tu Bông",
-    "Xã Tân Định",
     "Xã Tây Khánh Sơn",
-    "Xã Tây Khánh Vĩnh",
     "Xã Tây Ninh Hoà",
     "Xã Vạn Hưng",
-    "Xã Vạn Ninh",
-    "Xã Vạn Thắng",
     "Xã Đông Khánh Sơn",
     "Xã Đại Lãnh",
     "Đặc khu Trường Sa"
@@ -104,7 +93,11 @@
     "FGAME": 245000,
     "META F1": 340000,
     "SpeedX1": 350000,
-    "SpeedX1 F1": 380000
+    "SpeedX1 F1": 380000,
+    "TRIPLE GIGA AN TAM 7": 230000,
+    "TRIPLE SKY AN TAM 7": 249000,
+    "TRIPLE GIGA F1 AN TAM 7": 240000,
+    "TRIPLE META AN TAM 7": 349000
    },
    "phuong_xa": [
     "Phường Bắc Nha Trang",
@@ -126,7 +119,11 @@
     "META": 250000,
     "META F1": 270000,
     "SpeedX1": 350000,
-    "SpeedX1 F1": 380000
+    "SpeedX1 F1": 380000,
+    "TRIPLE GIGA AN TAM 7": 230000,
+    "TRIPLE SKY AN TAM 7": 249000,
+    "TRIPLE GIGA F1 AN TAM 7": 250000,
+    "TRIPLE META AN TAM 7": 349000
    },
    "phuong_xa": [
     "Phường Bảo An",
@@ -136,7 +133,6 @@
     "Xã Bác Ái Tây",
     "Xã Bác Ái Đông",
     "Xã Cà Ná",
-    "Xã Công Hải",
     "Xã Lâm Sơn",
     "Xã Mỹ Sơn",
     "Xã Ninh Hải",
@@ -166,12 +162,80 @@
     "META": 250000,
     "META F1": 270000,
     "SpeedX1": 350000,
-    "SpeedX1 F1": 380000
+    "SpeedX1 F1": 380000,
+    "TRIPLE GIGA AN TAM 7": 230000,
+    "TRIPLE SKY AN TAM 7": 249000,
+    "TRIPLE GIGA F1 AN TAM 7": 250000,
+    "TRIPLE META AN TAM 7": 349000
    },
    "phuong_xa": [
     "Phường Ninh Chử",
     "Phường Phan Rang",
     "Phường Đông Hải"
+   ]
+  },
+  "N67": {
+   "ten": "Khánh Hòa cũ",
+   "tinh_cu": "Tỉnh Khánh Hòa",
+   "gia": {
+    "SKY": 200000,
+    "SKY F1": 210000,
+    "SKY F2": 230000,
+    "COMBO GIGA V.VIP": 220000,
+    "COMBO SKY V.VIP": 239000,
+    "COMBO SKY F1 V.VIP": 249000,
+    "COMBO META V.VIP": 339000,
+    "FGAME": 240000,
+    "META F1": 330000,
+    "SpeedX1": 350000,
+    "SpeedX1 F1": 380000,
+    "TRIPLE GIGA AN TAM 7": 220000,
+    "TRIPLE SKY AN TAM 7": 239000,
+    "TRIPLE GIGA F1 AN TAM 7": 230000,
+    "TRIPLE META AN TAM 7": 339000
+   },
+   "phuong_xa": [
+    "Phường Bắc Cam Ranh",
+    "Phường Ninh Hoà",
+    "Xã Cam Hiệp",
+    "Xã Cam Lâm",
+    "Xã Diên Lâm",
+    "Xã Hoà Trí",
+    "Xã Khánh Vĩnh",
+    "Xã Nam Cam Ranh",
+    "Xã Nam Khánh Vĩnh",
+    "Xã Nam Ninh Hoà",
+    "Xã Suối Dầu",
+    "Xã Trung Khánh Vĩnh",
+    "Xã Tu Bông",
+    "Xã Tân Định",
+    "Xã Tây Khánh Vĩnh",
+    "Xã Vạn Ninh",
+    "Xã Vạn Thắng"
+   ]
+  },
+  "N66": {
+   "ten": "Ninh Thuận cũ",
+   "tinh_cu": "Tỉnh Ninh Thuận",
+   "gia": {
+    "SKY": 190000,
+    "SKY F1": 220000,
+    "COMBO GIGA V.VIP": 220000,
+    "COMBO SKY V.VIP": 239000,
+    "COMBO SKY F1 V.VIP": 259000,
+    "COMBO META V.VIP": 339000,
+    "FGAME": 250000,
+    "META": 250000,
+    "META F1": 270000,
+    "SpeedX1": 350000,
+    "SpeedX1 F1": 380000,
+    "TRIPLE GIGA AN TAM 7": 230000,
+    "TRIPLE SKY AN TAM 7": 249000,
+    "TRIPLE GIGA F1 AN TAM 7": 240000,
+    "TRIPLE META AN TAM 7": 349000
+   },
+   "phuong_xa": [
+    "Xã Công Hải"
    ]
   }
  },
@@ -232,13 +296,6 @@
     "Xã Cam Phước Đông"
    ]
   },
-  "Phường Bắc Cam Ranh": {
-   "Thành phố Cam Ranh": [
-    "Phường Cam Nghĩa",
-    "Phường Cam Phúc Bắc",
-    "Xã Cam Thành Nam"
-   ]
-  },
   "Phường Cam Linh": {
    "Thành phố Cam Ranh": [
     "Phường Cam Thuận",
@@ -258,14 +315,6 @@
     "Xã Ninh Phú",
     "Phường Ninh Giang",
     "Phường Ninh Hà"
-   ]
-  },
-  "Phường Ninh Hoà": {
-   "Thị xã Ninh Hòa": [
-    "Phường Ninh Hiệp",
-    "Xã Ninh Đông",
-    "Phường Ninh Đa",
-    "Xã Ninh Phụng"
    ]
   },
   "Phường Tây Nha Trang": {
@@ -306,42 +355,11 @@
     "Xã Cam An Nam"
    ]
   },
-  "Xã Cam Hiệp": {
-   "Huyện Cam Lâm": [
-    "Xã Cam Tân",
-    "Xã Cam Hòa",
-    "Xã Sơn Tân",
-    "Xã Cam Hiệp Bắc",
-    "Xã Cam Hiệp Nam",
-    "Xã Suối Tân"
-   ]
-  },
-  "Xã Cam Lâm": {
-   "Huyện Cam Lâm": [
-    "Xã Cam Tân",
-    "Xã Cam Hòa",
-    "Xã Cam Hải Đông",
-    "Xã Cam Hải Tây",
-    "Xã Cam Hiệp Bắc",
-    "Thị trấn Cam Đức",
-    "Xã Cam Hiệp Nam",
-    "Xã Cam Thành Bắc",
-    "Xã Cam An Bắc",
-    "Xã Cam An Nam",
-    "Xã Suối Tân"
-   ]
-  },
   "Xã Diên Khánh": {
    "Huyện Diên Khánh": [
     "Thị trấn Diên Khánh",
     "Xã Diên Toàn",
     "Xã Diên An"
-   ]
-  },
-  "Xã Diên Lâm": {
-   "Huyện Diên Khánh": [
-    "Xã Diên Lâm",
-    "Xã Xuân Đồng"
    ]
   },
   "Xã Diên Lạc": {
@@ -365,57 +383,11 @@
     "Xã Diên Phú"
    ]
   },
-  "Xã Hoà Trí": {
-   "Thị xã Ninh Hòa": [
-    "Xã Ninh Thượng",
-    "Xã Ninh Trung",
-    "Xã Ninh Thân"
-   ]
-  },
   "Xã Khánh Sơn": {
    "Huyện Khánh Sơn": [
     "Thị trấn Tô Hạp",
     "Xã Sơn Hiệp",
     "Xã Sơn Bình"
-   ]
-  },
-  "Xã Khánh Vĩnh": {
-   "Huyện Khánh Vĩnh": [
-    "Thị trấn Khánh Vĩnh",
-    "Xã Sông Cầu",
-    "Xã Khánh Phú"
-   ]
-  },
-  "Xã Nam Cam Ranh": {
-   "Thành phố Cam Ranh": [
-    "Xã Cam Thịnh Tây",
-    "Xã Cam Thịnh Đông",
-    "Xã Cam Lập",
-    "Xã Cam Bình"
-   ]
-  },
-  "Xã Nam Khánh Vĩnh": {
-   "Huyện Khánh Vĩnh": [
-    "Xã Cầu Bà",
-    "Xã Liên Sang",
-    "Xã Khánh Thành",
-    "Xã Sơn Thái"
-   ]
-  },
-  "Xã Nam Ninh Hoà": {
-   "Thị xã Ninh Hòa": [
-    "Xã Ninh Tân",
-    "Xã Ninh Hưng",
-    "Xã Ninh Lộc",
-    "Xã Ninh Ích"
-   ]
-  },
-  "Xã Suối Dầu": {
-   "Huyện Cam Lâm": [
-    "Xã Cam Tân",
-    "Xã Cam Hòa",
-    "Xã Suối Cát",
-    "Xã Suối Tân"
    ]
   },
   "Xã Suối Hiệp": {
@@ -425,37 +397,10 @@
     "Xã Suối Tiên"
    ]
   },
-  "Xã Trung Khánh Vĩnh": {
-   "Huyện Khánh Vĩnh": [
-    "Xã Khánh Hiệp",
-    "Xã Khánh Trung"
-   ]
-  },
-  "Xã Tu Bông": {
-   "Huyện Vạn Ninh": [
-    "Xã Vạn Phước",
-    "Xã Vạn Long",
-    "Xã Vạn Khánh"
-   ]
-  },
-  "Xã Tân Định": {
-   "Thị xã Ninh Hòa": [
-    "Xã Ninh Xuân",
-    "Xã Ninh Bình",
-    "Xã Ninh Quang"
-   ]
-  },
   "Xã Tây Khánh Sơn": {
    "Huyện Khánh Sơn": [
     "Xã Thành Sơn",
     "Xã Sơn Lâm"
-   ]
-  },
-  "Xã Tây Khánh Vĩnh": {
-   "Huyện Khánh Vĩnh": [
-    "Xã Khánh Thượng",
-    "Xã Khánh Nam",
-    "Xã Giang Ly"
    ]
   },
   "Xã Tây Ninh Hoà": {
@@ -468,19 +413,6 @@
    "Huyện Vạn Ninh": [
     "Xã Xuân Sơn",
     "Xã Vạn Hưng"
-   ]
-  },
-  "Xã Vạn Ninh": {
-   "Huyện Vạn Ninh": [
-    "Thị trấn Vạn Giã",
-    "Xã Vạn Phú",
-    "Xã Vạn Lương"
-   ]
-  },
-  "Xã Vạn Thắng": {
-   "Huyện Vạn Ninh": [
-    "Xã Vạn Bình",
-    "Xã Vạn Thắng"
    ]
   },
   "Xã Đông Khánh Sơn": {
@@ -577,12 +509,6 @@
    "Huyện Thuận Nam": [
     "Xã Phước Diêm",
     "Xã Cà Ná"
-   ]
-  },
-  "Xã Công Hải": {
-   "Huyện Thuận Bắc": [
-    "Xã Phước Chiến",
-    "Xã Công Hải"
    ]
   },
   "Xã Lâm Sơn": {
@@ -701,6 +627,144 @@
     "Phường Mỹ Đông",
     "Phường Mỹ Bình",
     "Phường Mỹ Hải"
+   ]
+  },
+  "Phường Bắc Cam Ranh": {
+   "Thành phố Cam Ranh": [
+    "Phường Cam Nghĩa",
+    "Phường Cam Phúc Bắc",
+    "Xã Cam Thành Nam"
+   ]
+  },
+  "Phường Ninh Hoà": {
+   "Thị xã Ninh Hòa": [
+    "Phường Ninh Hiệp",
+    "Xã Ninh Đông",
+    "Phường Ninh Đa",
+    "Xã Ninh Phụng"
+   ]
+  },
+  "Xã Cam Hiệp": {
+   "Huyện Cam Lâm": [
+    "Xã Cam Tân",
+    "Xã Cam Hòa",
+    "Xã Sơn Tân",
+    "Xã Cam Hiệp Bắc",
+    "Xã Cam Hiệp Nam",
+    "Xã Suối Tân"
+   ]
+  },
+  "Xã Cam Lâm": {
+   "Huyện Cam Lâm": [
+    "Xã Cam Tân",
+    "Xã Cam Hòa",
+    "Xã Cam Hải Đông",
+    "Xã Cam Hải Tây",
+    "Xã Cam Hiệp Bắc",
+    "Thị trấn Cam Đức",
+    "Xã Cam Hiệp Nam",
+    "Xã Cam Thành Bắc",
+    "Xã Cam An Bắc",
+    "Xã Cam An Nam",
+    "Xã Suối Tân"
+   ]
+  },
+  "Xã Diên Lâm": {
+   "Huyện Diên Khánh": [
+    "Xã Diên Lâm",
+    "Xã Xuân Đồng"
+   ]
+  },
+  "Xã Hoà Trí": {
+   "Thị xã Ninh Hòa": [
+    "Xã Ninh Thượng",
+    "Xã Ninh Trung",
+    "Xã Ninh Thân"
+   ]
+  },
+  "Xã Khánh Vĩnh": {
+   "Huyện Khánh Vĩnh": [
+    "Thị trấn Khánh Vĩnh",
+    "Xã Sông Cầu",
+    "Xã Khánh Phú"
+   ]
+  },
+  "Xã Nam Cam Ranh": {
+   "Thành phố Cam Ranh": [
+    "Xã Cam Thịnh Tây",
+    "Xã Cam Thịnh Đông",
+    "Xã Cam Lập",
+    "Xã Cam Bình"
+   ]
+  },
+  "Xã Nam Khánh Vĩnh": {
+   "Huyện Khánh Vĩnh": [
+    "Xã Cầu Bà",
+    "Xã Liên Sang",
+    "Xã Khánh Thành",
+    "Xã Sơn Thái"
+   ]
+  },
+  "Xã Nam Ninh Hoà": {
+   "Thị xã Ninh Hòa": [
+    "Xã Ninh Tân",
+    "Xã Ninh Hưng",
+    "Xã Ninh Lộc",
+    "Xã Ninh Ích"
+   ]
+  },
+  "Xã Suối Dầu": {
+   "Huyện Cam Lâm": [
+    "Xã Cam Tân",
+    "Xã Cam Hòa",
+    "Xã Suối Cát",
+    "Xã Suối Tân"
+   ]
+  },
+  "Xã Trung Khánh Vĩnh": {
+   "Huyện Khánh Vĩnh": [
+    "Xã Khánh Hiệp",
+    "Xã Khánh Trung"
+   ]
+  },
+  "Xã Tu Bông": {
+   "Huyện Vạn Ninh": [
+    "Xã Vạn Phước",
+    "Xã Vạn Long",
+    "Xã Vạn Khánh"
+   ]
+  },
+  "Xã Tân Định": {
+   "Thị xã Ninh Hòa": [
+    "Xã Ninh Xuân",
+    "Xã Ninh Bình",
+    "Xã Ninh Quang"
+   ]
+  },
+  "Xã Tây Khánh Vĩnh": {
+   "Huyện Khánh Vĩnh": [
+    "Xã Khánh Thượng",
+    "Xã Khánh Nam",
+    "Xã Giang Ly"
+   ]
+  },
+  "Xã Vạn Ninh": {
+   "Huyện Vạn Ninh": [
+    "Thị trấn Vạn Giã",
+    "Xã Vạn Phú",
+    "Xã Vạn Lương"
+   ]
+  },
+  "Xã Vạn Thắng": {
+   "Huyện Vạn Ninh": [
+    "Xã Vạn Bình",
+    "Xã Vạn Thắng"
+   ]
+  },
+  "Xã Công Hải": {
+   "Huyện Thuận Bắc": [
+    "Xã Phước Chiến",
+    "Xã Công Hải"
    ]
   }
  },

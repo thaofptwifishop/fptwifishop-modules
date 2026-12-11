@@ -68,7 +68,7 @@ regions = ('<ul class="cam-price__regions">%s</ul>' % ''.join(
         ' cam-price__region--js-on' if i == VD else '', ','.join(v['nhom']), v['gia'], E(v['ten']), E(v['nhan'])) for i, v in enumerate(V))) if V else ''
 where = D['ten'] + (' - khu vực ' + V[VD]['ten'] if V else '')
 cards = ''.join(card(i, c) for i, c in enumerate(A['the']))
-notes = ''.join('<p class="cam-price__note ws1Des">%s</p>' % fill(n) for n in A['notes'])
+notes = ''.join('<p class="cam-price__note ws1Des">%s</p>' % fill(n) for n in A.get('notes_rieng', {}).get(D['slug'], A['notes']))
 
 body = ('<div class="cam-price" data-code="%s" data-value="%s"><div class="cam-price__container ws1DefaultWidth">'
         '<div class="cam-price__head"><span class="cam-price__eyebrow allowedit">%s</span><h2 class="cam-price__title ws1Name">%s</h2><p class="cam-price__sub ws1Des">%s</p></div>'

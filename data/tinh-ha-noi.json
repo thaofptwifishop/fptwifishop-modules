@@ -29,7 +29,11 @@
     "SpeedX1": 350000,
     "SpeedX1 F1": 380000,
     "COMBO SPEEDX1 V.VIP": 369000,
-    "COMBO SPEEDX1 F1 V.VIP": 399000
+    "COMBO SPEEDX1 F1 V.VIP": 399000,
+    "TRIPLE GIGA AN TAM 7": 230000,
+    "TRIPLE SKY AN TAM 7": 249000,
+    "TRIPLE GIGA F1 AN TAM 7": 250000,
+    "TRIPLE META AN TAM 7": 349000
    },
    "phuong_xa": [
     "Phường Chương Mỹ",
@@ -128,7 +132,10 @@
     "SpeedX1": 350000,
     "SpeedX1 F1": 380000,
     "COMBO SPEEDX1 V.VIP": 369000,
-    "COMBO SPEEDX1 F1 V.VIP": 399000
+    "COMBO SPEEDX1 F1 V.VIP": 399000,
+    "TRIPLE GIGA AN TAM 7": 255000,
+    "TRIPLE SKY AN TAM 7": 289000,
+    "TRIPLE META AN TAM 7": 389000
    },
    "phuong_xa": [
     "Phường Ba Đình",

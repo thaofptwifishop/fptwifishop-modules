@@ -33,7 +33,8 @@
    "nhan": "Đắk Nông",
    "ten": "Đắk Nông cũ",
    "nhom": [
-    "N28"
+    "N28",
+    "N62"
    ],
    "gia": "N28"
   }
@@ -55,7 +56,11 @@
     "META": 250000,
     "META F1": 270000,
     "SpeedX1": 350000,
-    "SpeedX1 F1": 380000
+    "SpeedX1 F1": 380000,
+    "TRIPLE GIGA AN TAM 7": 230000,
+    "TRIPLE SKY AN TAM 7": 249000,
+    "TRIPLE GIGA F1 AN TAM 7": 250000,
+    "TRIPLE META AN TAM 7": 349000
    },
    "phuong_xa": [
     "Phường 2 Bảo Lộc",
@@ -120,7 +125,11 @@
     "META": 250000,
     "META F1": 270000,
     "SpeedX1": 350000,
-    "SpeedX1 F1": 380000
+    "SpeedX1 F1": 380000,
+    "TRIPLE GIGA AN TAM 7": 230000,
+    "TRIPLE SKY AN TAM 7": 249000,
+    "TRIPLE GIGA F1 AN TAM 7": 250000,
+    "TRIPLE META AN TAM 7": 349000
    },
    "phuong_xa": [
     "Phường 1 Bảo Lộc",
@@ -145,7 +154,11 @@
     "META": 250000,
     "META F1": 270000,
     "SpeedX1": 350000,
-    "SpeedX1 F1": 380000
+    "SpeedX1 F1": 380000,
+    "TRIPLE GIGA AN TAM 7": 230000,
+    "TRIPLE SKY AN TAM 7": 249000,
+    "TRIPLE GIGA F1 AN TAM 7": 250000,
+    "TRIPLE META AN TAM 7": 349000
    },
    "phuong_xa": [
     "Phường Mũi Né",
@@ -204,7 +217,11 @@
     "META": 250000,
     "META F1": 270000,
     "SpeedX1": 350000,
-    "SpeedX1 F1": 380000
+    "SpeedX1 F1": 380000,
+    "TRIPLE GIGA AN TAM 7": 230000,
+    "TRIPLE SKY AN TAM 7": 249000,
+    "TRIPLE GIGA F1 AN TAM 7": 250000,
+    "TRIPLE META AN TAM 7": 349000
    },
    "phuong_xa": [
     "Phường Bình Thuận",
@@ -229,16 +246,18 @@
     "FGAME": 240000,
     "META F1": 330000,
     "SpeedX1": 350000,
-    "SpeedX1 F1": 380000
+    "SpeedX1 F1": 380000,
+    "TRIPLE GIGA AN TAM 7": 230000,
+    "TRIPLE SKY AN TAM 7": 249000,
+    "TRIPLE GIGA F1 AN TAM 7": 240000,
+    "TRIPLE META AN TAM 7": 349000
    },
    "phuong_xa": [
     "Phường Bắc Gia Nghĩa",
     "Phường Nam Gia Nghĩa",
     "Phường Đông Gia Nghĩa",
-    "Xã Cư Jút",
     "Xã Kiến Đức",
     "Xã Krông Nô",
-    "Xã Nam Dong",
     "Xã Nam Đà",
     "Xã Nhân Cơ",
     "Xã Nâm Nung",
@@ -249,16 +268,41 @@
     "Xã Quảng Trực",
     "Xã Quảng Tân",
     "Xã Quảng Tín",
-    "Xã Thuận An",
     "Xã Thuận Hạnh",
     "Xã Trường Xuân",
     "Xã Tuy Đức",
     "Xã Tà Đùng",
+    "Xã Đức An"
+   ]
+  },
+  "N62": {
+   "ten": "Đắk Nông cũ",
+   "tinh_cu": "Tỉnh Đắk Nông",
+   "gia": {
+    "SKY": 200000,
+    "SKY F1": 210000,
+    "SKY F2": 230000,
+    "COMBO GIGA V.VIP": 220000,
+    "COMBO SKY V.VIP": 239000,
+    "COMBO SKY F1 V.VIP": 249000,
+    "COMBO META V.VIP": 339000,
+    "FGAME": 240000,
+    "META F1": 330000,
+    "SpeedX1": 350000,
+    "SpeedX1 F1": 380000,
+    "TRIPLE GIGA AN TAM 7": 220000,
+    "TRIPLE SKY AN TAM 7": 239000,
+    "TRIPLE GIGA F1 AN TAM 7": 230000,
+    "TRIPLE META AN TAM 7": 339000
+   },
+   "phuong_xa": [
+    "Xã Cư Jút",
+    "Xã Nam Dong",
+    "Xã Thuận An",
     "Xã Đắk Mil",
     "Xã Đắk Song",
     "Xã Đắk Sắk",
     "Xã Đắk Wil",
-    "Xã Đức An",
     "Xã Đức Lập"
    ]
   }
@@ -947,14 +991,6 @@
     "Xã Đắk Nia"
    ]
   },
-  "Xã Cư Jút": {
-   "Huyện Cư Jút": [
-    "Thị trấn Ea T'Ling",
-    "Xã Tâm Thắng",
-    "Xã Cư Knia",
-    "Xã Trúc Sơn"
-   ]
-  },
   "Xã Kiến Đức": {
    "Huyện Đắk R'Lấp": [
     "Thị trấn Kiến Đức",
@@ -968,12 +1004,6 @@
     "Thị trấn Đắk Mâm",
     "Xã Tân Thành",
     "Xã Đắk Drô"
-   ]
-  },
-  "Xã Nam Dong": {
-   "Huyện Cư Jút": [
-    "Xã Nam Dong",
-    "Xã Đắk D'rông"
    ]
   },
   "Xã Nam Đà": {
@@ -1038,12 +1068,6 @@
     "Xã Đắk Ru"
    ]
   },
-  "Xã Thuận An": {
-   "Huyện Đắk Mil": [
-    "Xã Đắk Lao",
-    "Xã Thuận An"
-   ]
-  },
   "Xã Thuận Hạnh": {
    "Huyện Đắk Song": [
     "Xã Thuận Hà",
@@ -1067,6 +1091,33 @@
    "Huyện Đăk Glong": [
     "Xã Đắk R'Măng",
     "Xã Đắk Som"
+   ]
+  },
+  "Xã Đức An": {
+   "Huyện Đắk Song": [
+    "Thị trấn Đức An",
+    "Xã Nam Bình",
+    "Xã Đắk N'Drung"
+   ]
+  },
+  "Xã Cư Jút": {
+   "Huyện Cư Jút": [
+    "Thị trấn Ea T'Ling",
+    "Xã Tâm Thắng",
+    "Xã Cư Knia",
+    "Xã Trúc Sơn"
+   ]
+  },
+  "Xã Nam Dong": {
+   "Huyện Cư Jút": [
+    "Xã Nam Dong",
+    "Xã Đắk D'rông"
+   ]
+  },
+  "Xã Thuận An": {
+   "Huyện Đắk Mil": [
+    "Xã Đắk Lao",
+    "Xã Thuận An"
    ]
   },
   "Xã Đắk Mil": {
@@ -1095,13 +1146,6 @@
    "Huyện Cư Jút": [
     "Xã Đắk Wil",
     "Xã Ea Pô"
-   ]
-  },
-  "Xã Đức An": {
-   "Huyện Đắk Song": [
-    "Thị trấn Đức An",
-    "Xã Nam Bình",
-    "Xã Đắk N'Drung"
    ]
   },
   "Xã Đức Lập": {
