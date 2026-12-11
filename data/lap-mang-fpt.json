@@ -21,7 +21,14 @@
   "Sky An Tâm 7 - IQ4S (từ 2 cam)": "SKY AN TAM 7 2CAM",
   "Sky An Tâm 7 - Play4 (từ 2 cam)": "SKY AN TAM 7 2CAM",
   "Super300 Biz": "Super 300 BIZ",
-  "Super300 Biz Plus": "Super 300 BIZ Plus"
+  "Super300 Biz Plus": "Super 300 BIZ Plus",
+  "Triple Giga An Tâm 7 - Play4 (1 cam)": "TRIPLE GIGA AN TAM 7",
+  "Triple Sky An Tâm 7 - Play4 (1 cam)": "TRIPLE SKY AN TAM 7",
+  "Triple Giga F1 An Tâm 7 - Play4 (1 cam)": "TRIPLE GIGA F1 AN TAM 7",
+  "Triple Meta An Tâm 7 - IQ4S (1 cam)": "TRIPLE META AN TAM 7"
  },
- "khong_nguon": ["Combo Lux 500 V.VIP", "Combo Lux 800 V.VIP"]
+ "khong_nguon": [
+  "Combo Lux 500 V.VIP",
+  "Combo Lux 800 V.VIP"
+ ]
 }

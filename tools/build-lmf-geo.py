@@ -129,6 +129,7 @@ var CARDS = [
 { card: '.cop47-price__card', name: '.cop47-price__name', price: '.cop47-price__price', unit: '.cop47-price__unit', btn: '.cop47-price__btn-reg', note: 'data-cop47-note', form: 'data-cop47-form' },
 { card: '.cop42-price__card, .cop42-price__more', name: '.cop42-price__name', price: '.cop42-price__amount', unit: '.cop42-price__unit', btn: '.cop42-price__btn', call: '.cop42-price__call' },
 { card: '.cam-price__card', name: '.cam-price__name', price: '.cam-price__amount', unit: '.cam-price__unit', btn: '.cam-price__btn', call: '.cam-price__call' },
+{ card: '.tri-price__card', name: '.tri-price__name', price: '.tri-price__amount', unit: '.tri-price__unit', btn: '.tri-price__btn', call: '.tri-price__call' },
 { card: '.bai__pkg', name: '.bai__pkg-name', price: '.bai__pkg-price', tail: '/tháng' }
 ];
 var store = new WeakMap();

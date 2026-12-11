@@ -1,0 +1,87 @@
+{
+ "root": "tri-price",
+ "out": "m6-triple",
+ "goicuoc": "Gói Triple tặng camera",
+ "eyebrow": "Internet + Truyền hình + Camera",
+ "title": "Gói Triple FPT: Internet, truyền hình FPT Play và camera trong 1 gói",
+ "sub": "Đăng ký gói Triple FPT: internet tốc độ cao, xem gần 120 kênh truyền hình trên FPT Play và tặng 1 camera AI (trong nhà Play4 hoặc ngoài trời IQ4S). Cước tháng đã gồm gói lưu trữ Cloud An Tâm 7 ngày.",
+ "speed": "1 Gbps / 300 Mbps",
+ "feats": [
+  "FPT Play App gần 120 kênh truyền hình, giải trí",
+  "Gói lưu trữ Cloud An Tâm 7 ngày"
+ ],
+ "the": [
+  {
+   "ma": "TRIPLE GIGA AN TAM 7",
+   "ten": "Triple Giga An Tâm 7 - Play4 (1 cam)",
+   "dt": "Modem Wi-Fi 6 & tặng 1 camera trong nhà Play4",
+   "speed": "300 Mbps / 300 Mbps",
+   "feats": [
+    "FPT Play App gần 120 kênh truyền hình, giải trí",
+    "Gói lưu trữ Cloud An Tâm 7 ngày"
+   ],
+   "img": [
+    "/Files/224/triple-giga-an-tam-7-play4.webp",
+    "Triple Giga An Tâm 7 Play4 - internet, truyền hình FPT Play và camera trong nhà",
+    880,
+    635
+   ]
+  },
+  {
+   "ma": "TRIPLE SKY AN TAM 7",
+   "ten": "Triple Sky An Tâm 7 - Play4 (1 cam)",
+   "dt": "Modem Wi-Fi 6 & tặng 1 camera trong nhà Play4",
+   "speed": "1 Gbps / 300 Mbps",
+   "feats": [
+    "FPT Play App gần 120 kênh truyền hình, giải trí",
+    "Gói lưu trữ Cloud An Tâm 7 ngày"
+   ],
+   "img": [
+    "/Files/224/triple-sky-an-tam-7-play4.webp",
+    "Triple Sky An Tâm 7 Play4 - internet 1 Gbps, truyền hình FPT Play và camera trong nhà",
+    880,
+    635
+   ]
+  },
+  {
+   "ma": "TRIPLE GIGA F1 AN TAM 7",
+   "ten": "Triple Giga F1 An Tâm 7 - Play4 (1 cam)",
+   "dt": "Modem Wi-Fi 6 + 1 WiFi Mesh & tặng 1 camera trong nhà Play4",
+   "speed": "300 Mbps / 300 Mbps",
+   "feats": [
+    "FPT Play V.VIP: xem Ngoại Hạng Anh, FA Cup trên 2 thiết bị",
+    "Gói lưu trữ Cloud An Tâm 7 ngày"
+   ],
+   "img": [
+    "/Files/224/triple-giga-f1-an-tam-7-play4.webp",
+    "Triple Giga F1 An Tâm 7 Play4 - internet kèm Mesh, FPT Play V.VIP và camera trong nhà",
+    880,
+    635
+   ]
+  },
+  {
+   "ma": "TRIPLE META AN TAM 7",
+   "ten": "Triple Meta An Tâm 7 - IQ4S (1 cam)",
+   "dt": "Modem Wi-Fi 6 & tặng 1 camera ngoài trời IQ4S",
+   "speed": "1 Gbps / 1 Gbps",
+   "feats": [
+    "FPT Play V.VIP: xem Ngoại Hạng Anh, FA Cup trên 2 thiết bị",
+    "Gói lưu trữ Cloud An Tâm 7 ngày"
+   ],
+   "img": [
+    "/Files/224/triple-meta-an-tam-7-iq4s.webp",
+    "Triple Meta An Tâm 7 IQ4S - internet 1 Gbps, FPT Play V.VIP và camera ngoài trời",
+    880,
+    635
+   ]
+  }
+ ],
+ "notes": [
+  "Gói Triple trả cước hằng tháng, giá đã gồm VAT và khác nhau theo tỉnh, phường/xã. Chọn nơi bạn ở ở đầu bảng giá để xem đúng giá.",
+  "Khi đăng ký chỉ đóng phí hoà mạng 300.000đ, công lắp đặt không tính phí, không đặt cọc, cước trả sau từng tháng. Giá và ưu đãi áp dụng theo khu vực và chương trình tại thời điểm đăng ký, gọi hoặc nhắn Zalo 0933 000 870 để được xác nhận."
+ ],
+ "dst": "modules/lap-mang-fpt/triple_copN.html",
+ "mac_dinh": "N12",
+ "bo_vung": true,
+ "bo_where": true
+}

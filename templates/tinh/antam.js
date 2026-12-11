@@ -101,6 +101,8 @@
     var nm = card.querySelector('.cam-price__name'), r = resolve(card, '.cam-price__p', st);
     var plan = (nm ? nm.textContent.replace(/\s+/g, ' ').trim() : 'Sky An Tâm 7') + (r.v ? ' - ' + money(r.v) + '/tháng' : '');
     var area = place(st);
+    var lg = document.querySelector('.lmfgeo__place'), la = card.querySelector('.cam-price__amount');
+    if (lg && lg.textContent.trim()) { area = lg.textContent.trim(); plan = (nm ? nm.textContent.replace(/\s+/g, ' ').trim() : '') + (la && /\d/.test(la.textContent) ? ' - ' + la.textContent.trim() + '/tháng' : ''); }
     var g = p.querySelector('[data-formname="goicuoc"]'), t = p.querySelector('[data-formname="tinhthanh"]');
     if (g) { g.value = plan; }
     if (t) { t.value = area; }
