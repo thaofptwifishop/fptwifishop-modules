@@ -28,6 +28,7 @@ const sl = ms => new Promise(r => setTimeout(r, ms));
 const bo = s => s.normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/đ/g, 'd').replace(/Đ/g, 'D');
 const slug = s => bo(s).toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 const nw = s => bo(s).replace(/[’‘ʼ`´]/g, "'").toLowerCase().replace(/\s+/g, ' ').trim();
+const nk = s => nw(s).replace(/^(phuong|xa|dac khu|thi tran) /, ''); // Phuong X = Xa X (bang /bang-gia-fpt doi khi khac tien to fpt.vn)
 const k = v => v == null ? '-' : (typeof v === 'string' ? (v[0] === '~' ? '~' + (+v.slice(1) / 1000) : v) : String(v / 1000));
 const rd = f => { try { return JSON.parse(fs.readFileSync(f, 'utf8')) } catch (e) { return null } };
 const wr = (f, o) => fs.writeFileSync(f, JSON.stringify(o));
@@ -98,7 +99,7 @@ function docBgf(t) {
   }
   t.replace(/class="bgf__prov[^"]*" data-code="([^"]+)" data-value="([^"]*)"/g, (_, s, g) => { prov[s] = g });
   t.replace(/class="bgf__over[^"]*" data-code="([^"]+)" data-value="([^"]+)">([^<]*)</g, (_, s, g, txt) => {
-    dec(txt).split(';').forEach(w => { if (w.trim()) (over[s] = over[s] || {})[nw(w)] = g });
+    dec(txt).split(';').forEach(w => { if (w.trim()) { (over[s] = over[s] || {})[nw(w)] = g; (over[s]['~' + nk(w)] = over[s]['~' + nk(w)] || g) } });
   });
   return { C, prov, over };
 }
@@ -123,7 +124,7 @@ function baoCao(dsSlug, B) {
     const gom = {}, tq = {}; let bq = 0;
     if (!mac) L.push(st.tinh + ': KHONG THAY tinh tren /bang-gia-fpt (ma ' + sb + ')');
     for (const n of ds) {
-      const a = st.W[n].g, g = ov[nw(n)] || mac;
+      const a = st.W[n].g, g = (ov[nw(n)] || ov['~' + nk(n)] || mac);
       for (const ma of new Set(Object.keys(a).concat(Object.keys(B.C)))) {
         if (ma[0] === '+' || !B.C[ma] || !Object.values(MAP).concat('SKY F3').includes(ma)) continue;
         const va = a[ma], [vb, src] = bang(B.C, ma, g, mac);
@@ -137,7 +138,7 @@ function baoCao(dsSlug, B) {
       }
     }
     const nhomG = {};
-    ds.forEach(n => { const g = ov[nw(n)] || mac; (nhomG[g] = nhomG[g] || []).push(n) });
+    ds.forEach(n => { const g = (ov[nw(n)] || ov['~' + nk(n)] || mac); (nhomG[g] = nhomG[g] || []).push(n) });
     const ks = Object.keys(gom);
     const head = st.tinh + ' (' + sg + ', nhom ' + mac + ', ' + ds.length + '/' + Object.keys(st.W).length + ' phuong/xa, quet ' + st.ngay + ')';
     if (!ks.length) { tongOk++; L.push(head + ': KHOP' + (bq ? ' (bo qua ' + bq + ' lech da biet)' : '') + (loi.length ? ' | chua quet duoc ' + loi.length : '')) }

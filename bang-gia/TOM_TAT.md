@@ -1,18 +1,15 @@
-# BẢNG GIÁ /bang-gia-fpt – tóm tắt (cập nhật 13/12/2026 15:10)
+# BẢNG GIÁ /bang-gia-fpt – tóm tắt (cập nhật 13/12/2026 15:45)
 
 ---- COPY VÀO CHAT MỚI ----
-kết nối repo. Đọc bang-gia/TOM_TAT.md mục "VIỆC KẾ TIẾP" (đợt quét 13/12). Làm 4 việc đã chốt: kiểm fpt.vn mục A+B, rồi sửa /bang-gia-fpt mục C+D, gửi mình bảng trước→sau trước khi lưu.
+kết nối repo. Đọc bang-gia/TOM_TAT.md. Mình đã quét xong (quet-gia/ket-qua-gia), đọc BAO-CAO.txt + BAO-CAO-TRIPLE.txt, gửi mình bảng trước→sau trước khi lưu.
 ---- HẾT ----
 
 Gắn thư mục Mac: "viet bai tin tuc" (báo cáo quét ở `quet-gia/ket-qua-gia/`, file tải tạm ở `tam/`).
 
-## VIỆC KẾ TIẾP – đợt quét 13/12 (Thao chốt 15:07)
-Quét: Thao chạy `quet-gia.js` + `quet-triple.js` trên Mac (QUY_TRINH_GIA.md mục "QUÉT GIÁ TRÊN MAC"). Đọc `ket-qua-gia/BAO-CAO.txt`, `BAO-CAO-TRIPLE.txt`; cần danh sách phường thì đọc `<tinh>.json`/`<tinh>.triple.json` bằng script nhỏ. Giá thường 33/34 khớp (đã bỏ qua: An Tâm 7 bảng trống, Giga lẻ ngưng bán, Hoàng Sa, ĐN Sky F3 ~ – xem tools/quet-gia-bo-qua.json).
-A. KIỂM fpt.vn – Khánh Hòa: Xã Công Hải (N66) API lệch gần hết (Sky 190→200, Sky F1 220→210, FGAME 250→240, Meta F1 270→330, Meta 250→không bán, Combo Sky F1 259→249, Combo Meta F1 359→349, An Tâm…); Xã Bác Ái + Phước Hà (N24) API có Sky F2 230, bảng "-".
-B. KIỂM link AM (fpt.vn/sale/thaodd3-16) 1–2 tỉnh: Triple API rẻ hơn bảng đúng 10k cả 4 gói ở 12 tỉnh: Bắc Ninh, Phú Thọ, An Giang, Vĩnh Long, Đồng Tháp, Thái Nguyên, Cần Thơ, Tuyên Quang, Cao Bằng, Lạng Sơn, Lào Cai, Cà Mau (vd N44: 230/249/250/349 → 220/239/240/339; miền Tây Giga F1 260→250). Đúng → sửa cả 12 (hỏi Thao trước).
-C. Đồng Nai: chuyển Xã Nhơn Trạch, Trảng Bom, Trị An từ N6 sang N63 (Triple 230/260 như N63; giá thường 2 nhóm giống nhau) – Thao đồng ý.
-D. HCM N15 (Xã Thạnh An): TRIPLE GIGA F1 AN TAM 7 250→260 – Thao đồng ý.
-Sau khi lưu: đồng bộ giá (trang tỉnh / tin tức / /lap-mang-fpt) như QUY_TRINH_GIA.md; ghi 1 dòng KE_HOACH.md; xoá mục đã xong.
+## VIỆC KẾ TIẾP
+- Đợt quét 13/12 đã xử lý xong (xem KE_HOACH 13/12 15:40). Báo cáo làm lại: giá thường + Triple 34/34 khớp.
+- Lần sau: Thao chạy `quet-gia.js` / `quet-triple.js` trên Mac → Claude đọc BAO-CAO*.txt.
+- Chờ Thao: m2-an-tam ở 12 trang tỉnh (Bắc Ninh, Phú Thọ, An Giang, Vĩnh Long, Đồng Tháp, Thái Nguyên, Cần Thơ, Tuyên Quang, Cao Bằng, Lạng Sơn, Lào Cai, Cà Mau) lệch repo chỉ ở code JS (popup lấy tên khu vực từ /lap-mang-fpt), giá không đổi → chưa dán; 2 bài HCM (lap-mang-fpt-tang-camera, tong-dai-camera-fpt) build-bai muốn đổi An Tâm 205→230k = trái "Gọi báo giá" → chưa dán.
 - Còn (cũ): ảnh + tính năng 5 thẻ An Tâm 7 chờ Thao gửi ảnh → __bgf('card',...). Cà Mau 62 xã + Trà Vinh 3 xã API giá lạ (10/12) = giữ giá cũ.
 
 ## TRIPLE tặng cam (11/12)

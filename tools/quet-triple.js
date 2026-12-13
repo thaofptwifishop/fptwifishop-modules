@@ -25,6 +25,7 @@ const sl = ms => new Promise(r => setTimeout(r, ms));
 const bo = s => s.normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/đ/g, 'd').replace(/Đ/g, 'D');
 const slug = s => bo(s).toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 const nw = s => bo(s).replace(/[’‘ʼ`´]/g, "'").toLowerCase().replace(/\s+/g, ' ').trim();
+const nk = s => nw(s).replace(/^(phuong|xa|dac khu|thi tran) /, ''); // Phuong X = Xa X (bang /bang-gia-fpt doi khi khac tien to fpt.vn)
 const k = v => v == null ? '-' : String(v / 1000);
 const rd = f => { try { return JSON.parse(fs.readFileSync(f, 'utf8')) } catch (e) { return null } };
 const wr = (f, o) => fs.writeFileSync(f, JSON.stringify(o));
@@ -105,7 +106,7 @@ function docBgf(t) {
   }
   t.replace(/class="bgf__prov[^"]*" data-code="([^"]+)" data-value="([^"]*)"/g, (_, s, g) => { prov[s] = g });
   t.replace(/class="bgf__over[^"]*" data-code="([^"]+)" data-value="([^"]+)">([^<]*)</g, (_, s, g, txt) => {
-    dec(txt).split(';').forEach(w => { if (w.trim()) (over[s] = over[s] || {})[nw(w)] = g });
+    dec(txt).split(';').forEach(w => { if (w.trim()) { (over[s] = over[s] || {})[nw(w)] = g; (over[s]['~' + nk(w)] = over[s]['~' + nk(w)] || g) } });
   });
   return { C, prov, over };
 }
@@ -126,9 +127,9 @@ function baoCao(dsSlug, B) {
     const ds = Object.keys(st.W).filter(n => st.W[n].g), loi = Object.keys(st.W).filter(n => !st.W[n].g);
     const ten = n => n.split('#')[0];
     const gom = {}, nhomG = {}; let bq = 0;
-    ds.forEach(n => { const g = ov[nw(ten(n))] || mac; (nhomG[g] = nhomG[g] || []).push(n) });
+    ds.forEach(n => { const g = (ov[nw(ten(n))] || ov['~' + nk(ten(n))] || mac); (nhomG[g] = nhomG[g] || []).push(n) });
     for (const n of ds) {
-      const a = st.W[n].g, g = ov[nw(ten(n))] || mac;
+      const a = st.W[n].g, g = (ov[nw(ten(n))] || ov['~' + nk(ten(n))] || mac);
       for (const ma of st.goi) {
         const va = a[ma], vb = bang(B.C, ma, g, mac);
         if (va === vb || (va == null && (vb == null || vb === '-'))) continue;
