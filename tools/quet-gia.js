@@ -111,8 +111,15 @@ function bang(C, ma, g, mac) {
   return [undefined];
 }
 
+const bqKhop = (x, sg, ma, vb, na, n, loai) => (x.loai || 'thuong') !== 'ca-hai' && (x.loai || 'thuong') !== loai ? false :
+  (x.tinh === '*' || [].concat(x.tinh).includes(sg)) && (x.goi === '*' || [].concat(x.goi).includes(ma)) &&
+  (!x.bang_trong || vb == null || vb === '-') &&
+  (x.api == null || (typeof x.api === 'object' ? x.api[ma] == null || x.api[ma] === na : x.api === na)) &&
+  (!x.phuong || x.phuong.map(nw).includes(nw(n)));
+const bqTen = (x, i) => '#' + (i + 1) + ' ' + (x.ghi_chu || '').split(/[:(;]/)[0].trim().slice(0, 40);
+
 function baoCao(dsSlug, B) {
-  const BQ = rd(path.join(__dirname, 'quet-gia-bo-qua.json')) || [];
+  const BQ = rd(path.join(__dirname, 'quet-gia-bo-qua.json')) || [], BQT = {};
   const L = ['BAO CAO QUET GIA ' + new Date().toLocaleString('vi-VN'), 'Don vi: nghin dong. Dong lech: <nhom> [phuong/xa]: goi bang → api (bang = /bang-gia-fpt, api = fpt.vn, - = khong ban/chua co gia, ~ = suy tu An Tam 7). ⚠ = lech >= 20k hoac chi 1 phan nhom -> kiem tren trang fpt.vn truoc khi sua.', ''];
   let tongOk = 0;
   for (const sg of dsSlug) {
@@ -121,7 +128,7 @@ function baoCao(dsSlug, B) {
     const sb = SLUG_BGF[sg] || sg, mac = B.prov[sb], ov = B.over[sb] || {};
     const ds = Object.keys(st.W).filter(n => st.W[n].g);
     const loi = Object.keys(st.W).filter(n => !st.W[n].g);
-    const gom = {}, tq = {}; let bq = 0;
+    const gom = {}, tq = {}; let bq = 0; const bqT = {};
     if (!mac) L.push(st.tinh + ': KHONG THAY tinh tren /bang-gia-fpt (ma ' + sb + ')');
     for (const n of ds) {
       const a = st.W[n].g, g = (ov[nw(n)] || ov['~' + nk(n)] || mac);
@@ -132,7 +139,7 @@ function baoCao(dsSlug, B) {
         if (na === vb || (va == null && (vb == null || vb === '-'))) continue;
         if (va == null && ma === 'SKY F3') continue;
         if (va == null && src === 'all') { (tq[ma] = tq[ma] || new Set()).add(n); continue }
-        if (BQ.some(x => (x.tinh === '*' || [].concat(x.tinh).includes(sg)) && (x.goi === '*' || [].concat(x.goi).includes(ma)) && (!x.bang_trong || vb == null || vb === '-') && (x.api == null || x.api === na) && (!x.phuong || x.phuong.map(nw).includes(nw(n))))) { bq++; continue }
+        { const i = BQ.findIndex(x => bqKhop(x, sg, ma, vb, na, n, 'thuong')); if (i >= 0) { bq++; bqT[i] = (bqT[i] || 0) + 1; BQT[i] = (BQT[i] || 0) + 1; continue } }
         const key = [g, ma, k(vb), k(va)].join('|');
         (gom[key] = gom[key] || []).push(n);
       }
@@ -156,6 +163,7 @@ function baoCao(dsSlug, B) {
     const tk = Object.keys(tq);
     if (tk.length) L.push('   (tham khao) goi gia toan quoc ma API khong co o tinh nay: ' + tk.map(m => m + (tq[m].size < ds.length ? ' ' + tq[m].size + '/' + ds.length : '')).join(', '));
     if (loi.length) L.push('   chua quet duoc: ' + loi.slice(0, 10).join(', ') + (loi.length > 10 ? '…' : ''));
+    if (bq) L.push('   bo qua theo quy tac: ' + Object.keys(bqT).map(i => bqTen(BQ[i], +i) + ': ' + bqT[i]).join('; '));
     if (tr) {
       const doi = {};
       Object.keys(st.W).forEach(n => {
@@ -167,6 +175,8 @@ function baoCao(dsSlug, B) {
       if (dk.length || them.length || mat.length) L.push('   so voi lan quet ' + (tr.ngay || '?') + ': ' + dk.map(x => x + ' (' + doi[x] + ')').join('; ') + (them.length ? ' | phuong moi: ' + them.join(', ') : '') + (mat.length ? ' | mat phuong: ' + mat.join(', ') : ''));
     }
   }
+  const khongTrung = BQ.map((x, i) => [x, i]).filter(([x, i]) => !BQT[i] && ((x.loai || 'thuong') === 'thuong' || x.loai === 'ca-hai') && (x.tinh === '*' || [].concat(x.tinh).some(t => dsSlug.includes(t))));
+  if (khongTrung.length) L.push('', 'Quy tac bo qua KHONG trung dong nao (co the fpt.vn da sua gia hoac gia API da doi khac gia ghim -> xem lai, xoa quy tac neu het can): ' + khongTrung.map(([x, i]) => bqTen(x, i)).join('; '));
   L.push('', 'Tong: ' + dsSlug.length + ' tinh, khop ' + tongOk + ', lech ' + (dsSlug.length - tongOk) + '.');
   const txt = L.join('\n') + '\n';
   fs.writeFileSync(path.join(OUT, 'BAO-CAO.txt'), txt);

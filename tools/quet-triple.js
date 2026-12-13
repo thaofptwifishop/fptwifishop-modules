@@ -116,8 +116,15 @@ function bang(C, ma, g, mac) {
   return undefined;
 }
 
+const bqKhop = (x, sg, ma, vb, na, n, loai) => (x.loai || 'thuong') !== 'ca-hai' && (x.loai || 'thuong') !== loai ? false :
+  (x.tinh === '*' || [].concat(x.tinh).includes(sg)) && (x.goi === '*' || [].concat(x.goi).includes(ma)) &&
+  (!x.bang_trong || vb == null || vb === '-') &&
+  (x.api == null || (typeof x.api === 'object' ? x.api[ma] == null || x.api[ma] === na : x.api === na)) &&
+  (!x.phuong || x.phuong.map(nw).includes(nw(n)));
+const bqTen = (x, i) => '#' + (i + 1) + ' ' + (x.ghi_chu || '').split(/[:(;]/)[0].trim().slice(0, 40);
+
 function baoCao(dsSlug, B) {
-  const BQ = rd(path.join(__dirname, 'quet-gia-bo-qua.json')) || [];
+  const BQ = rd(path.join(__dirname, 'quet-gia-bo-qua.json')) || [], BQT = {};
   const L = ['BAO CAO QUET GIA TRIPLE ' + new Date().toLocaleString('vi-VN'), 'Don vi: nghin dong. Dong lech: <nhom> [phuong/xa]: goi bang → api (bang = /bang-gia-fpt, api = fpt.vn gia link AM, - = khong ban/chua co gia). ⚠ = lech >= 20k hoac chi 1 phan nhom.', ''];
   let ok = 0;
   for (const sg of dsSlug) {
@@ -126,14 +133,14 @@ function baoCao(dsSlug, B) {
     const sb = SLUG_BGF[sg] || sg, mac = B.prov[sb], ov = B.over[sb] || {};
     const ds = Object.keys(st.W).filter(n => st.W[n].g), loi = Object.keys(st.W).filter(n => !st.W[n].g);
     const ten = n => n.split('#')[0];
-    const gom = {}, nhomG = {}; let bq = 0;
+    const gom = {}, nhomG = {}; let bq = 0; const bqT = {};
     ds.forEach(n => { const g = (ov[nw(ten(n))] || ov['~' + nk(ten(n))] || mac); (nhomG[g] = nhomG[g] || []).push(n) });
     for (const n of ds) {
       const a = st.W[n].g, g = (ov[nw(ten(n))] || ov['~' + nk(ten(n))] || mac);
       for (const ma of st.goi) {
         const va = a[ma], vb = bang(B.C, ma, g, mac);
         if (va === vb || (va == null && (vb == null || vb === '-'))) continue;
-        if (BQ.some(x => (x.tinh === '*' || [].concat(x.tinh).includes(sg)) && (x.goi === '*' || [].concat(x.goi).includes(ma)) && (!x.bang_trong || vb == null || vb === '-') && (x.api == null || x.api === va) && (!x.phuong || x.phuong.map(nw).includes(nw(ten(n)))))) { bq++; continue }
+        { const i = BQ.findIndex(x => bqKhop(x, sg, ma, vb, va, ten(n), 'triple')); if (i >= 0) { bq++; bqT[i] = (bqT[i] || 0) + 1; BQT[i] = (BQT[i] || 0) + 1; continue } }
         const key = g + '|' + ma + '|' + k(vb) + '|' + k(va);
         (gom[key] = gom[key] || []).push(n);
       }
@@ -156,6 +163,7 @@ function baoCao(dsSlug, B) {
     if (loi.length) L.push('   chua quet duoc: ' + loi.slice(0, 10).map(ten).join(', ') + (loi.length > 10 ? '…' : ''));
     const ct = [...new Set(ds.map(n => st.W[n].ct).filter(Boolean))];
     if (ct.length > 1) L.push('   (tham khao) nhieu chuong trinh: ' + ct.join(' | '));
+    if (bq) L.push('   bo qua theo quy tac: ' + Object.keys(bqT).map(i => bqTen(BQ[i], +i) + ': ' + bqT[i]).join('; '));
     if (tr) {
       const doi = {};
       Object.keys(st.W).forEach(n => {
@@ -166,6 +174,8 @@ function baoCao(dsSlug, B) {
       if (dk.length) L.push('   so voi lan quet ' + (tr.ngay || '?') + ': ' + dk.map(x => x + ' (' + doi[x] + ')').join('; '));
     }
   }
+  const khongTrung = BQ.map((x, i) => [x, i]).filter(([x, i]) => !BQT[i] && ((x.loai || 'thuong') === 'triple' || x.loai === 'ca-hai') && (x.tinh === '*' || [].concat(x.tinh).some(t => dsSlug.includes(t))));
+  if (khongTrung.length) L.push('', 'Quy tac bo qua KHONG trung dong nao (co the fpt.vn da sua gia hoac gia API da doi khac gia ghim -> xem lai, xoa quy tac neu het can): ' + khongTrung.map(([x, i]) => bqTen(x, i)).join('; '));
   L.push('', 'Tong: ' + dsSlug.length + ' tinh, khop ' + ok + ', lech ' + (dsSlug.length - ok) + '.');
   const txt = L.join('\n') + '\n';
   fs.writeFileSync(path.join(OUT, 'BAO-CAO-TRIPLE.txt'), txt);

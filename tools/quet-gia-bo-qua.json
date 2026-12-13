@@ -1,67 +1,7 @@
 [
- {
-  "tinh": "ho-chi-minh",
-  "goi": "*",
-  "phuong": [
-   "Phường An Phú",
-   "Phường Bình Cơ",
-   "Phường Bình Dương",
-   "Phường Bình Hòa",
-   "Phường Bến Cát",
-   "Phường Chánh Hiệp",
-   "Phường Chánh Phú Hòa",
-   "Phường Dĩ An",
-   "Phường Hòa Lợi",
-   "Phường Long Nguyên",
-   "Phường Lái Thiêu",
-   "Phường Phú An",
-   "Phường Phú Lợi",
-   "Phường Thuận An",
-   "Phường Thuận Giao",
-   "Phường Thới Hòa",
-   "Phường Thủ Dầu Một",
-   "Phường Tân Hiệp",
-   "Phường Tân Khánh",
-   "Phường Tân Uyên",
-   "Phường Tân Đông Hiệp",
-   "Phường Tây Nam",
-   "Phường Vĩnh Tân",
-   "Phường Đông Hòa"
-  ],
-  "ghi_chu": "N57 cu (24 phuong BD cu): API 265k, trang fpt.vn 195k -> theo trang, da bo N57 (10/12)"
- },
- {
-  "tinh": "*",
-  "goi": [
-   "SKY AN TAM 7",
-   "SKY AN TAM 7 2CAM",
-   "SKY F1 AN TAM 7",
-   "SKY F2 AN TAM 7",
-   "SKY F3 AN TAM 7"
-  ],
-  "bang_trong": true,
-  "ghi_chu": "Sky An Tam 7 o tinh bang de trong: giu Goi bao gia (Thao 11/12, 13/12); API gia le/la"
- },
- {
-  "tinh": "dong-nai",
-  "goi": "SKY F3",
-  "ghi_chu": "SKY F3 ~ suy tu An Tam 7 API la (Thao 13/12)"
- },
- {
-  "tinh": "*",
-  "goi": [
-   "GIGA",
-   "GIGA F1"
-  ],
-  "bang_trong": true,
-  "ghi_chu": "Giga le da ngung ban: API con gia nhung khong ban duoc (Thao 13/12)"
- },
- {
-  "tinh": "da-nang",
-  "goi": "*",
-  "phuong": [
-   "Đặc khu Hoàng Sa"
-  ],
-  "ghi_chu": "Hoang Sa: bo qua (Thao 13/12)"
- }
+  {"tinh": "ho-chi-minh", "goi": "*", "phuong": ["Phường An Phú", "Phường Bình Cơ", "Phường Bình Dương", "Phường Bình Hòa", "Phường Bến Cát", "Phường Chánh Hiệp", "Phường Chánh Phú Hòa", "Phường Dĩ An", "Phường Hòa Lợi", "Phường Long Nguyên", "Phường Lái Thiêu", "Phường Phú An", "Phường Phú Lợi", "Phường Thuận An", "Phường Thuận Giao", "Phường Thới Hòa", "Phường Thủ Dầu Một", "Phường Tân Hiệp", "Phường Tân Khánh", "Phường Tân Uyên", "Phường Tân Đông Hiệp", "Phường Tây Nam", "Phường Vĩnh Tân", "Phường Đông Hòa"], "ghi_chu": "N57 cu (24 phuong BD cu): API 265k, trang fpt.vn 195k -> theo trang, da bo N57 (10/12); ghim gia API 13/12", "api": {"SKY": 265000, "META": 345000, "GIGA": 255000, "GIGA F1": 275000, "SKY F1": 285000, "SKY F2": 305000, "SKY F3": 335000, "META F1": 365000, "FGAME": 315000, "COMBO GIGA V.VIP": 220000, "COMBO SKY V.VIP": 239000, "COMBO SKY F1 V.VIP": 269000, "COMBO META V.VIP": 339000, "COMBO META F1 V.VIP": 369000, "LUX 500": 800000, "SpeedX2": 999000, "SpeedX2 PRO": 1099000, "SpeedX10": 1599000, "SpeedX10 PRO": 1699000, "SKY AN TAM 7": 230000, "SKY AN TAM 7 2CAM": 245000, "SKY F1 AN TAM 7": 260000, "SKY F2 AN TAM 7": 290000, "SKY F3 AN TAM 7": 320000, "Super 300 BIZ": 450000, "Super 300 BIZ Plus": 750000, "Super 500 BIZ": 1400000, "Super 500 BIZ Plus": 1700000, "Super 600 BIZ": 2500000, "Super 600 BIZ Plus": 2800000, "Super 800 BIZ": 3400000, "Super 800 BIZ Plus": 3800000}, "loai": "thuong"},
+  {"tinh": "*", "goi": ["SKY AN TAM 7", "SKY AN TAM 7 2CAM", "SKY F1 AN TAM 7", "SKY F2 AN TAM 7", "SKY F3 AN TAM 7"], "bang_trong": true, "ghi_chu": "Sky An Tam 7 o tinh bang de trong: giu Goi bao gia (Thao 11/12, 13/12); API gia le/la", "loai": "thuong"},
+  {"tinh": "dong-nai", "goi": "SKY F3", "ghi_chu": "SKY F3 ~ suy tu An Tam 7 API la (Thao 13/12); ghim ~304,5k 13/12", "api": 304500, "loai": "thuong"},
+  {"tinh": "*", "goi": ["GIGA", "GIGA F1"], "bang_trong": true, "ghi_chu": "Giga le da ngung ban: API con gia nhung khong ban duoc (Thao 13/12)", "loai": "thuong"},
+  {"tinh": "da-nang", "goi": "*", "phuong": ["Đặc khu Hoàng Sa"], "ghi_chu": "Hoang Sa: bo qua (Thao 13/12)", "loai": "thuong"}
 ]

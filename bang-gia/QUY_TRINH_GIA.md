@@ -51,6 +51,7 @@ Thư mục Mac: `Desktop/viet bai tin tuc/quet-gia/` (bản sao `tools/quet-gia.
 - Kết quả: `ket-qua-gia/<tinh>.json` (đủ giá mọi phường), `<tinh>.truoc.json` (lần trước), `ket-qua-gia/BAO-CAO.txt` (chỉ chỗ lệch với /bang-gia-fpt + đổi so với lần trước).
 - Claude: CHỈ đọc BAO-CAO.txt (qua thư mục Mac). Dòng ⚠ → kiểm trang fpt.vn (__qg) trước. Cần danh sách phường để sửa nhóm → đọc <tinh>.json bằng script nhỏ, không in cả file. Rồi __bgf như cũ → bảng trước/sau → Thao đồng ý → __bgfSave → đồng bộ giá.
 - Lệch đã biết, không báo lại: `quet-gia-bo-qua.json` ({tinh, goi hoặc "*", api?, phuong?, ghi_chu}). Claude thêm khi Thao chốt "theo trang, bỏ qua". Sửa script → nhớ chép lại bản mới vào thư mục Mac.
+  - Từ 13/12: quy tắc theo phường/gói phải GHIM giá API (`api`: số, hoặc {gói: giá} cho goi "*") → API đổi giá thì báo lệch lại. `loai`: thuong | triple | ca-hai (mặc định thuong; quet-triple chỉ dùng triple/ca-hai). Báo cáo ghi "bo qua theo quy tac: #n …: số dòng" và cuối báo cáo liệt kê quy tắc KHÔNG trúng dòng nào → xem lại, xoá nếu hết cần. Quy tắc bang_trong (Sky An Tâm 7, Giga lẻ) không ghim: ô bảng trống, giá API không dùng.
 - Tuỳ chọn: `--bao-cao` (làm lại báo cáo, không quét), `--lai` (quét lại từ đầu), `--song 2` (số lần gọi cùng lúc, 1–4), `--nguon bgf.html`.
 - Gói Triple: `node quet-triple.js "Tỉnh"` / `--tat-ca` (tự lấy CSRF + cookie từ fpt.vn/shop, SaleTeamId 31 = giá AM) → `ket-qua-gia/<tinh>.triple.json` + `BAO-CAO-TRIPLE.txt`. Thử 13/12: Quảng Ninh khớp; HCM lệch N15 Triple Giga F1 250→260. api-triple-fptvn.js (trình duyệt) chỉ còn dự phòng.
 
