@@ -45,7 +45,16 @@ Nhóm phường/xã riêng: ô TRỐNG = lấy giá nhóm tỉnh (vd Vũng Tàu 
 await __ghSwap('cop422','modules/bang-gia-fpt/m1-bang-gia_copN.html','<SHA>',{blob:'8 ký tự',dry:1}) → bỏ dry để dán (chỉ thay <style> + <script>, tự đổi copN, tự lưu). Sau đó tải lại trình sửa.
 KHÔNG dùng __ghPut cho trang này (đè mất giá Thao nhập). Bản lưu dự phòng trước khi dán: localStorage '__bgf_bak_0212' (trình duyệt Claude).
 
-## QUÉT BẰNG API (từ 09/12 tối – thay __qg, dùng cách này)
+## QUÉT GIÁ TRÊN MAC – Thao tự chạy (từ 13/12, cách CHÍNH)
+Thư mục Mac: `Desktop/viet bai tin tuc/quet-gia/` (bản sao `tools/quet-gia.js` + `tools/quet-gia-bo-qua.json`). Node có sẵn trên Mac.
+- Thao: mở Terminal → `cd ~/Desktop/"viet bai tin tuc"/quet-gia` → `node quet-gia.js "Phú Thọ"` (nhiều tỉnh: thêm tên; cả 34 tỉnh: `node quet-gia.js --tat-ca`, ~1,5–2 giờ). Ngắt giữa chừng → chạy lại lệnh, quét tiếp. Xong nhắn "đã quét xong".
+- Kết quả: `ket-qua-gia/<tinh>.json` (đủ giá mọi phường), `<tinh>.truoc.json` (lần trước), `ket-qua-gia/BAO-CAO.txt` (chỉ chỗ lệch với /bang-gia-fpt + đổi so với lần trước).
+- Claude: CHỈ đọc BAO-CAO.txt (qua thư mục Mac). Dòng ⚠ → kiểm trang fpt.vn (__qg) trước. Cần danh sách phường để sửa nhóm → đọc <tinh>.json bằng script nhỏ, không in cả file. Rồi __bgf như cũ → bảng trước/sau → Thao đồng ý → __bgfSave → đồng bộ giá.
+- Lệch đã biết, không báo lại: `quet-gia-bo-qua.json` ({tinh, goi hoặc "*", api?, phuong?, ghi_chu}). Claude thêm khi Thao chốt "theo trang, bỏ qua". Sửa script → nhớ chép lại bản mới vào thư mục Mac.
+- Tuỳ chọn: `--bao-cao` (làm lại báo cáo, không quét), `--lai` (quét lại từ đầu), `--song 2` (số lần gọi cùng lúc, 1–4), `--nguon bgf.html`.
+- Gói Triple vẫn quét bằng trình duyệt (api-triple-fptvn.js) – cần mã CSRF của trang.
+
+## QUÉT BẰNG API TRONG TRÌNH DUYỆT (09/12 – dự phòng)
 Trình duyệt Claude mở https://fpt.vn/internet/ca-nhan, nạp: c=await (await fetch('https://raw.githubusercontent.com/thaofptwifishop/fptwifishop-modules/<SHA>/tools/api-gia-fptvn.js')).text(); eval(c)
 1. `await __ag.run('Tên tỉnh như fpt.vn')` → chạy nền, MỌI phường + xã (không cần xã mẫu), nghỉ 1s/lần, tự thử lại, checkpoint localStorage `__ag_<Tỉnh>` (dừng giữa chừng → run lại quét tiếp).
 2. Chờ ≈ số phường/xã × 1,2 giây (148 ≈ 3 phút) → `s=__ag.status(); s.busy?s:[s.xong,s.loi,__ag.bang()]` (1 lệnh, bảng gọn, nhóm 2+ chỉ in gói khác nhóm 1).

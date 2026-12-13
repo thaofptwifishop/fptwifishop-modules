@@ -1,0 +1,33 @@
+[
+ {
+  "tinh": "ho-chi-minh",
+  "goi": "*",
+  "phuong": [
+   "Phường An Phú",
+   "Phường Bình Cơ",
+   "Phường Bình Dương",
+   "Phường Bình Hòa",
+   "Phường Bến Cát",
+   "Phường Chánh Hiệp",
+   "Phường Chánh Phú Hòa",
+   "Phường Dĩ An",
+   "Phường Hòa Lợi",
+   "Phường Long Nguyên",
+   "Phường Lái Thiêu",
+   "Phường Phú An",
+   "Phường Phú Lợi",
+   "Phường Thuận An",
+   "Phường Thuận Giao",
+   "Phường Thới Hòa",
+   "Phường Thủ Dầu Một",
+   "Phường Tân Hiệp",
+   "Phường Tân Khánh",
+   "Phường Tân Uyên",
+   "Phường Tân Đông Hiệp",
+   "Phường Tây Nam",
+   "Phường Vĩnh Tân",
+   "Phường Đông Hòa"
+  ],
+  "ghi_chu": "N57 cu (24 phuong BD cu): API 265k, trang fpt.vn 195k -> theo trang, da bo N57 (10/12)"
+ }
+]
