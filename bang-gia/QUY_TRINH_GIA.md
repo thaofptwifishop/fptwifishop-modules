@@ -52,7 +52,7 @@ Thư mục Mac: `Desktop/viet bai tin tuc/quet-gia/` (bản sao `tools/quet-gia.
 - Claude: CHỈ đọc BAO-CAO.txt (qua thư mục Mac). Dòng ⚠ → kiểm trang fpt.vn (__qg) trước. Cần danh sách phường để sửa nhóm → đọc <tinh>.json bằng script nhỏ, không in cả file. Rồi __bgf như cũ → bảng trước/sau → Thao đồng ý → __bgfSave → đồng bộ giá.
 - Lệch đã biết, không báo lại: `quet-gia-bo-qua.json` ({tinh, goi hoặc "*", api?, phuong?, ghi_chu}). Claude thêm khi Thao chốt "theo trang, bỏ qua". Sửa script → nhớ chép lại bản mới vào thư mục Mac.
 - Tuỳ chọn: `--bao-cao` (làm lại báo cáo, không quét), `--lai` (quét lại từ đầu), `--song 2` (số lần gọi cùng lúc, 1–4), `--nguon bgf.html`.
-- Gói Triple vẫn quét bằng trình duyệt (api-triple-fptvn.js) – cần mã CSRF của trang.
+- Gói Triple: `node quet-triple.js "Tỉnh"` / `--tat-ca` (tự lấy CSRF + cookie từ fpt.vn/shop, SaleTeamId 31 = giá AM) → `ket-qua-gia/<tinh>.triple.json` + `BAO-CAO-TRIPLE.txt`. Thử 13/12: Quảng Ninh khớp; HCM lệch N15 Triple Giga F1 250→260. api-triple-fptvn.js (trình duyệt) chỉ còn dự phòng.
 
 ## QUÉT BẰNG API TRONG TRÌNH DUYỆT (09/12 – dự phòng)
 Trình duyệt Claude mở https://fpt.vn/internet/ca-nhan, nạp: c=await (await fetch('https://raw.githubusercontent.com/thaofptwifishop/fptwifishop-modules/<SHA>/tools/api-gia-fptvn.js')).text(); eval(c)
