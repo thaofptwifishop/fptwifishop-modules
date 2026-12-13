@@ -132,7 +132,7 @@ function baoCao(dsSlug, B) {
       for (const ma of st.goi) {
         const va = a[ma], vb = bang(B.C, ma, g, mac);
         if (va === vb || (va == null && (vb == null || vb === '-'))) continue;
-        if (BQ.some(x => x.tinh === sg && (x.goi === '*' || x.goi === ma) && (x.api == null || x.api === va) && (!x.phuong || x.phuong.map(nw).includes(nw(ten(n)))))) { bq++; continue }
+        if (BQ.some(x => (x.tinh === '*' || [].concat(x.tinh).includes(sg)) && (x.goi === '*' || [].concat(x.goi).includes(ma)) && (!x.bang_trong || vb == null || vb === '-') && (x.api == null || x.api === va) && (!x.phuong || x.phuong.map(nw).includes(nw(ten(n)))))) { bq++; continue }
         const key = g + '|' + ma + '|' + k(vb) + '|' + k(va);
         (gom[key] = gom[key] || []).push(n);
       }

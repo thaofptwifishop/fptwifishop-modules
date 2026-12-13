@@ -29,5 +29,39 @@
    "Phường Đông Hòa"
   ],
   "ghi_chu": "N57 cu (24 phuong BD cu): API 265k, trang fpt.vn 195k -> theo trang, da bo N57 (10/12)"
+ },
+ {
+  "tinh": "*",
+  "goi": [
+   "SKY AN TAM 7",
+   "SKY AN TAM 7 2CAM",
+   "SKY F1 AN TAM 7",
+   "SKY F2 AN TAM 7",
+   "SKY F3 AN TAM 7"
+  ],
+  "bang_trong": true,
+  "ghi_chu": "Sky An Tam 7 o tinh bang de trong: giu Goi bao gia (Thao 11/12, 13/12); API gia le/la"
+ },
+ {
+  "tinh": "dong-nai",
+  "goi": "SKY F3",
+  "ghi_chu": "SKY F3 ~ suy tu An Tam 7 API la (Thao 13/12)"
+ },
+ {
+  "tinh": "*",
+  "goi": [
+   "GIGA",
+   "GIGA F1"
+  ],
+  "bang_trong": true,
+  "ghi_chu": "Giga le da ngung ban: API con gia nhung khong ban duoc (Thao 13/12)"
+ },
+ {
+  "tinh": "da-nang",
+  "goi": "*",
+  "phuong": [
+   "Đặc khu Hoàng Sa"
+  ],
+  "ghi_chu": "Hoang Sa: bo qua (Thao 13/12)"
  }
 ]

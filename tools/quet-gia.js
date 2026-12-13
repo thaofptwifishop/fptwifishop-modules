@@ -131,7 +131,7 @@ function baoCao(dsSlug, B) {
         if (na === vb || (va == null && (vb == null || vb === '-'))) continue;
         if (va == null && ma === 'SKY F3') continue;
         if (va == null && src === 'all') { (tq[ma] = tq[ma] || new Set()).add(n); continue }
-        if (BQ.some(x => x.tinh === sg && (x.goi === '*' || x.goi === ma) && (x.api == null || x.api === na) && (!x.phuong || x.phuong.map(nw).includes(nw(n))))) { bq++; continue }
+        if (BQ.some(x => (x.tinh === '*' || [].concat(x.tinh).includes(sg)) && (x.goi === '*' || [].concat(x.goi).includes(ma)) && (!x.bang_trong || vb == null || vb === '-') && (x.api == null || x.api === na) && (!x.phuong || x.phuong.map(nw).includes(nw(n))))) { bq++; continue }
         const key = [g, ma, k(vb), k(va)].join('|');
         (gom[key] = gom[key] || []).push(n);
       }
