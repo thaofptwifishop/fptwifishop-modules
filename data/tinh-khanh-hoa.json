@@ -27,7 +27,8 @@
    "nhom": [
     "N24",
     "N25",
-    "N66"
+    "N22B",
+    "N70"
    ],
    "gia": "N24"
   }
@@ -129,7 +130,6 @@
     "Phường Bảo An",
     "Phường Đô Vinh",
     "Xã Anh Dũng",
-    "Xã Bác Ái",
     "Xã Bác Ái Tây",
     "Xã Bác Ái Đông",
     "Xã Cà Ná",
@@ -139,7 +139,6 @@
     "Xã Ninh Phước",
     "Xã Ninh Sơn",
     "Xã Phước Dinh",
-    "Xã Phước Hà",
     "Xã Phước Hậu",
     "Xã Phước Hữu",
     "Xã Thuận Bắc",
@@ -214,12 +213,38 @@
     "Xã Vạn Thắng"
    ]
   },
-  "N66": {
-   "ten": "Ninh Thuận cũ",
+  "N22B": {
+   "ten": "Xã Công Hải",
+   "ma_bgf": "N22",
+   "tinh_cu": "Tỉnh Ninh Thuận",
+   "gia": {
+    "SKY": 200000,
+    "SKY F1": 210000,
+    "SKY F2": 230000,
+    "COMBO GIGA V.VIP": 220000,
+    "COMBO SKY V.VIP": 239000,
+    "COMBO SKY F1 V.VIP": 249000,
+    "COMBO META V.VIP": 339000,
+    "FGAME": 240000,
+    "META F1": 330000,
+    "SpeedX1": 350000,
+    "SpeedX1 F1": 380000,
+    "TRIPLE GIGA AN TAM 7": 230000,
+    "TRIPLE SKY AN TAM 7": 249000,
+    "TRIPLE GIGA F1 AN TAM 7": 240000,
+    "TRIPLE META AN TAM 7": 349000
+   },
+   "phuong_xa": [
+    "Xã Công Hải"
+   ]
+  },
+  "N70": {
+   "ten": "Xã Bác Ái, Phước Hà",
    "tinh_cu": "Tỉnh Ninh Thuận",
    "gia": {
     "SKY": 190000,
     "SKY F1": 220000,
+    "SKY F2": 230000,
     "COMBO GIGA V.VIP": 220000,
     "COMBO SKY V.VIP": 239000,
     "COMBO SKY F1 V.VIP": 259000,
@@ -231,11 +256,12 @@
     "SpeedX1 F1": 380000,
     "TRIPLE GIGA AN TAM 7": 230000,
     "TRIPLE SKY AN TAM 7": 249000,
-    "TRIPLE GIGA F1 AN TAM 7": 240000,
+    "TRIPLE GIGA F1 AN TAM 7": 250000,
     "TRIPLE META AN TAM 7": 349000
    },
    "phuong_xa": [
-    "Xã Công Hải"
+    "Xã Bác Ái",
+    "Xã Phước Hà"
    ]
   }
  },
@@ -485,13 +511,6 @@
     "Xã Ma Nới"
    ]
   },
-  "Xã Bác Ái": {
-   "Huyện Bác Ái": [
-    "Xã Phước Tiến",
-    "Xã Phước Thắng",
-    "Xã Phước Chính"
-   ]
-  },
   "Xã Bác Ái Tây": {
    "Huyện Bác Ái": [
     "Xã Phước Bình",
@@ -556,12 +575,6 @@
    ],
    "Huyện Thuận Nam": [
     "Xã Phước Dinh"
-   ]
-  },
-  "Xã Phước Hà": {
-   "Huyện Thuận Nam": [
-    "Xã Phước Hà",
-    "Xã Nhị Hà"
    ]
   },
   "Xã Phước Hậu": {
@@ -765,6 +778,19 @@
    "Huyện Thuận Bắc": [
     "Xã Phước Chiến",
     "Xã Công Hải"
+   ]
+  },
+  "Xã Bác Ái": {
+   "Huyện Bác Ái": [
+    "Xã Phước Tiến",
+    "Xã Phước Thắng",
+    "Xã Phước Chính"
+   ]
+  },
+  "Xã Phước Hà": {
+   "Huyện Thuận Nam": [
+    "Xã Phước Hà",
+    "Xã Nhị Hà"
    ]
   }
  },
