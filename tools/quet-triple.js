@@ -24,7 +24,7 @@ fs.mkdirSync(OUT, { recursive: true });
 const sl = ms => new Promise(r => setTimeout(r, ms));
 const bo = s => s.normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/đ/g, 'd').replace(/Đ/g, 'D');
 const slug = s => bo(s).toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
-const nw = s => bo(s).toLowerCase().replace(/\s+/g, ' ').trim();
+const nw = s => bo(s).replace(/[’‘ʼ`´]/g, "'").toLowerCase().replace(/\s+/g, ' ').trim();
 const k = v => v == null ? '-' : String(v / 1000);
 const rd = f => { try { return JSON.parse(fs.readFileSync(f, 'utf8')) } catch (e) { return null } };
 const wr = (f, o) => fs.writeFileSync(f, JSON.stringify(o));
