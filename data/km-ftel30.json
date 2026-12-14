@@ -1,0 +1,308 @@
+{
+ "ma": "FTEL30",
+ "tu": "2026-12-01",
+ "den": "2027-01-31",
+ "phan_tram": 30,
+ "so_thang": 3,
+ "ngay_quet": "2026-12-14",
+ "nhom": {
+  "N6": [
+   "COMBO GIGA V.VIP",
+   "COMBO SKY V.VIP",
+   "COMBO META V.VIP"
+  ],
+  "N9": [
+   "COMBO GIGA V.VIP",
+   "COMBO SKY V.VIP",
+   "COMBO META V.VIP"
+  ],
+  "N11": [
+   "COMBO GIGA V.VIP",
+   "COMBO SKY V.VIP",
+   "COMBO META V.VIP"
+  ],
+  "N12": [
+   "COMBO GIGA V.VIP",
+   "COMBO SKY V.VIP",
+   "COMBO META V.VIP"
+  ],
+  "N13": [
+   "COMBO SKY V.VIP",
+   "COMBO META V.VIP"
+  ],
+  "N14": [
+   "COMBO GIGA V.VIP",
+   "COMBO SKY V.VIP",
+   "COMBO META V.VIP"
+  ],
+  "N15": [
+   "COMBO GIGA V.VIP",
+   "COMBO SKY V.VIP",
+   "COMBO META V.VIP"
+  ],
+  "N16": [
+   "COMBO GIGA V.VIP",
+   "COMBO SKY V.VIP",
+   "COMBO META V.VIP"
+  ],
+  "N17": [
+   "COMBO GIGA V.VIP",
+   "COMBO SKY V.VIP",
+   "COMBO META V.VIP"
+  ],
+  "N18": [
+   "COMBO GIGA V.VIP",
+   "COMBO SKY V.VIP",
+   "COMBO META V.VIP"
+  ],
+  "N19": [
+   "COMBO GIGA V.VIP",
+   "COMBO SKY V.VIP",
+   "COMBO META V.VIP"
+  ],
+  "N20": [
+   "COMBO GIGA V.VIP",
+   "COMBO SKY V.VIP",
+   "COMBO META V.VIP"
+  ],
+  "N21": [
+   "COMBO GIGA V.VIP",
+   "COMBO SKY V.VIP",
+   "COMBO META V.VIP"
+  ],
+  "N22": [
+   "COMBO GIGA V.VIP",
+   "COMBO SKY V.VIP",
+   "COMBO META V.VIP"
+  ],
+  "N23": [
+   "COMBO GIGA V.VIP",
+   "COMBO SKY V.VIP",
+   "COMBO META V.VIP"
+  ],
+  "N24": [
+   "COMBO GIGA V.VIP",
+   "COMBO SKY V.VIP",
+   "COMBO META V.VIP"
+  ],
+  "N25": [
+   "COMBO GIGA V.VIP",
+   "COMBO SKY V.VIP",
+   "COMBO META V.VIP"
+  ],
+  "N26": [
+   "COMBO GIGA V.VIP",
+   "COMBO SKY V.VIP",
+   "COMBO META V.VIP"
+  ],
+  "N27": [
+   "COMBO GIGA V.VIP",
+   "COMBO SKY V.VIP",
+   "COMBO META V.VIP"
+  ],
+  "N28": [
+   "COMBO GIGA V.VIP",
+   "COMBO SKY V.VIP",
+   "COMBO META V.VIP"
+  ],
+  "N29": [
+   "COMBO GIGA V.VIP",
+   "COMBO SKY V.VIP",
+   "COMBO META V.VIP"
+  ],
+  "N30": [
+   "COMBO GIGA V.VIP",
+   "COMBO SKY V.VIP",
+   "COMBO META V.VIP"
+  ],
+  "N31": [
+   "COMBO GIGA V.VIP",
+   "COMBO SKY V.VIP",
+   "COMBO META V.VIP"
+  ],
+  "N32": [
+   "COMBO GIGA V.VIP",
+   "COMBO SKY V.VIP",
+   "COMBO META V.VIP"
+  ],
+  "N33": [
+   "COMBO GIGA V.VIP",
+   "COMBO SKY V.VIP",
+   "COMBO META V.VIP"
+  ],
+  "N34": [
+   "COMBO GIGA V.VIP",
+   "COMBO SKY V.VIP",
+   "COMBO META V.VIP"
+  ],
+  "N35": [
+   "COMBO GIGA V.VIP",
+   "COMBO SKY V.VIP",
+   "COMBO META V.VIP"
+  ],
+  "N36": [
+   "COMBO GIGA V.VIP",
+   "COMBO SKY V.VIP",
+   "COMBO META V.VIP"
+  ],
+  "N37": [
+   "COMBO GIGA V.VIP",
+   "COMBO SKY V.VIP",
+   "COMBO META V.VIP"
+  ],
+  "N38": [
+   "COMBO GIGA V.VIP",
+   "COMBO SKY V.VIP",
+   "COMBO META V.VIP"
+  ],
+  "N39": [
+   "COMBO GIGA V.VIP",
+   "COMBO SKY V.VIP",
+   "COMBO META V.VIP"
+  ],
+  "N40": [
+   "COMBO GIGA V.VIP",
+   "COMBO SKY V.VIP",
+   "COMBO META V.VIP"
+  ],
+  "N41": [
+   "COMBO GIGA V.VIP",
+   "COMBO SKY V.VIP",
+   "COMBO META V.VIP"
+  ],
+  "N42": [
+   "COMBO GIGA V.VIP",
+   "COMBO SKY V.VIP",
+   "COMBO META V.VIP"
+  ],
+  "N43": [
+   "COMBO GIGA V.VIP",
+   "COMBO SKY V.VIP",
+   "COMBO META V.VIP"
+  ],
+  "N44": [
+   "COMBO GIGA V.VIP",
+   "COMBO SKY V.VIP",
+   "COMBO META V.VIP"
+  ],
+  "N45": [
+   "COMBO GIGA V.VIP",
+   "COMBO SKY V.VIP",
+   "COMBO META V.VIP"
+  ],
+  "N46": [
+   "COMBO GIGA V.VIP",
+   "COMBO SKY V.VIP",
+   "COMBO META V.VIP"
+  ],
+  "N47": [
+   "COMBO GIGA V.VIP",
+   "COMBO SKY V.VIP",
+   "COMBO META V.VIP"
+  ],
+  "N48": [
+   "COMBO GIGA V.VIP",
+   "COMBO SKY V.VIP",
+   "COMBO META V.VIP"
+  ],
+  "N49": [
+   "COMBO GIGA V.VIP",
+   "COMBO SKY V.VIP",
+   "COMBO META V.VIP"
+  ],
+  "N50": [
+   "COMBO GIGA V.VIP",
+   "COMBO SKY V.VIP",
+   "COMBO META V.VIP"
+  ],
+  "N51": [
+   "COMBO GIGA V.VIP",
+   "COMBO SKY V.VIP",
+   "COMBO META V.VIP"
+  ],
+  "N52": [
+   "COMBO GIGA V.VIP",
+   "COMBO SKY V.VIP",
+   "COMBO META V.VIP"
+  ],
+  "N53": [
+   "COMBO GIGA V.VIP",
+   "COMBO SKY V.VIP",
+   "COMBO META V.VIP"
+  ],
+  "N54": [
+   "COMBO GIGA V.VIP",
+   "COMBO SKY V.VIP",
+   "COMBO META V.VIP"
+  ],
+  "N55": [
+   "COMBO SKY V.VIP",
+   "COMBO META V.VIP"
+  ],
+  "N56": [
+   "COMBO GIGA V.VIP",
+   "COMBO SKY V.VIP",
+   "COMBO META V.VIP"
+  ],
+  "N58": [
+   "COMBO GIGA V.VIP",
+   "COMBO SKY V.VIP",
+   "COMBO META V.VIP"
+  ],
+  "N59": [
+   "COMBO GIGA V.VIP",
+   "COMBO SKY V.VIP",
+   "COMBO META V.VIP"
+  ],
+  "N60": [
+   "COMBO GIGA V.VIP",
+   "COMBO SKY V.VIP",
+   "COMBO META V.VIP"
+  ],
+  "N61": [
+   "COMBO GIGA V.VIP",
+   "COMBO SKY V.VIP",
+   "COMBO META V.VIP"
+  ],
+  "N62": [
+   "COMBO GIGA V.VIP",
+   "COMBO SKY V.VIP",
+   "COMBO META V.VIP"
+  ],
+  "N63": [
+   "COMBO GIGA V.VIP",
+   "COMBO SKY V.VIP",
+   "COMBO META V.VIP"
+  ],
+  "N64": [
+   "COMBO GIGA V.VIP",
+   "COMBO SKY V.VIP",
+   "COMBO META V.VIP"
+  ],
+  "N65": [
+   "COMBO GIGA V.VIP",
+   "COMBO SKY V.VIP",
+   "COMBO META V.VIP"
+  ],
+  "N67": [
+   "COMBO GIGA V.VIP",
+   "COMBO SKY V.VIP",
+   "COMBO META V.VIP"
+  ],
+  "N68": [
+   "COMBO GIGA V.VIP",
+   "COMBO SKY V.VIP",
+   "COMBO META V.VIP"
+  ],
+  "N69": [
+   "COMBO GIGA V.VIP",
+   "COMBO SKY V.VIP",
+   "COMBO META V.VIP"
+  ],
+  "N70": [
+   "COMBO GIGA V.VIP",
+   "COMBO SKY V.VIP",
+   "COMBO META V.VIP"
+  ]
+ }
+}
