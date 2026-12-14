@@ -27,7 +27,28 @@
     "tin-tuc/bai/goi-cuoc-fpt-uu-dai-lap-wifi-nhanh-gia-re.html (/goi-cuoc-fpt-uu-dai-lap-wifi-nhanh-gia-re)",
     "Google Ads: tiêu đề/mô tả RSA + tài sản KM + chú thích (Mac Google Ads/TOM_TAT.md mục Liên kết)"
    ],
-   "het_han_lam": "01/02/2027: gỡ khỏi Ads + sửa/ẩn bài tin tức"
+   "het_han_lam": "01/02/2027: gỡ khỏi Ads + sửa/ẩn bài tin tức",
+   "bang_gia": {
+    "_ghi_chu": "Thao chốt 14/12: chỉ 3 Combo Truyền hình (Triple có phí camera 400k → không hiện). Khách chọn 1 trong 2: giảm cước hoặc tặng camera → thẻ đang giảm ẩn dòng tặng camera.",
+    "phan_tram": 30,
+    "so_thang": 3,
+    "goi": {
+     "COMBO GIGA V.VIP": "combo-internet-giga-vvip-lite-ftel30",
+     "COMBO SKY V.VIP": "combo-internet-sky-vvip-lite-ftel30",
+     "COMBO META V.VIP": "combo-internet-meta-vvip-lite-ftel30"
+    },
+    "nhan": "Giảm 30% 3 tháng đầu",
+    "ghi_chu": "Hoặc nhận <strong>30K FGold</strong> · đến <strong>31/01/2027</strong>",
+    "an_dong": "camera",
+    "tieu_de": {
+     "cu": "tặng Camera AI và Cloud 12 tháng",
+     "moi": "tặng Camera AI <strong>hoặc giảm 30% cước 3 tháng đầu</strong> - áp dụng các gói combo"
+    },
+    "quet": {
+     "trang": "https://fpt.vn/ftel30",
+     "link_am": "fpt.vn/sale/thaodd3-21"
+    }
+   }
   }
  ],
  "modem": "AX3000CV2",

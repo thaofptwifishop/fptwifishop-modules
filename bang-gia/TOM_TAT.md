@@ -13,6 +13,7 @@ Gắn thư mục Mac: "viet bai tin tuc" (báo cáo quét ở `quet-gia/ket-qua-
 - Còn (cũ): ảnh + tính năng 5 thẻ An Tâm 7 chờ Thao gửi ảnh → __bgf('card',...). Cà Mau 62 xã + Trà Vinh 3 xã API giá lạ (10/12) = giữ giá cũ.
 
 ## FTEL30 (14/12)
+- VIỆC KẾ TIẾP: Thao chạy xong `quet-ftel30.js --tat-ca` → `node quet-km.js FTEL30 --bao-cao` → Claude đọc BAO-CAO-KM-FTEL30.txt, chép km-ftel30.json vào data/, build cop1098, dán /lap-mang-fpt (Thao duyệt) → rồi trang chủ → 34 trang tỉnh (mỗi lần 1 module). Thao chốt: chỉ 3 Combo TH, Triple không hiện, thẻ giảm ẩn dòng tặng camera, tiêu đề 'tặng Camera AI hoặc giảm 30%… - áp dụng các gói combo'. Cách làm: QUY_TRINH_GIA.md mục "KHUYẾN MÃI TRÊN BẢNG GIÁ".
 - `tools/quet-ftel30.js` quét 12 gói KM 30% (link thaodd3-21) mọi phường – cách dùng QUY_TRINH_GIA.md mục "QUÉT GIÁ KM FTEL30". Đợt quét đủ 34 tỉnh 14/12: data/gia-fptvn-ftel30-34-tinh-14-12.json.
 
 ## TRIPLE tặng cam (11/12)

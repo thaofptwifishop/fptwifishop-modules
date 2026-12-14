@@ -107,3 +107,12 @@ Link AM fpt.vn/sale/thaodd3-21 → fpt.vn/ftel30 (giảm 30% cước 3 tháng đ
 - Cùng API get-by-route như Triple, RouteName = slug có đuôi `-ftel30`. Mỗi gói/phường: [giá gốc DataCms.price, giá 3 tháng đầu RealMonth, phí thiết bị ProductPrice]. HasPolicy=false → "khong giam".
 - Kết quả `ket-qua-gia/<tinh>.ftel30.json` + `BAO-CAO-FTEL30.txt` (giá theo tỉnh, phường lệch, so với lần trước). /bang-gia-fpt chưa có cột FTEL30 → báo cáo không so với bảng.
 - ⚠ = giá giảm khác giá gốc × 70% (14/12 Lai Châu: An Tâm camera 240→161 = 230×70%; giá gốc trên thẻ khác giá tính giảm).
+
+## KHUYẾN MÃI TRÊN BẢNG GIÁ (từ 14/12) – dùng lại cho mọi đợt KM
+1. Khai báo: `data/chung.json` → `dot_khuyen_mai[]` có `bang_gia` (phan_tram, so_thang, goi {mã bảng: slug fpt.vn}, nhan, ghi_chu, an_dong, tieu_de {cu, moi}, quet). Đợt mới chỉ thêm 1 mục, không sửa code.
+2. Thao quét trên Mac: `node quet-km.js <MA> --tat-ca` (chỉ quét các gói trong `goi`, nhanh). FTEL30 có sẵn file quet-ftel30 → chỉ cần `node quet-km.js FTEL30 --bao-cao`.
+   → `ket-qua-gia/km-<ma>.json` (nhóm giá /bang-gia-fpt nào được giảm gói nào) + `BAO-CAO-KM-<MA>.txt` (⚠ = nhóm chỉ giảm 1 phần / giá giảm ≠ giá bảng × (100−%) → mặc định KHÔNG hiện, hỏi Thao).
+3. Claude chép km-<ma>.json vào `data/`, build module (`tools/km.py` gắn khối `templates/km/` vào module): /lap-mang-fpt = `python3 tools/build-lmf-geo.py` (cop1098 gọi `fptKM.run(nhóm)` mỗi khi đổi vị trí). Trang chủ, trang tỉnh: chưa gắn (làm lần lượt).
+- Hiển thị: nhãn "<MA> <nhan>", giá gốc gạch, giá giảm = giá bảng × (100−%) làm tròn 100đ, ghi chú "x tháng đầu, sau đó…", ẩn dòng chứa `an_dong` (FTEL30: camera – khách chọn 1 trong 2), đổi câu tiêu đề `cu`→`moi`, thẻ không KM được chèn khoảng trống ẩn để giá thẳng hàng (máy tính).
+- Ngoài khoảng `tu`–`den` (giờ VN) tự về giá thường, không cần gỡ. Không chạy trong trình sửa Light (không lưu nhầm). Hai KM cùng 1 gói → lấy đợt hết hạn sớm hơn.
+- Test 14/12 (dữ liệu HCM): N12/N9/N14… giảm cả 3 Combo; N13 (43 phường nội thành) Giga không giảm, Sky 269→188,3, Meta 369→258,3; giả ngày 01/02/2027 → về giá thường.

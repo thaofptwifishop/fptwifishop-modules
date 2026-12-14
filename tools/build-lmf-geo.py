@@ -9,6 +9,10 @@ import json
 import os
 import re
 import subprocess
+import sys
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import km
 
 R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 FIRST = ['ho-chi-minh', 'dong-nai']
@@ -187,7 +191,7 @@ if(sky){ swapText(p[k], /Sky \\d{1,3}(?:\\.\\d{3})+đ/, 'Sky ' + fmt(sky)); swap
 swapText(p[k], /\\((?:từ \\d{1,3}(?:\\.\\d{3})+đ\\/tháng|gọi báo giá)\\)/, at ? '(từ ' + fmt(at) + '/tháng)' : '(gọi báo giá)');
 }
 }
-function apply(grp){ var g = D.g[grp]; if(!g){ return false; } cards(g); table(g); prose(g); return true; }
+function apply(grp){ var g = D.g[grp]; if(!g){ return false; } cards(g); table(g); prose(g); if(window.fptKM){ window.fptKM.run(grp); } return true; }
 function parts(root){ var pk = root.querySelectorAll('.lmfgeo__picker'); return { tinh: pk[0], phuong: pk[1], line: root.querySelector('.lmfgeo__line'), place: root.querySelector('.lmfgeo__place'), more: root.querySelector('.lmfgeo__more') }; }
 function setCur(pk, text){ var c = pk && pk.querySelector('.lmfgeo__cur'); if(c){ c.textContent = text; } }
 function line(root, place, more, href){ var p = parts(root); if(!p.line){ return; } p.place.textContent = place; if(more){ p.more.textContent = more; p.more.setAttribute('href', href); p.more.classList.add('lmfgeo__more--js-on'); } else { p.more.textContent = ''; p.more.setAttribute('href', TEL); p.more.classList.remove('lmfgeo__more--js-on'); } p.line.classList.add('lmfgeo__line--js-on'); }
@@ -265,6 +269,7 @@ def main():
     out = HTML.replace('__DATA__', d).replace('__GEO__', 'thaofptwifishop/fptwifishop-modules@%s/data/geo-vn.json' % sha)
     for k, v in updated().items():
         out = out.replace(k, v)
+    out += km.khoi(load('data/lap-mang-fpt.json')['nhom'])
     p = os.path.join(R, 'modules', 'lap-mang-fpt')
     os.makedirs(p, exist_ok=True)
     f = os.path.join(p, 'gia-theo-phuong_copN.html')
