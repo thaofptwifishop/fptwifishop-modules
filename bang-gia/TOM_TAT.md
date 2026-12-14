@@ -1,7 +1,7 @@
-# BẢNG GIÁ /bang-gia-fpt – tóm tắt (cập nhật 13/12/2026 15:45)
+# BẢNG GIÁ /bang-gia-fpt – tóm tắt (cập nhật 14/12/2026 16:30)
 
 ---- COPY VÀO CHAT MỚI ----
-kết nối repo. Đọc bang-gia/TOM_TAT.md. Mình đã quét xong (quet-gia/ket-qua-gia), đọc BAO-CAO.txt + BAO-CAO-TRIPLE.txt, gửi mình bảng trước→sau trước khi lưu.
+kết nối repo. Đọc bang-gia/TOM_TAT.md mục FTEL30. Mình đã chạy xong quet-ftel30 --tat-ca và quet-km.js FTEL30 --bao-cao (quet-gia/ket-qua-gia), đọc BAO-CAO-KM-FTEL30.txt, gửi mình bảng nhóm được giảm trước khi dán /lap-mang-fpt.
 ---- HẾT ----
 
 Gắn thư mục Mac: "viet bai tin tuc" (báo cáo quét ở `quet-gia/ket-qua-gia/`, file tải tạm ở `tam/`).
