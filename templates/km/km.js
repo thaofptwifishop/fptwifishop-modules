@@ -2,7 +2,8 @@
 var K = __KM__;
 var CARDS = [
 { card: '.cop42-price__card', name: '.cop42-price__name', price: '.cop42-price__amount', cost: '.cop42-price__cost', feat: 'li' },
-{ card: '.lmt__card', attr: 'data-code', price: '.lmt__price', cost: '.lmt__row', feat: 'li', tag: '.lmt__tag' }
+{ card: '.lmt__card', attr: 'data-code', price: '.lmt__price', cost: '.lmt__row', feat: 'li', tag: '.lmt__tag' },
+{ card: '.tch-combo__item', name: '.tch-combo__name', price: '.tch-combo__amount', cost: '.tch-combo__cost', feat: '.tch-combo__feat' }
 ];
 var SUB = '[class*="__sub"]';
 var EDIT_URL = /EditViewLight/i;
