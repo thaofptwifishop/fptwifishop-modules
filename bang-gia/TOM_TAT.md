@@ -12,6 +12,9 @@ Gắn thư mục Mac: "viet bai tin tuc" (báo cáo quét ở `quet-gia/ket-qua-
 - build-bai muốn đổi An Tâm HCM 205→230k ở 2 bài (lap-mang-fpt-tang-camera, tong-dai-camera-fpt): Thao 13/12 bỏ qua, không dán. m2-an-tam lệch repo chỉ code JS không chạy trên trang tỉnh → không cần dán riêng.
 - Còn (cũ): ảnh + tính năng 5 thẻ An Tâm 7 chờ Thao gửi ảnh → __bgf('card',...). Cà Mau 62 xã + Trà Vinh 3 xã API giá lạ (10/12) = giữ giá cũ.
 
+## FTEL30 (14/12)
+- `tools/quet-ftel30.js` quét 12 gói KM 30% (link thaodd3-21) mọi phường – cách dùng QUY_TRINH_GIA.md mục "QUÉT GIÁ KM FTEL30". Đợt quét đủ 34 tỉnh 14/12: data/gia-fptvn-ftel30-34-tinh-14-12.json.
+
 ## TRIPLE tặng cam (11/12)
 - Khối "Combo Internet + Truyền hình + Camera (Triple)" trên /bang-gia-fpt: 4 thẻ TRIPLE GIGA / SKY / GIGA F1 / META AN TAM 7. ĐỦ 34 tỉnh (11/12 23:50, Thao duyệt trước). Mức: 230/249/250/349 (đa số Bắc + ĐNB), 230/249/260/349 (miền Tây, Biên Hòa N63), 230/249/240/349 + 220/239/230/339 (miền Trung/Tây Nguyên), HN nội thành 255/289/-/389, Đồng Nai 220/249/250/349. Nhóm mới chỉ cho Triple: N60–N69 (ô internet trống = kế thừa nhóm tỉnh; N62 chép N28, N66 Công Hải chép N24). Data: data/gia-fptvn-triple-33-tinh-11-12.json. Sao lưu __bgf_bk_20261211c.
 - Quét: tools/api-triple-fptvn.js (__tr), SaleTeamId 31 = giá link AM thaodd3-16 – cách dùng ở QUY_TRINH_GIA.md mục "QUÉT GÓI TRIPLE". Data: data/gia-fptvn-triple-<tinh>-<dd-mm>.json. Tỉnh mới có nhóm riêng → điền đủ, gói không bán "-".

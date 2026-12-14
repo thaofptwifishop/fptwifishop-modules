@@ -100,3 +100,10 @@ Thao nói "quét giá tỉnh X" → Claude:
 Lưu ý: script dựa vào giao diện fpt.vn – fpt.vn đổi giao diện thì phải sửa script. Không có API giá; script chọn phường trên trang rồi đọc giá khách thấy.
 - Giới hạn fpt.vn (03/12 14:30): sau ~1 giờ quét liên tục (~400 lần tải trang), trang /internet/ca-nhan ngừng hiện giá cho MỌI phường (kể cả phường trước đó chạy được), trang /dang-ky-wifi vẫn chạy. Có thể fpt.vn tạm chặn. Script nay nghỉ 2 giây giữa mỗi phường và tự dừng khi 4 phường liền không có giá. Mỗi lần nên quét 1 tỉnh rồi nghỉ.
 - QUY TẮC GIÁ (Thao chốt 03/12 14:17, sửa 03/12 15:00 sau Tây Ninh): chỉ TP.HCM cũ có giá khác theo phường nội/ngoại thành. Các tỉnh khác: XÃ cùng 1 giá → quét mẫu 2 xã; PHƯỜNG có thể khác nhau (Tây Ninh: 6/14 phường SKY 200k thay vì 190k) → QUÉT ĐỦ MỌI PHƯỜNG. Lệnh: __qg.run({wards:[...__qg.wards.map(w=>w.name||w).filter(n=>/^Phường/.test(n)), ...__qg.mau().filter(n=>!/^Phường/.test(n))]}). Nhóm đông nhất = giá tỉnh, nhóm khác = giá riêng phường. HÀ NỘI: kiểm kỹ cả xã – làm sau.
+
+## QUÉT GIÁ KM FTEL30 (từ 14/12) – tools/quet-ftel30.js
+Link AM fpt.vn/sale/thaodd3-21 → fpt.vn/ftel30 (giảm 30% cước 3 tháng đầu hoặc 30K FGold, đến 31/01/2027, xem data/chung.json dot_khuyen_mai).
+- Mac: `cd ~/Desktop/"viet bai tin tuc"/quet-gia` → `node quet-ftel30.js "Đồng Nai"` / `--tat-ca` / `--bao-cao`. Danh sách gói tự đọc từ link `-ftel30` trên fpt.vn/ftel30.
+- Cùng API get-by-route như Triple, RouteName = slug có đuôi `-ftel30`. Mỗi gói/phường: [giá gốc DataCms.price, giá 3 tháng đầu RealMonth, phí thiết bị ProductPrice]. HasPolicy=false → "khong giam".
+- Kết quả `ket-qua-gia/<tinh>.ftel30.json` + `BAO-CAO-FTEL30.txt` (giá theo tỉnh, phường lệch, so với lần trước). /bang-gia-fpt chưa có cột FTEL30 → báo cáo không so với bảng.
+- ⚠ = giá giảm khác giá gốc × 70% (14/12 Lai Châu: An Tâm camera 240→161 = 230×70%; giá gốc trên thẻ khác giá tính giảm).
