@@ -13,8 +13,9 @@ Gắn thư mục Mac: "viet bai tin tuc" (báo cáo quét ở `quet-gia/ket-qua-
 - Còn (cũ): ảnh + tính năng 5 thẻ An Tâm 7 chờ Thao gửi ảnh → __bgf('card',...). Cà Mau 62 xã + Trà Vinh 3 xã API giá lạ (10/12) = giữ giá cũ.
 
 ## FTEL30 (14/12)
-- VIỆC KẾ TIẾP: Thao chạy xong `quet-ftel30.js --tat-ca` → `node quet-km.js FTEL30 --bao-cao` → Claude đọc BAO-CAO-KM-FTEL30.txt, chép km-ftel30.json vào data/, build cop1098, dán /lap-mang-fpt (Thao duyệt) → rồi trang chủ → 34 trang tỉnh (mỗi lần 1 module). Thao chốt: chỉ 3 Combo TH, Triple không hiện, thẻ giảm ẩn dòng tặng camera, tiêu đề 'tặng Camera AI hoặc giảm 30%… - áp dụng các gói combo'. Cách làm: QUY_TRINH_GIA.md mục "KHUYẾN MÃI TRÊN BẢNG GIÁ".
-- `tools/quet-ftel30.js` quét 12 gói KM 30% (link thaodd3-21) mọi phường – cách dùng QUY_TRINH_GIA.md mục "QUÉT GIÁ KM FTEL30". Đợt quét đủ 34 tỉnh 14/12: data/gia-fptvn-ftel30-34-tinh-14-12.json.
+- ĐÃ XONG 14/12: km-ftel30.json (60 nhóm; N13 HCM nội thành + N55 HN nội thành không giảm Combo Giga) → live /lap-mang-fpt cop1098, 34 trang tỉnh (m1-bang-gia), trang chủ cop284. Tự hết hạn sau 31/01/2027.
+- Đợt KM mới / quét lại: QUY_TRINH_GIA.md mục "KHUYẾN MÃI TRÊN BẢNG GIÁ". `tools/quet-ftel30.js` cách dùng mục "QUÉT GIÁ KM FTEL30".
+- km.js đã thêm thẻ tch-combo (trang chủ): cop1098 + m1 tỉnh trên trang vẫn bản cũ (chạy đúng), lần dán sau sẽ kèm.
 
 ## TRIPLE tặng cam (11/12)
 - Khối "Combo Internet + Truyền hình + Camera (Triple)" trên /bang-gia-fpt: 4 thẻ TRIPLE GIGA / SKY / GIGA F1 / META AN TAM 7. ĐỦ 34 tỉnh (11/12 23:50, Thao duyệt trước). Mức: 230/249/250/349 (đa số Bắc + ĐNB), 230/249/260/349 (miền Tây, Biên Hòa N63), 230/249/240/349 + 220/239/230/339 (miền Trung/Tây Nguyên), HN nội thành 255/289/-/389, Đồng Nai 220/249/250/349. Nhóm mới chỉ cho Triple: N60–N69 (ô internet trống = kế thừa nhóm tỉnh; N62 chép N28, N66 Công Hải chép N24). Data: data/gia-fptvn-triple-33-tinh-11-12.json. Sao lưu __bgf_bk_20261211c.
