@@ -62,6 +62,7 @@
     root.querySelectorAll('.lmt__sec').forEach(function (sec) {
       sec.classList.toggle('display-none', !sec.querySelector('.lmt__card:not(.display-none)'));
     });
+    if (window.fptKM) { window.fptKM.run(g || st.def); }
   }
   var TYPE = { phuong: 'p', p: 'p', f: 'p', quan: 'q', q: 'q', huyen: 'h', h: 'h', xa: 'x', x: 'x', 'thi tran': 'tt', tt: 'tt', 'thi xa': 'tx', tx: 'tx', 'thanh pho': 'tp', tp: 'tp', 'dac khu': 'dk', dk: 'dk' };
   var GLUE = /(^| )(thi tran|thi xa|thanh pho|dac khu|phuong|quan|huyen|xa|tt|tx|tp|dk|p|q|h|x|f) ?0*(\d+)(?= |$)/g;

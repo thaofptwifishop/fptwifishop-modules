@@ -1,4 +1,6 @@
 import json, html, sys, os
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))), "tools"))
+import km
 from urllib.parse import quote
 E = html.escape
 T = os.path.dirname(os.path.abspath(__file__))
@@ -111,7 +113,7 @@ body = ('<div class="lmt" data-code="%s" data-value="%s"><div class="lmt__contai
 css = open(os.path.join(T, 'lmt.css')).read()
 js = open(os.path.join(T, 'lmt.js')).read()
 out = ('<input type="hidden" class="display-none preventedit" data-ws1light1class="w1-freecustom-copN">\n'
-       '<style>\n' + css + '</style>\n' + body + '\n<script>\n' + js + '</script>\n')
+       '<style>\n' + css + '</style>\n' + body + '\n<script>\n' + js + '</script>\n' + km.khoi(DEF))
 dst = 'modules/lap-mang-fpt-%s/m1-bang-gia_copN.html' % D['slug']
 os.makedirs(os.path.dirname(dst), exist_ok=True)
 open(dst, 'w').write(out)

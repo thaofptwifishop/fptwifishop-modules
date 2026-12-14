@@ -166,6 +166,7 @@
     root.querySelectorAll('.lmt__sec').forEach(function (sec) {
       sec.classList.toggle('display-none', !sec.querySelector('.lmt__card:not(.display-none)'));
     });
+    if (window.fptKM) { window.fptKM.run(g || st.def); }
   }
   var TYPE = { phuong: 'p', p: 'p', f: 'p', quan: 'q', q: 'q', huyen: 'h', h: 'h', xa: 'x', x: 'x', 'thi tran': 'tt', tt: 'tt', 'thi xa': 'tx', tx: 'tx', 'thanh pho': 'tp', tp: 'tp', 'dac khu': 'dk', dk: 'dk' };
   var GLUE = /(^| )(thi tran|thi xa|thanh pho|dac khu|phuong|quan|huyen|xa|tt|tx|tp|dk|p|q|h|x|f) ?0*(\d+)(?= |$)/g;
@@ -317,5 +318,90 @@
   }
   window.lmtPrice = { init: init, destroy: destroy };
   if (document.readyState === 'loading') { document.addEventListener('DOMContentLoaded', init); } else { init(); }
+})();
+</script>
+<style>
+.fkm-tag{display:inline-flex;align-items:center;gap:.6rem;margin:0 0 .6rem;padding:.35rem .9rem .35rem .4rem;border:1px solid #F57C00;border-radius:2rem;background:#fff;color:#F57C00;font-size:1.25rem;font-weight:600;line-height:1.3;white-space:nowrap;max-width:100%}
+.fkm-tag b{background:#F57C00;color:#fff;border-radius:1rem;padding:.1rem .7rem;font-size:1.2rem}
+.fkm-old{display:block;color:#8a8a8a;text-decoration:line-through;font-size:1.5rem;font-weight:500;line-height:1.3}
+.fkm-amt{color:#F57C00!important}
+.fkm-note{margin:.4rem 0 0;font-size:1.25rem;line-height:1.5;color:#555;min-height:3.75em}
+.fkm-note strong,.fkm-td strong{color:#F57C00;font-weight:600}
+.fkm-hid{display:none!important}
+.fkm-ph{visibility:hidden}
+@media(max-width:767px){.fkm-ph{display:none}}
+</style><script>
+(function(){
+var K = {"mac":"N50","ds":[{"ma":"FTEL30","tu":"2026-12-01","den":"2027-01-31","pt":30,"thang":3,"nhan":"Giảm 30% 3 tháng đầu","ghi":"Hoặc nhận <strong>30K FGold</strong> · đến <strong>31/01/2027</strong>","an":"camera","td":{"cu":"tặng Camera AI và Cloud 12 tháng","moi":"tặng Camera AI <strong>hoặc giảm 30% cước 3 tháng đầu</strong> - áp dụng các gói combo"},"nhom":{"N6":["COMBO GIGA V.VIP","COMBO SKY V.VIP","COMBO META V.VIP"],"N9":["COMBO GIGA V.VIP","COMBO SKY V.VIP","COMBO META V.VIP"],"N11":["COMBO GIGA V.VIP","COMBO SKY V.VIP","COMBO META V.VIP"],"N12":["COMBO GIGA V.VIP","COMBO SKY V.VIP","COMBO META V.VIP"],"N13":["COMBO SKY V.VIP","COMBO META V.VIP"],"N14":["COMBO GIGA V.VIP","COMBO SKY V.VIP","COMBO META V.VIP"],"N15":["COMBO GIGA V.VIP","COMBO SKY V.VIP","COMBO META V.VIP"],"N16":["COMBO GIGA V.VIP","COMBO SKY V.VIP","COMBO META V.VIP"],"N17":["COMBO GIGA V.VIP","COMBO SKY V.VIP","COMBO META V.VIP"],"N18":["COMBO GIGA V.VIP","COMBO SKY V.VIP","COMBO META V.VIP"],"N19":["COMBO GIGA V.VIP","COMBO SKY V.VIP","COMBO META V.VIP"],"N20":["COMBO GIGA V.VIP","COMBO SKY V.VIP","COMBO META V.VIP"],"N21":["COMBO GIGA V.VIP","COMBO SKY V.VIP","COMBO META V.VIP"],"N22":["COMBO GIGA V.VIP","COMBO SKY V.VIP","COMBO META V.VIP"],"N23":["COMBO GIGA V.VIP","COMBO SKY V.VIP","COMBO META V.VIP"],"N24":["COMBO GIGA V.VIP","COMBO SKY V.VIP","COMBO META V.VIP"],"N25":["COMBO GIGA V.VIP","COMBO SKY V.VIP","COMBO META V.VIP"],"N26":["COMBO GIGA V.VIP","COMBO SKY V.VIP","COMBO META V.VIP"],"N27":["COMBO GIGA V.VIP","COMBO SKY V.VIP","COMBO META V.VIP"],"N28":["COMBO GIGA V.VIP","COMBO SKY V.VIP","COMBO META V.VIP"],"N29":["COMBO GIGA V.VIP","COMBO SKY V.VIP","COMBO META V.VIP"],"N30":["COMBO GIGA V.VIP","COMBO SKY V.VIP","COMBO META V.VIP"],"N31":["COMBO GIGA V.VIP","COMBO SKY V.VIP","COMBO META V.VIP"],"N32":["COMBO GIGA V.VIP","COMBO SKY V.VIP","COMBO META V.VIP"],"N33":["COMBO GIGA V.VIP","COMBO SKY V.VIP","COMBO META V.VIP"],"N34":["COMBO GIGA V.VIP","COMBO SKY V.VIP","COMBO META V.VIP"],"N35":["COMBO GIGA V.VIP","COMBO SKY V.VIP","COMBO META V.VIP"],"N36":["COMBO GIGA V.VIP","COMBO SKY V.VIP","COMBO META V.VIP"],"N37":["COMBO GIGA V.VIP","COMBO SKY V.VIP","COMBO META V.VIP"],"N38":["COMBO GIGA V.VIP","COMBO SKY V.VIP","COMBO META V.VIP"],"N39":["COMBO GIGA V.VIP","COMBO SKY V.VIP","COMBO META V.VIP"],"N40":["COMBO GIGA V.VIP","COMBO SKY V.VIP","COMBO META V.VIP"],"N41":["COMBO GIGA V.VIP","COMBO SKY V.VIP","COMBO META V.VIP"],"N42":["COMBO GIGA V.VIP","COMBO SKY V.VIP","COMBO META V.VIP"],"N43":["COMBO GIGA V.VIP","COMBO SKY V.VIP","COMBO META V.VIP"],"N44":["COMBO GIGA V.VIP","COMBO SKY V.VIP","COMBO META V.VIP"],"N45":["COMBO GIGA V.VIP","COMBO SKY V.VIP","COMBO META V.VIP"],"N46":["COMBO GIGA V.VIP","COMBO SKY V.VIP","COMBO META V.VIP"],"N47":["COMBO GIGA V.VIP","COMBO SKY V.VIP","COMBO META V.VIP"],"N48":["COMBO GIGA V.VIP","COMBO SKY V.VIP","COMBO META V.VIP"],"N49":["COMBO GIGA V.VIP","COMBO SKY V.VIP","COMBO META V.VIP"],"N50":["COMBO GIGA V.VIP","COMBO SKY V.VIP","COMBO META V.VIP"],"N51":["COMBO GIGA V.VIP","COMBO SKY V.VIP","COMBO META V.VIP"],"N52":["COMBO GIGA V.VIP","COMBO SKY V.VIP","COMBO META V.VIP"],"N53":["COMBO GIGA V.VIP","COMBO SKY V.VIP","COMBO META V.VIP"],"N54":["COMBO GIGA V.VIP","COMBO SKY V.VIP","COMBO META V.VIP"],"N55":["COMBO SKY V.VIP","COMBO META V.VIP"],"N56":["COMBO GIGA V.VIP","COMBO SKY V.VIP","COMBO META V.VIP"],"N58":["COMBO GIGA V.VIP","COMBO SKY V.VIP","COMBO META V.VIP"],"N59":["COMBO GIGA V.VIP","COMBO SKY V.VIP","COMBO META V.VIP"],"N60":["COMBO GIGA V.VIP","COMBO SKY V.VIP","COMBO META V.VIP"],"N61":["COMBO GIGA V.VIP","COMBO SKY V.VIP","COMBO META V.VIP"],"N62":["COMBO GIGA V.VIP","COMBO SKY V.VIP","COMBO META V.VIP"],"N63":["COMBO GIGA V.VIP","COMBO SKY V.VIP","COMBO META V.VIP"],"N64":["COMBO GIGA V.VIP","COMBO SKY V.VIP","COMBO META V.VIP"],"N65":["COMBO GIGA V.VIP","COMBO SKY V.VIP","COMBO META V.VIP"],"N67":["COMBO GIGA V.VIP","COMBO SKY V.VIP","COMBO META V.VIP"],"N68":["COMBO GIGA V.VIP","COMBO SKY V.VIP","COMBO META V.VIP"],"N69":["COMBO GIGA V.VIP","COMBO SKY V.VIP","COMBO META V.VIP"],"N70":["COMBO GIGA V.VIP","COMBO SKY V.VIP","COMBO META V.VIP"]}}]};
+var CARDS = [
+{ card: '.cop42-price__card', name: '.cop42-price__name', price: '.cop42-price__amount', cost: '.cop42-price__cost', feat: 'li' },
+{ card: '.lmt__card', attr: 'data-code', price: '.lmt__price', cost: '.lmt__row', feat: 'li', tag: '.lmt__tag' }
+];
+var SUB = '[class*="__sub"]';
+var EDIT_URL = /EditViewLight/i;
+var cur = { g: null, ran: false };
+function isEdit(){ if(EDIT_URL.test(location.href)){ return true; } try { if(window.top && window.top !== window && EDIT_URL.test(window.top.location.href)){ return true; } } catch(e){ } return !!document.querySelector('.divWs1LightMainFrame'); }
+function today(){ return new Date(Date.now() + 7 * 3600000).toISOString().slice(0, 10); }
+function fmt(v){ return String(v).replace(/\B(?=(\d{3})+(?!\d))/g, '.') + 'đ'; }
+function num(t){ var m = /(\d{1,3}(?:\.\d{3})+)đ/.exec(t || ''); return m ? +m[1].replace(/\./g, '') : 0; }
+function code(c, el){ if(c.attr){ return el.getAttribute(c.attr) || ''; } var n = el.querySelector(c.name); return n ? n.textContent.replace(/–/g, '-').replace(/\s+/g, ' ').trim().replace(/\s+-\s+V\.VIP$/, ' V.VIP').toUpperCase() : ''; }
+function pick(g, cd){ var t = today(), best = null; for(var i = 0; i < K.ds.length; i++){ var k = K.ds[i]; if(t < k.tu || t > k.den){ continue; } var l = k.nhom[g]; if(!l || l.indexOf(cd) < 0){ continue; } if(!best || k.den < best.den){ best = k; } } return best; }
+function active(){ var t = today(); for(var i = 0; i < K.ds.length; i++){ if(t >= K.ds[i].tu && t <= K.ds[i].den){ return K.ds[i]; } } return null; }
+function add(tag, cls, html){ var e = document.createElement(tag); e.className = 'fkm-add ' + cls; e.innerHTML = html; return e; }
+function clear(el, c){
+var x = el.querySelectorAll('.fkm-add'); for(var i = 0; i < x.length; i++){ x[i].parentNode.removeChild(x[i]); }
+var h = el.querySelectorAll('.fkm-hid'); for(var j = 0; j < h.length; j++){ h[j].classList.remove('fkm-hid'); }
+var pe = el.querySelector(c.price); if(pe && pe.getAttribute('data-fkm-moi') && pe.textContent === pe.getAttribute('data-fkm-moi')){ pe.textContent = pe.getAttribute('data-fkm-goc'); } if(pe){ pe.classList.remove('fkm-amt'); pe.removeAttribute('data-fkm-moi'); pe.removeAttribute('data-fkm-goc'); }
+var tg = c.tag ? el.querySelector(c.tag) : null; if(tg && tg.hasAttribute('data-fkm-tag')){ tg.innerHTML = tg.getAttribute('data-fkm-tag'); tg.removeAttribute('data-fkm-tag'); tg.classList.remove('fkm-tag'); }
+el.classList.remove('fkm-on');
+}
+function on(el, c, k, base){
+var pe = el.querySelector(c.price), cost = el.querySelector(c.cost) || pe; var moi = Math.round(base * (100 - k.pt) / 10000) * 100;
+var html = '<b>' + k.ma + '</b> ' + k.nhan; var tg = c.tag ? el.querySelector(c.tag) : null;
+if(tg){ tg.setAttribute('data-fkm-tag', tg.innerHTML); tg.innerHTML = html; tg.classList.add('fkm-tag'); } else { cost.parentNode.insertBefore(add('div', 'fkm-tag', html), cost); }
+cost.parentNode.insertBefore(add('span', 'fkm-old', fmt(base) + '/tháng'), cost);
+pe.setAttribute('data-fkm-goc', pe.textContent); pe.textContent = fmt(moi); pe.setAttribute('data-fkm-moi', pe.textContent); pe.classList.add('fkm-amt');
+cost.parentNode.insertBefore(add('p', 'fkm-note', k.thang + ' tháng đầu, sau đó ' + fmt(base) + '/tháng<br>' + k.ghi), cost.nextSibling);
+if(k.an){ var re = new RegExp(k.an, 'i'), f = el.querySelectorAll(c.feat); for(var i = 0; i < f.length; i++){ if(re.test(f[i].textContent)){ f[i].classList.add('fkm-hid'); } } }
+el.classList.add('fkm-on');
+}
+function balance(c){
+var on = document.querySelectorAll(c.card + '.fkm-on'), seen = [];
+for(var i = 0; i < on.length; i++){
+var list = on[i].parentNode; if(seen.indexOf(list) >= 0){ continue; } seen.push(list);
+for(var j = 0; j < list.children.length; j++){
+var el = list.children[j]; if(el.classList.contains('fkm-on') || !el.matches(c.card)){ continue; }
+var cost = el.querySelector(c.cost); if(!cost){ continue; }
+if(!c.tag){ cost.parentNode.insertBefore(add('div', 'fkm-ph', '<div class="fkm-tag"><b>.</b> .</div><span class="fkm-old">.</span>'), cost); } else { cost.parentNode.insertBefore(add('span', 'fkm-ph fkm-old', '.'), cost); }
+cost.parentNode.insertBefore(add('p', 'fkm-ph fkm-note', '.<br>.'), cost.nextSibling);
+}
+}
+}
+function title(k){
+var s = document.querySelectorAll(SUB);
+for(var i = 0; i < s.length; i++){
+var e = s[i];
+if(e.hasAttribute('data-fkm-td')){ e.innerHTML = e.getAttribute('data-fkm-td'); e.removeAttribute('data-fkm-td'); }
+if(k && k.td && k.td.cu && e.innerHTML.indexOf(k.td.cu) >= 0){ e.setAttribute('data-fkm-td', e.innerHTML); e.innerHTML = e.innerHTML.replace(k.td.cu, '<span class="fkm-td">' + k.td.moi + '</span>'); }
+}
+}
+function run(g){
+if(isEdit()){ return; }
+cur.g = g || cur.g || K.mac; cur.ran = true; var any = null;
+for(var i = 0; i < CARDS.length; i++){
+var c = CARDS[i], list = document.querySelectorAll(c.card);
+for(var j = 0; j < list.length; j++){
+var el = list[j]; clear(el, c);
+var pe = el.querySelector(c.price); var base = pe ? num(pe.textContent) : 0; if(!base){ continue; }
+var k = pick(cur.g, code(c, el)); if(!k){ continue; }
+on(el, c, k, base); any = any || k;
+}
+balance(c);
+}
+title(any ? active() : null);
+}
+window.fptKM = { run: run };
+function start(){ setTimeout(function(){ if(!cur.ran){ run(null); } }, 50); }
+if(document.readyState === 'loading'){ document.addEventListener('DOMContentLoaded', start); } else { start(); }
 })();
 </script>
