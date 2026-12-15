@@ -25,6 +25,8 @@ Module Light cho fptwifishop.vn
 
 - Giá theo vị trí trên /lap-mang-fpt (cop1098): mã Google Ads `cq_loc` TP.HCM nằm sẵn trong module (`data/geo-phuong-hcm.json`); mã tỉnh khác trang tải `data/geo-vn.json` (jsDelivr, ghim SHA). Sau khi đổi giá/phường bất kỳ tỉnh: `python3 tools/build-geo-vn.py` → commit → `python3 tools/build-lmf-geo.py` → commit + push → `__dang([['modules/lap-mang-fpt/gia-theo-phuong_copN.html','cop1098']], SHA)`
 
+- Bảng giá chung 34 tỉnh (trang không thuộc tỉnh nào): `bash tools/gia-chung.sh` → `modules/gia-chung/bang-gia_copN.html`, dán cop59 ở /internet-wifi-ca-nhan
+
 ## Dùng chung
 - `data/chung.json` – sự thật đã chốt (phí hoà mạng, hotline, khuyến mãi, modem…) + mẫu chữ sai; `node tools/check-chung.js <file|thư mục>` báo chữ lệch (check-bai.js, tinh.py tự gọi)
 

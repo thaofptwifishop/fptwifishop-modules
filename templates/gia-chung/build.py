@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 # Shared price table (all 34 provinces, province + ward picker, FTEL30) for pages without their own province.
-#   python3 templates/gia-chung/build.py --phuong  -> data/phuong/<tinh>.json (commit first when it changes)
+#   python3 templates/gia-chung/build.py --phuong  -> data/phuong/<tinh>.json (tools/gia-chung.sh commits + pins data/phuong.sha)
 #   python3 templates/gia-chung/build.py           -> modules/gia-chung/bang-gia_copN.html
 # Cards, CSS, form = templates/tinh (cards.json, lmt.css, lmt.js, build.py); prices = data/tinh-*.json.
-import glob, json, os, re, subprocess, sys, unicodedata
+import glob, json, os, re, sys, unicodedata
 T = os.path.dirname(os.path.abspath(__file__)); R = os.path.dirname(os.path.dirname(T)); os.chdir(R)
 MAC = 'ho-chi-minh'
 FIRST = [MAC, 'ha-noi', 'dong-nai']
@@ -28,9 +28,8 @@ if '--phuong' in sys.argv:
         open('data/phuong/%s.json' % s, 'w', encoding='utf-8').write(js_({'w': w, 'o': o}))
     print('data/phuong: %d files' % len(TINH)); sys.exit()
 
-sha = subprocess.check_output(['git', 'log', '-1', '--format=%H', '--', 'data/phuong']).decode().strip()
-if not sha or subprocess.check_output(['git', 'status', '--porcelain', '--', 'data/phuong']).strip():
-    sys.exit('chay --phuong roi commit data/phuong truoc')
+sha = rd('data/phuong.sha').strip()
+assert re.fullmatch('[0-9a-f]{40}', sha)
 
 src = rd('templates/tinh/build.py').split("\nten = D['ten']\n")
 assert len(src) == 2

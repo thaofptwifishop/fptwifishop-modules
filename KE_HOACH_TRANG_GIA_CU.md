@@ -33,7 +33,12 @@ Giá tự đổi theo khu vực: /lap-mang-fpt (cop1098), 34 trang tỉnh. Các 
    - ⚠️ ĐỪNG XOÁ TRANG NÀY: là trang GỐC của 4 module chung 380177 380196 380267 380216 (đang hiện ở /lap-mang-fpt, /fpt-dong-nai, /ngoai-hang-anh, /phi-hoa-mang-la-gi…). Ở trang này chúng bị ẩn bằng CSS trong "Mã Code Riêng". Muốn bỏ hẳn: thay các module đó ở /lap-mang-fpt trước.
    - Sau 31/01/2027: đầu trang + giá giảm tự đổi; sửa tay hỏi đáp (m4), title, mô tả.
    - Còn thiếu: ảnh đầu trang, og:image, nút nổi gọi/Zalo. CHỜ THAO gửi thử form.
-3. KẾ TIẾP – bảng giá chung: cá nhân → game thủ → dang-ky-lap-mang-fpt → goi-cuoc-fpt-gia-re.
-4. Chuyển hướng 7 trang nhóm 1 + gỡ sitemap (xem số liệu Google từng trang trước).
+3. ✅ 15/12 Bảng giá chung = 1 module dùng chung cop59 (adsID 1091341, gốc ở /internet-wifi-ca-nhan, vị trí 4), gán cho internet-wifi-cho-game-thu, dang-ky-lap-mang-fpt, goi-cuoc-fpt-gia-re. Chọn 34 tỉnh + phường/xã, có FTEL30; mỗi trang mở sẵn nhóm gói riêng (`VIEW` trong build.py).
+   - Mã: `templates/gia-chung/` → `modules/gia-chung/bang-gia_copN.html`; danh sách phường tải từ `data/phuong/<tinh>.json` (ghim `data/phuong.sha`). Đổi giá: `tools/dong-bo-geo.sh` tự chạy `tools/gia-chung.sh` → dán 1 lần cop59 ở /internet-wifi-ca-nhan, 4 trang cùng đổi.
+   - ⚠️ ĐỪNG XOÁ cop59 ở /internet-wifi-ca-nhan (bản gốc).
+   - Gợi ý gói, hỏi đáp, đầu trang game thủ, mô tả: đổi sang "từ …" (mức thấp nhất 34 tỉnh). F-Game F1 bỏ (không tỉnh nào bán) → thay bằng Meta F1. goi-cuoc-fpt-gia-re: 10/2026 → 12/2026, bài vẫn ghi giá Bình Dương (khớp N12).
+   - Bảng cũ cop67 (game thủ), cop20 (dang-ky) đã thay bằng khung rỗng, CHỜ THAO cho xoá. Sao lưu 4 trang: Mac `viet bai tin tuc/tam/bang-gia-chung-cu-15-12/`.
+   - CHỜ THAO: gửi thử 1 form ở bảng giá mới; dán lại m1-bang-gia trang tỉnh (lỗi FTEL30 mất khi chọn vùng tỉnh cũ N19B…, và không tìm được phường có số như "Hà Giang 1" – đã sửa ở mẫu, trang tỉnh chưa dán).
+4. KẾ TIẾP – chuyển hướng 7 trang nhóm 1 + gỡ sitemap (xem số liệu Google từng trang trước).
 5. wifi-7-fpt-speedx (làm lại), gioi-thieu (sửa chữ).
 - fcitizen: Thao xác nhận giá đúng 15/12, không sửa.
