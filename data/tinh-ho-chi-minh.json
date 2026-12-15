@@ -32,7 +32,8 @@
    "nhan": "Vũng Tàu",
    "ten": "Vũng Tàu cũ",
    "nhom": [
-    "N14"
+    "N14",
+    "N58"
    ],
    "gia": "N14"
   }
@@ -309,14 +310,8 @@
     "TRIPLE META AN TAM 7": 349000
    },
    "phuong_xa": [
-    "Phường Vũng Tàu",
-    "Phường Tam Thắng",
-    "Phường Rạch Dừa",
     "Phường Phước Thắng",
     "Xã Long Sơn",
-    "Phường Bà Rịa",
-    "Phường Long Hương",
-    "Phường Tam Long",
     "Xã Ngãi Giao",
     "Xã Xuân Sơn",
     "Xã Bình Giã",
@@ -333,12 +328,41 @@
     "Xã Long Hải",
     "Xã Đất Đỏ",
     "Xã Phước Hải",
-    "Phường Phú Mỹ",
-    "Phường Tân Hải",
-    "Phường Tân Phước",
     "Phường Tân Thành",
     "Xã Châu Pha",
     "Đặc khu Côn Đảo"
+   ]
+  },
+  "N58": {
+   "ten": "Vũng Tàu cũ - Sky 205k",
+   "tinh_cu": "Tỉnh Bà Rịa - Vũng Tàu",
+   "gia": {
+    "SKY": 205000,
+    "SKY F1": 225000,
+    "FGAME": 250000,
+    "META": 250000,
+    "META F1": 270000,
+    "COMBO GIGA V.VIP": 220000,
+    "COMBO SKY V.VIP": 239000,
+    "COMBO META V.VIP": 339000,
+    "COMBO SKY F1 V.VIP": 259000,
+    "SpeedX1": 350000,
+    "SpeedX1 F1": 380000,
+    "TRIPLE GIGA AN TAM 7": 230000,
+    "TRIPLE SKY AN TAM 7": 249000,
+    "TRIPLE GIGA F1 AN TAM 7": 250000,
+    "TRIPLE META AN TAM 7": 349000
+   },
+   "phuong_xa": [
+    "Phường Vũng Tàu",
+    "Phường Tam Thắng",
+    "Phường Rạch Dừa",
+    "Phường Bà Rịa",
+    "Phường Long Hương",
+    "Phường Tam Long",
+    "Phường Phú Mỹ",
+    "Phường Tân Hải",
+    "Phường Tân Phước"
    ]
   }
  },
@@ -1346,32 +1370,6 @@
     "Xã Phước Hòa"
    ]
   },
-  "Phường Vũng Tàu": {
-   "Thành phố Vũng Tàu": [
-    "Phường 1",
-    "Phường Thắng Tam",
-    "Phường 2",
-    "Phường 3",
-    "Phường 4",
-    "Phường 5",
-    "Phường Thắng Nhì"
-   ]
-  },
-  "Phường Tam Thắng": {
-   "Thành phố Vũng Tàu": [
-    "Phường 7",
-    "Phường Nguyễn An Ninh",
-    "Phường 8",
-    "Phường 9"
-   ]
-  },
-  "Phường Rạch Dừa": {
-   "Thành phố Vũng Tàu": [
-    "Phường Thắng Nhất",
-    "Phường Rạch Dừa",
-    "Phường 10"
-   ]
-  },
   "Phường Phước Thắng": {
    "Thành phố Vũng Tàu": [
     "Phường 11",
@@ -1381,28 +1379,6 @@
   "Xã Long Sơn": {
    "Thành phố Vũng Tàu": [
     "Xã Long Sơn"
-   ]
-  },
-  "Phường Bà Rịa": {
-   "Thành phố Bà Rịa": [
-    "Phường Phước Hưng",
-    "Phường Phước Nguyên",
-    "Phường Long Toàn",
-    "Phường Phước Trung"
-   ]
-  },
-  "Phường Long Hương": {
-   "Thành phố Bà Rịa": [
-    "Phường Long Hương",
-    "Phường Kim Dinh",
-    "Xã Tân Hưng"
-   ]
-  },
-  "Phường Tam Long": {
-   "Thành phố Bà Rịa": [
-    "Phường Long Tâm",
-    "Xã Long Phước",
-    "Xã Hòa Long"
    ]
   },
   "Xã Ngãi Giao": {
@@ -1509,6 +1485,69 @@
     "Thị trấn Phước Hải"
    ]
   },
+  "Phường Tân Thành": {
+   "Thành phố Phú Mỹ": [
+    "Xã Sông Xoài",
+    "Phường Hắc Dịch"
+   ]
+  },
+  "Xã Châu Pha": {
+   "Thành phố Phú Mỹ": [
+    "Xã Châu Pha",
+    "Xã Tóc Tiên"
+   ]
+  },
+  "Đặc khu Côn Đảo": {
+   "Huyện Côn Đảo": []
+  },
+  "Phường Vũng Tàu": {
+   "Thành phố Vũng Tàu": [
+    "Phường 1",
+    "Phường Thắng Tam",
+    "Phường 2",
+    "Phường 3",
+    "Phường 4",
+    "Phường 5",
+    "Phường Thắng Nhì"
+   ]
+  },
+  "Phường Tam Thắng": {
+   "Thành phố Vũng Tàu": [
+    "Phường 7",
+    "Phường Nguyễn An Ninh",
+    "Phường 8",
+    "Phường 9"
+   ]
+  },
+  "Phường Rạch Dừa": {
+   "Thành phố Vũng Tàu": [
+    "Phường Thắng Nhất",
+    "Phường Rạch Dừa",
+    "Phường 10"
+   ]
+  },
+  "Phường Bà Rịa": {
+   "Thành phố Bà Rịa": [
+    "Phường Phước Hưng",
+    "Phường Phước Nguyên",
+    "Phường Long Toàn",
+    "Phường Phước Trung"
+   ]
+  },
+  "Phường Long Hương": {
+   "Thành phố Bà Rịa": [
+    "Phường Long Hương",
+    "Phường Kim Dinh",
+    "Xã Tân Hưng"
+   ]
+  },
+  "Phường Tam Long": {
+   "Thành phố Bà Rịa": [
+    "Phường Long Tâm",
+    "Xã Long Phước",
+    "Xã Hòa Long"
+   ]
+  },
   "Phường Phú Mỹ": {
    "Thành phố Phú Mỹ": [
     "Phường Phú Mỹ",
@@ -1526,21 +1565,6 @@
     "Phường Phước Hòa",
     "Phường Tân Phước"
    ]
-  },
-  "Phường Tân Thành": {
-   "Thành phố Phú Mỹ": [
-    "Xã Sông Xoài",
-    "Phường Hắc Dịch"
-   ]
-  },
-  "Xã Châu Pha": {
-   "Thành phố Phú Mỹ": [
-    "Xã Châu Pha",
-    "Xã Tóc Tiên"
-   ]
-  },
-  "Đặc khu Côn Đảo": {
-   "Huyện Côn Đảo": []
   }
  },
  "nguon_ten_cu": "vietnamadminunits (sapnhap.bando.com.vn + danhmuchanhchinh.gso.gov.vn), NQ 1685/NQ-UBTVQH15",
