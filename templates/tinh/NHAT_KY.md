@@ -53,3 +53,4 @@
 - 15/12: dọn sitemap: gỡ 14 trang nháp/noindex, 8 trang đổi noindex, thêm trang chủ (351 + 245 trang). Chi tiết: CONG_CU_LIGHT.md.
 - 15/12: đợt 2 dọn trang cũ: 6 trang noindex, 4 trang chuyển hướng, gỡ 10 trang khỏi sitemap. Chi tiết: CONG_CU_LIGHT.md.
 - 15/12: menu đầu trang mới cop1155 dùng chung thay menu riêng cop16–cop49 ở 34 trang tỉnh. Chi tiết: templates/menu/TOM_TAT.md.
+- 15/12 Dán lại m1-bang-gia 34 trang (f1fc932): FTEL30 cho nhóm tỉnh cũ có đuôi chữ, tìm phường có số. Các module khác không đổi.
