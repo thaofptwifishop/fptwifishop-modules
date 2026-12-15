@@ -15,4 +15,6 @@
 - fcitizen giữ fpt-menu riêng cop91 (1107440).
 - Chưa có menu nào: wifi-7-fpt-speedx, ngoai-hang-anh, tong-dai-lap-mang-fpt-vung-tau, mo-hinh-nha, bang-gia-fpt.
 - 15/12: bỏ tên + chức danh Thao ở internet-wifi-ca-nhan (cop58), internet-wifi-cho-game-thu (cop66), goi-cuoc-fpt-gia-re (cop76, cop75 gồm khung tác giả + author trong schema).
-- CHỜ THAO: quét 15/12 còn 36 bài viết hiện tên Thao (42 trang có trong schema), 32 trang hiện địa chỉ Chánh Nghĩa (có /lap-dat-fpt-play, /fpt-doanh-nghiep, /fpt-camera + trang camera lẻ). Trang goi-cuoc-fpt-gia-re còn địa chỉ trong schema LocalBusiness.
+- 15/12: bỏ địa chỉ Chánh Nghĩa ở 16 trang dịch vụ (footer riêng → 3 văn phòng Bắc/Trung/Nam; schema /lap-dat-fpt-play, /fpt-doanh-nghiep, /fpt-camera, goi-cuoc-fpt-gia-re: LocalBusiness → Organization, bỏ address). Footer các trang này vẫn là module RIÊNG, chưa dùng cop290. Sao lưu: Mac `viet bai tin tuc/tam/dia-chi-cu-15-12/`.
+- CHỜ THAO: 36 bài viết hiện tên Thao (42 trang có trong schema); 46 bài tin tức còn địa chỉ Chánh Nghĩa (2 bài danh sách điểm giao dịch có thể giữ).
+- Trang còn giá cũ + phương án: `KE_HOACH_TRANG_GIA_CU.md`.
