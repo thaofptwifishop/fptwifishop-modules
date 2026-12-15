@@ -34,10 +34,16 @@ Trạng thái: ✅ đã thử · 👁 mới đọc giao diện, chưa chạy · 
 | Trang | Ghi chú |
 |---|---|
 | 👁 `/Light1ScanSEO/ManageScanSEO` | Quét lỗi SEO cả website (link hỏng, H1, ảnh nặng, ALT, ngoài sitemap). Kết quả đang có là lần quét 14/10/2026 = cũ, phải quét lại mới dùng |
-| 👁 `/Light1Sitemap/CreateSiteMap` | 2 sitemap: sitemap.xml, sitemap-thang-12.xml. 15/12: đủ 34 trang tỉnh. Chờ Thao duyệt: gỡ trang nháp (test, demo-module, thu-repo, backup, backup-2, hi-phone-demo, coppy-bang-gia-binh-duong, thank-you…), thêm trang chủ |
+| ✅ `/Light1Sitemap/CreateSiteMap` | 2 sitemap: sitemap.xml (id 811), sitemap-thang-12.xml (id 863). Cách làm: mục "Sitemap + noindex" bên dưới |
 | 👁 `/Light1Redirect/ManageRedirect` | Chuyển hướng: URL gốc → trỏ đến |
 | 👁 `/Light1PostToOther/HubPostOther` | Tự đăng bài lên Facebook, cần đăng nhập Facebook + Light duyệt lần đầu |
 | ❌ `/Light1SchemaMarkup/ViewSchemaMarkup` | Mình đã có schema riêng ở head |
 | ❌ `/Light1SetUp/GeneralSetUp` | Affiliate, email form, tin đăng – không liên quan làm trang |
+
+## Sitemap + noindex (✅ 15/12)
+- Thêm/gỡ trang: `/Light1Sitemap/AddPageToSitemap?sitemapID=<811|863>&categoryID=0` hiện đủ trang đang có → bấm `.mn1AddPageToSitemapBtn` ở dòng của trang → kiểm `.mn1StringPageID` (danh sách "landing-<id>,productlist-<id>") mất/thêm đúng trang → LƯU (`.mn1SaveAddPageToSitemap`). Trang chủ có nút riêng `.mn1AddHomePageToSitemap` (ghi ngay).
+- Noindex: `/Light1Category/ManageCategory?type=landing&name=<tên>` (danh mục sản phẩm: type=productlist) → Sửa → `#Robots` = noindex,follow → Cập nhật. Đổi xong so lại title: tên có `<br>` cuối thì Light chèn chữ "<br>" vào title (gặp ở backup-2, đã sửa).
+- Đã gỡ 14 trang: backup, backup-2, 05-5-25-trang-chu, coppy-bang-gia-binh-duong, demo-module, test, wifi, thank-you (8 trang này đổi noindex); thu-repo, thu-nghiem-dang-ky-form-moi, hi-phone-demo, bang-gia-fpt, mo-hinh-nha (vốn noindex); camera-fpt (đã chuyển hướng). Thêm trang chủ vào sitemap-thang-12.
+- Chờ Thao quyết: vong-xoay, vong-xoay-moi (ít nội dung); landing cũ internet-gia-dinh, internet-gia-dinh-tang-mesh, lap-wifi-binh-duong, dang-ky-wifi-fpt, ca-nhan, gia-dinh, internet-truyen-hinh, internet-cho-game-thu; mo-hinh-nha có mở index không. Xem số liệu Google trước: 5 trang dang-ky-lap-mang-fpt-<kien-giang|dong-thap|soc-trang|tien-giang|can-tho>.
 
 Biết thêm gì về công cụ Light → sửa thẳng vào file này, không ghi chỗ khác.
