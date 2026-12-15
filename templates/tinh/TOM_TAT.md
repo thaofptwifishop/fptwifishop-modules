@@ -36,5 +36,5 @@ Phiếu 3 câu → `tao-data.py` (data từ /bang-gia-fpt + CSV tỉnh cũ) → 
 8. Gửi thử 1 form Zalo/Gọi/Bé AI sau khi chọn phường xem mail có dòng tinhthanh.
 9. (Thao: để sau, 10/12) HCM mục Vũng Tàu: 9 phường N58 giá thật SKY 205 (trang đang 195 theo N14) + N59; N57 đã bỏ (lỗi API). Thêm thẻ Combo Meta F1 V.VIP, Combo Giga F1 (Giga/Giga F1 lẻ đã ngưng bán – Thao 13/12, không thêm), Sky F1/F2/F3 An Tâm 7 (chưa có thẻ trên trang tỉnh).
 11. Đồng bộ giá: Sky An Tâm 7 các tỉnh giữ "Gọi báo giá" (Thao 11/12) – đừng dán m2-an-tam tỉnh khác.
-12. Địa chỉ Chánh Nghĩa còn trong chữ SEO (m3-seo "Văn phòng của em đặt tại…") ở Đồng Nai, TP.HCM; cùng câu ở cop190 + schema /lap-mang-fpt, schema cop288 trang chủ. Head 34 trang tỉnh: sạch.
+12. Địa chỉ Chánh Nghĩa chỉ còn trong schema: head + cop190 /lap-mang-fpt, cop288 trang chủ (chờ Thao: bỏ hay thay văn phòng FPT miền Nam).
 10. Quảng Ninh: dong-bo-gia báo 3 xã đổi nhóm (N56 Giga: Bình Liêu, Hoành Mô, Lục Hồn) – data trang tỉnh chưa theo.
