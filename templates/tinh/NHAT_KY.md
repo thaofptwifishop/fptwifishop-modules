@@ -51,3 +51,4 @@
 - 15/12: 10 module giống hệt ở 34 trang tỉnh, gom chung được: banner, popup IP FPT, Zalo chào, GA4 cuộn nhanh, Thiết bị & camera, Bé AI, popup Zalo, popup Gọi, nút nổi, thanh mobile. Quy trình 3 bước có 3 bản (26/6/2 trang). Trang chủ, /lap-mang-fpt dùng bản khác → để riêng (trừ popup IP, GA4 giống).
 - 15/12: kiểm sitemap: đủ 34/34 trang tỉnh → xong việc 7 trong TOM_TAT. Ghi chú công cụ Light gom vào CONG_CU_LIGHT.md.
 - 15/12: dọn sitemap: gỡ 14 trang nháp/noindex, 8 trang đổi noindex, thêm trang chủ (351 + 245 trang). Chi tiết: CONG_CU_LIGHT.md.
+- 15/12: đợt 2 dọn trang cũ: 6 trang noindex, 4 trang chuyển hướng, gỡ 10 trang khỏi sitemap. Chi tiết: CONG_CU_LIGHT.md.
