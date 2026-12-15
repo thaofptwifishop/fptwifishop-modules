@@ -1,5 +1,10 @@
 (function () {
   var S = new WeakMap();
+  function isEdit(root) {
+    if (/EditViewLight/i.test(location.href)) { return true; }
+    try { if (window.top !== window && /EditViewLight/i.test(window.top.location.href)) { return true; } } catch (err) { }
+    return !!root.closest('.divWs1LightMainFrame');
+  }
   function setOpen(root, on) {
     root.classList.toggle('mnt--js-open', on);
     var b = root.querySelector('.mnt__burger');
@@ -14,6 +19,7 @@
     root.querySelectorAll('.mnt__item').forEach(function (it) {
       it.classList.remove('mnt__item--js-on', 'mnt__item--js-open');
     });
+    if (isEdit(root)) { return; }
     var hit = null;
     root.querySelectorAll('.mnt__item').forEach(function (it) {
       if (hit) { return; }
