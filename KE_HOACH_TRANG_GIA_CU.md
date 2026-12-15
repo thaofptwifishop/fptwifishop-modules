@@ -40,7 +40,7 @@ Giá tự đổi theo khu vực: /lap-mang-fpt (cop1098), 34 trang tỉnh. Các 
    - Bảng cũ cop67 (game thủ), cop20 (dang-ky) đã xoá 15/12 (Thao duyệt). Sao lưu 4 trang: Mac `viet bai tin tuc/tam/bang-gia-chung-cu-15-12/`.
    - ✅ 15/12 Dán lại m1-bang-gia đủ 34 trang tỉnh: FTEL30 hiện cả vùng tỉnh cũ (N19B…), tìm được phường có số ("Hà Giang 1"). Sao lưu: Mac `tam/trang-tinh-cu-15-12/`.
    - ✅ 15/12 /lap-mang-fpt cop1098 dán lại: khách Ads ngoài TP.HCM có giá FTEL30. Sky Vũng Tàu theo /bang-gia-fpt: nhóm N58 (9 phường) 205k, còn lại 195k – đã dán trang TP.HCM (m1–m6, m3 SEO, head), cop59, cop1098. Sao lưu: Mac `tam/vung-tau-cu-15-12/`.
-   - ⚠️ TP.HCM: ĐỪNG chạy cả `tinh.py ho-chi-minh` rồi dán: build ra khác bản đang chạy ở m2 (Sky An Tâm 205→230k) và m5 (Combo SpeedX1 369/399k → Gọi báo giá), CHỜ THAO chọn. Sky F2 305k ở N58/N59 có trên /bang-gia-fpt nhưng chưa hiện trên trang tỉnh, cũng chờ Thao.
+   - ⚠️ TP.HCM: ĐỪNG chạy cả `tinh.py ho-chi-minh` rồi dán: build ra khác bản đang chạy ở m2 (Sky An Tâm 205→230k) và m5 (Combo SpeedX1 369/399k → Gọi báo giá), CHỜ THAO chọn. Sky F2 305k ở N58/N59 có trên /bang-gia-fpt nhưng chưa hiện trên trang tỉnh: Thao tự xử lý sau (15/12), đừng hỏi lại.
    - CHỜ THAO: gửi thử 1 form ở bảng giá mới.
 4. KẾ TIẾP – chuyển hướng 7 trang nhóm 1 + gỡ sitemap (xem số liệu Google từng trang trước).
 5. wifi-7-fpt-speedx (làm lại), gioi-thieu (sửa chữ).
