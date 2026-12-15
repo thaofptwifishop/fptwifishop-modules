@@ -1,0 +1,10 @@
+.w1-freecustom-copN .lmt__bar .lmt__picker{width:30rem;margin:0.4rem;}
+.w1-freecustom-copN .lmt__picker.lmt__picker--js-open{z-index:2;}
+.w1-freecustom-copN .lmt__picker-cur{white-space:nowrap;}
+.w1-freecustom-copN .lmt__secs{display:flex;flex-direction:column;}
+.w1-freecustom-copN .lmt__sec{width:100%;min-width:0;scroll-margin-top:8rem;}
+.w1-freecustom-copN .lmt__sec.lmt__sec--js-off{display:none;}
+.w1-freecustom-copN .lmt__tab-link.lmt__tab-link--js-on{background:#4a63e0;color:#fff;}
+@media only screen and (max-width:600px){
+.w1-freecustom-copN .lmt__bar .lmt__picker{width:100%;margin:0.4rem 0;}
+}
