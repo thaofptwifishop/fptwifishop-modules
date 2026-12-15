@@ -3,7 +3,7 @@
 #   python3 templates/gia-chung/build.py --phuong  -> data/phuong/<tinh>.json (commit first when it changes)
 #   python3 templates/gia-chung/build.py           -> modules/gia-chung/bang-gia_copN.html
 # Cards, CSS, form = templates/tinh (cards.json, lmt.css, lmt.js, build.py); prices = data/tinh-*.json.
-import glob, json, os, re, subprocess, sys
+import glob, json, os, re, subprocess, sys, unicodedata
 T = os.path.dirname(os.path.abspath(__file__)); R = os.path.dirname(os.path.dirname(T)); os.chdir(R)
 MAC = 'ho-chi-minh'
 FIRST = [MAC, 'ha-noi', 'dong-nai']
@@ -49,6 +49,10 @@ for s in C['sec']:
             chung[c['ma']] = c['gia']
 
 
+def khong_dau(t):
+    return ''.join(c for c in unicodedata.normalize('NFD', t.replace('Đ', 'D').replace('đ', 'd')) if unicodedata.category(c) != 'Mn').lower()
+
+
 def price(d, g, c):
     if c in (d.get('goi_bao_gia') or []):
         return 0
@@ -57,7 +61,7 @@ def price(d, g, c):
 
 P = [[s, d['ten'], d['mac_dinh'], d.get('vung_mac_dinh', -1) if d.get('vung') else -1,
       [[v['nhan'], v['ten'], v['nhom'], v['gia']] for v in d.get('vung') or []]] for s, d in TINH.items()]
-P.sort(key=lambda p: (FIRST.index(p[0]) if p[0] in FIRST else len(FIRST), ns['E'](p[1]).replace('Đ', 'Dz')))
+P.sort(key=lambda p: (FIRST.index(p[0]) if p[0] in FIRST else len(FIRST), khong_dau(p[1])))
 DATA = {'c': codes, 'p': P, 'g': {s: {g: [price(d, g, c) for c in codes] for g in d['nhom']} for s, d in TINH.items()}}
 
 secs = ''

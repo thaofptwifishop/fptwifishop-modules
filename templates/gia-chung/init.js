@@ -100,8 +100,9 @@
     if (!ul) { return; }
     ul.innerHTML = D.p.map(function (p, i) {
       var old = p[4].map(function (r) { return r[1]; }).join(', ');
-      if (k && fold(p[1] + ' ' + old).indexOf(k) < 0) { return ''; }
-      return '<li class="lmt__ward" data-code="' + i + '">' + esc(p[1]) + (old ? '<span class="lmt__ward-old">Gồm ' + esc(old) + '</span>' : '') + '</li>';
+      var at = -1;
+      if (k && fold(p[1]).indexOf(k) < 0) { p[4].forEach(function (r, n) { if (at < 0 && fold(r[1]).indexOf(k) >= 0) { at = n; } }); if (at < 0) { return ''; } }
+      return '<li class="lmt__ward" data-code="' + i + '" data-def="' + at + '">' + esc(p[1]) + (old ? '<span class="lmt__ward-old">Gồm ' + esc(old) + '</span>' : '') + '</li>';
     }).join('') || '<li class="lmt__ward lmt__ward--none">Không thấy tỉnh / thành này.</li>';
   }
   function view(root) {
@@ -134,7 +135,7 @@
         if (rg) { setRegion(root, st, st.regions.map(function (r) { return r.el; }).indexOf(rg)); shut(root); return; }
         if (t.closest('.lmt__price--js-wait')) { wardBox.open = true; root.querySelector('.lmt__bar').scrollIntoView({ block: 'center', behavior: 'smooth' }); return; }
         var w = t.closest('.lmt__ward');
-        if (w && w.hasAttribute('data-code')) { setProv(root, st, +w.getAttribute('data-code')); setUrl(st); shut(root); return; }
+        if (w && w.hasAttribute('data-code')) { setProv(root, st, +w.getAttribute('data-code')); setRegion(root, st, +w.getAttribute('data-def')); setUrl(st); shut(root); return; }
         if (w && w.getAttribute('data-value')) { pickWard(root, st, w.getAttribute('data-value'), true); shut(root); var s = root.querySelector('.lmt__search--ward'); if (s) { s.value = ''; } return; }
         if (t.closest('.lmt__overlay') || t.closest('.lmt__close')) { closePopup(root); return; }
         var tb = t.closest('.lmt__tab-link');

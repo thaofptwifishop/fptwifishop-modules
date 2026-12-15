@@ -74,7 +74,7 @@
     if (ph && (' ' + words.join(' ')).indexOf(' ' + tk.join(' ')) < 0) { return false; }
     return tk.every(function (t) {
       if (/^[a-z]+\d+$/.test(t)) { return words.indexOf(t) >= 0; }
-      if (/^\d+$/.test(t)) { return words.some(function (w) { return /^[a-z]+\d+$/.test(w) && w.replace(/^[a-z]+/, '') === t; }); }
+      if (/^\d+$/.test(t)) { return words.some(function (w) { return w === t || /^[a-z]+\d+$/.test(w) && w.replace(/^[a-z]+/, '') === t; }); }
       return words.some(function (w) { return w.indexOf(t) === 0; });
     });
   }
