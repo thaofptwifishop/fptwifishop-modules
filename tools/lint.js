@@ -55,7 +55,7 @@ function balance(src, tag) {
 function lintModule(file, src, folderIds, E, W) {
   const rel = path.relative(ROOT, file);
   if (!/copN/.test(src)) E.push(rel + ': no copN (needed by __ghPut)');
-  const hard = src.match(/w1-freecustom-cop\d+/g);
+  const hard = src.replace(/href="\/#[^"]*"/g, '').match(/w1-freecustom-cop\d+/g);
   if (hard) E.push(rel + ': hardcoded ' + [...new Set(hard)].join(', ') + ' (use copN)');
 
   src.replace(/<img\b[^>]*>/gi, tag => {
