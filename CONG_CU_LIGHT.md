@@ -53,4 +53,9 @@ Trạng thái: ✅ đã thử · 👁 mới đọc giao diện, chưa chạy · 
 - Bài tin tức (blog) noindex: `/Light1Product/ManageProduct?type=blog&categoryID=0&take=100&name=<tên>` → `.mn1UpdateProductBtn` → `select[name=Robots]` → `.mn1SubmitCreateBtn`. Bài có code: kiểm ô `Sub` gửi đi giống hệt bản cũ.
 - Chờ Thao quyết: mo-hinh-nha có cho lên Google không. Xem số liệu Google trước: 5 trang dang-ky-lap-mang-fpt-<kien-giang|dong-thap|soc-trang|tien-giang|can-tho>.
 
+## Form gửi mail (✅ 15/12)
+- Form CTV: `modules/cong-tac-vien/form_copN.html`, trang /cong-tac-vien cop10. Mail có dòng goicuoc = "ĐĂNG KÝ CỘNG TÁC VIÊN | Nghề nghiệp: … | Địa chỉ: …". Thao gửi thử bằng điện thoại 15:34: lưu đủ, mail về.
+- "Không thấy mail" → xem trước `/Light1FormData/Index?loc=all&q=<slug>`: có dòng = lỗi phía mail; không có = Light không lưu.
+- Sang được /thank-you KHÔNG có nghĩa là đã lưu: 15:18 gửi thử trên máy tính sang /thank-you mà không lưu, 15:34 gửi bằng điện thoại cùng mạng thì lưu. Nghi bộ lọc bot của Light (mỗi lượt kèm mã người thật lấy từ chuột/phím/chạm), chưa chứng minh. Thử form: dùng điện thoại, gõ tay.
+
 Biết thêm gì về công cụ Light → sửa thẳng vào file này, không ghi chỗ khác.
