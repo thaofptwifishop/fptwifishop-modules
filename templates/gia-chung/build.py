@@ -88,7 +88,7 @@ body = ('<div class="lmt" data-code="' + m['mac_dinh'] + '" data-value="' + MAC 
         '<div class="lmt__bar"><span class="lmt__bar-label allowedit">Xem giá theo nơi bạn ở:</span>'
         + picker('prov', E(m['ten']), 'Gõ tên tỉnh / thành, cũ hoặc mới...', 'Tìm tỉnh / thành')
         + picker('ward', 'Chọn phường / xã của bạn', 'Gõ phường / xã, hoặc quận / huyện cũ...', 'Tìm phường / xã') + '</div>'
-        '<ul class="lmt__regions"></ul>'
+        '<ul class="lmt__regions">' + ''.join('<li class="lmt__region%s" role="button" tabindex="0"><span class="lmt__region-text">%s</span></li>' % (' lmt__region--js-on' if i == m['vung_mac_dinh'] else '', E(x['nhan'])) for i, x in enumerate(m['vung'])) + '</ul>'
         '<p class="lmt__where"><span class="lmt__where-label allowedit">Đang xem giá ở</span> <span class="lmt__where-name">' + E(m['ten'] + ' - khu vực ' + v['ten']) + '</span></p>'
         '<ul class="lmt__tabs">' + tabs + '</ul><div class="lmt__secs">' + secs + '</div>' + tail)
 
