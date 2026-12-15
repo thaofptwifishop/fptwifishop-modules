@@ -45,8 +45,9 @@
 .w1-freecustom-copN .mnt__sbtnicon{font-size:1.3rem;line-height:1}
 .w1-freecustom-copN .mnt__call{display:flex;align-items:center;justify-content:center;flex:none;height:4.2rem;padding:0 1.8rem;border-radius:10rem;background:#c2410c;color:#ffffff;text-decoration:none;white-space:nowrap;box-shadow:0 .6rem 1.6rem rgba(194,65,12,.26);transition:background .2s ease}
 .w1-freecustom-copN .mnt__call:hover{background:#9a3412;color:#ffffff}
-.w1-freecustom-copN .mnt__callicon{margin-right:.8rem;font-size:1.4rem;line-height:1}
+.w1-freecustom-copN .mnt__callicon{display:block;width:1.5rem;height:1.5rem;margin-right:.8rem;fill:currentColor}
 .w1-freecustom-copN .mnt__calltext{font-size:1.5rem;line-height:1;font-weight:700}
+@keyframes mntSlide{from{transform:translateX(-100%)}to{transform:translateX(0)}}
 @media only screen and (max-width:1199px){
 .w1-freecustom-copN .mnt__link{padding-left:.7rem;padding-right:.7rem}
 .w1-freecustom-copN .mnt__search{display:none}
@@ -58,12 +59,12 @@
 .w1-freecustom-copN .mnt__line{display:block;width:2rem;height:.2rem;margin:.22rem 0;border-radius:.2rem;background:#c2410c}
 .w1-freecustom-copN .mnt__logo{width:12.4rem}
 .w1-freecustom-copN .mnt__call{width:4.4rem;height:4.4rem;padding:0;border-radius:1.2rem;box-shadow:none}
-.w1-freecustom-copN .mnt__callicon{margin:0;font-size:1.7rem}
+.w1-freecustom-copN .mnt__callicon{width:1.8rem;height:1.8rem;margin:0}
 .w1-freecustom-copN .mnt__calltext{display:none}
 .w1-freecustom-copN .mnt__overlay{position:fixed;z-index:3;top:0;left:0;display:block;width:100%;height:100%;background:rgba(15,23,42,.55);visibility:hidden;opacity:0;transition:opacity .25s ease,visibility .25s ease}
-.w1-freecustom-copN .mnt__nav{position:fixed;z-index:4;top:0;left:-34rem;display:block;width:32rem;max-width:86%;height:100%;margin:0;padding:0 0 12rem;overflow-y:auto;background:#ffffff;box-sizing:border-box;visibility:hidden;transition:left .25s ease,visibility .25s ease}
+.w1-freecustom-copN .mnt__nav{position:fixed;z-index:4;top:0;left:0;display:none;width:32rem;max-width:86%;height:100%;margin:0;padding:0 0 12rem;overflow-y:auto;background:#ffffff;box-sizing:border-box}
 .w1-freecustom-copN .mnt--js-open .mnt__overlay{visibility:visible;opacity:1}
-.w1-freecustom-copN .mnt--js-open .mnt__nav{left:0;visibility:visible}
+.w1-freecustom-copN .mnt--js-open .mnt__nav{display:block;animation:mntSlide .25s ease}
 .w1-freecustom-copN .mnt__navtop{display:flex;align-items:center;justify-content:space-between;height:6.4rem;padding:0 1.2rem 0 1.8rem;border-bottom:.1rem solid #ffe0cc}
 .w1-freecustom-copN .mnt__navtitle{font-size:1.7rem;font-weight:700;color:#1f2a44}
 .w1-freecustom-copN .mnt__close{display:flex;align-items:center;justify-content:center;width:4.4rem;height:4.4rem;margin:0;padding:0;border:0;border-radius:1.2rem;background:transparent;color:#1f2a44;cursor:pointer}
