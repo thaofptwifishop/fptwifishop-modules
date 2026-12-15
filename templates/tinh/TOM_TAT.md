@@ -37,3 +37,4 @@ Phiếu 3 câu → `tao-data.py` (data từ /bang-gia-fpt + CSV tỉnh cũ) → 
 9. (Thao: để sau, 10/12) HCM mục Vũng Tàu: 9 phường N58 giá thật SKY 205 (trang đang 195 theo N14) + N59; N57 đã bỏ (lỗi API). Thêm thẻ Combo Meta F1 V.VIP, Combo Giga F1 (Giga/Giga F1 lẻ đã ngưng bán – Thao 13/12, không thêm), Sky F1/F2/F3 An Tâm 7 (chưa có thẻ trên trang tỉnh).
 11. Đồng bộ giá: Sky An Tâm 7 các tỉnh giữ "Gọi báo giá" (Thao 11/12) – đừng dán m2-an-tam tỉnh khác.
 10. Quảng Ninh: dong-bo-gia báo 3 xã đổi nhóm (N56 Giga: Bình Liêu, Hoành Mô, Lục Hồn) – data trang tỉnh chưa theo.
+12. (Thao: để sau, 15/12) Gom banner chung: cop566 Cà Mau (adsID 1194369) đã gán An Giang; còn 32 tỉnh → gán + sao lưu + xoá banner cũ từng trang. Sau đó mới tới 9 module giống hệt còn lại (Bé AI, popup làm sau cùng). Chi tiết: NHAT_KY 15/12. Trong lúc chờ: đổi banner phải sửa cop566 + 32 trang riêng.
