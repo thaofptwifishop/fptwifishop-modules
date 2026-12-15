@@ -21,7 +21,7 @@ MENU = [
         ('Internet doanh nghiệp', '/fpt-doanh-nghiep', 'fa-building'),
         ('Modem & Mesh WiFi', '/modem-access-point-fpt', 'fa-router')]),
     ('Truyền hình', '/lap-dat-fpt-play', 'fa-tv', None),
-    ('Camera', '/fpt-camera', 'fa-camera-home', None),
+    ('Camera', '/fpt-camera', 'fa-cctv', None),
     ('Khu vực', '/#w1-freecustom-cop1099', 'fa-map-marker-alt', 'TINH'),
     ('Khuyến mãi', '/khuyen-mai-lap-mang-fpt', 'fa-gift', None),
     ('Hỗ trợ', '/lien-he', 'fa-headset', [
