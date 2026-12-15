@@ -29,12 +29,11 @@ Giá tự đổi theo khu vực: /lap-mang-fpt (cop1098), 34 trang tỉnh. Các 
 
 ## Thứ tự
 1. ✅ 15/12 F-Game 5 trang miền Tây 225 → 265k. Sao lưu: Mac `viet bai tin tuc/tam/fgame-cu-15-12/`.
-2. khuyen-mai-lap-mang-fpt (landing-27446): 5 module mới ĐÃ LÊN 15/12, nằm trên cùng: cop1156 đầu trang, cop1157 combo FTEL30, cop1158 chọn tỉnh, cop1159 hỏi đáp, cop1160 form (vị trí -5 → -1). Mã: `python3 templates/khuyen-mai/build.py` → `modules/khuyen-mai-lap-mang-fpt/`. Đã điền title + mô tả. Sau 31/01/2027 đầu trang + giá giảm tự đổi; phải sửa tay: hỏi đáp (m4), title, mô tả.
-   - CHỜ THAO duyệt rồi mới gỡ 19 module cũ. Sao lưu: Mac `viet bai tin tuc/tam/khuyen-mai-cu-15-12/trang.html`.
-   - CHỈ XOÁ 15 module riêng: 379666 380303 380191 380881 380882 380883 380190 380193 380266 381059 380276 380884 381065 380268 381074.
-   - 4 module DÙNG CHUNG với /lap-mang-fpt, /fpt-dong-nai… → KHÔNG XOÁ, chỉ bỏ gán: 380177 380196 380267 380216.
-   - Gỡ xong: gán footer cop290 (adsID 1192274). Còn thiếu: ảnh đầu trang, og:image, nút nổi gọi/Zalo.
-3. Bảng giá chung: cá nhân → game thủ → dang-ky-lap-mang-fpt → goi-cuoc-fpt-gia-re.
+2. ✅ 15/12 khuyen-mai-lap-mang-fpt (landing-27446, tên danh mục vẫn là "KHUYẾN MÃI LẮP MẠNG FPT"): cop1156 đầu trang, cop1157 combo FTEL30, cop1158 chọn tỉnh, cop1159 hỏi đáp, cop1160 form, footer chung cop290. Mã: `python3 templates/khuyen-mai/build.py` → `modules/khuyen-mai-lap-mang-fpt/`. Đã xoá 15 module cũ (sao lưu HTML: Mac `viet bai tin tuc/tam/khuyen-mai-cu-15-12/trang.html`).
+   - ⚠️ ĐỪNG XOÁ TRANG NÀY: là trang GỐC của 4 module chung 380177 380196 380267 380216 (đang hiện ở /lap-mang-fpt, /fpt-dong-nai, /ngoai-hang-anh, /phi-hoa-mang-la-gi…). Ở trang này chúng bị ẩn bằng CSS trong "Mã Code Riêng". Muốn bỏ hẳn: thay các module đó ở /lap-mang-fpt trước.
+   - Sau 31/01/2027: đầu trang + giá giảm tự đổi; sửa tay hỏi đáp (m4), title, mô tả.
+   - Còn thiếu: ảnh đầu trang, og:image, nút nổi gọi/Zalo. CHỜ THAO gửi thử form.
+3. KẾ TIẾP – bảng giá chung: cá nhân → game thủ → dang-ky-lap-mang-fpt → goi-cuoc-fpt-gia-re.
 4. Chuyển hướng 7 trang nhóm 1 + gỡ sitemap (xem số liệu Google từng trang trước).
 5. wifi-7-fpt-speedx (làm lại), gioi-thieu (sửa chữ).
 - fcitizen: Thao xác nhận giá đúng 15/12, không sửa.
