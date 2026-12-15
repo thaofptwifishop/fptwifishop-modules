@@ -30,6 +30,7 @@ off = ul('cop41-hero-off', [
     'Miễn phí modem WiFi&nbsp;6, không đặt cọc'])
 h = re.sub(r'<ul class="cop41-hero__list">.*?</ul>', lambda m: on + off, h, flags=re.S)
 h = one(h, '{{TAG}}', 'Ưu đãi đăng ký mới'); h = one(h, '{{H1}}', 'Khuyến Mãi Lắp Mạng FPT'); h = one(h, 'fas fa-wifi', 'fas fa-gift')
+h = one(h, 'font-family:"Montserrat",sans-serif', 'font-family:-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif')
 P = '.w1-freecustom-copN '
 css = (P + '.cop41-hero__title{margin-bottom:.8rem} ' + P + '.cop41-hero__deal{display:block;margin:0 0 2rem;font-size:3rem;line-height:1.3;font-weight:800;color:#c2410c} '
        + P + '.cop41-hero-off{display:none} ' + P + '.cop41-hero--js-het .cop41-hero__deal{display:none} ' + P + '.cop41-hero--js-het .cop41-hero-on{display:none} '
