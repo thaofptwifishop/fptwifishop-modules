@@ -11,6 +11,7 @@ Mở chat mới: gắn đúng thư mục ở cột "Gắn", dán câu mở chat.
 | Tin tức | repo `tin-tuc/TOM_TAT.md` | repo + "viet bai tin tuc" | khối COPY trong file |
 
 ## Quy tắc chung
+- Cần dùng nút/trang quản trị nào của Light: đọc `CONG_CU_LIGHT.md`, không dò lại bảng công cụ.
 - **Repo này CÔNG KHAI** (light-tools tải code qua raw GitHub nên không khoá được). KHÔNG đưa lên repo: số liệu/chiến lược Google Ads, IP click tặc, sheet bot (có SĐT khách), token, mật khẩu. Hai việc Ads + chặn click ở lại thư mục Mac.
 - Danh sách chiến dịch + ID: chỉ ở Mac `Google Ads/TOM_TAT.md` mục 2.
 - Sự thật chung (phí hoà mạng, hotline, khuyến mãi, modem): `data/chung.json`. Giá: /bang-gia-fpt → `data/tinh-<tinh>.json`.

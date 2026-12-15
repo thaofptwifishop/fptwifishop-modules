@@ -32,7 +32,6 @@ Phiếu 3 câu → `tao-data.py` (data từ /bang-gia-fpt + CSV tỉnh cũ) → 
 4. Ảnh Internet Lux 800 → thêm `img` vào cards.json → build → dán.
 5. Cách kiểm "fpt.vn có bán Wi-Fi 7" cho tỉnh khác (dữ liệu 04/12 ở CHI_TIET.md "Việc tiếp theo").
 6. Khối "Khu vực khác" (link chéo trang tỉnh): chờ mẫu giao diện; dữ liệu sẵn `python3 tools/trang.py khu-vuc <tinh>`.
-7. Sitemap thiếu các trang tỉnh (quét 05/12) → Thao kiểm cài đặt sitemap trong Light.
 8. Gửi thử 1 form Zalo/Gọi/Bé AI sau khi chọn phường xem mail có dòng tinhthanh.
 9. (Thao: để sau, 10/12) HCM mục Vũng Tàu: 9 phường N58 giá thật SKY 205 (trang đang 195 theo N14) + N59; N57 đã bỏ (lỗi API). Thêm thẻ Combo Meta F1 V.VIP, Combo Giga F1 (Giga/Giga F1 lẻ đã ngưng bán – Thao 13/12, không thêm), Sky F1/F2/F3 An Tâm 7 (chưa có thẻ trên trang tỉnh).
 11. Đồng bộ giá: Sky An Tâm 7 các tỉnh giữ "Gọi báo giá" (Thao 11/12) – đừng dán m2-an-tam tỉnh khác.
