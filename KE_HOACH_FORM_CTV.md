@@ -6,5 +6,9 @@
 - Thao chốt: bắt buộc họ tên + SĐT, hai ô còn lại tuỳ khách; GIỮ nút Zalo (zalo.me/thaodd3) cạnh nút gửi. Nút ở cop8, cop9 vẫn trỏ Zalo như cũ.
 - Font: trang không nạp Montserrat (máy Thao có bản nghiêng nên thấy chữ nghiêng) → form dùng Arial.
 
-## Còn lại
-- Thao gửi tay 1 lượt, xem mail. Mail về đủ → xoá file này + dòng trong BAT_DAU.md.
+## Còn lại – mail CHƯA về (15/12, Thao gửi thử 15:18)
+- Lượt đó tới /thank-you nhưng `/Light1FormData/Index` (kể cả "Trống hoặc nghi bot") không có → Light không lưu, không phải lỗi hộp mail.
+- Đã loại trừ: form gọi đúng POST `/Light1FormData/InsertIntoFormDataJS`, dữ liệu cùng cấu trúc với form Cà Mau, script Light chạy đủ ở cả 2 trang.
+- Nghi (chưa chứng minh): mỗi lượt gửi kèm mã kiểm tra người thật (trường `variable`, lấy từ chuột / phím / chạm); thiếu mã máy chủ vẫn trả "Ok" → vẫn sang /thank-you mà không lưu.
+- Chờ Thao gửi lại bằng điện thoại, số chưa dùng thử bao giờ → xem `/Light1FormData/Index?loc=all&q=cong-tac-vien`. Vẫn không có → gửi tiếp 1 lượt ở /khuyen-mai-lap-mang-fpt để so, rồi hỏi bên Light.
+- Mail về đủ → xoá file này + dòng trong BAT_DAU.md.
