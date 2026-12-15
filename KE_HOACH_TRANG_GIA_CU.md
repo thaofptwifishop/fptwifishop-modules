@@ -1,4 +1,4 @@
-# TRANG CÒN GIÁ CŨ – đề xuất 15/12/2026 (CHỜ THAO DUYỆT, chưa làm)
+# TRANG CÒN GIÁ CŨ – đề xuất 15/12/2026 (Thao duyệt thứ tự 15/12)
 
 Giá tự đổi theo khu vực: /lap-mang-fpt (cop1098), 34 trang tỉnh. Các trang dưới đây giá gõ tay, không đổi theo khu vực.
 
@@ -22,11 +22,15 @@ Giá tự đổi theo khu vực: /lap-mang-fpt (cop1098), 34 trang tỉnh. Các 
 | internet-wifi-ca-nhan (menu) | F-Game 225k chỉ đúng vài khu vực; trang "cá nhân" mà không có thẻ Sky/F1/F2 |
 | internet-wifi-cho-game-thu (menu) | F-Game 225k (nơi khác 230–315k), Meta 330k (nơi khác 250–350k) |
 | dang-ky-lap-mang-fpt | F-Game như trên |
-| dang-ky-lap-mang-fpt-<kien-giang, dong-thap, soc-trang, tien-giang, can-tho> | F-Game ghi 225k, đúng là 265k; Sky, F1, F2, Meta F1, Combo đúng |
+| dang-ky-lap-mang-fpt-<kien-giang, dong-thap, soc-trang, tien-giang, can-tho> | ĐÃ SỬA 15/12: F-Game 265k (thẻ, gợi ý gói, bảng, FAQ); giá các gói đều đúng |
 | goi-cuoc-fpt-gia-re | Ghi "tháng 10/2026", "giá Bình Dương" trong schema |
 
 Đề xuất: 1 bảng giá chung chọn tỉnh/phường (lấy lõi cop1098 + thẻ gói mẫu trang tỉnh, kèm FTEL30) gắn cho các trang nhóm 2; đổi giá 1 nơi.
 
 ## Thứ tự
-1. F-Game 5 trang miền Tây 225 → 265k. 2. khuyen-mai-lap-mang-fpt. 3. Bảng giá chung: cá nhân → game thủ → đăng ký. 4. Chuyển hướng nhóm 1 + gỡ sitemap (xem số liệu Google trước).
-- fcitizen: giá nội bộ CBNV, chưa có nguồn đối chiếu → hỏi Thao.
+1. ✅ 15/12 F-Game 5 trang miền Tây 225 → 265k. Sao lưu: Mac `viet bai tin tuc/tam/fgame-cu-15-12/`.
+2. KẾ TIẾP: khuyen-mai-lap-mang-fpt. Đề xuất khung bằng module đã duyệt: hero → 3 Combo FTEL30 (trang chủ cop284) → chọn tỉnh (cop1099) → điều kiện + FAQ → form để lại số → footer cop290. CHỜ THAO: chốt khung này hay gửi trang mẫu; ảnh đầu trang. Làm từng module một, sao lưu module cũ trước khi xoá.
+3. Bảng giá chung: cá nhân → game thủ → dang-ky-lap-mang-fpt → goi-cuoc-fpt-gia-re.
+4. Chuyển hướng 7 trang nhóm 1 + gỡ sitemap (xem số liệu Google từng trang trước).
+5. wifi-7-fpt-speedx (làm lại), gioi-thieu (sửa chữ).
+- fcitizen: Thao xác nhận giá đúng 15/12, không sửa.
