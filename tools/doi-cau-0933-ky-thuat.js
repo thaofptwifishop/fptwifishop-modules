@@ -65,3 +65,19 @@ window.__E={
 432018:['gọi § (Zalo/Call) để được tư vấn miễn phí trước khi => gọi ¤ để được tư vấn trước khi','gọi § để được tư vấn trường hợp => gọi ¤ để được tư vấn trường hợp','Liên hệ § để được hỗ trợ kiểm tra => Gọi ¤ để được kiểm tra','Nhắn Zalo § — nhân viên FPT Telecom chính thức hỗ trợ miễn phí => Gọi ¤ hoặc dùng app Hi FPT','Chuyển nhà, muốn đăng ký lại hoặc cần tư vấn trước khi hủy? => Muốn đăng ký lại hoặc lắp mạng ở nhà mới?','Nhân viên FPT Telecom chính thức hỗ trợ 24/7 — gọi hoặc nhắn Zalo: § => Chuyển địa điểm, hủy hợp đồng: gọi 1900 6600. Lắp mới: gọi hoặc nhắn Zalo §']
 };})();
 'danh sach loaded';
+/* Lượt 2: câu chỉ nằm trong schema FAQ (khác câu chữ trên trang) + 1 mô tả */
+window.__E2={
+152854:['Nếu số Zalo khác số hợp đồng, liên hệ § => Nếu số Zalo khác số hợp đồng, gọi ¤','Nếu chờ quá 15 phút, liên hệ § => Nếu chờ quá 15 phút, gọi ¤'],
+187568:['Liên hệ trực tiếp hotline § để được ưu tiên xử lý => Cần lắp mới hoặc nâng gói, gọi §'],
+306252:['xử lý lỗi. Hotline § => xử lý lỗi. Hỗ trợ: ¤'],
+316311:['Gọi § để xác nhận => Gọi ¤ để xác nhận','Gọi § hoặc 1900 6600. => Gọi ¤ hoặc báo qua app Hi FPT.','Gọi § để kỹ thuật => Gọi ¤ để kỹ thuật'],
+316845:['không dùng được, gọi § => không dùng được, gọi ¤','không có lý do: gọi § => không có lý do: gọi ¤'],
+318310:['Liên hệ hotline § để được hỗ trợ nhanh nhất => Gọi ¤ hoặc báo qua app Hi FPT'],
+318313:['Liên hệ § để được hỗ trợ. => Gọi ¤ để được hỗ trợ.'],
+318336:['Gọi § để được hỗ trợ kỹ thuật => Gọi ¤ để được hỗ trợ kỹ thuật','Gọi § nếu cần hỗ trợ => Gọi ¤ nếu cần hỗ trợ'],
+321979:['Gọi § hoặc 1900 6600 để chuyển địa điểm => Gọi ¤ hoặc dùng app Hi FPT để chuyển địa điểm'],
+322040:['dùng app Hi FPT v9.3.5 hoặc nhắn Zalo § (khu vực BD/ĐN/BR-VT) => dùng app Hi FPT v9.3.5; cần lắp mới thì nhắn Zalo §','Hoặc nhắn Zalo § (Bình Dương, Đồng Nai, BR-VT) => Cần lắp mới, nâng gói thì nhắn Zalo § (Bình Dương, Đồng Nai, BR-VT)','BR-VT gọi thêm § miễn phí cước => BR-VT, cần lắp mới gọi thẳng §'],
+322043:['Gọi 1900 6600 nhấn phím 0 hoặc § => Gọi 1900 6600 nhấn phím 0'],
+322081:['Gọi § hoặc 1900 6600, cung cấp => Gọi ¤, cung cấp'],
+338709:['Liên hệ nhân viên FPT qua Zalo hoặc gọi § — nhân viên tra cứu theo tên, địa chỉ và hỗ trợ miễn phí => Gọi tổng đài ¤ — nhân viên tra cứu theo tên, địa chỉ']
+};
