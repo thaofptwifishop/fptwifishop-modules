@@ -1,6 +1,6 @@
 /* Đổi CÂU trong bài tin tức theo danh sách (nạp sau tools/doi-chu.js). Giữ nguyên mọi thẻ HTML, đổi luôn câu trùng trong schema + mô tả.
    __dcau.thu({id:["cũ => mới", "@chữ trên nút"]})  -> bản xem trước vào __dc.moi, trả về câu không khớp + lỗi. Ghi: __dc.ghi()
-   § = 0933 000 870, ¤ = 1900 6600, "@chữ" = nút không ghi số: đổi link sang tel:19006600 */
+   § = 0933 000 870, ¤ = 1900 6600, "~cũ => mới" = thay HTML nguyên văn, "@chữ" = nút không ghi số: đổi link sang tel:19006600 */
 (function(){
 var N='0933[ .]?000[ .]?870',T='(?:<[^>]+>)*',esc=function(c){return c.replace(/[.*+?^${}()|[\]\\\/]/g,'\\$&')};
 var rx=function(s){var o='';s=s.trim();for(var i=0;i<s.length;i++){var c=s[i],cp=s.codePointAt(i);if(cp>65535){c=String.fromCodePoint(cp);i++}
@@ -18,7 +18,7 @@ var link=function(h,nut){return h.replace(/<a\b[^>]*0933000870[^>]*>([\s\S]*?)<\
 var dem=function(h){var o={};(h.match(/<\/?[a-z0-9]+/gi)||[]).forEach(function(t){o[t]=(o[t]||0)+1});return o};
 window.__dcau={thu:function(E){var miss=[],loi=[],so=0;__dc.moi={};for(var id in E){var o=__dc.bai[id];if(!o){loi.push(id+' khong co');continue}
  var n={sub:o.sub,des:o.des,metaDes:o.metaDes},nut=[];E[id].forEach(function(e){if(e[0]==='@'){nut.push({t:e.slice(1),n:0});return}
-  var p=e.split(' => '),c=0;['sub','des','metaDes'].forEach(function(k){if(!n[k])return;var r=one(String(n[k]),p[0],p[1]);n[k]=r[0];c+=r[1]});so+=c;if(!c)miss.push(id+': '+p[0])});
+  var p=e.split(' => '),c=0;if(e[0]==='~'){var q=n.sub.split(p[0].slice(1));if(q.length<2)miss.push(id+': '+e.slice(0,60));n.sub=q.join(p[1]);so+=q.length-1;return}['sub','des','metaDes'].forEach(function(k){if(!n[k])return;var r=one(String(n[k]),p[0],p[1]);n[k]=r[0];c+=r[1]});so+=c;if(!c)miss.push(id+': '+p[0])});
  n.sub=link(n.sub,nut);nut.forEach(function(x){if(!x.n)miss.push(id+': @'+x.t)});
  var a=dem(o.sub),b=dem(n.sub);for(var t in a)if(a[t]!==(b[t]||0)&&!/^<\/?(strong|b|em|span)$/i.test(t))loi.push(id+' the '+t);['strong','b','em','span'].forEach(function(t){if((b['<'+t]||0)-(a['<'+t]||0)!==(b['</'+t]||0)-(a['</'+t]||0))loi.push(id+' lech '+t)});
  if((n.sub.match(/<a\b[^>]*>\s*<\/a>/g)||[]).length>(o.sub.match(/<a\b[^>]*>\s*<\/a>/g)||[]).length)loi.push(id+' link rong');
