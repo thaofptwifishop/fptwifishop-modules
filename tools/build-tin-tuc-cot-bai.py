@@ -66,6 +66,9 @@ css=f'''{M}.tbs{{padding:0 0 3.2rem;background:rgb(255,255,255)}}
 {M}.tbs__link:hover{{border-color:rgb(194,65,12);color:rgb(194,65,12)}}
 .light-main:has(.tbs) {D} .w47-blogdetail__second{{display:none}}
 .light-main:has(.tbs) {D} .w47-blogdetail__first{{width:100%;max-width:100%}}
+{D} .w47-blogdetail__first__text{{overflow-wrap:break-word}}
+{D} .w47-blogdetail__first__text a{{overflow-wrap:anywhere;white-space:normal}}
+{D} .w47-blogdetail__first__text iframe{{max-width:100%}}
 {D} .le1tblcontent,{D} .tbs__scroll{{max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch}}
 @media only screen and (min-width:992px){{
 .light-main.main:has(.tbs){{display:grid;grid-auto-flow:row dense;grid-template-columns:minmax(0,1fr) minmax(0,88rem) minmax(0,34rem) minmax(0,1fr)}}
