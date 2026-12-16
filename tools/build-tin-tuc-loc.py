@@ -20,10 +20,6 @@ css=f'''{M}.ttl{{width:100%;padding:2.8rem 0 0;background:rgb(255,255,255)}}
 {L}.ttl--js-on .w16-bloglist__group > .w16-bloglist__items{{display:none}}
 {L}.ttl--js-on .w16-bloglist__group > .w16-bloglist__paging{{display:none}}
 {L} .ttl__more{{display:block;min-height:4.8rem;margin:2.4rem auto 0;padding:.8rem 3.2rem;border:.2rem solid rgb(194,65,12);border-radius:1rem;background:rgb(255,255,255);color:rgb(194,65,12);font-family:inherit;font-size:1.5rem;font-weight:700;cursor:pointer}}
-@media only screen and (min-width:992px){{
-.light-main.main:has(.tts) > .w1-freecustom.w1-freecustom-cop1166{{top:0}}
-.w1-freecustom-cop1166 .tts{{padding-top:1.6rem}}
-}}
 @media only screen and (max-width:767px){{
 {M}.ttl{{padding-top:2rem}}
 {M}.ttl__btn{{padding:.6rem 1.2rem;font-size:1.4rem}}
