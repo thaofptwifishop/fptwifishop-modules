@@ -4,6 +4,9 @@ import os,json
 R=os.path.join(os.path.dirname(os.path.abspath(__file__)),'..')
 M='.w1-freecustom-copN '
 D='.w47-blogdetail.w47-blogdetail-cop0'
+# chay thu giao dien moi: THU='<data-productid bai>'; THU='' = bat cho moi bai
+THU='306956'
+N=(f'.light-main:has(.w47-blogdetail__first__heading__title[data-productid="{THU}"]) ' if THU else '')+D
 # 'nhom': [[link, ten]...] – toi da 8 bai, trang hien 5 bai dau khac bai dang xem
 BAI={
 'su-co':[['mang-fpt-bi-loi-hom-nay-cach-khac-phuc-nhanh-chong','Mạng FPT bị lỗi hôm nay: cách khắc phục nhanh'],['den-modem-fpt-bao-loi-y-nghia-tung-mau','Đèn modem FPT báo lỗi: ý nghĩa từng màu'],['reset-modem-fpt-dung-cach-va-xu-ly-khi-reset-xong-mat-mang','Reset modem FPT đúng cách'],['mang-fpt-cham-phai-lam-sao','Mạng FPT chậm phải làm sao? 7 cách khắc phục'],['huong-dan-tao-yeu-cau-bao-tri-mang-fpt-qua-ung-dung-hi-fpt','Báo bảo trì mạng FPT qua ứng dụng Hi FPT'],['los-tren-wifi-la-gi-cach-khac-phuc-loi-los-nhanh-nhat','Đèn LOS là gì? Cách khắc phục lỗi LOS']],
@@ -76,6 +79,31 @@ css=f'''{M}.tbs{{padding:0 0 3.2rem;background:rgb(255,255,255)}}
 {D} .w47-blogdetail__first__heading__info__social__icon:hover{{color:rgb(255,255,255)}}
 {D} .tbs__sharezl{{color:rgb(255,255,255);font-size:1.2rem;font-weight:700;line-height:1}}
 {D} .tbs__sharemsg{{position:absolute;top:100%;right:0;z-index:1;max-width:100%;padding:.8rem 1.2rem;border-radius:.8rem;background:rgb(31,42,68);color:rgb(255,255,255);font-size:1.4rem;line-height:1.4;box-sizing:border-box}}
+{N} .w47-blogdetail__first__heading__title{{width:auto;color:rgb(29,29,29);font-size:2.8rem;line-height:1.35}}
+{N} .w47-blogdetail__first__text{{font-family:Poppins,sans-serif;text-align:left}}
+{N} .w47-blogdetail__first__text *:not(i):not(icon):not(pre):not(code):not(kbd):not([class*="fa-"]){{font-family:Poppins,sans-serif}}
+{N} .w47-blogdetail__tableoct{{padding:1.6rem 0}}
+{N} .w47-blogdetail__tableoct__group{{padding:.4rem;border:.1rem solid rgb(227,230,238);border-radius:1.2rem;background:rgb(248,249,252)}}
+{N} .w47-blogdetail__tableoct__heading{{padding:.8rem 1.2rem;min-height:4.4rem;box-sizing:border-box}}
+{N} .w47-blogdetail__tableoct__heading:hover{{background:rgb(248,249,252);color:rgb(194,65,12)}}
+{N} .w47-blogdetail__tableoct__heading__title__icon{{color:rgb(194,65,12);font-size:1.8rem}}
+{N} .w47-blogdetail__tableoct__heading__title__text{{margin-left:.8rem;font-size:1.7rem}}
+{N} .w47-blogdetail__tableoct__checkbox:checked ~ .w47-blogdetail__tableoct__heading .w47-blogdetail__tableoct__heading__icon{{transform:rotate(180deg)}}
+{N} .w47-blogdetail__tableoct__checkbox:checked ~ .w47-blogdetail__tableoct__body{{overflow-y:auto}}
+{N} .w47-blogdetail__tableoct__body__ol{{margin:0;padding:0 0 .8rem}}
+{N} .w47-blogdetail__tableoct__body__ol > .w47-blogdetail__tableoct__body__ol__text{{font-size:1.5rem}}
+{N} .w47-blogdetail__tableoct__body__ol__text{{margin:0;padding:.7rem 1.2rem .7rem 3.2rem;color:rgb(31,42,68);line-height:1.5}}
+{N} .w47-blogdetail__tableoct__body__ol--1__text{{margin:0;padding:.7rem 0 .7rem 1.2rem;color:rgb(75,85,99);font-size:1.4rem;line-height:1.5}}
+{N} .w47-blogdetail__tableoct__body__ol__text:hover{{color:rgb(194,65,12)}}
+{N} .w47-blogdetail__tableoct__body__ol__text:hover .w47-blogdetail__tableoct__body__ol--1__text{{color:rgb(75,85,99)}}
+{N} .w47-blogdetail__tableoct__body__ol__text:hover .w47-blogdetail__tableoct__body__ol--1__text:hover{{color:rgb(194,65,12)}}
+{N} .w47-blogdetail__tableoct__body__ol__text::after{{display:none}}
+{N} .w47-blogdetail__tableoct__body__ol--1__text::after{{display:none}}
+{N} .w47-blogdetail__tableoct__body__ol__text__lbl{{left:.8rem;width:2rem;text-align:center}}
+{N} .tbs__dup{{display:none}}
+@media only screen and (max-width:767px){{
+{N} .w47-blogdetail__first__heading__title{{font-size:2.4rem}}
+}}
 @media only screen and (min-width:992px){{
 .light-main.main:has(.tbs){{display:grid;grid-auto-flow:row dense;grid-template-columns:minmax(0,1fr) minmax(0,88rem) minmax(0,34rem) minmax(0,1fr)}}
 .light-main.main:has(.tbs) > *{{grid-column:1 / -1;min-width:0}}
@@ -177,11 +205,48 @@ a.addEventListener("click",function(e){e.preventDefault();run();});
 a.addEventListener("keydown",function(e){if(e.key==="Enter"||e.key===" "){e.preventDefault();run();}});
 });
 }
-window.tbsColumn={init:init,group:group,tables:tables,heading:heading,dateVN:dateVN};
+var TRY="@THU@";
+function words(t){return t.toLowerCase().split(/[\\s.,:;!?|&()\\/\\u2013\\u2014-]+/).filter(Boolean);}
+function same(a,b){
+var A=words(a),B=words(b),n=0,u={};
+if(A.length<3||B.length<3){return false;}
+B.forEach(function(x){if(!u[x]&&A.indexOf(x)>-1){n+=1;}u[x]=1;});
+return n/Math.min(A.length,Object.keys(u).length)>=0.7;
+}
+function layout(){
+var P=".w47-blogdetail__",t=document.querySelector(P+"first__heading__title"),c=document.querySelector(P+"first__text");
+if(editing()||!t||!c||(TRY&&t.getAttribute("data-productid")!==TRY)){return;}
+var k=document.querySelector(P+"tableoct__checkbox");
+if(k&&window.matchMedia("(max-width:767px)").matches){k.checked=false;}
+var h=c.querySelector("h1"),r,p;
+if(h&&!h.querySelector("img")&&same(t.textContent,h.textContent)){
+r=document.createRange();r.setStart(c,0);r.setEndBefore(h);
+p=r.cloneContents();
+p.querySelectorAll("style,script").forEach(function(x){x.remove();});
+if(p.textContent.trim().length<=140){
+h.classList.add("tbs__dup");
+p=h.parentElement;
+if(p!==c&&p.textContent.trim()===h.textContent.trim()&&!p.querySelector("img,iframe,svg")){p.classList.add("tbs__dup");}
+}
+}
+if(/justify/.test(c.innerHTML)){
+c.querySelectorAll("p,li,div,h2,h3,h4,span").forEach(function(x){if(getComputedStyle(x).textAlign==="justify"){x.style.textAlign="left";}});
+}
+c.querySelectorAll('[style*="font-family"]').forEach(function(x){if(!/^(I|PRE|CODE)$/.test(x.tagName)){x.style.fontFamily="";}});
+var g=group(decodeURIComponent(location.pathname).replace(/^\\/+|\\/+$/g,"").toLowerCase());
+c.querySelectorAll('a[href="#"]').forEach(function(x){
+var s=x.textContent;
+if(/thể thao|ngoại hạng/i.test(s)||(g==="truyen-hinh"&&/đăng ký/i.test(s))){x.setAttribute("href",SALE["truyen-hinh"][3]);}
+else if(/đăng ký/i.test(s)){x.setAttribute("href",SALE[g]?SALE[g][3]:"/lap-mang-fpt");}
+});
+}
+window.tbsColumn={init:init,group:group,tables:tables,heading:heading,layout:layout,dateVN:dateVN};
 heading();
+layout();
 init();
 tables();
 })();'''%(json.dumps(BAI,ensure_ascii=False,separators=(',',':')),json.dumps(BAN,ensure_ascii=False,separators=(',',':')),RULES)
+js=js.replace('@THU@',THU)
 html=f'''<input type="hidden" class="display-none preventedit" data-ws1light1class="w1-freecustom-copN">
 <div class="tbs"><div class="tbs__container ws1DefaultWidth">
 <div class="tbs__card tbs__card--main">
