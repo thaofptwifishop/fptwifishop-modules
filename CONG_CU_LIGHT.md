@@ -77,3 +77,8 @@ Trạng thái: ✅ đã thử · 👁 mới đọc giao diện, chưa chạy · 
 - Giờ hỗ trợ thống nhất 7h – 23h, ngoài giờ nhắn Zalo (Thao chốt 16/12): footer chung cop290 + 9 footer riêng (lap-mang-fpt cop107, fpt-camera cop245, camera-fpt-iq4s cop276, camera-fpt-play-4 cop261, fpt-doanh-nghiep cop229, lap-dat-fpt-play cop214, modem-access-point-fpt cop394, modem-fpt-ax3000cv2 cop405, modem-fpt-ax3000hv2 cop417).
 
 Biết thêm gì về công cụ Light → sửa thẳng vào file này, không ghi chỗ khác.
+
+## Trang /tin-tuc (16/12)
+- Danh mục bloglist-27441, danh sách gốc w16-bloglist cop0 (379533, 50 bài/trang, 165 bài). KHÔNG sửa module gốc: kiểu dáng ghi đè bằng CSS trong cop1165 (`modules/tin-tuc/dau-trang_copN.html`, data-id 1204816, đứng ngay trên danh sách). Muốn về giao diện cũ: ẩn/xoá cop1165. Sao lưu HTML cũ: Mac `viet bai tin tuc/tam/tin-tuc-cu-16-12/`.
+- ✅ Khối 1: đầu trang + thẻ "Mới nhất" (chỉ trang 1, dùng :has) + danh sách hàng ngang; bài không có ảnh đại diện hiện logo FPT.
+- CHỜ THAO duyệt khối 1 → khối 2: cột phải + bỏ gán bảng giá cũ 385671 ở bloglist-27441 (module chung 33 trang, chỉ bỏ gán) → khối 3: lọc 6 nhóm (khuyến mãi & bảng giá, hướng dẫn & sửa lỗi, truyền hình & bóng đá, camera, doanh nghiệp, lắp mạng theo khu vực; Light không lọc được theo ?search/?filter) → khối 4: footer cop290 + title, mô tả, og:image.
