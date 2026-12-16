@@ -26,7 +26,7 @@ Trạng thái: ✅ đã thử · 👁 mới đọc giao diện, chưa chạy · 
 - Ghi: POST `/Light1Ads/UpdateModuleShared` {adsID, moduleSharedID: ",landing-<id>,landing-<id>,"} – là cả danh sách, phải đọc danh sách cũ rồi nối thêm, đừng ghi đè.
 - Thứ tự làm: sao lưu bản cũ → gán → kiểm trang thật → xoá bản cũ (chỉ cho lệnh xoá đi qua khi đúng data-id) → kiểm lại.
 - Vị trí (`data-position`) đi theo module, giống nhau ở mọi trang. Nhân bản trang KHÔNG mang theo module chung.
-- Đang dùng chung: bảng giá cop59 (1091341, gốc ở internet-wifi-ca-nhan) 3 trang, xem KE_HOACH_TRANG_GIA_CU.md bước 3; menu cop1155 (1203138, gốc ở trang chủ, xem templates/menu/TOM_TAT.md); footer cop290 (1192274, gốc ở trang chủ) 61 trang; banner cop566 (1194369, gốc ở Cà Mau) → An Giang. ĐỪNG xoá bản gốc.
+- Đang dùng chung: bảng giá cop59 (1091341, gốc ở internet-wifi-ca-nhan) 3 trang, xem KE_HOACH_TRANG_GIA_CU.md bước 3; menu cop1155 (1203138, gốc ở trang chủ, xem templates/menu/TOM_TAT.md); footer cop290 (1192274, gốc ở trang chủ) 425 trang; banner cop566 (1194369, gốc ở Cà Mau) → An Giang. ĐỪNG xoá bản gốc.
 - Gom được tiếp (giống hệt, cùng vị trí ở 34 tỉnh): popup IP FPT, Zalo chào, GA4 cuộn nhanh, Thiết bị & camera, Bé AI, popup Zalo, popup Gọi, nút nổi, thanh mobile.
 - Trang đang hiện module mà KHÔNG có trong `.mn1StringProductID` = trang GỐC → không "bỏ gán" được, xoá là mất ở mọi trang. Trước khi xoá module: danh sách này phải rỗng. Muốn bỏ ở riêng trang gốc: ẩn bằng CSS `section[data-id="…"][data-id]{display:none}` trong Mã Code Riêng.
 - 16/12: /lap-mang-fpt ẩn 2 module chung 380196 ("Lý do vì sao Đăng Ký Internet FPT") + 380216 ("ĐĂNG KÝ WIFI FPT") bằng CSS nằm TRONG cop1098 (`tools/build-lmf-geo.py`), trang khác vẫn hiện. Hiện lại: bỏ dòng `section[data-id="380196"]…` → sinh lại → dán cop1098.
@@ -87,8 +87,8 @@ Biết thêm gì về công cụ Light → sửa thẳng vào file này, không 
 - ✅ Khối 3: nút lọc 6 nhóm cop1167 (data-id 1204818), sinh bằng `python3 tools/build-tin-tuc-loc.py`. Bấm nút mới tải các trang ?page=N, xếp nhóm theo từ khoá trong TIÊU ĐỀ (mảng RULES, xét từ trên xuống), 15 bài rồi "Xem thêm". Link thẳng: `/tin-tuc?chuyen-muc=<khuyen-mai|huong-dan|truyen-hinh|camera|doanh-nghiep|khu-vuc>`. Số bài ghi sẵn (TABS) tính ngày 16/12, tự cập nhật khi khách bấm lọc. Bài không khớp nhóm nào chỉ nằm ở "Tất cả" (6 bài). Trong trình sửa Light nút lọc không chạy.
 - ✅ Khối 4: footer chung cop290 gán thêm bloglist-27441 (37 trang). Title/mô tả: ManageCategory?type=bloglist → Sửa → `.mn1InputMetaTitle`, `.mn1InputMetaDes` (KHÔNG đổi tên danh mục "Tin tức"); og:image ô `#Img` = Files/224/lap-mang-fpt-telecom.jpg.
 - ✅ 16/12 Bảng giá cũ 385671 (w67-pricingplan-1-cop19): đã bỏ gán hết (gửi `moduleSharedID` = ",") rồi XOÁ hẳn ở trang gốc blog-151501 (Thao duyệt). Sao lưu: Mac `viet bai tin tuc/tam/bang-gia-385671-cu-16-12/` (`module-385671.html` + HTML 24 trang).
-- ✅ 16/12 Footer chung cop290 (1192274) gán thêm 24 trang: 16 sản phẩm camera, cart, checkout, search, danh-muc-san-pham, 4 bài viết (61 trang gán). Các bài viết còn lại (~160) chưa có footer.
-- CHỜ THAO: 16 trang sản phẩm camera cũ giá sai (10 trang đồng giá 600k, kể cả combo 5) → đề xuất 301 về /fpt-camera, /camera-fpt-iq4s, /camera-fpt-play-4.
+- ✅ 16/12 Footer chung cop290 (1192274) đã gán đủ 368 bài viết + 16 sản phẩm camera, cart, checkout, search, danh-muc-san-pham (425 mục). BÀI VIẾT MỚI phải gán thêm `blog-<id>`.
+- ✅ 16/12 Chuyển hướng 16 trang sản phẩm camera cũ: camera-iq4s → camera-fpt-iq4s, camera-play-4 → camera-fpt-play-4, 14 trang còn lại → fpt-camera; gỡ 6 trang khỏi sitemap 811.
 - VIỆC RIÊNG, chưa làm: 34/50 bài trang 1 thiếu ảnh đại diện; vài mô tả cũ dính chữ "Meta Description:"; 6 bài chưa thuộc nhóm lọc nào, chờ Thao xếp.
 
 ## Đổi chữ hàng loạt (✅ 16/12)
@@ -96,3 +96,6 @@ Biết thêm gì về công cụ Light → sửa thẳng vào file này, không 
 - Ghi bài: POST `/Light1Product/UpdateProduct`; form của Light KHÔNG gửi bài liên quan → công cụ gửi kèm `ProductRelateID`. GetOneProductJSON = đọc 1 bài.
 - Module mẫu Light (không phải freecustom): chữ lưu qua LƯU; link `tel:` của module tĩnh lưu riêng: POST `/Home/EditAdsModelLinkID` {ID, link, targetLink, rel} → `/Light1Ads/HandleClearCacheByUrls` {savingIDs:"adsID-<id>", pageUrl}. Đổi chữ số điện thoại thì nhớ đổi cả link.
 - ✅ 16/12 Đổi hết 0828 479 111 + 0832 701 701 (đã ngưng): 51 bài, mẫu sản phẩm 379532 (16 trang camera), form 380177, /lap-dat-camera-fpt, /05-5-25-trang-chu, mô tả /fpt-dong-nai, schema /phi-hoa-mang-la-gi. Đăng ký/tư vấn → 0933 000 870, kỹ thuật → 1900 6600. HTML cũ: Mac `viet bai tin tuc/tam/doi-so-dien-thoai-16-12/`.
+- ✅ 16/12 19 bài tổng đài/báo hỏng: báo hỏng → 1900 6600, 0933 000 870 chỉ cho đăng ký mới + nâng cấp. Viết bài mới giữ đúng cách chia này.
+- CHỜ THAO: bảng giá cũ 407244 (w67-pricingplan-1-cop22, Giga 180k…) còn ở 1 bài /dang-ky-lap-mang-fpt-binh-duong-tang-wifi-6-fpt-play-box-lap-trong-24h → xoá?
+- Chuyển hướng nhiều trang 1 lượt: mỗi trang 1 iframe ẩn ManageRedirect, điền 2 ô, bấm nút, chờ ~2s, kiểm `fetch().redirected`.
