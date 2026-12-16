@@ -69,6 +69,7 @@ Trạng thái: ✅ đã thử · 👁 mới đọc giao diện, chưa chạy · 
 ## Trang /lien-he (16/12)
 - cop1164, sinh bằng `python3 tools/build-lien-he.py` (kèm `head/lien-he.html`). 3 ô: lắp mới 0933 000 870 · đang dùng FPT 1900 6600 + /hi-fpt · CTV. Không có form. Footer chung cop290.
 - 16/12: đã xoá 5 module cũ 380585, 380591, 380906, 380887, 380896 (Thao duyệt); bản sao `backup/lien-he-5-module-cu-16-12.html`.
+- og:image (✅ 16/12): ảnh JPG 1200×630 → repo `anh/og/` → /Light1File/Home ô `.mn1UploadImgBtn` qua DataTransfer → form Sửa ô `#Img` = `Files/224/<tên>.jpg` (KHÔNG có / đầu) → `__head(nội dung cũ)` để lưu. /lien-he: lien-he-fpt-telecom.jpg (ChatGPT vẽ).
 - Giờ hỗ trợ thống nhất 7h – 23h, ngoài giờ nhắn Zalo (Thao chốt 16/12): footer chung cop290 + 9 footer riêng (lap-mang-fpt cop107, fpt-camera cop245, camera-fpt-iq4s cop276, camera-fpt-play-4 cop261, fpt-doanh-nghiep cop229, lap-dat-fpt-play cop214, modem-access-point-fpt cop394, modem-fpt-ax3000cv2 cop405, modem-fpt-ax3000hv2 cop417).
 
 Biết thêm gì về công cụ Light → sửa thẳng vào file này, không ghi chỗ khác.
