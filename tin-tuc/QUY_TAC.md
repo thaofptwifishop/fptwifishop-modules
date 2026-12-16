@@ -9,6 +9,7 @@ Bài là hướng dẫn, không phải trang bán hàng. Xưng "bạn". Bản g�
 3. `python3 tools/bai.py xong <slug>` → build + check-bai + commit + push, in SHA và lệnh Light. Lưu `bai/<slug>.html` vào Mac `viet bai tin tuc`. Gửi tiêu đề + mô tả trong chat.
 4. Light (trình duyệt trong app, trang `/Light1Product/ManageProduct?type=blog&categoryID=0&take=100&nameSort=createDateDESC`), nạp light-tools theo SHA: `eval(await (await fetch('https://raw.githubusercontent.com/thaofptwifishop/fptwifishop-modules/<SHA>/tools/light-tools.js')).text())`
    - Bài mới: `await __baiTao(slug, SHA)` (danh mục Tin tức) → ~8s sau `await __baiKiem(slug, {title, desc})`.
+   - Bài mới tạo xong: gán `blog-<id>` cho footer (adsID 1192274) + cột phải (adsID 1209583) qua `/Light1Ads/UpdateModuleShared` (đọc danh sách cũ rồi nối thêm, xem CONG_CU_LIGHT.md).
    - Bài đã có: `await __baiDan(slug, SHA)` (tự sao lưu; hoàn tác: mở Sửa → `__baiUndo(slug)`). Bài cũ ngoài 100 dòng: thêm `&name=<1 từ trong tên>`.
    - Đủ `live, h1ok, titleOk, desc, faqSchema` = true là xong. Không chụp màn hình/bấm chuột trừ khi báo lỗi.
 5. Thao tạo ảnh trên Light xong: `await __baiAnh(slug, SHA)` → `python3 tools/them-anh.py <slug> '<JSON>'` → `bai.py xong` → `__baiDan` (ảnh có width/height).
