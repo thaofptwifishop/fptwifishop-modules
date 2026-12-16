@@ -81,7 +81,7 @@ css=f'''{M}.tbs{{padding:0 0 3.2rem;background:rgb(255,255,255)}}
 {D} .tbs__sharemsg{{position:absolute;top:100%;right:0;z-index:1;max-width:100%;padding:.8rem 1.2rem;border-radius:.8rem;background:rgb(31,42,68);color:rgb(255,255,255);font-size:1.4rem;line-height:1.4;box-sizing:border-box}}
 {N} .w47-blogdetail__first__heading__title{{width:auto;color:rgb(29,29,29);font-size:2.8rem;line-height:1.35}}
 {N} .w47-blogdetail__first__text{{font-family:Poppins,sans-serif;text-align:left}}
-{N} .w47-blogdetail__first__text *:not(i):not(icon):not(pre):not(code):not(kbd):not([class*="fa-"]){{font-family:Poppins,sans-serif}}
+{N} .w47-blogdetail__first__text *:not(i):not(icon):not(pre):not(code):not(kbd):not([class*="fa-"]):not(#tbs-x){{font-family:Poppins,sans-serif}}
 {N} .w47-blogdetail__tableoct{{padding:1.6rem 0}}
 {N} .w47-blogdetail__tableoct__group{{padding:.4rem;border:.1rem solid rgb(227,230,238);border-radius:1.2rem;background:rgb(248,249,252)}}
 {N} .w47-blogdetail__tableoct__heading{{padding:.8rem 1.2rem;min-height:4.4rem;box-sizing:border-box}}
@@ -89,6 +89,7 @@ css=f'''{M}.tbs{{padding:0 0 3.2rem;background:rgb(255,255,255)}}
 {N} .w47-blogdetail__tableoct__heading__title__icon{{color:rgb(194,65,12);font-size:1.8rem}}
 {N} .w47-blogdetail__tableoct__heading__title__text{{margin-left:.8rem;font-size:1.7rem}}
 {N} .w47-blogdetail__tableoct__checkbox:checked ~ .w47-blogdetail__tableoct__heading .w47-blogdetail__tableoct__heading__icon{{transform:rotate(180deg)}}
+{N} .w47-blogdetail__tableoct__body{{transition:none}}
 {N} .w47-blogdetail__tableoct__checkbox:checked ~ .w47-blogdetail__tableoct__body{{overflow-y:auto}}
 {N} .w47-blogdetail__tableoct__body__ol{{margin:0;padding:0 0 .8rem}}
 {N} .w47-blogdetail__tableoct__body__ol > .w47-blogdetail__tableoct__body__ol__text{{font-size:1.5rem}}
@@ -236,7 +237,7 @@ c.querySelectorAll('[style*="font-family"]').forEach(function(x){if(!/^(I|PRE|CO
 var g=group(decodeURIComponent(location.pathname).replace(/^\\/+|\\/+$/g,"").toLowerCase());
 c.querySelectorAll('a[href="#"]').forEach(function(x){
 var s=x.textContent;
-if(/thể thao|ngoại hạng/i.test(s)||(g==="truyen-hinh"&&/đăng ký/i.test(s))){x.setAttribute("href",SALE["truyen-hinh"][3]);}
+if(/thể thao|ngoại hạng/i.test(s)||(g==="truyen-hinh"&&/đăng ký|combo/i.test(s))){x.setAttribute("href",SALE["truyen-hinh"][3]);}
 else if(/đăng ký/i.test(s)){x.setAttribute("href",SALE[g]?SALE[g][3]:"/lap-mang-fpt");}
 });
 }
