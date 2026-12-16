@@ -66,6 +66,7 @@ css=f'''{M}.tbs{{padding:0 0 3.2rem;background:rgb(255,255,255)}}
 {M}.tbs__link:hover{{border-color:rgb(194,65,12);color:rgb(194,65,12)}}
 .light-main:has(.tbs) {D} .w47-blogdetail__second{{display:none}}
 .light-main:has(.tbs) {D} .w47-blogdetail__first{{width:100%;max-width:100%}}
+{D} .le1tblcontent,{D} .tbs__scroll{{max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch}}
 @media only screen and (min-width:992px){{
 .light-main.main:has(.tbs){{display:grid;grid-auto-flow:row dense;grid-template-columns:minmax(0,1fr) minmax(0,88rem) minmax(0,34rem) minmax(0,1fr)}}
 .light-main.main:has(.tbs) > *{{grid-column:1 / -1;min-width:0}}
@@ -104,8 +105,19 @@ e.querySelector(".tbs__postlink").setAttribute("href","/"+l[i][0]);
 e.querySelector(".tbs__posttext").textContent=l[i][1];
 });
 }
-window.tbsColumn={init:init,group:group};
+function tables(){
+if(editing()){return;}
+document.querySelectorAll(".w47-blogdetail__first__text table").forEach(function(x){
+if(x.closest(".le1tblcontent,.tbs__scroll")||x.parentElement.closest("table")){return;}
+var w=document.createElement("div");
+w.className="tbs__scroll";
+x.parentNode.insertBefore(w,x);
+w.appendChild(x);
+});
+}
+window.tbsColumn={init:init,group:group,tables:tables};
 init();
+tables();
 })();'''%(json.dumps(BAI,ensure_ascii=False,separators=(',',':')),json.dumps(BAN,ensure_ascii=False,separators=(',',':')),RULES)
 html=f'''<input type="hidden" class="display-none preventedit" data-ws1light1class="w1-freecustom-copN">
 <div class="tbs"><div class="tbs__container ws1DefaultWidth">
