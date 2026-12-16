@@ -46,9 +46,19 @@ def fill(s):
         '{{FROM}}', '<span class="cam-price__from">%s</span>' % (' (từ %s/tháng)' % money(FROM) if FROM else ''))
 
 
+LINKS = [('Modem Wi-Fi 6', '/modem-fpt-ax3000cv2'), ('camera trong nhà Play4', '/camera-fpt-play-4'), ('camera ngoài trời IQ4S', '/camera-fpt-iq4s')]
+
+
+def link(t):
+    if A.get('link_thiet_bi'):
+        for k, h in LINKS:
+            t = t.replace(k, '<a class="dev-link ws1Link" href="%s" target="_blank" rel="noopener">%s</a>' % (h, k), 1)
+    return t
+
+
 def feat(i, t):
     return ('<li class="cam-price__feat ws1adsitem%s"><i class="cam-price__check fas fa-check" aria-hidden="true"></i>'
-            '<span class="cam-price__feattext allowedit">%s</span></li>') % (' ws1NoDelete' if i == 0 else '', E(t))
+            '<span class="cam-price__feattext allowedit">%s</span></li>') % (' ws1NoDelete' if i == 0 else '', link(E(t)))
 
 
 def card(i, c):
@@ -99,6 +109,8 @@ css = open(os.path.join(T, 'antam.css'), encoding='utf-8').read()
 js = open(os.path.join(T, 'antam.js'), encoding='utf-8').read()
 out = ('<input type="hidden" class="display-none preventedit" data-ws1light1class="w1-freecustom-copN">\n'
        '<style>\n' + css + '</style>\n' + body + '\n<script>\n' + js + '</script>\n')
+if A.get('link_thiet_bi'):
+    css = '.w1-freecustom-copN .dev-link{color:#2a52c9;text-decoration:underline;text-underline-offset:2px;}\n' + css
 if ROOT != 'cam-price':
     css, body, js = [x.replace('cam-price', ROOT).replace('camPrice', ROOT.title().replace('-', '')[0].lower() + ROOT.title().replace('-', '')[1:]) for x in (css, body, js)]
 out = ('<input type="hidden" class="display-none preventedit" data-ws1light1class="w1-freecustom-copN">\n'
