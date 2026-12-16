@@ -31,6 +31,7 @@ Trạng thái: ✅ đã thử · 👁 mới đọc giao diện, chưa chạy · 
 - Trang đang hiện module mà KHÔNG có trong `.mn1StringProductID` = trang GỐC → không "bỏ gán" được, xoá là mất ở mọi trang. Trước khi xoá module: danh sách này phải rỗng. Muốn bỏ ở riêng trang gốc: ẩn bằng CSS `section[data-id="…"][data-id]{display:none}` trong Mã Code Riêng.
 - 16/12: /lap-mang-fpt ẩn 2 module chung 380196 ("Lý do vì sao Đăng Ký Internet FPT") + 380216 ("ĐĂNG KÝ WIFI FPT") bằng CSS nằm TRONG cop1098 (`tools/build-lmf-geo.py`), trang khác vẫn hiện. Hiện lại: bỏ dòng `section[data-id="380196"]…` → sinh lại → dán cop1098.
 - 16/12: /lap-mang-fpt ẩn bong bóng chữ của Bé AI (cop219 `.bai__hello`) trên mobile ≤767px, cũng bằng CSS trong cop1098; robot và desktop giữ nguyên.
+- 16/12: /lap-mang-fpt nút nhanh tới gói (cop222, `modules/lap-mang-fpt/nut-nhanh_copN.html`): mobile 2 cột x 3 hàng, hết kéo ngang. Bản cũ: `backup/lap-mang-fpt-cop222-nut-nhanh-truoc-16-12.html`.
 - Muốn bỏ module cũ mà chưa xoá: dán khung rỗng (input ẩn + 1 div) vào module đó, còn khôi phục được.
 - Sửa nhiều module 1 lượt bằng `__patch`: chờ ~1,2s giữa các module + kiểm trang thật (15/12: 1 module không ăn).
 - Dán nhiều trang chạy nền (✅ 15/12, 34 trang ~10 phút): tab mẹ PHẢI mở `EditViewLight?url=thu-repo`, mỗi trang 1 iframe EditViewLight + `contentWindow.eval(light-tools)` → `__dang`. Tab mẹ là trang thường thì JS module tưởng đang ở trang khách → lưu cứng giá khuyến mãi vào HTML (kiểm: HTML trang thật không được có `fkm-add`).
