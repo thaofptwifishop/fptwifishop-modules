@@ -27,3 +27,4 @@ git -c push.negotiate=true push origin HEAD:main
 SHA=$(git rev-parse HEAD)
 echo "CAN DAN LAI /lap-mang-fpt: mo EditViewLight?url=lap-mang-fpt, nap light-tools theo SHA roi:"
 echo "  await __dang([['modules/lap-mang-fpt/gia-theo-phuong_copN.html','cop1098']], '$SHA')"
+if [ -n "$W7" ]; then echo "  tai lai trinh sua roi: await __dang([['modules/lap-mang-fpt/wifi7_copN.html','cop1161']], '$SHA')"; fi

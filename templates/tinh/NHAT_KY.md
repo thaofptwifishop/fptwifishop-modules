@@ -55,3 +55,4 @@
 - 15/12: menu đầu trang mới cop1155 dùng chung thay menu riêng cop16–cop49 ở 34 trang tỉnh. Chi tiết: templates/menu/TOM_TAT.md.
 - 15/12 Dán lại m1-bang-gia 34 trang (f1fc932): FTEL30 cho nhóm tỉnh cũ có đuôi chữ, tìm phường có số. Các module khác không đổi.
 - 16/12 /lap-mang-fpt: gắn 42 link thiết bị + camera (class `dev-link`, mở tab mới) ở cop74, cop191, cop1134, cop35, cop79; sửa trực tiếp trên trang. Riêng cop1134 dựng từ `triple-lmf.json` (`link_thiet_bi`). Sao lưu: Mac `viet bai tin tuc/tam/lap-mang-fpt-cu-16-12/trang.html`.
+- 16/12 /lap-mang-fpt: thêm module Wi-Fi 7 cop1161 (sau cop35, trước cop79) + mục "Wi-Fi 7" ở menu nhảy nhanh cop222. Dựng: `build_wifi7.py data/tinh-ho-chi-minh.json --lmf`; giá đổi theo cop1098 (`wifi7Tinh.dat`), tỉnh có `wifi7_bao_gia` → "Gọi báo giá". `dong-bo-geo.sh` tự dựng lại và in lệnh dán.
