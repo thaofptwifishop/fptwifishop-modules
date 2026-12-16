@@ -26,7 +26,7 @@ Trạng thái: ✅ đã thử · 👁 mới đọc giao diện, chưa chạy · 
 - Ghi: POST `/Light1Ads/UpdateModuleShared` {adsID, moduleSharedID: ",landing-<id>,landing-<id>,"} – là cả danh sách, phải đọc danh sách cũ rồi nối thêm, đừng ghi đè.
 - Thứ tự làm: sao lưu bản cũ → gán → kiểm trang thật → xoá bản cũ (chỉ cho lệnh xoá đi qua khi đúng data-id) → kiểm lại.
 - Vị trí (`data-position`) đi theo module, giống nhau ở mọi trang. Nhân bản trang KHÔNG mang theo module chung.
-- Đang dùng chung: bảng giá cop59 (1091341, gốc ở internet-wifi-ca-nhan) 3 trang, xem KE_HOACH_TRANG_GIA_CU.md bước 3; menu cop1155 (1203138, gốc ở trang chủ, xem templates/menu/TOM_TAT.md); footer cop290 (1192274, gốc ở trang chủ) 425 trang; banner cop566 (1194369, gốc ở Cà Mau) → An Giang. ĐỪNG xoá bản gốc.
+- Đang dùng chung: bảng giá cop59 (1091341, gốc ở internet-wifi-ca-nhan) 3 trang, xem KE_HOACH_TRANG_GIA_CU.md bước 3; menu cop1155 (1203138, gốc ở trang chủ, xem templates/menu/TOM_TAT.md); footer cop290 (1192274, gốc ở trang chủ) 426 trang; banner cop566 (1194369, gốc ở Cà Mau) → An Giang. ĐỪNG xoá bản gốc.
 - Gom được tiếp (giống hệt, cùng vị trí ở 34 tỉnh): popup IP FPT, Zalo chào, GA4 cuộn nhanh, Thiết bị & camera, Bé AI, popup Zalo, popup Gọi, nút nổi, thanh mobile.
 - Trang đang hiện module mà KHÔNG có trong `.mn1StringProductID` = trang GỐC → không "bỏ gán" được, xoá là mất ở mọi trang. Trước khi xoá module: danh sách này phải rỗng. Muốn bỏ ở riêng trang gốc: ẩn bằng CSS `section[data-id="…"][data-id]{display:none}` trong Mã Code Riêng.
 - 16/12: /lap-mang-fpt ẩn 2 module chung 380196 ("Lý do vì sao Đăng Ký Internet FPT") + 380216 ("ĐĂNG KÝ WIFI FPT") bằng CSS nằm TRONG cop1098 (`tools/build-lmf-geo.py`), trang khác vẫn hiện. Hiện lại: bỏ dòng `section[data-id="380196"]…` → sinh lại → dán cop1098.
@@ -88,6 +88,8 @@ Biết thêm gì về công cụ Light → sửa thẳng vào file này, không 
 - ✅ Khối 4: footer chung cop290 gán thêm bloglist-27441 (37 trang). Title/mô tả: ManageCategory?type=bloglist → Sửa → `.mn1InputMetaTitle`, `.mn1InputMetaDes` (KHÔNG đổi tên danh mục "Tin tức"); og:image ô `#Img` = Files/224/lap-mang-fpt-telecom.jpg.
 - ✅ 16/12 Bảng giá cũ 385671 (w67-pricingplan-1-cop19): đã bỏ gán hết (gửi `moduleSharedID` = ",") rồi XOÁ hẳn ở trang gốc blog-151501 (Thao duyệt). Sao lưu: Mac `viet bai tin tuc/tam/bang-gia-385671-cu-16-12/` (`module-385671.html` + HTML 24 trang).
 - ✅ 16/12 Footer chung cop290 (1192274) đã gán đủ 368 bài viết + 16 sản phẩm camera, cart, checkout, search, danh-muc-san-pham (425 mục). BÀI VIẾT MỚI phải gán thêm `blog-<id>`.
+- ✅ 16/12 /internet-wifi-ca-nhan (landing-85385): gán cop290; form "ĐĂNG KÝ NGAY" w76 (1091347) đổi vị trí 1999 → 11 để đứng trước footer (13). Trang chưa có footer trước đó.
+- CHƯA có footer (dò 391 trang trong sitemap, 16/12): internet-wifi-cho-game-thu (form w76 1091516 cũng ở vị trí 1999 → đổi 11 rồi mới gán), gioi-thieu, meo-thu-thuat, wifi-7-fpt-speedx, phi-hoa-mang-la-gi; và các trang định chuyển hướng: fpt-dong-nai, khuyen-mai-wifi, lap-dat-camera-fpt, lap-dat-internet-fpt, ngoai-hang-anh, tong-dai-lap-mang-fpt-vung-tau.
 - ✅ 16/12 Chuyển hướng 16 trang sản phẩm camera cũ: camera-iq4s → camera-fpt-iq4s, camera-play-4 → camera-fpt-play-4, 14 trang còn lại → fpt-camera; gỡ 6 trang khỏi sitemap 811.
 - VIỆC RIÊNG, chưa làm: 34/50 bài trang 1 thiếu ảnh đại diện; vài mô tả cũ dính chữ "Meta Description:"; 6 bài chưa thuộc nhóm lọc nào, chờ Thao xếp.
 
