@@ -71,6 +71,12 @@
 .w47-blogdetail.w47-blogdetail-cop0 .w47-blogdetail__first__text a{overflow-wrap:anywhere;white-space:normal}
 .w47-blogdetail.w47-blogdetail-cop0 .w47-blogdetail__first__text iframe{max-width:100%}
 .w47-blogdetail.w47-blogdetail-cop0 .le1tblcontent,.w47-blogdetail.w47-blogdetail-cop0 .tbs__scroll{max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch}
+.w47-blogdetail.w47-blogdetail-cop0 .w47-blogdetail__first__heading__vote{display:none}
+.w47-blogdetail.w47-blogdetail-cop0 .w47-blogdetail__first__heading__info{position:relative;margin-bottom:1.6rem;padding:.6rem 0}
+.w47-blogdetail.w47-blogdetail-cop0 .w47-blogdetail__first__heading__info__social__icon{display:flex;align-items:center;justify-content:center;width:4rem;height:4rem;margin-left:1rem;border-radius:50%;background:rgb(24,119,242);color:rgb(255,255,255);font-size:1.8rem;text-decoration:none}
+.w47-blogdetail.w47-blogdetail-cop0 .w47-blogdetail__first__heading__info__social__icon:hover{color:rgb(255,255,255)}
+.w47-blogdetail.w47-blogdetail-cop0 .tbs__sharezl{color:rgb(255,255,255);font-size:1.2rem;font-weight:700;line-height:1}
+.w47-blogdetail.w47-blogdetail-cop0 .tbs__sharemsg{position:absolute;top:100%;right:0;z-index:1;max-width:100%;padding:.8rem 1.2rem;border-radius:.8rem;background:rgb(31,42,68);color:rgb(255,255,255);font-size:1.4rem;line-height:1.4;box-sizing:border-box}
 @media only screen and (min-width:992px){
 .light-main.main:has(.tbs){display:grid;grid-auto-flow:row dense;grid-template-columns:minmax(0,1fr) minmax(0,88rem) minmax(0,34rem) minmax(0,1fr)}
 .light-main.main:has(.tbs) > *{grid-column:1 / -1;min-width:0}
@@ -132,7 +138,61 @@ x.parentNode.insertBefore(w,x);
 w.appendChild(x);
 });
 }
-window.tbsColumn={init:init,group:group,tables:tables};
+function pad(n){return (n<10?"0":"")+Number(n);}
+function dateVN(t){
+var m=/^\s*(\d{1,2})\/(\d{1,2})\/(\d{4})\s+(\d{1,2}):(\d{2})(?::\d{2})?\s*(AM|PM)\s*$/i.exec(t);
+if(!m){return t;}
+return pad(m[2])+"/"+pad(m[1])+"/"+m[3]+" "+pad(Number(m[4])%12+(/pm/i.test(m[6])?12:0))+":"+m[5];
+}
+function notice(box,t){
+var n=box.querySelector(".tbs__sharemsg");
+if(!n){n=document.createElement("span");n.className="tbs__sharemsg";n.setAttribute("role","status");box.appendChild(n);}
+n.textContent=t;n.style.display="block";
+clearTimeout(notice.t);
+notice.t=setTimeout(function(){n.style.display="none";},5000);
+}
+function copy(t){
+if(navigator.clipboard&&window.isSecureContext){return navigator.clipboard.writeText(t);}
+return new Promise(function(ok,no){
+var i=document.createElement("textarea"),d=false;
+i.value=t;i.style.position="fixed";i.style.opacity="0";
+document.body.appendChild(i);i.select();
+try{d=document.execCommand("copy");}catch(e){d=false;}
+i.remove();
+if(d){ok();}else{no();}
+});
+}
+function heading(){
+if(editing()){return;}
+var H=".w47-blogdetail__first__heading__",box=document.querySelector(H+"info");
+if(!box||box.querySelector(".tbs__sharezl")){return;}
+var vote=document.querySelector(H+"vote"),d=box.querySelector(H+"info__date__text"),url=location.origin+location.pathname;
+if(vote){vote.remove();}
+if(d){d.textContent=dateVN(d.textContent);}
+box.querySelectorAll(H+"info__social__icon").forEach(function(a){
+if(a.querySelector(".fa-facebook")){
+a.href="https://www.facebook.com/sharer/sharer.php?u="+encodeURIComponent(url);
+a.target="_blank";a.rel="noopener";
+a.setAttribute("aria-label","Chia sẻ bài viết lên Facebook");
+return;
+}
+if(!a.querySelector(".fa-youtube")){return;}
+a.innerHTML='<span class="tbs__sharezl">Zalo</span>';
+a.setAttribute("role","button");a.setAttribute("tabindex","0");
+a.setAttribute("aria-label","Chia sẻ bài viết qua Zalo");
+var run=function(){
+if(navigator.share&&/Android|iPhone|iPad|iPod/i.test(navigator.userAgent)){
+navigator.share({title:document.title,url:url}).catch(function(){});
+return;
+}
+copy(url).then(function(){notice(box,"Đã chép link bài viết. Mở Zalo rồi dán để gửi.");},function(){notice(box,"Chưa chép được link. Bạn chép ở thanh địa chỉ nhé.");});
+};
+a.addEventListener("click",function(e){e.preventDefault();run();});
+a.addEventListener("keydown",function(e){if(e.key==="Enter"||e.key===" "){e.preventDefault();run();}});
+});
+}
+window.tbsColumn={init:init,group:group,tables:tables,heading:heading,dateVN:dateVN};
+heading();
 init();
 tables();
 })();
