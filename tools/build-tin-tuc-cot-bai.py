@@ -5,7 +5,7 @@ R=os.path.join(os.path.dirname(os.path.abspath(__file__)),'..')
 M='.w1-freecustom-copN '
 D='.w47-blogdetail.w47-blogdetail-cop0'
 # chay thu giao dien moi: THU='<data-productid bai>'; THU='' = bat cho moi bai
-THU='306956'
+THU=''
 N=(f'.light-main:has(.w47-blogdetail__first__heading__title[data-productid="{THU}"]) ' if THU else '')+D
 # 'nhom': [[link, ten]...] – toi da 8 bai, trang hien 5 bai dau khac bai dang xem
 BAI={
