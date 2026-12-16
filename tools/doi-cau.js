@@ -8,7 +8,7 @@ var rx=function(s){var o='';s=s.trim();for(var i=0;i<s.length;i++){var c=s[i],cp
  if(i<s.length-1&&!/\s/.test(c)&&!/\s/.test(s[i+1]))o+=T}return new RegExp(o,'gu')};
 var part=function(raw,txt){if(txt==null)return raw;var plain=raw.replace(/<[^>]+>/g,'').replace(/&nbsp;|\s+/g,' ').replace(/&amp;/g,'&');if(plain.replace(/\s/g,'')===txt.replace(/\s/g,''))return raw;
  var lead=(raw.match(/^(?:\s|<[^>]+>)*/)||[''])[0],rest=raw.slice(lead.length),tags=(rest.match(/<[^>]+>/g)||[]).join('');
- var sp=/^\s/.test(txt)&&!/\s$/.test(lead)?' ':'';var r=lead+sp+txt.replace(/^\s+/,'')+tags;for(var k=0;k<4;k++)r=r.replace(/<(strong|b|em|span)(?:\s[^>]*)?><\/\1>/g,'');return r};
+ if(/^\s*([.,;:!?)]|$)/.test(txt))lead=lead.replace(/(<[^>]+>)|\s+|&nbsp;/g,function(m,t){return t||''});var sp=/^\s/.test(txt)&&!/\s$/.test(lead)?' ':'';var r=lead+sp+txt.replace(/^\s+/,'')+tags;for(var k=0;k<4;k++)r=r.replace(/<(strong|b|em|span)(?:\s[^>]*)?><\/\1>/g,'');return r};
 var one=function(h,a,b){var n=0,re=rx(a),ia=a.trim().indexOf('§'),ib=b.search(/[§¤]/);
  h=h.replace(re,function(m){n++;var sp=m.match(new RegExp(N+'(?![^<]*>)')),p=b[ib];var lit=function(x){return x.replace(/§/g,'0933 000 870').replace(/¤/g,'1900 6600')};
   if(ia>=0&&ib>=0){return part(m.slice(0,sp.index),lit(b.slice(0,ib)))+(p==='§'?sp[0]:'1900 6600')+part(m.slice(sp.index+sp[0].length),lit(b.slice(ib+1)))}
