@@ -61,4 +61,9 @@ Trạng thái: ✅ đã thử · 👁 mới đọc giao diện, chưa chạy · 
 - "Không thấy mail" → xem trước `/Light1FormData/Index?loc=all&q=<slug>`: có dòng = lỗi phía mail; không có = Light không lưu.
 - Sang được /thank-you KHÔNG có nghĩa là đã lưu: 15:18 gửi thử trên máy tính sang /thank-you mà không lưu, 15:34 gửi bằng điện thoại cùng mạng thì lưu. Nghi bộ lọc bot của Light (mỗi lượt kèm mã người thật lấy từ chuột/phím/chạm), chưa chứng minh. Thử form: dùng điện thoại, gõ tay.
 
+## Trang cảm ơn (16/12)
+- /thank-you: cop1162, sinh bằng `python3 tools/build-cam-on.py`. 7h–23h (giờ VN) hiện "gọi lại trong vòng 5 phút", ngoài giờ hiện "liên hệ lại vào lúc 7h sáng"; đổi giờ ở OPEN/CLOSE trong file đó. Banner X3 (379588) + chữ cũ (379567) ẩn bằng CSS trong module, chưa xoá.
+- /cam-on-ctv: trang 95902, cop1163, noindex; form /cong-tac-vien (cop10) chuyển về đây. Slug trang cảm ơn khác KHÔNG được chứa "thank-you": GTM bắn chuyển đổi Form cho mọi URL có chữ đó. KHÔNG đổi slug /thank-you.
+- Tạo trang trống (✅): ManageCategory?type=landing → điền `#Url`, `__meta({ten})`, `#Robots` → `.mn1SubmitCreateBtnText` (trang tự tải lại) → `__add` + `__dang` → gán menu cop1155.
+
 Biết thêm gì về công cụ Light → sửa thẳng vào file này, không ghi chỗ khác.

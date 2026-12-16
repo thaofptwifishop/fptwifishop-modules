@@ -19,7 +19,7 @@ import unicodedata
 R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(R, 'data', 'trang.json')
 ADS = {'/lap-mang-fpt', '/lap-dat-fpt-play'}
-RAC = re.compile(r'^/(backup|demo|coppy|copy|test|\d\d-\d+-\d+)|^/thank-you$')
+RAC = re.compile(r'^/(backup|demo|coppy|copy|test|\d\d-\d+-\d+)|^/(thank-you|cam-on-ctv)$')
 PRE = r'^(thanh pho|thi xa|thi tran|dac khu|phuong|quan|huyen|tinh|xa) '
 TONE = {'òa': 'oà', 'óa': 'oá', 'ỏa': 'oả', 'õa': 'oã', 'ọa': 'oạ', 'òe': 'oè', 'óe': 'oé', 'ỏe': 'oẻ', 'õe': 'oẽ', 'ọe': 'oẹ',
         'ùy': 'uỳ', 'úy': 'uý', 'ủy': 'uỷ', 'ũy': 'uỹ', 'ụy': 'uỵ'}
