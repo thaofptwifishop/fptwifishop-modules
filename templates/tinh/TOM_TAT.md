@@ -15,7 +15,7 @@ tuyen-quang, lao-cai, lang-son, cao-bang, son-la, dien-bien, lai-chau, ha-noi (0
 - Đủ 34 tỉnh. Đồng bộ giá đợt 10/12 xong (NHAT_KY).
 
 ## Quy trình nhanh (chi tiết `HOI_TINH.md`)
-Phiếu 3 câu → `tao-data.py` (data từ /bang-gia-fpt + CSV tỉnh cũ) → viết ô `seo` → `tinh.py <tinh>` → `__dang` → `__quanTri` + `__headTinh` (metatitle/mô tả/head) → `trang-tinh.py` chạy trên Mac. Thao chỉ: trả lời 3 câu, (nhân bản trang), up og:image.
+Phiếu 3 câu → `tao-data.py` (data từ /bang-gia-fpt + CSV tỉnh cũ) → viết ô `seo` → `tinh.py <tinh>` → `__dang` → `__quanTri` + `__headTinh` (metatitle/mô tả/head) → `trang-tinh.py` chạy trên Mac. Thao chỉ: trả lời 3 câu, (nhân bản trang). og:image: ảnh chung, xem CONG_CU_LIGHT.md.
 
 ## Quy tắc chốt (chính – đủ hơn ở CHI_TIET.md)
 - Schema head + FAQ: Thao duyệt sẵn → sinh xong dán luôn.
@@ -26,7 +26,6 @@ Phiếu 3 câu → `tao-data.py` (data từ /bang-gia-fpt + CSV tỉnh cũ) → 
 - Wi-Fi 7: tỉnh nào làm thì kiểm fpt.vn có bán chưa.
 
 ## Còn chờ Thao
-1. og:image cả 34 trang (ô Img trang nhân bản đang chứa chữ "Light1Category/ManageCategory" → chọn ảnh lại).
 2. Metatitle: /lap-mang-fpt-ho-chi-minh đang chữ thường "Lắp mạng fpt hồ chí minh"; Lâm Đồng không dấu + meta description = `mo_ta`.
 3. Miền Trung (Đà Nẵng, Huế, Khánh Hoà, Quảng Ngãi, Quảng Trị): Claude đặt `--lap hen_lich` (không cam kết trong ngày) – Thao xác nhận đúng chưa. Đà Nẵng: xem lại N29/Hoàng Sa (Thao: để sau). (Đắk Lắk, Gia Lai, Hà Tĩnh, Nghệ An, Thanh Hóa, Ninh Bình, Hưng Yên, Hải Phòng, Quảng Ninh, Bắc Ninh, Thái Nguyên, Phú Thọ: Thao chốt hen_lich 09/12.)
 4. Ảnh Internet Lux 800 → thêm `img` vào cards.json → build → dán.
