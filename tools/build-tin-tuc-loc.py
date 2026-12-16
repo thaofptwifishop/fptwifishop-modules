@@ -2,7 +2,7 @@
 # python3 tools/build-tin-tuc-loc.py -> modules/tin-tuc/loc-chuyen-muc_copN.html
 import os
 R=os.path.join(os.path.dirname(os.path.abspath(__file__)),'..')
-TABS=[('','Tất cả',165),('khuyen-mai','Khuyến mãi &amp; bảng giá',41),('huong-dan','Hướng dẫn &amp; sửa lỗi',58),('truyen-hinh','Truyền hình &amp; bóng đá',21),('camera','Camera',3),('doanh-nghiep','Doanh nghiệp',17),('khu-vuc','Lắp mạng theo khu vực',19)]
+TABS=[('','Tất cả',165),('khuyen-mai','Khuyến mãi &amp; bảng giá',41),('huong-dan','Hướng dẫn &amp; sửa lỗi',58),('truyen-hinh','Truyền hình &amp; bóng đá',21),('camera','Camera',3),('doanh-nghiep','Doanh nghiệp',17),('khu-vuc','Theo khu vực',19)]
 M='.w1-freecustom-copN '
 L='.w16-bloglist.w16-bloglist-cop0'
 btn='\n'.join(f'<div class="ttl__item ws1adsitem{" ws1NoDelete" if i==0 else ""}"><button class="ttl__btn{" ttl__btn--js-active" if i==0 else ""}" type="button" data-value="{k}" aria-pressed="{"true" if i==0 else "false"}"><span class="ttl__name allowedit">{t}</span><span class="ttl__num">{n}</span></button></div>' for i,(k,t,n) in enumerate(TABS))
@@ -10,7 +10,7 @@ css=f'''{M}.ttl{{width:100%;padding:2.8rem 0 0;background:rgb(255,255,255)}}
 {M}.ttl__container{{max-width:120rem;margin:0 auto;padding-left:1.6rem;padding-right:1.6rem;box-sizing:border-box}}
 {M}.ttl__list{{display:flex;flex-wrap:wrap;margin:0 -.4rem}}
 {M}.ttl__item{{margin:0 .4rem .8rem}}
-{M}.ttl__btn{{display:flex;align-items:center;min-height:4.4rem;padding:.6rem 1.5rem;border:.1rem solid rgb(227,230,238);border-radius:2.2rem;background:rgb(255,255,255);color:rgb(31,42,68);font-family:inherit;font-size:1.5rem;font-weight:600;line-height:1.35;cursor:pointer;box-sizing:border-box}}
+{M}.ttl__btn{{display:flex;align-items:center;min-height:4.4rem;padding:.6rem 1.3rem;border:.1rem solid rgb(227,230,238);border-radius:2.2rem;background:rgb(255,255,255);color:rgb(31,42,68);font-family:inherit;font-size:1.4rem;font-weight:600;line-height:1.35;cursor:pointer;box-sizing:border-box}}
 {M}.ttl__btn:hover{{border-color:rgb(194,65,12);color:rgb(194,65,12)}}
 {M}.ttl__btn.ttl__btn--js-active{{border-color:rgb(194,65,12);background:rgb(194,65,12);color:rgb(255,255,255)}}
 {M}.ttl__num{{margin-left:.7rem;font-size:1.3rem;font-weight:400}}
