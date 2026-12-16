@@ -117,6 +117,7 @@ HTML = '''<input type="hidden" class="display-none preventedit" data-ws1light1cl
 .w1-freecustom-copN .lmfgeo__date{margin:0 0 1.2rem;text-align:center;color:#5b6475;font-size:1.3rem;line-height:1.5}
 .w1-freecustom-copN .lmfgeo__chg{display:none;margin-left:0.8rem;padding:0.4rem 1.2rem;border:0.15rem solid #c2410c;border-radius:10rem;background:#ffffff;color:#c2410c;font-size:1.4rem;font-weight:700;cursor:pointer}
 section[data-id="380196"][data-id],section[data-id="380216"][data-id]{display:none}
+@media only screen and (max-width:767px){.bai__dock .bai__hello[class]{display:none}}
 .lmfgeo-hero{display:block;margin-top:0.4rem;color:#1f2a44;font-size:1.4rem;font-weight:600}
 .lmfgeo-hero__place{color:#c2410c;font-weight:800}
 .lmfgeo-hero__chg{margin-left:0.6rem;color:#0068ff;font-weight:700;text-decoration:underline;cursor:pointer}
