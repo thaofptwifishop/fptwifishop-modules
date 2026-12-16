@@ -107,6 +107,8 @@ function check(file) {
   const low = body.toLowerCase();
   const bad = BANNED.filter(b => low.includes(b));
   if (/(^|[.!?:]\s)trước khi/i.test(body)) bad.push('Trước khi… (đầu câu)');
+  const hua = body.match(/[^.!?]{0,40}((liên hệ|gọi lại|phản hồi|xử lý|hỗ trợ)[^.!?]{0,25}(trong|sau)( vòng)? (\d+\s*[–-]\s*)?\d+ phút|cài (đặt )?giúp miễn phí|nhanh hơn (gọi )?tổng đài)/gi);
+  if (hua) warn.push('Lời hứa nên bỏ (Thao 16/12): ' + hua.map(x => x.trim()).join(' | '));
   if (bad.length) err.push('Cụm bị cấm: ' + bad.join('; '));
   const nguon = path.join(ROOT, 'tin-tuc/nguon', path.basename(file));
   const hasNguon = fs.existsSync(nguon);

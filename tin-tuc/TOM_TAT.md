@@ -1,4 +1,4 @@
-# TIN TỨC fptwifishop.vn – tóm tắt (cập nhật 08/12/2026)
+# TIN TỨC fptwifishop.vn – tóm tắt (cập nhật 16/12/2026)
 
 ---- COPY VÀO CHAT MỚI ----
 kết nối repo. Viết bài tin tức: <đề tài / từ khoá> (hoặc: sửa bài Light AI <link>).
@@ -22,6 +22,12 @@ Gắn thư mục Mac: "viet bai tin tuc" (lưu bản HTML mỗi bài + file tả
 
 ## Theo dõi index (Thao 08/12)
 - `tin-tuc/can-index.csv` + Google Sheet "Theo dõi index bài fptwifishop.vn" (id 12oCRWRv9R9LMg-X6suxZ9jYgbRbo_DFvrvf-qpl_d78) cùng nội dung. Mỗi lần đăng bài mới / sửa → Claude thêm dòng ở cả 2. Thao gửi index trong Search Console rồi ghi ngày vào cột da_index (Sheet); Claude đồng bộ về csv khi mở việc tin tức.
+
+## Viết lại bài cũ mỗi ngày (Thao 16/12)
+- Mục tiêu: 2–3 bài cũ/ngày. Claude đề xuất, Thao cùng chọn → viết lại TỪNG bài theo QUY_TAC (dàn ý gửi Thao trước). Không sửa hàng loạt câu chữ bài cũ nữa.
+- Câu mở chat: "kết nối repo, đọc tin-tuc/TOM_TAT.md, chọn bài cũ viết lại hôm nay".
+- Gặp khi viết lại: các bài lắp mới còn "liên hệ trong 30 phút"; /tong-dai-fpt-ben-cat… (mô tả "Xử lý sự cố trong 25–55 phút"); /lap-mang-fpt-cho-sinh-vien-phong-tro (lời khen "nhắn Zalo trực tiếp anh", phí hoà mạng 299.000đ); 2 bài khuyến mãi cũ ở mục Còn chờ Thao.
+- Đã viết lại: (trống)
 
 ## Nguồn đề tài hằng ngày
 - Thao gửi danh sách "Cụm từ tìm kiếm mới" của bot 247 mỗi ngày → Claude kiểm trùng, gợi ý cụm nên viết (ưu tiên ý định lắp mạng/camera), Thao chọn.
