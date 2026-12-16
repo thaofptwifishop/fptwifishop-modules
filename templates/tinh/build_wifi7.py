@@ -5,11 +5,17 @@ from urllib.parse import quote
 # Goi Wi-Fi 7 (mau khoi goi cuoc fpt.vn/internet-wifi-7-xgspon). Noi dung: templates/tinh/wifi7.json.
 # Gia theo nhom: data nhom.<N>.gia[<ma>] (dong-bo-gia.py --ghi lay tu /bang-gia-fpt); nhom thieu gia -> "Goi bao gia".
 # wifi7_bao_gia: true trong data -> ca 4 goi 'Goi bao gia'; ma trong goi_bao_gia cung vay.
+# /lap-mang-fpt: build_wifi7.py data/tinh-ho-chi-minh.json --lmf (ghi de bang khoa 'lmf' trong wifi7.json; gia doi theo cop1098 goi wifi7Tinh.dat)
 # Theo phuong / vung khach chon o module bang gia (.lmt) tren cung trang; nut Dang ky ngay -> popup ws1GeneralForm.
 E = html.escape
 T = os.path.dirname(os.path.abspath(__file__))
 D = json.load(open(sys.argv[1], encoding='utf-8'))
 W = json.load(open(os.path.join(T, 'wifi7.json'), encoding='utf-8'))
+LMF = '--lmf' in sys.argv
+if LMF:
+    W.update(W['lmf'])
+    W['loc_hint'] = W['chua_chon']
+    D['vung'] = []
 G = D['nhom']
 TINH = D.get('ten_ngan') or D['ten']
 W = json.loads(json.dumps(W, ensure_ascii=False).replace('{{TINH}}', TINH))
@@ -66,7 +72,7 @@ def card(i, c):
                         E(W['speed']), E(c['down']), E(c['up']), ''.join(feat(k, t) for k, t in enumerate(c['dt'])), plist(c['ma']))
 
 
-where = D['ten'] + (' - khu vực ' + V[VD]['ten'] if V and VD >= 0 else '')
+where = W['chua_chon'] if LMF else D['ten'] + (' - khu vực ' + V[VD]['ten'] if V and VD >= 0 else '')
 body = ('<div class="wf7" data-code="%s" data-value="%s" data-region="%d" data-hint="%s"><div class="wf7__container ws1DefaultWidth">'
         '<div class="wf7__head"><h2 class="wf7__title ws1Name">%s</h2>'
         '<div class="wf7__loc" role="button" tabindex="0" aria-label="%s"><i class="wf7__loc-icon fas fa-map-marker-alt" aria-hidden="true"></i><span class="wf7__loc-name">%s</span></div>'
@@ -85,14 +91,14 @@ body = ('<div class="wf7" data-code="%s" data-value="%s" data-region="%d" data-h
         '<div class="wf7__sendbox"><a class="wf7__send ws1GeneralFormSendBtn ws1Link" href="/thank-you"><span class="wf7__send-text allowedit">GỬI ĐĂNG KÝ</span></a></div></div>'
         '<a class="wf7__pcall ws1Link" href="tel:0933000870"><span class="wf7__pcall-text allowedit">Hoặc gọi ngay 0933 000 870</span></a>'
         '</div></div>'
-        '</div>') % (DEF, E(D['ten']), VD if V else -1, E(W['loc_hint']), E(W['title']), E(W['loc_hint']), E(where), E(W['sub']),
-                     ''.join(card(i, c) for i, c in enumerate(W['the'])), E(W['note']), E(D['ten']))
+        '</div>') % (DEF, E('Chưa chọn khu vực' if LMF else D['ten']), VD if V else -1, E(W['loc_hint']), E(W['title']), E(W['loc_hint']), E(where), E(W['sub']),
+                     ''.join(card(i, c) for i, c in enumerate(W['the'])), E(W['note']), E('Chưa chọn khu vực' if LMF else D['ten']))
 
 css = open(os.path.join(T, 'wifi7.css'), encoding='utf-8').read()
 js = open(os.path.join(T, 'wifi7.js'), encoding='utf-8').read()
 out = ('<input type="hidden" class="display-none preventedit" data-ws1light1class="w1-freecustom-copN">\n'
        '<style>\n' + css + '</style>\n' + body + '\n<script>\n' + js + '</script>\n')
-dst = 'modules/lap-mang-fpt-%s/m5-wifi7_copN.html' % D['slug']
+dst = 'modules/lap-mang-fpt/wifi7_copN.html' if LMF else 'modules/lap-mang-fpt-%s/m5-wifi7_copN.html' % D['slug']
 os.makedirs(os.path.dirname(dst), exist_ok=True)
 open(dst, 'w', encoding='utf-8').write(out)
 print(dst, len(out))

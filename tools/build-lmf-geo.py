@@ -33,12 +33,13 @@ def data():
     hcm = load('data/tinh-%s.json' % cfg['tinh'])
     base = hcm['nhom'][cfg['nhom']]['gia']
     k = {norm(n): c for n, c in cfg['ten_goi'].items() if c in base}
-    codes = sorted(set(k.values()))
+    w7 = cfg.get('ma_wifi7', [])
+    codes = sorted(set(k.values()) | set(w7))
 
-    def pick(gia):
-        return {c: gia[c] for c in codes if gia.get(c)}
+    def pick(gia, d):
+        return {c: gia[c] for c in codes if gia.get(c) and not (c in w7 and d.get('wifi7_bao_gia'))}
 
-    g = {n: pick(v['gia']) for n, v in hcm['nhom'].items()}
+    g = {n: pick(v['gia'], hcm) for n, v in hcm['nhom'].items()}
     olds, oi = [], {}
     w = []
     for grp, v in hcm['nhom'].items():
@@ -64,7 +65,7 @@ def data():
         md = d.get('mac_dinh')
         if not md or md not in d['nhom']:
             continue
-        g[md] = pick(d['nhom'][md]['gia'])
+        g[md] = pick(d['nhom'][md]['gia'], d)
         p.append([s, d['ten'], md, 1 if s in pages else 0])
     p.sort(key=lambda x: (FIRST.index(x[0]) if x[0] in FIRST else len(FIRST), x[1]))
     return {'k': k, 'g': g, 'w': w, 'o': olds, 'm': m, 'p': p}
@@ -139,6 +140,7 @@ var CARDS = [
 var store = new WeakMap();
 var orig = new WeakMap();
 var docBound = { v: false };
+var cur = null;
 function isEdit(root){ if(EDIT_URL.test(location.href)){ return true; } try { if(window.top && window.top !== window && EDIT_URL.test(window.top.location.href)){ return true; } } catch(e){ } return !!(root.closest && root.closest(EDIT_FRAME)); }
 function fmt(v){ return String(v).replace(/\\B(?=(\\d{3})+(?!\\d))/g, '.') + 'đ'; }
 function norm(s){ return String(s || '').replace(/–/g, '-').replace(/\\s+/g, ' ').trim().replace(/\\s+-\\s+V\\.VIP$/, ' V.VIP'); }
@@ -191,13 +193,13 @@ if(sky){ swapText(p[k], /Sky \\d{1,3}(?:\\.\\d{3})+đ/, 'Sky ' + fmt(sky)); swap
 swapText(p[k], /\\((?:từ \\d{1,3}(?:\\.\\d{3})+đ\\/tháng|gọi báo giá)\\)/, at ? '(từ ' + fmt(at) + '/tháng)' : '(gọi báo giá)');
 }
 }
-function apply(grp){ var g = D.g[grp]; if(!g){ return false; } cards(g); table(g); prose(g); if(window.fptKM){ window.fptKM.run(grp); } return true; }
+function apply(grp){ var g = D.g[grp]; if(!g){ return false; } cards(g); table(g); prose(g); cur = g; if(window.fptKM){ window.fptKM.run(grp); } return true; }
 function parts(root){ var pk = root.querySelectorAll('.lmfgeo__picker'); return { tinh: pk[0], phuong: pk[1], line: root.querySelector('.lmfgeo__line'), place: root.querySelector('.lmfgeo__place'), more: root.querySelector('.lmfgeo__more') }; }
 function setCur(pk, text){ var c = pk && pk.querySelector('.lmfgeo__cur'); if(c){ c.textContent = text; } }
 function line(root, place, more, href){ var p = parts(root); if(!p.line){ return; } p.place.textContent = place; if(more){ p.more.textContent = more; p.more.setAttribute('href', href); p.more.classList.add('lmfgeo__more--js-on'); } else { p.more.textContent = ''; p.more.setAttribute('href', TEL); p.more.classList.remove('lmfgeo__more--js-on'); } p.line.classList.add('lmfgeo__line--js-on'); }
 function hero(place){ var h = document.querySelectorAll('.cop41-hero__item-hl'); for(var i = 0; i < h.length; i++){ var t = h[i].parentNode; if(!/^Chỉ từ/i.test(txt(t))){ continue; } var e = t.querySelector('.lmfgeo-hero'); if(!place){ if(e){ e.parentNode.removeChild(e); } continue; } if(!e){ e = document.createElement('span'); e.className = 'lmfgeo-hero'; e.innerHTML = '<i class="fas fa-map-marker-alt"></i> Giá tại <b class="lmfgeo-hero__place"></b><a class="lmfgeo-hero__chg">Đổi</a>'; e.querySelector('.lmfgeo-hero__chg').addEventListener('click', toPicker); t.appendChild(e); } e.querySelector('.lmfgeo-hero__place').textContent = place; } }
 function toPicker(e){ if(e){ e.preventDefault(); } var root = document.querySelector('.lmfgeo'); if(!root){ return; } root.classList.add('lmfgeo--open'); root.scrollIntoView({ behavior: 'smooth', block: 'center' }); }
-function done(root, place){ root.classList.add('lmfgeo--set'); root.classList.remove('lmfgeo--open'); hero(place); }
+function done(root, place){ root.classList.add('lmfgeo--set'); root.classList.remove('lmfgeo--open'); hero(place); if(cur && window.wifi7Tinh && window.wifi7Tinh.dat){ window.wifi7Tinh.dat(cur, (txt(parts(root).place) || place).replace(' (giá tham khảo)', '')); } }
 function hcm(){ for(var i = 0; i < D.p.length; i++){ if(!D.p[i][2]){ return D.p[i]; } } return null; }
 function chooseWard(root, wi){ var w = D.w[wi]; if(!w){ return; } var p = parts(root); var h = hcm(); setCur(p.tinh, h ? h[1] : ''); setCur(p.phuong, w[0]); p.phuong.classList.remove('lmfgeo__picker--js-off'); if(apply(w[1])){ line(root, w[0], '', ''); done(root, w[0]); } }
 function chooseProv(root, pi){

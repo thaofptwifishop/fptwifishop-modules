@@ -36,7 +36,8 @@ def kind(s):
 def build():
     cfg = load('data/lap-mang-fpt.json')
     hcm = load('data/tinh-%s.json' % cfg['tinh'])
-    codes = set(hcm['nhom'][cfg['nhom']]['gia'])
+    w7 = set(cfg.get('ma_wifi7', []))
+    codes = set(hcm['nhom'][cfg['nhom']]['gia']) | w7
     pages = {x['tinh'] for x in load('data/trang.json') if x.get('loai') == 'tinh'}
     T = {}
     for f in sorted(glob.glob(os.path.join(R, 'data', 'tinh-*.json'))):
@@ -89,7 +90,7 @@ def build():
         used.add((s, md))
     g = {}
     for s, grp in sorted(used):
-        g['%s/%s' % (s, grp)] = {c: v for c, v in T[s]['nhom'][grp]['gia'].items() if c in codes and v}
+        g['%s/%s' % (s, grp)] = {c: v for c, v in T[s]['nhom'][grp]['gia'].items() if c in codes and v and not (c in w7 and T[s].get('wifi7_bao_gia'))}
     for k in m:
         s = slugs[m[k][0]]
         m[k][2] = '%s/%s' % (s, m[k][2])

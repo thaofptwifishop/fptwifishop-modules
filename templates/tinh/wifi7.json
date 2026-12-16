@@ -5,6 +5,11 @@
  "speed": "Tốc độ (Download/ Upload)",
  "loc_hint": "Chọn phường / xã để xem giá",
  "note": "Phí hoà mạng gói Wi-Fi 7: 750.000đ. Giá và khuyến mãi theo chính sách FPT Telecom từng thời điểm, gọi hoặc nhắn Zalo 0933 000 870 để được báo giá chính xác tại địa chỉ của bạn.",
+ "lmf": {
+  "sub": "Internet Wi-Fi 7 công nghệ XGS-PON, tốc độ 1 Gbps cả tải xuống và tải lên",
+  "chua_chon": "Chọn nơi bạn ở để xem giá",
+  "note": "Phí hoà mạng gói Wi-Fi 7: 750.000đ. Gói Wi-Fi 7 chưa có ở mọi khu vực, gọi hoặc nhắn Zalo 0933 000 870 để kiểm tra và nhận báo giá chính xác tại địa chỉ của bạn."
+ },
  "the": [
   {
    "ma": "SpeedX1",
