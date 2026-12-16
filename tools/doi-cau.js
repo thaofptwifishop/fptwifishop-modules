@@ -6,11 +6,11 @@ var N='0933[ .]?000[ .]?870',T='(?:<[^>]+>)*',esc=function(c){return c.replace(/
 var rx=function(s){var o='';s=s.trim();for(var i=0;i<s.length;i++){var c=s[i],cp=s.codePointAt(i);if(cp>65535){c=String.fromCodePoint(cp);i++}
  if(/\s/.test(c)){o+='(?:\\s|&nbsp;|<[^>]+>)+'}else if(s.substr(i,9)==='1900 6600'){o+='1900 ?6600';i+=8}else if(c==='§')o+='('+N+')';else if(c==='&')o+='(?:&amp;|&)';else o+=esc(c);
  if(i<s.length-1&&!/\s/.test(c)&&!/\s/.test(s[i+1]))o+=T}return new RegExp(o,'gu')};
-var part=function(raw,txt){if(txt==null)return raw;var plain=raw.replace(/<[^>]+>/g,'').replace(/&nbsp;|\s+/g,' ').replace(/&amp;/g,'&');if(plain.trim()===txt.trim())return raw;
+var part=function(raw,txt){if(txt==null)return raw;var plain=raw.replace(/<[^>]+>/g,'').replace(/&nbsp;|\s+/g,' ').replace(/&amp;/g,'&');if(plain.replace(/\s/g,'')===txt.replace(/\s/g,''))return raw;
  var lead=(raw.match(/^(?:\s|<[^>]+>)*/)||[''])[0],rest=raw.slice(lead.length),tags=(rest.match(/<[^>]+>/g)||[]).join('');
  var sp=/^\s/.test(txt)&&!/\s$/.test(lead)?' ':'';var r=lead+sp+txt.replace(/^\s+/,'')+tags;for(var k=0;k<4;k++)r=r.replace(/<(strong|b|em|span)(?:\s[^>]*)?><\/\1>/g,'');return r};
 var one=function(h,a,b){var n=0,re=rx(a),ia=a.trim().indexOf('§'),ib=b.search(/[§¤]/);
- h=h.replace(re,function(m){n++;var sp=m.match(new RegExp(N)),p=b[ib];var lit=function(x){return x.replace(/§/g,'0933 000 870').replace(/¤/g,'1900 6600')};
+ h=h.replace(re,function(m){n++;var sp=m.match(new RegExp(N+'(?![^<]*>)')),p=b[ib];var lit=function(x){return x.replace(/§/g,'0933 000 870').replace(/¤/g,'1900 6600')};
   if(ia>=0&&ib>=0){return part(m.slice(0,sp.index),lit(b.slice(0,ib)))+(p==='§'?sp[0]:'1900 6600')+part(m.slice(sp.index+sp[0].length),lit(b.slice(ib+1)))}
   return part(m,lit(b))});return [h,n]};
 var link=function(h,nut){return h.replace(/<a\b[^>]*0933000870[^>]*>([\s\S]*?)<\/a>/g,function(m,t){var v=t.replace(/<[^>]+>/g,'').replace(/\s+/g,' ').trim(),c=/1900 ?6600/.test(v)&&!/0933/.test(v);nut.forEach(function(x){if(v.indexOf(x.t)>=0){c=true;x.n++}});
