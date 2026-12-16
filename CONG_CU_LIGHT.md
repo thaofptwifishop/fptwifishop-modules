@@ -88,5 +88,11 @@ Biết thêm gì về công cụ Light → sửa thẳng vào file này, không 
 - ✅ Khối 4: footer chung cop290 gán thêm bloglist-27441 (37 trang). Title/mô tả: ManageCategory?type=bloglist → Sửa → `.mn1InputMetaTitle`, `.mn1InputMetaDes` (KHÔNG đổi tên danh mục "Tin tức"); og:image ô `#Img` = Files/224/lap-mang-fpt-telecom.jpg.
 - ✅ 16/12 Bảng giá cũ 385671 (w67-pricingplan-1-cop19): đã bỏ gán hết (gửi `moduleSharedID` = ",") rồi XOÁ hẳn ở trang gốc blog-151501 (Thao duyệt). Sao lưu: Mac `viet bai tin tuc/tam/bang-gia-385671-cu-16-12/` (`module-385671.html` + HTML 24 trang).
 - ✅ 16/12 Footer chung cop290 (1192274) gán thêm 24 trang: 16 sản phẩm camera, cart, checkout, search, danh-muc-san-pham, 4 bài viết (61 trang gán). Các bài viết còn lại (~160) chưa có footer.
-- CHỜ THAO: 16 trang sản phẩm camera cũ giá sai (10 trang đồng giá 600k, kể cả combo 5) → đề xuất 301 về /fpt-camera, /camera-fpt-iq4s, /camera-fpt-play-4. Số 0828 479 111 còn trong HTML 16 trang đó + /khuyen-mai-lap-mang-fpt + 2 bài (cach-khac-phuc-mang-yeu…, huong-dan-chon-goi-cuoc-wifi…).
+- CHỜ THAO: 16 trang sản phẩm camera cũ giá sai (10 trang đồng giá 600k, kể cả combo 5) → đề xuất 301 về /fpt-camera, /camera-fpt-iq4s, /camera-fpt-play-4.
 - VIỆC RIÊNG, chưa làm: 34/50 bài trang 1 thiếu ảnh đại diện; vài mô tả cũ dính chữ "Meta Description:"; 6 bài chưa thuộc nhóm lọc nào, chờ Thao xếp.
+
+## Đổi chữ hàng loạt (✅ 16/12)
+- Đổi số điện thoại, câu chữ trong nhiều bài: `tools/doi-chu.js` (nạp ở tab ManageProduct?type=blog): `__dc.tim` → `__dc.thu` → `__dc.ghi`; dò toàn site (485 trang): `__dc.quet(/re/)`. Không mở từng bài, không in HTML ra chat.
+- Ghi bài: POST `/Light1Product/UpdateProduct`; form của Light KHÔNG gửi bài liên quan → công cụ gửi kèm `ProductRelateID`. GetOneProductJSON = đọc 1 bài.
+- Module mẫu Light (không phải freecustom): chữ lưu qua LƯU; link `tel:` của module tĩnh lưu riêng: POST `/Home/EditAdsModelLinkID` {ID, link, targetLink, rel} → `/Light1Ads/HandleClearCacheByUrls` {savingIDs:"adsID-<id>", pageUrl}. Đổi chữ số điện thoại thì nhớ đổi cả link.
+- ✅ 16/12 Đổi hết 0828 479 111 + 0832 701 701 (đã ngưng): 51 bài, mẫu sản phẩm 379532 (16 trang camera), form 380177, /lap-dat-camera-fpt, /05-5-25-trang-chu, mô tả /fpt-dong-nai, schema /phi-hoa-mang-la-gi. Đăng ký/tư vấn → 0933 000 870, kỹ thuật → 1900 6600. HTML cũ: Mac `viet bai tin tuc/tam/doi-so-dien-thoai-16-12/`.
