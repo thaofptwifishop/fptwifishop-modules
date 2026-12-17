@@ -27,8 +27,9 @@ Gắn thư mục Mac: "viet bai tin tuc" (lưu bản HTML mỗi bài + file tả
 - Mục tiêu: 2–3 bài cũ/ngày. Claude đề xuất, Thao cùng chọn → viết lại TỪNG bài theo QUY_TAC (dàn ý gửi Thao trước). Không sửa hàng loạt câu chữ bài cũ nữa.
 - Câu mở chat: "kết nối repo, đọc tin-tuc/QUY_TAC.md, chọn bài cũ viết lại hôm nay" → Claude chạy `bash bai.sh cu 15` trên Mac, đưa Thao chọn.
 - Gặp khi viết lại: các bài lắp mới còn "liên hệ trong 30 phút"; /tong-dai-fpt-ben-cat… (mô tả "Xử lý sự cố trong 25–55 phút"); /lap-mang-fpt-cho-sinh-vien-phong-tro (lời khen "nhắn Zalo trực tiếp anh", phí hoà mạng 299.000đ); 2 bài khuyến mãi cũ ở mục Còn chờ Thao.
-- Đã viết lại: /phi-lap-dat-mang-fpt (17/12, chờ 1 ảnh Light), /wifi-fpt-bat-dang-nhap (17/12), /goi-an-tam-fpt-camera (17/12; camera lắp riêng được, không bắt buộc Internet FPT)
-- Việc tiếp: thay ảnh cũ ở /lap-mang-fpt-ben-cat, /bang-gia-goi-cuoc-fpt-binh-duong, /so-sanh-wifi-5-va-wifi-6-fpt, /tong-dai-fpt-binh-duong-1900-6600-ho-tro-bao-hong-247 (chờ Thao gửi ảnh); gộp hay giữ /chi-phi-lap-dat-internet-wifi-la-bao-nhieu, /gia-lap-dat-wifi-fpt (trùng /phi-lap-dat-mang-fpt); dự bị: /wifi-the-la-gi-vi-sao-nguoi-thue-tro-nen-lap-mang-rieng-tu-fpt
+- Đã viết lại: /phi-lap-dat-mang-fpt (17/12, có 1 ảnh), /wifi-fpt-bat-dang-nhap (17/12), /goi-an-tam-fpt-camera (17/12; camera lắp riêng được, không bắt buộc Internet FPT)
+- Kiểm lại sau khi viết ngắn: khoảng 07/01/2027 so khách từ Google (GA4) 3 bài trên với trước 17/12; tụt rõ thì bổ sung ý còn thiếu hoặc `__baiUndo`
+- Việc tiếp: gộp hay giữ /chi-phi-lap-dat-internet-wifi-la-bao-nhieu, /gia-lap-dat-wifi-fpt (trùng /phi-lap-dat-mang-fpt); dự bị: /wifi-the-la-gi-vi-sao-nguoi-thue-tro-nen-lap-mang-rieng-tu-fpt
 - Chọn bài: ghép điểm lỗi với GA4 (khách từ Google 90 ngày), ưu tiên bài có người đọc. Viết lại thì xem lại ảnh cũ, không dùng ảnh lộ thông tin khách
 
 ## Nguồn đề tài hằng ngày
