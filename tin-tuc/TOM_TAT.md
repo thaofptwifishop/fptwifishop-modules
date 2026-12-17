@@ -28,7 +28,7 @@ Gắn thư mục Mac: "viet bai tin tuc" (lưu bản HTML mỗi bài + file tả
 - Câu mở chat: "kết nối repo, đọc tin-tuc/QUY_TAC.md, chọn bài cũ viết lại hôm nay" → Claude chạy `bash bai.sh cu 15` trên Mac, đưa Thao chọn.
 - Gặp khi viết lại: các bài lắp mới còn "liên hệ trong 30 phút"; /tong-dai-fpt-ben-cat… (mô tả "Xử lý sự cố trong 25–55 phút"); /lap-mang-fpt-cho-sinh-vien-phong-tro (lời khen "nhắn Zalo trực tiếp anh", phí hoà mạng 299.000đ); 2 bài khuyến mãi cũ ở mục Còn chờ Thao.
 - Đã viết lại: /phi-lap-dat-mang-fpt (17/12, chờ 1 ảnh Light), /wifi-fpt-bat-dang-nhap (17/12)
-- Đang làm (17/12): /goi-an-tam-fpt-camera viết xong, chờ Thao duyệt để dán ({boAnh:true}: bỏ 21 ảnh cũ). Hỏi Thao: trang /fpt-camera ghi không dùng Internet FPT vẫn lắp được camera, trái với bài
+- Đang làm (17/12): /goi-an-tam-fpt-camera viết xong, chờ Thao duyệt để dán ({boAnh:true}: bỏ 21 ảnh cũ). Thao chốt 17/12: camera lắp riêng được, không bắt buộc Internet FPT (khớp /fpt-camera)
 - Chọn bài: ghép điểm lỗi với GA4 (khách từ Google 90 ngày), ưu tiên bài có người đọc. Viết lại thì xem lại ảnh cũ, không dùng ảnh lộ thông tin khách
 
 ## Nguồn đề tài hằng ngày
