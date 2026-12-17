@@ -1,8 +1,8 @@
-# TIN TỨC fptwifishop.vn – tóm tắt (cập nhật 16/12/2026)
+# TIN TỨC fptwifishop.vn – tóm tắt (cập nhật 17/12/2026)
 
 ---- COPY VÀO CHAT MỚI ----
 kết nối repo. Viết bài tin tức: <đề tài / từ khoá> (hoặc: sửa bài Light AI <link>).
-Đọc trước: tin-tuc/TOM_TAT.md, tin-tuc/QUY_TAC.md (không đọc lại chat cũ).
+Đọc trước: tin-tuc/QUY_TAC.md (không đọc lại chat cũ, không đọc CONG_CU_LIGHT.md).
 ---- HẾT ----
 
 Gắn thư mục Mac: "viet bai tin tuc" (lưu bản HTML mỗi bài + file tải tạm ở `tam/`).
@@ -10,7 +10,7 @@ Gắn thư mục Mac: "viet bai tin tuc" (lưu bản HTML mỗi bài + file tả
 ## File
 - `QUY_TAC.md` – quy trình + văn phong + cách dán (`__baiDan`)
 - `danh-sach.json` – tiêu đề, mô tả, URL, trạng thái từng bài
-- Viết bài: `bai.py moi` → viết `nguon/<slug>.html` → `bai.py xong` → `__baiTao`/`__baiDan` (chi tiết QUY_TAC)
+- Viết/sửa: `bai.py` (y, viet, xem, sua, xong, dang) bằng chữ gọn → `__baiDang`. Mac: `bai.sh` (xem, cu, luu, tai). Chi tiết QUY_TAC
 - Chấm bài: `node tools/check-bai.js`; trùng chủ đề: `python3 tools/trang.py kiem "<từ khoá>"`; link nội bộ: `data/trang.json`
 - Đổi giá: `dong-bo-tat-ca.py --nguon bgf.html --play lfp.html --lmf lmf.html` → `__baiDanNhieu`. Soi sự thật trang đang chạy: `soi-su-that.sh` (Mac)
 
@@ -25,7 +25,7 @@ Gắn thư mục Mac: "viet bai tin tuc" (lưu bản HTML mỗi bài + file tả
 
 ## Viết lại bài cũ mỗi ngày (Thao 16/12)
 - Mục tiêu: 2–3 bài cũ/ngày. Claude đề xuất, Thao cùng chọn → viết lại TỪNG bài theo QUY_TAC (dàn ý gửi Thao trước). Không sửa hàng loạt câu chữ bài cũ nữa.
-- Câu mở chat: "kết nối repo, đọc tin-tuc/TOM_TAT.md, chọn bài cũ viết lại hôm nay".
+- Câu mở chat: "kết nối repo, đọc tin-tuc/QUY_TAC.md, chọn bài cũ viết lại hôm nay" → Claude chạy `bash bai.sh cu 15` trên Mac, đưa Thao chọn.
 - Gặp khi viết lại: các bài lắp mới còn "liên hệ trong 30 phút"; /tong-dai-fpt-ben-cat… (mô tả "Xử lý sự cố trong 25–55 phút"); /lap-mang-fpt-cho-sinh-vien-phong-tro (lời khen "nhắn Zalo trực tiếp anh", phí hoà mạng 299.000đ); 2 bài khuyến mãi cũ ở mục Còn chờ Thao.
 - Đã viết lại: (trống)
 

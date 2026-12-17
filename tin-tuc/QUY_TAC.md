@@ -2,20 +2,45 @@
 
 Bài là hướng dẫn, không phải trang bán hàng. Xưng "bạn". Bản gốc kỹ năng: Mac `viet bai tin tuc/ky-nang-chuan-bai-fptwifishop-v2.txt`.
 
-## Quy trình (Claude làm hết, kể cả tạo bài trên Light)
-0. Thao chốt 08/12: TRƯỚC khi viết, gửi Thao dàn ý + các ý cần anh xác nhận (sự thật chưa chắc, 1–2 kinh nghiệm thực tế anh bổ sung) → Thao trả lời mới viết. Site không dùng backlink, chỉ index thủ công → bài lên top nhờ chất lượng + chủ đề + link nội bộ.
-1. `python3 tools/bai.py moi <slug> "<title>" "<desc>" "<keyword>"` → khung `nguon/<slug>.html` + danh-sach.json + kiểm trùng (≥80% → báo Thao trước) + gợi ý link.
-2. Viết trong `nguon/<slug>.html`. Chỗ ảnh `<!-- ẢNH n -->`; báo Thao số ảnh (ô "Yêu cầu về ảnh" để trống).
-3. `python3 tools/bai.py xong <slug>` → build + check-bai + commit + push, in SHA và lệnh Light. Lưu `bai/<slug>.html` vào Mac `viet bai tin tuc`. Gửi tiêu đề + mô tả trong chat.
-4. Light (trình duyệt trong app, trang `/Light1Product/ManageProduct?type=blog&categoryID=0&take=100&nameSort=createDateDESC`), nạp light-tools theo SHA: `eval(await (await fetch('https://raw.githubusercontent.com/thaofptwifishop/fptwifishop-modules/<SHA>/tools/light-tools.js')).text())`
-   - Bài mới: `await __baiTao(slug, SHA)` (danh mục Tin tức) → ~8s sau `await __baiKiem(slug, {title, desc})`.
-   - Bài mới tạo xong: gán `blog-<id>` cho footer (adsID 1192274) + cột phải (adsID 1209583) qua `/Light1Ads/UpdateModuleShared` (đọc danh sách cũ rồi nối thêm, xem CONG_CU_LIGHT.md).
-   - Bài đã có: `await __baiDan(slug, SHA)` (tự sao lưu; hoàn tác: mở Sửa → `__baiUndo(slug)`). Bài cũ ngoài 100 dòng: thêm `&name=<1 từ trong tên>`.
-   - Đủ `live, h1ok, titleOk, desc, faqSchema` = true là xong. Không chụp màn hình/bấm chuột trừ khi báo lỗi.
-5. Thao tạo ảnh trên Light xong: `await __baiAnh(slug, SHA)` → `python3 tools/them-anh.py <slug> '<JSON>'` → `bai.py xong` → `__baiDan` (ảnh có width/height).
-6. Lighthouse: `node tools/lighthouse.js <file>` (không mở file báo cáo).
+## Quy trình (Claude làm hết, kể cả tạo bài trên Light) — 17/12 dùng CHỮ GỌN, không gõ/đọc HTML
+0. `python3 tools/bai.py y "<từ khoá>"` → trùng chủ đề + link gợi ý (≥80% → báo Thao trước).
+1. Gửi Thao dàn ý + ý cần xác nhận (sự thật chưa chắc, 1–2 kinh nghiệm thực tế). Thao trả lời mới viết.
+2. `python3 tools/bai.py viet <<'E'` … `E` → tự ra HTML, danh-sach.json, build, chấm. Dùng cho bài mới VÀ bài cũ viết lại (giữ nguyên `url`).
+3. Sửa theo chấm bài/Thao: `bai.py sua <slug>` (chỉ gõ khối cần đổi). KHÔNG viết lại cả bài, KHÔNG mở file HTML.
+4. `bai.py xong <slug> [slug…]` → in sẵn lệnh LIGHT + lệnh MAC. Gửi tiêu đề + mô tả trong chat.
+5. LIGHT: chạy dòng in sẵn trong tab ManageProduct?type=blog, lặp y nguyên tới khi `{xong:true, id}`. `__baiDang` tự chọn tạo mới/dán lại, kiểm, gán footer + cột phải. Không chụp màn hình trừ khi báo lỗi. Báo "ảnh chưa có trong repo" → bước 7, hoặc `{boAnh:true}` nếu Thao đồng ý bỏ ảnh cũ.
+6. `bai.py dang <slug> <id> "<việc>" <mới|sửa lớn|sửa nhỏ>` → trạng thái + can-index.csv; thêm dòng in ra vào Google Sheet index.
+7. Thao tạo ảnh trên Light xong (báo Thao số ảnh, ô "Yêu cầu về ảnh" để trống): `await __baiAnh(slug, SHA)` → `python3 tools/them-anh.py <slug> '<JSON>'` → bước 4–5.
+Hoàn tác trên Light: mở Sửa → `__baiUndo(slug)`. Lighthouse: `node tools/lighthouse.js <file>`.
 
-Sửa bài Light AI có sẵn: Mac curl trang về `tam/` → stage → `python3 tools/lay-bai.py <file>` → check-bai xem "Tên lạ" (hỏi Thao, đúng thì thêm `data/tu-da-chot.json`) → sửa → bước 3–4.
+### Bài cũ chưa có trong repo (chạy trên Mac, thư mục "viet bai tin tuc")
+- Chọn bài: `bash bai.sh cu 15` (chấm ~316 bài, ~20 giây; chi tiết `tam/bai-cu.tsv`).
+- Đọc: `bash bai.sh xem <slug> dan-y` trước, rồi chỉ đọc đoạn cần (`20-45` hoặc `"chữ cần tìm"`).
+- Viết lại cả bài → bước 2. Chỉ sửa vài câu → `bash bai.sh tai <slug>`, stage, `bai.py nhap <file>` → bước 3.
+- Vài câu ở NHIỀU bài: `tools/doi-chu.js` + `tools/doi-cau.js`.
+
+### Chữ gọn (1 dòng = 1 khối)
+```
+url: /slug
+title: …
+desc: …
+kw: …
+---
+Đoạn văn. **đậm**, [chữ](/link), § = 0933 000 870 có link gọi
+## H2          ### H3          ## FAQ = Câu hỏi thường gặp
+- gạch đầu dòng                1. Bước :: mô tả
+| Cột | Cột |  (dòng đầu = tiêu đề bảng)
+! hộp Lưu ý    ? hộp Mẹo       >> hộp trả lời nhanh
+[ẢNH 1]        ![alt](/Files/224/x.jpg 1200x630)
+{THE_GOI:…}    {BANG_GIA:…}    {GIA:…}   <html> giữ nguyên
+```
+Lệnh sửa (số khối lấy từ `bai.py xem <slug> [dan-y|10-30|"chữ"]` hoặc từ báo lỗi chấm bài):
+```
+@12= nội dung mới      @12x xoá      @12-15x xoá đoạn      @12+ thêm sau khối 12 (nhiều dòng được)
+~câu cũ => câu mới     (đổi mọi chỗ, cả schema; để "" sau => là xoá chữ)
+title: …  desc: …  kw: …
+```
+Gõ sai thì không sửa gì cả. Số khối đổi sau mỗi lần thêm/xoá → gom hết vào 1 lần `sua`. "fpt", "wifi" tự thành FPT, WiFi.
 
 ## Văn phong
 - Thao 09/12: quy tắc dưới đây không cứng cho mọi bài. Bài nào thấy quy tắc làm bài kém đi (vd top 0 cần đoạn trả lời 2 câu dưới H2) → hỏi Thao, anh duyệt thì làm khác.

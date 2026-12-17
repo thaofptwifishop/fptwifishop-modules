@@ -18,7 +18,7 @@ import gon  # noqa: E402
 J = lambda f: json.load(open(os.path.join(D, f), encoding='utf-8'))
 CH = J('chung.json')
 moi = {x['url'] for x in J('danh-sach.json')}
-urls = [x['url'] for x in J('trang.json') if x['loai'] == 'tin-tuc' and x['url'] not in moi and 'noindex' not in (x.get('robots') or '')]
+urls = [x['url'] for x in J('trang.json') if x['loai'] == 'tin-tuc' and x['url'] not in moi and x['url'] not in ('/tin-tuc', '/goi-cuoc-fpt-gia-re', '/phi-hoa-mang-la-gi') and 'noindex' not in (x.get('robots') or '')]
 nam = datetime.date.today().year
 SAI = []
 for r in CH['sai']:
@@ -65,7 +65,7 @@ def soi(u):
         them(3, 'ngắn %d chữ' % n)
     elif n > 2000:
         them(2, 'dài %d chữ' % n)
-    if not re.search(r'câu hỏi thường gặp|FAQ', t, re.I):
+    if not re.search(r'câu hỏi thường gặp|FAQ|\bQ:', t, re.I):
         them(1, 'không FAQ')
     if 'href="/lap-mang-fpt"' not in a and 'fptwifishop.vn/lap-mang-fpt"' not in a:
         them(1, 'thiếu link /lap-mang-fpt')
