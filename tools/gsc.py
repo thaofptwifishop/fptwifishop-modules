@@ -62,7 +62,7 @@ def compare(slug, title, src, rows):
     kq, n = {'THIEU': [], 'CHI TRONG THAN': [], 'OK': []}, 0
     for l in rows.split('\n'):
         c = [x.strip() for x in l.split(' | ')]
-        if l.startswith('#') or len(c) < 5:
+        if l.startswith(('#', '/')) or len(c) < 5:
             continue
         n += 1
         nhap, ht, vt = so(c[-4]), so(c[-3]), so(c[-1])

@@ -3,7 +3,7 @@
 Bài là hướng dẫn, không phải trang bán hàng. Xưng "bạn". Bản gốc kỹ năng: Mac `viet bai tin tuc/ky-nang-chuan-bai-fptwifishop-v2.txt`.
 
 ## Quy trình (Claude làm hết, kể cả tạo bài trên Light) — 17/12 dùng CHỮ GỌN, không gõ/đọc HTML
-00. Search Console (Thao 17/12, bắt buộc cho bài mới VÀ bài cũ viết lại): `python3 tools/bai.py gsc <slug>` (bài cũ) hoặc `gsc "<từ khoá>"` (bài mới) → mở địa chỉ in ra, chạy JS in ra → gửi cụm từ kèm dàn ý cho Thao. Viết xong, TRƯỚC `xong`: `bai.py gsc-so <slug> <<'E'` + dán kết quả → xử lý dòng THIEU.
+00. Search Console (Thao 17/12, bắt buộc cho bài mới VÀ bài cũ viết lại), dùng MCP `search-console` (Mac): bài cũ → `gsc_bai(slug)` + `gsc_index([slug])`; bài mới → `gsc_tim("<từ khoá>")` và thêm `theo="page"`. Gửi cụm từ kèm dàn ý cho Thao. Viết xong, TRƯỚC `xong`: `bai.py gsc-so <slug> <<'E'` + dán nguyên kết quả `gsc_bai` → xử lý dòng THIEU.
 0. `python3 tools/bai.py y "<từ khoá>"` → trùng chủ đề + link gợi ý (≥80% → báo Thao trước).
 1. Gửi Thao dàn ý + ý cần xác nhận (sự thật chưa chắc, 1–2 kinh nghiệm thực tế). Thao trả lời mới viết.
 2. `python3 tools/bai.py viet <<'E'` … `E` → tự ra HTML, danh-sach.json, build, chấm. Dùng cho bài mới VÀ bài cũ viết lại (giữ nguyên `url`).
@@ -14,14 +14,15 @@ Bài là hướng dẫn, không phải trang bán hàng. Xưng "bạn". Bản g�
 7. Thao tạo ảnh trên Light xong (báo Thao số ảnh, ô "Yêu cầu về ảnh" để trống): `await __baiAnh(slug, SHA)` → `python3 tools/them-anh.py <slug> '<JSON>'` → bước 4–5.
 Hoàn tác trên Light: mở Sửa → `__baiUndo(slug)`. Lighthouse: `node tools/lighthouse.js <file>`.
 
-### Xem Search Console (trình duyệt app Claude, tài khoản thaofptwifishop; chỉ xem, không bấm Yêu cầu lập chỉ mục)
-- Hiện sai tài khoản → accounts.google.com/AccountChooser.
+### Xem Search Console (chỉ xem; "Yêu cầu lập chỉ mục" Thao bấm tay)
+- 6 lệnh: `gsc_bai`, `gsc_nhieu_bai` (tổng nhiều bài 1 lần), `gsc_tim`, `gsc_so_sanh(urls, ngày sửa)`, `gsc_co_hoi` (cụm vị trí 5–20), `gsc_index` (≤20 bài). Số liệu trễ 3 ngày.
+- MCP không có trong chat (app Claude trên Mac chưa mở) → `python3 tools/bai.py gsc <slug>` rồi mở bằng trình duyệt app Claude (tài khoản thaofptwifishop).
 - Bài CŨ, kết quả `gsc-so`: THIEU = chữ khách gõ không còn trong bài → thêm vào tiêu đề, H2/H3 hoặc FAQ; CHI TRONG THAN = cụm có lượt nhấp thì đưa lên tiêu đề/H2. Cụm không hợp bài hoặc vô nghĩa ("1 năm thì sao") → bỏ qua, không nhồi.
 - Ý cũ không có cụm nào → được cắt. Google ẩn cụm ít người tìm → ý còn phân vân thì hỏi Thao.
-- "khong co dong nao"/hiển thị ~0 → ô Kiểm tra URL xem đã index chưa; chưa index → xét gộp vào bài khác thay vì viết lại.
+- "khong co dong nao"/hiển thị ~0 → `gsc_index` xem đã index chưa; chưa index → xét gộp vào bài khác thay vì viết lại.
 - Bài MỚI: đã có trang vị trí ≤20 → sửa trang đó, không viết bài mới. Không có dữ liệu là bình thường → dùng danh sách bot 247.
 - Repo công khai: không chép số liệu Search Console lên đây, chỉ báo trong chat.
-- Sau ~3 tuần: so lượt nhấp, vị trí trước/sau.
+- Sau ~3 tuần: `gsc_so_sanh`.
 
 ### Bài cũ chưa có trong repo (chạy trên Mac, thư mục "viet bai tin tuc")
 - Chọn bài: `bash bai.sh cu 15` (chấm ~316 bài, ~20 giây; chi tiết `tam/bai-cu.tsv`).
