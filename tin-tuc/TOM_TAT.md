@@ -29,7 +29,8 @@ Gắn thư mục Mac: "viet bai tin tuc" (lưu bản HTML mỗi bài + file tả
 - Gặp khi viết lại: các bài lắp mới còn "liên hệ trong 30 phút"; /tong-dai-fpt-ben-cat… (mô tả "Xử lý sự cố trong 25–55 phút"); /lap-mang-fpt-cho-sinh-vien-phong-tro (lời khen "nhắn Zalo trực tiếp anh", phí hoà mạng 299.000đ); 2 bài khuyến mãi cũ ở mục Còn chờ Thao.
 - Đã viết lại: /phi-lap-dat-mang-fpt (17/12, có 1 ảnh), /wifi-fpt-bat-dang-nhap (17/12), /goi-an-tam-fpt-camera (17/12; camera lắp riêng được, không bắt buộc Internet FPT)
 - Kiểm lại sau khi viết ngắn: khoảng 07/01/2027 so khách từ Google (GA4) 3 bài trên với trước 17/12; tụt rõ thì bổ sung ý còn thiếu hoặc `__baiUndo`
-- Việc tiếp: gộp hay giữ /chi-phi-lap-dat-internet-wifi-la-bao-nhieu, /gia-lap-dat-wifi-fpt (trùng /phi-lap-dat-mang-fpt); dự bị: /wifi-the-la-gi-vi-sao-nguoi-thue-tro-nen-lap-mang-rieng-tu-fpt
+- Việc tiếp: gộp hay giữ nhóm phí lắp đặt: /chi-phi-lap-dat-internet-wifi-la-bao-nhieu, /gia-lap-dat-wifi-fpt, /chi-phi-lap-mang-fpt-theo-tung-truong-hop, /phi-hoa-mang, /phi-hoa-mang-la-gi (trùng /phi-lap-dat-mang-fpt); dự bị: /wifi-the-la-gi-vi-sao-nguoi-thue-tro-nen-lap-mang-rieng-tu-fpt
+- TRƯỚC khi cắt bài cũ: xem cụm từ tìm kiếm 3 tháng trong Search Console (trình duyệt app Claude, tài khoản thaofptwifishop, `performance/search-analytics?...&page=!<URL>`, bảng có đủ dòng trong DOM) + ô Kiểm tra URL xem đã index chưa; giữ các cụm có khách trong tiêu đề/H2
 - Chọn bài: ghép điểm lỗi với GA4 (khách từ Google 90 ngày), ưu tiên bài có người đọc. Viết lại thì xem lại ảnh cũ, không dùng ảnh lộ thông tin khách
 
 ## Nguồn đề tài hằng ngày
