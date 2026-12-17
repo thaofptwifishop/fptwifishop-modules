@@ -202,7 +202,8 @@ def the_goi(arg):
         if m not in by:
             raise ValueError('%s khong co trong templates/tinh/cards.json' % m)
         c = by[m]
-        dt = [('Trả trước 12 tháng: tặng Camera IQ4S hoặc Play 4 + Cloud 12 tháng' if 'Camera' in txt(f) else txt(f)) for f in c['dt']]
+        fs = [txt(x) for f in c['dt'] for x in (CARDS['km'] if f == 'KM' else [f])]
+        dt = [('Trả trước 12 tháng: tặng Camera IQ4S hoặc Play 4 + Cloud 12 tháng' if 'Camera' in f or 'IQ4S' in f else f) for f in fs]
         the.append(dict(c, dt=dt))
     out = _the({'the': the}, G, set(D.get('goi_bao_gia', [])), D['slug'] + ' goi')
     return out[:-len('</div><!--/wf7-->')] + GHI_CHU_KV + '</div><!--/wf7-->'
