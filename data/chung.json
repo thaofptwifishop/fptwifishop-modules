@@ -109,6 +109,12 @@
   "An Tâm 7": 35000,
   "An Tâm 15": 40000,
   "An Tâm 30": 70000,
+    "An Tâm 7 Max": 50000,
+    "An Tâm 15 Max": 70000,
+    "An Tâm 30 Max": 100000,
+    "Bộ 3 camera": 1000000,
+    "Camera thứ 4": 400000,
+    "_nguon_max": "fptwifishop.vn/fpt-camera, lấy 17/12/2026: gói Max theo tháng cho mọi camera cùng địa chỉ, cùng đường Internet; bộ 3 camera khi lắp kèm hoặc đang dùng Internet FPT, từ camera thứ 4 tính mỗi camera",
   "Modem AX3000CV2": 880000,
   "Modem AX3000HV2": 1400000,
   "_nguon_modem": "data/modem-fpt-ax3000cv2.json, modem-fpt-ax3000hv2.json (giá mua lẻ trang sản phẩm)"
