@@ -50,6 +50,7 @@ Trạng thái: ✅ đã thử · 👁 mới đọc giao diện, chưa chạy · 
 
 ## Sitemap + noindex (✅ 15/12)
 - Thêm/gỡ trang: `/Light1Sitemap/AddPageToSitemap?sitemapID=<811|863>&categoryID=0` hiện đủ trang đang có → bấm `.mn1AddPageToSitemapBtn` ở dòng của trang → kiểm `.mn1StringPageID` (danh sách "landing-<id>,productlist-<id>") mất/thêm đúng trang → LƯU (`.mn1SaveAddPageToSitemap`). Trang chủ có nút riêng `.mn1AddHomePageToSitemap` (ghi ngay).
+- Đợt 3 (17/12): gỡ 5 trang nhóm phí lắp đặt đã 301 (811: 5 trang, 863: 3 trang).
 - Noindex: `/Light1Category/ManageCategory?type=landing&name=<tên>` (danh mục sản phẩm: type=productlist) → Sửa → `#Robots` = noindex,follow → Cập nhật. Đổi xong so lại title: tên có `<br>` cuối thì Light chèn chữ "<br>" vào title (gặp ở backup-2, đã sửa).
 - Đã gỡ 14 trang: backup, backup-2, 05-5-25-trang-chu, coppy-bang-gia-binh-duong, demo-module, test, wifi, thank-you (8 trang này đổi noindex); thu-repo, thu-nghiem-dang-ky-form-moi, hi-phone-demo, bang-gia-fpt, mo-hinh-nha (vốn noindex); camera-fpt (đã chuyển hướng). Thêm trang chủ vào sitemap-thang-12.
 - Đợt 2 (15/12): gỡ thêm 10 trang khỏi cả 2 sitemap. Noindex: vong-xoay, vong-xoay-moi (Thao dùng nội bộ), internet-gia-dinh, internet-gia-dinh-tang-mesh, lap-wifi-binh-duong, dang-ky-wifi-fpt. Chuyển hướng: ca-nhan → internet-wifi-ca-nhan, internet-cho-game-thu → internet-wifi-cho-game-thu, internet-truyen-hinh → lap-dat-fpt-play, gia-dinh → lap-mang-fpt. Còn 341 + 235 trang.
