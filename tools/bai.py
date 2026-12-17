@@ -1,74 +1,212 @@
 #!/usr/bin/env python3
-# Article workflow in 2 commands.
-#   python3 tools/bai.py moi <slug> "<title>" "<desc>" "<keyword>"   -> tin-tuc/nguon/<slug>.html (khung) + danh-sach.json + trung chu de + goi y link
-#   python3 tools/bai.py xong <slug> ["commit message"]                  -> build + check-bai + commit + push, prints SHA + Light command
+# Viet / sua bai tin tuc it token. Cu phap chu gon: dau file tools/gon.py + muc "Chu gon" trong tin-tuc/QUY_TAC.md.
+#   bai.py y "<tu khoa>"            trung chu de + link noi bo goi y (truoc khi lap dan y)
+#   bai.py viet < bai.txt           dau bai url/title/desc/kw, dong ---, roi than bai chu gon -> nguon + build + cham (bai moi lan viet lai)
+#   bai.py xem <slug> [dan-y | 10-30 | "chu"]   doc bai danh so khoi
+#   bai.py sua <slug> < lenh.txt    @12= thay | @12x xoa | @12-15x | @12+ them sau | ~cu => moi | title: / desc: / kw: ...   -> build + cham
+#   bai.py cham <slug>              build + cham, loi kem so khoi
+#   bai.py xong <slug> [slug...]    build + cham + commit + push, in 1 dong lenh Light + 1 dong lenh Mac
+#   bai.py dang <slug> <id> "<viec>" <mới|sửa lớn|sửa nhỏ>   sau khi len web: trang thai + can-index.csv + push
+#   bai.py nhap <trang.html> [slug] lay bai cu tu file trang web vao nguon/
+import csv
+import datetime
 import json
 import os
 import re
 import subprocess
 import sys
 
+sys.dont_write_bytecode = True
 R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, os.path.join(R, 'tools'))
+import gon  # noqa: E402
 os.chdir(R)
 DS = 'tin-tuc/danh-sach.json'
+REPO = 'https://raw.githubusercontent.com/thaofptwifishop/fptwifishop-modules/'
 TAIL = '\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>'
 
 
-def run(*a, **k):
-    return subprocess.run(list(a), text=True, capture_output=k.get('cap', False))
+def run(*a):
+    return subprocess.run(list(a), text=True, capture_output=True)
 
 
 def ds():
     return json.load(open(DS, encoding='utf-8'))
 
 
-def moi(slug, title, desc, kw):
-    if not re.fullmatch(r'[a-z0-9-]+', slug):
-        sys.exit('slug chi gom a-z 0-9 -')
-    src = 'tin-tuc/nguon/%s.html' % slug
-    if os.path.exists(src) or any(x['url'] == '/' + slug for x in ds()):
-        sys.exit('da co ' + slug)
-    print('tieu de %d ky tu (50-60), mo ta %d ky tu (150-160)' % (len(title), len(desc)))
-    if not title.lower().startswith(kw.lower()):
-        print('NHAC: tieu de nen bat dau bang tu khoa')
-    k = open('tin-tuc/khung.html', encoding='utf-8').read()
-    open(src, 'w', encoding='utf-8').write(k)
-    s = open(DS, encoding='utf-8').read().rstrip()
-    item = json.dumps({'file': slug + '.html', 'title': title, 'desc': desc, 'keyword': kw, 'url': '/' + slug,
-                       'status': 'Claude viết, chưa đăng'}, ensure_ascii=False, indent=2)
-    item = '\n'.join('  ' + l for l in item.splitlines())
-    open(DS, 'w', encoding='utf-8').write(s[:-1].rstrip() + ',\n' + item + '\n]\n')
-    json.load(open(DS, encoding='utf-8'))
-    print('tao ' + src)
-    run('python3', 'tools/trang.py', 'kiem', kw)
-    run('python3', 'tools/trang.py', 'lien-ket', kw, '/' + slug)
+def luu_ds(d):
+    open(DS, 'w', encoding='utf-8').write(json.dumps(d, ensure_ascii=False, indent=2) + '\n')
 
 
-def xong(slug, msg):
-    if run('python3', 'tools/build-bai.py', slug).returncode:
-        sys.exit('build loi')
-    if run('node', 'tools/check-bai.js', 'tin-tuc/bai/%s.html' % slug).returncode:
-        sys.exit('check-bai con LOI -> sua roi chay lai')
+def tim(slug):
+    slug = slug.strip('/')
+    e = next((x for x in ds() if x['url'] == '/' + slug or x['file'] == slug + '.html'), None)
+    return slug if not e else e['file'][:-5]
+
+
+def nguon(slug):
+    p = 'tin-tuc/nguon/%s.html' % slug
+    if not os.path.exists(p) and os.path.exists('tin-tuc/bai/%s.html' % slug):
+        p = 'tin-tuc/bai/%s.html' % slug
+    if not os.path.exists(p):
+        sys.exit('chua co %s trong repo. Bai cu tren web: Mac chay "bash bai.sh xem %s" de doc; muon sua thi bai.py nhap' % (slug, slug))
+    return p
+
+
+def doc(p):
+    return open(p, encoding='utf-8').read()
+
+
+def schema_hong(s):
+    n = 0
+    for x in re.findall(r'<script[^>]*ld\+json[^>]*>(.*?)</script>', s, re.S):
+        try:
+            json.loads(x)
+        except ValueError:
+            n += 1
+    return n
+
+
+def cham(slug):
+    """build + check-bai; only problems are printed, each with its block number when known."""
+    if os.path.exists('tin-tuc/nguon/%s.html' % slug):
+        b = run('python3', 'tools/build-bai.py', slug)
+        if b.returncode:
+            print(b.stdout + b.stderr)
+            return False
+    c = run('node', 'tools/check-bai.js', 'tin-tuc/bai/%s.html' % slug)
+    plain = lambda t: re.sub(r'\s+', ' ', re.sub(r'\*\*|\[([^\]]*)\]\([^)]*\)', r'\1', t).replace('§', '0933 000 870')).strip()
+    bs = [(b['n'], plain(b['text'])) for b in gon.blocks(doc(nguon(slug)))]
+    L = (c.stdout + c.stderr).strip().split('\n')
+    anh = [l for l in L if 'Ảnh thiếu width/height' in l]
+    if len(anh) > 2:
+        L = [l for l in L if l not in anh] + ['  NHẮC %d ảnh thiếu width/height' % len(anh)]
+    for l in L:
+        m = re.match(r'(\s{6})((?:\d+ chữ: )?)(.*)', l)
+        n = next((n for n, t in bs if m.group(3).rstrip('…')[:45] in t), None) if m else None
+        print('%s[%d] %s%s' % (m.group(1), n, m.group(2), m.group(3)) if n else l)
+    return not c.returncode
+
+
+def dat_meta(slug, kv):
+    d = ds()
+    e = next((x for x in d if x['file'] == slug + '.html'), None)
+    if not e:
+        e = {'file': slug + '.html', 'title': '', 'desc': '', 'keyword': '', 'url': '/' + slug, 'status': 'Claude viết, chưa đăng'}
+        d.append(e)
+    for k, v in kv.items():
+        e[{'kw': 'keyword'}.get(k, k)] = v
+    luu_ds(d)
+
+
+def viet(txt):
+    dau, _, than = txt.partition('\n---\n')
+    kv = dict(re.findall(r'^(url|title|desc|kw):\s*(.+?)\s*$', dau, re.M))
+    thieu = [k for k in ('url', 'title', 'desc', 'kw') if k not in kv]
+    if thieu or not than.strip():
+        sys.exit('thieu %s (dau bai: url/title/desc/kw, roi dong ---)' % (', '.join(thieu) or 'than bai'))
+    url = kv.pop('url').strip('/')
+    if not re.fullmatch(r'[A-Za-z0-9-]+', url):
+        sys.exit('slug chi gom chu khong dau, so, -')
+    slug = tim(url)
+    style = re.match(r'<style>.*?</style>', doc('tin-tuc/khung.html'), re.S).group(0)
+    p = 'tin-tuc/nguon/%s.html' % slug
+    print(('viet lai ' if os.path.exists(p) else 'tao ') + p)
+    html = '%s\n<div class="fpt-article">\n%s\n</div>\n' % (style, gon.compile_(than))
+    open(p, 'w', encoding='utf-8').write(re.sub(r'\n{3,}', '\n\n', html))
+    dat_meta(slug, kv)
+    cham(slug)
+
+
+def sua(slug, txt):
+    kv = dict(re.findall(r'^(title|desc|kw):\s*(.+?)\s*$', txt, re.M))
+    txt = re.sub(r'^(title|desc|kw):.*\n?', '', txt, flags=re.M)
+    p = nguon(slug)
+    if txt.strip():
+        s = doc(p)
+        if p.startswith('tin-tuc/bai/'):
+            s = re.sub(r'\n<script type="application/ld\+json">\{"@context": "https://schema.org", "@type": "FAQPage".*?</script>', '', s, flags=re.S)
+            p = 'tin-tuc/nguon/%s.html' % slug
+        try:
+            moi, log = gon.patch(s, txt)
+        except ValueError as e:
+            sys.exit('KHONG SUA GI: %s' % e)
+        if schema_hong(moi) > schema_hong(s):
+            sys.exit('KHONG SUA GI: schema JSON se hong (dau " trong chu moi?)')
+        open(p, 'w', encoding='utf-8').write(moi)
+        print('\n'.join(log))
+        if '"FAQPage"' in moi and any(l.startswith(('sua', 'xoa', 'them')) for l in log):
+            print('NHAC: bai co schema FAQ go tay; sua cau hoi/tra loi thi dung ~cu => moi de schema doi theo')
+    if kv:
+        dat_meta(slug, kv)
+        print('doi ' + ', '.join(kv))
+    cham(slug)
+
+
+def day(msg):
     run('git', 'add', 'tin-tuc', 'data/trang.json', 'data/chung.json', 'data/tu-da-chot.json')
     if run('git', 'diff', '--cached', '--quiet').returncode:
-        run('git', 'commit', '-qm', (msg or 'tin tuc: ' + slug) + TAIL)
-    p = run('git', '-c', 'push.negotiate=true', 'push', '-q', 'origin', 'HEAD', cap=True)
-    if p.returncode and 'negotiation' not in p.stderr:
-        sys.exit('push loi: ' + p.stderr)
-    sha = run('git', 'rev-parse', 'HEAD', cap=True).stdout.strip()
-    m = next(x for x in ds() if x['url'] == '/' + slug)
-    da_dang = re.search(r'đăng[^,;.]*\(id|id \d+', m.get('status', '')) and 'chưa đăng' not in m['status']
-    load = "eval(await (await fetch('https://raw.githubusercontent.com/thaofptwifishop/fptwifishop-modules/%s/tools/light-tools.js')).text());" % sha
-    print('SHA ' + sha)
-    print('Light (trang ManageProduct?type=blog): ' + load + (" await __baiDan('%s','%s')" % (slug, sha) if da_dang else " await __baiTao('%s','%s')  -> sau ~8s: __baiKiem('%s',{title,desc})" % (slug, sha, slug)))
-    print('NHAC: luu tin-tuc/bai/%s.html vao Mac "viet bai tin tuc"' % slug)
+        run('git', 'commit', '-qm', msg + TAIL)
+    for _ in range(2):
+        p = run('git', '-c', 'push.negotiate=true', 'push', '-q', 'origin', 'HEAD:main')
+        if not p.returncode:
+            return run('git', 'rev-parse', 'HEAD').stdout.strip()
+        run('git', 'fetch', '-q', '--depth=50', 'origin', 'main')
+        if run('git', 'rebase', '-q', 'origin/main').returncode:
+            run('git', 'rebase', '--abort')
+            break
+    sys.exit('push loi: ' + p.stderr)
+
+
+def xong(slugs):
+    slugs = [tim(s) for s in slugs]
+    if not all([cham(s) for s in slugs]):
+        sys.exit('con LOI -> sua roi chay lai')
+    sha = day('tin tuc: ' + ', '.join(slugs))
+    print('LIGHT (tab /Light1Product/ManageProduct?type=blog&categoryID=0&take=100&nameSort=createDateDESC), chay lai y nguyen den khi {xong:true}:')
+    for s in slugs:
+        print("eval(await (await fetch('%s%s/tools/light-tools.js')).text()); await __baiDang('%s','%s')" % (REPO, sha, s, sha))
+    print('MAC: cd "$HOME/mnt/viet bai tin tuc" && bash bai.sh luu %s %s' % (sha, ' '.join(slugs)))
+
+
+def dang(slug, id_, viec, muc):
+    d, hom = ds(), (datetime.datetime.utcnow() + datetime.timedelta(hours=7)).strftime('%d/%m/%Y')
+    e = next((x for x in d if x['file'] == slug + '.html'), None) or sys.exit('khong co ' + slug)
+    e['status'] = 'Đã đăng %s (id %s). %s' % (hom, id_, viec)
+    luu_ds(d)
+    p = 'tin-tuc/can-index.csv'
+    if not doc(p).endswith('\n'):
+        open(p, 'a', encoding='utf-8').write('\n')
+    with open(p, 'a', encoding='utf-8', newline='') as f:
+        csv.writer(f, lineterminator='\n').writerow([hom, e['url'], viec, muc, ''])
+    day('dang: ' + slug)
+    print('SHEET index (them 1 dong): ' + json.dumps([hom, e['url'], viec, muc, ''], ensure_ascii=False))
+
+
+def main(a):
+    c, n = (a[0] if a else ''), len(a)
+    if c == 'y' and n == 2:
+        k = [l for l in run('python3', 'tools/trang.py', 'kiem', a[1]).stdout.split('\n') if l.strip()]
+        print('TRUNG CHU DE:\n' + '\n'.join(k[:6]))
+        l = [x for x in run('python3', 'tools/trang.py', 'lien-ket', a[1]).stdout.split('\n') if x.strip() and x not in k]
+        print('LINK GOI Y:\n' + '\n'.join(l[:8]))
+    elif c == 'viet' and n == 1:
+        viet(sys.stdin.read())
+    elif c == 'xem' and n in (2, 3):
+        print(gon.show(doc(nguon(tim(a[1]))), a[2] if n == 3 else ''))
+    elif c == 'sua' and n == 2:
+        sua(tim(a[1]), sys.stdin.read())
+    elif c == 'cham' and n == 2:
+        sys.exit(0 if cham(tim(a[1])) else 1)
+    elif c == 'xong' and n >= 2:
+        xong(a[1:])
+    elif c == 'dang' and n == 5:
+        dang(tim(a[1]), *a[2:])
+    elif c == 'nhap' and n in (2, 3):
+        print(run('python3', 'tools/lay-bai.py', *a[1:]).stdout)
+    else:
+        sys.exit(doc(__file__).split('\nimport')[0])
 
 
 if __name__ == '__main__':
-    a = sys.argv[1:]
-    if len(a) == 5 and a[0] == 'moi':
-        moi(*a[1:])
-    elif len(a) in (2, 3) and a[0] == 'xong':
-        xong(a[1], a[2] if len(a) == 3 else '')
-    else:
-        sys.exit(open(__file__).read().split('\nimport')[0])
+    main(sys.argv[1:])
