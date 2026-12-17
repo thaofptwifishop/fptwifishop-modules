@@ -30,7 +30,7 @@ Gắn thư mục Mac: "viet bai tin tuc" (lưu bản HTML mỗi bài + file tả
 - Đã viết lại: /phi-lap-dat-mang-fpt (17/12, có 1 ảnh), /wifi-fpt-bat-dang-nhap (17/12), /goi-an-tam-fpt-camera (17/12; camera lắp riêng được, không bắt buộc Internet FPT)
 - Kiểm lại sau khi viết ngắn: khoảng 07/01/2027 so khách từ Google (GA4) 3 bài trên với trước 17/12; tụt rõ thì bổ sung ý còn thiếu hoặc khôi phục: bản gốc nằm ở localStorage `__baiBakGoc_<slug>` trong trình duyệt app Claude (trang fptwifishop.vn), chép sang `__baiBak_<slug>` rồi `__baiUndo`
 - ✅ 17/12 Gộp xong nhóm phí lắp đặt: giữ /phi-lap-dat-mang-fpt, /chi-phi-lap-dat-internet-wifi-la-bao-nhieu, /lap-mang-fpt-binh-duong-co-mat-phi-gi-khong ("phí hoà mạng là gì", viết chung toàn quốc); 5 trang cũ đã 301 + gỡ khỏi 2 sitemap + đổi link cột phải. Khoảng 07/01/2027 so Search Console trước/sau cả 3 bài
-- ⏳ /chuyen-dia-diem-mang-fpt: đã viết lại xong trong repo, CHƯA lên web. Chờ Thao đồng ý bỏ 2 ảnh cũ (lộ địa chỉ, toạ độ nhà khách) → `__baiDang(slug, SHA, {boAnh:true})`. Bài trùng /quy-trinh-chuyen-dia-diem-internet-fpt: chờ Thao duyệt 301 về bài này + gỡ sitemap
+- ✅ 17/12 Viết lại /chuyen-dia-diem-mang-fpt; /quy-trinh-chuyen-dia-diem-internet-fpt đã 301 về đây + gỡ sitemap. Chờ Thao: khác tỉnh có bồi thường cam kết không; tỉnh vừa sáp nhập tính trong tỉnh hay khác tỉnh
 - Dự bị viết lại: /wifi-the-la-gi-vi-sao-nguoi-thue-tro-nen-lap-mang-rieng-tu-fpt
 - Thao tự yêu cầu index trong Search Console: khoảng 5 phút là Google index
 - TRƯỚC khi viết: xem Search Console (QUY_TAC bước 00)
