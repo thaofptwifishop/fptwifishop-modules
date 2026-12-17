@@ -23,5 +23,5 @@ luu)
   for s in "$@"; do lay "tin-tuc/bai/$s.html" "$s.html"; echo "da luu $s.html"; done ;;
 tai)
   mkdir -p tam; curl -sf -m 30 "$S/${1#/}" -o "tam/${1#/}.html" && echo "tam/${1#/}.html" || echo "khong mo duoc" ;;
-*) sed -n '2,7p' "$0" ;;
+*) sed -n '2,6p' "$0" ;;
 esac
