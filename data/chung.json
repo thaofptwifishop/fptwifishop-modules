@@ -98,7 +98,9 @@
  "modem_cho_muon": "Thao 17/12/2026: modem là thiết bị cho mượn, không bán, được đổi trong suốt quá trình sử dụng. Ngừng dùng: nhân viên hướng dẫn trả tại văn phòng giao dịch FPT hoặc đến nhà thu. Giữ lại cũng không dùng được vì đã khoá MAC trên hệ thống",
  "phi_hoa_mang_hoan_lai": "không hoàn lại (Thao 17/12/2026)",
  "nang_goi": "không đóng lại phí hoà mạng (Thao 17/12/2026)",
- "chuyen_dia_diem": "Thao 17/12/2026: phí 220.000đ – 260.000đ tuỳ khu vực, không có chính sách miễn phí; có thể giảm theo thời gian khách đã dùng FPT, liên hệ để biết chính xác",
+ "chuyen_khac_tinh": "Thao 17/12/2026: lên hợp đồng mới, thanh lý hợp đồng cũ, đóng phí hoà mạng 300.000đ",
+ "chuyen_trong_nha": "đổi vị trí modem trong cùng nhà không mất phí (Thao 17/12/2026)",
+ "chuyen_dia_diem": "Thao 17/12/2026: phí 220.000đ – 260.000đ tuỳ khu vực, khách tự mang modem sang nhà mới, xong trong 24–48 giờ, không có chính sách miễn phí; có thể giảm theo thời gian khách đã dùng FPT, liên hệ để biết chính xác",
  "gia_chung": {
   "Chuyển địa điểm từ": 220000,
   "Chuyển địa điểm đến": 260000,
