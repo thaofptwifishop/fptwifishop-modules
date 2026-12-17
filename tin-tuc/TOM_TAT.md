@@ -31,8 +31,8 @@ Gắn thư mục Mac: "viet bai tin tuc" (lưu bản HTML mỗi bài + file tả
 - Kiểm lại sau khi viết ngắn: khoảng 07/01/2027 so khách từ Google (GA4) 3 bài trên với trước 17/12; tụt rõ thì bổ sung ý còn thiếu hoặc khôi phục: bản gốc nằm ở localStorage `__baiBakGoc_<slug>` trong trình duyệt app Claude (trang fptwifishop.vn), chép sang `__baiBak_<slug>` rồi `__baiUndo`
 - Gộp nhóm phí lắp đặt (Thao duyệt 17/12: giữ 3 bài, 301 năm bài). Viết lại bài đích XONG mới đặt 301:
   - ✅ /chi-phi-lap-mang-fpt-theo-tung-truong-hop → /phi-lap-dat-mang-fpt (301 đã chạy 17/12)
-  - ⏳ viết lại /chi-phi-lap-dat-internet-wifi-la-bao-nhieu (cụm "lắp wifi bao nhiêu tiền") → rồi 301 /gia-lap-dat-wifi-fpt về đây
-  - ⏳ viết lại /lap-mang-fpt-binh-duong-co-mat-phi-gi-khong, giữ địa chỉ (cụm "phí hoà mạng (300k) là gì") → rồi 301 /phi-hoa-mang, /phi-hoa-mang-la-gi, /tong-hop-phi-lap-mang-fpt-viettel-vnpt-va-chi-phi-lap-wifi-toan-quoc-moi-nhat về đây
+  - ⏳ /chi-phi-lap-dat-internet-wifi-la-bao-nhieu: đã viết lại xong trong repo, CHƯA lên web (chờ Thao đồng ý bỏ 3 ảnh cũ → `__baiDang(slug, SHA, {boAnh:true})`) → rồi 301 /gia-lap-dat-wifi-fpt về đây
+  - ✅ /lap-mang-fpt-binh-duong-co-mat-phi-gi-khong viết lại 17/12; 301 đã chạy: /phi-hoa-mang, /phi-hoa-mang-la-gi, /tong-hop-phi-lap-mang-fpt-viettel-vnpt-va-chi-phi-lap-wifi-toan-quoc-moi-nhat
   - Cuối cùng: gỡ 5 trang khỏi sitemap, đổi link trong cột phải bài viết (modules/tin-tuc/cot-bai-viet)
 - Dự bị viết lại: /wifi-the-la-gi-vi-sao-nguoi-thue-tro-nen-lap-mang-rieng-tu-fpt
 - Thao tự yêu cầu index trong Search Console: khoảng 5 phút là Google index
