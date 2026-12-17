@@ -175,7 +175,7 @@
     "desc": "WiFi FPT bắt đăng nhập, yêu cầu xác thực thường do quên đóng cước, đứt dây hoặc modem mất kết nối. Xem cách nhìn đèn modem, tự xử lý và khi nào gọi 1900 6600.",
     "keyword": "WiFi FPT bắt đăng nhập",
     "url": "/wifi-fpt-bat-dang-nhap",
-    "status": "Đã đăng 17/12/2026 (id 355844). Viết lại toàn bộ: nguyên nhân, đèn modem, cách xử lý"
+    "status": "Đã đăng 17/12/2026 (id 355844). Thêm từ khoá xác thực vào tiêu đề, H2, FAQ (theo Search Console)"
   },
   {
     "file": "goi-an-tam-fpt-camera.html",
