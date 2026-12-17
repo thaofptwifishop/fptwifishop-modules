@@ -108,4 +108,4 @@ Biết thêm gì về công cụ Light → sửa thẳng vào file này, không 
 - ✅ 16/12 Đổi hết 0828 479 111 + 0832 701 701 (đã ngưng): 51 bài, mẫu sản phẩm 379532 (16 trang camera), form 380177, /lap-dat-camera-fpt, /05-5-25-trang-chu, mô tả /fpt-dong-nai, schema /phi-hoa-mang-la-gi. Đăng ký/tư vấn → 0933 000 870, kỹ thuật → 1900 6600. HTML cũ: Mac `viet bai tin tuc/tam/doi-so-dien-thoai-16-12/`.
 - ✅ 16/12 19 bài tổng đài/báo hỏng: báo hỏng → 1900 6600, 0933 000 870 chỉ cho đăng ký mới + nâng cấp. Viết bài mới giữ đúng cách chia này.
 - CHỜ THAO: bảng giá cũ 407244 (w67-pricingplan-1-cop22, Giga 180k…) còn ở 1 bài /dang-ky-lap-mang-fpt-binh-duong-tang-wifi-6-fpt-play-box-lap-trong-24h → xoá?
-- Chuyển hướng nhiều trang 1 lượt: mỗi trang 1 iframe ẩn ManageRedirect, điền 2 ô, bấm nút, chờ ~2s, kiểm `fetch().redirected`.
+- Chuyển hướng nhiều trang 1 lượt: mỗi trang 1 iframe ẩn ManageRedirect, điền 2 ô, bấm nút, chờ ~2s, kiểm `fetch().redirected`. Nút hiện hộp `confirm` mà trình duyệt app tự đóng → không ghi gì; phải gán `window.confirm` trả true đúng cho câu "thêm chuyển hướng" ngay trước khi bấm (17/12).
