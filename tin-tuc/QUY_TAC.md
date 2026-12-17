@@ -3,7 +3,7 @@
 Bài là hướng dẫn, không phải trang bán hàng. Xưng "bạn". Bản gốc kỹ năng: Mac `viet bai tin tuc/ky-nang-chuan-bai-fptwifishop-v2.txt`.
 
 ## Quy trình (Claude làm hết, kể cả tạo bài trên Light) — 17/12 dùng CHỮ GỌN, không gõ/đọc HTML
-00. Search Console (Thao 17/12, bắt buộc cho bài mới VÀ bài cũ viết lại) → mục "Xem Search Console" dưới. Gửi cụm từ kèm dàn ý cho Thao.
+00. Search Console (Thao 17/12, bắt buộc cho bài mới VÀ bài cũ viết lại): `python3 tools/bai.py gsc <slug>` (bài cũ) hoặc `gsc "<từ khoá>"` (bài mới) → mở địa chỉ in ra, chạy JS in ra → gửi cụm từ kèm dàn ý cho Thao. Viết xong, TRƯỚC `xong`: `bai.py gsc-so <slug> <<'E'` + dán kết quả → xử lý dòng THIEU.
 0. `python3 tools/bai.py y "<từ khoá>"` → trùng chủ đề + link gợi ý (≥80% → báo Thao trước).
 1. Gửi Thao dàn ý + ý cần xác nhận (sự thật chưa chắc, 1–2 kinh nghiệm thực tế). Thao trả lời mới viết.
 2. `python3 tools/bai.py viet <<'E'` … `E` → tự ra HTML, danh-sach.json, build, chấm. Dùng cho bài mới VÀ bài cũ viết lại (giữ nguyên `url`).
@@ -15,13 +15,11 @@ Bài là hướng dẫn, không phải trang bán hàng. Xưng "bạn". Bản g�
 Hoàn tác trên Light: mở Sửa → `__baiUndo(slug)`. Lighthouse: `node tools/lighthouse.js <file>`.
 
 ### Xem Search Console (trình duyệt app Claude, tài khoản thaofptwifishop; chỉ xem, không bấm Yêu cầu lập chỉ mục)
-Địa chỉ gốc: `https://search.google.com/u/2/search-console/performance/search-analytics?resource_id=https%3A%2F%2Ffptwifishop.vn%2F&num_of_months=3&metrics=CLICKS%2CIMPRESSIONS%2CCTR%2CPOSITION` (hiện sai tài khoản → accounts.google.com/AccountChooser).
-- Bài CŨ: thêm `&breakdown=query&page=!<URL đầy đủ mã hoá>` → cụm từ đang có khách.
-  - Cụm có lượt nhấp, hoặc nhiều hiển thị ở vị trí ≤15 → PHẢI còn trong tiêu đề, H2/H3 hoặc FAQ; giữ đúng chữ khách gõ (vd "xác thực", "An Tâm 7").
-  - Ý cũ không có cụm nào → được cắt. Google ẩn cụm ít người tìm → ý còn phân vân thì hỏi Thao.
-  - Hiển thị ~0 → ô Kiểm tra URL xem đã index chưa; chưa index → xét gộp vào bài khác thay vì viết lại.
-- Bài MỚI: thêm `&breakdown=query&query=*<từ khoá>` (cách khách gõ) và `&breakdown=page&query=*<từ khoá>` (trang nào đang lên). Đã có trang vị trí ≤20 → sửa trang đó, không viết bài mới. Không có dữ liệu là bình thường → dùng danh sách bot 247.
-- Đọc bảng bằng JS, đủ dòng: `[...[...document.querySelectorAll('table')].filter(t=>t.offsetParent).pop().rows].map(r=>[...r.cells].map(c=>c.textContent.trim()).join(' | ')).join('\n')` (đợi ~5 giây).
+- Hiện sai tài khoản → accounts.google.com/AccountChooser.
+- Bài CŨ, kết quả `gsc-so`: THIEU = chữ khách gõ không còn trong bài → thêm vào tiêu đề, H2/H3 hoặc FAQ; CHI TRONG THAN = cụm có lượt nhấp thì đưa lên tiêu đề/H2. Cụm không hợp bài hoặc vô nghĩa ("1 năm thì sao") → bỏ qua, không nhồi.
+- Ý cũ không có cụm nào → được cắt. Google ẩn cụm ít người tìm → ý còn phân vân thì hỏi Thao.
+- "khong co dong nao"/hiển thị ~0 → ô Kiểm tra URL xem đã index chưa; chưa index → xét gộp vào bài khác thay vì viết lại.
+- Bài MỚI: đã có trang vị trí ≤20 → sửa trang đó, không viết bài mới. Không có dữ liệu là bình thường → dùng danh sách bot 247.
 - Repo công khai: không chép số liệu Search Console lên đây, chỉ báo trong chat.
 - Sau ~3 tuần: so lượt nhấp, vị trí trước/sau.
 

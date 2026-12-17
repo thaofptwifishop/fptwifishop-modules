@@ -1,6 +1,8 @@
 #!/usr/bin/env python3
 # Viet / sua bai tin tuc it token. Cu phap chu gon: dau file tools/gon.py + muc "Chu gon" trong tin-tuc/QUY_TAC.md.
 #   bai.py y "<tu khoa>"            trung chu de + link noi bo goi y (truoc khi lap dan y)
+#   bai.py gsc <slug|"tu khoa">     buoc 00: dia chi Search Console + JS doc bang (khong luu so lieu vao repo)
+#   bai.py gsc-so <slug> < ket-qua  cum khach dang tim ma bai (nguon) con thieu trong tieu de/H2/H3
 #   bai.py viet < bai.txt           dau bai url/title/desc/kw, dong ---, roi than bai chu gon -> nguon + build + cham (bai moi lan viet lai)
 #   bai.py xem <slug> [dan-y | 10-30 | "chu"]   doc bai danh so khoi
 #   bai.py sua <slug> < lenh.txt    @12= thay | @12x xoa | @12-15x | @12+ them sau | ~cu => moi | title: / desc: / kw: ...   -> build + cham
@@ -190,6 +192,9 @@ def main(a):
         print('TRUNG CHU DE:\n' + '\n'.join(k[:6]))
         l = [x for x in run('python3', 'tools/trang.py', 'lien-ket', a[1]).stdout.split('\n') if x.strip() and x not in k]
         print('LINK GOI Y:\n' + '\n'.join(l[:8]))
+    elif c in ('gsc', 'gsc-so') and n == 2:
+        sys.stdout.flush()
+        sys.exit(subprocess.run(['python3', 'tools/gsc.py', 'link' if c == 'gsc' else 'so', a[1]]).returncode)
     elif c == 'viet' and n == 1:
         viet(sys.stdin.read())
     elif c == 'xem' and n in (2, 3):

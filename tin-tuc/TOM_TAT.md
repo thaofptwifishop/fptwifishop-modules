@@ -10,7 +10,7 @@ Gắn thư mục Mac: "viet bai tin tuc" (lưu bản HTML mỗi bài + file tả
 ## File
 - `QUY_TAC.md` – quy trình + văn phong + cách dán (`__baiDan`)
 - `danh-sach.json` – tiêu đề, mô tả, URL, trạng thái từng bài
-- Viết/sửa: `bai.py` (y, viet, xem, sua, xong, dang) bằng chữ gọn → `__baiDang`. Mac: `bai.sh` (xem, cu, luu, tai). Chi tiết QUY_TAC
+- Viết/sửa: `bai.py` (gsc, gsc-so, y, viet, xem, sua, xong, dang) bằng chữ gọn → `__baiDang`. Mac: `bai.sh` (xem, cu, luu, tai). Chi tiết QUY_TAC
 - Chấm bài: `node tools/check-bai.js`; trùng chủ đề: `python3 tools/trang.py kiem "<từ khoá>"`; link nội bộ: `data/trang.json`
 - Đổi giá: `dong-bo-tat-ca.py --nguon bgf.html --play lfp.html --lmf lmf.html` → `__baiDanNhieu`. Soi sự thật trang đang chạy: `soi-su-that.sh` (Mac)
 
