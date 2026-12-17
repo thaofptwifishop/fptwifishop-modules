@@ -42,9 +42,8 @@ Gắn thư mục Mac: "viet bai tin tuc" (lưu bản HTML mỗi bài + file tả
 - Đề tài: Thao gửi danh sách câu khách hay hỏi → Claude kiểm trùng, xếp vào mục Đề tài.
 
 ## Còn chờ Thao
-- (17/12) `__baiDang` mới thử ở chế độ xem trước, CHƯA dán thật lần nào → bài đầu tiên: kiểm kỹ trang thật, xong xoá dòng này.
-- (17/12) Ảnh có trên web, chưa có trong repo: /tong-dai-fpt-lam-viec-may-gio (1), /tong-dai-camera-fpt (1), /reset-modem-fpt-dung-cach… (4) → `__baiAnh` + `them-anh.py` trước khi dán lại.
-- (17/12) /tong-dai-fpt-lam-viec-may-gio khối 27 ghi Hotline 0933 "hỗ trợ 24/7", giờ đã chốt là 7h–23h → sửa khi Thao duyệt.
+- (17/12) `__baiDang` đã dán thật 1 bài có sẵn (đúng); CHƯA thử tạo bài MỚI → bài mới đầu tiên kiểm kỹ trang thật, xong xoá dòng này.
+- (17/12) Ảnh có trên web, chưa có trong repo: /tong-dai-camera-fpt (1), /reset-modem-fpt-dung-cach… (4) → `__baiAnh` + `them-anh.py` trước khi dán lại.
 0. (08/12) Rà bài khuyến mãi cũ có thể đã hết hạn: /khuyen-mai-fpt-thang-6-2026, /fpt-internet-bac-tan-uyen-binh-duong-uu-dai-thang-6-2025 → viết lại / gộp / ẩn.
 1. /doi-ten-wifi-fpt trùng 100% chủ đề bài cũ /cach-doi-ten-wifi-fpt-bang-dien-thoai-may-tinh-app-hi-fpt → giữ / gộp / link qua lại?
 2. /hi-fpt thực ra là bài "theo dõi tiến trình hỗ trợ trên Hi FPT" → có cần trang Hi FPT riêng cho khách đang dùng không?
