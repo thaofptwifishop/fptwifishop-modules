@@ -95,7 +95,12 @@
    "dung": "Đăng ký, tư vấn: 0933 000 870; hỗ trợ kỹ thuật khách đang dùng: 1900 6600 — Thao 16/12/2026"
   }
  ],
+ "modem_cho_muon": "Thao 17/12/2026: modem là thiết bị cho mượn, không bán, được đổi trong suốt quá trình sử dụng. Ngừng dùng: nhân viên hướng dẫn trả tại văn phòng giao dịch FPT hoặc đến nhà thu. Giữ lại cũng không dùng được vì đã khoá MAC trên hệ thống",
+ "phi_hoa_mang_hoan_lai": "không hoàn lại (Thao 17/12/2026)",
+ "chuyen_dia_diem": "Thao 17/12/2026: phí 220.000đ – 260.000đ tuỳ khu vực, có thể giảm theo thời gian khách đã dùng FPT, liên hệ để biết chính xác",
  "gia_chung": {
+  "Chuyển địa điểm từ": 220000,
+  "Chuyển địa điểm đến": 260000,
   "_nguon": "fptwifishop.vn/lap-dat-fpt-play, lấy 08/12/2026 (giá app FPT Play không kèm Internet, toàn quốc; Camera trả sau = phần cước cộng thêm/tháng, Thao 08/12). Dùng {GIA:<MÃ>@chung}",
   "V.VIP 1": 130000,
   "V.VIP 2": 160000,
