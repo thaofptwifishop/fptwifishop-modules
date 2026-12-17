@@ -4469,5 +4469,21 @@
    "tinh",
    "tu_khoa_chinh"
   ]
+ },
+ {
+  "url": "/cach-huy-hop-dong-fpt-thanh-ly-tam-ngung-mang-2026",
+  "title": "Cách Hủy Hợp Đồng FPT, Thanh Lý & Tạm Ngưng Mạng 2026",
+  "loai": "tin-tuc",
+  "tinh": null,
+  "tu_khoa_chinh": "Cách Hủy Hợp Đồng FPT, Thanh Lý & Tạm Ngưng Mạng",
+  "ads": false,
+  "sitemap": false,
+  "robots": "index,follow",
+  "sua_tay": [
+   "title",
+   "loai",
+   "tinh",
+   "tu_khoa_chinh"
+  ]
  }
 ]
