@@ -1,4 +1,4 @@
-# TIN TỨC fptwifishop.vn – tóm tắt (cập nhật 17/12/2026)
+# TIN TỨC fptwifishop.vn – tóm tắt (cập nhật 18/12/2026)
 
 ---- COPY VÀO CHAT MỚI ----
 kết nối repo. Viết bài tin tức: <đề tài / từ khoá> (hoặc: sửa bài Light AI <link>).
@@ -19,6 +19,10 @@ Gắn thư mục Mac: "viet bai tin tuc" (lưu bản HTML mỗi bài + file tả
 - Khuyến mãi có hạn (FTEL30 đến 31/01/2027): `data/chung.json` dot_khuyen_mai; check-bai/check-chung tự cảnh báo khi bài còn nhắc KM đã hết hạn.
 - Đổi giá: `dong-bo-tat-ca.py` liệt kê bài cần dán lại + nhắc kiểm giá trên quảng cáo.
 - ĐỂ SAU (Thao 08/12): đếm bài nào ra khách từ tab KhachDeLai của bot.
+
+## Mục tiêu SEO (Thao 18/12)
+- 10.000 nhấp/tháng từ Google tìm kiếm tự nhiên (không tính Ads), không làm backlink: viết bài mới + nâng cấp bài cũ.
+- MCP search-console (Mac, cài/cập nhật: `mcp-gsc/cai-dat.sh`): `gsc_tong` (tiến độ theo tháng), `gsc_tut` (trang mất nhấp → ưu tiên viết lại), `gsc_co_hoi` (vị trí 5–20), `kw_y_tuong` / `kw_luong` (lượt tìm từ Keyword Planner, kèm site đã hiện chưa) → chọn đề tài mới.
 
 ## Theo dõi index (Thao 08/12)
 - `tin-tuc/can-index.csv` + Google Sheet "Theo dõi index bài fptwifishop.vn" (id 12oCRWRv9R9LMg-X6suxZ9jYgbRbo_DFvrvf-qpl_d78) cùng nội dung. Mỗi lần đăng bài mới / sửa → Claude thêm dòng ở cả 2. Thao gửi index trong Search Console rồi ghi ngày vào cột da_index (Sheet); Claude đồng bộ về csv khi mở việc tin tức.
