@@ -87,14 +87,15 @@ Trạng thái: ✅ đã thử · 👁 mới đọc giao diện, chưa chạy · 
 - `quet.js`: `__quet.chay()` quét trực tiếp 433 trang trong sitemap (≈3 phút, chạy nền, đọc `window.__qk`): H1≠1, ảnh 404, thiếu ALT, mô tả <70/>170, title <20. Dùng thay kết quả quét của Light.
 - `h1.js` (nạp doi-chu.js trước): H1 trong thân bài → bỏ nếu trùng tiêu đề và đứng đầu bài (cop1168 vốn đã ẩn), rỗng → bỏ, còn lại → H2. ✅ 21/12: 194 bài; + 20 bài có thẻ HTML trong ô Tên/Title (sinh H1 rỗng) đã đổi thành chữ thuần. 368/368 bài còn đúng 1 H1. Bản cũ: localStorage `__soBak_<id>`, `__tenGoc_<id>_21_12`.
 - `alt.js`: ALT = tiêu đề mục gần nhất phía trên ảnh. ✅ 21/12: 44 ảnh / 26 bài.
-- ✅ 21/12 sitemap-thang-12: thêm 51 bài mới (11–12/2026); gỡ 2 trang đã 301 (hotline-fpt-internet, tong-dai-fpt-mien-phi-…) khỏi cả 2 sitemap. CHỜ THAO: thue-phong-tro-binh-duong, sua-dien-thoai-binh-long-binh-phuoc (chưa vào sitemap).
+- ✅ 21/12 sitemap-thang-12: thêm 51 bài mới (11–12/2026); gỡ 2 trang đã 301 (hotline-fpt-internet, tong-dai-fpt-mien-phi-…) khỏi cả 2 sitemap. ✅ 21/12 thue-phong-tro-binh-duong, sua-dien-thoai-binh-long-binh-phuoc (bài thử tính năng): noindex + bỏ danh mục (parentID rỗng) → hết hiện ở /tin-tuc, /meo-thu-thuat; trang vẫn mở được. Danh mục cũ: 27441, 93137.
+- ✅ 21/12 mô tả mới cho 11 bài (Thao duyệt).
 - Báo lỗi giả của bộ quét: ảnh mẫu blog src="/#" (không ALT), `url(null)` ở vài trang tỉnh, ảnh đại diện người đánh giá noimage1.
 
 Biết thêm gì về công cụ Light → sửa thẳng vào file này, không ghi chỗ khác.
 
 ## Trang /gioi-thieu (21/12)
 - cop1174 (vị trí 12, trước footer chung cop290), sinh bằng `python3 tools/build-gioi-thieu.py` (kèm `head/gioi-thieu.html` AboutPage). Xưng "kênh đăng ký trực tuyến dịch vụ FPT Telecom" (Thao chốt). Không ghi giá, không tên/chức danh Thao. Ảnh chính: tin-tuc/"Văn phòng FPT Hiện Đại.jpg" (link dạng NFD). Title/mô tả ở ô `.mn1InputMetaTitle`/`.mn1InputMetaDes` (giữ tên danh mục "Giới thiệu"), og:image lap-mang-fpt-telecom.jpg.
-- 4 module cũ 379818 (banner hỏng ảnh), 379817, 379821, 379825 chỉ ẩn bằng CSS trong cop1174, CHƯA xoá – chờ Thao duyệt.
+- ✅ 21/12 (Thao duyệt) đã xoá 4 module cũ 379818, 379817, 379821, 379825 (không trang nào khác dùng). Bản cũ: localStorage `__gtCu_<id>_21_12` trên trình duyệt trong app. Dòng CSS ẩn trong cop1174 giờ thừa, vô hại.
 
 ## Trang /tin-tuc (16/12)
 - Danh mục bloglist-27441, danh sách gốc w16-bloglist cop0 (379533, 50 bài/trang, 165 bài). KHÔNG sửa module gốc: kiểu dáng ghi đè bằng CSS trong cop1165 (`modules/tin-tuc/dau-trang_copN.html`, data-id 1204816, đứng ngay trên danh sách). Muốn về giao diện cũ: ẩn/xoá cop1165. Sao lưu HTML cũ: Mac `viet bai tin tuc/tam/tin-tuc-cu-16-12/`.
