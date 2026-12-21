@@ -55,7 +55,7 @@ Gắn thư mục Mac: "viet bai tin tuc" (lưu bản HTML mỗi bài + file tả
 - Đề tài: Thao gửi danh sách câu khách hay hỏi → Claude kiểm trùng, xếp vào mục Đề tài.
 
 ## Còn chờ Thao
-- (21/12) /ma-kich-hoat-fpt-play: chờ Thao tạo 1 ảnh Light (ảnh đại diện → og:image đang trống), có thể thêm ảnh mã QR FPT Play. Link bấm thẳng fptplay.vn bị check-bai chặn (link web khác) → chờ Thao quyết.
+- (21/12) /ma-kich-hoat-fpt-play: đã có hộp mã QR (Files/224/ma-qr-kich-hoat-fpt-play-thaodd3.png) + ảnh màn hình nhập mã; còn ô [ẢNH 1] chờ Thao tạo ảnh Light. Link bấm thẳng fptplay.vn: check-bai chặn link web khác, cho phép fptplay.vn trong tools/check-bai.js cần Thao duyệt rồi mới sửa.
 - (17/12) Ảnh có trên web, chưa có trong repo: /tong-dai-camera-fpt (1), /reset-modem-fpt-dung-cach… (4) → `__baiAnh` + `them-anh.py` trước khi dán lại.
 0. (08/12) Rà bài khuyến mãi cũ có thể đã hết hạn: /khuyen-mai-fpt-thang-6-2026, /fpt-internet-bac-tan-uyen-binh-duong-uu-dai-thang-6-2025 → viết lại / gộp / ẩn.
 1. /doi-ten-wifi-fpt trùng 100% chủ đề bài cũ /cach-doi-ten-wifi-fpt-bang-dien-thoai-may-tinh-app-hi-fpt → giữ / gộp / link qua lại?
