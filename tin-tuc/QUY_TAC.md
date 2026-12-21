@@ -82,6 +82,8 @@ Gõ sai thì không sửa gì cả. Số khối đổi sau mỗi lần thêm/xo�
 - Không bịa giá, khuyến mãi, tốc độ, địa chỉ, mật khẩu mặc định, tính năng app → hỏi Thao. Không tên/chức danh cá nhân, không nhắc website khác (trừ link fptplay.vn, Thao duyệt 21/12), không gắn tỉnh (trừ bài khu vực).
 - Lắp mới: `<a href="tel:0933000870">0933 000 870</a>` (gọi/Zalo, "Hotline tư vấn", không gọi là tổng đài) đúng 2 lần ngoài thẻ giá: giữa bài + kết luận.
 - Khách đang dùng FPT (báo hỏng, cài đặt modem, chuyển địa điểm, hợp đồng, hoá đơn): tổng đài 1900 6600 hoặc app Hi FPT. 0933 chỉ cho lắp mới, nâng gói, hỏi giá.
+- Thao 21/12: khi 1900 6600 quá tải/không gọi được, được ghi 0933 (gọi/Zalo 7h–23h) là kênh DỰ PHÒNG cho khách cũ: hướng dẫn thao tác trên Hi FPT, tạo yêu cầu trên hệ thống để CSKH gọi lại. Không hẹn giờ. 1900 6600 + Hi FPT vẫn là kênh chính.
+- Không ghi số phím bấm của 1900 6600 (chưa chắc). Cước gọi: "tính theo đầu số 1900 của nhà mạng bạn dùng".
 - Thao 16/12, áp dụng khi viết MỚI hoặc VIẾT LẠI: không hẹn giờ phản hồi ("liên hệ trong 30 phút", "15–30 phút"), không hẹn giờ xử lý sự cố ("trong 25–55 phút"), không "cài giúp miễn phí", không "nhanh hơn tổng đài"; không dùng lời khen của khách kiểu "có sự cố cứ nhắn Zalo anh".
 - Soi trang đang chạy so với chung.json: Mac `SHA=<sha> bash soi-su-that.sh [/duong-dan ...]` (tải từ repo tools/).
 
