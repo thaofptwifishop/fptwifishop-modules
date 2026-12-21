@@ -45,6 +45,10 @@ Gắn thư mục Mac: "viet bai tin tuc" (lưu bản HTML mỗi bài + file tả
 ## Nguồn đề tài hằng ngày
 - Thao gửi danh sách "Cụm từ tìm kiếm mới" của bot 247 mỗi ngày → Claude kiểm trùng, gợi ý cụm nên viết (ưu tiên ý định lắp mạng/camera), Thao chọn.
 
+- ✅ 21/12 Bài mới /xem-truc-tiep-bong-da-tren-fpt-play (id 448364, chờ Thao tạo 2 ảnh Light); link ngược từ /goi-vvip-fpt-play, /huong-dan-xem-ngoai-hang-anh (dán bằng `xong --nho`).
+- Viết lại sắp tới: /huong-dan-xem-ngoai-hang-anh (299.000đ, giá gõ tay, 15 H2, thiếu /lap-mang-fpt).
+- Đề tài FPT Play còn trống: "fpt play k+" (880/tháng, cần Thao xác nhận K+ còn trên FPT Play), "tải fpt play" (720).
+
 ## Đề tài chờ chọn (từ truy vấn khách cũ ở Ads)
 - (trống)
 
@@ -55,7 +59,6 @@ Gắn thư mục Mac: "viet bai tin tuc" (lưu bản HTML mỗi bài + file tả
 - Đề tài: Thao gửi danh sách câu khách hay hỏi → Claude kiểm trùng, xếp vào mục Đề tài.
 
 ## Còn chờ Thao
-- (21/12) /ma-kich-hoat-fpt-play: đã có hộp mã QR (Files/224/ma-qr-kich-hoat-fpt-play-thaodd3.png) + ảnh màn hình nhập mã; ô ảnh Light đã xoá (Thao 21/12). Link fptplay.vn: Thao duyệt 21/12, check-bai đã cho phép, bước 3 có link nhập mã.
 - (17/12) Ảnh có trên web, chưa có trong repo: /tong-dai-camera-fpt (1), /reset-modem-fpt-dung-cach… (4) → `__baiAnh` + `them-anh.py` trước khi dán lại.
 0. (08/12) Rà bài khuyến mãi cũ có thể đã hết hạn: /khuyen-mai-fpt-thang-6-2026, /fpt-internet-bac-tan-uyen-binh-duong-uu-dai-thang-6-2025 → viết lại / gộp / ẩn.
 1. /doi-ten-wifi-fpt trùng 100% chủ đề bài cũ /cach-doi-ten-wifi-fpt-bang-dien-thoai-may-tinh-app-hi-fpt → giữ / gộp / link qua lại?

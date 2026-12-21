@@ -110,20 +110,20 @@
   "V.VIP 2": 160000,
   "FPT Play Box": 550000,
   "Camera trả sau": 10000,
-    "Giảm thanh toán online": 50000,
-    "_nguon_online": "Thao 17/12/2026: trả sau lắp xong chỉ đóng phí hoà mạng 300.000đ, thanh toán online giảm 50K; cước tháng đầu tính từ ngày dùng được đến hết tháng, đóng trước ngày 12 tháng sau",
+  "Giảm thanh toán online": 50000,
+  "_nguon_online": "Thao 17/12/2026: trả sau lắp xong chỉ đóng phí hoà mạng 300.000đ, thanh toán online giảm 50K; cước tháng đầu tính từ ngày dùng được đến hết tháng, đóng trước ngày 12 tháng sau",
   "_nguon_camera": "fptwifishop.vn/fpt-camera, lấy 08/12/2026: giá camera Play 4, IQ4S khi đăng ký Gói An Tâm; An Tâm 7/15/30 tính theo tháng mỗi camera",
   "Camera Play 4": 500000,
   "Camera IQ4S": 500000,
   "An Tâm 7": 35000,
   "An Tâm 15": 40000,
   "An Tâm 30": 70000,
-    "An Tâm 7 Max": 50000,
-    "An Tâm 15 Max": 70000,
-    "An Tâm 30 Max": 100000,
-    "Bộ 3 camera": 1000000,
-    "Camera thứ 4": 400000,
-    "_nguon_max": "fptwifishop.vn/fpt-camera, lấy 17/12/2026: gói Max theo tháng cho mọi camera cùng địa chỉ, cùng đường Internet; bộ 3 camera khi lắp kèm hoặc đang dùng Internet FPT, từ camera thứ 4 tính mỗi camera",
+  "An Tâm 7 Max": 50000,
+  "An Tâm 15 Max": 70000,
+  "An Tâm 30 Max": 100000,
+  "Bộ 3 camera": 1000000,
+  "Camera thứ 4": 400000,
+  "_nguon_max": "fptwifishop.vn/fpt-camera, lấy 17/12/2026: gói Max theo tháng cho mọi camera cùng địa chỉ, cùng đường Internet; bộ 3 camera khi lắp kèm hoặc đang dùng Internet FPT, từ camera thứ 4 tính mỗi camera",
   "Modem AX3000CV2": 880000,
   "Modem AX3000HV2": 1400000,
   "_nguon_modem": "data/modem-fpt-ax3000cv2.json, modem-fpt-ax3000hv2.json (giá mua lẻ trang sản phẩm)"
@@ -139,5 +139,46 @@
    "ly_do": "Thao 08/12/2026: giữ nguyên câu ưu đãi camera trên /lap-dat-fpt-play"
   }
  ],
- "camera_bao_hanh": "1 đổi 1 trọn đời khi duy trì Gói An Tâm (lỗi phần cứng, đổi cùng hoặc tương đương) — trang /fpt-camera 08/12/2026"
+ "camera_bao_hanh": "1 đổi 1 trọn đời khi duy trì Gói An Tâm (lỗi phần cứng, đổi cùng hoặc tương đương) — trang /fpt-camera 08/12/2026",
+ "giai_fpt_play": [
+  {
+   "ten": "Ngoại hạng Anh",
+   "mua": "2026/27",
+   "tu": "2026-08-22",
+   "den": "2027-05-31",
+   "ban_quyen_den": "mùa 2030/31",
+   "dau_hieu": "Ngoại hạng Anh[^.]{0,30}2026/27"
+  },
+  {
+   "ten": "V.League 1",
+   "mua": "2026/27",
+   "tu": "2026-09-04",
+   "den": "2027-05-31",
+   "dau_hieu": "V\\.League[^.]{0,30}2026/27"
+  },
+  {
+   "ten": "Hạng Nhất Quốc gia (V.League 2)",
+   "mua": "2026/27",
+   "tu": "2026-09-11",
+   "den": "2027-05-16",
+   "dau_hieu": "Hạng Nhất[^.]{0,30}2026/27|16/5/2027"
+  },
+  {
+   "ten": "Cúp Quốc gia",
+   "mua": "2026/27",
+   "den": "2027-06-30",
+   "dau_hieu": "Cúp Quốc gia[^.]{0,30}2026/27"
+  },
+  {
+   "ten": "Cúp CLB Đông Nam Á (ASEAN Club Championship)",
+   "mua": "2026/27",
+   "tu": "2026-10-07",
+   "den": "2027-06-30",
+   "dau_hieu": "Cúp CLB Đông Nam Á|ASEAN Club Championship|30/6/2027"
+  }
+ ],
+ "giai_khong_tren_fpt_play": {
+  "Cúp C1 2026/27": "VTVcab, TV360, MyTV (vietnamnet, 12/2026)"
+ },
+ "_nguon_giai": "Claude tra báo 21/12/2026 (tuoitre, vtcnews, tienphong, vietnamnet). Gói xem: V.VIP, gói Max cũ, combo Internet + truyền hình có V.VIP (Thao 21/12). V.VIP: Ngoại hạng Anh 2/5 thiết bị (V.VIP 1: 1), nội dung khác 5 thiết bị. Hết mùa (den) → check-bai nhắc kiểm bài còn ghi mùa cũ."
 }

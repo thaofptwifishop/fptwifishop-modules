@@ -20,6 +20,7 @@ Hoàn tác trên Light: mở Sửa → `__baiUndo(slug)`. Lighthouse: `node tool
 - Bài CŨ, kết quả `gsc-so`: THIEU = chữ khách gõ không còn trong bài → thêm vào tiêu đề, H2/H3 hoặc FAQ; CHI TRONG THAN = cụm có lượt nhấp thì đưa lên tiêu đề/H2. Cụm không hợp bài hoặc vô nghĩa ("1 năm thì sao") → bỏ qua, không nhồi.
 - Ý cũ không có cụm nào → được cắt. Google ẩn cụm ít người tìm → ý còn phân vân thì hỏi Thao.
 - "khong co dong nao"/hiển thị ~0 → `gsc_index` xem đã index chưa; chưa index → xét gộp vào bài khác thay vì viết lại.
+- Chọn đề tài: `kw_y_tuong` tự gộp biến thể và bỏ cụm đã có bài (đầu kết quả ghi cụm bị bỏ → trang nào); xem cả cụm bị bỏ thì `chi_chua_co_bai=false`.
 - Bài MỚI: đã có trang vị trí ≤20 → sửa trang đó, không viết bài mới. Không có dữ liệu là bình thường → dùng danh sách bot 247.
 - Repo công khai: không chép số liệu Search Console lên đây, chỉ báo trong chat.
 - Sau ~3 tuần: `gsc_so_sanh`.
@@ -27,7 +28,7 @@ Hoàn tác trên Light: mở Sửa → `__baiUndo(slug)`. Lighthouse: `node tool
 ### Bài cũ chưa có trong repo (chạy trên Mac, thư mục "viet bai tin tuc")
 - Chọn bài: `bash bai.sh cu 15` (chấm ~316 bài, ~20 giây; chi tiết `tam/bai-cu.tsv`).
 - Đọc: `bash bai.sh xem <slug> dan-y` trước, rồi chỉ đọc đoạn cần (`20-45` hoặc `"chữ cần tìm"`).
-- Viết lại cả bài → bước 2. Chỉ sửa vài câu → `bash bai.sh tai <slug>`, stage, `bai.py nhap <file>` → bước 3.
+- Viết lại cả bài → bước 2. Chỉ sửa vài câu → `bash bai.sh tai <slug>`, stage, `bai.py nhap <file>` → bước 3 → `bai.py xong --nho <slug>` (bài cũ chưa đạt chuẩn: chỉ chặn LỖI MỚI so với bản lúc nhập, lỗi cũ để dành khi viết lại; vd thêm link ngược).
 - Vài câu ở NHIỀU bài: `tools/doi-chu.js` + `tools/doi-cau.js`.
 
 ### Chữ gọn (1 dòng = 1 khối)
@@ -75,6 +76,7 @@ Gõ sai thì không sửa gì cả. Số khối đổi sau mỗi lần thêm/xo�
 - Đổi giá: Mac curl `/bang-gia-fpt` → `tam/bgf.html` và `/lap-dat-fpt-play` → `tam/lfp.html`, `/lap-mang-fpt` → `tam/lmf.html`, stage → `python3 tools/dong-bo-tat-ca.py --nguon bgf.html --play lfp.html --lmf lmf.html` → commit + push → `await __baiDanNhieu([slug...], SHA)` (lệnh in sẵn danh sách; trang tải lại giữa các bài, chạy lại `__baiDanNhieu()` đến khi `xong`).
 
 ## Sự thật (data/chung.json — sửa ở đó trước)
+- Bóng đá FPT Play: `giai_fpt_play` (giải, mùa, ngày hết mùa; check-bai nhắc khi hết mùa), `giai_khong_tren_fpt_play` (C1 2026/27). Gói xem: V.VIP, gói Max cũ, combo có V.VIP.
 - Phí hoà mạng 300.000đ (luôn ghi 300.000đ, kể cả trang nào ghi 299.000đ), Wi-Fi 7: 750.000đ; công lắp miễn phí; không đặt cọc, cước trả sau theo tháng; gói Internet có modem WiFi 6.
 - Camera: trả trước 12 tháng tặng camera; trả sau tặng camera tuỳ khu vực, cước +`{GIA:Camera trả sau@chung}`/tháng, chỉ Combo Giga V.VIP và Combo Sky V.VIP.
 - Không bịa giá, khuyến mãi, tốc độ, địa chỉ, mật khẩu mặc định, tính năng app → hỏi Thao. Không tên/chức danh cá nhân, không nhắc website khác (trừ link fptplay.vn, Thao duyệt 21/12), không gắn tỉnh (trừ bài khu vực).
