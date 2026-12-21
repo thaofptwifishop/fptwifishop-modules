@@ -81,6 +81,15 @@ Trạng thái: ✅ đã thử · 👁 mới đọc giao diện, chưa chạy · 
 - Kho ảnh Light tự đổi tên khi tải lên: dấu cách → `-` (`HI FPT.jpg` → `hi-fpt.jpg`, `thiet ke mang .jpg` → `thiet-ke-mang-.jpg`), chữ có dấu lưu dạng tách dấu (NFD) → link phải ghi `Go%CC%81i`. Ảnh 404 trong bài: thử tên đã đổi trước khi kết luận mất ảnh (21/12 sửa 3 bài như vậy).
 - Ảnh đại diện người đánh giá ở mẫu blog (`w47-blogdetail__first__review`) mặc định `/Uploads/noimage1.jpg` = file Light không có (404) → lỗi phía Light, không sửa được ở mình.
 
+- Sitemap ghi thẳng (✅ 21/12): POST `/Light1Sitemap/SavePageToSiteMapJS` {ID: 811|863, stringPageID: cả danh sách ",loai-id,…,"} – đọc `.mn1StringPageID` ở AddPageToSitemap trước rồi nối/bớt, ĐỪNG ghi đè. Bài viết = `blog-<id>`; mã từng dòng ở `tr[data-id][data-type]`.
+
+## Sửa lỗi SEO toàn site (21/12) – `tools/seo/`
+- `quet.js`: `__quet.chay()` quét trực tiếp 433 trang trong sitemap (≈3 phút, chạy nền, đọc `window.__qk`): H1≠1, ảnh 404, thiếu ALT, mô tả <70/>170, title <20. Dùng thay kết quả quét của Light.
+- `h1.js` (nạp doi-chu.js trước): H1 trong thân bài → bỏ nếu trùng tiêu đề và đứng đầu bài (cop1168 vốn đã ẩn), rỗng → bỏ, còn lại → H2. ✅ 21/12: 194 bài; + 20 bài có thẻ HTML trong ô Tên/Title (sinh H1 rỗng) đã đổi thành chữ thuần. 368/368 bài còn đúng 1 H1. Bản cũ: localStorage `__soBak_<id>`, `__tenGoc_<id>_21_12`.
+- `alt.js`: ALT = tiêu đề mục gần nhất phía trên ảnh. ✅ 21/12: 44 ảnh / 26 bài.
+- ✅ 21/12 sitemap-thang-12: thêm 51 bài mới (11–12/2026); gỡ 2 trang đã 301 (hotline-fpt-internet, tong-dai-fpt-mien-phi-…) khỏi cả 2 sitemap. CHỜ THAO: thue-phong-tro-binh-duong, sua-dien-thoai-binh-long-binh-phuoc (chưa vào sitemap).
+- Báo lỗi giả của bộ quét: ảnh mẫu blog src="/#" (không ALT), `url(null)` ở vài trang tỉnh, ảnh đại diện người đánh giá noimage1.
+
 Biết thêm gì về công cụ Light → sửa thẳng vào file này, không ghi chỗ khác.
 
 ## Trang /tin-tuc (16/12)
