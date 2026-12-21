@@ -98,7 +98,7 @@ function check(file) {
   if (meta.keyword && internal.length < 3) warn.push(`Gợi ý link: python3 tools/trang.py lien-ket "${meta.keyword}" ${meta.url || ''}`);
   const tel = hrefs.filter(h => h === 'tel:0933000870').length;
   if (tel !== 2) warn.push(`Link 0933 000 870 xuất hiện ${tel} lần (cần 2)`);
-  const ext = hrefs.filter(h => /^https?:/.test(h) && !h.includes('fptwifishop.vn') && !/^https:\/\/fptplay\.vn\//.test(h)); // fptplay.vn: Thao duyet 21/12
+  const ext = hrefs.filter(h => /^https?:/.test(h) && !h.includes('fptwifishop.vn') && !/^https:\/\/fptplay\.vn(\/|$)/.test(h)); // fptplay.vn: Thao duyet 21/12
   if (ext.length) err.push('Link website khác: ' + ext.join(', '));
 
   const notes = (html.match(/#FFF4E5/g) || []).length;

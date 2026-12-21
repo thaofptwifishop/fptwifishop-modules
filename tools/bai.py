@@ -8,6 +8,7 @@
 #   bai.py sua <slug> < lenh.txt    @12= thay | @12x xoa | @12-15x | @12+ them sau | ~cu => moi | title: / desc: / kw: ...   -> build + cham
 #   bai.py cham <slug>              build + cham, loi kem so khoi
 #   bai.py xong <slug> [slug...]    build + cham + commit + push, in 1 dong lenh Light + 1 dong lenh Mac
+#   bai.py xong --nho <slug> [...]  sua nho bai cu chua dat chuan: chi chan LOI MOI (so voi ban goc luc nhap / commit truoc)
 #   bai.py dang <slug> <id> "<viec>" <mới|sửa lớn|sửa nhỏ>   sau khi len web: trang thai + can-index.csv + push
 #   bai.py nhap <trang.html> [slug] lay bai cu tu file trang web vao nguon/
 import csv
@@ -120,11 +121,62 @@ def viet(txt):
     cham(slug)
 
 
+def goc_path(slug):
+    return os.path.join(R, '.git', 'bai-goc', slug + '.html')
+
+
+def giu_goc(slug, p):
+    g = goc_path(slug)
+    if not os.path.exists(g):
+        os.makedirs(os.path.dirname(g), exist_ok=True)
+        open(g, 'w', encoding='utf-8').write(doc(p))
+
+
+def loi(slug):
+    b = run('python3', 'tools/build-bai.py', slug)
+    if b.returncode:
+        return None, b.stdout + b.stderr
+    c = run('node', 'tools/check-bai.js', 'tin-tuc/bai/%s.html' % slug)
+    return [l.strip() for l in c.stdout.split('\n') if l.strip().startswith('LỖI')], ''
+
+
+def cham_nho(slug):
+    """pass if the edit adds no LỖI line that the original (nhap copy or last commit) did not already have."""
+    p = 'tin-tuc/nguon/%s.html' % slug
+    g = goc_path(slug)
+    if os.path.exists(g):
+        cu = doc(g)
+    else:
+        r = run('git', 'show', 'HEAD:' + p)
+        if r.returncode:
+            print('%s: khong co ban goc de so (chua nhap/commit) -> cham day du' % slug)
+            return cham(slug)
+        cu = r.stdout
+    moi = doc(p)
+    try:
+        open(p, 'w', encoding='utf-8').write(cu)
+        l_cu, e = loi(slug)
+    finally:
+        open(p, 'w', encoding='utf-8').write(moi)
+    l_moi, e2 = loi(slug)
+    if l_moi is None or l_cu is None:
+        print(e or e2)
+        return False
+    so = lambda l: re.sub(r'\d[\d.,]*', '#', l) if re.match(r'LỖI\s+(\d[\d.,]* chữ|Tiêu đề \d|Mô tả \d|Mở bài \d)', l) else l
+    cu_k = {so(l) for l in l_cu}
+    them = [l for l in l_moi if so(l) not in cu_k]
+    print('%s (sua nho): %d loi cu giu nguyen, %d loi moi' % (slug, len(l_moi) - len(them), len(them)))
+    for l in them:
+        print('  ' + l)
+    return not them
+
+
 def sua(slug, txt):
     kv = dict(re.findall(r'^(title|desc|kw):\s*(.+?)\s*$', txt, re.M))
     txt = re.sub(r'^(title|desc|kw):.*\n?', '', txt, flags=re.M)
     p = nguon(slug)
     if txt.strip():
+        giu_goc(slug, p)
         s = doc(p)
         if p.startswith('tin-tuc/bai/'):
             s = re.sub(r'\n<script type="application/ld\+json">\{"@context": "https://schema.org", "@type": "FAQPage".*?</script>', '', s, flags=re.S)
@@ -161,8 +213,9 @@ def day(msg):
 
 
 def xong(slugs):
-    slugs = [tim(s) for s in slugs]
-    if not all([cham(s) for s in slugs]):
+    nho = '--nho' in slugs
+    slugs = [tim(s) for s in slugs if s != '--nho']
+    if not all([(cham_nho if nho else cham)(s) for s in slugs]):
         sys.exit('con LOI -> sua roi chay lai')
     sha = day('tin tuc: ' + ', '.join(slugs))
     print('LIGHT (tab /Light1Product/ManageProduct?type=blog&categoryID=0&take=100&nameSort=createDateDESC), chay lai y nguyen den khi {xong:true}:')
@@ -182,6 +235,8 @@ def dang(slug, id_, viec, muc):
     with open(p, 'a', encoding='utf-8', newline='') as f:
         csv.writer(f, lineterminator='\n').writerow([hom, e['url'], viec, muc, ''])
     day('dang: ' + slug)
+    if os.path.exists(goc_path(slug)):
+        os.remove(goc_path(slug))
     print('SHEET index (them 1 dong): ' + json.dumps([hom, e['url'], viec, muc, ''], ensure_ascii=False))
 
 
