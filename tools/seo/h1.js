@@ -2,7 +2,7 @@
    await __h1.thu()  -> xem truoc: bai nao, H1 nao bo (trung tieu de), H1 nao doi thanh H2
    await __dc.ghi()  -> ghi (doi-chu tu sao luu + kiem)
    Quy tac: H1 dau tien trong than bai, dung gan dau bai (<=140 ky tu chu truoc no), giong tieu de bai -> bo the (cop1168 von da an no).
-   Cac H1 con lai -> H2, giu nguyen thuoc tinh va noi dung. */
+   H1 rong -> bo. Cac H1 con lai -> H2, giu nguyen thuoc tinh va noi dung. */
 (function(){
 var W=window.__h1={};
 var txt=function(h){var d=new DOMParser().parseFromString('<div>'+h+'</div>','text/html');return d.body.textContent.replace(/\s+/g,' ').trim()};
@@ -15,6 +15,7 @@ W.thu=async function(){
     if(!/<h1[\s>]/i.test(s))continue;
     var n=s.replace(/<h1\b([^>]*)>([\s\S]*?)<\/h1>/gi,function(m,a,inner,pos){
       var t=txt(inner),first=k++===0;
+      if(!t&&!/<img/i.test(inner)){bo++;log.push('BO (rong)');return ''}
       if(first&&!/<img/i.test(inner)&&same(o.name||'',t)&&txt(s.slice(0,pos)).length<=140){bo++;log.push('BO "'+t.slice(0,60)+'"');return ''}
       doi++;log.push('H2 "'+t.slice(0,60)+'"');return '<h2'+a+'>'+inner+'</h2>'});
     if(n!==s){__dc.moi[id]={sub:n,des:o.des,metaDes:o.metaDes};rep.push(id+' '+o.url.slice(0,50)+' | '+log.join(' ; '))}
