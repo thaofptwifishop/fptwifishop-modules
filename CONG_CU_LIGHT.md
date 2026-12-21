@@ -92,6 +92,10 @@ Trạng thái: ✅ đã thử · 👁 mới đọc giao diện, chưa chạy · 
 
 Biết thêm gì về công cụ Light → sửa thẳng vào file này, không ghi chỗ khác.
 
+## Trang /gioi-thieu (21/12)
+- cop1174 (vị trí 12, trước footer chung cop290), sinh bằng `python3 tools/build-gioi-thieu.py` (kèm `head/gioi-thieu.html` AboutPage). Xưng "kênh đăng ký trực tuyến dịch vụ FPT Telecom" (Thao chốt). Không ghi giá, không tên/chức danh Thao. Ảnh chính: tin-tuc/"Văn phòng FPT Hiện Đại.jpg" (link dạng NFD). Title/mô tả ở ô `.mn1InputMetaTitle`/`.mn1InputMetaDes` (giữ tên danh mục "Giới thiệu"), og:image lap-mang-fpt-telecom.jpg.
+- 4 module cũ 379818 (banner hỏng ảnh), 379817, 379821, 379825 chỉ ẩn bằng CSS trong cop1174, CHƯA xoá – chờ Thao duyệt.
+
 ## Trang /tin-tuc (16/12)
 - Danh mục bloglist-27441, danh sách gốc w16-bloglist cop0 (379533, 50 bài/trang, 165 bài). KHÔNG sửa module gốc: kiểu dáng ghi đè bằng CSS trong cop1165 (`modules/tin-tuc/dau-trang_copN.html`, data-id 1204816, đứng ngay trên danh sách). Muốn về giao diện cũ: ẩn/xoá cop1165. Sao lưu HTML cũ: Mac `viet bai tin tuc/tam/tin-tuc-cu-16-12/`.
 - ✅ Khối 1: đầu trang + thẻ "Mới nhất" (chỉ trang 1, dùng :has) + danh sách hàng ngang; bài không có ảnh đại diện hiện logo FPT.
