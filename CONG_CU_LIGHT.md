@@ -41,7 +41,8 @@ Trạng thái: ✅ đã thử · 👁 mới đọc giao diện, chưa chạy · 
 ## Trang quản trị
 | Trang | Ghi chú |
 |---|---|
-| 👁 `/Light1ScanSEO/ManageScanSEO` | Quét lỗi SEO cả website (link hỏng, H1, ảnh nặng, ALT, ngoài sitemap). Kết quả đang có là lần quét 14/10/2026 = cũ, phải quét lại mới dùng |
+| ✅ `/Light1ScanSEO/ManageScanSEO` | Quét lỗi SEO cả website. Chi tiết: `DetailScanSEO?type=` notFound, redirect, allLinkEx, missH1, multiH1, missH2, missH3, shortTitle, specialCharacter, missMetaDes, sizeImg, errorImg, specialCharachterImg, altImg, exImg, notInSiteMap, noIndex, noSchema. Bộ quét hiểu nhầm link bắt đầu bằng `//` thành link nội bộ → báo 404 giả. Thao bấm quét lại 21/12 (lần trước 14/10) |
+| ✅ `/Light1Domain/ManageClientCode` | Mã nhúng toàn trang: textarea HeadCode, BodyCode, FooterCode, MetaTag. Nút `.mn1SubmitClientCode` hỏi `confirm("Bạn chắc chắn không?")`, trình duyệt app tự đóng hộp → phải gán `window.confirm` trả true cho đúng câu đó rồi mới bấm. 21/12: bỏ khối `<noscript>` ảnh Histats (`//sstatic1…0.gif`, 375 lỗi 404 giả); JS Histats vẫn chạy. Bản cũ: localStorage `__headcode_bak_21_12` trên trình duyệt trong app |
 | ✅ `/Light1Sitemap/CreateSiteMap` | 2 sitemap: sitemap.xml (id 811), sitemap-thang-12.xml (id 863). Cách làm: mục "Sitemap + noindex" bên dưới |
 | ✅ `/Light1Redirect/ManageRedirect` | Điền `.mn1OriginSource` (slug cũ, không có /) + `.mn1OriginTo` → `.mn1RedirectBtn`; trang tự tải lại sau khi thêm. Chuyển hướng được cả khi trang cũ còn tồn tại |
 | 👁 `/Light1PostToOther/HubPostOther` | Tự đăng bài lên Facebook, cần đăng nhập Facebook + Light duyệt lần đầu |
@@ -76,6 +77,9 @@ Trạng thái: ✅ đã thử · 👁 mới đọc giao diện, chưa chạy · 
 - LÔ 30 TỈNH (chờ Thao làm ảnh, 16/12): bản đồ + prompt ở Mac `viet bai tin tuc/lam-anh-34-tinh/` (prompt-cac-tinh.html, sinh bằng `tools/prompt-anh-tinh.py`). Thao lưu ảnh `anh-chatgpt/<tinh>.png` → Claude xem từng ảnh (số, logo, dấu, đúng tỉnh) → nén `convert -resize 1200x630^ -gravity center -extent 1200x630 -quality 82 -strip` thành `anh/og/lap-mang-fpt-<tinh>.jpg` → push → up kho Light 1 lần nhiều file → `tools/og-lo.js` (`__ogLo`; bản gộp CHƯA chạy thật, thử 1 tỉnh trước). Đà Nẵng, Khánh Hòa: KHÔNG dùng bản đồ (dữ liệu thiếu Hoàng Sa, Trường Sa).
 - ⚠️ Form Sửa (ManageCategory): sau khi đã ghi vào ô Mã Code Riêng (`__head`), bấm Sửa trang khác mà KHÔNG tải lại → ô này giữ nguyên code trang trước, lưu là dán nhầm schema (16/12 Điện Biên dính An Giang, đã khôi phục). Mỗi trang = 1 lần tải mới (hoặc 1 iframe mới), và so code trong form với HTML trang thật trước khi lưu. Lọc `name=lap-mang-fpt` hiện đủ các trang trong 1 danh sách.
 - Giờ hỗ trợ thống nhất 7h – 23h, ngoài giờ nhắn Zalo (Thao chốt 16/12): footer chung cop290 + 9 footer riêng (lap-mang-fpt cop107, fpt-camera cop245, camera-fpt-iq4s cop276, camera-fpt-play-4 cop261, fpt-doanh-nghiep cop229, lap-dat-fpt-play cop214, modem-access-point-fpt cop394, modem-fpt-ax3000cv2 cop405, modem-fpt-ax3000hv2 cop417).
+
+- Kho ảnh Light tự đổi tên khi tải lên: dấu cách → `-` (`HI FPT.jpg` → `hi-fpt.jpg`, `thiet ke mang .jpg` → `thiet-ke-mang-.jpg`), chữ có dấu lưu dạng tách dấu (NFD) → link phải ghi `Go%CC%81i`. Ảnh 404 trong bài: thử tên đã đổi trước khi kết luận mất ảnh (21/12 sửa 3 bài như vậy).
+- Ảnh đại diện người đánh giá ở mẫu blog (`w47-blogdetail__first__review`) mặc định `/Uploads/noimage1.jpg` = file Light không có (404) → lỗi phía Light, không sửa được ở mình.
 
 Biết thêm gì về công cụ Light → sửa thẳng vào file này, không ghi chỗ khác.
 
