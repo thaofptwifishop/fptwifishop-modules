@@ -1,0 +1,294 @@
+(function () {
+  if (window.dkoTinh && window.dkoTinh.destroy) { window.dkoTinh.destroy(); }
+  var D = __DATA__;
+  var PH = '__PHUONG__';
+  var S = new WeakMap();
+  var files = {};
+  var TEN = { sau: 'Trả sau', t6: 'Trả trước 6 tháng', t12: 'Trả trước 12 tháng' };
+__CHUNG__
+  function q(r, s) { return r.querySelector(s); }
+  function fmt(v) { return String(Math.round(v)).replace(/\B(?=(\d{3})+(?!\d))/g, '.') + 'đ'; }
+  function two(n) { return (n < 10 ? '0' : '') + n; }
+  function dmy(d) { return two(d.getDate()) + '/' + two(d.getMonth() + 1) + '/' + d.getFullYear(); }
+  function iso(d) { return d.getFullYear() + '-' + two(d.getMonth() + 1) + '-' + two(d.getDate()); }
+  function today() { return new Date(Date.now() + 7 * 3600000).toISOString().slice(0, 10); }
+  function parse(s) { var m = /^(\d{4})-(\d\d)-(\d\d)$/.exec(s || ''); return m ? new Date(+m[1], +m[2] - 1, +m[3]) : null; }
+  function html(el, h) { if (el && el.innerHTML !== h) { el.innerHTML = h; } }
+  function show(el, on) { if (el) { el.classList.toggle('dko__off--js', !on); } }
+  function find(ma) { return D.goi.filter(function (g) { return g.ma === ma; })[0]; }
+  function dong(id) { return D.dong.filter(function (d) { return d.id === id; })[0]; }
+  function prov(st) { return D.p[st.p]; }
+  function codesOf(st) { var r = prov(st)[3][st.r]; return r ? r[2] : Object.keys(D.g[prov(st)[0]]); }
+  function price(st, g) {
+    var G = D.g[prov(st)[0]], i = D.goi.indexOf(g);
+    if (st.g) { return G[st.g][i]; }
+    var vs = codesOf(st).map(function (c) { return G[c][i]; }).filter(function (v) { return v !== null; });
+    if (!vs.length) { return null; }
+    return vs.every(function (v) { return v === vs[0]; }) ? vs[0] : -1;
+  }
+  function sold(st, d, s) { return D.goi.filter(function (g) { return g.d === d && (!s || g.s === s) && price(st, g) !== null; }); }
+  function promo(st, g) {
+    var t = today(), k = D.km;
+    if (!k || !st.g || t < k.tu || t > k.den) { return null; }
+    var l = k.nhom[st.g] || k.nhom[st.g.replace(/[A-Z]$/, '')];
+    return l && l.indexOf(g.ma) >= 0 ? k : null;
+  }
+  function label(v) { return v === -1 ? 'Chọn phường / xã' : (v ? fmt(v) + '/tháng' : 'Gọi báo giá'); }
+  function fix(st) {
+    var l = sold(st, st.d);
+    if (!l.length) { st.d = 'sky'; l = sold(st, 'sky'); }
+    if (!l.some(function (g) { return g.s === st.s; })) { st.s = l[0].s; }
+    l = l.filter(function (g) { return g.s === st.s; });
+    if (!l.some(function (g) { return g.ma === st.ma; })) { st.ma = l[0].ma; }
+  }
+  function row(k, v, c) { return '<li class="dko__row' + (c ? ' dko__row--' + c : '') + '"><span class="dko__key">' + k + '</span><span class="dko__val">' + v + '</span></li>'; }
+  function step(w, t) { return '<li class="dko__step"><span class="dko__when">' + w + '</span>' + t + '</li>'; }
+  function quote(st, g, v) {
+    var d = dong(g.d), phi = d.phi || D.phi, k = promo(st, g), on = parse(st.date), rows = '', steps = '', total, sum;
+    if (!(v > 0)) {
+      var tx = v === -1 ? 'Chọn phường / xã để xem giá' : 'Gọi báo giá';
+      return { rows: row('Cước hằng tháng', tx) + row('Phí hoà mạng (đóng 1 lần)', fmt(phi)), steps: '', sum: tx };
+    }
+    rows = row('Cước hằng tháng', fmt(v));
+    if (st.pay === 'sau') {
+      var cut = k ? Math.round(v * (100 - k.pt) / 10000) * 100 : v;
+      if (k) { rows += row('Ưu đãi ' + k.ma + ': giảm ' + k.pt + '% cước ' + k.th + ' tháng đầu', 'còn ' + fmt(cut), 'good'); }
+      rows += row('Phí hoà mạng (đóng 1 lần)', fmt(phi)) + row('Đặt cọc', 'Không có');
+      total = phi;
+      rows += row('Đóng khi lắp xong', fmt(total), 'total') + row('Nếu thanh toán online, giảm ' + fmt(D.online), 'còn ' + fmt(total - D.online), 'good');
+      var last = new Date(on.getFullYear(), on.getMonth() + 1, 0), n = last.getDate() - on.getDate() + 1;
+      var due = new Date(on.getFullYear(), on.getMonth() + 1, 12), first = Math.round(cut * n / last.getDate() / 1000) * 1000;
+      steps = step('Ngày lắp xong (' + dmy(on) + ')', 'Đóng phí hoà mạng ' + fmt(phi) + ', chưa đóng cước.')
+        + step('Trước ngày ' + dmy(due), 'Đóng cước tháng đầu khoảng <strong>' + fmt(first) + '</strong>, tính ' + n + ' ngày dùng từ ' + dmy(on) + ' đến ' + dmy(last) + '.')
+        + step('Các tháng sau', k ? 'Cước ' + fmt(cut) + '/tháng trong ' + k.th + ' tháng đầu, sau đó ' + fmt(v) + '/tháng.' : 'Cước ' + fmt(v) + '/tháng.');
+    } else {
+      var m = st.pay === 't12' ? 12 : 6, gift = m === 12 && !d.khong_qua;
+      total = phi + v * m;
+      rows += row('Cước ' + m + ' tháng', fmt(v * m)) + row('Phí hoà mạng (đóng 1 lần)', fmt(phi));
+      if (gift) { rows += row('Tặng thêm 1 tháng cước', 'dùng 13 tháng', 'good'); }
+      if (gift && g.cam) { rows += row('Tặng Camera AI (Play 4 hoặc IQ4S) + Cloud 12 tháng', 'Miễn phí', 'good'); }
+      rows += row('Đóng khi lắp xong', fmt(total), 'total');
+      steps = step('Ngày lắp xong (' + dmy(on) + ')', 'Đóng ' + fmt(total) + ', gồm phí hoà mạng và ' + m + ' tháng cước.')
+        + step((gift ? 13 : m) + ' tháng tiếp theo', 'Không phải đóng cước hằng tháng.')
+        + step('Hết thời gian trả trước', 'Nhân viên FPT hướng dẫn kỳ đóng tiếp theo, cước gói là ' + fmt(v) + '/tháng.');
+    }
+    sum = fmt(v) + '/tháng | ' + TEN[st.pay] + ' | Đóng khi lắp xong: ' + fmt(total) + (k && st.pay === 'sau' ? ' | ' + k.ma + ' giảm ' + k.pt + '% ' + k.th + ' tháng' : '');
+    return { rows: rows, steps: steps, sum: sum };
+  }
+  function place(st) { var p = prov(st), r = p[3][st.r]; return p[1] + (st.ward ? ' - ' + st.ward : (r ? ' - khu vực ' + r[1] : '')); }
+  function opts(list, cls, attr, cur) {
+    return list.map(function (o) { return '<button type="button" class="' + cls + (o[0] === cur ? ' ' + cls + '--js-on' : '') + '" data-' + attr + '="' + esc(o[0]) + '" aria-pressed="' + (o[0] === cur) + '">' + o[1] + '</button>'; }).join('');
+  }
+  function render(root, st) {
+    fix(st);
+    var g = find(st.ma), v = price(st, g), p = prov(st);
+    html(q(root, '.dko__tabs'), opts(D.dong.filter(function (d) { return sold(st, d.id).length; }).map(function (d) { return [d.id, esc(d.ten) + '<span class="dko__tab-tag' + (d.id === st.d ? ' dko__tab-tag--js-on' : '') + '">' + esc(d.tag) + '</span>']; }), 'dko__tab', 'dong', st.d));
+    q(root, '.dko-cur-prov').textContent = p[1];
+    q(root, '.dko-cur-ward').textContent = st.ward || 'Chọn phường / xã';
+    html(q(root, '.dko__regions'), opts(p[3].map(function (r, i) { return [String(i), esc(r[0])]; }), 'dko__opt', 'vung', String(st.r)));
+    show(q(root, '.dko__regions'), p[3].length > 1);
+    var hint = q(root, '.dko__hint'), many = codesOf(st).length > 1;
+    hint.textContent = !st.g ? 'Khu vực này có nhiều mức giá. Anh/chị chọn phường / xã để xem đúng giá.' : 'Giá dưới đây là giá phổ biến của khu vực. Anh/chị chọn phường / xã để xem đúng giá.';
+    show(hint, !st.ward && (many || !st.g));
+    var sv = Object.keys(D.dv).filter(function (s) { return sold(st, st.d, s).length; });
+    html(q(root, '.dko-svc-list'), opts(sv.map(function (s) { return [s, esc(D.dv[s])]; }), 'dko__opt', 'dv', st.s));
+    show(q(root, '.dko-svc'), st.d !== 'dn');
+    html(q(root, '.dko-ver-list'), opts(sold(st, st.d, st.s).map(function (x) {
+      return [x.ma, '<span class="dko__ver-name">' + esc(x.v) + '</span><span class="dko__ver-fit">' + esc(x.h) + '</span><span class="dko__ver-price">' + label(price(st, x)) + '</span>'];
+    }), 'dko__ver', 'goi', st.ma));
+    html(q(root, '.dko-pay-list'), opts(Object.keys(TEN).map(function (k) { return [k, TEN[k]]; }), 'dko__opt', 'tra', st.pay));
+    var o = quote(st, g, v), pic = q(root, '.dko__img');
+    q(root, '.dko__name').textContent = g.ten;
+    q(root, '.dko__place').textContent = place(st);
+    show(q(root, '.dko__pic'), !!g.img);
+    if (g.img && pic.getAttribute('src') !== g.img) { pic.setAttribute('src', g.img); }
+    pic.setAttribute('alt', 'Gói ' + g.ten + ' FPT');
+    html(q(root, '.dko__rows'), o.rows);
+    html(q(root, '.dko__steps'), o.steps);
+    show(q(root, '.dko-when'), !!o.steps);
+    html(q(root, '.dko__devs'), g.tb.map(function (t) {
+      var x = D.tb[t];
+      return '<li class="dko__dev"><span class="dko__dev-name">' + esc(x[0]) + '</span>' + (x[2] ? '<a class="dko__dev-link" href="' + x[2] + '">' + esc(x[1]) + '</a>' : esc(x[1])) + '</li>';
+    }).join(''));
+    st.sum = 'Đăng ký online | ' + g.ten + ' | ' + o.sum + ' | Ngày dự kiến lắp: ' + dmy(parse(st.date));
+    form(root, st);
+  }
+  function form(root, st) {
+    var n = q(root, '.dko-name'), t = q(root, '.dko-phone'), a = q(root, '.dko-addr'), ed = isEdit(root);
+    var okN = n.value.trim().length > 1, okT = isPhone(t.value), ad = a.value.replace(/\s+/g, ' ').trim(), off = !ed && !(okN && okT);
+    q(root, '.dko-sum').value = st.sum + (ad ? ' | Địa chỉ: ' + ad : '');
+    q(root, '.dko-area').value = place(st);
+    q(root, '.dko__send').classList.toggle('dko__send--js-off', off);
+    n.parentNode.querySelector('.dko__err').classList.toggle('dko__err--js-show', !ed && !okN && !!st.tn);
+    t.parentNode.querySelector('.dko__err').classList.toggle('dko__err--js-show', !ed && !okT && !!st.tt);
+  }
+  function loadWards(slug) {
+    if (files[slug]) { return files[slug]; }
+    var u = ['https://cdn.jsdelivr.net/gh/' + PH + slug + '.json', 'https://raw.githubusercontent.com/' + PH.replace('@', '/') + slug + '.json'];
+    files[slug] = (function next(i) {
+      if (i >= u.length) { files[slug] = null; return Promise.resolve(null); }
+      return fetch(u[i]).then(function (r) { if (!r.ok) { throw 0; } return r.json(); }).catch(function () { return next(i + 1); });
+    })(0);
+    return files[slug];
+  }
+  function useWards(st, f) {
+    var key = function (s) { return fold(s.replace(/^(Phường|Xã|Đặc khu) /, '')); }, seen = {};
+    st.olds = {};
+    st.wards = f.w.map(function (w) { return [w[0], w[1]]; }).sort(function (a, b) { return key(a[0]).localeCompare(key(b[0])); });
+    st.wards.forEach(function (w) { var k = slug(w[0]); seen[k] = (seen[k] || 0) + 1; w[2] = seen[k] > 1 ? k + '-' + seen[k] : k; w[3] = norm(w[0]).split(' '); });
+    Object.keys(f.o).forEach(function (name) {
+      st.olds[name] = f.o[name].split(';').reduce(function (l, part) {
+        var i = part.indexOf('='), d = part.slice(0, i).trim(), nd = norm(d).split(' ');
+        return l.concat(part.slice(i + 1).split(',').map(function (x) { x = x.trim(); return { w: x, d: d, nd: nd, nw: norm(x + ' ' + d).split(' ') }; }));
+      }, []);
+    });
+  }
+  function needWards(root, st) {
+    var at = prov(st)[0], ul = q(root, '.dko-list-ward');
+    if (st.wards) { fillWards(root, st); return Promise.resolve(true); }
+    ul.innerHTML = '<li class="dko__ward dko__ward--none">Đang tải danh sách...</li>';
+    return loadWards(at).then(function (f) {
+      if (prov(st)[0] !== at) { return false; }
+      if (!f) { ul.innerHTML = NONE.replace('Không thấy phường / xã này.', 'Chưa tải được danh sách.'); return false; }
+      if (!st.wards) { useWards(st, f); }
+      fillWards(root, st);
+      return true;
+    });
+  }
+  function listWards(st, tk, ph, scope) {
+    var top = '', rest = '';
+    st.wards.forEach(function (w) {
+      if (scope && scope.indexOf(w[1]) < 0) { return; }
+      var note = '';
+      if (tk.length && !hit(tk, w[3], ph)) {
+        var o = null, only = false;
+        (st.olds[w[0]] || []).some(function (e) {
+          if (hit(tk, e.nd, ph)) { o = e; only = true; return true; }
+          if (!o && e.w && hit(tk, e.nw, ph)) { o = e; }
+          return false;
+        });
+        if (!o) { return; }
+        note = '<span class="dko__ward-old">Trước đây: ' + esc(only || !o.w ? 'thuộc ' + short(o.d) : short(o.w) + ', ' + short(o.d)) + '</span>';
+      }
+      var li = '<li class="dko__ward" data-value="' + esc(w[0]) + '">' + esc(w[0]) + note + '</li>';
+      if (note) { rest += li; } else { top += li; }
+    });
+    return top + rest;
+  }
+  function fillWards(root, st) {
+    var tk = terms(q(root, '.dko-search-ward').value), h = listWards(st, tk, true, tk.length ? null : codesOf(st));
+    if (!h && tk.length) { h = listWards(st, tk, false, null); }
+    q(root, '.dko-list-ward').innerHTML = h || NONE;
+  }
+  function fillProv(root) {
+    var k = fold(q(root, '.dko-search-prov').value).trim();
+    q(root, '.dko-list-prov').innerHTML = D.p.map(function (p, i) {
+      var at = -1;
+      if (k && fold(p[1]).indexOf(k) < 0) { p[3].forEach(function (r, n) { if (at < 0 && fold(r[1]).indexOf(k) >= 0) { at = n; } }); if (at < 0) { return ''; } }
+      return '<li class="dko__ward" data-tinh="' + i + '" data-vung="' + at + '">' + esc(p[1]) + (p[3].length > 1 ? '<span class="dko__ward-old">Gồm ' + esc(p[3].map(function (r) { return r[1]; }).join(', ')) + '</span>' : '') + '</li>';
+    }).join('') || '<li class="dko__ward dko__ward--none">Không thấy tỉnh / thành này.</li>';
+  }
+  function setRegion(st, i) { var r = prov(st)[3][i]; st.r = r ? i : -1; st.g = r ? r[3] : prov(st)[2]; st.ward = ''; st.ws = ''; }
+  function setProv(root, st, i, r) { st.p = i; st.wards = null; q(root, '.dko-search-ward').value = ''; setRegion(st, r >= 0 ? r : D.p[i][4]); }
+  function setWard(st, name) {
+    var w = (st.wards || []).filter(function (x) { return x[0] === name || x[2] === name; })[0];
+    if (!w) { return; }
+    prov(st)[3].forEach(function (r, i) { if (r[2].indexOf(w[1]) >= 0) { st.r = i; } });
+    st.ward = w[0]; st.ws = w[2]; st.g = w[1];
+  }
+  function save(root, st) {
+    if (isEdit(root) || !window.URL || !history.replaceState) { return; }
+    var u = new URL(location.href), o = { tinh: prov(st)[0], vung: st.ws || st.r < 1 && prov(st)[4] < 1 ? '' : String(st.r), phuong: st.ws, goi: slug(st.ma), tra: st.pay };
+    Object.keys(o).forEach(function (k) { if (o[k]) { u.searchParams.set(k, o[k]); } else { u.searchParams.delete(k); } });
+    history.replaceState(null, '', u.toString());
+  }
+  function shut(root, keep) { root.querySelectorAll('.dko__picker').forEach(function (d) { if (d !== keep) { d.open = false; } }); }
+  function start(root) {
+    if (S.has(root)) { return; }
+    var min = parse(today()), d1 = new Date(min.getFullYear(), min.getMonth(), min.getDate() + 1), dt = q(root, '.dko__date');
+    var st = { d: 'sky', s: 'net', ma: 'SKY', pay: 'sau', date: iso(d1), wards: null };
+    shut(root);
+    setProv(root, st, 0, -1);
+    dt.min = iso(min);
+    dt.value = st.date;
+    var click = function (e) {
+      var t = e.target, b = t.closest('button'), w = t.closest('.dko__ward');
+      if (b && root.contains(b)) {
+        var a = function (n) { return b.getAttribute('data-' + n); };
+        if (a('dong')) { st.d = a('dong'); st.s = ''; st.ma = ''; }
+        else if (a('vung')) { setRegion(st, +a('vung')); }
+        else if (a('dv')) { st.s = a('dv'); }
+        else if (a('goi')) { st.ma = a('goi'); }
+        else if (a('tra')) { st.pay = a('tra'); }
+        else { return; }
+        var c = b.className.split(' ')[0], keys = ['dong', 'vung', 'dv', 'goi', 'tra'].filter(a)[0], val = a(keys);
+        render(root, st); save(root, st);
+        root.querySelectorAll('.' + c + '[data-' + keys + ']').forEach(function (x) { if (x.getAttribute('data-' + keys) === val) { x.focus({ preventScroll: true }); } });
+        return;
+      }
+      if (w && w.hasAttribute('data-tinh')) { setProv(root, st, +w.getAttribute('data-tinh'), +w.getAttribute('data-vung')); }
+      else if (w && w.getAttribute('data-value')) { setWard(st, w.getAttribute('data-value')); }
+      else {
+        if (t.closest('.dko__sendbox') && !isEdit(root)) {
+          st.tn = st.tt = 1; form(root, st);
+          if (q(root, '.dko__send').classList.contains('dko__send--js-off')) { q(root, q(root, '.dko-name').value.trim().length > 1 ? '.dko-phone' : '.dko-name').focus(); }
+        }
+        return;
+      }
+      q(root, '.dko-search-prov').value = ''; q(root, '.dko-search-ward').value = '';
+      shut(root); render(root, st); save(root, st);
+    };
+    var input = function (e) {
+      var c = e.target.classList;
+      if (e.type === 'change' && !c.contains('dko__date') && !c.contains('dko__input')) { return; }
+      if (c.contains('dko-search-prov')) { fillProv(root); }
+      else if (c.contains('dko-search-ward')) { if (st.wards) { fillWards(root, st); } }
+      else if (c.contains('dko__date')) { if (parse(e.target.value) && e.target.value >= dt.min) { st.date = e.target.value; render(root, st); } }
+      else if (c.contains('dko__input')) {
+        if (c.contains('dko-phone')) { var v = cleanPhone(e.target.value); if (v !== e.target.value) { e.target.value = v; } }
+        form(root, st);
+      }
+    };
+    var blur = function (e) {
+      var c = e.target.classList;
+      if (!c || !e.target.value) { return; }
+      if (c.contains('dko-name')) { st.tn = 1; form(root, st); }
+      if (c.contains('dko-phone')) { st.tt = 1; form(root, st); }
+    };
+    var toggle = function (e) {
+      var d = e.target;
+      if (!d.open || !d.classList.contains('dko__picker')) { return; }
+      shut(root, d);
+      if (d.classList.contains('dko__picker--prov')) { fillProv(root); } else { needWards(root, st); }
+    };
+    var doc = function (e) { if (!e.target.closest || !e.target.closest('.dko__picker')) { shut(root); } };
+    var key = function (e) { if (e.key === 'Escape') { shut(root); } };
+    root.addEventListener('click', click);
+    root.addEventListener('input', input);
+    root.addEventListener('change', input);
+    root.addEventListener('focusout', blur);
+    root.addEventListener('toggle', toggle, true);
+    document.addEventListener('click', doc);
+    document.addEventListener('keydown', key);
+    S.set(root, function () {
+      root.removeEventListener('click', click);
+      root.removeEventListener('input', input);
+      root.removeEventListener('change', input);
+      root.removeEventListener('focusout', blur);
+      root.removeEventListener('toggle', toggle, true);
+      document.removeEventListener('click', doc);
+      document.removeEventListener('keydown', key);
+    });
+    var u = new URLSearchParams(location.search), ph = u.get('phuong');
+    D.p.forEach(function (p, i) { if (p[0] === u.get('tinh')) { setProv(root, st, i, u.get('vung') ? +u.get('vung') : -1); } });
+    D.goi.forEach(function (g) { if (slug(g.ma) === u.get('goi')) { st.d = g.d; st.s = g.s; st.ma = g.ma; } });
+    if (TEN[u.get('tra')]) { st.pay = u.get('tra'); }
+    var want = st.ma, wd = st.d, ws = st.s;
+    render(root, st);
+    if (ph) { needWards(root, st).then(function (ok) { if (ok && !st.ward) { st.ma = want; st.d = wd; st.s = ws; setWard(st, ph); render(root, st); } }); }
+  }
+  function init() { document.querySelectorAll('.dko').forEach(start); }
+  function destroy() { document.querySelectorAll('.dko').forEach(function (r) { if (S.has(r)) { S.get(r)(); S.delete(r); } }); }
+  window.dkoTinh = { init: init, destroy: destroy };
+  if (document.readyState === 'loading') { document.addEventListener('DOMContentLoaded', init); } else { init(); }
+})();

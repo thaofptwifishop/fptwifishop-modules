@@ -128,3 +128,9 @@ Biết thêm gì về công cụ Light → sửa thẳng vào file này, không 
 - ✅ 16/12 19 bài tổng đài/báo hỏng: báo hỏng → 1900 6600, 0933 000 870 chỉ cho đăng ký mới + nâng cấp. Viết bài mới giữ đúng cách chia này.
 - CHỜ THAO: bảng giá cũ 407244 (w67-pricingplan-1-cop22, Giga 180k…) còn ở 1 bài /dang-ky-lap-mang-fpt-binh-duong-tang-wifi-6-fpt-play-box-lap-trong-24h → xoá?
 - Chuyển hướng nhiều trang 1 lượt: mỗi trang 1 iframe ẩn ManageRedirect, điền 2 ô, bấm nút, chờ ~2s, kiểm `fetch().redirected`. Nút hiện hộp `confirm` mà trình duyệt app tự đóng → không ghi gì; phải gán `window.confirm` trả true đúng cho câu "thêm chuyển hướng" ngay trước khi bấm (17/12).
+
+## Trang /dang-ky-online (22/12)
+- Trang tính chi phí + form, mẫu fptisp.net/dang-ky-online. Sinh bằng `python3 tools/build-dang-ky-online.py` (mẫu + cây gói ở `templates/dang-ky-online/`). Phí hoà mạng, giảm online lấy `data/chung.json`; giá `data/tinh-*.json`; FTEL30 tự hết hạn.
+- Đổi giá: `dong-bo-geo.sh` tự gọi `tools/dang-ky-online.sh`, có đổi thì in lệnh dán.
+- Link tính sẵn gửi khách: chọn xong copy địa chỉ trên trình duyệt (`?tinh=&phuong=&goi=&tra=sau|t6|t12`).
+- Chưa gắn vào trang nào, noindex (Thao 22/12: làm trang trước).
