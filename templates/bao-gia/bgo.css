@@ -17,7 +17,7 @@
 .w1-freecustom-copN .bgo__acts{display:flex;flex-wrap:wrap;justify-content:space-between;margin-top:1.6rem}
 .w1-freecustom-copN .bgo__act{width:calc(50% - .5rem);min-height:5.2rem;padding:.8rem;border:.15rem solid #15803d;border-radius:1rem;background:#15803d;color:#fff;font-family:inherit;font-size:1.65rem;font-weight:700;cursor:pointer;box-sizing:border-box}
 .w1-freecustom-copN .bgo__act--view{width:100%;margin-bottom:1rem;border-color:#c2410c;background:#c2410c}
-.w1-freecustom-copN .bgo__act--print{border-color:#c2410c;background:#fff;color:#c2410c}
+.w1-freecustom-copN .bgo__act--pdf{border-color:#c2410c;background:#fff;color:#c2410c}
 .w1-freecustom-copN .bgo__act--js-busy{opacity:.6;pointer-events:none}
 .w1-freecustom-copN .bgo__msg{margin:1rem 0 0;color:#b91c1c;font-size:1.45rem;font-weight:600;line-height:1.5}
 .w1-freecustom-copN .bgo__msg--js-ok{color:#15803d}
