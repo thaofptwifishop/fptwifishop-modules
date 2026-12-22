@@ -806,10 +806,10 @@
  },
  {
   "url": "/cach-tach-song-wifi-24ghz-va-5ghz-mang-fpt-2026",
-  "title": "Cách Tách Sóng WiFi 2.4GHz và 5GHz Mạng FPT [2026]",
+  "title": "Cách tách băng tần WiFi FPT 2.4GHz và 5GHz theo từng modem",
   "loai": "tin-tuc",
   "tinh": null,
-  "tu_khoa_chinh": "Cách Tách Sóng WiFi 2.4GHz và 5GHz Mạng FPT",
+  "tu_khoa_chinh": "cách tách băng tần wifi fpt",
   "ads": false,
   "sitemap": true,
   "robots": "index,follow",
@@ -1386,10 +1386,10 @@
  },
  {
   "url": "/goi-cuoc-fpt-gia-re",
-  "title": "Gói Cước FPT Giá Rẻ 2026 – Rẻ Nhất Từ 195.000đ/Tháng",
+  "title": "Gói cước mạng FPT rẻ nhất 2026: giá WiFi từng khu vực",
   "loai": "tin-tuc",
   "tinh": null,
-  "tu_khoa_chinh": "Gói Cước FPT Giá Rẻ",
+  "tu_khoa_chinh": "gói cước mạng fpt rẻ nhất",
   "ads": false,
   "sitemap": true,
   "robots": "index,follow",
@@ -1478,17 +1478,6 @@
   "loai": "tin-tuc",
   "tinh": null,
   "tu_khoa_chinh": "GÓI SUPER BIZ800 FPT",
-  "ads": false,
-  "sitemap": true,
-  "robots": "index,follow",
-  "sua_tay": []
- },
- {
-  "url": "/goi-tong-dai-fpt-binh-duong-dang-ky-lap-mang-moi",
-  "title": "Gọi Tổng Đài FPT Bình Dương Đăng Ký Lắp Mạng Mới",
-  "loai": "tin-tuc",
-  "tinh": "ho-chi-minh",
-  "tu_khoa_chinh": "Gọi Tổng Đài FPT Bình Dương Đăng Ký Lắp Mạng Mới",
   "ads": false,
   "sitemap": true,
   "robots": "index,follow",
@@ -3408,17 +3397,6 @@
   "sua_tay": []
  },
  {
-  "url": "/so-dien-thoai-tong-dai-fpt-binh-duong-247-ho-tro-nhanh",
-  "title": "Số Điện Thoại Tổng Đài FPT Bình Dương 24/7 | Hỗ Trợ Nhanh",
-  "loai": "tin-tuc",
-  "tinh": "ho-chi-minh",
-  "tu_khoa_chinh": "Số Điện Thoại Tổng Đài FPT Bình Dương 24/7",
-  "ads": false,
-  "sitemap": true,
-  "robots": "index,follow",
-  "sua_tay": []
- },
- {
   "url": "/so-sanh-cong-nghe-gpon-xg-pon-xgs-pon-va-10g-epon",
   "title": "So sánh công nghệ GPON, XG-PON, XGS-PON và 10G-EPON",
   "loai": "tin-tuc",
@@ -3575,17 +3553,6 @@
   "sua_tay": []
  },
  {
-  "url": "/tong-dai-cham-soc-khach-hang-fpt-binh-duong-247",
-  "title": "Tổng Đài Chăm Sóc Khách Hàng FPT Bình Dương 24/7",
-  "loai": "tin-tuc",
-  "tinh": "ho-chi-minh",
-  "tu_khoa_chinh": "Tổng Đài Chăm Sóc Khách Hàng FPT Bình Dương 24/7",
-  "ads": false,
-  "sitemap": true,
-  "robots": "index,follow",
-  "sua_tay": []
- },
- {
   "url": "/tong-dai-fpt-bac-tan-uyen-ho-tro-bao-hong-lap-mang",
   "title": "Tổng Đài FPT Bắc Tân Uyên – Hỗ Trợ Báo Hỏng & Lắp Mạng",
   "loai": "tin-tuc",
@@ -3619,28 +3586,6 @@
   "noi": "Bến Cát",
   "phuong": "Phường Bến Cát",
   "tu_khoa_chinh": "Tổng Đài FPT Bến Cát Bình Dương 24/7",
-  "ads": false,
-  "sitemap": true,
-  "robots": "index,follow",
-  "sua_tay": []
- },
- {
-  "url": "/tong-dai-fpt-binh-duong",
-  "title": "Tổng Đài FPT Bình Dương – Hotline Lắp Mạng, Hỗ Trợ Nhanh 24/7",
-  "loai": "tin-tuc",
-  "tinh": "ho-chi-minh",
-  "tu_khoa_chinh": "Tổng Đài FPT Bình Dương",
-  "ads": false,
-  "sitemap": true,
-  "robots": "index,follow",
-  "sua_tay": []
- },
- {
-  "url": "/tong-dai-fpt-binh-duong-1900-6600-ho-tro-bao-hong-247",
-  "title": "Tổng Đài FPT Bình Dương 1900 6600 | Hỗ Trợ Báo Hỏng 24/7",
-  "loai": "tin-tuc",
-  "tinh": "ho-chi-minh",
-  "tu_khoa_chinh": "Tổng Đài FPT Bình Dương 1900 6600",
   "ads": false,
   "sitemap": true,
   "robots": "index,follow",
@@ -3709,12 +3654,12 @@
  },
  {
   "url": "/tong-dai-fpt-thu-dau-mot-binh-duong-247-ho-tro-nhanh",
-  "title": "Tổng Đài FPT Thủ Dầu Một Bình Dương 24/7 | Hỗ Trợ Nhanh",
+  "title": "Tổng đài FPT Bình Dương 1900 6600: báo hỏng, lắp mạng mới",
   "loai": "tin-tuc",
   "tinh": "ho-chi-minh",
   "noi": "Thủ Dầu Một",
   "phuong": "Phường Thủ Dầu Một",
-  "tu_khoa_chinh": "Tổng Đài FPT Thủ Dầu Một Bình Dương 24/7",
+  "tu_khoa_chinh": "tổng đài fpt bình dương",
   "ads": false,
   "sitemap": true,
   "robots": "index,follow",

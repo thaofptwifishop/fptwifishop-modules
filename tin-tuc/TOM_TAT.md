@@ -62,6 +62,11 @@ Gắn thư mục Mac: "viet bai tin tuc" (lưu bản HTML mỗi bài + file tả
 - ✅ 22/12 Bài camera ngoại tuyến: thay 2 ảnh (kháng nước, upload tiếng Anh) bằng ảnh Light mới, đổi ảnh đại diện. Ảnh vẽ hỏng trong kho, Thao xoá: camera-fpt-mat-ket-noi-wifi, phim-muot-camera-cho-ket-noi, nguoi-ngoi-quan-ca-phe-xem-bong-da, phong-khach-xem-hai-tran-bong, xem-bong-da-dien-thoai-quan-ca-phe, nguoi-xem-hai-tran-bong (.jpg).
 - ✅ 22/12 Bài mới /tai-fpt-play (id 449008, từ khoá "tải FPT Play", dùng ảnh Light có sẵn; link ngược từ /huong-dan-dang-ky-fpt-play, /dang-nhap-fpt-play-tren-tv; đã thêm sitemap-thang-12, bản cũ `__smBak_863_22_12_taifptplay`).
 - Sự thật (Thao 22/12): app FPT Play cần iOS/iPadOS 15, Android 10, macOS 12 + chip M1, tvOS 9.1, Windows 10 trở lên; mua gói trong App Store giá cao hơn do chính sách Apple, nên mua bên ngoài; tivi đời cũ đăng nhập được nhưng không xem được kênh trực tiếp và phim có DRM → gắn FPT Play Box hoặc đổi tivi đời mới.
+- ✅ 22/12 Viết lại /tong-dai-fpt-thu-dau-mot-binh-duong-247-ho-tro-nhanh (id 240803, từ khoá "tổng đài fpt bình dương"). Gộp 301 + gỡ 2 sitemap: blog-236606, 240616, 240618, 245332, 240785; đổi link/bài liên quan ở 20 bài (`__soBak_<id>`). HTML cũ: `__gopBak_<slug>` + Mac `tam/gop-22-12/`; sitemap cũ `__smBak_<811|863>_22_12_tongdaibd`. Giữ riêng trang Dĩ An, Bến Cát, Tân Uyên.
+- ✅ 22/12 Viết lại /cach-tach-song-wifi-24ghz-va-5ghz-mang-fpt-2026 (id 306252, 3 ảnh thật từ bài modem; bản cũ Mac `tam/gop-22-12/…-cu.html`).
+- ✅ 22/12 /goi-cuoc-fpt-gia-re là TRANG ĐÍCH (cop76 đầu trang, cop75 nội dung): sinh bằng `python3 tools/build-gia-re.py` (giá "từ" = thấp nhất mọi tỉnh), dán `__dang`. Đổi giá thì sinh lại + sửa mô tả trang.
+- Khoảng 12/01/2027 so Search Console 3 trang trên.
+- Sự thật (Thao 22/12): combo KHÔNG còn tặng FPT Play Box; lắp mới thêm box 550.000đ, khách đang dùng 660.000đ; gói F1, F2 trả trước từ 3 tháng.
 - Đề tài còn trống: modem G97RG6M, AC1000C, G97RG3 (chưa có bài).
 
 ## Đề tài chờ chọn (từ truy vấn khách cũ ở Ads)
