@@ -19,7 +19,7 @@ W.mot=async function(p){
   var na=[...d.querySelectorAll('img')].filter(function(i){var v=(i.getAttribute('src')||i.getAttribute('data-src')||'').trim();return !i.closest(GIA)&&(i.getAttribute('alt')||'').trim().length<3&&v&&!/^\/#?$/.test(v)&&!/histats|googletagmanager|facebook\.com\/tr/.test(v)}).length;if(na)o.loi.push('alt='+na);
   var og=(d.querySelector('meta[property="og:image"]')||{}).content||'';if(!/\.(jpe?g|png|webp|gif)/i.test(og))o.loi.push('ogimg');
   if(/noindex/i.test((d.querySelector('meta[name=robots]')||{}).content||''))o.loi.push('noindex-trong-sitemap');
-  var l3=new Set();if(W.map)d.querySelectorAll('a[href]').forEach(function(a){var h=a.getAttribute('href').replace(/^https?:\/\/(www\.)?fptwifishop\.vn/i,'').replace(/[?#].*$/,'').replace(/^\/+|\/+$/g,'');if(W.map[h]!==undefined)l3.add(h)});if(l3.size){o.loi.push('link301='+l3.size);o.l301=[...l3]}
+  var l3=new Set();if(W.map)d.querySelectorAll('a[href]').forEach(function(a){if(a.closest('.w47-blogdetail__second__blog'))return;var h=a.getAttribute('href').replace(/^https?:\/\/(www\.)?fptwifishop\.vn/i,'').replace(/[?#].*$/,'').replace(/^\/+|\/+$/g,'');if(W.map[h]!==undefined)l3.add(h)});if(l3.size){o.loi.push('link301='+l3.size);o.l301=[...l3]}
   var bad=[];for(var a of anhCua(d)){var abs;try{abs=new URL(a,location.origin+p).href}catch(e){continue}if(abs.indexOf(location.origin)!==0)continue;var s=await st(abs);if(s!==200)bad.push(s+' '+a)}
   if(bad.length){o.loi.push('anh404='+bad.length);o.anh=bad}
   return o};
