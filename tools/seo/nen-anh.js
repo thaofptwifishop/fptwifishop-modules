@@ -3,6 +3,7 @@
    __nen.chay([n])          -> nen (JPG, rong toi da 1200, <=200KB) + tai len Files/224/<ten>-nen.jpg (n anh dau; bo trong = het). Chay nen, xem __nen.kq / __nen.xongTai
    __nen.thu()              -> gom link moi vao __dc.moi (chi anh da tai len va mo duoc)
    await __dc.ghi()         -> ghi bai
+   Bo qua anh danh sach kenh (khach phong to doc chu).
    Anh goc van nam trong kho, khong xoa. Khong dong toi anh o module trang. */
 (function(){
 var W=window.__nen={bang:{},kq:{}},sl=function(ms){return new Promise(function(r){setTimeout(r,ms)})};
@@ -13,7 +14,7 @@ W.do=async function(kb){
   kb=kb||250;if(!__dc.bai)await __dc.tai();var S={};
   for(var id in __dc.bai){var o=__dc.bai[id],s=new Set([...(o.sub||'').matchAll(RE)].map(function(m){return chuan(m[3])}));if(/^\/?Files/i.test(o.img||''))s.add(chuan(o.img));s.forEach(function(u){(S[u]=S[u]||[]).push(id)})}
   var q=Object.keys(S),n=q.length;W.bang={};var dung={};
-  await Promise.all([1,2,3,4,5,6,7,8].map(async function(){while(q.length){var u=q.shift();try{var r=await fetch(encodeURI(u),{method:'HEAD'}),k=Math.round((+r.headers.get('content-length')||0)/1024);if(r.ok&&k>kb&&!/-nen\.jpg$/.test(u))W.bang[u]={kb:k,bai:S[u].length}}catch(e){}}}));
+  await Promise.all([1,2,3,4,5,6,7,8].map(async function(){while(q.length){var u=q.shift();try{var r=await fetch(encodeURI(u),{method:'HEAD'}),k=Math.round((+r.headers.get('content-length')||0)/1024);if(r.ok&&k>kb&&!/danh-sach-kenh|iptv/i.test(u)&&!/-nen\.jpg$/.test(u))W.bang[u]={kb:k,bai:S[u].length}}catch(e){}}}));
   Object.keys(W.bang).sort().forEach(function(u){var t=ten(u),i=2,x=t;while(dung[x])x=t+'-'+i++;dung[x]=1;W.bang[u].moi='/Files/224/'+x+'-nen.jpg'});
   return {tongAnh:n,nang:Object.keys(W.bang).length,mb:Math.round(Object.values(W.bang).reduce(function(a,b){return a+b.kb},0)/1024)}};
 W.nen=async function(u){var im=new Image();im.src=encodeURI(u);await im.decode();for(var rong of [1200,1000,800]){var k=Math.min(1,rong/im.naturalWidth),c=document.createElement('canvas');c.width=Math.round(im.naturalWidth*k);c.height=Math.round(im.naturalHeight*k);var x=c.getContext('2d');x.imageSmoothingQuality='high';x.fillStyle='#fff';x.fillRect(0,0,c.width,c.height);x.drawImage(im,0,0,c.width,c.height);for(var q of [.84,.76,.68]){var b=await new Promise(function(r){c.toBlob(r,'image/jpeg',q)});if(b.size<=200*1024)return b}}return b};

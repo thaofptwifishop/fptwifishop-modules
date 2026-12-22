@@ -34,7 +34,7 @@ W.thu=async function(muc){
   var re=new RegExp('((?:href\\s*=\\s*["\']|"(?:url|item|@id)"\\s*:\\s*")(?:https?://(?:www\\.)?fptwifishop\\.vn)?/)('+ks.map(esc).join('|')+')/?(?=["\'#?])','g');
   var ghi=function(m,o,cu,moi){(L[m]=L[m]||[]).push(o.id+' '+o.url.slice(0,45)+' | '+cu+' => '+moi)},st={};
   for(var id in B){
-    var o=B[id];if(M[o.url]!==undefined)continue;
+    var o=B[id];if(M[o.url]!==undefined||/^vong-xoay/.test(o.url))continue;
     var n={sub:o.sub,des:o.des,metaDes:o.metaDes},s=o.sub||'';
     if(co('link'))s=s.replace(re,function(m,a,k){ghi('link',o,k,M[k]);return a+M[k]});
     if(co('alt'))s=s.replace(/<img\b[^>]*>/gi,function(m,p){var a=m.match(/\salt\s*=\s*("([^"]*)"|'([^']*)')/i),c=a?(a[2]!=null?a[2]:a[3]).trim():'';if(c.length>=3)return m;var h=[...s.slice(0,p).matchAll(/<h([23])\b[^>]*>([\s\S]*?)<\/h\1>/gi)],t=h.length?txt(h[h.length-1][2]):'';if(t.length<4)t=txt(o.name||'');t=t.replace(/^\d+[.)]\s*/,'').slice(0,120);if(!t)return m;ghi('alt',o,'',t.slice(0,50));return a?m.replace(a[0],function(){return ' alt="'+att(t)+'"'}):m.replace(/^<img/i,function(){return '<img alt="'+att(t)+'"'})});
