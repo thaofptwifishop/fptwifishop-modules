@@ -63,6 +63,13 @@ Trạng thái: ✅ đã thử · 👁 mới đọc giao diện, chưa chạy · 
 - "Không thấy mail" → xem trước `/Light1FormData/Index?loc=all&q=<slug>`: có dòng = lỗi phía mail; không có = Light không lưu.
 - Sang được /thank-you KHÔNG có nghĩa là đã lưu: 15:18 gửi thử trên máy tính sang /thank-you mà không lưu, 15:34 gửi bằng điện thoại cùng mạng thì lưu. Nghi bộ lọc bot của Light (mỗi lượt kèm mã người thật lấy từ chuột/phím/chạm), chưa chứng minh. Thử form: dùng điện thoại, gõ tay.
 
+## Trang /cong-tac-vien (22/12)
+- Mức hoa hồng, điều kiện: đối chiếu fpt.vn/doi-tac (Internet 300k, Combo 400k, FPT Play 100k; tối thiểu chi trả 200k; duyệt tối đa 48 giờ làm việc). Camera lẻ KHÔNG ghi số: fpt.vn tự ghi lệch (170k và 10% giá trị đơn).
+- ✅ 22/12: cop13 thêm dòng FPT Play, cop12 thêm 1 câu hỏi + mức tối thiểu, cop9 bước 2; footer chung cop290 gán `landing-84200`; schema `head/cong-tac-vien.html` (sinh bằng `python3 tools/build-ctv-head.py`).
+- Footer cũ cop14 (1076997) GỐC ở trang này và dùng chung 7 trang landing khác → chỉ ẩn bằng CSS trong Mã Code Riêng, ĐỪNG xoá.
+- Bản cũ: localStorage `__ctvBak_22_12`, `__share1192274_22_12_ctv` trên trình duyệt trong app.
+- `__edit` nhiều module liền 1 lượt bị lẫn code (cop13 sang cop12) → mỗi module 1 lần tải trình sửa rồi `__save`.
+
 ## Trang cảm ơn (16/12)
 - /thank-you: cop1162, sinh bằng `python3 tools/build-cam-on.py`. 7h–23h (giờ VN) hiện "gọi lại trong vòng 5 phút", ngoài giờ hiện "liên hệ lại vào lúc 7h sáng"; đổi giờ ở OPEN/CLOSE trong file đó. Banner X3 (379588) + chữ cũ (379567) ẩn bằng CSS trong module, chưa xoá.
 - /cam-on-ctv: trang 95902, cop1163, noindex; form /cong-tac-vien (cop10) chuyển về đây. Slug trang cảm ơn khác KHÔNG được chứa "thank-you": GTM bắn chuyển đổi Form cho mọi URL có chữ đó. KHÔNG đổi slug /thank-you.
