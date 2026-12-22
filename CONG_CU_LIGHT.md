@@ -84,6 +84,11 @@ Trạng thái: ✅ đã thử · 👁 mới đọc giao diện, chưa chạy · 
 - Sitemap ghi thẳng (✅ 21/12): POST `/Light1Sitemap/SavePageToSiteMapJS` {ID: 811|863, stringPageID: cả danh sách ",loai-id,…,"} – đọc `.mn1StringPageID` ở AddPageToSitemap trước rồi nối/bớt, ĐỪNG ghi đè. Bài viết = `blog-<id>`; mã từng dòng ở `tr[data-id][data-type]`.
 
 ## Sửa lỗi SEO toàn site (21/12) – `tools/seo/`
+- **LÀM NHANH (22/12): dùng `tools/seo/tat-ca.js`, không soi từng mục nữa.** Mở tab ManageProduct?type=blog → nạp (dòng mẫu ở đầu file) → `__seo.kham()` → chờ ~2 phút → `JSON.stringify(__seo.tom())`. Có lỗi thì `__seo.sua()` (đọc `__sua.xem('mota')` trước), `__seo.nenAnh()`. Trang (landing, danh mục): `__trang.sua([{slug,title,des,robots,ten,anh}])`.
+- KHÔNG tin số của bảng quét Light: 22/12 nó báo 108 trang thiếu H1, 132 ngoài sitemap, 111 thiếu schema; đọc trang thật thì gần như đủ hết (chỉ sai ở trang cũ/trang thử). `quet.js` đọc trang thật, đã lọc lỗi giả.
+- ✅ 22/12: link 301 trong bài (27) + bài liên quan 301 (51 bài) → trang đích; mô tả dài/dính HTML (54 bài); og:image hỏng (`https://fptwifishop.vn/`, `#`) ở ~150 bài + 14 trang → ảnh thật (ô Img KHÔNG có / đầu); nén 140 ảnh 109 MB → 18 MB (`Files/224/<tên>-nen.jpg`, ảnh gốc còn trong kho, ảnh danh sách kênh giữ nguyên); H1 /cong-tac-vien, /ngoai-hang-anh; noindex home-1, home-2, demo-tinh-nang; 3 link tải app hỏng.
+- Để nguyên: /tin-tuc 2 H1 (1 cái thuộc mẫu Light đang ẩn); ALT ở module mẫu Light của trang (Light chưa cho chèn).
+- CHỜ THAO: 301 trang cũ trùng: /lap-dat-internet-fpt → /lap-mang-fpt, /lap-dat-camera-fpt + /danh-muc-san-pham → /fpt-camera, /fpt-dong-nai → /lap-mang-fpt-dong-nai, /khuyen-mai-wifi → /khuyen-mai-lap-mang-fpt.
 - `quet.js`: `__quet.chay()` quét trực tiếp 433 trang trong sitemap (≈3 phút, chạy nền, đọc `window.__qk`): H1≠1, ảnh 404, thiếu ALT, mô tả <70/>170, title <20. Dùng thay kết quả quét của Light.
 - `h1.js` (nạp doi-chu.js trước): H1 trong thân bài → bỏ nếu trùng tiêu đề và đứng đầu bài (cop1168 vốn đã ẩn), rỗng → bỏ, còn lại → H2. ✅ 21/12: 194 bài; + 20 bài có thẻ HTML trong ô Tên/Title (sinh H1 rỗng) đã đổi thành chữ thuần. 368/368 bài còn đúng 1 H1. Bản cũ: localStorage `__soBak_<id>`, `__tenGoc_<id>_21_12`.
 - `alt.js`: ALT = tiêu đề mục gần nhất phía trên ảnh. ✅ 21/12: 44 ảnh / 26 bài.
