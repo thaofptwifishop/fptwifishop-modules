@@ -128,7 +128,7 @@
 <details class="bgo__faq ws1adsitem ws1NoDelete"><summary class="bgo__q allowedit">Giá trong báo giá đã gồm VAT chưa?</summary><p class="bgo__a allowedit">Đã gồm VAT. FPT xuất hoá đơn theo tên công ty hoặc cá nhân, tuỳ khách chọn khi đăng ký.</p></details>
 <details class="bgo__faq ws1adsitem"><summary class="bgo__q allowedit">Trả trước 12 tháng được ưu đãi gì?</summary><p class="bgo__a allowedit">Được tặng thêm 1 tháng cước, dùng tổng cộng 13 tháng. Một số gói gia đình được tặng thêm Camera AI và Cloud 12 tháng.</p></details>
 <details class="bgo__faq ws1adsitem"><summary class="bgo__q allowedit">Công ty đăng ký cần giấy tờ gì?</summary><p class="bgo__a allowedit">Cần giấy phép kinh doanh và căn cước của người đứng tên. Hợp đồng ký điện tử, trực tiếp với FPT Telecom.</p></details>
-<details class="bgo__faq ws1adsitem"><summary class="bgo__q allowedit">Không tải được file thì làm sao?</summary><p class="bgo__a allowedit">Nếu đang mở trang trong Zalo hoặc Facebook, hãy mở lại bằng Chrome hoặc Safari. Vẫn chưa được, gọi hoặc nhắn Zalo 0933 000 870 để nhận báo giá.</p></details>
+<details class="bgo__faq ws1adsitem"><summary class="bgo__q allowedit">Không tải được file thì làm sao?</summary><p class="bgo__a allowedit">iPhone: bấm tải, chọn "Lưu vào Tệp" hoặc gửi thẳng qua Zalo. Nếu đang mở trang trong Zalo hoặc Facebook, hãy mở lại bằng Chrome hoặc Safari. Vẫn chưa được, gọi hoặc nhắn Zalo 0933 000 870 để nhận báo giá.</p></details>
 </div>
 </div>
 </div></div>
@@ -146,6 +146,7 @@
   var files = {};
   var lib = null;
   var plib = null;
+  var made = new WeakMap();
   var TEN = { t12: 'Trả trước 12 tháng', t6: 'Trả trước 6 tháng', sau: 'Trả sau hằng tháng' };
   var TYPE = { phuong: 'p', p: 'p', f: 'p', quan: 'q', q: 'q', huyen: 'h', h: 'h', xa: 'x', x: 'x', 'thi tran': 'tt', tt: 'tt', 'thi xa': 'tx', tx: 'tx', 'thanh pho': 'tp', tp: 'tp', 'dac khu': 'dk', dk: 'dk' };
   var GLUE = /(^| )(thi tran|thi xa|thanh pho|dac khu|phuong|quan|huyen|xa|tt|tx|tp|dk|p|q|h|x|f) ?0*(\d+)(?= |$)/g;
@@ -390,17 +391,35 @@
     if (!picked(st).length) { msg(root, 'Anh/chị chọn ít nhất 1 gói cước.'); return false; }
     return true;
   }
+  function isIos() { return /iPhone|iPad|iPod/i.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1); }
   function inApp() { return /Zalo|FBAN|FBAV|FB_IAB|Instagram/i.test(navigator.userAgent); }
+  /* iOS opens PDF blobs instead of saving them, so hand the file to the share sheet there */
+  function share(b, f, kind, win, say) {
+    return win.navigator.share({ files: [f] }).then(function () { say('Đã xong. Lưu máy: chọn "Lưu vào Tệp". Gửi khách: chọn Zalo.', true); }, function (e) {
+      if (e && e.name === 'AbortError') { say(''); return; }
+      b.textContent = 'Bấm lần nữa để lưu file';
+      say('File đã sẵn sàng, anh/chị bấm lại nút để lưu hoặc gửi.', true);
+    });
+  }
   function saveFile(kind, M, b, doc, say) {
-    var x = kind === 'xlsx', old = b.textContent;
+    var x = kind === 'xlsx', win = doc.defaultView, key = kind + JSON.stringify(M), had = made.get(b), name = x ? 'Tải file Excel' : 'Tải file PDF';
+    b.textContent = name;
+    if (had && had.key === key) { share(b, had.file, kind, win, say); return; }
     b.classList.add('bgo__act--js-busy'); b.disabled = true; b.textContent = 'Đang tạo file...'; say('');
     (x ? loadLib().then(function (E) { return excel(E, M); }).then(function (buf) { return new Blob([buf], { type: 'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet' }); }) : loadPdf().then(function (L) { return pdf(L, M); })).then(function (blob) {
+      var full = fname(M) + '.' + kind, f = null;
+      b.textContent = name;
+      if (isIos()) {
+        try { f = new win.File([blob], full, { type: blob.type }); if (!win.navigator.canShare || !win.navigator.canShare({ files: [f] })) { f = null; } } catch (e) { f = null; }
+        if (f) { made.set(b, { key: key, file: f }); return share(b, f, kind, win, say); }
+        blob = new Blob([blob], { type: 'application/octet-stream' });
+      }
       var u = URL.createObjectURL(blob), a = doc.createElement('a');
-      a.href = u; a.download = fname(M) + '.' + kind; doc.body.appendChild(a); a.click(); a.remove();
+      a.href = u; a.download = full; doc.body.appendChild(a); a.click(); a.remove();
       setTimeout(function () { URL.revokeObjectURL(u); }, 60000);
-      if (inApp()) { say('Nếu chưa thấy file, hãy mở trang này bằng Chrome hoặc Safari rồi tải lại.'); } else { say('Đã tải file ' + a.download, true); }
-    }).catch(function () { say('Chưa tạo được file. Anh/chị kiểm tra mạng rồi bấm lại.'); }).then(function () {
-      b.classList.remove('bgo__act--js-busy'); b.disabled = false; b.textContent = old;
+      if (inApp()) { say('Nếu chưa thấy file, hãy mở trang này bằng Chrome hoặc Safari rồi tải lại.'); } else { say('Đã tải file ' + full, true); }
+    }).catch(function () { b.textContent = name; say('Chưa tạo được file. Anh/chị kiểm tra mạng rồi bấm lại.'); }).then(function () {
+      b.classList.remove('bgo__act--js-busy'); b.disabled = false;
     });
   }
   function down(root, st, kind, b) {
@@ -517,6 +536,7 @@
       return '<button type="button" class="bgo__pack' + (on ? ' bgo__pack--js-on' : (full ? ' bgo__pack--js-full' : '')) + '" data-goi="' + esc(g.ma) + '" aria-pressed="' + on + '"><span class="bgo__pack-name">' + (on ? '✓ ' : '') + esc(g.ten) + '</span>' + esc(g.tocdo) + '<span class="bgo__pack-price">' + (v < 0 ? 'Chọn phường' : fmt(v) + '/tháng') + '</span></button>';
     }).join(''));
     show(q(root, '.bgo__check'), st.pay.indexOf('t12') >= 0 && picked(st).some(function (g) { return g.cam; }));
+    if (st.ward && isIos() && !isEdit(root)) { loadPdf().catch(function () { }); }
     show(q(root, '.bgo-max'), false);
     view(root, st);
   }

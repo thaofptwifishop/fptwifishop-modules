@@ -146,6 +146,7 @@ Biết thêm gì về công cụ Light → sửa thẳng vào file này, không 
 
 ## Trang /bao-gia-internet-fpt (22/12)
 - Khách, nhân viên tự tạo báo giá (1–4 gói) → tải Excel (ExcelJS từ jsDelivr, dự phòng cdnjs, chỉ tải khi bấm) hoặc PDF (pdfmake 0.2.20, tải thẳng, tự giảm cỡ chữ cho vừa 1 trang A4). Sinh bằng `python3 tools/build-bao-gia.py` (mẫu `templates/bao-gia/`); giá, phường, code chọn phường dùng chung với /dang-ky-online.
+- iPhone/iPad: Safari mở PDF thay vì lưu → dùng bảng Chia sẻ (`navigator.share`), không có thì tải kiểu octet-stream. Android + máy tính tải thẳng.
 - Nút "Xem trước ở tab mới" (`openTab`): báo giá hoàn chỉnh + 4 nút Excel, PDF, Gọi, Zalo.
 - Hình thức thanh toán chọn được nhiều (trả sau, 6, 12 tháng chung 1 file); link `?tra=t12.t6.sau`.
 - Gói thêm ngoài cây /dang-ky-online (Super500–800, SpeedX2/X10): `templates/bao-gia/them.json`, cập nhật giá bằng `--nguon bgf.html`. KHÔNG có gói Triple (phí camera 400k). SpeedX2/X10 chỉ hiện ở TP.HCM.
