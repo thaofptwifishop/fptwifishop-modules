@@ -49,7 +49,7 @@ Gắn thư mục Mac: "viet bai tin tuc" (lưu bản HTML mỗi bài + file tả
 - Thao gửi danh sách "Cụm từ tìm kiếm mới" của bot 247 mỗi ngày → Claude kiểm trùng, gợi ý cụm nên viết (ưu tiên ý định lắp mạng/camera), Thao chọn.
 
 - ✅ 21/12 Bài mới /xem-truc-tiep-bong-da-tren-fpt-play (id 448364, chờ Thao tạo 2 ảnh Light); link ngược từ /goi-vvip-fpt-play, /huong-dan-xem-ngoai-hang-anh (dán bằng `xong --nho`).
-- ✅ 22/12 Viết lại /huong-dan-xem-ngoai-hang-anh (id 244529, từ khoá "xem Ngoại hạng Anh ở đâu", bỏ 6 ảnh cũ, 2 ảnh Light do Claude tạo). Khoảng 12/01/2027 so Search Console trước/sau. Đề xuất gộp 301 về đây: /cach-xem-ngoai-hang-anh-tren-fpt-play-moi-thiet-bi-huong-dan-chi-tiet (chờ Thao).
+- ✅ 22/12 Viết lại /huong-dan-xem-ngoai-hang-anh (id 244529, từ khoá "xem Ngoại hạng Anh ở đâu", bỏ 6 ảnh cũ, 2 ảnh Light do Claude tạo). Khoảng 12/01/2027 so Search Console trước/sau. ✅ Đã gộp 301 + gỡ sitemap 811: /cach-xem-ngoai-hang-anh-tren-fpt-play-moi-thiet-bi-huong-dan-chi-tiet (blog-247080; HTML cũ: localStorage `__gopBak_<slug>`). Bài /dang-nhap-fpt-play-tren-tv còn link tới bài đã gộp.
 - Sự thật (Thao 22/12): V.VIP 1 130.000đ, V.VIP 2 160.000đ; hết quà tặng 1 tháng Ngoại hạng Anh; xem lại được cả trận.
 - ✅ 22/12 Viết lại /xem-ngoai-hang-anh-tren-k-plus (id 244763, từ khoá "FPT Play K+", bỏ 4 ảnh Combo Thể Thao cũ, Thao duyệt; có 3 ảnh Light 22/12; link ngược từ danh-sach-kenh, huong-dan-xem-ngoai-hang-anh). `trang.py kiem "FPT Play K+"` từng bỏ sót trang này vì slug ghi "k-plus". Khoảng 12/01/2027 so Search Console trước/sau.
 - Sự thật (Thao 22/12): quán cà phê dùng được gói Ngoại hạng Anh của FPT để chiếu cho khách; quán lớn nên đăng ký 2 đường Internet, 1 đường dành riêng cho tivi. K+ ngừng phát sóng từ 1/1/2026.
