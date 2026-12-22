@@ -60,7 +60,7 @@ Gắn thư mục Mac: "viet bai tin tuc" (lưu bản HTML mỗi bài + file tả
 - ✅ 22/12 Viết lại /xem-ngoai-hang-anh-tren-dien-thoai (id 244625, từ khoá "xem Ngoại hạng Anh trên điện thoại", bỏ 4 ảnh thẻ Combo Thể Thao cũ, 2 ảnh Light mới). Gộp 301 + gỡ sitemap 811: /cach-xem-lai-ngoai-hang-anh-tren-dien-thoai-fpt-play (blog-247381; HTML cũ: localStorage `__gopBak_<slug>` + Mac `tam/gop-22-12/`; sitemap cũ `__smBak_811_22_12_xemlai`). Khoảng 12/01/2027 so Search Console trước/sau.
 - Sự thật (Thao 22/12): khách lắp combo đăng nhập FPT Play bằng SĐT đăng ký trên hợp đồng Internet, hoặc SĐT khác nếu khách yêu cầu lúc đăng ký; lỗi hay gặp khi xem trên điện thoại là tài khoản không có gói; app cần iOS 13 / Android 8 trở lên. Dung lượng 4G/trận trong bài là ước tính (4K ~14 GB, HD ~6 GB cho 2 giờ, theo mức mỗi giờ Netflix công bố), không phải số đo của FPT Play.
 - ✅ 22/12 Bài camera ngoại tuyến: thay 2 ảnh (kháng nước, upload tiếng Anh) bằng ảnh Light mới, đổi ảnh đại diện. Ảnh vẽ hỏng trong kho, Thao xoá: camera-fpt-mat-ket-noi-wifi, phim-muot-camera-cho-ket-noi, nguoi-ngoi-quan-ca-phe-xem-bong-da, phong-khach-xem-hai-tran-bong, xem-bong-da-dien-thoai-quan-ca-phe, nguoi-xem-hai-tran-bong (.jpg).
-- Đề tài còn trống: "tải fpt play" (720), modem G97RG6M, AC1000C, G97RG3 (chưa có bài).
+- Đề tài còn trống: "tải fpt play" (720) – đã có sẵn 1 ảnh `/Files/224/tai-fpt-play-tivi-dien-thoai.jpg` 1536x1024, modem G97RG6M, AC1000C, G97RG3 (chưa có bài).
 
 ## Đề tài chờ chọn (từ truy vấn khách cũ ở Ads)
 - (trống)

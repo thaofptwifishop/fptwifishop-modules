@@ -13,9 +13,9 @@ Bài là hướng dẫn, không phải trang bán hàng. Xưng "bạn". Bản g�
 5. LIGHT: chạy dòng in sẵn trong tab ManageProduct?type=blog, lặp y nguyên tới khi `{xong:true, id}` (báo "page navigated" là bình thường, chạy lại). `__baiDang` tự chọn tạo mới/dán lại, kiểm, gán footer + cột phải. Không chụp màn hình trừ khi báo lỗi. Báo "ảnh chưa có trong repo" → bước 7, hoặc `{boAnh:true}` nếu Thao đồng ý bỏ ảnh cũ.
    Chỉ đổi link (chữ và ảnh giữ nguyên) → `__baiDang` tưởng đã khớp, phải dùng `await __baiDan(slug, SHA)`.
 6. `bai.py dang <slug> <id> "<việc>" <mới|sửa lớn|sửa nhỏ>` → trạng thái + can-index.csv; thêm dòng in ra vào Google Sheet index.
-7. ẢNH (Thao 22/12: Claude tự tạo bằng Trợ lý A.I của Light, ~45 giây/ảnh): `python3 tools/bai.py anh <<'E'` (dòng 1 = cảnh muốn vẽ, các dòng sau = chữ trên ảnh) → chạy lệnh in ra trong form Sửa → `await __anhCho()` → XEM ảnh, soát chữ → `bai.py sua`: `@n= ![alt](src 1536x1024)` → bước 4–5.
-   - Light đọc cả bài trong form: để bài cũ là ảnh dính giá cũ, quà cũ. `__anhTao` tạm thay khung bằng vài ý cần vẽ rồi trả lại; không bấm Cập nhật khi đang vẽ.
-   - Light lấy tiêu đề theo bài ĐÃ LƯU (đổi ô tên trong form không ăn thua): phải vẽ trong đúng bài đó, bài viết lại thì đăng phần chữ trước rồi mới vẽ (22/12). Câu cảnh nên có "CHỈ ghi đúng N dòng chữ đã cho, không thêm khung thông tin khác", nếu không Light tự thêm chữ và hay sai dấu ("giáy").
+7. ẢNH (Thao 22/12: vẽ trong BÀI NHÁP riêng, ~45 giây, ~16.000 điểm A.I/ảnh): `python3 tools/bai.py anh <<'E'` (dòng 1 = cảnh muốn vẽ, các dòng sau = chữ trên ảnh, dòng chữ đầu = tiêu đề) → chạy lệnh in ra ở tab ManageProduct?type=blog → `await __anhCho()` → XEM ảnh, soát chữ → `bai.py sua`: `@n= ![alt](src 1536x1024)` → bước 4–5. Vẽ xong ảnh rồi mới đăng bài, dán 1 lần.
+   - Bài nháp: `/nhap-tao-anh` (id 449007), noindex, không danh mục, không sitemap. KHÔNG xoá, không gắn danh mục. `__anhNhap` tự đổi tiêu đề, meta, nội dung theo từng ảnh rồi lưu, vì Light lấy tiêu đề và nội dung của bài ĐÃ LƯU; vẽ trong bài khác chủ đề là bị lẫn chữ.
+   - Light vẫn có thể tự thêm chữ hoặc sai dấu ("giáy") → luôn xem ảnh trước khi dùng. Không cho vẽ nút reset, vị trí cổng, đèn của thiết bị (hay sai).
    - Không giá, khuyến mãi, mặt cầu thủ/người nổi tiếng, logo giải đấu, câu lạc bộ trên ảnh. Ảnh tự lưu ở `/Files/224/`, không cần bấm chèn.
    - Thao tự tạo ảnh trên web: `await __baiAnh(slug, SHA)` → `python3 tools/them-anh.py <slug> '<JSON>'` → bước 4–5.
 Hoàn tác trên Light: mở Sửa → `__baiUndo(slug)`. Lighthouse: `node tools/lighthouse.js <file>`.
