@@ -143,3 +143,10 @@ Biết thêm gì về công cụ Light → sửa thẳng vào file này, không 
 - Trang id 96569, module cop1175 (data-id 1215230); đã gán menu cop1155 + footer cop290. Danh sách gán cũ: localStorage `__shareBak_<adsID>_22_12`.
 - `__dang` báo live:false ở trang này là báo giả (Light gộp khoảng trắng + trình sửa lưu kèm phần JS đã vẽ), so code đã khớp.
 - ✅ 22/12 Thao gửi thử form: mail + Telegram về đủ.
+
+## Trang /bao-gia-internet-fpt (22/12)
+- Khách, nhân viên tự tạo báo giá (1–4 gói) → tải Excel (ExcelJS từ jsDelivr, dự phòng cdnjs, chỉ tải khi bấm) hoặc In / Lưu PDF. Sinh bằng `python3 tools/build-bao-gia.py` (mẫu `templates/bao-gia/`); giá, phường, code chọn phường dùng chung với /dang-ky-online.
+- Gói thêm ngoài cây /dang-ky-online (Super500–800, SpeedX2/X10): `templates/bao-gia/them.json`, cập nhật giá bằng `--nguon bgf.html`. KHÔNG có gói Triple (phí camera 400k). SpeedX2/X10 chỉ hiện ở TP.HCM.
+- Đổi giá: `dong-bo-geo.sh` tự gọi `tools/bao-gia.sh`, có đổi thì in lệnh dán.
+- Thao chốt: người báo giá mặc định Đỗ Đức Thảo + 0933 + mail, sửa được (nhớ trên máy); dòng cuối "Báo giá được tạo từ trang fptwifishop.vn vào ngày… Liên hệ…". Mặc định tắt quà camera.
+- Trang id 96678, module cop1176 (data-id 1220167), index,follow; đã gán menu cop1155 + footer cop290. Danh sách gán cũ: localStorage `__shareBak_<adsID>_22_12_baogia`. `__dang` báo live:false là báo giả (như /dang-ky-online).

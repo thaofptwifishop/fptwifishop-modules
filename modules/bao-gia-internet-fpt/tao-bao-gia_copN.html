@@ -63,7 +63,7 @@
 .w1-freecustom-copN .bgo__faq{margin:0 0 1rem;border-radius:1rem;background:#fff}
 .w1-freecustom-copN .bgo__q{padding:1.4rem 1.6rem;color:#1d1d1d;font-size:1.6rem;font-weight:700;line-height:1.45;cursor:pointer}
 .w1-freecustom-copN .bgo__a{margin:0;padding:0 1.6rem 1.4rem;color:#374151;font-size:1.5rem;line-height:1.6}
-@media only screen and (max-width:991px){
+@media only screen and (max-width:1199px){
 .w1-freecustom-copN .bgo__card{width:100%;margin-bottom:1.6rem}
 .w1-freecustom-copN .bgo__col{width:100%;margin-bottom:2.4rem}
 }
@@ -251,7 +251,7 @@
     var n = M.cols.length, w = Math.round(76 / n), bd = 'border:1px solid #bfbfbf;padding:5px 7px;vertical-align:middle;';
     var h = '<table style="width:100%;border-collapse:collapse;margin-bottom:8px"><tr><td style="width:120px;padding:0 14px 0 0;border:0"><img src="' + LOGO + '" alt="Logo FPT" width="106" height="64" style="display:block;opacity:1;width:106px;height:64px"></td><td style="border:0;padding:0;text-align:left"><strong style="color:#0066b3;font-size:1.1em">' + HEAD + '</strong><br><span style="color:#595959">' + esc(M.lienhe) + '</span></td></tr></table>';
     h += '<div style="margin:6px 0 10px;color:#c2410c;font-size:1.6em;font-weight:bold;text-align:center">BÁO GIÁ DỊCH VỤ INTERNET FPT</div>';
-    h += '<table style="width:100%;border-collapse:collapse;margin-bottom:10px"><tr><td style="border:0;padding:2px 0;text-align:left">Kính gửi: <strong>' + esc(M.khach) + '</strong></td><td style="border:0;padding:2px 0;text-align:right;white-space:nowrap">Ngày báo giá: <strong>' + M.ngay + '</strong></td></tr><tr><td style="border:0;padding:2px 0;text-align:left">Địa chỉ lắp đặt: <strong>' + esc(M.noi) + '</strong></td><td style="border:0;padding:2px 0;text-align:right;white-space:nowrap">Hình thức: <strong>' + M.tra + '</strong></td></tr></table>';
+    h += '<table style="width:100%;border-collapse:collapse;margin-bottom:10px"><tr><td style="width:64%;border:0;padding:2px 0;text-align:left">Kính gửi: <strong>' + esc(M.khach) + '</strong></td><td style="border:0;padding:2px 0;text-align:right;white-space:nowrap">Ngày báo giá: <strong>' + M.ngay + '</strong></td></tr><tr><td style="border:0;padding:2px 0;text-align:left">Địa chỉ lắp đặt: <strong>' + esc(M.noi) + '</strong></td><td style="border:0;padding:2px 0;text-align:right;white-space:nowrap">Hình thức: <strong>' + M.tra + '</strong></td></tr></table>';
     h += '<table style="width:100%;border-collapse:collapse;table-layout:fixed"><tr><td style="' + bd + 'width:24%;background:#0066b3;color:#fff;font-weight:bold;text-align:left">GÓI CƯỚC</td>' + M.cols.map(function (c) { return '<td style="' + bd + 'width:' + w + '%;background:#0066b3;color:#fff;font-weight:bold;text-align:center">' + esc(c) + '</td>'; }).join('') + '</tr>';
     M.rows.forEach(function (r) {
       if (r.k === 'sec') { h += '<tr><td colspan="' + (n + 1) + '" style="' + bd + 'background:#dce9f5;color:#0066b3;font-weight:bold;text-align:left">' + r.label + '</td></tr>'; return; }
