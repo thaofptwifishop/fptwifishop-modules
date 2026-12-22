@@ -70,7 +70,7 @@ Gắn thư mục Mac: "viet bai tin tuc" (lưu bản HTML mỗi bài + file tả
 - ✅ 22/12 (Thao) Gói Internet Giga lẻ NGỪNG BÁN (chỉ còn Combo Giga V.VIP) → /giga-fpt 301 về /goi-cuoc-fpt-gia-re, gỡ sitemap 811, bỏ khỏi bài liên quan của 10 bài + link trong /goi-sky-f1-f2-f3-fpt-khac-gi-nhau. Bản cũ: localStorage `__gopBak_giga-fpt`, `__smBak_811_22_12_giga`, `__soBak_<id>`.
 - ✅ 22/12 Viết lại /cac-goi-mang-fpt (id 306676, từ khoá "các gói mạng FPT", giá tự đồng bộ; đổi cả schema ở ô Script). Bản cũ: localStorage `__gopBak_cac-goi-mang-fpt`. Khoảng 12/01/2027 so Search Console.
 - Sự thật (Thao 22/12): trang chung ghi Sky "từ 195.000đ" dù vài nơi 190.000đ (build-gia-re.py đã bỏ nhóm 190); trang tỉnh Khánh Hòa, Lâm Đồng, Tây Ninh giữ giá thật.
-- CHỜ THAO: /cac-goi-mang-fpt-cho-gia-dinh còn giá 05/2026, Google không index → đề xuất 301 về /cac-goi-mang-fpt.
+- ✅ 22/12 (Thao duyệt) /cac-goi-mang-fpt-cho-gia-dinh (blog-306937) 301 về /cac-goi-mang-fpt + gỡ sitemap + đổi link ở 2 bài. Bản cũ: localStorage `__gopBak_<slug>`, `__smBak_<id>_22_12_giadinh`.
 - Khoảng 12/01/2027 so Search Console 3 trang trên.
 - Sự thật (Thao 22/12): combo KHÔNG còn tặng FPT Play Box; lắp mới thêm box 550.000đ, khách đang dùng 660.000đ; gói F1, F2 trả trước từ 3 tháng.
 - Đề tài còn trống: modem G97RG6M, AC1000C, G97RG3 (chưa có bài).

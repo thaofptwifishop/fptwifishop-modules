@@ -162,3 +162,4 @@ Biết thêm gì về công cụ Light → sửa thẳng vào file này, không 
 - Thao chốt: người báo giá mặc định Đỗ Đức Thảo + 0933 + mail, sửa được (nhớ trên máy); dòng cuối "Báo giá được tạo từ trang fptwifishop.vn vào ngày… Liên hệ…". Mặc định tắt quà camera.
 - Trang id 96678, module cop1176 (data-id 1220167), index,follow; đã gán menu cop1155 + footer cop290. Danh sách gán cũ: localStorage `__shareBak_<adsID>_22_12_baogia`. `__dang` báo live:false là báo giả (như /dang-ky-online).
 - ✅ 22/12 đã gắn link: menu cop1155 (mục Internet → "Tạo báo giá"), /fpt-doanh-nghiep cop226 (nút `.dnp-table__quotelink` dưới bảng so sánh, sửa thẳng trên Light; bản cũ: localStorage `__modBak_cop226_22_12`).
+- (22/12) Light báo 502 khi ghi bài (UpdateProduct) lúc máy chủ quá tải: bài giữ nguyên bản cũ, chờ ~4 phút ghi lại là được. Đừng quét cả sitemap song song với `__dc.tai()`.
