@@ -2,7 +2,7 @@
    await __trang.sua([{slug:'cong-tac-vien',title:'...',des:'...',robots:'noindex,follow',ten:'...'}])
      loai mac dinh landing; danh muc bai viet: type:'bloglist', san pham: type:'productlist'. Chi ghi o nao co truyen vao.
    Moi trang: mo form Sua trong iframe an -> dien -> CAP NHAT -> xoa cache -> doc lai trang that, tra title/mo ta/robots dang chay.
-   Ban cu: localStorage __trangBak_<slug>. KHONG gan the br vao ten. */
+   Ban cu: localStorage __trangBak_<slug>. KHONG gan the br vao ten. Trang con (nam long trong dong cua trang cha, vd home-1) cung chay. */
 (function(){
 var W=window.__trang={},sl=function(ms){return new Promise(function(r){setTimeout(r,ms)})};
 var doi=async function(fn,n){for(var i=0;i<(n||40);i++){var v;try{v=fn()}catch(e){}if(v)return v;await sl(300)}return null};
@@ -11,9 +11,9 @@ W.mot=async function(o){
   var f=document.createElement('iframe');f.style.cssText='position:fixed;left:-3000px;width:1300px;height:900px';
   f.src='/Light1Category/ManageCategory?type='+(o.type||'landing')+'&take=300';document.body.appendChild(f);
   try{
-    var tr=await doi(function(){var a=f.contentDocument.querySelector('tr[data-id] a[href="/'+o.slug+'"]');return a&&a.closest('tr')});if(!tr)return {slug:o.slug,err:'khong thay trang'};
+    var tr=await doi(function(){var a=f.contentDocument.querySelector('tr[data-id] a[href="/'+o.slug+'"]');while(a&&!a.querySelector('[class*=mn1UpdateCategoryBtn],[class*="mn1Update"]'))a=a.parentElement;return a});if(!tr)return {slug:o.slug,err:'khong thay trang'};
     await sl(800);var w=f.contentWindow,d=f.contentDocument;w.confirm=function(){return true};w.alert=function(){};
-    tr.querySelector('.mn1UpdateCategoryBtn').click();
+    tr.querySelector('[class*="mn1Update"]').click();
     var u=await doi(function(){var e=d.querySelector('#Url');return e&&e.value.trim()===o.slug&&e});if(!u)return {slug:o.slug,err:'form khong mo'};
     await sl(700);var g=function(s){return d.querySelector(s)},M={title:'.mn1InputMetaTitle',des:'.mn1InputMetaDes',robots:'.mn1SelectRobots',ten:'#Name'},cu={},len=(g('.mn1Script')||{value:''}).value.length;
     for(var k in M)cu[k]=(g(M[k])||{}).value;localStorage.setItem('__trangBak_'+o.slug,JSON.stringify(cu));
