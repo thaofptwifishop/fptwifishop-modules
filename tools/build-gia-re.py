@@ -16,6 +16,7 @@ PHI = C['phi_hoa_mang']; ONL = C['gia_chung']['Giảm thanh toán online']
 BOX = C['gia_chung']['FPT Play Box']; BOX2 = C['gia_chung']['FPT Play Box lắp thêm']
 TIT = 'Gói cước mạng FPT rẻ nhất 2026: giá WiFi từng khu vực'
 DES = 'Gói cước mạng FPT rẻ nhất là Internet Sky, từ %s/tháng, kèm modem WiFi 6. Xem giá WiFi FPT theo tỉnh, phường, gói combo và số tiền trả khi lắp mới.' % g('SKY')
+ANH = '/Files/224/modem-wifi-6-fpt-phong-khach-gia-dinh.jpg'  # 1536x1024, khong ghi gia
 IN = '<input type="hidden" class="display-none preventedit" data-ws1light1class="w1-freecustom-copN">'
 
 def css(cop):
@@ -37,6 +38,7 @@ def the(i, tag, ten, k, txt):
 
 FAQ = [
  ('Gói cước mạng FPT rẻ nhất hiện nay là gói nào?', 'Internet Sky là gói rẻ nhất, từ %s/tháng tùy khu vực, tải xuống tới 1 Gbps, tải lên 300 Mbps. Muốn có truyền hình, gói rẻ nhất là Combo Giga V.VIP, từ %s/tháng.' % (g('SKY'), g('COMBO GIGA V.VIP'))),
+ ('Gói Internet Giga của FPT còn bán không?', 'Gói Internet Giga lẻ đã ngừng bán. Nhà chỉ cần Internet thì chọn Internet Sky, từ %s/tháng. Muốn có thêm truyền hình, bạn chọn Combo Giga V.VIP, từ %s/tháng.' % (g('SKY'), g('COMBO GIGA V.VIP'))),
  ('Lắp gói WiFi FPT rẻ nhất lần đầu trả bao nhiêu?', 'Chọn trả sau, bạn đóng phí hoà mạng %s khi lắp, thanh toán online giảm %s. Cước tháng đầu tính từ ngày dùng được đến hết tháng, đóng trước ngày 12 tháng sau.' % (d(PHI), d(ONL))),
  ('Gói F1, F2 khác gì gói thường?', 'Gói F1 kèm 1 thiết bị WiFi Mesh, gói F2 kèm 2 thiết bị để phủ sóng phòng xa modem. Hai gói này trả trước từ 3 tháng cước.'),
  ('Đăng ký combo có được tặng FPT Play Box không?', 'Hiện không còn tặng FPT Play Box. Lắp mới thêm box %s, khách đang dùng lắp thêm box %s. Tivi thông minh cài được app FPT Play thì không cần box.' % (d(BOX), d(BOX2))),
@@ -93,7 +95,7 @@ body = ''.join([
 U = S + '/goi-cuoc-fpt-gia-re'
 ORG = {'@type': 'Organization', 'name': 'FPT WiFi Shop', 'url': S}
 ld = {'@context': 'https://schema.org', '@graph': [
- {'@type': 'Article', '@id': U + '#article', 'headline': TIT, 'description': DES, 'url': U, 'image': S + '/Files/224/tin-tuc/wifi-fpt-binh-duong-gia-195k-thang.jpeg', 'datePublished': '2026-10-19', 'dateModified': '2026-12-22', 'inLanguage': 'vi-VN', 'author': ORG, 'publisher': ORG},
+ {'@type': 'Article', '@id': U + '#article', 'headline': TIT, 'description': DES, 'url': U, 'image': S + ANH, 'datePublished': '2026-10-19', 'dateModified': '2026-12-22', 'inLanguage': 'vi-VN', 'author': ORG, 'publisher': ORG},
  {'@type': 'Service', 'name': 'Gói cước Internet FPT giá rẻ', 'serviceType': 'Internet cáp quang', 'areaServed': {'@type': 'Country', 'name': 'Việt Nam'}, 'provider': dict(ORG, telephone='+84933000870', email='Thaodd3@fpt.com'),
   'offers': {'@type': 'AggregateOffer', 'priceCurrency': 'VND', 'lowPrice': str(G['SKY']), 'highPrice': str(max(G[x[1]] for x in goi)), 'offerCount': str(len(goi))}},
  {'@type': 'BreadcrumbList', 'itemListElement': [{'@type': 'ListItem', 'position': i, 'name': n, 'item': u} for i, (n, u) in enumerate([('Trang chủ', S), ('Tin tức', S + '/tin-tuc'), ('Gói cước FPT giá rẻ', U)], 1)]},
@@ -110,6 +112,9 @@ t, n = re.subn(r'(<p class="cop0-gcrb__desc">).*?</p>', lambda m: m.group(1) + '
 r('195.000đ/tháng</span>', 'từ %s/tháng</span>' % g('SKY'))
 r('Trả lần đầu 495.000đ (phí lắp đặt 300.000đ + tháng đầu)', 'Trả sau: khi lắp chỉ đóng phí hoà mạng ' + d(PHI))
 r('Tặng modem WiFi 6 ở tất cả các gói', 'Gói nào cũng có modem WiFi 6')
+t = t.replace('/Files/224/tin-tuc/wifi-fpt-binh-duong-gia-195k-thang.jpeg', ANH)
+r('alt="Gói cước FPT giá rẻ Internet Sky 195.000đ/tháng tại Bình Dương"', 'alt="Gói mạng FPT giá rẻ kèm modem WiFi 6 cho gia đình" width="1536" height="1024"')
+t, n = re.subn(r'(\.cop0-gcrb__figure\{[^}]*?)height:(?:42|32|22)rem', r'\1height:auto;aspect-ratio:3/2', t); assert n == 3
 open('modules/goi-cuoc-fpt-gia-re/dau-trang_copN.html', 'w').write(t)
 print(len(TIT), TIT); print(len(DES), DES)
 E = {k: G[k] for _, k, _, _ in goi}; print(E)
