@@ -110,7 +110,8 @@ Biết thêm gì về công cụ Light → sửa thẳng vào file này, không 
 - Sinh bằng `python3 tools/build-wifi7.py` (3 module + `head/wifi-7-fpt-speedx.html`). cop1177 đầu trang (vị trí 5), cop1178 bảng giá 6 gói (6), cop1179 nội dung + hỏi đáp (8). Trang landing-44651; đã gán menu cop1155, footer cop290. Từ khoá chính "wifi 7 fpt" (trước đó trang 0 hiển thị trên Google trong 90 ngày).
 - Giá SpeedX1 lấy nhóm N9 TP.HCM, SpeedX2/X10 lấy `templates/bao-gia/them.json`. Đổi giá Wi-Fi 7 → chạy lại file này rồi dán cop1178, cop1179, cop1177, head (dong-bo-geo.sh CHƯA tự gọi).
 - Thao 22/12: gói Wi-Fi 7 không còn tặng FPT Play Box → bỏ SpeedX2 Pro, SpeedX10 Pro (chỉ khác ở box).
-- 8 module cũ 565025 565028 565038 565049 565041 565045 565047 565048 đang ẨN bằng CSS trong Mã Code Riêng (không trang nào khác dùng), CHỜ THAO duyệt xoá; xoá xong thì bỏ dòng OLD trong build-wifi7.py. Bản cũ: Mac `viet bai tin tuc/tam/wifi7-cu-22-12/trang.html`, localStorage `__headGoc_wifi-7-fpt-speedx_22_12`, `__shareBak_1203138_22_12_wifi7`.
+- ✅ 22/12 (Thao duyệt) đã xoá 8 module cũ 565025 565028 565038 565049 565041 565045 565047 565048. Bản cũ: Mac `viet bai tin tuc/tam/wifi7-cu-22-12/trang.html`.
+- Trang AddShareModule KHÔNG trả `.mn1StringProductID` với module chưa từng gán (rỗng khác với không có ô) → trước khi xoá module cũ: quét data-id trên mọi trang (sitemap + ManageCategory + ManageProduct), 463 trang ~2 phút.
 - `__suaMo` bấm dòng ĐẦU của danh sách → lọc `name=` phải ra đúng 1 dòng (tên danh mục ở đây là "WiFi 7 FPT SpeedX").
 
 ## Trang /gioi-thieu (21/12)
@@ -137,8 +138,8 @@ Biết thêm gì về công cụ Light → sửa thẳng vào file này, không 
 - ✅ 16/12 cop1168 hàm `layout`: tiêu đề to, thân bài Poppins + căn trái, khung Nội dung chính mới (điện thoại thu gọn sẵn), ẩn H1 trùng trong bài, gắn link nút `#`. Đã bật mọi bài (Thao duyệt). Thử kiểu mới trên 1 bài: `THU='<data-productid>'` trong tools/build-tin-tuc-cot-bai.py. Bản trước: commit 4bff654. Không nạp phông đậm (Thao chốt: nặng trang, Windows vẫn thấy đậm).
 - ✅ 16/12 Footer cop290 đổi phông Montserrat → Poppins (trang không tải Montserrat → máy có cài sẵn hiện chữ nghiêng, máy khác hiện Arial). Các footer RIÊNG (cop107 /lap-mang-fpt và các trang dịch vụ) còn Montserrat, chưa đổi.
 - ✅ 16/12 (Thao duyệt) Sửa 59 bài còn mời gọi 0933 để hỗ trợ kỹ thuật: báo hỏng, cài modem, chuyển địa điểm, hợp đồng, hoá đơn → 1900 6600 / app Hi FPT; lắp mới, nâng gói, hỏi giá → giữ 0933; bỏ "30 phút", "cài giúp miễn phí", "nhanh hơn tổng đài". Sửa cả schema FAQ + mô tả + link nút bấm. Danh sách câu: `tools/doi-cau-0933-ky-thuat.js` (`__E` lượt 1, `__E2` lượt 2). HTML cũ: Mac `tam/doi-0933-ky-thuat-16-12/` (57 bài; 322081 + 318311 ở localStorage `__soGoc_<id>` trên trình duyệt trong app).
-- Ảnh đại diện (22/12): đếm lại 165 bài, hết bài thiếu ảnh (/tai-fpt-play, /huong-dan-xem-ngoai-hang-anh đã gắn ảnh riêng). Còn ~28 bài dùng chung `lap-mang-fpt-telecom.jpg`, 4 bài Ngoại hạng Anh dùng `banner-nen.jpg`. Light đã vẽ 6 ảnh, CHỜ THAO duyệt rồi gắn: kiem-tra-goi-cuoc-fpt → 322043, kiem-tra-ha-tang-fpt-chung-cu → 315595, lap-mang-fpt-chung-cu-thu-dau-mot → 315662, nha-ba-tang-nhu-cau-wifi → 306676, tach-song-wifi-24ghz-5ghz → 306252, do-toc-do-mang-fpt → 241172 (`Files/224/<tên>.jpg`). Gắn: `__dc.moi[id]={sub,des,metaDes,img}` → `__dc.ghi()`. ~9.000–11.000 điểm A.I/ảnh.
-- 13 bài đã 301 vẫn hiện trong /tin-tuc (335507 322040 306937 306677 251323 247381 247080 241359 241165 240823 240819 240785 240618) → hỏi Thao bỏ khỏi danh mục.
+- ✅ Ảnh đại diện (22/12): hết bài thiếu ảnh; đã gắn 8 ảnh riêng (6 ảnh Light mới, Thao: "dùng tạm"). Còn 22 bài dùng chung `lap-mang-fpt-telecom.jpg`, 4 bài Ngoại hạng Anh dùng `banner-nen.jpg`: KHÔNG làm hàng loạt, khi nào viết lại bài/trang nào thì tạo ảnh bài đó (Thao 22/12). ~9.000–11.000 điểm A.I/ảnh. Gắn: `__dc.moi[id]={sub,des,metaDes,img}` → `__dc.ghi()`.
+- ✅ 22/12 (Thao duyệt) bỏ 13 bài đã 301 khỏi danh mục Tin tức (parentID rỗng), còn 152 bài; danh sách cũ: localStorage `__dmBak_22_12_bai301`. Từ nay gộp 301 bài nào thì bỏ danh mục bài đó luôn.
 - VIỆC RIÊNG, chưa làm: vài mô tả cũ dính chữ "Meta Description:"; 6 bài chưa thuộc nhóm lọc nào, chờ Thao xếp.
 
 ## Đổi chữ hàng loạt (✅ 16/12)
@@ -160,6 +161,10 @@ Biết thêm gì về công cụ Light → sửa thẳng vào file này, không 
 - Trang id 96569, module cop1175 (data-id 1215230); đã gán menu cop1155 + footer cop290. Danh sách gán cũ: localStorage `__shareBak_<adsID>_22_12`.
 - `__dang` báo live:false ở trang này là báo giả (Light gộp khoảng trắng + trình sửa lưu kèm phần JS đã vẽ), so code đã khớp.
 - ✅ 22/12 Thao gửi thử form: mail + Telegram về đủ.
+
+### Link riêng từng CTV (phương án 22/12, Thao: chưa gấp, CHƯA làm)
+- `?ctv=<mã>&tinh=<slug>`; mã ghi đầu ô goicuoc ("CTV CT01 | …") nên mail/Telegram có sẵn; hiện "Mã giới thiệu" cạnh nút Gọi/Zalo; nhớ 30 ngày trên máy khách. Tên + SĐT CTV chỉ để ở Notion. `save()` hiện đã giữ nguyên tham số ctv khi đổi gói.
+- Chờ Thao: hoa hồng tự trả hay ghi nhận trên hệ thống FPT; khách mở 2 link thì tính ai; có hiện mã cho khách không.
 
 ## Trang /bao-gia-internet-fpt (22/12)
 - Khách, nhân viên tự tạo báo giá (1–4 gói) → tải Excel (ExcelJS từ jsDelivr, dự phòng cdnjs, chỉ tải khi bấm) hoặc PDF (pdfmake 0.2.20, tải thẳng, tự giảm cỡ chữ cho vừa 1 trang A4). Sinh bằng `python3 tools/build-bao-gia.py` (mẫu `templates/bao-gia/`); giá, phường, code chọn phường dùng chung với /dang-ky-online.
