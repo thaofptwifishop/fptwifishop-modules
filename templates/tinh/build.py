@@ -94,6 +94,7 @@ body = ('<div class="lmt" data-code="%s" data-value="%s"><div class="lmt__contai
         '<p class="lmt__where"><span class="lmt__where-label allowedit">Đang xem giá ở</span> <span class="lmt__where-name">%s</span></p>'
         '<ul class="lmt__groups display-none">%s</ul><ul class="lmt__olds display-none">%s</ul>'
         '<ul class="lmt__tabs">%s</ul>%s'
+        '<p class="lmt__calc"><a class="lmt__calc-link ws1Link allowedit" href="/dang-ky-online?tinh=%s">Tính chi phí đóng lần đầu theo phường của bạn</a></p>'
         '<p class="lmt__note allowedit">Phí hoà mạng 300.000đ (gói Wi-Fi 7 SpeedX1: 750.000đ), công lắp đặt không tính phí, không đặt cọc, cước trả sau từng tháng. Giá và khuyến mãi theo chính sách FPT Telecom từng thời điểm, gọi hoặc nhắn Zalo 0933 000 870 để được báo giá chính xác tại địa chỉ của bạn.</p>'
         '</div>'
         '<div class="lmt__popup"><div class="lmt__overlay"></div><div class="lmt__pbox">'
@@ -108,7 +109,7 @@ body = ('<div class="lmt" data-code="%s" data-value="%s"><div class="lmt__contai
         '<div class="lmt__sendbox"><a class="lmt__send ws1GeneralFormSendBtn ws1Link" href="/thank-you"><span class="lmt__send-text allowedit">GỬI ĐĂNG KÝ</span></a></div></div>'
         '<a class="lmt__pcall ws1Link" href="tel:0933000870"><span class="lmt__pcall-text allowedit">Hoặc gọi ngay 0933 000 870</span></a>'
         '</div></div>'
-        '</div>') % (DEF, E(ten), E(ten), regions, E(where), groups, olds, tabs, secs, E(ten))
+        '</div>') % (DEF, E(ten), E(ten), regions, E(where), groups, olds, tabs, secs, D['slug'], E(ten))
 
 css = open(os.path.join(T, 'lmt.css')).read()
 js = open(os.path.join(T, 'lmt.js')).read()
