@@ -18,3 +18,4 @@
 - 15/12: bỏ địa chỉ Chánh Nghĩa ở 16 trang dịch vụ (footer riêng → 3 văn phòng Bắc/Trung/Nam; schema /lap-dat-fpt-play, /fpt-doanh-nghiep, /fpt-camera, goi-cuoc-fpt-gia-re: LocalBusiness → Organization, bỏ address). Footer các trang này vẫn là module RIÊNG, chưa dùng cop290. Sao lưu: Mac `viet bai tin tuc/tam/dia-chi-cu-15-12/`.
 - CHỜ THAO: 36 bài viết hiện tên Thao (42 trang có trong schema); 46 bài tin tức còn địa chỉ Chánh Nghĩa (2 bài danh sách điểm giao dịch có thể giữ).
 - Trang còn giá cũ + phương án: `KE_HOACH_TRANG_GIA_CU.md`.
+- ✅ 22/12 Thêm mục Internet → "Gói giá rẻ nhất" (/goi-cuoc-fpt-gia-re). Kiểm 410 trang trong sitemap: 406 có mục mới, 4 trang vốn không có menu này (ngoai-hang-anh, wifi-7-fpt-speedx, tong-dai-lap-mang-fpt-vung-tau, fcitizen). Bản cũ: localStorage `__modBak_cop1155_22_12`; danh sách gán: `__shareBak_1203138_22_12_giare`.

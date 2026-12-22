@@ -66,6 +66,8 @@ Gắn thư mục Mac: "viet bai tin tuc" (lưu bản HTML mỗi bài + file tả
 - ✅ 22/12 Viết lại /tong-dai-fpt-thu-dau-mot-binh-duong-247-ho-tro-nhanh (id 240803, từ khoá "tổng đài fpt bình dương"). Gộp 301 + gỡ 2 sitemap: blog-236606, 240616, 240618, 245332, 240785; đổi link/bài liên quan ở 20 bài (`__soBak_<id>`). HTML cũ: `__gopBak_<slug>` + Mac `tam/gop-22-12/`; sitemap cũ `__smBak_<811|863>_22_12_tongdaibd`. Giữ riêng trang Dĩ An, Bến Cát, Tân Uyên.
 - ✅ 22/12 Viết lại /cach-tach-song-wifi-24ghz-va-5ghz-mang-fpt-2026 (id 306252, 3 ảnh thật từ bài modem; bản cũ Mac `tam/gop-22-12/…-cu.html`).
 - ✅ 22/12 /goi-cuoc-fpt-gia-re là TRANG ĐÍCH (cop76 đầu trang, cop75 nội dung): sinh bằng `python3 tools/build-gia-re.py` (giá "từ" = thấp nhất mọi tỉnh), dán `__dang`. Đổi giá thì sinh lại + sửa mô tả trang.
+- ✅ 22/12 Link về /goi-cuoc-fpt-gia-re: menu chung + 5 bài (wifi-fpt-gia-bao-nhieu, phi-lap-dat-mang-fpt, goi-cuoc-fpt-uu-dai-lap-wifi-nhanh-gia-re, cac-goi-mang-fpt, giga-fpt; 2 bài cuối sửa thẳng bằng `__dc`, chưa có trong repo). Bản cũ: localStorage `__soBak_<id>`. Khoảng 12/01/2027 so Search Console trước/sau.
+- CHỜ THAO: /giga-fpt và /cac-goi-mang-fpt còn thông tin cũ (giá, tặng tháng, miễn phí lắp đặt) → viết lại.
 - Khoảng 12/01/2027 so Search Console 3 trang trên.
 - Sự thật (Thao 22/12): combo KHÔNG còn tặng FPT Play Box; lắp mới thêm box 550.000đ, khách đang dùng 660.000đ; gói F1, F2 trả trước từ 3 tháng.
 - Đề tài còn trống: modem G97RG6M, AC1000C, G97RG3 (chưa có bài).
