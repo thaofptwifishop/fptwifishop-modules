@@ -39,7 +39,7 @@ Gắn thư mục Mac: "viet bai tin tuc" (lưu bản HTML mỗi bài + file tả
 - ✅ 17/12 Viết lại /chuyen-dia-diem-mang-fpt; /quy-trinh-chuyen-dia-diem-internet-fpt đã 301 về đây + gỡ sitemap
 - ✅ 22/12 Viết lại (giữ 13 ảnh cũ: Thao xác nhận tên, số hợp đồng, SĐT trong ảnh Hi FPT là thông tin demo; không cần tạo ảnh Light): /huong-dan-sua-loi-mang-fpt-hieu-qua-tai-nha (gộp 301: /mang-fpt-bi-loi-hom-nay-…, /cac-loi-mang-fpt-binh-duong-…), /doi-mat-khau-wifi-fpt, /huong-dan-do-speedtest-fpt-chuan-… (gộp 301: /kiem-tra-speedtest-fpt-binh-duong, /kiem-tra-toc-do-mang-fpt-online-…). Đã gỡ 4 trang khỏi 2 sitemap; HTML cũ: localStorage `__gopBak_<slug>`. Khoảng 12/01/2027 so Search Console trước/sau
 - Sự thật (Thao 22/12): bảo trì tại nhà không thu phí, thiết bị FPT lỗi đổi miễn phí; 1900 6600 chỉ hướng dẫn đổi mật khẩu WiFi trên Hi FPT, không đổi từ xa nữa; lỗi hay gặp: đứt cáp, lỏng dây điện, bắt nhầm WiFi hàng xóm
-- ✅ 22/12 Viết lại /Kiem-tra-mang-Fpt: giữ khung tự đo Fast.com + ghi nguồn (Thao duyệt), bỏ "Tân Uyên", giá lấy bằng thẻ giá. HTML cũ: localStorage `__gopBak_Kiem-tra-mang-Fpt`. Xét gộp: /kiem-tra-toc-do-mang-fpt-online-do-wifi-khac-phuc-cham (cùng chủ đề)
+- ✅ 22/12 Viết lại /Kiem-tra-mang-Fpt: giữ khung tự đo Fast.com + ghi nguồn (Thao duyệt), bỏ "Tân Uyên", giá lấy bằng thẻ giá. HTML cũ: localStorage `__gopBak_Kiem-tra-mang-Fpt`. Đã gộp 301 + gỡ 2 sitemap: /kiem-tra-toc-do-mang-fpt-online-do-wifi-khac-phuc-cham (blog-241352)
 - Dự bị viết lại: /wifi-the-la-gi-vi-sao-nguoi-thue-tro-nen-lap-mang-rieng-tu-fpt
 - Thao tự yêu cầu index trong Search Console: khoảng 5 phút là Google index
 - TRƯỚC khi viết: xem Search Console (QUY_TAC bước 00)
