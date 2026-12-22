@@ -146,6 +146,7 @@ Biết thêm gì về công cụ Light → sửa thẳng vào file này, không 
 
 ## Trang /bao-gia-internet-fpt (22/12)
 - Khách, nhân viên tự tạo báo giá (1–4 gói) → tải Excel (ExcelJS từ jsDelivr, dự phòng cdnjs, chỉ tải khi bấm) hoặc In / Lưu PDF. Sinh bằng `python3 tools/build-bao-gia.py` (mẫu `templates/bao-gia/`); giá, phường, code chọn phường dùng chung với /dang-ky-online.
+- Hình thức thanh toán chọn được nhiều (trả sau, 6, 12 tháng chung 1 file); link `?tra=t12.t6.sau`.
 - Gói thêm ngoài cây /dang-ky-online (Super500–800, SpeedX2/X10): `templates/bao-gia/them.json`, cập nhật giá bằng `--nguon bgf.html`. KHÔNG có gói Triple (phí camera 400k). SpeedX2/X10 chỉ hiện ở TP.HCM.
 - Đổi giá: `dong-bo-geo.sh` tự gọi `tools/bao-gia.sh`, có đổi thì in lệnh dán.
 - Thao chốt: người báo giá mặc định Đỗ Đức Thảo + 0933 + mail, sửa được (nhớ trên máy); dòng cuối "Báo giá được tạo từ trang fptwifishop.vn vào ngày… Liên hệ…". Mặc định tắt quà camera.

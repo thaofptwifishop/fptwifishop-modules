@@ -39,44 +39,55 @@ __CHUNG__
   function picked(st) { return D.goi.filter(function (g) { return st.sel.indexOf(g.ma) >= 0 && price(st, g) !== null; }); }
   /* one model feeds the preview, the print page and the Excel file */
   function model(root, st) {
-    var L = picked(st), m = st.pay === 't12' ? 12 : (st.pay === 't6' ? 6 : 0), R = [], P = L.map(function (g) { return price(st, g); }), F = L.map(function (g) { return dong(g.d)[3]; });
+    var L = picked(st), m = st.pay[0] === 't12' ? 12 : (st.pay[0] === 't6' ? 6 : 0), R = [], P = L.map(function (g) { return price(st, g); }), F = L.map(function (g) { return dong(g.d)[3]; });
     var add = function (k, label, cells, o) { R.push(Object.assign({ k: k, label: label, cells: cells }, o || {})); };
     var all = function (v) { return L.map(function () { return v; }); };
     add('sec', 'CẤU HÌNH VÀ THIẾT BỊ');
     add('text', 'Tốc độ tải xuống / tải lên', L.map(function (g) { return g.tocdo; }), { bold: 1 });
     add('text', 'Phù hợp', L.map(function (g) { return g.ph; }));
     add('text', 'Thiết bị, dịch vụ kèm theo', L.map(function (g) { return g.tb.join('\n+ '); }));
-    add('sec', (m ? 'CHI PHÍ TRẢ TRƯỚC ' + m + ' THÁNG' : 'CHI PHÍ TRẢ SAU HẰNG THÁNG') + ' (đã gồm VAT)');
-    add('vnd', 'Cước hằng tháng', P, { id: 'cuoc', bold: 1 });
-    if (m) {
-      add('thang', 'Số tháng trả trước', all(m), { id: 'so' });
-      add('vnd', 'Cước trả trước', P.map(function (v) { return v < 0 ? v : v * m; }), { id: 'tra', f: ['cuoc', '*', 'so'] });
+    var many = st.pay.length > 1, K = L.map(function (g) { return promo(st, g); }), k = K.filter(Boolean)[0];
+    var ftel = function () { if (k) { add('vnd', 'Cước ' + k.th + ' tháng đầu (giảm ' + k.pt + '%)', P.map(function (v, i) { return K[i] && v > 0 ? Math.round(v * (100 - k.pt) / 10000) * 100 : '–'; }), { bold: 1 }); } };
+    var gift = function () {
+      add('tang', 'Tặng thêm tháng cước', all(1), { id: 'tang', bold: 1 });
+      if (many) { add('thang', 'Tổng thời gian sử dụng', all(13), { f: ['tang', '+12'] }); } else { add('thang', 'Tổng thời gian sử dụng', all(13), { f: ['so', '+', 'tang'] }); }
+      if (st.qua && L.some(function (g) { return g.cam; })) { add('text', 'Quà tặng', L.map(function (g) { return g.cam ? '1 Camera AI (Play 4 hoặc IQ4S) + Cloud 12 tháng' : '–'; })); }
+    };
+    if (many) {
+      add('sec', 'GIÁ CƯỚC (đã gồm VAT)');
+      add('vnd', 'Cước hằng tháng', P, { id: 'cuoc', bold: 1 });
       add('vnd', 'Phí hoà mạng (đóng 1 lần)', F, { id: 'phi' });
-      add('vnd', 'TỔNG THANH TOÁN', P.map(function (v, i) { return v < 0 ? v : v * m + F[i]; }), { f: ['tra', '+', 'phi'], total: 1 });
-      var gift = m === 12, cam = gift && st.qua && L.some(function (g) { return g.cam; });
-      if (gift) {
-        add('sec', 'KHUYẾN MÃI');
-        add('tang', 'Tặng thêm tháng cước', all(1), { id: 'tang', bold: 1 });
-        add('thang', 'Tổng thời gian sử dụng', all(13), { f: ['so', '+', 'tang'] });
-        if (cam) { add('text', 'Quà tặng', L.map(function (g) { return g.cam ? '1 Camera AI (Play 4 hoặc IQ4S) + Cloud 12 tháng' : '–'; })); }
-      }
+      Object.keys(TEN).reverse().filter(function (t) { return st.pay.indexOf(t) >= 0; }).forEach(function (t) {
+        add('sec', TEN[t].toUpperCase());
+        if (t === 'sau') { add('vnd', 'ĐÓNG KHI LẮP XONG', F, { f: ['phi', ''], total: 1 }); ftel(); return; }
+        var n = t === 't12' ? 12 : 6;
+        add('vnd', 'Cước ' + n + ' tháng', P.map(function (v) { return v < 0 ? v : v * n; }), { id: t, f: ['cuoc', '*' + n] });
+        add('vnd', 'TỔNG THANH TOÁN', P.map(function (v, i) { return v < 0 ? v : v * n + F[i]; }), { f: [t, '+', 'phi'], total: 1 });
+        if (n === 12) { gift(); }
+      });
     } else {
-      add('vnd', 'Phí hoà mạng (đóng khi lắp xong)', F, { total: 1 });
-      var K = L.map(function (g) { return promo(st, g); }), k = K.filter(Boolean)[0];
-      if (k) {
-        add('sec', 'KHUYẾN MÃI');
-        add('vnd', 'Cước ' + k.th + ' tháng đầu (giảm ' + k.pt + '%)', P.map(function (v, i) { return K[i] && v > 0 ? Math.round(v * (100 - k.pt) / 10000) * 100 : '–'; }), { bold: 1 });
+      add('sec', (m ? 'CHI PHÍ TRẢ TRƯỚC ' + m + ' THÁNG' : 'CHI PHÍ TRẢ SAU HẰNG THÁNG') + ' (đã gồm VAT)');
+      add('vnd', 'Cước hằng tháng', P, { id: 'cuoc', bold: 1 });
+      if (m) {
+        add('thang', 'Số tháng trả trước', all(m), { id: 'so' });
+        add('vnd', 'Cước trả trước', P.map(function (v) { return v < 0 ? v : v * m; }), { id: 'tra', f: ['cuoc', '*', 'so'] });
+        add('vnd', 'Phí hoà mạng (đóng 1 lần)', F, { id: 'phi' });
+        add('vnd', 'TỔNG THANH TOÁN', P.map(function (v, i) { return v < 0 ? v : v * m + F[i]; }), { f: ['tra', '+', 'phi'], total: 1 });
+        if (m === 12) { add('sec', 'KHUYẾN MÃI'); gift(); }
+      } else {
+        add('vnd', 'Phí hoà mạng (đóng khi lắp xong)', F, { total: 1 });
+        if (k) { add('sec', 'KHUYẾN MÃI'); ftel(); }
       }
     }
     var now = today(), who = val(root, '.bgo-nguoi') || 'Đỗ Đức Thảo', tel = val(root, '.bgo-sdt') || '0933 000 870', mail = val(root, '.bgo-mail');
     var place = (val(root, '.bgo-diachi') ? val(root, '.bgo-diachi') + ', ' : '') + (st.ward ? st.ward + ', ' : '') + prov(st)[1];
     return {
-      cols: L.map(function (g) { return g.ten; }), rows: R, khach: val(root, '.bgo-khach') || 'Quý khách hàng', noi: place, ngay: dmy(now), tra: TEN[st.pay],
+      cols: L.map(function (g) { return g.ten; }), rows: R, khach: val(root, '.bgo-khach') || 'Quý khách hàng', noi: place, ngay: dmy(now), tra: many ? Object.keys(TEN).reverse().filter(function (t) { return st.pay.indexOf(t) >= 0; }).map(function (t) { return t === 'sau' ? 'Trả sau' : 'trả trước ' + t.slice(1) + ' tháng'; }).join(', ').replace(/^t/, 'T') : TEN[st.pay[0]],
       lienhe: 'Liên hệ: ' + who + '  |  Điện thoại/Zalo: ' + tel + (mail ? '  |  Email: ' + mail : ''),
       note: [
         'Giá áp dụng tại ' + (st.ward ? st.ward + ', ' : '') + prov(st)[1] + ', theo chính sách và khuyến mãi của FPT Telecom tại ngày báo giá.',
         'Thiết bị Wi-Fi do FPT Telecom trang bị cho mượn trong thời gian sử dụng dịch vụ. Miễn phí công lắp đặt.',
-        (m ? '' : 'Cước đóng trước ngày 12 hằng tháng. ') + 'Xuất hoá đơn VAT theo tên công ty hoặc cá nhân. Công ty đăng ký cần giấy phép kinh doanh và căn cước của người đứng tên.',
+        (st.pay.indexOf('sau') < 0 ? '' : 'Trả sau: cước đóng trước ngày 12 hằng tháng. ') + 'Xuất hoá đơn VAT theo tên công ty hoặc cá nhân. Công ty đăng ký cần giấy phép kinh doanh và căn cước của người đứng tên.',
         'Hợp đồng ký trực tiếp với FPT Telecom. Thanh toán qua ứng dụng Hi FPT hoặc mã QR có đơn vị nhận là FPT Telecom, không chuyển vào tài khoản cá nhân.'
       ],
       cuoi: 'Báo giá được tạo từ trang fptwifishop.vn vào ngày ' + dmy(now) + '. Liên hệ ' + who + ' – ' + tel + ' để được tư vấn chi tiết.'
@@ -155,7 +166,7 @@ __CHUNG__
       var lab = put(r, 1, x.label, { bold: true }), hi = lines(x.label, 27); lab.border = box; lab.fill = fill(x.total ? 'FFF0E5' : 'F2F6FA');
       x.cells.forEach(function (v, j) {
         var L = ws.getColumn(j + 2).letter, num = typeof v === 'number';
-        var c = put(r, j + 2, num && x.f ? { formula: L + at[x.f[0]] + x.f[1] + L + at[x.f[2]], result: v } : v, { bold: !!(x.bold || x.total), color: { argb: x.total ? 'FFC2410C' : 'FF000000' } }, 'center');
+        var c = put(r, j + 2, num && x.f ? { formula: L + at[x.f[0]] + x.f[1] + (x.f[2] ? L + at[x.f[2]] : ''), result: v } : v, { bold: !!(x.bold || x.total), color: { argb: x.total ? 'FFC2410C' : 'FF000000' } }, 'center');
         c.border = box;
         if (num) { c.numFmt = NF[x.k]; } else { hi = Math.max(hi, lines(v, cw - 3)); }
         if (x.total) { c.fill = fill('FFF0E5'); }
@@ -195,7 +206,7 @@ __CHUNG__
     var M = model(root, st), w = window.open('', '_blank');
     if (!w) { msg(root, 'Trình duyệt đang chặn cửa sổ in. Anh/chị cho phép mở cửa sổ rồi bấm lại.'); return; }
     msg(root, '');
-    w.document.write('<!doctype html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>' + esc(fname(M)) + '</title><style>@page{size:A4 ' + (M.cols.length > 2 ? 'landscape' : 'portrait') + ';margin:8mm}body{margin:0 auto;max-width:1040px;padding:12px;color:#1d1d1d;font:11px/1.35 Arial,sans-serif;-webkit-print-color-adjust:exact;print-color-adjust:exact}button{display:block;margin:0 auto 14px;padding:12px 24px;border:0;border-radius:8px;background:#c2410c;color:#fff;font:bold 16px Arial,sans-serif}@media print{button{display:none}body{padding:0}td{padding-top:3px!important;padding-bottom:3px!important}}</style></head><body><button type="button" onclick="window.print()">In / Lưu PDF</button>' + sheet(M) + '</body></html>');
+    w.document.write('<!doctype html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>' + esc(fname(M)) + '</title><style>@page{size:A4 ' + (M.cols.length > 2 ? 'landscape' : 'portrait') + ';margin:8mm}body{margin:0 auto;max-width:1040px;padding:12px;color:#1d1d1d;font:11px/1.35 Arial,sans-serif;-webkit-print-color-adjust:exact;print-color-adjust:exact}button{display:block;margin:0 auto 14px;padding:12px 24px;border:0;border-radius:8px;background:#c2410c;color:#fff;font:bold 16px Arial,sans-serif}@media print{button{display:none}body{padding:0;zoom:' + (M.rows.length > 20 ? .82 : (M.rows.length > 15 ? .9 : 1)) + '}td{padding-top:3px!important;padding-bottom:3px!important}}</style></head><body><button type="button" onclick="window.print()">In / Lưu PDF</button>' + sheet(M) + '</body></html>');
     w.document.close();
     setTimeout(function () { try { w.focus(); w.print(); } catch (e) { } }, 400);
   }
@@ -214,7 +225,7 @@ __PICK__
     html(q(root, '.bgo__regions'), opts(p[3].map(function (r, i) { return [String(i), r[0]]; }), 'vung', String(st.r)));
     show(q(root, '.bgo__regions'), p[3].length > 1);
     show(q(root, '.bgo__hint'), !st.ward);
-    html(q(root, '.bgo-pay-list'), opts(Object.keys(TEN).map(function (k) { return [k, TEN[k]]; }), 'tra', st.pay));
+    html(q(root, '.bgo-pay-list'), Object.keys(TEN).map(function (k) { var on = st.pay.indexOf(k) >= 0; return '<button type="button" class="bgo__opt' + (on ? ' bgo__opt--js-on' : '') + '" data-tra="' + k + '" aria-pressed="' + on + '">' + (on ? '✓ ' : '') + TEN[k] + '</button>'; }).join(''));
     var ds = D.dong.filter(function (d) { return sold(st, d[0]).length; });
     if (!ds.some(function (d) { return d[0] === st.d; })) { st.d = 'dn'; }
     html(q(root, '.bgo-dong-list'), opts(ds.map(function (d) { return [d[0], d[1]]; }), 'dong', st.d));
@@ -223,20 +234,20 @@ __PICK__
       var on = st.sel.indexOf(g.ma) >= 0, v = price(st, g);
       return '<button type="button" class="bgo__pack' + (on ? ' bgo__pack--js-on' : (full ? ' bgo__pack--js-full' : '')) + '" data-goi="' + esc(g.ma) + '" aria-pressed="' + on + '"><span class="bgo__pack-name">' + (on ? '✓ ' : '') + esc(g.ten) + '</span>' + esc(g.tocdo) + '<span class="bgo__pack-price">' + (v < 0 ? 'Chọn phường' : fmt(v) + '/tháng') + '</span></button>';
     }).join(''));
-    show(q(root, '.bgo__check'), st.pay === 't12' && picked(st).some(function (g) { return g.cam; }));
+    show(q(root, '.bgo__check'), st.pay.indexOf('t12') >= 0 && picked(st).some(function (g) { return g.cam; }));
     show(q(root, '.bgo-max'), false);
     view(root, st);
   }
   function save(root, st) {
     if (isEdit(root) || !window.URL || !history.replaceState) { return; }
-    var u = new URL(location.href), o = { tinh: prov(st)[0], vung: st.ws || st.r < 0 ? '' : String(st.r), phuong: st.ws, goi: picked(st).map(function (g) { return slug(g.ma); }).join('.'), tra: st.pay };
+    var u = new URL(location.href), o = { tinh: prov(st)[0], vung: st.ws || st.r < 0 ? '' : String(st.r), phuong: st.ws, goi: picked(st).map(function (g) { return slug(g.ma); }).join('.'), tra: st.pay.join('.') };
     Object.keys(o).forEach(function (k) { if (o[k]) { u.searchParams.set(k, o[k]); } else { u.searchParams.delete(k); } });
     history.replaceState(null, '', u.toString());
   }
   function shut(root, keep) { root.querySelectorAll('.bgo__picker').forEach(function (d) { if (d !== keep) { d.open = false; } }); }
   function start(root) {
     if (S.has(root)) { return; }
-    var st = { d: 'dn', sel: ['Super 300 BIZ', 'LUX 500', 'LUX 800'], pay: 't12', qua: false, wards: null }, WHO = ['.bgo-nguoi', '.bgo-sdt', '.bgo-mail'];
+    var st = { d: 'dn', sel: ['Super 300 BIZ', 'LUX 500', 'LUX 800'], pay: ['t12'], qua: false, wards: null }, WHO = ['.bgo-nguoi', '.bgo-sdt', '.bgo-mail'];
     shut(root);
     setProv(root, st, 0, 0);
     try { var o = JSON.parse(localStorage.getItem(KEY) || 'null'); if (o && !isEdit(root)) { WHO.forEach(function (c, i) { if (typeof o[i] === 'string') { q(root, c).value = o[i]; } }); } } catch (e) { }
@@ -247,7 +258,7 @@ __PICK__
         if (b.classList.contains('bgo-excel')) { doExcel(root, st); return; }
         if (b.classList.contains('bgo-print')) { doPrint(root, st); return; }
         if (a('vung')) { setRegion(st, +a('vung')); }
-        else if (a('tra')) { st.pay = a('tra'); }
+        else if (a('tra')) { var pi = st.pay.indexOf(a('tra')); if (pi < 0) { st.pay.push(a('tra')); } else if (st.pay.length > 1) { st.pay.splice(pi, 1); } }
         else if (a('dong')) { st.d = a('dong'); }
         else if (a('goi')) {
           var i = st.sel.indexOf(a('goi'));
@@ -303,7 +314,8 @@ __PICK__
     D.p.forEach(function (p, i) { if (p[0] === u.get('tinh')) { setProv(root, st, i, u.get('vung') ? +u.get('vung') : -1); } });
     var gs = (u.get('goi') || '').split('.'), l = D.goi.filter(function (g) { return gs.indexOf(slug(g.ma)) >= 0; }).slice(0, MAX);
     if (l.length) { st.sel = l.map(function (g) { return g.ma; }); st.d = l[0].d; }
-    if (Object.prototype.hasOwnProperty.call(TEN, u.get('tra'))) { st.pay = u.get('tra'); }
+    var ts = (u.get('tra') || '').split('.'), tl = Object.keys(TEN).filter(function (t) { return ts.indexOf(t) >= 0; });
+    if (tl.length) { st.pay = tl; }
     render(root, st);
     if (ph) { needWards(root, st).then(function (ok) { if (ok && !st.ward) { setWard(st, ph); render(root, st); } }); }
   }
