@@ -66,7 +66,7 @@ Trạng thái: ✅ đã thử · 👁 mới đọc giao diện, chưa chạy · 
 ## Trang /cong-tac-vien (22/12)
 - Mức hoa hồng, điều kiện: đối chiếu fpt.vn/doi-tac (Internet 300k, Combo 400k, FPT Play 100k; tối thiểu chi trả 200k; duyệt tối đa 48 giờ làm việc). Camera lẻ KHÔNG ghi số: fpt.vn tự ghi lệch (170k và 10% giá trị đơn).
 - ✅ 22/12: cop13 thêm dòng FPT Play, cop12 thêm 1 câu hỏi + mức tối thiểu, cop9 bước 2; footer chung cop290 gán `landing-84200`; schema `head/cong-tac-vien.html` (sinh bằng `python3 tools/build-ctv-head.py`).
-- ✅ 22/12 (Thao duyệt) bài /tuyen-cong-tac-vien-kinh-doanh-fpt-toan-quoc: "3–15 triệu/tháng" → hoa hồng 300.000đ/400.000đ mỗi đơn (cả schema), bỏ 5 sao "200+ đánh giá", nút → /cong-tac-vien. Bài -hcm, -dong-nai, -binh-duong 301 về bài này + gỡ 2 sitemap (`__smBak_<id>_22_12_ctv`, HTML cũ `__gopBak_<slug>`, bài gốc `__ctvBaiGoc_247582_22_12`). JobPosting trong bài hết hạn 31/12/2026.
+- ✅ 22/12 (Thao duyệt) bài /tuyen-cong-tac-vien-kinh-doanh-fpt-toan-quoc: "3–15 triệu/tháng" → hoa hồng 300.000đ/400.000đ mỗi đơn (cả schema), bỏ 5 sao "200+ đánh giá", nút → /cong-tac-vien. Bài -hcm, -dong-nai, -binh-duong 301 về bài này + gỡ 2 sitemap (`__smBak_<id>_22_12_ctv`, HTML cũ `__gopBak_<slug>`, bài gốc `__ctvBaiGoc_247582_22_12`). JobPosting trong bài đã gia hạn đến 30/06/2027 (Thao duyệt 22/12), gần hạn thì hỏi Thao gia hạn tiếp.
 - Footer cũ cop14 (1076997) GỐC ở trang này và dùng chung 7 trang landing khác → chỉ ẩn bằng CSS trong Mã Code Riêng, ĐỪNG xoá.
 - Bản cũ: localStorage `__ctvBak_22_12`, `__share1192274_22_12_ctv` trên trình duyệt trong app.
 - `__edit` nhiều module liền 1 lượt bị lẫn code (cop13 sang cop12) → mỗi module 1 lần tải trình sửa rồi `__save`.
