@@ -264,5 +264,29 @@
     "keyword": "tổng đài fpt",
     "url": "/tong-dai-fpt-so-dien-thoai-ho-tro-1900-nhanh-nhat",
     "status": "Đã đăng 21/12/2026 (id 236556). Thêm phím 2 báo hỏng/bảo trì"
+  },
+  {
+    "file": "huong-dan-sua-loi-mang-fpt-hieu-qua-tai-nha.html",
+    "title": "Mạng FPT bị lỗi, mất kết nối: nguyên nhân và cách sửa",
+    "desc": "Mạng FPT bị lỗi, yếu, rớt liên tục hay lỗi cáp quang? Xem dấu hiệu để biết lỗi ở đâu, cách tự sửa tại nhà và cách báo hỏng FPT, bảo trì không mất phí.",
+    "keyword": "mạng fpt bị lỗi",
+    "url": "/huong-dan-sua-loi-mang-fpt-hieu-qua-tai-nha",
+    "status": "Claude viết, chưa đăng"
+  },
+  {
+    "file": "doi-mat-khau-wifi-fpt.html",
+    "title": "Cách đổi mật khẩu WiFi FPT trên điện thoại, máy tính",
+    "desc": "Cách đổi mật khẩu WiFi FPT tại nhà bằng app Hi FPT trên điện thoại hoặc qua 192.168.1.1 trên máy tính, kèm cách xử lý khi đổi xong không vào được mạng.",
+    "keyword": "đổi mật khẩu wifi fpt",
+    "url": "/doi-mat-khau-wifi-fpt",
+    "status": "Claude viết, chưa đăng"
+  },
+  {
+    "file": "huong-dan-do-speedtest-fpt-chuan-do-dung-khong-sai-lech.html",
+    "title": "Speedtest FPT: cách đo tốc độ mạng FPT và đọc kết quả",
+    "desc": "Speedtest FPT cho kết quả thấp hơn gói cước? Xem cách test mạng FPT đúng bằng dây LAN và WiFi, đọc Download, Upload, Ping và biết khi nào cần báo kỹ thuật.",
+    "keyword": "speedtest fpt",
+    "url": "/huong-dan-do-speedtest-fpt-chuan-do-dung-khong-sai-lech",
+    "status": "Claude viết, chưa đăng"
   }
 ]
