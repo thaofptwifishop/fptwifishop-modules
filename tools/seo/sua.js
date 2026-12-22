@@ -6,7 +6,7 @@
    Muc: link = link trong bai tro toi trang da 301 -> doi thang ve trang dich (ca trong schema)
         lienquan = bai/san pham lien quan da 301 -> doi sang bai dich, dich khong phai bai thi bo
         mota = mo ta >170 ky tu hoac dinh the HTML -> chu thuan, cat o cuoi cau <=165
-        anh = thieu anh dai dien -> anh dau tien trong bai mo duoc
+        anh = thieu anh dai dien (rong, #, null) -> anh dau tien trong bai mo duoc, khong co thi anh chung
         alt = anh thieu ALT -> tieu de muc gan nhat
    Bang 301 doc thang tu /Light1Redirect/ManageRedirect. Bai nguon da 301 thi bo qua. */
 (function(){
@@ -16,7 +16,11 @@ var txt=function(h){return DP('<div>'+h+'</div>').body.textContent.replace(/\s+/
 var esc=function(s){return s.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')},att=function(s){return s.replace(/&/g,'&amp;').replace(/"/g,'&quot;').replace(/</g,'&lt;')};
 var slug=function(h){return String(h||'').trim().replace(/^https?:\/\/(www\.)?fptwifishop\.vn/i,'').replace(/^\/+|\/+$/g,'')};
 /* anh khong nen lam dai dien (banner goi ngung ban, anh mau, anh chup man hinh tuyen dung) */
-W.anhBo=/6915e660eff1binternet-giga|\/Album\/01\/|5\.10\.57|noimage|Post 5/i;
+W.anhBo=/6915e660eff1binternet-giga|\/Album\/01\/|5\.10\.57|noimage|Post 5|Screenshot|HI FPT\.PNG/i;
+/* bai khong co anh nao: anh chung (rong thi og:image hong: chi con ten mien) */
+W.anhChung='Files/224/lap-mang-fpt-telecom.jpg';
+/* mo ta viet tay, uu tien hon cat tu dong: {'<slug>':'<mo ta>'} – gan truoc khi goi thu() */
+W.tay={};
 W.map301=async function(){var m={};DP(await html('/Light1Redirect/ManageRedirect')).querySelectorAll('tr').forEach(function(r){var a=r.querySelectorAll('a[href]');if(a.length<2)return;var x=slug(a[0].getAttribute('href')),y=slug(a[1].getAttribute('href'));if(x&&x!==y)m[x]=y});
   for(var k in m){var n=0;while(m[m[k]]!==undefined&&n++<5)m[k]=m[m[k]]}return m};
 W.cat=function(s){s=txt(s);if(s.length<=170)return s;var c=s.match(/[^.!?]+(?:[.!?]+(?=\s|$)|[.!?](?=\S)[^.!?]*)*[.!?]*\s*/g)||[s],o='';for(var x of c){if((o+x).trim().length>165)break;o+=x}o=o.trim();if(o.length>=90)return o;
@@ -37,8 +41,8 @@ W.thu=async function(muc){
     if(s!==(o.sub||''))n.sub=s;
     if(co('lienquan')&&o.productRelateID){var cu=o.productRelateID.split(',').filter(Boolean),mo=[];cu.forEach(function(x){var u=idUrl[x];if(u!==undefined&&M[u]!==undefined)x=byUrl[M[u]];if(x&&x!==id&&mo.indexOf(x)<0)mo.push(x)});
       if(mo.join()!==cu.join()){n.productRelateID=mo.length?','+mo.join()+',':'';ghi('lienquan',o,cu.length,mo.length)}}
-    if(co('mota')&&o.metaDes&&(o.metaDes.trim().length>170||/<\w/.test(o.metaDes))){var d=W.cat(o.metaDes);if(d&&d!==o.metaDes){n.metaDes=d;ghi('mota',o,o.metaDes.length,d.length+' '+d)}}
-    if(co('anh')&&(!o.img||/^null$|noimage/i.test(o.img))){for(var x of [...s.matchAll(/<img\b[^>]*?\ssrc\s*=\s*["']([^"']+)["']/gi)].map(function(x){return x[1]})){x=x.replace(/^https?:\/\/(www\.)?fptwifishop\.vn/i,'').replace(/^\/+/,'/').replace(/&amp;/g,'&');if(!/^\/Files\//i.test(x)||W.anhBo.test(x))continue;if(st[x]===undefined)st[x]=(await fetch(x,{method:'HEAD'})).status;if(st[x]===200){n.img=x;break}}ghi('anh',o,'',n.img||'KHONG CO ANH')}
+    if(co('mota')&&o.metaDes&&(W.tay[o.url]||o.metaDes.trim().length>170||/<\w/.test(o.metaDes))){var d=W.cat(o.metaDes);if(W.tay[o.url])d=W.tay[o.url];if(d&&d!==o.metaDes){n.metaDes=d;ghi('mota',o,o.metaDes.length,d.length+' '+d)}}
+    if(co('anh')&&(!/^\/?Files\//i.test(o.img||'')||/noimage/i.test(o.img))){for(var x of [...s.matchAll(/<img\b[^>]*?\ssrc\s*=\s*["']([^"']+)["']/gi)].map(function(x){return x[1]})){x=x.replace(/^https?:\/\/(www\.)?fptwifishop\.vn/i,'').replace(/^\/+/,'/').replace(/&amp;/g,'&');if(!/^\/Files\//i.test(x)||W.anhBo.test(x))continue;if(st[x]===undefined)st[x]=(await fetch(x,{method:'HEAD'})).status;if(st[x]===200){n.img=x.slice(1);break}}if(!n.img)n.img=W.anhChung;ghi('anh',o,'',n.img)}
     if(Object.keys(n).some(function(k){return n[k]!==o[k]}))__dc.moi[id]=n;
   }
   var t={bai:Object.keys(__dc.moi).length};for(var k in L)t[k]=L[k].length;return t};
