@@ -144,7 +144,5 @@ ld = {'@context': 'https://schema.org', '@graph': [
   'offers': [{'@type': 'Offer', 'name': NAME[k], 'price': str(v), 'priceCurrency': 'VND', 'url': U} for k, v in P.items()]},
  {'@type': 'BreadcrumbList', 'itemListElement': [{'@type': 'ListItem', 'position': i, 'name': n, 'item': u} for i, (n, u) in enumerate([('Trang chủ', S), ('WiFi 7 FPT', U)], 1)]},
  {'@type': 'FAQPage', '@id': U + '#faq', 'mainEntity': [{'@type': 'Question', 'name': q, 'acceptedAnswer': {'@type': 'Answer', 'text': x}} for q, x in FAQ]}]}
-# old modules kept hidden (wrong speeds, free-box text); drop this line once Thao approves deleting them
-OLD = '<style>' + ''.join('section[data-id="%s"][data-id]{display:none}' % i for i in (565025, 565028, 565038, 565049, 565041, 565045, 565047, 565048)) + '</style>\n'
-wr('head/wifi-7-fpt-speedx.html', OLD + '<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False) + '</script>\n')
+wr('head/wifi-7-fpt-speedx.html', '<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False) + '</script>\n')
 print(len(TIT), TIT); print(len(DES), DES)
