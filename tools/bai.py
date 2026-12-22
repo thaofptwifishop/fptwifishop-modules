@@ -248,8 +248,8 @@ def anh(txt):
     if re.search(r'\d{2,3}[.,]\d{3}\s*đ|giảm\s*\d+\s*%', '\n'.join(l), re.I):
         sys.exit('khong dua gia / khuyen mai vao anh (gia doi thi anh sai)')
     sha = run('git', 'rev-parse', 'origin/main').stdout.strip()
-    print('LIGHT (form Sua 1 bai dang mo, KHONG bam Cap nhat khi dang ve):')
-    print("eval(await (await fetch('%s%s/tools/light-tools.js')).text()); await __anhTao(%s,%s)" % (
+    print('LIGHT (tab ManageProduct?type=blog, tu doi va mo bai nhap /nhap-tao-anh; bao tiep trang tai lai thi chay lai):')
+    print("eval(await (await fetch('%s%s/tools/light-tools.js')).text()); await __anhNhap(%s,%s)" % (
         REPO, sha, json.dumps(l[1:], ensure_ascii=False), json.dumps(l[0], ensure_ascii=False)))
     print('Roi: await __anhCho()   (lap den khi xong:true) -> xem anh -> bai.py sua: @n= ![alt](src WxH)')
 
