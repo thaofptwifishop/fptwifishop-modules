@@ -43,7 +43,7 @@ Gắn thư mục Mac: "viet bai tin tuc" (lưu bản HTML mỗi bài + file tả
 - Bài hướng dẫn modem/AP (/huong-dan-su-dung-…: AX3000CV2, AX3000HV2, AX3000AZ, AX8000C, AC1200…) — Thao 22/12: để SAU; khi sửa phải GIỮ TOÀN BỘ nội dung, các bước hướng dẫn và ảnh, không rút gọn theo giới hạn 1.500 chữ
 - ✅ 22/12 Viết lại /camera-fpt-offline-cach-xu-ly-nhanh-tai-binh-duong (id 240826, từ khoá "camera FPT bị ngoại tuyến" + "cách reset camera FPT", giữ 2 ảnh cũ + 1 ảnh từ bài gộp). Gộp 301 + gỡ sitemap: /camera-fpt-offline-upload-yeu-… (blog-241168), /camera-yeu-du-do-toc-do-… (blog-241359); HTML cũ: localStorage `__gopBak_<slug>` + Mac `tam/gop-22-12/`; sitemap cũ `__smBak_<id>_22_12_camera`. Khoảng 12/01/2027 so Search Console trước/sau
 - ⏳ Bài camera ngoại tuyến: bản sửa theo fpt.vn (reset 6 giây, vị trí nút, đèn báo) đã có trong repo, CHƯA dán lại lên Light
-- ⏳ Cột phải cop1168 (1209583): repo đã đổi link camera sang bài chính, CHƯA dán được lên Light (22/12 hết phiên đăng nhập). Mở EditViewLight?url=tong-dai-fpt-lam-viec-may-gio → `__sel('cop1168')` → `__ghPut('cop1168','modules/tin-tuc/cot-bai-viet_copN.html',SHA)`. Link cũ vẫn chạy nhờ 301
+- ⏳ Cột phải cop1168 (1209583): repo đã đổi link camera sang bài chính, CHƯA dán được lên Light (22/12 chiều: đã đăng nhập, nhưng trình duyệt app Claude báo "Scripts are off on this page" nên `__baiDang`/`__ghPut` không chạy được; bài camera ở dòng trên cũng kẹt vì lý do này). Mở EditViewLight?url=tong-dai-fpt-lam-viec-may-gio → `__sel('cop1168')` → `__ghPut('cop1168','modules/tin-tuc/cot-bai-viet_copN.html',SHA)`. Link cũ vẫn chạy nhờ 301
 - Sự thật camera (Thao 22/12): xem bằng app FPT Life; nút reset dòng cũ ở mặt lưng hoặc cạnh nút nguồn (Play 4: dưới cụm mắt; IQ4S: dưới nắp cao su mặt dưới; giữ 6 giây — fpt.vn/tin-tuc/cach-reset-camera-fpt-15854.html); reset không mất video Cloud; lỗi hay gặp: rớt mạng, lỏng nguồn, mất sóng 2.4GHz, đổi tên/mật khẩu WiFi, camera hỏng
 - Dự bị viết lại: /wifi-the-la-gi-vi-sao-nguoi-thue-tro-nen-lap-mang-rieng-tu-fpt
 - Thao tự yêu cầu index trong Search Console: khoảng 5 phút là Google index
@@ -58,6 +58,7 @@ Gắn thư mục Mac: "viet bai tin tuc" (lưu bản HTML mỗi bài + file tả
 - Sự thật (Thao 22/12): V.VIP 1 130.000đ, V.VIP 2 160.000đ; hết quà tặng 1 tháng Ngoại hạng Anh; xem lại được cả trận.
 - ✅ 22/12 Viết lại /xem-ngoai-hang-anh-tren-k-plus (id 244763, từ khoá "FPT Play K+", bỏ 4 ảnh Combo Thể Thao cũ, Thao duyệt; có 3 ảnh Light 22/12; link ngược từ danh-sach-kenh, huong-dan-xem-ngoai-hang-anh). `trang.py kiem "FPT Play K+"` từng bỏ sót trang này vì slug ghi "k-plus". Khoảng 12/01/2027 so Search Console trước/sau.
 - Sự thật (Thao 22/12): quán cà phê dùng được gói Ngoại hạng Anh của FPT để chiếu cho khách; quán lớn nên đăng ký 2 đường Internet, 1 đường dành riêng cho tivi. K+ ngừng phát sóng từ 1/1/2026.
+- ⏳ Viết lại /xem-ngoai-hang-anh-tren-dien-thoai: đã xem Search Console + top, đã gửi Thao dàn ý 22/12, CHỜ Thao trả lời rồi mới viết. Đề xuất gộp 301 /cach-xem-lai-ngoai-hang-anh-tren-dien-thoai-fpt-play về bài này (chờ duyệt).
 - Đề tài còn trống: "tải fpt play" (720), modem G97RG6M, AC1000C, G97RG3 (chưa có bài).
 
 ## Đề tài chờ chọn (từ truy vấn khách cũ ở Ads)
