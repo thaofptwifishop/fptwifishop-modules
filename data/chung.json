@@ -2,6 +2,9 @@
  "_nguon": "Thao chốt — templates/tinh/HOI_TINH.md (Mặc định) + tin-tuc/QUY_TAC.md. Sửa sự thật ở đây trước, rồi mới sửa trang/bài.",
  "phi_hoa_mang": 300000,
  "phi_hoa_mang_wifi7": 750000,
+ "phi_hoa_mang_doanh_nghiep": 400000,
+ "ngay_dong_cuoc": "Thao 22/12/2026: cước trả sau đóng trước ngày 12 hằng tháng (cả tháng đầu và các tháng sau)",
+ "tra_truoc_12t_moi_goi": "Thao 22/12/2026: F-Game, Wi-Fi 7 trả trước 12 tháng cũng tặng 1 tháng cước; phí hoà mạng Wi-Fi 7 thanh toán online cũng giảm 50K",
  "cong_lap": "miễn phí",
  "dat_coc": "không đặt cọc, cước trả sau theo tháng",
  "hotline": {
@@ -66,18 +69,20 @@
    "mau": "ph[íi]\\s+ho[àa]\\s*m[ạa]ng[^.<\\n\\d]{0,30}?(\\d{1,3}(?:[.,]\\d{3})+|\\d{2,3}\\s?[kK])",
    "dung_so": [
     300000,
+    400000,
     750000
    ],
-   "dung": "300.000đ (Wi-Fi 7: 750.000đ)"
+   "dung": "300.000đ (doanh nghiệp: 400.000đ, Wi-Fi 7: 750.000đ)"
   },
   {
    "ten": "Phí hoà mạng",
    "mau": "(\\d{1,3}(?:[.,]\\d{3})+|\\d{2,3}\\s?[kK])\\s?đ?\\s*(?:tiền\\s+|phí\\s+)?ho[àa]\\s*m[ạa]ng",
    "dung_so": [
     300000,
+    400000,
     750000
    ],
-   "dung": "300.000đ (Wi-Fi 7: 750.000đ)"
+   "dung": "300.000đ (doanh nghiệp: 400.000đ, Wi-Fi 7: 750.000đ)"
   },
   {
    "ten": "Ưu đãi tặng camera",

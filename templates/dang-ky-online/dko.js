@@ -60,7 +60,7 @@ __CHUNG__
       var due = new Date(on.getFullYear(), on.getMonth() + 1, 12), first = Math.round(cut * n / last.getDate() / 1000) * 1000;
       steps = step('Ngày lắp xong (' + dmy(on) + ')', 'Đóng phí hoà mạng ' + fmt(phi) + ', chưa đóng cước.')
         + step('Trước ngày ' + dmy(due), 'Đóng cước tháng đầu khoảng <strong>' + fmt(first) + '</strong>, tính ' + n + ' ngày dùng từ ' + dmy(on) + ' đến ' + dmy(last) + '.')
-        + step('Các tháng sau', k ? 'Cước ' + fmt(cut) + '/tháng trong ' + k.th + ' tháng đầu, sau đó ' + fmt(v) + '/tháng.' : 'Cước ' + fmt(v) + '/tháng.');
+        + step('Trước ngày 12 hằng tháng', k ? 'Đóng cước ' + fmt(cut) + '/tháng trong ' + k.th + ' tháng đầu, sau đó ' + fmt(v) + '/tháng.' : 'Các tháng tiếp theo đóng cước ' + fmt(v) + '/tháng.');
     } else {
       var m = st.pay === 't12' ? 12 : 6, gift = m === 12 && !d.khong_qua;
       total = phi + v * m;
@@ -70,7 +70,7 @@ __CHUNG__
       rows += row('Đóng khi lắp xong', fmt(total), 'total');
       steps = step('Ngày lắp xong (' + dmy(on) + ')', 'Đóng ' + fmt(total) + ', gồm phí hoà mạng và ' + m + ' tháng cước.')
         + step((gift ? 13 : m) + ' tháng tiếp theo', 'Không phải đóng cước hằng tháng.')
-        + step('Hết thời gian trả trước', 'Nhân viên FPT hướng dẫn kỳ đóng tiếp theo, cước gói là ' + fmt(v) + '/tháng.');
+        + step('Hết thời gian trả trước', 'Đóng cước ' + fmt(v) + '/tháng, trước ngày 12 hằng tháng.');
     }
     sum = fmt(v) + '/tháng | ' + TEN[st.pay] + ' | Đóng khi lắp xong: ' + fmt(total) + (k && st.pay === 'sau' ? ' | ' + k.ma + ' giảm ' + k.pt + '% ' + k.th + ' tháng' : '');
     return { rows: rows, steps: steps, sum: sum };

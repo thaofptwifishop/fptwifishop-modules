@@ -34,6 +34,7 @@ DATA = {'dong': C['dong'], 'dv': C['dich_vu'], 'goi': C['goi'], 'tb': C['thiet_b
         'p': [[d['slug'], d['ten'], d['mac_dinh'], [[v['nhan'], v['ten'], v['nhom'], v['gia']] for v in d.get('vung') or []], d.get('vung_mac_dinh', 0) if d.get('vung') else -1] for d in TINH],
         'g': {d['slug']: {n: [price(d, n, g['ma']) for g in C['goi']] for n in d['nhom']} for d in TINH}}
 assert next(x for x in C['dong'] if x['id'] == 'wifi7')['phi'] == chung['phi_hoa_mang_wifi7']
+assert next(x for x in C['dong'] if x['id'] == 'dn')['phi'] == chung['phi_hoa_mang_doanh_nghiep']
 dls = rd('templates/tinh/dls.js'); share = dls[dls.index('  var TYPE'):dls.index('  function loadData')].replace('form-cop7', 'dko').rstrip('\n')
 sha = rd('data/phuong.sha').strip(); assert re.fullmatch('[0-9a-f]{40}', sha)
 J = rd(T + 'dko.js').replace('__DATA__', js(DATA)).replace('__PHUONG__', 'thaofptwifishop/fptwifishop-modules@%s/data/phuong/' % sha).replace('__CHUNG__', share)

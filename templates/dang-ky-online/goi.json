@@ -6,7 +6,7 @@
   {"id": "meta", "ten": "META", "tag": "1 Gbps 2 chiều"},
   {"id": "fgame", "ten": "F-GAME", "tag": "Chơi game"},
   {"id": "wifi7", "ten": "Wi-Fi 7", "tag": "SpeedX", "phi": 750000},
-  {"id": "dn", "ten": "Doanh nghiệp", "tag": "Văn phòng", "khong_qua": 1}
+  {"id": "dn", "ten": "Doanh nghiệp", "tag": "Văn phòng", "phi": 400000, "khong_qua": 1}
  ],
  "dich_vu": {"net": "Chỉ Internet", "tv": "Internet + FPT Play V.VIP", "tri": "Internet + FPT Play + Camera"},
  "goi": [
