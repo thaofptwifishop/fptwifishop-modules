@@ -1,0 +1,547 @@
+<input type="hidden" class="display-none preventedit" data-ws1light1class="w1-freecustom-copN">
+<style>
+.w1-freecustom-copN .bgo{position:relative;z-index:1;width:100%;padding:4rem 0 5.6rem;background:#f3f5fb;color:#1f2a44}
+.w1-freecustom-copN .bgo__container{max-width:120rem;margin:0 auto;padding-left:1.6rem;padding-right:1.6rem;box-sizing:border-box}
+.w1-freecustom-copN .bgo__title{margin:0 0 .8rem;color:#1d1d1d;font-size:3.2rem;font-weight:700;line-height:1.3;text-align:center}
+.w1-freecustom-copN .bgo__desc{max-width:76rem;margin:0 auto 2.4rem;color:#4b5563;font-size:1.6rem;line-height:1.6;text-align:center}
+.w1-freecustom-copN .bgo__label{margin:2rem 0 1rem;color:#1d1d1d;font-size:1.6rem;font-weight:700;line-height:1.4}
+.w1-freecustom-copN .bgo__label--first{margin-top:0}
+.w1-freecustom-copN .bgo__pickers{display:flex;flex-wrap:wrap;justify-content:space-between}
+.w1-freecustom-copN .bgo__picker{position:relative;width:calc(50% - .6rem)}
+.w1-freecustom-copN .bgo__head{display:flex;align-items:center;justify-content:space-between;min-height:4.8rem;padding:.8rem 1.4rem;border:.15rem solid #c2410c;border-radius:1rem;background:#fff;color:#1d1d1d;font-size:1.5rem;font-weight:700;line-height:1.35;cursor:pointer;list-style:none;box-sizing:border-box}
+.w1-freecustom-copN .bgo__cur{min-width:0;overflow-wrap:anywhere}
+.w1-freecustom-copN .bgo__arrow{width:.8rem;min-width:.8rem;height:.8rem;margin:0 .3rem .4rem 1rem;border-right:.2rem solid #c2410c;border-bottom:.2rem solid #c2410c;transform:rotate(45deg)}
+.w1-freecustom-copN .bgo__box{position:absolute;z-index:2;top:100%;left:0;width:100%;margin-top:.4rem;padding:1rem;border:.1rem solid #e3e6ee;border-radius:1rem;background:#fff;box-shadow:0 .8rem 2.4rem rgba(30,50,120,.18);box-sizing:border-box}
+.w1-freecustom-copN .bgo__search{display:block;width:100%;height:4.4rem;padding:0 1.2rem;border:.1rem solid #cfd5e3;border-radius:.8rem;background:#fff;color:#1d1d1d;font-family:inherit;font-size:1.6rem;box-sizing:border-box}
+.w1-freecustom-copN .bgo__wards{max-height:28rem;margin:.6rem 0 0;padding:0;overflow-y:auto;list-style:none}
+.w1-freecustom-copN .bgo__ward{margin:0;padding:.9rem 1rem;border-radius:.6rem;color:#1d1d1d;font-size:1.5rem;line-height:1.4;cursor:pointer;list-style:none}
+.w1-freecustom-copN .bgo__ward:hover{background:#fff1e6}
+.w1-freecustom-copN .bgo__ward--none{cursor:default}
+.w1-freecustom-copN .bgo__ward-old{display:block;margin-top:.2rem;color:#5b6475;font-size:1.25rem}
+.w1-freecustom-copN .bgo__ward-link{color:#c2410c;font-weight:700;text-decoration:underline}
+.w1-freecustom-copN .bgo__regions{display:flex;flex-wrap:wrap;margin:1rem -.4rem 0}
+.w1-freecustom-copN .bgo__hint{margin:1rem 0 0;padding:1rem 1.2rem;border-radius:.8rem;background:#fff7f0;color:#7c2d12;font-size:1.4rem;line-height:1.5}
+.w1-freecustom-copN .bgo__opts{display:flex;flex-wrap:wrap;margin:0 -.4rem}
+.w1-freecustom-copN .bgo__opt{margin:0 .4rem .8rem;padding:.9rem 1.5rem;border:.15rem solid #cfd5e3;border-radius:10rem;background:#fff;color:#1d1d1d;font-family:inherit;font-size:1.5rem;font-weight:600;line-height:1.35;cursor:pointer}
+.w1-freecustom-copN .bgo__opt--js-on{border-color:#c2410c;background:#c2410c;color:#fff}
+.w1-freecustom-copN .bgo__sub{margin:.2rem 0 0;color:#5b6475;font-size:1.35rem;line-height:1.5}
+.w1-freecustom-copN .bgo__input{display:block;width:100%;height:4.8rem;padding:0 1.4rem;border:.15rem solid #cfd5e3;border-radius:1rem;background:#fff;color:#1d1d1d;font-family:inherit;font-size:1.6rem;box-sizing:border-box}
+.w1-freecustom-copN .bgo__input:focus{border-color:#c2410c;outline:none}
+.w1-freecustom-copN .bgo__links{display:flex;flex-wrap:wrap;justify-content:space-between;margin-top:1rem}
+.w1-freecustom-copN .bgo__link{display:flex;align-items:center;justify-content:center;width:calc(50% - .5rem);min-height:4.8rem;padding:.6rem;border:.15rem solid #c2410c;border-radius:1rem;background:#fff;color:#c2410c;font-size:1.5rem;font-weight:700;text-align:center;text-decoration:none;box-sizing:border-box}
+.w1-freecustom-copN .bgo__link--zalo{border-color:#2a52c9;color:#2a52c9}
+.w1-freecustom-copN .bgo__off--js{display:none}
+.w1-freecustom-copN .bgo__main{display:flex;flex-wrap:wrap;align-items:flex-start;justify-content:space-between}
+.w1-freecustom-copN .bgo__card{width:calc(42% - 1rem);padding:2.4rem;border-radius:1.6rem;background:#fff;box-shadow:0 .6rem 1.8rem rgba(30,50,120,.08);box-sizing:border-box}
+.w1-freecustom-copN .bgo__card--view{width:calc(58% - 1rem)}
+.w1-freecustom-copN .bgo__row{margin:0 0 1rem}
+.w1-freecustom-copN .bgo__cap{display:block;margin:0 0 .4rem;color:#4b5563;font-size:1.4rem;line-height:1.4}
+.w1-freecustom-copN .bgo__packs{display:flex;flex-wrap:wrap;margin:0 -.4rem}
+.w1-freecustom-copN .bgo__pack{width:calc(50% - .8rem);margin:0 .4rem .8rem;padding:1.1rem 1.2rem;border:.15rem solid #cfd5e3;border-radius:1.2rem;background:#fff;color:#4b5563;font-family:inherit;font-size:1.35rem;line-height:1.45;text-align:left;cursor:pointer}
+.w1-freecustom-copN .bgo__pack--js-on{border-color:#c2410c;background:#fff7f0;box-shadow:0 0 0 .15rem #c2410c}
+.w1-freecustom-copN .bgo__pack--js-full{opacity:.5}
+.w1-freecustom-copN .bgo__pack-name{display:block;color:#1d1d1d;font-size:1.5rem;font-weight:700}
+.w1-freecustom-copN .bgo__pack-price{display:block;color:#c2410c;font-size:1.5rem;font-weight:700}
+.w1-freecustom-copN .bgo__check{display:flex;align-items:flex-start;margin:1.4rem 0 0;color:#1f2a44;font-size:1.45rem;line-height:1.5;cursor:pointer}
+.w1-freecustom-copN .bgo__tick{width:1.8rem;min-width:1.8rem;height:1.8rem;margin:.2rem 1rem 0 0;accent-color:#c2410c}
+.w1-freecustom-copN .bgo__viewhead{margin:0 0 1.2rem;color:#1d1d1d;font-size:1.8rem;font-weight:700;line-height:1.4}
+.w1-freecustom-copN .bgo__paper{padding:1.6rem;border:.1rem solid #d5dae6;border-radius:.8rem;background:#fff;overflow-x:auto}
+.w1-freecustom-copN .bgo__sheet{min-width:56rem;color:#1d1d1d;font-family:Arial,sans-serif;font-size:1.25rem;line-height:1.45}
+.w1-freecustom-copN .bgo__acts{display:flex;flex-wrap:wrap;justify-content:space-between;margin-top:1.6rem}
+.w1-freecustom-copN .bgo__act{width:calc(50% - .5rem);min-height:5.2rem;padding:.8rem;border:.15rem solid #15803d;border-radius:1rem;background:#15803d;color:#fff;font-family:inherit;font-size:1.65rem;font-weight:700;cursor:pointer;box-sizing:border-box}
+.w1-freecustom-copN .bgo__act--print{border-color:#c2410c;background:#fff;color:#c2410c}
+.w1-freecustom-copN .bgo__act--js-busy{opacity:.6;pointer-events:none}
+.w1-freecustom-copN .bgo__msg{margin:1rem 0 0;color:#b91c1c;font-size:1.45rem;font-weight:600;line-height:1.5}
+.w1-freecustom-copN .bgo__msg--js-ok{color:#15803d}
+.w1-freecustom-copN .bgo__links{display:flex;flex-wrap:wrap;justify-content:space-between;margin-top:1rem}
+.w1-freecustom-copN .bgo__more{display:flex;flex-wrap:wrap;justify-content:space-between;margin-top:3.2rem}
+.w1-freecustom-copN .bgo__col{width:calc(42% - 1rem)}
+.w1-freecustom-copN .bgo__col--faq{width:calc(58% - 1rem)}
+.w1-freecustom-copN .bgo__h2{margin:0 0 1.4rem;color:#1d1d1d;font-size:2.2rem;font-weight:700;line-height:1.35}
+.w1-freecustom-copN .bgo__steps{margin:0;padding:0;list-style:none}
+.w1-freecustom-copN .bgo__step{margin:0 0 1rem;padding:.2rem 0 .2rem 1.4rem;border-left:.3rem solid #fdba8c;color:#1f2a44;font-size:1.55rem;line-height:1.6;list-style:none}
+.w1-freecustom-copN .bgo__faq{margin:0 0 1rem;border-radius:1rem;background:#fff}
+.w1-freecustom-copN .bgo__q{padding:1.4rem 1.6rem;color:#1d1d1d;font-size:1.6rem;font-weight:700;line-height:1.45;cursor:pointer}
+.w1-freecustom-copN .bgo__a{margin:0;padding:0 1.6rem 1.4rem;color:#374151;font-size:1.5rem;line-height:1.6}
+@media only screen and (max-width:991px){
+.w1-freecustom-copN .bgo__card{width:100%;margin-bottom:1.6rem}
+.w1-freecustom-copN .bgo__col{width:100%;margin-bottom:2.4rem}
+}
+@media only screen and (max-width:767px){
+.w1-freecustom-copN .bgo{padding:2.4rem 0 3.2rem}
+.w1-freecustom-copN .bgo__title{font-size:2.4rem}
+.w1-freecustom-copN .bgo__desc{margin-bottom:1.6rem;font-size:1.5rem}
+.w1-freecustom-copN .bgo__card{padding:1.8rem 1.4rem}
+.w1-freecustom-copN .bgo__picker{width:100%;margin-bottom:.8rem}
+.w1-freecustom-copN .bgo__paper{padding:1rem}
+}
+</style>
+<div class="bgo"><div class="bgo__container ws1DefaultWidth">
+<h1 class="bgo__title ws1Name">Tạo báo giá Internet FPT</h1>
+<p class="bgo__desc ws1Des">Chọn phường và gói cước, tải ngay báo giá Excel hoặc PDF có logo FPT để gửi công ty. Giá theo từng phường, đã gồm VAT.</p>
+<div class="bgo__main">
+<div class="bgo__card">
+<p class="bgo__label bgo__label--first allowedit">1. Nơi lắp đặt</p>
+<div class="bgo__pickers">
+<details class="bgo__picker bgo__picker--prov"><summary class="bgo__head"><span class="bgo__cur bgo-cur-prov">Chọn tỉnh / thành</span><span class="bgo__arrow"></span></summary><div class="bgo__box"><input type="text" class="bgo__search bgo-search-prov" placeholder="Gõ tên tỉnh, cũ hoặc mới" autocomplete="off" aria-label="Tìm tỉnh / thành"><ul class="bgo__wards bgo-list-prov"></ul></div></details>
+<details class="bgo__picker bgo__picker--ward"><summary class="bgo__head"><span class="bgo__cur bgo-cur-ward">Chọn phường / xã</span><span class="bgo__arrow"></span></summary><div class="bgo__box"><input type="text" class="bgo__search bgo-search-ward" placeholder="Gõ phường, xã hoặc quận, huyện cũ" autocomplete="off" aria-label="Tìm phường / xã"><ul class="bgo__wards bgo-list-ward"></ul></div></details>
+</div>
+<div class="bgo__regions"></div>
+<p class="bgo__hint">Chọn phường / xã để xem đúng giá.</p>
+<p class="bgo__label allowedit">2. Khách hàng nhận báo giá</p>
+<div class="bgo__row"><input class="bgo__input bgo-khach" type="text" placeholder="Tên công ty hoặc tên khách hàng" aria-label="Tên công ty hoặc tên khách hàng" autocomplete="off" maxlength="120"></div>
+<div class="bgo__row"><input class="bgo__input bgo-diachi" type="text" placeholder="Số nhà, tên đường (không bắt buộc)" aria-label="Số nhà, tên đường" autocomplete="off" maxlength="140"></div>
+<p class="bgo__label allowedit">3. Hình thức thanh toán</p>
+<div class="bgo__opts bgo-pay-list"></div>
+<p class="bgo__label allowedit">4. Gói cước (chọn 1 đến 4 gói)</p>
+<div class="bgo__opts bgo-dong-list"></div>
+<div class="bgo__packs"></div>
+<p class="bgo__hint bgo-max bgo__off--js">Đã đủ 4 gói. Bấm bỏ 1 gói đang chọn rồi chọn gói khác.</p>
+<label class="bgo__check"><input type="checkbox" class="bgo__tick bgo-qua"><span class="bgo__checktext">Ghi quà tặng Camera AI + Cloud 12 tháng vào báo giá (gói gia đình, trả trước 12 tháng)</span></label>
+<p class="bgo__label allowedit">5. Người báo giá</p>
+<div class="bgo__row"><input class="bgo__input bgo-nguoi" type="text" value="Đỗ Đức Thảo" placeholder="Họ và tên" aria-label="Tên người báo giá" autocomplete="off" maxlength="60"></div>
+<div class="bgo__row"><input class="bgo__input bgo-sdt" type="tel" inputmode="tel" value="0933 000 870" placeholder="Điện thoại / Zalo" aria-label="Điện thoại người báo giá" autocomplete="off" maxlength="20"></div>
+<div class="bgo__row"><input class="bgo__input bgo-mail" type="email" value="Thaodd3@fpt.com" placeholder="Email" aria-label="Email người báo giá" autocomplete="off" maxlength="80"></div>
+<p class="bgo__sub allowedit">Có thể sửa, máy sẽ nhớ cho lần sau.</p>
+</div>
+<div class="bgo__card bgo__card--view">
+<p class="bgo__viewhead allowedit">Xem trước báo giá</p>
+<div class="bgo__paper"><div class="bgo__sheet"></div></div>
+<div class="bgo__acts"><button type="button" class="bgo__act bgo-excel">Tải file Excel</button><button type="button" class="bgo__act bgo__act--print bgo-print">In / Lưu PDF</button></div>
+<p class="bgo__msg" role="status"></p>
+<div class="bgo__links"><a class="bgo__link ws1Link" href="tel:0933000870">Gọi 0933 000 870</a><a class="bgo__link bgo__link--zalo ws1Link" href="https://zalo.me/0933000870" target="_blank" rel="nofollow noopener">Nhắn Zalo</a></div>
+</div>
+</div>
+<div class="bgo__more">
+<div class="bgo__col">
+<h2 class="bgo__h2 ws1Name">Cách tạo báo giá</h2>
+<ul class="bgo__steps">
+<li class="bgo__step ws1adsitem ws1NoDelete">Chọn tỉnh, phường nơi lắp. Tìm được cả tên quận, huyện cũ.</li>
+<li class="bgo__step ws1adsitem">Điền tên công ty, chọn trả trước hoặc trả sau.</li>
+<li class="bgo__step ws1adsitem">Chọn tối đa 4 gói để so sánh trên cùng một trang.</li>
+<li class="bgo__step ws1adsitem">Xem trước rồi tải Excel hoặc lưu PDF.</li>
+</ul>
+</div>
+<div class="bgo__col bgo__col--faq">
+<h2 class="bgo__h2 ws1Name">Câu hỏi thường gặp</h2>
+<details class="bgo__faq ws1adsitem ws1NoDelete"><summary class="bgo__q allowedit">Giá trong báo giá đã gồm VAT chưa?</summary><p class="bgo__a allowedit">Đã gồm VAT. FPT xuất hoá đơn theo tên công ty hoặc cá nhân, tuỳ khách chọn khi đăng ký.</p></details>
+<details class="bgo__faq ws1adsitem"><summary class="bgo__q allowedit">Trả trước 12 tháng được ưu đãi gì?</summary><p class="bgo__a allowedit">Được tặng thêm 1 tháng cước, dùng tổng cộng 13 tháng. Một số gói gia đình được tặng thêm Camera AI và Cloud 12 tháng.</p></details>
+<details class="bgo__faq ws1adsitem"><summary class="bgo__q allowedit">Công ty đăng ký cần giấy tờ gì?</summary><p class="bgo__a allowedit">Cần giấy phép kinh doanh và căn cước của người đứng tên. Hợp đồng ký điện tử, trực tiếp với FPT Telecom.</p></details>
+<details class="bgo__faq ws1adsitem"><summary class="bgo__q allowedit">Không tải được file thì làm sao?</summary><p class="bgo__a allowedit">Nếu đang mở trang trong Zalo hoặc Facebook, hãy mở lại bằng Chrome hoặc Safari. Vẫn chưa được, gọi hoặc nhắn Zalo 0933 000 870 để nhận báo giá.</p></details>
+</div>
+</div>
+</div></div>
+<script>
+(function () {
+  if (window.bgoTao && window.bgoTao.destroy) { window.bgoTao.destroy(); }
+  var D = {"dong":[["giga","GIGA","300 Mbps",300000],["sky","SKY","1 Gbps",300000],["meta","META","1 Gbps 2 chiều",300000],["fgame","F-GAME","Chơi game",300000],["wifi7","Wi-Fi 7","SpeedX",750000],["dn","Doanh nghiệp","Văn phòng",400000]],"km":{"ma":"FTEL30","tu":"2026-12-01","den":"2027-01-31","pt":30,"th":3,"nhom":{"N6":["COMBO GIGA V.VIP","COMBO SKY V.VIP","COMBO META V.VIP"],"N9":["COMBO GIGA V.VIP","COMBO SKY V.VIP","COMBO META V.VIP"],"N11":["COMBO GIGA V.VIP","COMBO SKY V.VIP","COMBO META V.VIP"],"N12":["COMBO GIGA V.VIP","COMBO SKY V.VIP","COMBO META V.VIP"],"N13":["COMBO SKY V.VIP","COMBO META V.VIP"],"N14":["COMBO GIGA V.VIP","COMBO SKY V.VIP","COMBO META V.VIP"],"N15":["COMBO GIGA V.VIP","COMBO SKY V.VIP","COMBO META V.VIP"],"N16":["COMBO GIGA V.VIP","COMBO SKY V.VIP","COMBO META V.VIP"],"N17":["COMBO GIGA V.VIP","COMBO SKY V.VIP","COMBO META V.VIP"],"N18":["COMBO GIGA V.VIP","COMBO SKY V.VIP","COMBO META V.VIP"],"N19":["COMBO GIGA V.VIP","COMBO SKY V.VIP","COMBO META V.VIP"],"N20":["COMBO GIGA V.VIP","COMBO SKY V.VIP","COMBO META V.VIP"],"N21":["COMBO GIGA V.VIP","COMBO SKY V.VIP","COMBO META V.VIP"],"N22":["COMBO GIGA V.VIP","COMBO SKY V.VIP","COMBO META V.VIP"],"N23":["COMBO GIGA V.VIP","COMBO SKY V.VIP","COMBO META V.VIP"],"N24":["COMBO GIGA V.VIP","COMBO SKY V.VIP","COMBO META V.VIP"],"N25":["COMBO GIGA V.VIP","COMBO SKY V.VIP","COMBO META V.VIP"],"N26":["COMBO GIGA V.VIP","COMBO SKY V.VIP","COMBO META V.VIP"],"N27":["COMBO GIGA V.VIP","COMBO SKY V.VIP","COMBO META V.VIP"],"N28":["COMBO GIGA V.VIP","COMBO SKY V.VIP","COMBO META V.VIP"],"N29":["COMBO GIGA V.VIP","COMBO SKY V.VIP","COMBO META V.VIP"],"N30":["COMBO GIGA V.VIP","COMBO SKY V.VIP","COMBO META V.VIP"],"N31":["COMBO GIGA V.VIP","COMBO SKY V.VIP","COMBO META V.VIP"],"N32":["COMBO GIGA V.VIP","COMBO SKY V.VIP","COMBO META V.VIP"],"N33":["COMBO GIGA V.VIP","COMBO SKY V.VIP","COMBO META V.VIP"],"N34":["COMBO GIGA V.VIP","COMBO SKY V.VIP","COMBO META V.VIP"],"N35":["COMBO GIGA V.VIP","COMBO SKY V.VIP","COMBO META V.VIP"],"N36":["COMBO GIGA V.VIP","COMBO SKY V.VIP","COMBO META V.VIP"],"N37":["COMBO GIGA V.VIP","COMBO SKY V.VIP","COMBO META V.VIP"],"N38":["COMBO GIGA V.VIP","COMBO SKY V.VIP","COMBO META V.VIP"],"N39":["COMBO GIGA V.VIP","COMBO SKY V.VIP","COMBO META V.VIP"],"N40":["COMBO GIGA V.VIP","COMBO SKY V.VIP","COMBO META V.VIP"],"N41":["COMBO GIGA V.VIP","COMBO SKY V.VIP","COMBO META V.VIP"],"N42":["COMBO GIGA V.VIP","COMBO SKY V.VIP","COMBO META V.VIP"],"N43":["COMBO GIGA V.VIP","COMBO SKY V.VIP","COMBO META V.VIP"],"N44":["COMBO GIGA V.VIP","COMBO SKY V.VIP","COMBO META V.VIP"],"N45":["COMBO GIGA V.VIP","COMBO SKY V.VIP","COMBO META V.VIP"],"N46":["COMBO GIGA V.VIP","COMBO SKY V.VIP","COMBO META V.VIP"],"N47":["COMBO GIGA V.VIP","COMBO SKY V.VIP","COMBO META V.VIP"],"N48":["COMBO GIGA V.VIP","COMBO SKY V.VIP","COMBO META V.VIP"],"N49":["COMBO GIGA V.VIP","COMBO SKY V.VIP","COMBO META V.VIP"],"N50":["COMBO GIGA V.VIP","COMBO SKY V.VIP","COMBO META V.VIP"],"N51":["COMBO GIGA V.VIP","COMBO SKY V.VIP","COMBO META V.VIP"],"N52":["COMBO GIGA V.VIP","COMBO SKY V.VIP","COMBO META V.VIP"],"N53":["COMBO GIGA V.VIP","COMBO SKY V.VIP","COMBO META V.VIP"],"N54":["COMBO GIGA V.VIP","COMBO SKY V.VIP","COMBO META V.VIP"],"N55":["COMBO SKY V.VIP","COMBO META V.VIP"],"N56":["COMBO GIGA V.VIP","COMBO SKY V.VIP","COMBO META V.VIP"],"N58":["COMBO GIGA V.VIP","COMBO SKY V.VIP","COMBO META V.VIP"],"N59":["COMBO GIGA V.VIP","COMBO SKY V.VIP","COMBO META V.VIP"],"N60":["COMBO GIGA V.VIP","COMBO SKY V.VIP","COMBO META V.VIP"],"N61":["COMBO GIGA V.VIP","COMBO SKY V.VIP","COMBO META V.VIP"],"N62":["COMBO GIGA V.VIP","COMBO SKY V.VIP","COMBO META V.VIP"],"N63":["COMBO GIGA V.VIP","COMBO SKY V.VIP","COMBO META V.VIP"],"N64":["COMBO GIGA V.VIP","COMBO SKY V.VIP","COMBO META V.VIP"],"N65":["COMBO GIGA V.VIP","COMBO SKY V.VIP","COMBO META V.VIP"],"N67":["COMBO GIGA V.VIP","COMBO SKY V.VIP","COMBO META V.VIP"],"N68":["COMBO GIGA V.VIP","COMBO SKY V.VIP","COMBO META V.VIP"],"N69":["COMBO GIGA V.VIP","COMBO SKY V.VIP","COMBO META V.VIP"],"N70":["COMBO GIGA V.VIP","COMBO SKY V.VIP","COMBO META V.VIP"]}},"p":[["ho-chi-minh","TP. Hồ Chí Minh","N12",[["TP.HCM","TP.HCM cũ",["N9","N13","N15"],""],["Bình Dương","Bình Dương cũ",["N12"],"N12"],["Vũng Tàu","Vũng Tàu cũ",["N14","N58"],"N14"]],1],["dong-nai","Đồng Nai","N6",[["Đồng Nai","Đồng Nai cũ",["N6","N63"],"N6"],["Bình Phước","Bình Phước cũ",["N6B"],"N6B"]],0],["ha-noi","Hà Nội","N54",[],-1],["an-giang","An Giang","N17",[["An Giang","An Giang cũ",["N17"],"N17"],["Kiên Giang","Kiên Giang cũ",["N17B"],"N17B"]],0],["bac-ninh","Bắc Ninh","N44",[["Bắc Ninh","Bắc Ninh cũ",["N44"],"N44"],["Bắc Giang","Bắc Giang cũ",["N44B"],"N44B"]],0],["ca-mau","Cà Mau","N18",[["Cà Mau","Cà Mau cũ",["N18"],"N18"],["Bạc Liêu","Bạc Liêu cũ",["N18B"],"N18B"]],0],["can-tho","Cần Thơ","N19",[["Cần Thơ","Cần Thơ cũ",["N19"],"N19"],["Sóc Trăng","Sóc Trăng cũ",["N19B"],"N19B"],["Hậu Giang","Hậu Giang cũ",["N19C"],"N19C"]],0],["cao-bang","Cao Bằng","N50",[],-1],["da-nang","Đà Nẵng","N30",[["Đà Nẵng","Đà Nẵng cũ",["N29","N30"],"N30"],["Quảng Nam","Quảng Nam cũ",["N29B","N60B"],"N29B"]],0],["dak-lak","Đắk Lắk","N34",[["Đắk Lắk","Đắk Lắk cũ",["N34","N61"],"N34"],["Phú Yên","Phú Yên cũ",["N34B","N61B"],"N34B"]],0],["dien-bien","Điện Biên","N52",[],-1],["dong-thap","Đồng Tháp","N20",[["Đồng Tháp","Đồng Tháp cũ",["N20"],"N20"],["Tiền Giang","Tiền Giang cũ",["N20B"],"N20B"]],0],["gia-lai","Gia Lai","N35",[["Gia Lai","Gia Lai cũ",["N35","N69"],"N35"],["Bình Định","Bình Định cũ",["N35B","N69B"],"N35B"]],0],["ha-tinh","Hà Tĩnh","N36",[],-1],["hai-phong","Hải Phòng","N41",[["Hải Phòng","Hải Phòng cũ",["N41"],"N41"],["Hải Dương","Hải Dương cũ",["N42"],"N42"]],0],["hue","Huế","N32",[],-1],["hung-yen","Hưng Yên","N40",[["Hưng Yên","Hưng Yên cũ",["N40"],"N40"],["Thái Bình","Thái Bình cũ",["N40B"],"N40B"]],0],["khanh-hoa","Khánh Hòa","N22",[["Khánh Hòa","Khánh Hòa cũ",["N22","N23","N67"],"N22"],["Ninh Thuận","Ninh Thuận cũ",["N24","N25","N22B","N70"],"N24"]],0],["lai-chau","Lai Châu","N53",[],-1],["lam-dong","Lâm Đồng","N26",[["Lâm Đồng","Lâm Đồng cũ",["N26","N27"],"N26"],["Bình Thuận","Bình Thuận cũ",["N26B","N27B"],"N26B"],["Đắk Nông","Đắk Nông cũ",["N28","N62"],"N28"]],0],["lang-son","Lạng Sơn","N49",[],-1],["lao-cai","Lào Cai","N48",[["Lào Cai","Lào Cai cũ",["N48"],"N48"],["Yên Bái","Yên Bái cũ",["N48B"],"N48B"]],0],["nghe-an","Nghệ An","N37",[],-1],["ninh-binh","Ninh Bình","N39",[["Ninh Bình","Ninh Bình cũ",["N39"],"N39"],["Nam Định","Nam Định cũ",["N39B"],"N39B"],["Hà Nam","Hà Nam cũ",["N39C"],"N39C"]],0],["phu-tho","Phú Thọ","N46",[["Phú Thọ","Phú Thọ cũ",["N46"],"N46"],["Hòa Bình","Hòa Bình cũ",["N46B"],"N46B"],["Vĩnh Phúc","Vĩnh Phúc cũ",["N46C"],"N46C"]],0],["quang-ngai","Quảng Ngãi","N31",[["Quảng Ngãi","Quảng Ngãi cũ",["N31","N68"],"N31"],["Kon Tum","Kon Tum cũ",["N31B","N68B"],"N31B"]],0],["quang-ninh","Quảng Ninh","N43",[],-1],["quang-tri","Quảng Trị","N33",[["Quảng Trị","Quảng Trị cũ",["N33","N65"],"N33"],["Quảng Bình","Quảng Bình cũ",["N33B","N65B"],"N33B"]],0],["son-la","Sơn La","N51",[],-1],["tay-ninh","Tây Ninh","N11",[["Tây Ninh","Tây Ninh cũ",["N11","N16"],"N11"],["Long An","Long An cũ",["N11B","N16B"],"N11B"]],0],["thai-nguyen","Thái Nguyên","N45",[["Thái Nguyên","Thái Nguyên cũ",["N45"],"N45"],["Bắc Kạn","Bắc Kạn cũ",["N45B"],"N45B"]],0],["thanh-hoa","Thanh Hóa","N38",[],-1],["tuyen-quang","Tuyên Quang","N47",[["Tuyên Quang","Tuyên Quang cũ",["N47"],"N47"],["Hà Giang","Hà Giang cũ",["N47B"],"N47B"]],0],["vinh-long","Vĩnh Long","N21",[["Vĩnh Long","Vĩnh Long cũ",["N21"],"N21"],["Bến Tre","Bến Tre cũ",["N21B"],"N21B"],["Trà Vinh","Trà Vinh cũ",["N21C"],"N21C"]],0]],"g":{"ho-chi-minh":{"N9":[220000,205000,225000,245000,265000,239000,259000,300000,320000,339000,265000,350000,380000,369000,399000,999000,1599000,450000,750000,800000,1000000,1400000,1700000,2500000,2800000,3400000,3800000],"N13":[null,265000,285000,305000,325000,269000,289000,345000,365000,369000,315000,350000,380000,369000,399000,999000,1599000,450000,750000,800000,1000000,1400000,1700000,2500000,2800000,3400000,3800000],"N15":[220000,195000,225000,255000,285000,239000,269000,330000,360000,339000,225000,350000,380000,null,null,999000,1599000,450000,750000,800000,1000000,1400000,1700000,2500000,2800000,3400000,3800000],"N12":[220000,195000,225000,255000,285000,239000,269000,330000,360000,339000,225000,350000,380000,null,null,999000,1599000,450000,750000,800000,1000000,1400000,1700000,2500000,2800000,3400000,3800000],"N14":[220000,195000,225000,null,null,239000,259000,250000,270000,339000,250000,350000,380000,null,null,999000,1599000,450000,750000,800000,1000000,1400000,1700000,2500000,2800000,3400000,3800000],"N58":[220000,205000,225000,null,null,239000,259000,250000,270000,339000,250000,350000,380000,null,null,999000,1599000,450000,750000,800000,1000000,1400000,1700000,2500000,2800000,3400000,3800000]},"dong-nai":{"N6":[220000,195000,225000,255000,285000,239000,269000,300000,330000,339000,225000,null,null,null,null,null,null,450000,750000,800000,1000000,1400000,1700000,2500000,2800000,3400000,3800000],"N6B":[220000,195000,225000,255000,285000,239000,269000,300000,330000,339000,225000,null,null,null,null,null,null,450000,750000,800000,1000000,1400000,1700000,2500000,2800000,3400000,3800000],"N63":[220000,195000,225000,255000,285000,239000,269000,300000,330000,339000,225000,null,null,null,null,null,null,450000,750000,800000,1000000,1400000,1700000,2500000,2800000,3400000,3800000]},"ha-noi":{"N54":[220000,215000,235000,255000,null,239000,259000,350000,370000,339000,245000,null,null,null,null,null,null,450000,750000,800000,1000000,1400000,1700000,2500000,2800000,3400000,3800000],"N55":[null,260000,260000,280000,null,269000,289000,350000,370000,369000,270000,null,null,null,null,null,null,450000,750000,800000,1000000,1400000,1700000,2500000,2800000,3400000,3800000]},"an-giang":{"N17":[220000,195000,225000,255000,285000,239000,269000,null,325000,339000,265000,null,null,null,null,null,null,450000,750000,800000,1000000,1400000,1700000,2500000,2800000,3400000,3800000],"N17B":[220000,195000,225000,255000,285000,239000,269000,null,325000,339000,265000,null,null,null,null,null,null,450000,750000,800000,1000000,1400000,1700000,2500000,2800000,3400000,3800000]},"bac-ninh":{"N44":[220000,195000,205000,225000,245000,239000,259000,295000,315000,339000,235000,null,null,null,null,null,null,450000,750000,800000,1000000,1400000,1700000,2500000,2800000,3400000,3800000],"N44B":[220000,195000,205000,225000,245000,239000,259000,295000,315000,339000,235000,null,null,null,null,null,null,450000,750000,800000,1000000,1400000,1700000,2500000,2800000,3400000,3800000]},"ca-mau":{"N18":[220000,195000,225000,255000,285000,239000,269000,null,325000,339000,265000,null,null,null,null,null,null,450000,750000,800000,1000000,1400000,1700000,2500000,2800000,3400000,3800000],"N18B":[220000,195000,225000,255000,285000,239000,269000,null,325000,339000,265000,null,null,null,null,null,null,450000,750000,800000,1000000,1400000,1700000,2500000,2800000,3400000,3800000]},"can-tho":{"N19":[220000,195000,225000,255000,285000,239000,269000,null,325000,339000,265000,null,null,null,null,null,null,450000,750000,800000,1000000,1400000,1700000,2500000,2800000,3400000,3800000],"N19B":[220000,195000,225000,255000,285000,239000,269000,null,325000,339000,265000,null,null,null,null,null,null,450000,750000,800000,1000000,1400000,1700000,2500000,2800000,3400000,3800000],"N19C":[220000,195000,225000,255000,285000,239000,269000,null,325000,339000,265000,null,null,null,null,null,null,450000,750000,800000,1000000,1400000,1700000,2500000,2800000,3400000,3800000]},"cao-bang":{"N50":[220000,195000,205000,225000,245000,239000,259000,295000,315000,339000,235000,null,null,null,null,null,null,450000,750000,800000,1000000,1400000,1700000,2500000,2800000,3400000,3800000]},"da-nang":{"N29":[220000,200000,210000,230000,null,239000,249000,null,330000,339000,240000,null,null,null,null,null,null,450000,750000,800000,1000000,1400000,1700000,2500000,2800000,3400000,3800000],"N30":[220000,205000,215000,235000,null,239000,249000,null,340000,339000,245000,null,null,null,null,null,null,450000,750000,800000,1000000,1400000,1700000,2500000,2800000,3400000,3800000],"N29B":[220000,200000,210000,230000,null,239000,249000,null,330000,339000,240000,null,null,null,null,null,null,450000,750000,800000,1000000,1400000,1700000,2500000,2800000,3400000,3800000],"N60B":[220000,200000,210000,230000,null,239000,249000,null,330000,339000,240000,null,null,null,null,null,null,450000,750000,800000,1000000,1400000,1700000,2500000,2800000,3400000,3800000]},"dak-lak":{"N34":[220000,200000,210000,230000,null,239000,249000,null,330000,339000,240000,null,null,null,null,null,null,450000,750000,800000,1000000,1400000,1700000,2500000,2800000,3400000,3800000],"N34B":[220000,200000,210000,230000,null,239000,249000,null,330000,339000,240000,null,null,null,null,null,null,450000,750000,800000,1000000,1400000,1700000,2500000,2800000,3400000,3800000],"N61":[220000,200000,210000,230000,null,239000,249000,null,330000,339000,240000,null,null,null,null,null,null,450000,750000,800000,1000000,1400000,1700000,2500000,2800000,3400000,3800000],"N61B":[220000,200000,210000,230000,null,239000,249000,null,330000,339000,240000,null,null,null,null,null,null,450000,750000,800000,1000000,1400000,1700000,2500000,2800000,3400000,3800000]},"dien-bien":{"N52":[220000,195000,205000,225000,245000,239000,259000,305000,325000,339000,235000,null,null,null,null,null,null,450000,750000,800000,1000000,1400000,1700000,2500000,2800000,3400000,3800000]},"dong-thap":{"N20":[220000,195000,225000,255000,285000,239000,269000,null,325000,339000,265000,null,null,null,null,null,null,450000,750000,800000,1000000,1400000,1700000,2500000,2800000,3400000,3800000],"N20B":[220000,195000,225000,255000,285000,239000,269000,null,325000,339000,265000,null,null,null,null,null,null,450000,750000,800000,1000000,1400000,1700000,2500000,2800000,3400000,3800000]},"gia-lai":{"N35":[220000,200000,210000,230000,null,239000,249000,null,330000,339000,240000,null,null,null,null,null,null,450000,750000,800000,1000000,1400000,1700000,2500000,2800000,3400000,3800000],"N35B":[220000,200000,210000,230000,null,239000,249000,null,330000,339000,240000,null,null,null,null,null,null,450000,750000,800000,1000000,1400000,1700000,2500000,2800000,3400000,3800000],"N69":[220000,200000,210000,230000,null,239000,249000,null,330000,339000,240000,null,null,null,null,null,null,450000,750000,800000,1000000,1400000,1700000,2500000,2800000,3400000,3800000],"N69B":[220000,200000,210000,230000,null,239000,249000,null,330000,339000,240000,null,null,null,null,null,null,450000,750000,800000,1000000,1400000,1700000,2500000,2800000,3400000,3800000]},"ha-tinh":{"N36":[220000,195000,205000,225000,245000,239000,259000,305000,325000,339000,235000,null,null,null,null,null,null,450000,750000,800000,1000000,1400000,1700000,2500000,2800000,3400000,3800000]},"hai-phong":{"N41":[220000,195000,215000,235000,null,239000,259000,null,315000,339000,230000,null,null,null,null,null,null,450000,750000,800000,1000000,1400000,1700000,2500000,2800000,3400000,3800000],"N42":[220000,195000,215000,235000,null,239000,259000,null,305000,339000,230000,null,null,null,null,null,null,450000,750000,800000,1000000,1400000,1700000,2500000,2800000,3400000,3800000]},"hue":{"N32":[220000,200000,210000,230000,null,239000,249000,null,330000,339000,240000,null,null,null,null,null,null,450000,750000,800000,1000000,1400000,1700000,2500000,2800000,3400000,3800000],"N64":[220000,200000,210000,230000,null,239000,249000,null,330000,339000,240000,null,null,null,null,null,null,450000,750000,800000,1000000,1400000,1700000,2500000,2800000,3400000,3800000]},"hung-yen":{"N40":[220000,195000,205000,225000,245000,239000,259000,305000,325000,339000,235000,null,null,null,null,null,null,450000,750000,800000,1000000,1400000,1700000,2500000,2800000,3400000,3800000],"N40B":[220000,195000,205000,225000,245000,239000,259000,305000,325000,339000,235000,null,null,null,null,null,null,450000,750000,800000,1000000,1400000,1700000,2500000,2800000,3400000,3800000]},"khanh-hoa":{"N22":[220000,200000,210000,230000,null,239000,249000,null,330000,339000,240000,null,null,null,null,null,null,450000,750000,800000,1000000,1400000,1700000,2500000,2800000,3400000,3800000],"N23":[220000,205000,215000,235000,null,239000,249000,null,340000,339000,245000,null,null,null,null,null,null,450000,750000,800000,1000000,1400000,1700000,2500000,2800000,3400000,3800000],"N24":[220000,190000,220000,null,null,239000,259000,250000,270000,339000,250000,null,null,null,null,null,null,450000,750000,800000,1000000,1400000,1700000,2500000,2800000,3400000,3800000],"N25":[220000,200000,220000,null,null,239000,259000,250000,270000,339000,250000,null,null,null,null,null,null,450000,750000,800000,1000000,1400000,1700000,2500000,2800000,3400000,3800000],"N67":[220000,200000,210000,230000,null,239000,249000,null,330000,339000,240000,null,null,null,null,null,null,450000,750000,800000,1000000,1400000,1700000,2500000,2800000,3400000,3800000],"N22B":[220000,200000,210000,230000,null,239000,249000,null,330000,339000,240000,null,null,null,null,null,null,450000,750000,800000,1000000,1400000,1700000,2500000,2800000,3400000,3800000],"N70":[220000,190000,220000,230000,null,239000,259000,250000,270000,339000,250000,null,null,null,null,null,null,450000,750000,800000,1000000,1400000,1700000,2500000,2800000,3400000,3800000]},"lai-chau":{"N53":[220000,195000,205000,225000,245000,239000,259000,305000,325000,339000,235000,null,null,null,null,null,null,450000,750000,800000,1000000,1400000,1700000,2500000,2800000,3400000,3800000]},"lam-dong":{"N26":[220000,190000,220000,null,null,239000,259000,250000,270000,339000,250000,null,null,null,null,null,null,450000,750000,800000,1000000,1400000,1700000,2500000,2800000,3400000,3800000],"N27":[220000,200000,220000,null,null,239000,259000,250000,270000,339000,250000,null,null,null,null,null,null,450000,750000,800000,1000000,1400000,1700000,2500000,2800000,3400000,3800000],"N26B":[220000,190000,220000,null,null,239000,259000,250000,270000,339000,250000,null,null,null,null,null,null,450000,750000,800000,1000000,1400000,1700000,2500000,2800000,3400000,3800000],"N27B":[220000,200000,220000,null,null,239000,259000,250000,270000,339000,250000,null,null,null,null,null,null,450000,750000,800000,1000000,1400000,1700000,2500000,2800000,3400000,3800000],"N28":[220000,200000,210000,230000,null,239000,249000,null,330000,339000,240000,null,null,null,null,null,null,450000,750000,800000,1000000,1400000,1700000,2500000,2800000,3400000,3800000],"N62":[220000,200000,210000,230000,null,239000,249000,null,330000,339000,240000,null,null,null,null,null,null,450000,750000,800000,1000000,1400000,1700000,2500000,2800000,3400000,3800000]},"lang-son":{"N49":[220000,195000,205000,225000,245000,239000,259000,295000,315000,339000,235000,null,null,null,null,null,null,450000,750000,800000,1000000,1400000,1700000,2500000,2800000,3400000,3800000]},"lao-cai":{"N48":[220000,195000,205000,225000,245000,239000,259000,295000,315000,339000,235000,null,null,null,null,null,null,450000,750000,800000,1000000,1400000,1700000,2500000,2800000,3400000,3800000],"N48B":[220000,195000,205000,225000,245000,239000,259000,295000,315000,339000,235000,null,null,null,null,null,null,450000,750000,800000,1000000,1400000,1700000,2500000,2800000,3400000,3800000]},"nghe-an":{"N37":[220000,195000,205000,225000,245000,239000,259000,305000,325000,339000,235000,null,null,null,null,null,null,450000,750000,800000,1000000,1400000,1700000,2500000,2800000,3400000,3800000]},"ninh-binh":{"N39":[220000,195000,205000,225000,245000,239000,259000,305000,325000,339000,235000,null,null,null,null,null,null,450000,750000,800000,1000000,1400000,1700000,2500000,2800000,3400000,3800000],"N39B":[220000,195000,205000,225000,245000,239000,259000,305000,325000,339000,235000,null,null,null,null,null,null,450000,750000,800000,1000000,1400000,1700000,2500000,2800000,3400000,3800000],"N39C":[220000,195000,205000,225000,245000,239000,259000,305000,325000,339000,235000,null,null,null,null,null,null,450000,750000,800000,1000000,1400000,1700000,2500000,2800000,3400000,3800000]},"phu-tho":{"N46":[220000,195000,205000,225000,245000,239000,259000,295000,315000,339000,235000,null,null,null,null,null,null,450000,750000,800000,1000000,1400000,1700000,2500000,2800000,3400000,3800000],"N46B":[220000,195000,205000,225000,245000,239000,259000,295000,315000,339000,235000,null,null,null,null,null,null,450000,750000,800000,1000000,1400000,1700000,2500000,2800000,3400000,3800000],"N46C":[220000,195000,205000,225000,245000,239000,259000,295000,315000,339000,235000,null,null,null,null,null,null,450000,750000,800000,1000000,1400000,1700000,2500000,2800000,3400000,3800000]},"quang-ngai":{"N31":[220000,200000,210000,230000,null,239000,249000,null,330000,339000,240000,null,null,null,null,null,null,450000,750000,800000,1000000,1400000,1700000,2500000,2800000,3400000,3800000],"N31B":[220000,200000,210000,230000,null,239000,249000,null,330000,339000,240000,null,null,null,null,null,null,450000,750000,800000,1000000,1400000,1700000,2500000,2800000,3400000,3800000],"N68":[220000,200000,210000,230000,null,239000,249000,null,330000,339000,240000,null,null,null,null,null,null,450000,750000,800000,1000000,1400000,1700000,2500000,2800000,3400000,3800000],"N68B":[220000,200000,210000,230000,null,239000,249000,null,330000,339000,240000,null,null,null,null,null,null,450000,750000,800000,1000000,1400000,1700000,2500000,2800000,3400000,3800000]},"quang-ninh":{"N43":[220000,195000,215000,235000,255000,239000,259000,295000,315000,339000,235000,null,null,null,null,null,null,450000,750000,800000,1000000,1400000,1700000,2500000,2800000,3400000,3800000]},"quang-tri":{"N33":[220000,200000,210000,230000,null,239000,249000,null,330000,339000,240000,null,null,null,null,null,null,450000,750000,800000,1000000,1400000,1700000,2500000,2800000,3400000,3800000],"N33B":[220000,200000,210000,230000,null,239000,249000,null,330000,339000,240000,null,null,null,null,null,null,450000,750000,800000,1000000,1400000,1700000,2500000,2800000,3400000,3800000],"N65":[220000,200000,210000,230000,null,239000,249000,null,330000,339000,240000,null,null,null,null,null,null,450000,750000,800000,1000000,1400000,1700000,2500000,2800000,3400000,3800000],"N65B":[220000,200000,210000,230000,null,239000,249000,null,330000,339000,240000,null,null,null,null,null,null,450000,750000,800000,1000000,1400000,1700000,2500000,2800000,3400000,3800000]},"son-la":{"N51":[220000,195000,205000,225000,245000,239000,259000,305000,325000,339000,235000,null,null,null,null,null,null,450000,750000,800000,1000000,1400000,1700000,2500000,2800000,3400000,3800000]},"tay-ninh":{"N11":[220000,190000,220000,null,null,239000,259000,250000,270000,339000,250000,null,null,null,null,null,null,450000,750000,800000,1000000,1400000,1700000,2500000,2800000,3400000,3800000],"N16":[220000,200000,220000,null,null,239000,259000,250000,270000,339000,250000,null,null,null,null,null,null,450000,750000,800000,1000000,1400000,1700000,2500000,2800000,3400000,3800000],"N11B":[220000,190000,220000,null,null,239000,259000,250000,270000,339000,250000,null,null,null,null,null,null,450000,750000,800000,1000000,1400000,1700000,2500000,2800000,3400000,3800000],"N16B":[220000,200000,220000,null,null,239000,259000,250000,270000,339000,250000,null,null,null,null,null,null,450000,750000,800000,1000000,1400000,1700000,2500000,2800000,3400000,3800000]},"thai-nguyen":{"N45":[220000,195000,205000,225000,245000,239000,259000,295000,315000,339000,235000,null,null,null,null,null,null,450000,750000,800000,1000000,1400000,1700000,2500000,2800000,3400000,3800000],"N45B":[220000,195000,205000,225000,245000,239000,259000,295000,315000,339000,235000,null,null,null,null,null,null,450000,750000,800000,1000000,1400000,1700000,2500000,2800000,3400000,3800000]},"thanh-hoa":{"N38":[220000,195000,205000,225000,245000,239000,259000,305000,325000,339000,235000,null,null,null,null,null,null,450000,750000,800000,1000000,1400000,1700000,2500000,2800000,3400000,3800000]},"tuyen-quang":{"N47":[220000,195000,205000,225000,245000,239000,259000,295000,315000,339000,235000,null,null,null,null,null,null,450000,750000,800000,1000000,1400000,1700000,2500000,2800000,3400000,3800000],"N47B":[220000,195000,205000,225000,245000,239000,259000,295000,315000,339000,235000,null,null,null,null,null,null,450000,750000,800000,1000000,1400000,1700000,2500000,2800000,3400000,3800000]},"vinh-long":{"N21":[220000,195000,225000,255000,285000,239000,269000,null,325000,339000,265000,null,null,null,null,null,null,450000,750000,800000,1000000,1400000,1700000,2500000,2800000,3400000,3800000],"N21B":[220000,195000,225000,255000,285000,239000,269000,null,325000,339000,265000,null,null,null,null,null,null,450000,750000,800000,1000000,1400000,1700000,2500000,2800000,3400000,3800000],"N21C":[220000,195000,225000,255000,285000,239000,269000,null,325000,339000,265000,null,null,null,null,null,null,450000,750000,800000,1000000,1400000,1700000,2500000,2800000,3400000,3800000]}},"goi":[{"ma":"COMBO GIGA V.VIP","d":"giga","ten":"Combo Giga - V.VIP","tocdo":"300 / 300 Mbps","ph":"Cá nhân, phòng trọ","tb":["1 Modem Wi-Fi 6 AX3000CV2 (băng tần kép)","Truyền hình FPT Play V.VIP"],"cam":1},{"ma":"SKY","d":"sky","ten":"Internet Sky","tocdo":"1 Gbps / 300 Mbps","ph":"Nhà trệt (không có lầu)","tb":["1 Modem Wi-Fi 6 AX3000CV2 (băng tần kép)"],"cam":1},{"ma":"SKY F1","d":"sky","ten":"Internet Sky F1","tocdo":"1 Gbps / 300 Mbps","ph":"Nhà 1 trệt 1 lầu","tb":["1 Modem Wi-Fi 6 AX3000CV2 (băng tần kép)","1 Mesh Wi-Fi 6"],"cam":1},{"ma":"SKY F2","d":"sky","ten":"Internet Sky F2","tocdo":"1 Gbps / 300 Mbps","ph":"Nhà 1 trệt 2 lầu","tb":["1 Modem Wi-Fi 6 AX3000CV2 (băng tần kép)","2 Mesh Wi-Fi 6"],"cam":1},{"ma":"SKY F3","d":"sky","ten":"Internet Sky F3","tocdo":"1 Gbps / 300 Mbps","ph":"Nhà 1 trệt 3 lầu","tb":["1 Modem Wi-Fi 6 AX3000CV2 (băng tần kép)","3 Mesh Wi-Fi 6"],"cam":1},{"ma":"COMBO SKY V.VIP","d":"sky","ten":"Combo Sky - V.VIP","tocdo":"1 Gbps / 300 Mbps","ph":"Nhà trệt (không có lầu)","tb":["1 Modem Wi-Fi 6 AX3000CV2 (băng tần kép)","Truyền hình FPT Play V.VIP"],"cam":1},{"ma":"COMBO SKY F1 V.VIP","d":"sky","ten":"Combo Sky F1 - V.VIP","tocdo":"1 Gbps / 300 Mbps","ph":"Nhà 1 trệt 1 lầu","tb":["1 Modem Wi-Fi 6 AX3000CV2 (băng tần kép)","1 Mesh Wi-Fi 6","Truyền hình FPT Play V.VIP"],"cam":1},{"ma":"META","d":"meta","ten":"Internet Meta","tocdo":"1 Gbps / 1 Gbps","ph":"Đến 25 thiết bị","tb":["1 Modem Wi-Fi 6 AX3000CV2 (băng tần kép)"],"cam":1},{"ma":"META F1","d":"meta","ten":"Internet Meta F1","tocdo":"1 Gbps / 1 Gbps","ph":"Đến 25 thiết bị, nhà nhiều phòng","tb":["1 Modem Wi-Fi 6 AX3000CV2 (băng tần kép)","1 Mesh Wi-Fi 6"],"cam":1},{"ma":"COMBO META V.VIP","d":"meta","ten":"Combo Meta - V.VIP","tocdo":"1 Gbps / 1 Gbps","ph":"Nhà hàng, quán cafe","tb":["1 Modem Wi-Fi 6 AX3000CV2 (băng tần kép)","Truyền hình FPT Play V.VIP"],"cam":1},{"ma":"FGAME","d":"fgame","ten":"Internet F-Game","tocdo":"1 Gbps / 300 Mbps","ph":"Game thủ, chơi game online","tb":["1 Modem Wi-Fi 6 AX3000CV2 (băng tần kép)"],"cam":0},{"ma":"SpeedX1","d":"wifi7","ten":"Internet SpeedX1","tocdo":"1 Gbps / 1 Gbps","ph":"Nhà nhiều thiết bị","tb":["1 Modem Wi-Fi 7"],"cam":0},{"ma":"SpeedX1 F1","d":"wifi7","ten":"Gói SpeedX1 F1","tocdo":"1 Gbps / 1 Gbps","ph":"Nhà cần phủ sóng rộng","tb":["1 Modem Wi-Fi 7","1 Access Point Wi-Fi 7"],"cam":0},{"ma":"COMBO SPEEDX1 V.VIP","d":"wifi7","ten":"Combo SpeedX1 - V.VIP","tocdo":"1 Gbps / 1 Gbps","ph":"Nhà nhiều thiết bị","tb":["1 Modem Wi-Fi 7","Truyền hình FPT Play V.VIP"],"cam":0},{"ma":"COMBO SPEEDX1 F1 V.VIP","d":"wifi7","ten":"Combo SpeedX1 F1 - V.VIP","tocdo":"1 Gbps / 1 Gbps","ph":"Nhà cần phủ sóng rộng","tb":["1 Modem Wi-Fi 7","1 Access Point Wi-Fi 7","Truyền hình FPT Play V.VIP"],"cam":0},{"ma":"SpeedX2","d":"wifi7","ten":"FPT SpeedX2","tocdo":"2 Gbps / 2 Gbps","ph":"50 thiết bị","tb":["1 Modem Wi-Fi 7 BE6500C","1 Access Point Wi-Fi 7 BE6500C"],"cam":0},{"ma":"SpeedX10","d":"wifi7","ten":"FPT SpeedX10","tocdo":"10 Gbps / 10 Gbps","ph":"90 thiết bị","tb":["1 Modem Wi-Fi 7 BE12000Z","1 Access Point Wi-Fi 7 BE15000Z"],"cam":0},{"ma":"Super 300 BIZ","d":"dn","ten":"Super300 Biz","tocdo":"300 / 300 Mbps","ph":"20 thiết bị","tb":["1 Router cân bằng tải Mikrotik RB760iGS","1 Access Point UniFi U7 Lite"],"cam":0},{"ma":"Super 300 BIZ Plus","d":"dn","ten":"Super300 Biz Plus","tocdo":"300 / 300 Mbps","ph":"20 thiết bị, cần IP tĩnh","tb":["1 Router cân bằng tải Mikrotik RB760iGS","1 Access Point UniFi U7 Lite","IP tĩnh tích hợp sẵn"],"cam":0},{"ma":"LUX 500","d":"dn","ten":"Internet Lux 500","tocdo":"500 / 500 Mbps","ph":"30 thiết bị","tb":["1 Modem Wi-Fi 6 AX3000HV2","1 Access Point Wi-Fi 6 AX3000C V2"],"cam":0},{"ma":"LUX 800","d":"dn","ten":"Internet Lux 800","tocdo":"800 / 800 Mbps","ph":"50 thiết bị","tb":["1 Modem Wi-Fi 6 AX3000HV2","1 Access Point Wi-Fi 6 AX3000C V2"],"cam":0},{"ma":"Super 500 BIZ","d":"dn","ten":"Super500 Biz","tocdo":"500 / 500 Mbps","ph":"50 thiết bị","tb":["1 Router cân bằng tải Mikrotik RB760iGS","1 Access Point UniFi U7 Lite"],"cam":0},{"ma":"Super 500 BIZ Plus","d":"dn","ten":"Super500 Biz Plus","tocdo":"500 / 500 Mbps","ph":"50 thiết bị, cần IP tĩnh","tb":["1 Router cân bằng tải Mikrotik RB760iGS","1 Access Point UniFi U7 Lite","IP tĩnh tích hợp sẵn"],"cam":0},{"ma":"Super 600 BIZ","d":"dn","ten":"Super600 Biz","tocdo":"600 / 600 Mbps","ph":"100 thiết bị","tb":["1 Router cân bằng tải Mikrotik RB4011iGS","1 Access Point UniFi U7 PRO"],"cam":0},{"ma":"Super 600 BIZ Plus","d":"dn","ten":"Super600 Biz Plus","tocdo":"600 / 600 Mbps","ph":"100 thiết bị, cần IP tĩnh","tb":["1 Router cân bằng tải Mikrotik RB4011iGS","1 Access Point UniFi U7 PRO","IP tĩnh tích hợp sẵn"],"cam":0},{"ma":"Super 800 BIZ","d":"dn","ten":"Super800 Biz","tocdo":"800 / 800 Mbps","ph":"120 thiết bị","tb":["1 Router cân bằng tải Mikrotik RB4011iGS","1 Access Point UniFi U7 PRO"],"cam":0},{"ma":"Super 800 BIZ Plus","d":"dn","ten":"Super800 Biz Plus","tocdo":"800 / 800 Mbps","ph":"120 thiết bị, cần IP tĩnh","tb":["1 Router cân bằng tải Mikrotik RB4011iGS","1 Access Point UniFi U7 PRO","IP tĩnh tích hợp sẵn"],"cam":0}]};
+  var PH = 'thaofptwifishop/fptwifishop-modules@e0e625602d49254f92a883238da86c83d0cd563d/data/phuong/';
+  var LOGO = 'data:image/png;base64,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';
+  var LIB = ['https://cdn.jsdelivr.net/npm/exceljs@4.4.0/dist/exceljs.min.js', 'https://cdnjs.cloudflare.com/ajax/libs/exceljs/4.4.0/exceljs.min.js'];
+  var KEY = 'bgo_nguoi_bao_gia';
+  var MAX = 4;
+  var S = new WeakMap();
+  var files = {};
+  var lib = null;
+  var TEN = { t12: 'Trả trước 12 tháng', t6: 'Trả trước 6 tháng', sau: 'Trả sau hằng tháng' };
+  var TYPE = { phuong: 'p', p: 'p', f: 'p', quan: 'q', q: 'q', huyen: 'h', h: 'h', xa: 'x', x: 'x', 'thi tran': 'tt', tt: 'tt', 'thi xa': 'tx', tx: 'tx', 'thanh pho': 'tp', tp: 'tp', 'dac khu': 'dk', dk: 'dk' };
+  var GLUE = /(^| )(thi tran|thi xa|thanh pho|dac khu|phuong|quan|huyen|xa|tt|tx|tp|dk|p|q|h|x|f) ?0*(\d+)(?= |$)/g;
+  var DROP = /(^| )(thi tran|thi xa|thanh pho|dac khu|phuong|quan|huyen|xa|tt|tx|tp|dk|p|q|h|x|f)(?= |$)/g;
+  var MULTI = /(^| )(thi tran|thi xa|thanh pho|dac khu)(?= )/g;
+  var NONE = '<li class="bgo__ward bgo__ward--none">Không thấy phường / xã này. <a class="bgo__ward-link" href="tel:0933000870">Gọi</a> hoặc <a class="bgo__ward-link" href="https://zalo.me/0933000870" target="_blank" rel="nofollow noopener">nhắn Zalo 0933 000 870</a>.</li>';
+  function fold(s) { return (s || '').toLowerCase().replace(/đ/g, 'd').normalize('NFD').replace(/[̀-ͯ]/g, ''); }
+  function slug(s) { return fold(s).replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, ''); }
+  function norm(s) { return (' ' + fold(s).replace(/[^a-z0-9]+/g, ' ') + ' ').replace(GLUE, function (m, a, k, n) { return a + TYPE[k] + n; }).replace(MULTI, function (m, a, k) { return a + TYPE[k]; }).replace(/\s+/g, ' ').trim(); }
+  function terms(q) { var s = ' ' + norm(q) + ' '; s = s.replace(DROP, ' ').replace(DROP, ' '); return s.trim() ? s.trim().split(' ') : []; }
+  function hit(tk, words, ph) {
+    if (ph && (' ' + words.join(' ')).indexOf(' ' + tk.join(' ')) < 0) { return false; }
+    return tk.every(function (t) {
+      if (/^[a-z]+\d+$/.test(t)) { return words.indexOf(t) >= 0; }
+      if (/^\d+$/.test(t)) { return words.some(function (w) { return /^[a-z]+\d+$/.test(w) && w.replace(/^[a-z]+/, '') === t; }); }
+      return words.some(function (w) { return w.indexOf(t) === 0; });
+    });
+  }
+  function short(s) { return s.replace(/^Thành phố /, 'TP. ').replace(/^Thị xã /, 'TX. ').replace(/^Thị trấn /, 'TT. ').replace(/^Quận /, 'Q. ').replace(/^Huyện /, 'H. ').replace(/^Phường /, 'P. ').replace(/^Xã /, 'X. '); }
+  function esc(s) { return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/"/g, '&quot;'); }
+  function isEdit(root) {
+    if (/EditViewLight/i.test(location.href)) { return true; }
+    try { if (window.top !== window && /EditViewLight/i.test(window.top.location.href)) { return true; } } catch (err) { }
+    return !!root.closest('.divWs1LightMainFrame');
+  }
+  function cleanPhone(v) { v = (v || '').replace(/[^\d+]/g, ''); var plus = v.charAt(0) === '+'; v = v.replace(/\+/g, ''); return (plus ? '+' : '') + v; }
+  function isPhone(v) { var d = (v || '').replace(/\D/g, ''); if (d.length === 11 && d.indexOf('84') === 0) { d = '0' + d.slice(2); } return /^0[35789]\d{8}$/.test(d) || /^02\d{9}$/.test(d); }
+  function q(r, s) { return r.querySelector(s); }
+  function fmt(v) { return String(Math.round(v)).replace(/\B(?=(\d{3})+(?!\d))/g, '.') + ' đ'; }
+  function today() { return new Date(Date.now() + 7 * 3600000).toISOString().slice(0, 10); }
+  function dmy(s) { return s.split('-').reverse().join('/'); }
+  function html(el, h) { if (el && el.innerHTML !== h) { el.innerHTML = h; } }
+  function show(el, on) { if (el) { el.classList.toggle('bgo__off--js', !on); } }
+  function val(root, c) { return q(root, c).value.replace(/\s+/g, ' ').trim(); }
+  function find(ma) { return D.goi.filter(function (g) { return g.ma === ma; })[0]; }
+  function dong(id) { return D.dong.filter(function (d) { return d[0] === id; })[0]; }
+  function prov(st) { return D.p[st.p]; }
+  function codesOf(st) { var r = prov(st)[3][st.r]; return r ? r[2] : Object.keys(D.g[prov(st)[0]]); }
+  function price(st, g) {
+    var G = D.g[prov(st)[0]], i = D.goi.indexOf(g);
+    if (st.g) { return G[st.g][i]; }
+    var vs = codesOf(st).map(function (c) { return G[c][i]; }).filter(function (v) { return v !== null; });
+    if (!vs.length) { return null; }
+    return vs.every(function (v) { return v === vs[0]; }) ? vs[0] : -1;
+  }
+  function promo(st, g) {
+    var t = today(), k = D.km;
+    if (!k || !st.g || t < k.tu || t > k.den) { return null; }
+    var l = k.nhom[st.g] || k.nhom[st.g.replace(/[A-Z]$/, '')];
+    return l && l.indexOf(g.ma) >= 0 ? k : null;
+  }
+  function sold(st, d) { return D.goi.filter(function (g) { return g.d === d && price(st, g) !== null; }); }
+  function picked(st) { return D.goi.filter(function (g) { return st.sel.indexOf(g.ma) >= 0 && price(st, g) !== null; }); }
+  /* one model feeds the preview, the print page and the Excel file */
+  function model(root, st) {
+    var L = picked(st), m = st.pay === 't12' ? 12 : (st.pay === 't6' ? 6 : 0), R = [], P = L.map(function (g) { return price(st, g); }), F = L.map(function (g) { return dong(g.d)[3]; });
+    var add = function (k, label, cells, o) { R.push(Object.assign({ k: k, label: label, cells: cells }, o || {})); };
+    var all = function (v) { return L.map(function () { return v; }); };
+    add('sec', 'CẤU HÌNH VÀ THIẾT BỊ');
+    add('text', 'Tốc độ tải xuống / tải lên', L.map(function (g) { return g.tocdo; }), { bold: 1 });
+    add('text', 'Phù hợp', L.map(function (g) { return g.ph; }));
+    add('text', 'Thiết bị, dịch vụ kèm theo', L.map(function (g) { return g.tb.join('\n+ '); }));
+    add('sec', (m ? 'CHI PHÍ TRẢ TRƯỚC ' + m + ' THÁNG' : 'CHI PHÍ TRẢ SAU HẰNG THÁNG') + ' (đã gồm VAT)');
+    add('vnd', 'Cước hằng tháng', P, { id: 'cuoc', bold: 1 });
+    if (m) {
+      add('thang', 'Số tháng trả trước', all(m), { id: 'so' });
+      add('vnd', 'Cước trả trước', P.map(function (v) { return v < 0 ? v : v * m; }), { id: 'tra', f: ['cuoc', '*', 'so'] });
+      add('vnd', 'Phí hoà mạng (đóng 1 lần)', F, { id: 'phi' });
+      add('vnd', 'TỔNG THANH TOÁN', P.map(function (v, i) { return v < 0 ? v : v * m + F[i]; }), { f: ['tra', '+', 'phi'], total: 1 });
+      var gift = m === 12, cam = gift && st.qua && L.some(function (g) { return g.cam; });
+      if (gift) {
+        add('sec', 'KHUYẾN MÃI');
+        add('tang', 'Tặng thêm tháng cước', all(1), { id: 'tang', bold: 1 });
+        add('thang', 'Tổng thời gian sử dụng', all(13), { f: ['so', '+', 'tang'] });
+        if (cam) { add('text', 'Quà tặng', L.map(function (g) { return g.cam ? '1 Camera AI (Play 4 hoặc IQ4S) + Cloud 12 tháng' : '–'; })); }
+      }
+    } else {
+      add('vnd', 'Phí hoà mạng (đóng khi lắp xong)', F, { total: 1 });
+      var K = L.map(function (g) { return promo(st, g); }), k = K.filter(Boolean)[0];
+      if (k) {
+        add('sec', 'KHUYẾN MÃI');
+        add('vnd', 'Cước ' + k.th + ' tháng đầu (giảm ' + k.pt + '%)', P.map(function (v, i) { return K[i] && v > 0 ? Math.round(v * (100 - k.pt) / 10000) * 100 : '–'; }), { bold: 1 });
+      }
+    }
+    var now = today(), who = val(root, '.bgo-nguoi') || 'Đỗ Đức Thảo', tel = val(root, '.bgo-sdt') || '0933 000 870', mail = val(root, '.bgo-mail');
+    var place = (val(root, '.bgo-diachi') ? val(root, '.bgo-diachi') + ', ' : '') + (st.ward ? st.ward + ', ' : '') + prov(st)[1];
+    return {
+      cols: L.map(function (g) { return g.ten; }), rows: R, khach: val(root, '.bgo-khach') || 'Quý khách hàng', noi: place, ngay: dmy(now), tra: TEN[st.pay],
+      lienhe: 'Liên hệ: ' + who + '  |  Điện thoại/Zalo: ' + tel + (mail ? '  |  Email: ' + mail : ''),
+      note: [
+        'Giá áp dụng tại ' + (st.ward ? st.ward + ', ' : '') + prov(st)[1] + ', theo chính sách và khuyến mãi của FPT Telecom tại ngày báo giá.',
+        'Thiết bị Wi-Fi do FPT Telecom trang bị cho mượn trong thời gian sử dụng dịch vụ. Miễn phí công lắp đặt.',
+        (m ? '' : 'Cước đóng trước ngày 12 hằng tháng. ') + 'Xuất hoá đơn VAT theo tên công ty hoặc cá nhân. Công ty đăng ký cần giấy phép kinh doanh và căn cước của người đứng tên.',
+        'Hợp đồng ký trực tiếp với FPT Telecom. Thanh toán qua ứng dụng Hi FPT hoặc mã QR có đơn vị nhận là FPT Telecom, không chuyển vào tài khoản cá nhân.'
+      ],
+      cuoi: 'Báo giá được tạo từ trang fptwifishop.vn vào ngày ' + dmy(now) + '. Liên hệ ' + who + ' – ' + tel + ' để được tư vấn chi tiết.'
+    };
+  }
+  var HEAD = 'CÔNG TY CỔ PHẦN VIỄN THÔNG FPT (FPT TELECOM)';
+  function text(r, v) {
+    if (v === -1) { return 'Chọn phường'; }
+    if (typeof v !== 'number') { return v; }
+    return r.k === 'vnd' ? fmt(v) : (r.k === 'tang' ? 'Tặng ' + v + ' tháng' : v + ' tháng');
+  }
+  function sheet(M) {
+    var n = M.cols.length, w = Math.round(76 / n), bd = 'border:1px solid #bfbfbf;padding:5px 7px;vertical-align:middle;';
+    var h = '<table style="width:100%;border-collapse:collapse;margin-bottom:8px"><tr><td style="width:120px;padding:0 14px 0 0;border:0"><img src="' + LOGO + '" alt="Logo FPT" width="106" height="64" style="display:block;opacity:1;width:106px;height:64px"></td><td style="border:0;padding:0;text-align:left"><strong style="color:#0066b3;font-size:1.1em">' + HEAD + '</strong><br><span style="color:#595959">' + esc(M.lienhe) + '</span></td></tr></table>';
+    h += '<div style="margin:6px 0 10px;color:#c2410c;font-size:1.6em;font-weight:bold;text-align:center">BÁO GIÁ DỊCH VỤ INTERNET FPT</div>';
+    h += '<table style="width:100%;border-collapse:collapse;margin-bottom:10px"><tr><td style="border:0;padding:2px 0;text-align:left">Kính gửi: <strong>' + esc(M.khach) + '</strong></td><td style="border:0;padding:2px 0;text-align:right;white-space:nowrap">Ngày báo giá: <strong>' + M.ngay + '</strong></td></tr><tr><td style="border:0;padding:2px 0;text-align:left">Địa chỉ lắp đặt: <strong>' + esc(M.noi) + '</strong></td><td style="border:0;padding:2px 0;text-align:right;white-space:nowrap">Hình thức: <strong>' + M.tra + '</strong></td></tr></table>';
+    h += '<table style="width:100%;border-collapse:collapse;table-layout:fixed"><tr><td style="' + bd + 'width:24%;background:#0066b3;color:#fff;font-weight:bold;text-align:left">GÓI CƯỚC</td>' + M.cols.map(function (c) { return '<td style="' + bd + 'width:' + w + '%;background:#0066b3;color:#fff;font-weight:bold;text-align:center">' + esc(c) + '</td>'; }).join('') + '</tr>';
+    M.rows.forEach(function (r) {
+      if (r.k === 'sec') { h += '<tr><td colspan="' + (n + 1) + '" style="' + bd + 'background:#dce9f5;color:#0066b3;font-weight:bold;text-align:left">' + r.label + '</td></tr>'; return; }
+      var bg = r.total ? 'background:#fff0e5;' : '';
+      h += '<tr><td style="' + bd + 'text-align:left;font-weight:bold;' + (bg || 'background:#f2f6fa;') + '">' + r.label + '</td>' + r.cells.map(function (v) { return '<td style="' + bd + bg + 'text-align:center;' + (r.total ? 'color:#c2410c;' : '') + (r.total || r.bold ? 'font-weight:bold' : '') + '">' + esc(text(r, v)).replace(/\n/g, '<br>') + '</td>'; }).join('') + '</tr>';
+    });
+    h += '</table><div style="margin:10px 0 3px;color:#0066b3;font-weight:bold;text-align:left">Ghi chú</div>' + M.note.map(function (t, i) { return '<div style="margin:0 0 3px;text-align:left">' + (i + 1) + '. ' + esc(t) + '</div>'; }).join('');
+    return h + '<div style="margin-top:10px;font-style:italic;text-align:center">' + esc(M.cuoi) + '</div>';
+  }
+  function fname(M) { return 'Bao gia Internet FPT - ' + (fold(M.khach).replace(/[^a-z0-9]+/g, ' ').trim().replace(/(^| )[a-z]/g, function (c) { return c.toUpperCase(); }).slice(0, 60) || 'Khach hang'); }
+  function loadLib() {
+    if (window.ExcelJS) { return Promise.resolve(window.ExcelJS); }
+    if (lib) { return lib; }
+    lib = (function next(i) {
+      if (i >= LIB.length) { lib = null; return Promise.reject(new Error('lib')); }
+      return new Promise(function (ok, no) {
+        var s = document.createElement('script');
+        s.src = LIB[i];
+        s.onload = function () { if (window.ExcelJS) { ok(window.ExcelJS); } else { no(); } };
+        s.onerror = no;
+        document.head.appendChild(s);
+      }).catch(function () { return next(i + 1); });
+    })(0);
+    return lib;
+  }
+  function lines(t, w) { return String(t).split('\n').reduce(function (s, x) { return s + Math.max(1, Math.ceil(x.length / w)); }, 0); }
+  function excel(E, M) {
+    var wb = new E.Workbook(), n = M.cols.length, W = [28];
+    wb.creator = 'fptwifishop.vn';
+    var ws = wb.addWorksheet('Bao gia', { views: [{ showGridLines: false }], pageSetup: { paperSize: 9, orientation: n > 2 ? 'landscape' : 'portrait', fitToPage: true, fitToWidth: 1, fitToHeight: 1, horizontalCentered: true, margins: { left: 0.4, right: 0.4, top: 0.4, bottom: 0.4, header: 0.2, footer: 0.2 } } });
+    var cw = n === 1 ? 66 : (n === 2 ? 38 : 27);
+    for (var i = 0; i < n; i++) { W.push(cw); }
+    W.forEach(function (w, j) { ws.getColumn(j + 1).width = w; });
+    var last = n + 1, total = W.reduce(function (a, b) { return a + b; }, 0), r = 1;
+    var bd = { style: 'thin', color: { argb: 'FFBFBFBF' } }, box = { left: bd, right: bd, top: bd, bottom: bd };
+    var font = function (o) { return Object.assign({ name: 'Arial', size: 10 }, o || {}); };
+    var fill = function (c) { return { type: 'pattern', pattern: 'solid', fgColor: { argb: 'FF' + c } }; };
+    var put = function (row, col, v, f, h, to) {
+      var c = ws.getCell(row, col);
+      if (to && to > col) { ws.mergeCells(row, col, row, to); }
+      c.value = v; c.font = font(f); c.alignment = { horizontal: h || 'left', vertical: 'middle', wrapText: true };
+      return c;
+    };
+    ws.addImage(wb.addImage({ base64: LOGO, extension: 'png' }), { tl: { col: 0, row: 0 }, ext: { width: 126, height: 76 } });
+    put(1, 2, HEAD, { bold: true, size: 12, color: { argb: 'FF0066B3' } }, 'left', last);
+    put(2, 2, M.lienhe, { size: 9, color: { argb: 'FF595959' } }, 'left', last);
+    ws.getRow(1).height = 26; ws.getRow(2).height = n < 3 ? 28 : 20; ws.getRow(3).height = 14;
+    put(4, 1, 'BÁO GIÁ DỊCH VỤ INTERNET FPT', { bold: true, size: 18, color: { argb: 'FFF37021' } }, 'center', last);
+    ws.getRow(4).height = 32;
+    r = 5;
+    [['Kính gửi:', M.khach], ['Địa chỉ lắp đặt:', M.noi], ['Ngày báo giá:', M.ngay], ['Hình thức:', M.tra]].forEach(function (x) {
+      put(r, 1, x[0], { color: { argb: 'FF595959' } }); put(r, 2, x[1], { bold: true }, 'left', last); ws.getRow(r).height = 14 * lines(x[1], total - 34) + 3; r++;
+    });
+    ws.getRow(r).height = 8; r++;
+    [['GÓI CƯỚC'].concat(M.cols)].forEach(function (x) { x.forEach(function (v, j) { var c = put(r, j + 1, v, { bold: true, color: { argb: 'FFFFFFFF' } }, j ? 'center' : 'left'); c.fill = fill('0066B3'); c.border = box; }); ws.getRow(r).height = 26; r++; });
+    var at = {}, NF = { vnd: '#,##0" đ"', thang: '0" tháng"', tang: '"Tặng "0" tháng"' };
+    M.rows.forEach(function (x) {
+      if (x.k === 'sec') { for (var j = 1; j <= last; j++) { ws.getCell(r, j).border = box; } var s = put(r, 1, x.label, { bold: true, color: { argb: 'FF0066B3' } }, 'left', last); s.fill = fill('DCE9F5'); s.border = box; ws.getRow(r).height = 18; r++; return; }
+      if (x.id) { at[x.id] = r; }
+      var lab = put(r, 1, x.label, { bold: true }), hi = lines(x.label, 27); lab.border = box; lab.fill = fill(x.total ? 'FFF0E5' : 'F2F6FA');
+      x.cells.forEach(function (v, j) {
+        var L = ws.getColumn(j + 2).letter, num = typeof v === 'number';
+        var c = put(r, j + 2, num && x.f ? { formula: L + at[x.f[0]] + x.f[1] + L + at[x.f[2]], result: v } : v, { bold: !!(x.bold || x.total), color: { argb: x.total ? 'FFC2410C' : 'FF000000' } }, 'center');
+        c.border = box;
+        if (num) { c.numFmt = NF[x.k]; } else { hi = Math.max(hi, lines(v, cw - 3)); }
+        if (x.total) { c.fill = fill('FFF0E5'); }
+      });
+      ws.getRow(r).height = Math.max(x.total ? 26 : 19, hi * 13.5 + 6); r++;
+    });
+    ws.getRow(r).height = 8; r++;
+    put(r, 1, 'Ghi chú', { bold: true, color: { argb: 'FF0066B3' } }, 'left', last); r++;
+    M.note.forEach(function (t, j) { put(r, 1, (j + 1) + '. ' + t, { size: 9 }, 'left', last); ws.getRow(r).height = 12.5 * lines(t, total * 1.05) + 3; r++; });
+    ws.getRow(r).height = 6; r++;
+    put(r, 1, M.cuoi, { italic: true }, 'center', last); ws.getRow(r).height = 14 * lines(M.cuoi, total) + 6;
+    ws.pageSetup.printArea = 'A1:' + ws.getColumn(last).letter + r;
+    return wb.xlsx.writeBuffer();
+  }
+  function msg(root, t, ok) { var m = q(root, '.bgo__msg'); m.textContent = t || ''; m.classList.toggle('bgo__msg--js-ok', !!ok); }
+  function ready(root, st) {
+    if (!st.ward) { msg(root, 'Anh/chị chọn phường / xã trước để báo giá đúng.'); q(root, '.bgo__pickers').scrollIntoView({ behavior: 'smooth', block: 'center' }); return false; }
+    if (!picked(st).length) { msg(root, 'Anh/chị chọn ít nhất 1 gói cước.'); return false; }
+    return true;
+  }
+  function inApp() { return /Zalo|FBAN|FBAV|FB_IAB|Instagram/i.test(navigator.userAgent); }
+  function doExcel(root, st) {
+    if (!ready(root, st)) { return; }
+    var b = q(root, '.bgo-excel'), M = model(root, st);
+    b.classList.add('bgo__act--js-busy'); b.textContent = 'Đang tạo file...'; msg(root, '');
+    loadLib().then(function (E) { return excel(E, M); }).then(function (buf) {
+      var u = URL.createObjectURL(new Blob([buf], { type: 'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet' })), a = document.createElement('a');
+      a.href = u; a.download = fname(M) + '.xlsx'; document.body.appendChild(a); a.click(); a.remove();
+      setTimeout(function () { URL.revokeObjectURL(u); }, 60000);
+      if (inApp()) { msg(root, 'Nếu chưa thấy file, hãy mở trang này bằng Chrome hoặc Safari rồi tải lại.'); } else { msg(root, 'Đã tạo file ' + a.download, true); }
+    }).catch(function () { msg(root, 'Chưa tạo được file Excel. Anh/chị thử lại, hoặc dùng nút In / Lưu PDF.'); }).then(function () {
+      b.classList.remove('bgo__act--js-busy'); b.textContent = 'Tải file Excel';
+    });
+  }
+  function doPrint(root, st) {
+    if (!ready(root, st)) { return; }
+    var M = model(root, st), w = window.open('', '_blank');
+    if (!w) { msg(root, 'Trình duyệt đang chặn cửa sổ in. Anh/chị cho phép mở cửa sổ rồi bấm lại.'); return; }
+    msg(root, '');
+    w.document.write('<!doctype html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>' + esc(fname(M)) + '</title><style>@page{size:A4 ' + (M.cols.length > 2 ? 'landscape' : 'portrait') + ';margin:8mm}body{margin:0 auto;max-width:1040px;padding:12px;color:#1d1d1d;font:11px/1.35 Arial,sans-serif;-webkit-print-color-adjust:exact;print-color-adjust:exact}button{display:block;margin:0 auto 14px;padding:12px 24px;border:0;border-radius:8px;background:#c2410c;color:#fff;font:bold 16px Arial,sans-serif}@media print{button{display:none}body{padding:0}td{padding-top:3px!important;padding-bottom:3px!important}}</style></head><body><button type="button" onclick="window.print()">In / Lưu PDF</button>' + sheet(M) + '</body></html>');
+    w.document.close();
+    setTimeout(function () { try { w.focus(); w.print(); } catch (e) { } }, 400);
+  }
+  function opts(list, attr, cur) {
+    return list.map(function (o) { return '<button type="button" class="bgo__opt' + (o[0] === cur ? ' bgo__opt--js-on' : '') + '" data-' + attr + '="' + esc(o[0]) + '" aria-pressed="' + (o[0] === cur) + '">' + esc(o[1]) + '</button>'; }).join('');
+  }
+  function loadWards(slug) {
+    if (files[slug]) { return files[slug]; }
+    var u = ['https://cdn.jsdelivr.net/gh/' + PH + slug + '.json', 'https://raw.githubusercontent.com/' + PH.replace('@', '/') + slug + '.json'];
+    files[slug] = (function next(i) {
+      if (i >= u.length) { files[slug] = null; return Promise.resolve(null); }
+      return fetch(u[i]).then(function (r) { if (!r.ok) { throw 0; } return r.json(); }).catch(function () { return next(i + 1); });
+    })(0);
+    return files[slug];
+  }
+  function useWards(st, f) {
+    var key = function (s) { return fold(s.replace(/^(Phường|Xã|Đặc khu) /, '')); }, seen = {};
+    st.olds = {};
+    st.wards = f.w.map(function (w) { return [w[0], w[1]]; }).sort(function (a, b) { return key(a[0]).localeCompare(key(b[0])); });
+    st.wards.forEach(function (w) { var k = slug(w[0]); seen[k] = (seen[k] || 0) + 1; w[2] = seen[k] > 1 ? k + '-' + seen[k] : k; w[3] = norm(w[0]).split(' '); });
+    Object.keys(f.o).forEach(function (name) {
+      st.olds[name] = f.o[name].split(';').reduce(function (l, part) {
+        var i = part.indexOf('='), d = part.slice(0, i).trim(), nd = norm(d).split(' ');
+        return l.concat(part.slice(i + 1).split(',').map(function (x) { x = x.trim(); return { w: x, d: d, nd: nd, nw: norm(x + ' ' + d).split(' ') }; }));
+      }, []);
+    });
+  }
+  function needWards(root, st) {
+    var at = prov(st)[0], ul = q(root, '.bgo-list-ward');
+    if (st.wards) { fillWards(root, st); return Promise.resolve(true); }
+    ul.innerHTML = '<li class="bgo__ward bgo__ward--none">Đang tải danh sách...</li>';
+    return loadWards(at).then(function (f) {
+      if (prov(st)[0] !== at) { return false; }
+      if (!f) { ul.innerHTML = NONE.replace('Không thấy phường / xã này.', 'Chưa tải được danh sách.'); return false; }
+      if (!st.wards) { useWards(st, f); }
+      fillWards(root, st);
+      return true;
+    });
+  }
+  function listWards(st, tk, ph, scope) {
+    var top = '', rest = '';
+    st.wards.forEach(function (w) {
+      if (scope && scope.indexOf(w[1]) < 0) { return; }
+      var note = '';
+      if (tk.length && !hit(tk, w[3], ph)) {
+        var o = null, only = false;
+        (st.olds[w[0]] || []).some(function (e) {
+          if (hit(tk, e.nd, ph)) { o = e; only = true; return true; }
+          if (!o && e.w && hit(tk, e.nw, ph)) { o = e; }
+          return false;
+        });
+        if (!o) { return; }
+        note = '<span class="bgo__ward-old">Trước đây: ' + esc(only || !o.w ? 'thuộc ' + short(o.d) : short(o.w) + ', ' + short(o.d)) + '</span>';
+      }
+      var li = '<li class="bgo__ward" data-value="' + esc(w[0]) + '">' + esc(w[0]) + note + '</li>';
+      if (note) { rest += li; } else { top += li; }
+    });
+    return top + rest;
+  }
+  function fillWards(root, st) {
+    var tk = terms(q(root, '.bgo-search-ward').value), h = listWards(st, tk, true, tk.length ? null : codesOf(st));
+    if (!h && tk.length) { h = listWards(st, tk, false, null); }
+    q(root, '.bgo-list-ward').innerHTML = h || NONE;
+  }
+  function fillProv(root) {
+    var k = fold(q(root, '.bgo-search-prov').value).trim();
+    q(root, '.bgo-list-prov').innerHTML = D.p.map(function (p, i) {
+      var at = -1;
+      if (k && fold(p[1]).indexOf(k) < 0) { p[3].forEach(function (r, n) { if (at < 0 && fold(r[1]).indexOf(k) >= 0) { at = n; } }); if (at < 0) { return ''; } }
+      return '<li class="bgo__ward" data-tinh="' + i + '" data-vung="' + at + '">' + esc(p[1]) + (p[3].length > 1 ? '<span class="bgo__ward-old">Gồm ' + esc(p[3].map(function (r) { return r[1]; }).join(', ')) + '</span>' : '') + '</li>';
+    }).join('') || '<li class="bgo__ward bgo__ward--none">Không thấy tỉnh / thành này.</li>';
+  }
+  function setRegion(st, i) { var r = prov(st)[3][i]; st.r = r ? i : -1; st.g = r ? r[3] : prov(st)[2]; st.ward = ''; st.ws = ''; }
+  function setProv(root, st, i, r) { st.p = i; st.wards = null; q(root, '.bgo-search-ward').value = ''; setRegion(st, r >= 0 ? r : D.p[i][4]); }
+  function setWard(st, name) {
+    var w = (st.wards || []).filter(function (x) { return x[0] === name || x[2] === name; })[0];
+    if (!w) { return; }
+    prov(st)[3].forEach(function (r, i) { if (r[2].indexOf(w[1]) >= 0) { st.r = i; } });
+    st.ward = w[0]; st.ws = w[2]; st.g = w[1];
+  }
+  function view(root, st) {
+    var M = model(root, st);
+    html(q(root, '.bgo__sheet'), M.cols.length ? sheet(M) : 'Chọn ít nhất 1 gói cước để xem báo giá.');
+  }
+  function render(root, st) {
+    var p = prov(st);
+    q(root, '.bgo-cur-prov').textContent = p[1];
+    q(root, '.bgo-cur-ward').textContent = st.ward || 'Chọn phường / xã';
+    html(q(root, '.bgo__regions'), opts(p[3].map(function (r, i) { return [String(i), r[0]]; }), 'vung', String(st.r)));
+    show(q(root, '.bgo__regions'), p[3].length > 1);
+    show(q(root, '.bgo__hint'), !st.ward);
+    html(q(root, '.bgo-pay-list'), opts(Object.keys(TEN).map(function (k) { return [k, TEN[k]]; }), 'tra', st.pay));
+    var ds = D.dong.filter(function (d) { return sold(st, d[0]).length; });
+    if (!ds.some(function (d) { return d[0] === st.d; })) { st.d = 'dn'; }
+    html(q(root, '.bgo-dong-list'), opts(ds.map(function (d) { return [d[0], d[1]]; }), 'dong', st.d));
+    var full = picked(st).length >= MAX;
+    html(q(root, '.bgo__packs'), sold(st, st.d).map(function (g) {
+      var on = st.sel.indexOf(g.ma) >= 0, v = price(st, g);
+      return '<button type="button" class="bgo__pack' + (on ? ' bgo__pack--js-on' : (full ? ' bgo__pack--js-full' : '')) + '" data-goi="' + esc(g.ma) + '" aria-pressed="' + on + '"><span class="bgo__pack-name">' + (on ? '✓ ' : '') + esc(g.ten) + '</span>' + esc(g.tocdo) + '<span class="bgo__pack-price">' + (v < 0 ? 'Chọn phường' : fmt(v) + '/tháng') + '</span></button>';
+    }).join(''));
+    show(q(root, '.bgo__check'), st.pay === 't12' && picked(st).some(function (g) { return g.cam; }));
+    show(q(root, '.bgo-max'), false);
+    view(root, st);
+  }
+  function save(root, st) {
+    if (isEdit(root) || !window.URL || !history.replaceState) { return; }
+    var u = new URL(location.href), o = { tinh: prov(st)[0], vung: st.ws || st.r < 0 ? '' : String(st.r), phuong: st.ws, goi: picked(st).map(function (g) { return slug(g.ma); }).join('.'), tra: st.pay };
+    Object.keys(o).forEach(function (k) { if (o[k]) { u.searchParams.set(k, o[k]); } else { u.searchParams.delete(k); } });
+    history.replaceState(null, '', u.toString());
+  }
+  function shut(root, keep) { root.querySelectorAll('.bgo__picker').forEach(function (d) { if (d !== keep) { d.open = false; } }); }
+  function start(root) {
+    if (S.has(root)) { return; }
+    var st = { d: 'dn', sel: ['Super 300 BIZ', 'LUX 500', 'LUX 800'], pay: 't12', qua: false, wards: null }, WHO = ['.bgo-nguoi', '.bgo-sdt', '.bgo-mail'];
+    shut(root);
+    setProv(root, st, 0, 0);
+    try { var o = JSON.parse(localStorage.getItem(KEY) || 'null'); if (o && !isEdit(root)) { WHO.forEach(function (c, i) { if (typeof o[i] === 'string') { q(root, c).value = o[i]; } }); } } catch (e) { }
+    var click = function (e) {
+      var t = e.target, b = t.closest('button'), w = t.closest('.bgo__ward');
+      if (b && root.contains(b)) {
+        var a = function (n) { return b.getAttribute('data-' + n); };
+        if (b.classList.contains('bgo-excel')) { doExcel(root, st); return; }
+        if (b.classList.contains('bgo-print')) { doPrint(root, st); return; }
+        if (a('vung')) { setRegion(st, +a('vung')); }
+        else if (a('tra')) { st.pay = a('tra'); }
+        else if (a('dong')) { st.d = a('dong'); }
+        else if (a('goi')) {
+          var i = st.sel.indexOf(a('goi'));
+          if (i >= 0) { st.sel.splice(i, 1); }
+          else {
+            if (picked(st).length >= MAX) { show(q(root, '.bgo-max'), true); return; }
+            st.sel = picked(st).map(function (g) { return g.ma; }).concat(a('goi'));
+          }
+        } else { return; }
+        var key = ['vung', 'tra', 'dong', 'goi'].filter(a)[0], v = a(key);
+        msg(root, ''); render(root, st); save(root, st);
+        root.querySelectorAll('button[data-' + key + ']').forEach(function (x) { if (x.getAttribute('data-' + key) === v) { x.focus({ preventScroll: true }); } });
+        return;
+      }
+      if (w && w.hasAttribute('data-tinh')) { setProv(root, st, +w.getAttribute('data-tinh'), +w.getAttribute('data-vung')); }
+      else if (w && w.getAttribute('data-value')) { setWard(st, w.getAttribute('data-value')); }
+      else { return; }
+      q(root, '.bgo-search-prov').value = ''; q(root, '.bgo-search-ward').value = '';
+      msg(root, ''); shut(root); render(root, st); save(root, st);
+    };
+    var input = function (e) {
+      var c = e.target.classList;
+      if (c.contains('bgo-search-prov')) { fillProv(root); }
+      else if (c.contains('bgo-search-ward')) { if (st.wards) { fillWards(root, st); } }
+      else if (c.contains('bgo-qua')) { st.qua = e.target.checked; view(root, st); }
+      else if (c.contains('bgo__input')) {
+        view(root, st);
+        if (!isEdit(root) && WHO.some(function (x) { return c.contains(x.slice(1)); })) { try { localStorage.setItem(KEY, JSON.stringify(WHO.map(function (x) { return val(root, x); }))); } catch (err) { } }
+      }
+    };
+    var toggle = function (e) {
+      var d = e.target;
+      if (!d.open || !d.classList.contains('bgo__picker')) { return; }
+      shut(root, d);
+      if (d.classList.contains('bgo__picker--prov')) { fillProv(root); } else { needWards(root, st); }
+    };
+    var doc = function (e) { if (!e.target.closest || !e.target.closest('.bgo__picker')) { shut(root); } };
+    var esck = function (e) { if (e.key === 'Escape') { shut(root); } };
+    root.addEventListener('click', click);
+    root.addEventListener('input', input);
+    root.addEventListener('toggle', toggle, true);
+    document.addEventListener('click', doc);
+    document.addEventListener('keydown', esck);
+    S.set(root, function () {
+      root.removeEventListener('click', click);
+      root.removeEventListener('input', input);
+      root.removeEventListener('toggle', toggle, true);
+      document.removeEventListener('click', doc);
+      document.removeEventListener('keydown', esck);
+    });
+    st.qua = q(root, '.bgo-qua').checked;
+    var u = new URLSearchParams(location.search), ph = u.get('phuong');
+    D.p.forEach(function (p, i) { if (p[0] === u.get('tinh')) { setProv(root, st, i, u.get('vung') ? +u.get('vung') : -1); } });
+    var gs = (u.get('goi') || '').split('.'), l = D.goi.filter(function (g) { return gs.indexOf(slug(g.ma)) >= 0; }).slice(0, MAX);
+    if (l.length) { st.sel = l.map(function (g) { return g.ma; }); st.d = l[0].d; }
+    if (Object.prototype.hasOwnProperty.call(TEN, u.get('tra'))) { st.pay = u.get('tra'); }
+    render(root, st);
+    if (ph) { needWards(root, st).then(function (ok) { if (ok && !st.ward) { setWard(st, ph); render(root, st); } }); }
+  }
+  function init() { document.querySelectorAll('.bgo').forEach(start); }
+  function destroy() { document.querySelectorAll('.bgo').forEach(function (r) { if (S.has(r)) { S.get(r)(); S.delete(r); } }); }
+  window.bgoTao = { init: init, destroy: destroy };
+  if (document.readyState === 'loading') { document.addEventListener('DOMContentLoaded', init); } else { init(); }
+})();
+</script>

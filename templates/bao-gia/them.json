@@ -1,0 +1,28 @@
+{
+ "_ghi_chu": "Rieng cho /bao-gia-internet-fpt. goi = goi them ngoai templates/dang-ky-online/goi.json, gia toan quoc lay tu /bang-gia-fpt (doi gia: python3 tools/build-bao-gia.py --nguon bgf.html). chi_tinh = chi hien o tinh do (Wi-Fi 7). bo = khong dua vao bao gia (Triple co phi camera 400k). tb/ph = chu ghi trong bao gia.",
+ "bo": ["TRIPLE GIGA AN TAM 7", "TRIPLE GIGA F1 AN TAM 7", "TRIPLE SKY AN TAM 7", "TRIPLE META AN TAM 7"],
+ "goi": [
+  {"ma": "Super 500 BIZ", "ten": "Super500 Biz", "d": "dn", "gia": 1400000, "tocdo": "500 / 500 Mbps", "tb": ["CBT", "UNIFI"]},
+  {"ma": "Super 500 BIZ Plus", "ten": "Super500 Biz Plus", "d": "dn", "gia": 1700000, "tocdo": "500 / 500 Mbps", "tb": ["CBT", "UNIFI", "IP"]},
+  {"ma": "Super 600 BIZ", "ten": "Super600 Biz", "d": "dn", "gia": 2500000, "tocdo": "600 / 600 Mbps", "tb": ["CBT4", "UNIFIP"]},
+  {"ma": "Super 600 BIZ Plus", "ten": "Super600 Biz Plus", "d": "dn", "gia": 2800000, "tocdo": "600 / 600 Mbps", "tb": ["CBT4", "UNIFIP", "IP"]},
+  {"ma": "Super 800 BIZ", "ten": "Super800 Biz", "d": "dn", "gia": 3400000, "tocdo": "800 / 800 Mbps", "tb": ["CBT4", "UNIFIP"]},
+  {"ma": "Super 800 BIZ Plus", "ten": "Super800 Biz Plus", "d": "dn", "gia": 3800000, "tocdo": "800 / 800 Mbps", "tb": ["CBT4", "UNIFIP", "IP"]},
+  {"ma": "SpeedX2", "ten": "FPT SpeedX2", "d": "wifi7", "gia": 999000, "tocdo": "2 Gbps / 2 Gbps", "tb": ["BE65", "AP65"], "chi_tinh": ["ho-chi-minh"]},
+  {"ma": "SpeedX10", "ten": "FPT SpeedX10", "d": "wifi7", "gia": 1599000, "tocdo": "10 Gbps / 10 Gbps", "tb": ["BE120", "AP150"], "chi_tinh": ["ho-chi-minh"]}
+ ],
+ "ph": {
+  "META": "Đến 25 thiết bị", "META F1": "Đến 25 thiết bị, nhà nhiều phòng",
+  "Super 300 BIZ": "20 thiết bị", "Super 300 BIZ Plus": "20 thiết bị, cần IP tĩnh", "LUX 500": "30 thiết bị", "LUX 800": "50 thiết bị",
+  "Super 500 BIZ": "50 thiết bị", "Super 500 BIZ Plus": "50 thiết bị, cần IP tĩnh", "Super 600 BIZ": "100 thiết bị", "Super 600 BIZ Plus": "100 thiết bị, cần IP tĩnh",
+  "Super 800 BIZ": "120 thiết bị", "Super 800 BIZ Plus": "120 thiết bị, cần IP tĩnh", "SpeedX2": "50 thiết bị", "SpeedX10": "90 thiết bị"
+ },
+ "tb": {
+  "M6": "1 Modem Wi-Fi 6 AX3000CV2 (băng tần kép)", "MESH1": "1 Mesh Wi-Fi 6", "MESH2": "2 Mesh Wi-Fi 6", "MESH3": "3 Mesh Wi-Fi 6",
+  "VVIP": "Truyền hình FPT Play V.VIP", "M7": "1 Modem Wi-Fi 7", "AP7": "1 Access Point Wi-Fi 7",
+  "CBT": "1 Router cân bằng tải Mikrotik RB760iGS", "UNIFI": "1 Access Point UniFi U7 Lite", "IP": "IP tĩnh tích hợp sẵn",
+  "CBT4": "1 Router cân bằng tải Mikrotik RB4011iGS", "UNIFIP": "1 Access Point UniFi U7 PRO",
+  "HV2": "1 Modem Wi-Fi 6 AX3000HV2", "APC": "1 Access Point Wi-Fi 6 AX3000C V2",
+  "BE65": "1 Modem Wi-Fi 7 BE6500C", "AP65": "1 Access Point Wi-Fi 7 BE6500C", "BE120": "1 Modem Wi-Fi 7 BE12000Z", "AP150": "1 Access Point Wi-Fi 7 BE15000Z"
+ }
+}

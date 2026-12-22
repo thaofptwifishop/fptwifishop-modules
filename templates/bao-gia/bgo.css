@@ -1,0 +1,44 @@
+.w1-freecustom-copN .bgo__main{display:flex;flex-wrap:wrap;align-items:flex-start;justify-content:space-between}
+.w1-freecustom-copN .bgo__card{width:calc(42% - 1rem);padding:2.4rem;border-radius:1.6rem;background:#fff;box-shadow:0 .6rem 1.8rem rgba(30,50,120,.08);box-sizing:border-box}
+.w1-freecustom-copN .bgo__card--view{width:calc(58% - 1rem)}
+.w1-freecustom-copN .bgo__row{margin:0 0 1rem}
+.w1-freecustom-copN .bgo__cap{display:block;margin:0 0 .4rem;color:#4b5563;font-size:1.4rem;line-height:1.4}
+.w1-freecustom-copN .bgo__packs{display:flex;flex-wrap:wrap;margin:0 -.4rem}
+.w1-freecustom-copN .bgo__pack{width:calc(50% - .8rem);margin:0 .4rem .8rem;padding:1.1rem 1.2rem;border:.15rem solid #cfd5e3;border-radius:1.2rem;background:#fff;color:#4b5563;font-family:inherit;font-size:1.35rem;line-height:1.45;text-align:left;cursor:pointer}
+.w1-freecustom-copN .bgo__pack--js-on{border-color:#c2410c;background:#fff7f0;box-shadow:0 0 0 .15rem #c2410c}
+.w1-freecustom-copN .bgo__pack--js-full{opacity:.5}
+.w1-freecustom-copN .bgo__pack-name{display:block;color:#1d1d1d;font-size:1.5rem;font-weight:700}
+.w1-freecustom-copN .bgo__pack-price{display:block;color:#c2410c;font-size:1.5rem;font-weight:700}
+.w1-freecustom-copN .bgo__check{display:flex;align-items:flex-start;margin:1.4rem 0 0;color:#1f2a44;font-size:1.45rem;line-height:1.5;cursor:pointer}
+.w1-freecustom-copN .bgo__tick{width:1.8rem;min-width:1.8rem;height:1.8rem;margin:.2rem 1rem 0 0;accent-color:#c2410c}
+.w1-freecustom-copN .bgo__viewhead{margin:0 0 1.2rem;color:#1d1d1d;font-size:1.8rem;font-weight:700;line-height:1.4}
+.w1-freecustom-copN .bgo__paper{padding:1.6rem;border:.1rem solid #d5dae6;border-radius:.8rem;background:#fff;overflow-x:auto}
+.w1-freecustom-copN .bgo__sheet{min-width:56rem;color:#1d1d1d;font-family:Arial,sans-serif;font-size:1.25rem;line-height:1.45}
+.w1-freecustom-copN .bgo__acts{display:flex;flex-wrap:wrap;justify-content:space-between;margin-top:1.6rem}
+.w1-freecustom-copN .bgo__act{width:calc(50% - .5rem);min-height:5.2rem;padding:.8rem;border:.15rem solid #15803d;border-radius:1rem;background:#15803d;color:#fff;font-family:inherit;font-size:1.65rem;font-weight:700;cursor:pointer;box-sizing:border-box}
+.w1-freecustom-copN .bgo__act--print{border-color:#c2410c;background:#fff;color:#c2410c}
+.w1-freecustom-copN .bgo__act--js-busy{opacity:.6;pointer-events:none}
+.w1-freecustom-copN .bgo__msg{margin:1rem 0 0;color:#b91c1c;font-size:1.45rem;font-weight:600;line-height:1.5}
+.w1-freecustom-copN .bgo__msg--js-ok{color:#15803d}
+.w1-freecustom-copN .bgo__links{display:flex;flex-wrap:wrap;justify-content:space-between;margin-top:1rem}
+.w1-freecustom-copN .bgo__more{display:flex;flex-wrap:wrap;justify-content:space-between;margin-top:3.2rem}
+.w1-freecustom-copN .bgo__col{width:calc(42% - 1rem)}
+.w1-freecustom-copN .bgo__col--faq{width:calc(58% - 1rem)}
+.w1-freecustom-copN .bgo__h2{margin:0 0 1.4rem;color:#1d1d1d;font-size:2.2rem;font-weight:700;line-height:1.35}
+.w1-freecustom-copN .bgo__steps{margin:0;padding:0;list-style:none}
+.w1-freecustom-copN .bgo__step{margin:0 0 1rem;padding:.2rem 0 .2rem 1.4rem;border-left:.3rem solid #fdba8c;color:#1f2a44;font-size:1.55rem;line-height:1.6;list-style:none}
+.w1-freecustom-copN .bgo__faq{margin:0 0 1rem;border-radius:1rem;background:#fff}
+.w1-freecustom-copN .bgo__q{padding:1.4rem 1.6rem;color:#1d1d1d;font-size:1.6rem;font-weight:700;line-height:1.45;cursor:pointer}
+.w1-freecustom-copN .bgo__a{margin:0;padding:0 1.6rem 1.4rem;color:#374151;font-size:1.5rem;line-height:1.6}
+@media only screen and (max-width:991px){
+.w1-freecustom-copN .bgo__card{width:100%;margin-bottom:1.6rem}
+.w1-freecustom-copN .bgo__col{width:100%;margin-bottom:2.4rem}
+}
+@media only screen and (max-width:767px){
+.w1-freecustom-copN .bgo{padding:2.4rem 0 3.2rem}
+.w1-freecustom-copN .bgo__title{font-size:2.4rem}
+.w1-freecustom-copN .bgo__desc{margin-bottom:1.6rem;font-size:1.5rem}
+.w1-freecustom-copN .bgo__card{padding:1.8rem 1.4rem}
+.w1-freecustom-copN .bgo__picker{width:100%;margin-bottom:.8rem}
+.w1-freecustom-copN .bgo__paper{padding:1rem}
+}

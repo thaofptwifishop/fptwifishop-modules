@@ -8,6 +8,7 @@ git config user.name >/dev/null || export GIT_AUTHOR_NAME=Claude GIT_AUTHOR_EMAI
 TRAILER=$(printf "\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>")
 bash tools/gia-chung.sh
 bash tools/dang-ky-online.sh
+bash tools/bao-gia.sh
 python3 tools/build-geo-vn.py
 python3 templates/tinh/build_wifi7.py data/tinh-ho-chi-minh.json --lmf >/dev/null
 W7=$(git status --porcelain modules/lap-mang-fpt/wifi7_copN.html)
