@@ -10,6 +10,7 @@ Bài là hướng dẫn, không phải trang bán hàng. Xưng "bạn". Bản g�
 3. Sửa theo chấm bài/Thao: `bai.py sua <slug>` (chỉ gõ khối cần đổi). KHÔNG viết lại cả bài, KHÔNG mở file HTML.
 4. `bai.py xong <slug> [slug…]` → in sẵn lệnh LIGHT + lệnh MAC. Gửi tiêu đề + mô tả trong chat.
 5. LIGHT: chạy dòng in sẵn trong tab ManageProduct?type=blog, lặp y nguyên tới khi `{xong:true, id}` (báo "page navigated" là bình thường, chạy lại). `__baiDang` tự chọn tạo mới/dán lại, kiểm, gán footer + cột phải. Không chụp màn hình trừ khi báo lỗi. Báo "ảnh chưa có trong repo" → bước 7, hoặc `{boAnh:true}` nếu Thao đồng ý bỏ ảnh cũ.
+   Chỉ đổi link (chữ và ảnh giữ nguyên) → `__baiDang` tưởng đã khớp, phải dùng `await __baiDan(slug, SHA)`.
 6. `bai.py dang <slug> <id> "<việc>" <mới|sửa lớn|sửa nhỏ>` → trạng thái + can-index.csv; thêm dòng in ra vào Google Sheet index.
 7. ẢNH (Thao 22/12: Claude tự tạo bằng Trợ lý A.I của Light, ~45 giây/ảnh): `python3 tools/bai.py anh <<'E'` (dòng 1 = cảnh muốn vẽ, các dòng sau = chữ trên ảnh) → chạy lệnh in ra trong form Sửa → `await __anhCho()` → XEM ảnh, soát chữ → `bai.py sua`: `@n= ![alt](src 1536x1024)` → bước 4–5.
    - Light đọc cả bài trong form: để bài cũ là ảnh dính giá cũ, quà cũ. `__anhTao` tạm thay khung bằng vài ý cần vẽ rồi trả lại; không bấm Cập nhật khi đang vẽ.
