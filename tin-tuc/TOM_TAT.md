@@ -67,7 +67,8 @@ Gắn thư mục Mac: "viet bai tin tuc" (lưu bản HTML mỗi bài + file tả
 - ✅ 22/12 Viết lại /cach-tach-song-wifi-24ghz-va-5ghz-mang-fpt-2026 (id 306252, 3 ảnh thật từ bài modem; bản cũ Mac `tam/gop-22-12/…-cu.html`).
 - ✅ 22/12 /goi-cuoc-fpt-gia-re là TRANG ĐÍCH (cop76 đầu trang, cop75 nội dung): sinh bằng `python3 tools/build-gia-re.py` (giá "từ" = thấp nhất mọi tỉnh), dán `__dang`. Đổi giá thì sinh lại + sửa mô tả trang.
 - ✅ 22/12 Link về /goi-cuoc-fpt-gia-re: menu chung + 5 bài (wifi-fpt-gia-bao-nhieu, phi-lap-dat-mang-fpt, goi-cuoc-fpt-uu-dai-lap-wifi-nhanh-gia-re, cac-goi-mang-fpt, giga-fpt; 2 bài cuối sửa thẳng bằng `__dc`, chưa có trong repo). Bản cũ: localStorage `__soBak_<id>`. Khoảng 12/01/2027 so Search Console trước/sau.
-- CHỜ THAO: /giga-fpt và /cac-goi-mang-fpt còn thông tin cũ (giá, tặng tháng, miễn phí lắp đặt) → viết lại.
+- ✅ 22/12 (Thao) Gói Internet Giga lẻ NGỪNG BÁN (chỉ còn Combo Giga V.VIP) → /giga-fpt 301 về /goi-cuoc-fpt-gia-re, gỡ sitemap 811, bỏ khỏi bài liên quan của 10 bài + link trong /goi-sky-f1-f2-f3-fpt-khac-gi-nhau. Bản cũ: localStorage `__gopBak_giga-fpt`, `__smBak_811_22_12_giga`, `__soBak_<id>`.
+- CHỜ THAO: /cac-goi-mang-fpt còn giá 05/2026 và gói Combo Lite cũ → viết lại.
 - Khoảng 12/01/2027 so Search Console 3 trang trên.
 - Sự thật (Thao 22/12): combo KHÔNG còn tặng FPT Play Box; lắp mới thêm box 550.000đ, khách đang dùng 660.000đ; gói F1, F2 trả trước từ 3 tháng.
 - Đề tài còn trống: modem G97RG6M, AC1000C, G97RG3 (chưa có bài).
@@ -82,7 +83,7 @@ Gắn thư mục Mac: "viet bai tin tuc" (lưu bản HTML mỗi bài + file tả
 - Đề tài: Thao gửi danh sách câu khách hay hỏi → Claude kiểm trùng, xếp vào mục Đề tài.
 
 ## Còn chờ Thao
-- (22/12) Ảnh đầu trang /goi-cuoc-fpt-gia-re ghi "Bình Dương từ 195K", chữ ghi "từ 190.000đ" → giữ hay làm ảnh mới?
+- ✅ 22/12 Ảnh đầu trang /goi-cuoc-fpt-gia-re: ảnh Light mới, không ghi giá/tỉnh (`ANH` trong build-gia-re.py).
 - (17/12) Ảnh có trên web, chưa có trong repo: /tong-dai-camera-fpt (1), /reset-modem-fpt-dung-cach… (4) → `__baiAnh` + `them-anh.py` trước khi dán lại.
 0. (08/12) Rà bài khuyến mãi cũ có thể đã hết hạn: /khuyen-mai-fpt-thang-6-2026, /fpt-internet-bac-tan-uyen-binh-duong-uu-dai-thang-6-2025 → viết lại / gộp / ẩn.
 1. /doi-ten-wifi-fpt trùng 100% chủ đề bài cũ /cach-doi-ten-wifi-fpt-bang-dien-thoai-may-tinh-app-hi-fpt → giữ / gộp / link qua lại?
