@@ -15,6 +15,7 @@ Bài là hướng dẫn, không phải trang bán hàng. Xưng "bạn". Bản g�
 6. `bai.py dang <slug> <id> "<việc>" <mới|sửa lớn|sửa nhỏ>` → trạng thái + can-index.csv; thêm dòng in ra vào Google Sheet index.
 7. ẢNH (Thao 22/12: Claude tự tạo bằng Trợ lý A.I của Light, ~45 giây/ảnh): `python3 tools/bai.py anh <<'E'` (dòng 1 = cảnh muốn vẽ, các dòng sau = chữ trên ảnh) → chạy lệnh in ra trong form Sửa → `await __anhCho()` → XEM ảnh, soát chữ → `bai.py sua`: `@n= ![alt](src 1536x1024)` → bước 4–5.
    - Light đọc cả bài trong form: để bài cũ là ảnh dính giá cũ, quà cũ. `__anhTao` tạm thay khung bằng vài ý cần vẽ rồi trả lại; không bấm Cập nhật khi đang vẽ.
+   - Light lấy tiêu đề theo bài ĐÃ LƯU (đổi ô tên trong form không ăn thua): phải vẽ trong đúng bài đó, bài viết lại thì đăng phần chữ trước rồi mới vẽ (22/12). Câu cảnh nên có "CHỈ ghi đúng N dòng chữ đã cho, không thêm khung thông tin khác", nếu không Light tự thêm chữ và hay sai dấu ("giáy").
    - Không giá, khuyến mãi, mặt cầu thủ/người nổi tiếng, logo giải đấu, câu lạc bộ trên ảnh. Ảnh tự lưu ở `/Files/224/`, không cần bấm chèn.
    - Thao tự tạo ảnh trên web: `await __baiAnh(slug, SHA)` → `python3 tools/them-anh.py <slug> '<JSON>'` → bước 4–5.
 Hoàn tác trên Light: mở Sửa → `__baiUndo(slug)`. Lighthouse: `node tools/lighthouse.js <file>`.
