@@ -62,7 +62,7 @@ __CHUNG__
         + step('Trước ngày ' + dmy(due), 'Đóng cước tháng đầu khoảng <strong>' + fmt(first) + '</strong>, tính ' + n + ' ngày dùng từ ' + dmy(on) + ' đến ' + dmy(last) + '.')
         + step('Trước ngày 12 hằng tháng', k ? 'Đóng cước ' + fmt(cut) + '/tháng trong ' + k.th + ' tháng đầu, sau đó ' + fmt(v) + '/tháng.' : 'Các tháng tiếp theo đóng cước ' + fmt(v) + '/tháng.');
     } else {
-      var m = st.pay === 't12' ? 12 : 6, gift = m === 12 && !d.khong_qua;
+      var m = st.pay === 't12' ? 12 : 6, gift = m === 12;
       total = phi + v * m;
       rows += row('Cước ' + m + ' tháng', fmt(v * m)) + row('Phí hoà mạng (đóng 1 lần)', fmt(phi));
       if (gift) { rows += row('Tặng thêm 1 tháng cước', 'dùng 13 tháng', 'good'); }

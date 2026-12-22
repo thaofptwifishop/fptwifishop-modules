@@ -136,4 +136,4 @@ Biết thêm gì về công cụ Light → sửa thẳng vào file này, không 
 - Chưa gắn vào trang nào, noindex (Thao 22/12: làm trang trước).
 - Trang id 96569, module cop1175 (data-id 1215230); đã gán menu cop1155 + footer cop290. Danh sách gán cũ: localStorage `__shareBak_<adsID>_22_12`.
 - `__dang` báo live:false ở trang này là báo giả (Light gộp khoảng trắng + trình sửa lưu kèm phần JS đã vẽ), so code đã khớp.
-- ✅ 22/12 Thao gửi thử form: mail + Telegram về đủ. Chờ Thao: ưu đãi trả trước của gói doanh nghiệp; có gắn trang vào menu/trang khác không.
+- ✅ 22/12 Thao gửi thử form: mail + Telegram về đủ. Chờ Thao: có gắn trang vào menu/trang khác không.

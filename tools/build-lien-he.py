@@ -8,7 +8,7 @@ R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 URL = 'https://fptwifishop.vn/lien-he'
 OLD = ['380585', '380591', '380906', '380887', '380896']
 FAQ = [
-    ('Phí hoà mạng FPT là bao nhiêu?', 'Phí hoà mạng là 300.000đ, riêng gói Wi-Fi 7 là 750.000đ. Công lắp miễn phí, không cần đặt cọc.'),
+    ('Phí hoà mạng FPT là bao nhiêu?', 'Phí hoà mạng là 300.000đ, gói doanh nghiệp 400.000đ, gói Wi-Fi 7 là 750.000đ. Công lắp miễn phí, không cần đặt cọc.'),
     ('Đăng ký lắp mạng cần giấy tờ gì?', 'Cá nhân, hộ gia đình chỉ cần CCCD, địa chỉ cũ hay mới đều được. Doanh nghiệp cần giấy phép kinh doanh và CCCD của người đại diện.'),
     ('Đăng ký xong bao lâu thì lắp?', 'Một số khu vực lắp được trong ngày. Nơi khác nhân viên sẽ báo thời gian cụ thể khi gọi xác nhận địa chỉ.'),
     ('Mạng FPT bị hỏng thì gọi số nào?', 'Bạn gọi 1900 6600 hoặc báo hỏng trên ứng dụng Hi FPT. Số 0933 000 870 chỉ tư vấn và nhận đăng ký mới.'),
