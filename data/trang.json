@@ -4441,5 +4441,21 @@
    "tinh",
    "tu_khoa_chinh"
   ]
+ },
+ {
+  "url": "/dang-ky-online",
+  "title": "Tính chi phí lắp mạng FPT online",
+  "loai": "khac",
+  "tinh": null,
+  "tu_khoa_chinh": "Tính chi phí lắp mạng FPT online",
+  "ads": false,
+  "sitemap": false,
+  "robots": "index,follow",
+  "sua_tay": [
+   "title",
+   "loai",
+   "tinh",
+   "tu_khoa_chinh"
+  ]
  }
 ]
