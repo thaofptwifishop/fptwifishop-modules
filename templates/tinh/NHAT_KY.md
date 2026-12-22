@@ -57,3 +57,5 @@
 - 16/12 /lap-mang-fpt: gắn 42 link thiết bị + camera (class `dev-link`, mở tab mới) ở cop74, cop191, cop1134, cop35, cop79; sửa trực tiếp trên trang. Riêng cop1134 dựng từ `triple-lmf.json` (`link_thiet_bi`). Sao lưu: Mac `viet bai tin tuc/tam/lap-mang-fpt-cu-16-12/trang.html`.
 - 16/12 /lap-mang-fpt: thêm module Wi-Fi 7 cop1161 (sau cop35, trước cop79) + mục "Wi-Fi 7" ở menu nhảy nhanh cop222. Dựng: `build_wifi7.py data/tinh-ho-chi-minh.json --lmf`; giá đổi theo cop1098 (`wifi7Tinh.dat`), tỉnh có `wifi7_bao_gia` → "Gọi báo giá". `dong-bo-geo.sh` tự dựng lại và in lệnh dán.
 - 16/12: og:image chung cho /lap-mang-fpt + 33 tỉnh (Hà Nội giữ ảnh riêng), kiểm HTML thật: chỉ thẻ ảnh đổi.
+
+- 22/12: popup Gọi/Zalo ở 51 trang không nhận số hotline 0933 000 870 (báo "Đây là số hotline FPT, bạn nhập số của mình nhé", khoá nút gửi). Bản gốc: `modules/lap-mang-fpt-ho-chi-minh/popup-goi_copN.html`, `popup-zalo_copN.html`.
