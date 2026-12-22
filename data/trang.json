@@ -761,17 +761,6 @@
   "sua_tay": []
  },
  {
-  "url": "/cac-loi-mang-fpt-binh-duong-cach-khac-phuc-nhanh-2025",
-  "title": "Các Lỗi Mạng FPT Bình Dương & Cách Khắc Phục Nhanh (2025)",
-  "loai": "tin-tuc",
-  "tinh": "ho-chi-minh",
-  "tu_khoa_chinh": "Các Lỗi Mạng FPT Bình Dương & Cách Khắc Phục Nhanh",
-  "ads": false,
-  "sitemap": true,
-  "robots": "index,follow",
-  "sua_tay": []
- },
- {
   "url": "/cach-bao-hong-internet-fpt-binh-duong-nhanh-nhat-2025",
   "title": "Cách Báo Hỏng Internet FPT Bình Dương Nhanh Nhất 2025",
   "loai": "tin-tuc",
@@ -1248,10 +1237,10 @@
  },
  {
   "url": "/doi-mat-khau-wifi-fpt",
-  "title": "Cách Đổi Mật Khẩu WiFi FPT Nhanh Nhất Qua App Hi FPT",
+  "title": "Cách đổi mật khẩu WiFi FPT trên điện thoại, máy tính",
   "loai": "tin-tuc",
   "tinh": null,
-  "tu_khoa_chinh": "Cách Đổi Mật Khẩu WiFi FPT Nhanh Nhất Qua App Hi FPT",
+  "tu_khoa_chinh": "đổi mật khẩu wifi fpt",
   "ads": false,
   "sitemap": true,
   "robots": "index,follow",
@@ -1683,10 +1672,10 @@
  },
  {
   "url": "/huong-dan-do-speedtest-fpt-chuan-do-dung-khong-sai-lech",
-  "title": "Hướng Dẫn Đo Speedtest FPT CHUẨN | Đo Đúng, Không Sai Lệch",
+  "title": "Speedtest FPT: cách đo tốc độ mạng FPT và đọc kết quả",
   "loai": "tin-tuc",
   "tinh": null,
-  "tu_khoa_chinh": "Hướng Dẫn Đo Speedtest FPT CHUẨN",
+  "tu_khoa_chinh": "speedtest fpt",
   "ads": false,
   "sitemap": true,
   "robots": "index,follow",
@@ -1870,10 +1859,10 @@
  },
  {
   "url": "/huong-dan-sua-loi-mang-fpt-hieu-qua-tai-nha",
-  "title": "Hướng Dẫn Sửa Lỗi Mạng FPT Hiệu Quả Tại Nhà",
+  "title": "Mạng FPT bị lỗi, mất kết nối: nguyên nhân và cách sửa",
   "loai": "tin-tuc",
   "tinh": null,
-  "tu_khoa_chinh": "Hướng Dẫn Sửa Lỗi Mạng FPT Hiệu Quả Tại Nhà",
+  "tu_khoa_chinh": "mạng fpt bị lỗi",
   "ads": false,
   "sitemap": true,
   "robots": "index,follow",
@@ -2023,30 +2012,8 @@
   "sua_tay": []
  },
  {
-  "url": "/kiem-tra-speedtest-fpt-binh-duong",
-  "title": "Kiểm Tra Speedtest FPT Bình Dương | Đo Mạng & Chọn Gói Chuẩn",
-  "loai": "tin-tuc",
-  "tinh": "ho-chi-minh",
-  "tu_khoa_chinh": "Kiểm Tra Speedtest FPT Bình Dương",
-  "ads": false,
-  "sitemap": true,
-  "robots": "index,follow",
-  "sua_tay": []
- },
- {
   "url": "/kiem-tra-toc-do-mang-fpt-online-do-wifi-khac-phuc-cham",
   "title": "Kiểm Tra Tốc Độ Mạng FPT Online | Đo WiFi & Khắc Phục Chậm",
-  "loai": "tin-tuc",
-  "tinh": null,
-  "tu_khoa_chinh": "Kiểm Tra Tốc Độ Mạng FPT Online",
-  "ads": false,
-  "sitemap": true,
-  "robots": "index,follow",
-  "sua_tay": []
- },
- {
-  "url": "/kiem-tra-toc-do-mang-fpt-online-ho-tro-bao-loi-nhanh",
-  "title": "Kiểm Tra Tốc Độ Mạng FPT Online | Hỗ Trợ Báo Lỗi Nhanh",
   "loai": "tin-tuc",
   "tinh": null,
   "tu_khoa_chinh": "Kiểm Tra Tốc Độ Mạng FPT Online",

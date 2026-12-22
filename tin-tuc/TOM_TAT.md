@@ -37,6 +37,9 @@ Gắn thư mục Mac: "viet bai tin tuc" (lưu bản HTML mỗi bài + file tả
 - Kiểm lại sau khi viết ngắn: khoảng 07/01/2027 so khách từ Google (GA4) 3 bài trên với trước 17/12; tụt rõ thì bổ sung ý còn thiếu hoặc khôi phục: bản gốc nằm ở localStorage `__baiBakGoc_<slug>` trong trình duyệt app Claude (trang fptwifishop.vn), chép sang `__baiBak_<slug>` rồi `__baiUndo`
 - ✅ 17/12 Gộp xong nhóm phí lắp đặt: giữ /phi-lap-dat-mang-fpt, /chi-phi-lap-dat-internet-wifi-la-bao-nhieu, /lap-mang-fpt-binh-duong-co-mat-phi-gi-khong ("phí hoà mạng là gì", viết chung toàn quốc); 5 trang cũ đã 301 + gỡ khỏi 2 sitemap + đổi link cột phải. Khoảng 07/01/2027 so Search Console trước/sau cả 3 bài
 - ✅ 17/12 Viết lại /chuyen-dia-diem-mang-fpt; /quy-trinh-chuyen-dia-diem-internet-fpt đã 301 về đây + gỡ sitemap
+- ✅ 22/12 Viết lại (bỏ ảnh cũ vì lộ tên khách, số hợp đồng, số điện thoại; mỗi bài chờ 1 ảnh Light): /huong-dan-sua-loi-mang-fpt-hieu-qua-tai-nha (gộp 301: /mang-fpt-bi-loi-hom-nay-…, /cac-loi-mang-fpt-binh-duong-…), /doi-mat-khau-wifi-fpt, /huong-dan-do-speedtest-fpt-chuan-… (gộp 301: /kiem-tra-speedtest-fpt-binh-duong, /kiem-tra-toc-do-mang-fpt-online-…). Đã gỡ 4 trang khỏi 2 sitemap; HTML cũ: localStorage `__gopBak_<slug>`. Khoảng 12/01/2027 so Search Console trước/sau
+- Sự thật (Thao 22/12): bảo trì tại nhà không thu phí, thiết bị FPT lỗi đổi miễn phí; 1900 6600 chỉ hướng dẫn đổi mật khẩu WiFi trên Hi FPT, không đổi từ xa nữa; lỗi hay gặp: đứt cáp, lỏng dây điện, bắt nhầm WiFi hàng xóm
+- CHỜ THAO: nâng cấp /Kiem-tra-mang-Fpt (đang nhúng Fast.com, H1 ghi "Tân Uyên", giá Giga 180K/Sky 189K cũ)
 - Dự bị viết lại: /wifi-the-la-gi-vi-sao-nguoi-thue-tro-nen-lap-mang-rieng-tu-fpt
 - Thao tự yêu cầu index trong Search Console: khoảng 5 phút là Google index
 - TRƯỚC khi viết: xem Search Console (QUY_TAC bước 00)
