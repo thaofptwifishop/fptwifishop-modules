@@ -10,6 +10,7 @@
 #   bai.py xong <slug> [slug...]    build + cham + commit + push, in 1 dong lenh Light + 1 dong lenh Mac
 #   bai.py xong --nho <slug> [...]  sua nho bai cu chua dat chuan: chi chan LOI MOI (so voi ban goc luc nhap / commit truoc)
 #   bai.py dang <slug> <id> "<viec>" <mới|sửa lớn|sửa nhỏ>   sau khi len web: trang thai + can-index.csv + push
+#   bai.py anh < y-anh.txt         dong 1 = canh muon ve, cac dong sau = chu tren anh -> in lenh Light tao 1 anh
 #   bai.py nhap <trang.html> [slug] lay bai cu tu file trang web vao nguon/
 import csv
 import datetime
@@ -240,6 +241,19 @@ def dang(slug, id_, viec, muc):
     print('SHEET index (them 1 dong): ' + json.dumps([hom, e['url'], viec, muc, ''], ensure_ascii=False))
 
 
+def anh(txt):
+    l = [x.strip() for x in txt.strip().split('\n') if x.strip()]
+    if len(l) < 2:
+        sys.exit('dong 1 = canh muon ve, tu dong 2 = chu tren anh')
+    if re.search(r'\d{2,3}[.,]\d{3}\s*đ|giảm\s*\d+\s*%', '\n'.join(l), re.I):
+        sys.exit('khong dua gia / khuyen mai vao anh (gia doi thi anh sai)')
+    sha = run('git', 'rev-parse', 'origin/main').stdout.strip()
+    print('LIGHT (form Sua 1 bai dang mo, KHONG bam Cap nhat khi dang ve):')
+    print("eval(await (await fetch('%s%s/tools/light-tools.js')).text()); await __anhTao(%s,%s)" % (
+        REPO, sha, json.dumps(l[1:], ensure_ascii=False), json.dumps(l[0], ensure_ascii=False)))
+    print('Roi: await __anhCho()   (lap den khi xong:true) -> xem anh -> bai.py sua: @n= ![alt](src WxH)')
+
+
 def main(a):
     c, n = (a[0] if a else ''), len(a)
     if c == 'y' and n == 2:
@@ -262,6 +276,8 @@ def main(a):
         xong(a[1:])
     elif c == 'dang' and n == 5:
         dang(tim(a[1]), *a[2:])
+    elif c == 'anh' and n == 1:
+        anh(sys.stdin.read())
     elif c == 'nhap' and n in (2, 3):
         print(run('python3', 'tools/lay-bai.py', *a[1:]).stdout)
     else:
