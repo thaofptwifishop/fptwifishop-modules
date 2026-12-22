@@ -106,6 +106,13 @@ Trạng thái: ✅ đã thử · 👁 mới đọc giao diện, chưa chạy · 
 
 Biết thêm gì về công cụ Light → sửa thẳng vào file này, không ghi chỗ khác.
 
+## Trang /wifi-7-fpt-speedx (22/12)
+- Sinh bằng `python3 tools/build-wifi7.py` (3 module + `head/wifi-7-fpt-speedx.html`). cop1177 đầu trang (vị trí 5), cop1178 bảng giá 6 gói (6), cop1179 nội dung + hỏi đáp (8). Trang landing-44651; đã gán menu cop1155, footer cop290. Từ khoá chính "wifi 7 fpt" (trước đó trang 0 hiển thị trên Google trong 90 ngày).
+- Giá SpeedX1 lấy nhóm N9 TP.HCM, SpeedX2/X10 lấy `templates/bao-gia/them.json`. Đổi giá Wi-Fi 7 → chạy lại file này rồi dán cop1178, cop1179, cop1177, head (dong-bo-geo.sh CHƯA tự gọi).
+- Thao 22/12: gói Wi-Fi 7 không còn tặng FPT Play Box → bỏ SpeedX2 Pro, SpeedX10 Pro (chỉ khác ở box).
+- 8 module cũ 565025 565028 565038 565049 565041 565045 565047 565048 đang ẨN bằng CSS trong Mã Code Riêng (không trang nào khác dùng), CHỜ THAO duyệt xoá; xoá xong thì bỏ dòng OLD trong build-wifi7.py. Bản cũ: Mac `viet bai tin tuc/tam/wifi7-cu-22-12/trang.html`, localStorage `__headGoc_wifi-7-fpt-speedx_22_12`, `__shareBak_1203138_22_12_wifi7`.
+- `__suaMo` bấm dòng ĐẦU của danh sách → lọc `name=` phải ra đúng 1 dòng (tên danh mục ở đây là "WiFi 7 FPT SpeedX").
+
 ## Trang /gioi-thieu (21/12)
 - cop1174 (vị trí 12, trước footer chung cop290), sinh bằng `python3 tools/build-gioi-thieu.py` (kèm `head/gioi-thieu.html` AboutPage). Xưng "kênh đăng ký trực tuyến dịch vụ FPT Telecom" (Thao chốt). Không ghi giá, không tên/chức danh Thao. Ảnh chính: tin-tuc/"Văn phòng FPT Hiện Đại.jpg" (link dạng NFD). Title/mô tả ở ô `.mn1InputMetaTitle`/`.mn1InputMetaDes` (giữ tên danh mục "Giới thiệu"), og:image lap-mang-fpt-telecom.jpg.
 - ✅ 21/12 (Thao duyệt) đã xoá 4 module cũ 379818, 379817, 379821, 379825 (không trang nào khác dùng). Bản cũ: localStorage `__gtCu_<id>_21_12` trên trình duyệt trong app. Dòng CSS ẩn trong cop1174 giờ thừa, vô hại.
@@ -130,7 +137,9 @@ Biết thêm gì về công cụ Light → sửa thẳng vào file này, không 
 - ✅ 16/12 cop1168 hàm `layout`: tiêu đề to, thân bài Poppins + căn trái, khung Nội dung chính mới (điện thoại thu gọn sẵn), ẩn H1 trùng trong bài, gắn link nút `#`. Đã bật mọi bài (Thao duyệt). Thử kiểu mới trên 1 bài: `THU='<data-productid>'` trong tools/build-tin-tuc-cot-bai.py. Bản trước: commit 4bff654. Không nạp phông đậm (Thao chốt: nặng trang, Windows vẫn thấy đậm).
 - ✅ 16/12 Footer cop290 đổi phông Montserrat → Poppins (trang không tải Montserrat → máy có cài sẵn hiện chữ nghiêng, máy khác hiện Arial). Các footer RIÊNG (cop107 /lap-mang-fpt và các trang dịch vụ) còn Montserrat, chưa đổi.
 - ✅ 16/12 (Thao duyệt) Sửa 59 bài còn mời gọi 0933 để hỗ trợ kỹ thuật: báo hỏng, cài modem, chuyển địa điểm, hợp đồng, hoá đơn → 1900 6600 / app Hi FPT; lắp mới, nâng gói, hỏi giá → giữ 0933; bỏ "30 phút", "cài giúp miễn phí", "nhanh hơn tổng đài". Sửa cả schema FAQ + mô tả + link nút bấm. Danh sách câu: `tools/doi-cau-0933-ky-thuat.js` (`__E` lượt 1, `__E2` lượt 2). HTML cũ: Mac `tam/doi-0933-ky-thuat-16-12/` (57 bài; 322081 + 318311 ở localStorage `__soGoc_<id>` trên trình duyệt trong app).
-- VIỆC RIÊNG, chưa làm: 34/50 bài trang 1 thiếu ảnh đại diện; vài mô tả cũ dính chữ "Meta Description:"; 6 bài chưa thuộc nhóm lọc nào, chờ Thao xếp.
+- Ảnh đại diện (22/12): đếm lại 165 bài, hết bài thiếu ảnh (/tai-fpt-play, /huong-dan-xem-ngoai-hang-anh đã gắn ảnh riêng). Còn ~28 bài dùng chung `lap-mang-fpt-telecom.jpg`, 4 bài Ngoại hạng Anh dùng `banner-nen.jpg`. Light đã vẽ 6 ảnh, CHỜ THAO duyệt rồi gắn: kiem-tra-goi-cuoc-fpt → 322043, kiem-tra-ha-tang-fpt-chung-cu → 315595, lap-mang-fpt-chung-cu-thu-dau-mot → 315662, nha-ba-tang-nhu-cau-wifi → 306676, tach-song-wifi-24ghz-5ghz → 306252, do-toc-do-mang-fpt → 241172 (`Files/224/<tên>.jpg`). Gắn: `__dc.moi[id]={sub,des,metaDes,img}` → `__dc.ghi()`. ~9.000–11.000 điểm A.I/ảnh.
+- 13 bài đã 301 vẫn hiện trong /tin-tuc (335507 322040 306937 306677 251323 247381 247080 241359 241165 240823 240819 240785 240618) → hỏi Thao bỏ khỏi danh mục.
+- VIỆC RIÊNG, chưa làm: vài mô tả cũ dính chữ "Meta Description:"; 6 bài chưa thuộc nhóm lọc nào, chờ Thao xếp.
 
 ## Đổi chữ hàng loạt (✅ 16/12)
 - Đổi số điện thoại, câu chữ trong nhiều bài: `tools/doi-chu.js` (nạp ở tab ManageProduct?type=blog): `__dc.tim` → `__dc.thu` → `__dc.ghi`; dò toàn site (485 trang): `__dc.quet(/re/)`. Không mở từng bài, không in HTML ra chat.

@@ -15,7 +15,6 @@ Thao 22/12: KHÔNG sửa riêng một đợt; viết lại hoặc sửa bài nà
 - /lap-mang-internet-fpt-tai-thuan-an-toc-do-cao-lap-trong-24h-tang-wifi-6
 - /lap-mang-internet-fpt-tai-thu-dau-mot-wifi-6-toc-do-cao-kem-modem
 - /tong-dai-lap-mang-fpt-dong-nai
-- /wifi-7-fpt-speedx (HỎI THAO: gói SpeedX có còn tặng box không)
 
 ## Còn ghi F1/F2 trả trước 6 tháng (9; F3 chưa rõ, HỎI THAO)
 - /bang-gia-goi-cuoc-fpt-binh-duong

@@ -43,5 +43,5 @@ Giá tự đổi theo khu vực: /lap-mang-fpt (cop1098), 34 trang tỉnh. Các 
    - ⚠️ TP.HCM: ĐỪNG chạy cả `tinh.py ho-chi-minh` rồi dán: build ra khác bản đang chạy ở m2 (Sky An Tâm 205→230k) và m5 (Combo SpeedX1 369/399k → Gọi báo giá), CHỜ THAO chọn. Sky F2 305k ở N58/N59 có trên /bang-gia-fpt nhưng chưa hiện trên trang tỉnh: Thao tự xử lý sau (15/12), đừng hỏi lại.
    - CHỜ THAO: gửi thử 1 form ở bảng giá mới.
 4. KẾ TIẾP – chuyển hướng 7 trang nhóm 1 + gỡ sitemap (xem số liệu Google từng trang trước).
-5. wifi-7-fpt-speedx (làm lại), gioi-thieu (sửa chữ).
+5. ✅ 22/12 wifi-7-fpt-speedx làm lại (CONG_CU_LIGHT.md mục cùng tên); ✅ 21/12 gioi-thieu.
 - fcitizen: Thao xác nhận giá đúng 15/12, không sửa.
