@@ -47,6 +47,7 @@ Gắn thư mục Mac: "viet bai tin tuc" (lưu bản HTML mỗi bài + file tả
 - Dự bị viết lại: /wifi-the-la-gi-vi-sao-nguoi-thue-tro-nen-lap-mang-rieng-tu-fpt
 - Thao tự yêu cầu index trong Search Console: khoảng 5 phút là Google index
 - TRƯỚC khi viết: xem Search Console (QUY_TAC bước 00)
+- Sửa bài nào cũng tra `trang-con-box-f1.md` trước: có tên thì sửa luôn thông tin box, F1/F2 rồi xoá dòng (Thao 22/12).
 - Chọn bài: ghép điểm lỗi với GA4 (khách từ Google 90 ngày), ưu tiên bài có người đọc. Viết lại thì xem lại ảnh cũ, không dùng ảnh lộ thông tin khách
 
 ## Nguồn đề tài hằng ngày
@@ -79,6 +80,7 @@ Gắn thư mục Mac: "viet bai tin tuc" (lưu bản HTML mỗi bài + file tả
 - Đề tài: Thao gửi danh sách câu khách hay hỏi → Claude kiểm trùng, xếp vào mục Đề tài.
 
 ## Còn chờ Thao
+- (22/12) Ảnh đầu trang /goi-cuoc-fpt-gia-re ghi "Bình Dương từ 195K", chữ ghi "từ 190.000đ" → giữ hay làm ảnh mới?
 - (17/12) Ảnh có trên web, chưa có trong repo: /tong-dai-camera-fpt (1), /reset-modem-fpt-dung-cach… (4) → `__baiAnh` + `them-anh.py` trước khi dán lại.
 0. (08/12) Rà bài khuyến mãi cũ có thể đã hết hạn: /khuyen-mai-fpt-thang-6-2026, /fpt-internet-bac-tan-uyen-binh-duong-uu-dai-thang-6-2025 → viết lại / gộp / ẩn.
 1. /doi-ten-wifi-fpt trùng 100% chủ đề bài cũ /cach-doi-ten-wifi-fpt-bang-dien-thoai-may-tinh-app-hi-fpt → giữ / gộp / link qua lại?
