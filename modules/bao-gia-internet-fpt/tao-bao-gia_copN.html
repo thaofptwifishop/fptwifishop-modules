@@ -49,6 +49,7 @@
 .w1-freecustom-copN .bgo__sheet{min-width:56rem;color:#1d1d1d;font-family:Arial,sans-serif;font-size:1.25rem;line-height:1.45}
 .w1-freecustom-copN .bgo__acts{display:flex;flex-wrap:wrap;justify-content:space-between;margin-top:1.6rem}
 .w1-freecustom-copN .bgo__act{width:calc(50% - .5rem);min-height:5.2rem;padding:.8rem;border:.15rem solid #15803d;border-radius:1rem;background:#15803d;color:#fff;font-family:inherit;font-size:1.65rem;font-weight:700;cursor:pointer;box-sizing:border-box}
+.w1-freecustom-copN .bgo__act--view{width:100%;margin-bottom:1rem;border-color:#c2410c;background:#c2410c}
 .w1-freecustom-copN .bgo__act--print{border-color:#c2410c;background:#fff;color:#c2410c}
 .w1-freecustom-copN .bgo__act--js-busy{opacity:.6;pointer-events:none}
 .w1-freecustom-copN .bgo__msg{margin:1rem 0 0;color:#b91c1c;font-size:1.45rem;font-weight:600;line-height:1.5}
@@ -107,7 +108,7 @@
 <div class="bgo__card bgo__card--view">
 <p class="bgo__viewhead allowedit">Xem trước báo giá</p>
 <div class="bgo__paper"><div class="bgo__sheet"></div></div>
-<div class="bgo__acts"><button type="button" class="bgo__act bgo-excel">Tải file Excel</button><button type="button" class="bgo__act bgo__act--print bgo-print">In / Lưu PDF</button></div>
+<div class="bgo__acts"><button type="button" class="bgo__act bgo__act--view bgo-xem">Xem trước ở tab mới</button><button type="button" class="bgo__act bgo-excel">Tải file Excel</button><button type="button" class="bgo__act bgo__act--print bgo-print">In / Lưu PDF</button></div>
 <p class="bgo__msg" role="status"></p>
 <div class="bgo__links"><a class="bgo__link ws1Link" href="tel:0933000870">Gọi 0933 000 870</a><a class="bgo__link bgo__link--zalo ws1Link" href="https://zalo.me/0933000870" target="_blank" rel="nofollow noopener">Nhắn Zalo</a></div>
 </div>
@@ -347,27 +348,30 @@
     return true;
   }
   function inApp() { return /Zalo|FBAN|FBAV|FB_IAB|Instagram/i.test(navigator.userAgent); }
-  function doExcel(root, st) {
-    if (!ready(root, st)) { return; }
-    var b = q(root, '.bgo-excel'), M = model(root, st);
-    b.classList.add('bgo__act--js-busy'); b.textContent = 'Đang tạo file...'; msg(root, '');
+  function saveExcel(M, b, doc, say) {
+    b.classList.add('bgo__act--js-busy'); b.disabled = true; b.textContent = 'Đang tạo file...'; say('');
     loadLib().then(function (E) { return excel(E, M); }).then(function (buf) {
-      var u = URL.createObjectURL(new Blob([buf], { type: 'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet' })), a = document.createElement('a');
-      a.href = u; a.download = fname(M) + '.xlsx'; document.body.appendChild(a); a.click(); a.remove();
+      var u = URL.createObjectURL(new Blob([buf], { type: 'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet' })), a = doc.createElement('a');
+      a.href = u; a.download = fname(M) + '.xlsx'; doc.body.appendChild(a); a.click(); a.remove();
       setTimeout(function () { URL.revokeObjectURL(u); }, 60000);
-      if (inApp()) { msg(root, 'Nếu chưa thấy file, hãy mở trang này bằng Chrome hoặc Safari rồi tải lại.'); } else { msg(root, 'Đã tạo file ' + a.download, true); }
-    }).catch(function () { msg(root, 'Chưa tạo được file Excel. Anh/chị thử lại, hoặc dùng nút In / Lưu PDF.'); }).then(function () {
-      b.classList.remove('bgo__act--js-busy'); b.textContent = 'Tải file Excel';
+      if (inApp()) { say('Nếu chưa thấy file, hãy mở trang này bằng Chrome hoặc Safari rồi tải lại.'); } else { say('Đã tạo file ' + a.download, true); }
+    }).catch(function () { say('Chưa tạo được file Excel. Anh/chị thử lại, hoặc dùng nút In / Lưu PDF.'); }).then(function () {
+      b.classList.remove('bgo__act--js-busy'); b.disabled = false; b.textContent = 'Tải file Excel';
     });
   }
-  function doPrint(root, st) {
+  function doExcel(root, st) {
+    if (ready(root, st)) { saveExcel(model(root, st), q(root, '.bgo-excel'), document, function (t, ok) { msg(root, t, ok); }); }
+  }
+  function openTab(root, st, auto) {
     if (!ready(root, st)) { return; }
-    var M = model(root, st), w = window.open('', '_blank');
-    if (!w) { msg(root, 'Trình duyệt đang chặn cửa sổ in. Anh/chị cho phép mở cửa sổ rồi bấm lại.'); return; }
+    var M = model(root, st), w = window.open('', '_blank'), n = M.rows.length;
+    if (!w) { msg(root, 'Trình duyệt đang chặn tab mới. Anh/chị cho phép mở cửa sổ rồi bấm lại.'); return; }
     msg(root, '');
-    w.document.write('<!doctype html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>' + esc(fname(M)) + '</title><style>@page{size:A4 ' + (M.cols.length > 2 ? 'landscape' : 'portrait') + ';margin:8mm}body{margin:0 auto;max-width:1040px;padding:12px;color:#1d1d1d;font:11px/1.35 Arial,sans-serif;-webkit-print-color-adjust:exact;print-color-adjust:exact}button{display:block;margin:0 auto 14px;padding:12px 24px;border:0;border-radius:8px;background:#c2410c;color:#fff;font:bold 16px Arial,sans-serif}@media print{button{display:none}body{padding:0;zoom:' + (M.rows.length > 20 ? .82 : (M.rows.length > 15 ? .9 : 1)) + '}td{padding-top:3px!important;padding-bottom:3px!important}}</style></head><body><button type="button" onclick="window.print()">In / Lưu PDF</button>' + sheet(M) + '</body></html>');
+    w.document.write('<!doctype html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=820"><title>' + esc(fname(M)) + '</title><style>@page{size:A4 ' + (M.cols.length > 2 ? 'landscape' : 'portrait') + ';margin:8mm}body{margin:0;background:#eef1f7;color:#1d1d1d;font:13px/1.45 Arial,sans-serif;-webkit-print-color-adjust:exact;print-color-adjust:exact}.p{max-width:1040px;margin:20px auto 0;padding:26px;box-sizing:border-box;background:#fff;box-shadow:0 4px 18px rgba(30,50,120,.14)}.a{display:flex;flex-wrap:wrap;max-width:1052px;margin:16px auto 0}.b{width:calc(25% - 12px);margin:0 6px 10px;padding:15px 6px;border:2px solid #15803d;border-radius:10px;background:#15803d;color:#fff;font:bold 17px/1.3 Arial,sans-serif;text-align:center;text-decoration:none;box-sizing:border-box;cursor:pointer}.c{border-color:#c2410c;background:#fff;color:#c2410c}.z{border-color:#2a52c9;background:#fff;color:#2a52c9}.m{min-height:24px;margin:0 0 24px;color:#b91c1c;font-size:15px;font-weight:bold;text-align:center}@media print{body{background:#fff;font-size:11px;line-height:1.35}.a,.m{display:none}.p{max-width:none;margin:0;padding:0;box-shadow:none;zoom:' + (n > 20 ? 0.82 : (n > 15 ? 0.9 : 1)) + '}td{padding-top:3px!important;padding-bottom:3px!important}}</style></head><body><div class="p">' + sheet(M) + '</div><div class="a"><button type="button" class="b x">Tải file Excel</button><button type="button" class="b c" onclick="window.print()">In / Lưu PDF</button><a class="b c" href="tel:0933000870">Gọi 0933 000 870</a><a class="b z" href="https://zalo.me/0933000870" target="_blank" rel="nofollow noopener">Nhắn Zalo</a></div><p class="m" role="status"></p></body></html>');
     w.document.close();
-    setTimeout(function () { try { w.focus(); w.print(); } catch (e) { } }, 400);
+    var x = w.document.querySelector('.x'), m = w.document.querySelector('.m');
+    x.addEventListener('click', function () { saveExcel(M, x, w.document, function (t, ok) { m.textContent = t; m.style.color = ok ? '#15803d' : '#b91c1c'; }); });
+    if (auto) { setTimeout(function () { try { w.focus(); w.print(); } catch (e) { } }, 400); }
   }
   function opts(list, attr, cur) {
     return list.map(function (o) { return '<button type="button" class="bgo__opt' + (o[0] === cur ? ' bgo__opt--js-on' : '') + '" data-' + attr + '="' + esc(o[0]) + '" aria-pressed="' + (o[0] === cur) + '">' + esc(o[1]) + '</button>'; }).join('');
@@ -488,7 +492,8 @@
       if (b && root.contains(b)) {
         var a = function (n) { return b.getAttribute('data-' + n); };
         if (b.classList.contains('bgo-excel')) { doExcel(root, st); return; }
-        if (b.classList.contains('bgo-print')) { doPrint(root, st); return; }
+        if (b.classList.contains('bgo-print')) { openTab(root, st, true); return; }
+        if (b.classList.contains('bgo-xem')) { openTab(root, st, false); return; }
         if (a('vung')) { setRegion(st, +a('vung')); }
         else if (a('tra')) { var pi = st.pay.indexOf(a('tra')); if (pi < 0) { st.pay.push(a('tra')); } else if (st.pay.length > 1) { st.pay.splice(pi, 1); } }
         else if (a('dong')) { st.d = a('dong'); }
