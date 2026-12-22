@@ -133,7 +133,8 @@ Biết thêm gì về công cụ Light → sửa thẳng vào file này, không 
 - Trang tính chi phí + form, mẫu fptisp.net/dang-ky-online. Sinh bằng `python3 tools/build-dang-ky-online.py` (mẫu + cây gói ở `templates/dang-ky-online/`). Phí hoà mạng, giảm online lấy `data/chung.json`; giá `data/tinh-*.json`; FTEL30 tự hết hạn.
 - Đổi giá: `dong-bo-geo.sh` tự gọi `tools/dang-ky-online.sh`, có đổi thì in lệnh dán.
 - Link tính sẵn gửi khách: chọn xong copy địa chỉ trên trình duyệt (`?tinh=&phuong=&goi=&tra=sau|t6|t12`).
-- Chưa gắn vào trang nào, noindex (Thao 22/12: làm trang trước).
+- ✅ 22/12 đã gắn link: menu cop1155 (mục Internet → "Tính chi phí online"), trang chủ cop283 (`.tch-internet__calc`, dưới "Xem chi tiết bảng giá Internet"), /phi-lap-dat-mang-fpt, dưới bảng giá 34 trang tỉnh (`.lmt__calc-link`, `?tinh=<slug>`). Giữ noindex (tiêu đề gần trùng /lap-mang-fpt). KHÔNG gắn vào bảng giá /lap-mang-fpt, không đổi nút "Đăng ký ngay". Chờ: ~05/01/2027 xem GA4 có ai bấm + gửi form rồi mới tính /lap-mang-fpt, /khuyen-mai-lap-mang-fpt, /lien-he.
+- Lưu ý dán: mỗi lần tải trình sửa chỉ mở ô code 1 lần; gọi `__get` rồi `__put`/`__patch` thì lượt sau không ăn (22/12).
 - Trang id 96569, module cop1175 (data-id 1215230); đã gán menu cop1155 + footer cop290. Danh sách gán cũ: localStorage `__shareBak_<adsID>_22_12`.
 - `__dang` báo live:false ở trang này là báo giả (Light gộp khoảng trắng + trình sửa lưu kèm phần JS đã vẽ), so code đã khớp.
-- ✅ 22/12 Thao gửi thử form: mail + Telegram về đủ. Chờ Thao: có gắn trang vào menu/trang khác không.
+- ✅ 22/12 Thao gửi thử form: mail + Telegram về đủ.
