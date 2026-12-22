@@ -319,17 +319,6 @@
   "sua_tay": []
  },
  {
-  "url": "/fpt-dong-nai",
-  "title": "FPT Đồng Nai",
-  "loai": "landing",
-  "tinh": "dong-nai",
-  "tu_khoa_chinh": "FPT Đồng Nai",
-  "ads": false,
-  "sitemap": true,
-  "robots": "index,follow",
-  "sua_tay": []
- },
- {
   "url": "/gia-dinh",
   "title": "Gia đình",
   "loai": "landing",
@@ -429,45 +418,12 @@
   "sua_tay": []
  },
  {
-  "url": "/khuyen-mai-wifi",
-  "title": "Khuyến Mãi Đăng Ký Internet FPT Bình Dương | fptwifishop.vn",
-  "loai": "landing",
-  "tinh": "ho-chi-minh",
-  "tu_khoa_chinh": "Khuyến Mãi Đăng Ký Internet FPT Bình Dương",
-  "ads": false,
-  "sitemap": true,
-  "robots": "index,follow",
-  "sua_tay": []
- },
- {
-  "url": "/lap-dat-camera-fpt",
-  "title": "LẮP ĐẶT CAMERA FPT",
-  "loai": "landing",
-  "tinh": null,
-  "tu_khoa_chinh": "LẮP ĐẶT CAMERA FPT",
-  "ads": false,
-  "sitemap": true,
-  "robots": "index,follow",
-  "sua_tay": []
- },
- {
   "url": "/lap-dat-fpt-play",
   "title": "Lắp Đặt Truyền Hình FPT Play | Combo Internet Truyền Hình",
   "loai": "landing",
   "tinh": null,
   "tu_khoa_chinh": "Lắp Đặt Truyền Hình FPT Play",
   "ads": true,
-  "sitemap": true,
-  "robots": "index,follow",
-  "sua_tay": []
- },
- {
-  "url": "/lap-dat-internet-fpt",
-  "title": "LẮP ĐẶT INTERNET FPT",
-  "loai": "landing",
-  "tinh": null,
-  "tu_khoa_chinh": "LẮP ĐẶT INTERNET FPT",
-  "ads": false,
   "sitemap": true,
   "robots": "index,follow",
   "sua_tay": []
@@ -612,17 +568,6 @@
   "loai": "san-pham",
   "tinh": null,
   "tu_khoa_chinh": "CAMERA SE FPT",
-  "ads": false,
-  "sitemap": true,
-  "robots": "index,follow",
-  "sua_tay": []
- },
- {
-  "url": "/danh-muc-san-pham",
-  "title": "Danh mục sản phẩm",
-  "loai": "san-pham",
-  "tinh": null,
-  "tu_khoa_chinh": "Danh mục sản phẩm",
   "ads": false,
   "sitemap": true,
   "robots": "index,follow",
