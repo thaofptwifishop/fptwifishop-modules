@@ -50,7 +50,9 @@ Gắn thư mục Mac: "viet bai tin tuc" (lưu bản HTML mỗi bài + file tả
 
 - ✅ 21/12 Bài mới /xem-truc-tiep-bong-da-tren-fpt-play (id 448364, chờ Thao tạo 2 ảnh Light); link ngược từ /goi-vvip-fpt-play, /huong-dan-xem-ngoai-hang-anh (dán bằng `xong --nho`).
 - Viết lại sắp tới: /huong-dan-xem-ngoai-hang-anh (299.000đ, giá gõ tay, 15 H2, thiếu /lap-mang-fpt).
-- Đề tài FPT Play còn trống: "fpt play k+" (880/tháng, cần Thao xác nhận K+ còn trên FPT Play), "tải fpt play" (720).
+- ✅ 22/12 Viết lại /xem-ngoai-hang-anh-tren-k-plus (id 244763, từ khoá "FPT Play K+", bỏ 4 ảnh Combo Thể Thao cũ, Thao duyệt; chờ Thao tạo 1 ảnh Light). `trang.py kiem "FPT Play K+"` từng bỏ sót trang này vì slug ghi "k-plus". Khoảng 12/01/2027 so Search Console trước/sau.
+- Sự thật (Thao 22/12): quán cà phê dùng được gói Ngoại hạng Anh của FPT để chiếu cho khách; quán lớn nên đăng ký 2 đường Internet, 1 đường dành riêng cho tivi. K+ ngừng phát sóng từ 1/1/2026.
+- Đề tài còn trống: "tải fpt play" (720), modem G97RG6M, AC1000C, G97RG3 (chưa có bài).
 
 ## Đề tài chờ chọn (từ truy vấn khách cũ ở Ads)
 - (trống)
