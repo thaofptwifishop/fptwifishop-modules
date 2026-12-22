@@ -41,6 +41,9 @@ Gắn thư mục Mac: "viet bai tin tuc" (lưu bản HTML mỗi bài + file tả
 - Sự thật (Thao 22/12): bảo trì tại nhà không thu phí, thiết bị FPT lỗi đổi miễn phí; 1900 6600 chỉ hướng dẫn đổi mật khẩu WiFi trên Hi FPT, không đổi từ xa nữa; lỗi hay gặp: đứt cáp, lỏng dây điện, bắt nhầm WiFi hàng xóm
 - ✅ 22/12 Viết lại /Kiem-tra-mang-Fpt: giữ khung tự đo Fast.com + ghi nguồn (Thao duyệt), bỏ "Tân Uyên", giá lấy bằng thẻ giá. HTML cũ: localStorage `__gopBak_Kiem-tra-mang-Fpt`. Đã gộp 301 + gỡ 2 sitemap: /kiem-tra-toc-do-mang-fpt-online-do-wifi-khac-phuc-cham (blog-241352)
 - Bài hướng dẫn modem/AP (/huong-dan-su-dung-…: AX3000CV2, AX3000HV2, AX3000AZ, AX8000C, AC1200…) — Thao 22/12: để SAU; khi sửa phải GIỮ TOÀN BỘ nội dung, các bước hướng dẫn và ảnh, không rút gọn theo giới hạn 1.500 chữ
+- ✅ 22/12 Viết lại /camera-fpt-offline-cach-xu-ly-nhanh-tai-binh-duong (id 240826, từ khoá "camera FPT bị ngoại tuyến" + "cách reset camera FPT", giữ 2 ảnh cũ + 1 ảnh từ bài gộp). Gộp 301 + gỡ sitemap: /camera-fpt-offline-upload-yeu-… (blog-241168), /camera-yeu-du-do-toc-do-… (blog-241359); HTML cũ: localStorage `__gopBak_<slug>` + Mac `tam/gop-22-12/`; sitemap cũ `__smBak_<id>_22_12_camera`. Khoảng 12/01/2027 so Search Console trước/sau
+- ⏳ Cột phải cop1168 (1209583): repo đã đổi link camera sang bài chính, CHƯA dán được lên Light (22/12 hết phiên đăng nhập). Mở EditViewLight?url=tong-dai-fpt-lam-viec-may-gio → `__sel('cop1168')` → `__ghPut('cop1168','modules/tin-tuc/cot-bai-viet_copN.html',SHA)`. Link cũ vẫn chạy nhờ 301
+- Sự thật camera (Thao 22/12): xem bằng app FPT Life; nút reset ở mặt lưng hoặc cạnh nút nguồn; reset không mất video Cloud; lỗi hay gặp: rớt mạng, lỏng nguồn, mất sóng 2.4GHz, đổi tên/mật khẩu WiFi, camera hỏng
 - Dự bị viết lại: /wifi-the-la-gi-vi-sao-nguoi-thue-tro-nen-lap-mang-rieng-tu-fpt
 - Thao tự yêu cầu index trong Search Console: khoảng 5 phút là Google index
 - TRƯỚC khi viết: xem Search Console (QUY_TAC bước 00)
