@@ -34,7 +34,7 @@
   {"ma": "LUX 500", "d": "dn", "s": "net", "v": "Lux 500", "h": "500 Mbps, 30 thiết bị", "tb": ["HV2", "APC"]},
   {"ma": "LUX 800", "d": "dn", "s": "net", "v": "Lux 800", "h": "800 Mbps, 50 thiết bị", "tb": ["HV2", "APC"]}
  ],
- "camera": {"gia": 400000, "gia3": 1000000, "max": 10, "loai": [["PLAY4", "p4", "Camera Play 4", "Trong nhà"], ["IQ4S", "iq4s", "Camera IQ4S", "Ngoài trời"]],
+ "camera": {"gia": 400000, "gia3": 1000000, "max": 10, "day": 5, "gia_day": 11000, "loai": [["PLAY4", "p4", "Camera Play 4", "Trong nhà"], ["IQ4S", "iq4s", "Camera IQ4S", "Ngoài trời"]],
   "cloud": [["7", "An Tâm 7", 35000, 50000], ["15", "An Tâm 15", 40000, 70000], ["30", "An Tâm 30", 70000, 100000]]},
  "thiet_bi": {
   "M6": ["1 Modem Wi-Fi 6", "AX3000CV2 băng tần kép", "/modem-fpt-ax3000cv2", "/Files/224/Modemaccesspoint/modem-fpt-ax3000cv2.webp", "/modem-fpt-ax3000cv2"],

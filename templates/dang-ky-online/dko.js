@@ -96,7 +96,7 @@ __CHUNG__
   function place(st) { var p = prov(st), r = p[3][st.r]; return p[1] + (st.ward ? ' - ' + st.ward : (r ? ' - khu vực ' + r[1] : '')); }
   function link(root, st, full) {
     var u = new URL(location.href), cm = st.d === 'cam', o = { tinh: prov(st)[0], vung: st.ws || st.r < 1 && prov(st)[4] < 1 ? '' : String(st.r), phuong: st.ws, goi: cm ? 'camera' : slug(st.ma), tra: cm ? '' : st.pay, km: !cm && st.nokm && promo(st, find(st.ma)) ? '0' : '', cam: !cm && st.cam && camOf(st, find(st.ma)) ? '1' : '',
-      p4: cm ? String(st.n[0]) : '', iq4s: cm ? String(st.n[1]) : '', cloud: cm ? st.cl : '', mang: cm && st.use === 'chua' ? 'chua' : '', ngay: full === undefined ? '' : st.date, xem: full ? 'chi-tiet' : '' };
+      p4: cm ? String(st.n[0]) : '', iq4s: cm ? String(st.n[1]) : '', cloud: cm ? st.cl : '', day: cm && st.wire ? String(st.wire) : '', mang: cm && st.use === 'chua' ? 'chua' : '', ngay: full === undefined ? '' : st.date, xem: full ? 'chi-tiet' : '' };
     Object.keys(o).forEach(function (k) { if (o[k]) { u.searchParams.set(k, o[k]); } else { u.searchParams.delete(k); } });
     if (full !== undefined) { u.hash = ''; }
     return u.toString();
@@ -140,37 +140,40 @@ __CHUNG__
         'Giá đã gồm VAT, áp dụng theo khu vực và chương trình tại thời điểm đăng ký. Hình thiết bị là hình minh hoạ.'])
     });
   }
+  function wireOf(v) { return Math.min(Math.max(parseInt(v, 10) || 0, 0), 500); }
   function camModel(st) {
-    var C = D.cam, n = st.n[0] + st.n[1], sale = n >= 3 ? 3 * C.gia - C.gia3 : 0, total = n * C.gia - sale, on = parse(st.date);
+    var C = D.cam, n = st.n[0] + st.n[1], sale = n >= 3 ? 3 * C.gia - C.gia3 : 0, wire = st.wire * C.gia_day, total = n * C.gia - sale + wire, free = n * C.day, on = parse(st.date);
     var bill = new Date(on.getFullYear(), on.getMonth() + 1, 2), due = new Date(on.getFullYear(), on.getMonth() + 1, 12), max = n > 1;
     var clouds = C.cloud.map(function (c) { return { id: c[0], ten: 'Gói ' + c[1] + (max ? ' Max' : ''), v: c[max ? 3 : 2], one: c[2] * n }; });
     var cl = clouds.filter(function (c) { return c.id === st.cl; })[0], use = C.loai.map(function (x, i) { return { t: D.tb[x[0]], ten: x[2], n: st.n[i] }; }).filter(function (x) { return x.n; });
     var list = use.map(function (x) { return x.n + ' ' + x.ten; }).join(' + ');
     var rows = use.map(function (x) { return row(x.n + ' ' + x.ten + ' × ' + fmt(C.gia), fmt(x.n * C.gia)); }).join('')
-      + (sale ? row('Ưu đãi mua 3 camera', '-' + fmt(sale), 'good') : '') + row('Đóng khi lắp xong', fmt(total), 'total')
-      + row(cl.ten + ', lưu video ' + cl.id + ' ngày', fmt(cl.v) + '/tháng') + row('Phí lắp đặt', 'Báo khi tư vấn')
+      + (sale ? row('Ưu đãi mua 3 camera', '-' + fmt(sale), 'good') : '') + row('Phí lắp đặt', 'Miễn phí', 'good') + row(free + 'm dây LAN (' + C.day + 'm mỗi camera)', 'Miễn phí', 'good')
+      + (wire ? row('Dây LAN mua thêm ' + st.wire + 'm × ' + fmt(C.gia_day), fmt(wire)) : '') + row('Đóng khi lắp xong', fmt(total), 'total')
+      + row(cl.ten + ', lưu video ' + cl.id + ' ngày', fmt(cl.v) + '/tháng')
       + (st.use === 'chua' ? row('Cước và phí hoà mạng Internet', 'Tính riêng') : '');
-    var pays = [['Ngày lắp xong (' + dmy(on) + ')', 'Tiền ' + n + ' camera. Chưa đóng cước Cloud.', fmt(total)],
+    var pays = [['Ngày lắp xong (' + dmy(on) + ')', 'Tiền ' + n + ' camera' + (wire ? ' và ' + st.wire + 'm dây LAN mua thêm' : '') + '. Chưa đóng cước Cloud.', fmt(total)],
       ['Trước ngày 12 hằng tháng', 'Cước Cloud trả sau, gộp chung vào cước Internet hằng tháng.', fmt(cl.v) + '/tháng'],
       ['Nếu Internet đã trả trước, còn hạn', 'Cước Cloud đóng theo từng tháng. Kỳ đầu ra hoá đơn ngày ' + dmy(bill) + ', đóng trước ngày ' + dmy(due) + '.', fmt(cl.v) + '/tháng']];
-    return { n: n, total: total, clouds: clouds, cl: cl, max: max, list: list, rows: rows, pays: pays, use: use };
+    return { n: n, total: total, clouds: clouds, cl: cl, max: max, list: list, rows: rows, pays: pays, use: use, free: free };
   }
   function camSheet(root, st, m) {
     sheet(root, st, {
       title: 'Chi tiết chi phí camera FPT', name: m.n + ' Camera', img: '', total: m.total, sub: 'Cloud ' + fmt(m.cl.v) + '/tháng', rows: m.rows, pays: m.pays, perkName: 'Quyền lợi',
       lines: [m.list, place(st), 'Dự kiến lắp xong ' + dmy(parse(st.date))],
       gifts: m.use.map(function (x) { return { n: x.n + ' ' + x.ten, d: x.t[1], i: x.t[3], u: x.t[4] }; }).concat([{ n: m.cl.ten, d: 'Lưu video ' + m.cl.id + ' ngày trên Cloud FPT' + (m.max ? ', dùng chung cho tất cả camera' : ''), i: '', u: '/goi-an-tam-fpt-camera' }]),
-      perks: ['Xem trên điện thoại bằng app FPT Life', 'Cloud đặt tại Việt Nam', 'Bảo hành 1 đổi 1 trọn đời khi duy trì Gói An Tâm'],
+      perks: ['Miễn phí lắp đặt', 'Miễn phí ' + m.free + 'm dây LAN', 'Bảo hành 24 tháng', 'Xem bằng app FPT Life'],
       facts: [
         st.use === 'chua' ? 'Giá này áp dụng khi đăng ký mạng FPT kèm camera. Cước và phí hoà mạng Internet tính riêng theo gói mạng.' : 'Giá này dành cho khách đang dùng mạng FPT.',
         'Camera chỉ lưu đoạn video có chuyển động.',
-        'Phí lắp đặt theo khu vực, chưa gồm trong số tiền trên. Nhân viên FPT báo khi tư vấn.',
-        'Giá áp dụng tại thời điểm đăng ký. Nhân viên FPT gọi lại xác nhận trước khi lắp.']
+        'Hết 24 tháng bảo hành, khách mua camera mới theo chính sách chăm sóc khách hàng tại thời điểm đó, thường rẻ hơn mua mới.',
+        'Mỗi camera được miễn phí ' + D.cam.day + 'm dây LAN. Mua thêm ' + fmt(D.cam.gia_day) + '/mét.',
+        'Giá đã gồm VAT, áp dụng tại thời điểm đăng ký. Nhân viên FPT gọi lại xác nhận trước khi lắp.']
     });
   }
   function mode(root, cam) {
     ['.dko-net', '.dko-wifi-note', '.dko-net-note'].forEach(function (c) { show(q(root, c), !cam); });
-    show(q(root, '.dko-camera'), cam);
+    show(q(root, '.dko-camera'), cam); show(q(root, '.dko-cam-note'), cam);
   }
   function renderCam(root, st) {
     var C = D.cam, m = camModel(st), pic = q(root, '.dko__img'), img = m.use[0].t[3];
@@ -181,6 +184,9 @@ __CHUNG__
       var b = function (d, t, off) { return '<button type="button" class="dko__step-btn" data-sl="' + i + d + '" aria-label="' + (d === '+' ? 'Thêm ' : 'Bớt ') + x[2] + '"' + (off ? ' disabled' : '') + '>' + t + '</button>'; };
       return '<div class="dko__qty"><span class="dko__qty-text"><span class="dko__ver-name">' + x[2] + '</span>' + x[3] + '</span>' + b('-', '−', !st.n[i] || m.n < 2) + '<span class="dko__qty-num">' + st.n[i] + '</span>' + b('+', '+', m.n >= C.max) + '</div>';
     }).join(''));
+    var wi = q(root, '.dko-wire');
+    if (wi !== document.activeElement) { wi.value = st.wire; }
+    q(root, '.dko-wire-note').textContent = 'Đã miễn phí ' + m.free + 'm (' + C.day + 'm mỗi camera). Mua thêm ' + fmt(C.gia_day) + '/mét, chưa cần thì để 0.';
     html(q(root, '.dko-cloud-list'), opts(m.clouds.map(function (c) {
       return [c.id, '<span class="dko__ver-name">' + c.ten + '</span><span class="dko__ver-fit">Lưu ' + c.id + ' ngày' + (m.max ? ', chung cho ' + m.n + ' camera' : '') + '</span><span class="dko__ver-price">' + fmt(c.v) + '/tháng</span>'];
     }), 'dko__ver', 'cloud', st.cl));
@@ -196,7 +202,7 @@ __CHUNG__
     html(q(root, '.dko__devs'), m.use.map(function (x) { return [x.n + ' ' + x.ten, x.t[1], x.t[4]]; }).concat([[m.cl.ten, 'Lưu video ' + m.cl.id + ' ngày', '/goi-an-tam-fpt-camera']]).map(function (x) {
       return '<li class="dko__dev"><span class="dko__dev-name">' + esc(x[0]) + '</span><a class="dko__dev-link" href="' + x[2] + '">' + esc(x[1]) + '</a></li>';
     }).join(''));
-    st.sum = 'Đăng ký online | Camera: ' + m.list + ' | ' + m.cl.ten + ' ' + fmt(m.cl.v) + '/tháng | Tiền camera: ' + fmt(m.total) + ' | ' + (st.use === 'chua' ? 'CHƯA dùng mạng FPT, cần tư vấn gói mạng' : 'Đang dùng mạng FPT') + ' | Ngày dự kiến lắp: ' + dmy(parse(st.date));
+    st.sum = 'Đăng ký online | Camera: ' + m.list + ' | ' + m.cl.ten + ' ' + fmt(m.cl.v) + '/tháng' + (st.wire ? ' | Dây LAN mua thêm ' + st.wire + 'm' : '') + ' | Đóng khi lắp xong: ' + fmt(m.total) + ' | ' + (st.use === 'chua' ? 'CHƯA dùng mạng FPT, cần tư vấn gói mạng' : 'Đang dùng mạng FPT') + ' | Ngày dự kiến lắp: ' + dmy(parse(st.date));
     form(root, st);
     if (st.full) { camSheet(root, st, m); }
   }
@@ -394,7 +400,7 @@ __CHUNG__
   function start(root) {
     if (S.has(root)) { return; }
     var min = parse(today()), d1 = new Date(min.getFullYear(), min.getMonth(), min.getDate() + 1), dt = q(root, '.dko__date');
-    var st = { d: 'sky', s: 'net', ma: 'SKY', pay: 'sau', n: [1, 0], cl: '7', use: 'co', date: iso(d1), wards: null };
+    var st = { d: 'sky', s: 'net', ma: 'SKY', pay: 'sau', n: [1, 0], cl: '7', use: 'co', wire: 0, date: iso(d1), wards: null };
     shut(root);
     setProv(root, st, 0, -1);
     dt.min = iso(min);
@@ -438,6 +444,7 @@ __CHUNG__
       if (e.type === 'change' && !c.contains('dko__date') && !c.contains('dko__input')) { return; }
       if (c.contains('dko-search-prov')) { fillProv(root); }
       else if (c.contains('dko-search-ward')) { if (st.wards) { fillWards(root, st); } }
+      else if (c.contains('dko-wire')) { st.wire = wireOf(e.target.value); if (e.type === 'change') { e.target.value = st.wire; } render(root, st); save(root, st); }
       else if (c.contains('dko__date')) { if (parse(e.target.value) && e.target.value >= dt.min) { st.date = e.target.value; render(root, st); } }
       else if (c.contains('dko__input')) {
         if (c.contains('dko-phone')) { var v = cleanPhone(e.target.value); if (v !== e.target.value) { e.target.value = v; } }
@@ -483,6 +490,7 @@ __CHUNG__
     if (u.get('goi') === 'camera') {
       var num = function (k) { return Math.min(Math.max(parseInt(u.get(k), 10) || 0, 0), D.cam.max); }, n1 = num('p4'), n2 = Math.min(num('iq4s'), D.cam.max - n1);
       st.d = 'cam'; st.n = n1 + n2 ? [n1, n2] : [1, 0]; st.use = u.get('mang') === 'chua' ? 'chua' : 'co';
+      st.wire = wireOf(u.get('day'));
       if (D.cam.cloud.some(function (c) { return c[0] === u.get('cloud'); })) { st.cl = u.get('cloud'); }
     }
     var day = parse(u.get('ngay'));

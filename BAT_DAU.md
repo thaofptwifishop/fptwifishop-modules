@@ -26,8 +26,7 @@ Mở chat mới: gắn đúng thư mục ở cột "Gắn", dán câu mở chat.
   - [ ] Combo Sky F1 có giảm 30% không (có → thêm vào `data/km-ftel30.json`; trả trước 3 tháng khi đó mới hiện nút giảm)
   - [ ] Trả trước 6 tháng lắp giữa tháng 12: giảm 30% trọn cước tháng 12 hay chỉ những ngày dùng (trang đang tính trọn tháng)
   - [ ] Trả sau không áp dụng F1, F2, F3 (Thao 23/12): /bao-gia-internet-fpt và các trang khác còn cho trả sau → sửa
-  - [ ] Camera (Thao 23/12: chưa dùng mạng FPT thì không bán): bài /goi-an-tam-fpt-camera đang ghi "Không dùng Internet FPT vẫn lắp được camera FPT" → sửa; soát thêm /fpt-camera
-  - [ ] Bảo hành IQ4S: /camera-fpt-iq4s ghi 24 tháng, /fpt-camera ghi trọn đời khi duy trì Gói An Tâm → hỏi Thao
+  - [ ] Trang camera còn ghi cũ → đổi: bảo hành "1 đổi 1 trọn đời" thành 24 tháng (/fpt-camera 2 chỗ + schema, /camera-fpt-play-4); "phí lắp đặt/triển khai theo khu vực" thành miễn phí lắp + 5m dây LAN/camera (/fpt-camera 3 chỗ + schema, form các trang con Play 4, IQ4S, Dome 5I...). Hỏi Thao: áp dụng cho cả dòng Dome, Bullet không
   - [ ] Camera cho khách doanh nghiệp: triển khai sau
   - [ ] SpeedX1 F1 và Triple Giga F1 có được trả trước 3 tháng không (trang đang cho)
   - [ ] Đổi "Truyền hình FPT Play V.VIP" → "App xem truyền hình FPT Play gói V.VIP" ở nút dịch vụ, gói Triple, /bao-gia-internet-fpt không
