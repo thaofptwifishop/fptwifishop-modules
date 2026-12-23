@@ -20,18 +20,18 @@ Mở chat mới: gắn đúng thư mục ở cột "Gắn", dán câu mở chat.
 - [ ] Bảng giá trang chủ (cop284), /lap-mang-fpt (cop1098), 34 trang tỉnh (m1-bang-gia): `nhan`, `tieu_de` trong `data/chung.json`
 - [ ] /khuyen-mai-lap-mang-fpt: m1-hero, m2-combo, m4-faq (`templates/khuyen-mai/`)
 - [ ] Tin tức: khuyen-mai-fpt-giam-30-cuoc-3-thang-dau-den-31012027 (giữ link), goi-cuoc-fpt-uu-dai-lap-wifi-nhanh-gia-re, wifi-fpt-gia-bao-nhieu
-- [ ] /bao-gia-internet-fpt: dòng "Cước 3 tháng đầu (giảm 30%)"
+- [ ] /bao-gia-internet-fpt: ✅ code xong 23/12 (tháng giảm theo ngày lắp, nút không giảm 30%, trả trước 3 tháng, F1/F2/F3 không trả sau), CHƯA dán lên Light
 - [ ] Google Ads: kiểm mẫu quảng cáo + tài sản khuyến mãi (chưa mở xem)
-- [x] /dang-ky-online: xong 23/12. Chờ Thao kiểm tra:
-  - [ ] Combo Sky F1 có giảm 30% không (có → thêm vào `data/km-ftel30.json`; trả trước 3 tháng khi đó mới hiện nút giảm)
-  - [ ] Trả trước 6 tháng lắp giữa tháng 12: giảm 30% trọn cước tháng 12 hay chỉ những ngày dùng (trang đang tính trọn tháng)
-  - [ ] Trả sau không áp dụng F1, F2, F3 (Thao 23/12): /bao-gia-internet-fpt và các trang khác còn cho trả sau → sửa
+- [ ] /dang-ky-online: ✅ code sửa thêm 23/12 (3 việc dưới), CHƯA dán lên Light. Thao chốt 23/12:
+  - [x] Combo Sky F1 CÓ giảm 30% → đã thêm tay vào `data/km-ftel30.json` (60 nhóm). Quét lại km-ftel30 thì phải thêm lại
+  - [x] Trả trước 3, 6 tháng lắp giữa tháng: tháng lắp chỉ giảm theo số ngày dùng (30% cước tháng ÷ số ngày × ngày dùng)
+  - [ ] Trả sau không áp dụng F1, F2, F3 (Thao 23/12): 2 trang tính đã đúng; các trang khác còn cho trả sau → rà, sửa
   - [x] 23/12 đã sửa /fpt-camera (7 module + schema), /camera-fpt-play-4, /camera-fpt-iq4s: bảo hành 24 tháng, miễn phí lắp + 5m dây LAN/camera. Bản cũ: localStorage `__modBak_<slug>_<cop>_23_12`, `__headBak_fpt-camera`
   - [ ] Để sau (Thao 23/12): trang con các camera khác (Dome, Bullet...) còn ghi "phí lắp đặt theo khu vực" trong form → hỏi Thao chính sách từng dòng rồi sửa
   - [ ] Camera cho khách doanh nghiệp: triển khai sau
-  - [ ] SpeedX1 F1 và Triple Giga F1 có được trả trước 3 tháng không (trang đang cho)
-  - [ ] Đổi "Truyền hình FPT Play V.VIP" → "App xem truyền hình FPT Play gói V.VIP" ở nút dịch vụ, gói Triple, /bao-gia-internet-fpt không
-  - [ ] /bao-gia-internet-fpt: có thêm nút không giảm 30% + trả trước 3 tháng không
+  - [ ] Triple Giga F1 được trả trước 3 tháng, 3 gói Wi-Fi 7 không giảm 30% (Thao 23/12, trang đã đúng). Còn hỏi: SpeedX1 F1 có được trả trước 3 tháng không (trang đang cho)
+  - [x] Đổi "Truyền hình FPT Play" → "App xem truyền hình FPT Play" ở 2 trang tính (box bán thêm 550k). Chưa đổi ở bảng giá, trang tỉnh, bài viết
+  - [x] /bao-gia-internet-fpt: thêm nút không giảm 30% + trả trước 3 tháng
 
 ## Quy tắc chung
 - Cần dùng nút/trang quản trị nào của Light: đọc `CONG_CU_LIGHT.md`, không dò lại bảng công cụ.

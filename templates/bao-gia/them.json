@@ -19,7 +19,7 @@
  },
  "tb": {
   "M6": "1 Modem Wi-Fi 6 AX3000CV2 (băng tần kép)", "MESH1": "1 Mesh Wi-Fi 6", "MESH2": "2 Mesh Wi-Fi 6", "MESH3": "3 Mesh Wi-Fi 6",
-  "VVIP": "Truyền hình FPT Play V.VIP", "M7": "1 Modem Wi-Fi 7", "AP7": "1 Access Point Wi-Fi 7",
+  "VVIP": "App xem truyền hình FPT Play gói V.VIP", "M7": "1 Modem Wi-Fi 7", "AP7": "1 Access Point Wi-Fi 7",
   "CBT": "1 Router cân bằng tải Mikrotik RB760iGS", "UNIFI": "1 Access Point UniFi U7 Lite", "IP": "IP tĩnh tích hợp sẵn",
   "CBT4": "1 Router cân bằng tải Mikrotik RB4011iGS", "UNIFIP": "1 Access Point UniFi U7 PRO",
   "HV2": "1 Modem Wi-Fi 6 AX3000HV2", "APC": "1 Access Point Wi-Fi 6 AX3000C V2",

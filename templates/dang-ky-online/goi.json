@@ -8,7 +8,7 @@
   {"id": "wifi7", "ten": "Wi-Fi 7", "tag": "SpeedX", "phi": 750000},
   {"id": "dn", "ten": "Doanh nghiệp", "tag": "Văn phòng", "phi": 400000}
  ],
- "dich_vu": {"net": "Chỉ Internet", "tv": "Internet + FPT Play V.VIP", "tri": "Internet + FPT Play + Camera"},
+ "dich_vu": {"net": "Chỉ Internet", "tv": "Internet + App xem truyền hình FPT Play gói V.VIP", "tri": "Internet + App xem truyền hình FPT Play + Camera"},
  "goi": [
   {"ma": "COMBO GIGA V.VIP", "d": "giga", "s": "tv", "v": "Gói thường", "h": "Cá nhân, phòng trọ", "tb": ["M6", "VVIP"], "cam": 1},
   {"ma": "TRIPLE GIGA AN TAM 7", "d": "giga", "s": "tri", "v": "Gói thường", "h": "Nhà trệt (không có lầu)", "tb": ["M6B", "TV120", "PLAY4", "CLOUD7"]},
@@ -43,7 +43,7 @@
   "MESH2": ["2 Mesh Wi-Fi 6", "Mở rộng sóng cho 2 lầu", "", "/Files/224/Modemaccesspoint/modem-fpt-ax3000c.webp", "/modem-access-point-fpt"],
   "MESH3": ["3 Mesh Wi-Fi 6", "Mở rộng sóng cho 3 lầu", "", "/Files/224/Modemaccesspoint/modem-fpt-ax3000c.webp", "/modem-access-point-fpt"],
   "VVIP": ["App xem truyền hình FPT Play gói V.VIP", "Xem Ngoại hạng Anh trên ứng dụng FPT Play", "", "/Files/224/tn-truyen-hinh-fpt-play-05.jpg", "/huong-dan-xem-ngoai-hang-anh"],
-  "TV120": ["Truyền hình FPT Play", "Gần 120 kênh trên ứng dụng FPT Play", "", "/Files/224/tn-truyen-hinh-fpt-play-02.jpg", "/lap-dat-fpt-play"],
+  "TV120": ["App xem truyền hình FPT Play", "Gần 120 kênh trên ứng dụng FPT Play", "", "/Files/224/tn-truyen-hinh-fpt-play-02.jpg", "/lap-dat-fpt-play"],
   "PLAY4": ["1 Camera Play 4", "Camera AI trong nhà", "/camera-fpt-play-4", "/Files/224/camera-fpt-play-4.webp", "/camera-fpt-play-4"],
   "IQ4S": ["1 Camera IQ4S", "Camera AI ngoài trời", "/camera-fpt-iq4s", "/Files/224/camera-fpt-iq4s.webp", "/camera-fpt-iq4s"],
   "CLOUD7": ["Cloud An Tâm 7", "Xem lại camera 7 ngày", "", "", "/goi-an-tam-fpt-camera"],

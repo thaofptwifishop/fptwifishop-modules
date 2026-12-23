@@ -42,6 +42,14 @@ __CHUNG__
     while (d <= e && l.length < k.th) { l.push(d.getMonth() + 1); d = new Date(d.getFullYear(), d.getMonth() + 1, 1); }
     return l;
   }
+  function offOf(v, k, on, m) {
+    var last = new Date(on.getFullYear(), on.getMonth() + 1, 0).getDate(), n = last - on.getDate() + 1, c = Math.min(kmMonths(k, on).length, m), one = Math.round(v * k.pt / 10000) * 100;
+    return c ? Math.round(one * n / last / 100) * 100 + one * (c - 1) : 0;
+  }
+  function kmDays(k, on) {
+    var n = new Date(on.getFullYear(), on.getMonth() + 1, 0).getDate() - on.getDate() + 1;
+    return kmMonths(k, on).map(function (x, i) { return 'tháng ' + x + (i || on.getDate() === 1 ? '' : ' (' + n + ' ngày)'); }).join(', ');
+  }
   function label(v) { return v === -1 ? 'Chọn phường / xã' : (v ? fmt(v) + '/tháng' : 'Gọi báo giá'); }
   function fix(st) {
     var l = sold(st, st.d);
@@ -79,7 +87,8 @@ __CHUNG__
         + ml.slice(1).map(function (x, i) { return step('Trước ngày ' + dmy(new Date(on.getFullYear(), on.getMonth() + 2 + i, 12)), 'Đóng cước tháng ' + x + ' là ' + fmt(cut) + ' (đã giảm ' + k.pt + '%).'); }).join('')
         + step('Trước ngày 12 hằng tháng', k ? 'Từ cước tháng ' + (ml[ml.length - 1] % 12 + 1) + ' trở đi, đóng ' + fmt(v) + '/tháng.' : 'Các tháng tiếp theo đóng cước ' + fmt(v) + '/tháng.');
     } else {
-      var m = +st.pay.slice(1), gift = m === 12, off = k ? Math.round(v * k.pt / 10000) * 100 * Math.min(ml.length, m) : 0;
+      var m = +st.pay.slice(1), gift = m === 12, off = k ? offOf(v, k, on, m) : 0;
+      if (k) { mt = kmDays(k, on); }
       total = phi + v * m - off;
       var pays = [['Ngày lắp xong (' + dmy(on) + ')', 'Phí hoà mạng ' + fmt(phi) + ' + ' + m + ' tháng cước (' + fmt(v) + ' × ' + m + ' = ' + fmt(v * m) + ')' + (k ? ' − ưu đãi ' + fmt(off) : ''), fmt(total)], [(gift ? 13 : m) + ' tháng tiếp theo', gift ? 'Gồm 12 tháng đã trả trước và 1 tháng được tặng' : 'Đã trả trước, không phải đóng cước hằng tháng', '0đ'], ['Hết thời gian trả trước', 'Đóng trước ngày 12 hằng tháng', fmt(v) + '/tháng']];
       rows += row('Cước ' + m + ' tháng', fmt(v * m)) + (k ? row('Ưu đãi ' + k.ma + ': giảm ' + k.pt + '% cước ' + mt, '-' + fmt(off), 'good') : '') + row('Phí hoà mạng (đóng 1 lần)', fmt(phi));
