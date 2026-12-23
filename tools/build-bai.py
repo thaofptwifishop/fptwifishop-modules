@@ -10,6 +10,7 @@
 #   First <img> (usually the LCP): loading=lazy removed, fetchpriority=high added.
 #   FAQPage schema: appended automatically from H2 "Câu hỏi thường gặp" + H3/<p> (skipped if the source already has FAQPage)
 #   {THE_WIFI7:<tinh>[:<noi>]}      4 static Wi-Fi 7 cards (templates/tinh/wifi7.json), call + Zalo buttons
+#   {PHONG_GIAO_DICH:all | <tinh cu, vd Bình Dương>}  FPT offices from data/phong-giao-dich.json (tools/phong-giao-dich.py)
 #   {THE_ANTAM:<tinh>[:<noi>]}      4 static Sky An Tam 7 (tang camera) cards (templates/tinh/antam.json), same style
 import glob
 import html
@@ -235,6 +236,29 @@ def lcp_first(h):
     return h[:m.start()] + t + h[m.end():]
 
 
+def phong_giao_dich(arg):
+    d = json.load(open(os.path.join(R, 'data/phong-giao-dich.json'), encoding='utf-8'))
+    li = lambda x: '<li style="margin:0;padding:10px 0;border-top:1px solid #e6edf4;list-style:none;"><strong>FPT Telecom %s</strong><br>%s%s</li>' % (
+        x['ten'], x['dia_chi'], '<br><span style="color:#555;font-size:.92em;">%s</span>' % x['gio'] if x['gio'] else '')
+    ul = lambda v: '<ul style="margin:0;padding:0;">' + ''.join(li(x) for x in v) + '</ul>'
+    if arg.strip() != 'all':
+        v = [x for t in d['tinh'] for x in t['diem'] if x['tinh_cu'] == arg.strip()]
+        if not v:
+            raise ValueError('khong co tinh cu nay')
+        return '<!--wf7-->' + ul(v) + '<!--/wf7-->'
+    out = []
+    for mien in ('Nam', 'Trung', 'Bắc'):
+        out.append('<h3>Điểm giao dịch FPT miền %s</h3>' % mien)
+        for t in (t for t in d['tinh'] if t['mien'] == mien):
+            cu = list(dict.fromkeys(x['tinh_cu'] for x in t['diem']))
+            than = ''.join(('<p style="margin:14px 0 6px;color:#c8420c;font-weight:700;">%s%s</p>' % (c, '' if c == t['tinh'] else ' (cũ)') if len(cu) > 1 else '')
+                           + ul([x for x in t['diem'] if x['tinh_cu'] == c]) for c in cu)
+            them = [c for c in cu if c != t['tinh']]
+            out.append('<!--wf7--><details style="border:1px solid #dce8f4;border-radius:8px;margin:8px 0;padding:0 14px;"><summary style="cursor:pointer;padding:12px 0;font-weight:700;color:#1F5C99;">'
+                       '%s%s: %d điểm</summary>%s</details><!--/wf7-->' % (t['tinh'], ' (gồm %s cũ)' % ', '.join(them) if them else '', len(t['diem']), than))
+    return '\n'.join(out)
+
+
 def build(src):
     s = open(src, encoding='utf-8').read()
     loi = []
@@ -260,6 +284,7 @@ def build(src):
     out = re.sub(r'\{THE_WIFI7:([^}]+)\}', sub('THE_WIFI7', the_wifi7), out)
     out = re.sub(r'\{THE_ANTAM:([^}]+)\}', sub('THE_ANTAM', the_antam), out)
     out = re.sub(r'\{THE_(?:GOI|COMBO):([^}]+)\}', sub('THE_GOI', the_goi), out)
+    out = re.sub(r'\{PHONG_GIAO_DICH:([^}]+)\}', sub('PHONG_GIAO_DICH', phong_giao_dich), out)
     out = re.sub(r'\{GIA:([^}]+)\}', sub('GIA', one(money)), out)
     out = re.sub(r'\{GIASO:([^}]+)\}', sub('GIASO', one(str)), out)
     out = lcp_first(out.rstrip('\n')) + faq_schema(out) + '\n'

@@ -1,0 +1,2022 @@
+{
+ "_nguon": "fpt.vn trang phong giao dich",
+ "ngay": "23/12/2026",
+ "tinh": [
+  {
+   "tinh": "TP. Hồ Chí Minh",
+   "mien": "Nam",
+   "diem": [
+    {
+     "ten": "Quận 6",
+     "dia_chi": "208 Phạm Văn Chí, Phường Bình Tiên",
+     "gio": "T2–T6: 7h30–18h; T7–CN: 8h–12h, 13h30–17h30",
+     "tinh_cu": "TP. Hồ Chí Minh"
+    },
+    {
+     "ten": "Quận 1",
+     "dia_chi": "124 Sương Nguyệt Ánh, Phường Bến Thành",
+     "gio": "T2–T6: 7h30–18h; T7–CN: 8h–12h, 13h30–17h30",
+     "tinh_cu": "TP. Hồ Chí Minh"
+    },
+    {
+     "ten": "Thủ Đức",
+     "dia_chi": "148/1 Hoàng Diệu 2, Phường Thủ Đức",
+     "gio": "T2–T7: 8h–12h, 13h30–17h30",
+     "tinh_cu": "TP. Hồ Chí Minh"
+    },
+    {
+     "ten": "Quận 12",
+     "dia_chi": "156 Lê Văn Khương, Phường Thới An",
+     "gio": "T2–CN: 8h–12h, 13h30–17h30",
+     "tinh_cu": "TP. Hồ Chí Minh"
+    },
+    {
+     "ten": "Quận 7",
+     "dia_chi": "41 Hoàng Quốc Việt, Phường Phú Thuận",
+     "gio": "T2–CN: 8h–12h, 13h30–17h30",
+     "tinh_cu": "TP. Hồ Chí Minh"
+    },
+    {
+     "ten": "Bình Tân",
+     "dia_chi": "303B Lê Văn Quới, Phường Bình Trị Đông",
+     "gio": "T2–T6: 7h30–18h; T7–CN: 8h–12h, 13h30–17h30",
+     "tinh_cu": "TP. Hồ Chí Minh"
+    },
+    {
+     "ten": "Tân Phú",
+     "dia_chi": "52 Thống Nhất, Phường Phú Thọ Hòa",
+     "gio": "T2–T6: 7h30–18h; T7–CN: 8h–12h, 13h30–17h30",
+     "tinh_cu": "TP. Hồ Chí Minh"
+    },
+    {
+     "ten": "Củ Chi",
+     "dia_chi": "408 Tỉnh Lộ 8, Khu phố 4, Xã Tân An Hội",
+     "gio": "T2–T7: 8h–12h, 13h30–17h30",
+     "tinh_cu": "TP. Hồ Chí Minh"
+    },
+    {
+     "ten": "Bình Chánh A",
+     "dia_chi": "498 Võ Văn Vân, Xã Tân Vĩnh Lộc",
+     "gio": "T2–T7: 7h30–18h; CN: 8h–12h, 13h30–17h30",
+     "tinh_cu": "TP. Hồ Chí Minh"
+    },
+    {
+     "ten": "Hóc Môn",
+     "dia_chi": "88B Lê Thị Hà, Xã Hóc Môn",
+     "gio": "T2–T6: 8h–12h, 13h30–17h30; T7: 8h–12h",
+     "tinh_cu": "TP. Hồ Chí Minh"
+    },
+    {
+     "ten": "Bình Chánh B",
+     "dia_chi": "1168 Văn Tiến Dũng, Xã Bình Hưng",
+     "gio": "T2–T7: 8h–12h, 13h30–17h30",
+     "tinh_cu": "TP. Hồ Chí Minh"
+    },
+    {
+     "ten": "Quận 9",
+     "dia_chi": "107-109 Man Thiện, Phường Tăng Nhơn Phú",
+     "gio": "T2–T7: 8h–12h, 13h30–17h30",
+     "tinh_cu": "TP. Hồ Chí Minh"
+    },
+    {
+     "ten": "Cần Giờ",
+     "dia_chi": "148 Đào Cử, Ấp Miễu Ba, Xã Cần Giờ",
+     "gio": "T2–T7: 8h–12h, 13h30–17h30",
+     "tinh_cu": "TP. Hồ Chí Minh"
+    },
+    {
+     "ten": "Thủ Dầu Một",
+     "dia_chi": "Ô 9 - 10, Lô B1, Đường D9, KDC Chánh Nghĩa, Phường Thủ Dầu Một",
+     "gio": "T2–T6: 7h30–18h; T7–CN: 8h–12h, 13h30–17h30",
+     "tinh_cu": "Bình Dương"
+    },
+    {
+     "ten": "Dĩ An",
+     "dia_chi": "24B Lý Thường Kiệt, Phường Dĩ An",
+     "gio": "T2–T6: 7h30–18h; T7–CN: 8h–12h, 13h30–17h30",
+     "tinh_cu": "Bình Dương"
+    },
+    {
+     "ten": "Tân Uyên",
+     "dia_chi": "Số 39, Tổ 2, Đường DT746, Khu phố Tân Hóa, Phường Tân Khánh",
+     "gio": "T2–T6: 7h30–18h; T7: 8h–12h, 13h30–17h30",
+     "tinh_cu": "Bình Dương"
+    },
+    {
+     "ten": "Thuận An",
+     "dia_chi": "Ô 8, KDC Phú Hồng Lộc, Đường 22 tháng 12, Phường Thuận Giao",
+     "gio": "T2–CN: 7h30–18h",
+     "tinh_cu": "Bình Dương"
+    },
+    {
+     "ten": "Bến Cát",
+     "dia_chi": "Căn 01 Lô LK A11, Đường N1, Khu Đô Thị Thịnh Gia, Phường Hòa Lợi",
+     "gio": "T2–T6: 8h–12h, 13h30–17h30; T7: 8h–12h",
+     "tinh_cu": "Bình Dương"
+    },
+    {
+     "ten": "Phú Giáo",
+     "dia_chi": "606 DT741, Xã Phú Giáo",
+     "gio": "T2–CN: 8h–12h, 13h30–17h30",
+     "tinh_cu": "Bình Dương"
+    },
+    {
+     "ten": "Dầu Tiếng",
+     "dia_chi": "Số 260 Đường 13/3 Khu Phố 4B, Xã Dầu Tiếng",
+     "gio": "T2–T7: 8h–12h, 13h30–17h30",
+     "tinh_cu": "Bình Dương"
+    },
+    {
+     "ten": "Vũng Tàu",
+     "dia_chi": "186 Trương Công Định, Phường Vũng Tàu",
+     "gio": "T2–T6: 7h30–12h, 13h30–18h; T7–CN: 8h–12h, 13h30–17h30",
+     "tinh_cu": "Bà Rịa - Vũng Tàu"
+    },
+    {
+     "ten": "Bà Rịa",
+     "dia_chi": "568 Võ Văn Kiệt, Phường Tam Long",
+     "gio": "T2–CN: 8h–12h, 13h30–17h30",
+     "tinh_cu": "Bà Rịa - Vũng Tàu"
+    },
+    {
+     "ten": "Châu Đức",
+     "dia_chi": "265 Lê Hồng Phong, Xã Ngãi Giao",
+     "gio": "T2–T6: 8h–12h, 13h30–17h30; T7: 8h–12h",
+     "tinh_cu": "Bà Rịa - Vũng Tàu"
+    },
+    {
+     "ten": "Xuyên Mộc",
+     "dia_chi": "80 Quốc Lộ 55, Xã Hồ Tràm",
+     "gio": "T2–T7: 8h–17h30",
+     "tinh_cu": "Bà Rịa - Vũng Tàu"
+    },
+    {
+     "ten": "Phú Mỹ",
+     "dia_chi": "38 Hùng Vương, Phường Phú Mỹ",
+     "gio": "T2–T7: 8h–17h30",
+     "tinh_cu": "Bà Rịa - Vũng Tàu"
+    },
+    {
+     "ten": "Long Hải",
+     "dia_chi": "Số 10 Đường 3/2, Xã Long Hải",
+     "gio": "T2–T7: 8h–12h, 13h30–17h30",
+     "tinh_cu": "Bà Rịa - Vũng Tàu"
+    }
+   ]
+  },
+  {
+   "tinh": "Đồng Nai",
+   "mien": "Nam",
+   "diem": [
+    {
+     "ten": "Long Khánh",
+     "dia_chi": "108 Khổng Tử, Khu phố 4, Phường Long Khánh",
+     "gio": "T2–T7: 8h–17h30",
+     "tinh_cu": "Đồng Nai"
+    },
+    {
+     "ten": "Định Quán",
+     "dia_chi": "107 Tổ 2, Ấp 114, Xã Định Quán",
+     "gio": "T2–T7: 8h–17h30",
+     "tinh_cu": "Đồng Nai"
+    },
+    {
+     "ten": "Long Thành",
+     "dia_chi": "Số 46 Đường Võ Thị Sáu, Xã Long Thành",
+     "gio": "T2–T7: 8h–17h30",
+     "tinh_cu": "Đồng Nai"
+    },
+    {
+     "ten": "Xuân Lộc",
+     "dia_chi": "Số 388B Đường Hùng Vương, Xã Xuân Lộc",
+     "gio": "T2–T7: 8h–17h30",
+     "tinh_cu": "Đồng Nai"
+    },
+    {
+     "ten": "Thống Nhất",
+     "dia_chi": "Số 91B/4, Ấp Bạch Lâm 2, Xã Thống Nhất",
+     "gio": "T2–T7: 8h–17h30",
+     "tinh_cu": "Đồng Nai"
+    },
+    {
+     "ten": "Trảng Bom",
+     "dia_chi": "Block B, Ô 11, Đường Hùng Vương, Xã Trảng Bom",
+     "gio": "T2–T7: 8h–17h30",
+     "tinh_cu": "Đồng Nai"
+    },
+    {
+     "ten": "Nhơn Trạch",
+     "dia_chi": "B2/18 ấp 1 Xã Phước An",
+     "gio": "T2–T7: 8h–17h30",
+     "tinh_cu": "Đồng Nai"
+    },
+    {
+     "ten": "Tân Phú",
+     "dia_chi": "1002, Khu 11, Xã Tân Phú",
+     "gio": "T2–T7: 8h–17h30",
+     "tinh_cu": "Đồng Nai"
+    },
+    {
+     "ten": "Vĩnh Cửu",
+     "dia_chi": "43 Quang Trung, Khu Phố 5, Xã Trị An",
+     "gio": "T2–T7: 8h–17h30",
+     "tinh_cu": "Đồng Nai"
+    },
+    {
+     "ten": "Đồng Nai",
+     "dia_chi": "791 đường Đồng Khởi, KP8, Phường Tân Triều",
+     "gio": "T2–T7: 8h–17h30",
+     "tinh_cu": "Đồng Nai"
+    },
+    {
+     "ten": "Cẩm Mỹ",
+     "dia_chi": "Tổ 3, Ấp 5 Đường 764, Xã Sông Ray",
+     "gio": "T2–T7: 8h–17h30",
+     "tinh_cu": "Đồng Nai"
+    },
+    {
+     "ten": "Bình Phước",
+     "dia_chi": "498 Quốc Lộ 14, KP. Phú Thịnh, Phường Bình Phước",
+     "gio": "T2–T7: 8h–12h, 13h30–17h30; CN: 8h–12h",
+     "tinh_cu": "Bình Phước"
+    }
+   ]
+  },
+  {
+   "tinh": "Tây Ninh",
+   "mien": "Nam",
+   "diem": [
+    {
+     "ten": "Tây Ninh",
+     "dia_chi": "476 Đường 30/4, Phường Tân Ninh",
+     "gio": "T2–CN: 7h30–18h",
+     "tinh_cu": "Tây Ninh"
+    },
+    {
+     "ten": "Trảng Bàng",
+     "dia_chi": "Cạnh trái Coop Mart Trảng Bàng, Phường Trảng Bàng",
+     "gio": "T2–T7: 8h–12h, 13h30–18h",
+     "tinh_cu": "Tây Ninh"
+    },
+    {
+     "ten": "Tân Châu",
+     "dia_chi": "197 Đường Tôn Đức Thắng, Xã Tân Châu",
+     "gio": "T2–T7: 8h–12h, 13h30–18h",
+     "tinh_cu": "Tây Ninh"
+    },
+    {
+     "ten": "Tân An",
+     "dia_chi": "23 Trương Văn Bang, Phường Long An",
+     "gio": "T2–CN: 7h30–12h, 13h30–18h",
+     "tinh_cu": "Long An"
+    },
+    {
+     "ten": "Đức Hòa",
+     "dia_chi": "155 Ấp Bình Tả 1, Xã Đức Hoà",
+     "gio": "T2–CN: 7h30–12h, 13h30–18h",
+     "tinh_cu": "Long An"
+    },
+    {
+     "ten": "Cần Giuộc",
+     "dia_chi": "80 Tỉnh Lộ 835, Xã Cần Giuộc",
+     "gio": "T2–T7: 8h–17h30",
+     "tinh_cu": "Long An"
+    },
+    {
+     "ten": "Hậu Nghĩa",
+     "dia_chi": "83 Ô5, Khu B, Xã Hậu Nghĩa",
+     "gio": "T2–T7: 8h–17h30",
+     "tinh_cu": "Long An"
+    }
+   ]
+  },
+  {
+   "tinh": "Đồng Tháp",
+   "mien": "Nam",
+   "diem": [
+    {
+     "ten": "Cao Lãnh",
+     "dia_chi": "4 Lý Thường Kiệt, Phường Cao Lãnh",
+     "gio": "T2–CN: 8h–17h30",
+     "tinh_cu": "Đồng Tháp"
+    },
+    {
+     "ten": "Sa Đéc",
+     "dia_chi": "225 Nguyễn Sinh Sắc, Phường Sa Đéc",
+     "gio": "T2–CN: 8h–17h30",
+     "tinh_cu": "Đồng Tháp"
+    },
+    {
+     "ten": "Hồng Ngự",
+     "dia_chi": "50 Nguyễn Huệ, Phường Hồng Ngự",
+     "gio": "T2–T7: 8h–17h30",
+     "tinh_cu": "Đồng Tháp"
+    },
+    {
+     "ten": "Lấp Vò",
+     "dia_chi": "Lý Thái Tổ, Khóm Bình Thành 2, Thị trấn Lấp Vò",
+     "gio": "T2–T7: 8h–12h, 13h30–17h30",
+     "tinh_cu": "Đồng Tháp"
+    },
+    {
+     "ten": "Mỹ Hiệp",
+     "dia_chi": "QL 30, Ấp 1, Xã Mỹ Hiệp",
+     "gio": "T2–T7: 8h–12h, 13h30–17h30",
+     "tinh_cu": "Đồng Tháp"
+    },
+    {
+     "ten": "Mỹ Tho",
+     "dia_chi": "284 Ấp Bắc, Phường Trung An",
+     "gio": "T2–CN: 7h30–12h, 13h30–17h30",
+     "tinh_cu": "Tiền Giang"
+    },
+    {
+     "ten": "Cai Lậy",
+     "dia_chi": "91 Võ Thanh Tâm, Phường Cai Lậy",
+     "gio": "T2–T6: 7h30–17h30; T7: 7h30–11h30",
+     "tinh_cu": "Tiền Giang"
+    },
+    {
+     "ten": "Gò Công",
+     "dia_chi": "31 Đồng Khởi, Phường Gò Công",
+     "gio": "T2–T7: 7h30–12h, 13h30–17h30",
+     "tinh_cu": "Tiền Giang"
+    },
+    {
+     "ten": "Cái Bè",
+     "dia_chi": "405 Khu 3, Đường Tỉnh 875, Xã Cái Bè",
+     "gio": "T2–CN: 8h–12h, 13h30–17h30",
+     "tinh_cu": "Tiền Giang"
+    }
+   ]
+  },
+  {
+   "tinh": "Vĩnh Long",
+   "mien": "Nam",
+   "diem": [
+    {
+     "ten": "Vĩnh Long",
+     "dia_chi": "68/11A Phạm Thái Bường, Khóm 4, Phường Phước Hậu",
+     "gio": "T2–T6: 7h30–18h; T7–CN: 8h–17h30",
+     "tinh_cu": "Vĩnh Long"
+    },
+    {
+     "ten": "Vũng Liêm",
+     "dia_chi": "Số 18B, Khóm 2, Thị trấn Vũng Liêm, Vũng Liêm",
+     "gio": "T2–T6: 8h–12h, 13h30–17h30; T7: 8h–12h",
+     "tinh_cu": "Vĩnh Long"
+    },
+    {
+     "ten": "Cái Vồn",
+     "dia_chi": "117 Lê Văn Vị, Phường Cái Vồn",
+     "gio": "T2–T7: 7h30–11h30, 13h30–17h30",
+     "tinh_cu": "Vĩnh Long"
+    },
+    {
+     "ten": "Tam Bình",
+     "dia_chi": "Ấp 1, Xã Tam Bình",
+     "gio": "T2–T6: 7h30–11h30, 13h30–17h30; T7: 8h–12h",
+     "tinh_cu": "Vĩnh Long"
+    },
+    {
+     "ten": "Trà Vinh",
+     "dia_chi": "45 Nguyễn Đáng, Phường Nguyệt Hóa",
+     "gio": "T2–CN: 7h30–12h, 13h30–18h",
+     "tinh_cu": "Trà Vinh"
+    },
+    {
+     "ten": "Cầu Ngang",
+     "dia_chi": "Số 335 Khóm Minh Thuận B, Xã Cầu Ngang",
+     "gio": "T2–T6: 8h–17h30; T7: 8h–12h",
+     "tinh_cu": "Trà Vinh"
+    },
+    {
+     "ten": "Càng Long",
+     "dia_chi": "Quốc lộ 53, Khóm 2, Xã Càng Long",
+     "gio": "T2–T6: 8h–17h30; T7: 8h–12h",
+     "tinh_cu": "Trà Vinh"
+    },
+    {
+     "ten": "Bến Tre",
+     "dia_chi": "285k, Khu phố 3, Phường Phú Tân",
+     "gio": "T2–CN: 8h–17h30",
+     "tinh_cu": "Bến Tre"
+    },
+    {
+     "ten": "Ba Tri",
+     "dia_chi": "Lô số 4, Đường Số 1, Khu đô thị Việt Sinh, Xã Ba Tri",
+     "gio": "T2–T6: 8h–12h, 13h30–17h30; T7: 8h–12h",
+     "tinh_cu": "Bến Tre"
+    },
+    {
+     "ten": "Giồng Trôm",
+     "dia_chi": "Ấp 2, Xã Giồng Trôm",
+     "gio": "8h–17h30",
+     "tinh_cu": "Bến Tre"
+    }
+   ]
+  },
+  {
+   "tinh": "Cần Thơ",
+   "mien": "Nam",
+   "diem": [
+    {
+     "ten": "Thốt Nốt",
+     "dia_chi": "328 Nguyễn Công Trứ, Phường Thốt Nốt",
+     "gio": "T2–T7: 8h–12h, 13h30–17h30",
+     "tinh_cu": "Cần Thơ"
+    },
+    {
+     "ten": "Ninh Kiều",
+     "dia_chi": "10 Phan Văn Trị, Phường Ninh Kiều",
+     "gio": "T2–T6: 7h30–18h; T7–CN: 8h–12h, 13h30–17h30",
+     "tinh_cu": "Cần Thơ"
+    },
+    {
+     "ten": "Cờ Đỏ",
+     "dia_chi": "Số 08 Đường Hà Huy Giáp, Ấp Thới Hòa, Xã Cờ Đỏ",
+     "gio": "T2–T7: 8h–12h, 13h30–17h30",
+     "tinh_cu": "Cần Thơ"
+    },
+    {
+     "ten": "Ô Môn",
+     "dia_chi": "43 Cách mạng tháng 8, Ô Môn",
+     "gio": "T2–T7: 8h–12h, 13h30–17h30",
+     "tinh_cu": "Cần Thơ"
+    },
+    {
+     "ten": "Sóc Trăng",
+     "dia_chi": "76 Lê Duẩn, Phường Phú Lợi",
+     "gio": "T2–T7: 7h30–18h; CN: 8h–12h, 13h30–17h30",
+     "tinh_cu": "Sóc Trăng"
+    },
+    {
+     "ten": "Vĩnh Châu",
+     "dia_chi": "Lô số 15, Trung tâm thương mại, Khóm 2, Phường Vĩnh Châu",
+     "gio": "T2–T7: 7h30–11h30, 13h30–17h30",
+     "tinh_cu": "Sóc Trăng"
+    },
+    {
+     "ten": "Kế Sách",
+     "dia_chi": "Ấp An Thành, Xã Kế Sách",
+     "gio": "T2–CN: 8h–12h, 13h30–17h30",
+     "tinh_cu": "Sóc Trăng"
+    },
+    {
+     "ten": "Nhu Gia",
+     "dia_chi": "Ấp Khu 1, Xã Nhu Gia",
+     "gio": "T2–T7: 8h–12h, 13h30–17h30",
+     "tinh_cu": "Sóc Trăng"
+    },
+    {
+     "ten": "Vị Thanh",
+     "dia_chi": "193H, Trần Hưng Đạo, Phường Vị Tân",
+     "gio": "T2–T7: 8h–17h30",
+     "tinh_cu": "Hậu Giang"
+    },
+    {
+     "ten": "Ngã Bảy",
+     "dia_chi": "13, Nguyễn Thị Minh Khai, Phường Ngã Bảy",
+     "gio": "T2–T7: 8h–17h30",
+     "tinh_cu": "Hậu Giang"
+    },
+    {
+     "ten": "Thạnh Xuân",
+     "dia_chi": "281, Quốc Lộ 61, Xã Thạnh Xuân",
+     "gio": "T2–T7: 8h–12h, 13h30–17h30",
+     "tinh_cu": "Hậu Giang"
+    },
+    {
+     "ten": "Long Mỹ",
+     "dia_chi": "144, Đường CMT8, KV1, Phường Long Mỹ",
+     "gio": "T2–T7: 8h–12h, 13h30–17h30",
+     "tinh_cu": "Hậu Giang"
+    },
+    {
+     "ten": "Phụng Hiệp",
+     "dia_chi": "QL61, Tân Bình",
+     "gio": "T2–T7: 8h–12h, 13h30–17h30",
+     "tinh_cu": "Hậu Giang"
+    }
+   ]
+  },
+  {
+   "tinh": "An Giang",
+   "mien": "Nam",
+   "diem": [
+    {
+     "ten": "Long Xuyên",
+     "dia_chi": "132 Trần Hưng Đạo, Phường Long Xuyên",
+     "gio": "T2–CN: 7h30–18h",
+     "tinh_cu": "An Giang"
+    },
+    {
+     "ten": "Châu Đốc",
+     "dia_chi": "513 Thủ Khoa Huân, Phường Châu Đốc",
+     "gio": "T2–CN: 8h–12h, 13h30–17h30",
+     "tinh_cu": "An Giang"
+    },
+    {
+     "ten": "Tân Châu",
+     "dia_chi": "84 Tôn Đức Thắng, Phường Tân Châu",
+     "gio": "T2–T6: 8h–12h, 13h30–17h30; T7: 8h–12h",
+     "tinh_cu": "An Giang"
+    },
+    {
+     "ten": "Chợ Mới",
+     "dia_chi": "9C Trần Hưng Đạo, Xã Chợ Mới",
+     "gio": "T2–T6: 8h–12h, 13h30–17h30; T7: 8h–12h",
+     "tinh_cu": "An Giang"
+    },
+    {
+     "ten": "Châu Phú",
+     "dia_chi": "281 Quốc Lộ 91, Xã Châu Phú",
+     "gio": "T2–T6: 8h–12h, 13h30–17h30; T7: 8h–12h",
+     "tinh_cu": "An Giang"
+    },
+    {
+     "ten": "Phú Tân",
+     "dia_chi": "Số 05, Đường Lê Duẩn, Xã Phú Tân",
+     "gio": "T2–T6: 8h–12h, 13h30–17h30; T7: 8h–12h",
+     "tinh_cu": "An Giang"
+    },
+    {
+     "ten": "Bình Hòa",
+     "dia_chi": "Tổ 19 ấp Phú An 1, Xã Bình Hòa",
+     "gio": "T2–CN: 8h–12h, 13h30–17h30",
+     "tinh_cu": "An Giang"
+    },
+    {
+     "ten": "Châu Đốc",
+     "dia_chi": "54 Đường Trưng Nữ Vương, Phường Châu Đốc",
+     "gio": "T2–CN: 8h–12h, 13h30–17h30",
+     "tinh_cu": "An Giang"
+    },
+    {
+     "ten": "Rạch Giá",
+     "dia_chi": "259 Nguyễn Bỉnh Khiêm, Phường Rạch Giá",
+     "gio": "T2–CN: 7h30–18h",
+     "tinh_cu": "Kiên Giang"
+    },
+    {
+     "ten": "Kiên Lương",
+     "dia_chi": "347 Quốc Lộ 80, Xã Kiên Lương",
+     "gio": "T2–T6: 8h–12h, 13h30–17h30; T7: 8h–12h",
+     "tinh_cu": "Kiên Giang"
+    },
+    {
+     "ten": "Tân Hiệp",
+     "dia_chi": "102 ấp Đông Thành, Xã Thạnh Đông",
+     "gio": "T2–T6: 8h–12h, 13h30–17h30; T7: 8h–12h",
+     "tinh_cu": "Kiên Giang"
+    },
+    {
+     "ten": "Châu Thành",
+     "dia_chi": "Số 903 Khu Phố Minh Long, Xã Châu Thành",
+     "gio": "T2–T7: 8h–12h, 13h30–17h30",
+     "tinh_cu": "Kiên Giang"
+    },
+    {
+     "ten": "Hòn Đất",
+     "dia_chi": "Số 0539, Quốc lộ 80, Khu phố Tri Tôn, Xã Hòn Đất",
+     "gio": "T2–T6: 8h–12h, 13h30–17h30; T7: 8h–12h",
+     "tinh_cu": "Kiên Giang"
+    },
+    {
+     "ten": "An Biên",
+     "dia_chi": "Tổ 4, Khu phố 2, Xã An Biên",
+     "gio": "T2–T6: 8h–12h, 13h30–17h30; T7: 8h–12h",
+     "tinh_cu": "Kiên Giang"
+    }
+   ]
+  },
+  {
+   "tinh": "Cà Mau",
+   "mien": "Nam",
+   "diem": [
+    {
+     "ten": "Cà Mau",
+     "dia_chi": "135 Trần Hưng Đạo, Khóm 18, Phường Tân Thành",
+     "gio": "T2–CN: 8h–17h30",
+     "tinh_cu": "Cà Mau"
+    },
+    {
+     "ten": "Cái Nước",
+     "dia_chi": "288A Quốc lộ 1A, Thị trấn Cái Nước, Huyện Cái Nước",
+     "gio": "T2–T7: 8h–12h, 13h30–17h30",
+     "tinh_cu": "Cà Mau"
+    },
+    {
+     "ten": "Trần Văn Thời",
+     "dia_chi": "Đường 30/4, Xã Trần Văn Thời",
+     "gio": "T2–CN: 8h–12h, 13h30–17h30",
+     "tinh_cu": "Cà Mau"
+    },
+    {
+     "ten": "Bạc Liêu",
+     "dia_chi": "44-45 Đường Ninh Bình Khóm 29, Phường Bạc Liêu",
+     "gio": "T2–CN: 8h–12h, 13h30–18h",
+     "tinh_cu": "Bạc Liêu"
+    },
+    {
+     "ten": "Giá Rai",
+     "dia_chi": "234 QL1A, Phường Láng Tròn",
+     "gio": "T2–CN: 8h–12h, 13h30–17h30",
+     "tinh_cu": "Bạc Liêu"
+    }
+   ]
+  },
+  {
+   "tinh": "Thanh Hóa",
+   "mien": "Trung",
+   "diem": [
+    {
+     "ten": "Tĩnh Gia",
+     "dia_chi": "Số 30, Đường Lê Đình Châu, Phường Tĩnh Gia",
+     "gio": "T2–T7: 7h30–11h30, 13h30–17h30",
+     "tinh_cu": "Thanh Hóa"
+    },
+    {
+     "ten": "Thanh Hóa",
+     "dia_chi": "Lô 04-05, MBQH 2072, Đường Nguyễn Duy Hiệu, Phường Hạc Thành",
+     "gio": "T2–T7: 7h30–18h; CN: 7h30–17h30",
+     "tinh_cu": "Thanh Hóa"
+    },
+    {
+     "ten": "Bỉm Sơn",
+     "dia_chi": "94 Nguyễn Huệ, Phường Quang Trung",
+     "gio": "T2–T7: 7h30–17h30",
+     "tinh_cu": "Thanh Hóa"
+    },
+    {
+     "ten": "Sầm Sơn",
+     "dia_chi": "Số 07, KĐT Hub 4, Đường Lê Lợi, Phường Sầm Sơn",
+     "gio": "T2–T7: 7h30–11h30, 13h30–17h30",
+     "tinh_cu": "Thanh Hóa"
+    },
+    {
+     "ten": "Hậu Lộc",
+     "dia_chi": "260 Đường Bà Triệu, Khu Trung Phí, Xã Hậu Lộc",
+     "gio": "T2–T7: 7h30–17h30",
+     "tinh_cu": "Thanh Hóa"
+    },
+    {
+     "ten": "Quảng Lợi",
+     "dia_chi": "52 Đường 4A, Thôn Tiên Trang, Xã Quảng Lợi",
+     "gio": "T2–T7: 7h30–11h30, 13h30–17h30",
+     "tinh_cu": "Thanh Hóa"
+    },
+    {
+     "ten": "Hoằng Hóa",
+     "dia_chi": "70 Đường 510 phố Vinh Sơn, Xã Hoằng Hoá",
+     "gio": "T2–T7: 7h30–11h30, 13h30–17h30",
+     "tinh_cu": "Thanh Hóa"
+    },
+    {
+     "ten": "Nông Cống",
+     "dia_chi": "335 Đường Bà Triệu, Thị Trấn Nông Cống",
+     "gio": "T2–T7: 7h30–11h30, 13h30–17h30",
+     "tinh_cu": "Thanh Hóa"
+    },
+    {
+     "ten": "Thiệu Hóa",
+     "dia_chi": "SN 337 QL45, Xã Thiệu Hoá",
+     "gio": "T2–T7: 7h30–11h30, 13h30–17h30",
+     "tinh_cu": "Thanh Hóa"
+    },
+    {
+     "ten": "Nga Sơn",
+     "dia_chi": "149 Tiểu Khu 3, Xã Nga Sơn",
+     "gio": "T2–T7: 7h30–11h30, 13h30–17h30",
+     "tinh_cu": "Thanh Hóa"
+    },
+    {
+     "ten": "Triệu Sơn",
+     "dia_chi": "Số nhà 74, Đường Triệu Quốc Đạt, Xã Triệu Sơn",
+     "gio": "T2–T7: 7h30–11h30, 13h30–17h30",
+     "tinh_cu": "Thanh Hóa"
+    },
+    {
+     "ten": "Thọ Xuân",
+     "dia_chi": "Thôn Bắc Tiến, Xã Thọ Xuân",
+     "gio": "T2–T7: 7h30–11h30, 13h30–17h30",
+     "tinh_cu": "Thanh Hóa"
+    }
+   ]
+  },
+  {
+   "tinh": "Nghệ An",
+   "mien": "Trung",
+   "diem": [
+    {
+     "ten": "Thái Hòa",
+     "dia_chi": "Số 16, Lý Thường Kiệt, Phường Tây Hiếu",
+     "gio": "T2–T7: 7h30–11h30, 13h30–18h",
+     "tinh_cu": "Nghệ An"
+    },
+    {
+     "ten": "Nghệ An",
+     "dia_chi": "Lô 01, BT05, Đường Phạm Đình Toái, Phường Nghi Phú, TP. Vinh",
+     "gio": "T2–CN: 7h30–17h30",
+     "tinh_cu": "Nghệ An"
+    },
+    {
+     "ten": "Cửa Lò",
+     "dia_chi": "Khối 1 đường Nguyễn Cảnh Quế, Phường Cửa Lò",
+     "gio": "T2–T7: 7h30–11h30, 13h30–17h30",
+     "tinh_cu": "Nghệ An"
+    },
+    {
+     "ten": "Diễn Châu",
+     "dia_chi": "Xóm 2 Thị trấn Diễn Thành",
+     "gio": "T2–T7: 7h30–11h30, 13h30–18h",
+     "tinh_cu": "Nghệ An"
+    },
+    {
+     "ten": "Hoàng Mai",
+     "dia_chi": "Số 100, Đường Nguyễn Tất Thành, Phường Hoàng Mai",
+     "gio": "T2–T7: 7h30–11h30, 13h30–18h",
+     "tinh_cu": "Nghệ An"
+    },
+    {
+     "ten": "Quỳnh Lưu",
+     "dia_chi": "Số 16, Khối 2, Thị trấn Cầu Giát, Huyện Quỳnh Lưu",
+     "gio": "T2–T7: 7h30–11h30, 13h30–18h",
+     "tinh_cu": "Nghệ An"
+    },
+    {
+     "ten": "Đô Lương",
+     "dia_chi": "Xóm 4, Đông Sơn, Xã Đô Lương",
+     "gio": "T2–T7: 7h30–11h30, 13h30–17h30",
+     "tinh_cu": "Nghệ An"
+    },
+    {
+     "ten": "Nam Đàn",
+     "dia_chi": "Số 134, Khối Ba Hà, Xã Vạn An",
+     "gio": "T2–T7: 7h30–11h30, 13h30–17h30",
+     "tinh_cu": "Nghệ An"
+    }
+   ]
+  },
+  {
+   "tinh": "Hà Tĩnh",
+   "mien": "Trung",
+   "diem": [
+    {
+     "ten": "Hà Tĩnh",
+     "dia_chi": "115 Nguyễn Biểu, Phường Thành Sen",
+     "gio": "T2–CN: 7h30–17h30",
+     "tinh_cu": "Hà Tĩnh"
+    },
+    {
+     "ten": "Kỳ Anh",
+     "dia_chi": "Xóm Xuân Thọ, Thị Xã Kỳ Anh",
+     "gio": "T2–T7: 7h30–17h30",
+     "tinh_cu": "Hà Tĩnh"
+    },
+    {
+     "ten": "Hồng Lĩnh",
+     "dia_chi": "25 Trần Phú, Phường Nam Hồng Lĩnh",
+     "gio": "T2–T7: 7h30–11h30, 13h30–17h30",
+     "tinh_cu": "Hà Tĩnh"
+    },
+    {
+     "ten": "Can Lộc",
+     "dia_chi": "02 Tỉnh lộ 07 Khối 12 Thị trấn Nghèn, Huyện Can Lộc",
+     "gio": "T2–T7: 7h30–11h30, 13h30–17h30",
+     "tinh_cu": "Hà Tĩnh"
+    }
+   ]
+  },
+  {
+   "tinh": "Quảng Trị",
+   "mien": "Trung",
+   "diem": [
+    {
+     "ten": "Đông Hà",
+     "dia_chi": "20 Lê Lợi, Phường Nam Đông Hà",
+     "gio": "T2–T7: 7h30–11h30, 13h30–17h30",
+     "tinh_cu": "Quảng Trị"
+    },
+    {
+     "ten": "Hướng Hóa",
+     "dia_chi": "80 Hùng Vương, Thị trấn Khe Sanh, Huyện Hướng Hóa",
+     "gio": "T2–T7: 7h30–11h30, 13h30–17h30",
+     "tinh_cu": "Quảng Trị"
+    },
+    {
+     "ten": "Quảng Bình",
+     "dia_chi": "Số 18 Đường Ngô Văn Sở, Phường Đồng Thuận",
+     "gio": "T2–T7: 7h30–12h, 13h30–18h",
+     "tinh_cu": "Quảng Bình"
+    },
+    {
+     "ten": "Ba Đồn",
+     "dia_chi": "148 Chu Văn An, Phường Ba Đồn",
+     "gio": "T2–T7: 7h30–11h30, 13h30–17h30",
+     "tinh_cu": "Quảng Bình"
+    }
+   ]
+  },
+  {
+   "tinh": "Huế",
+   "mien": "Trung",
+   "diem": [
+    {
+     "ten": "Phú Lộc",
+     "dia_chi": "133 Lý Thánh Tông, Thị Trấn Phú Lộc",
+     "gio": "T2–T7: 7h30–11h30, 14h–18h",
+     "tinh_cu": "Huế"
+    },
+    {
+     "ten": "Vỹ Dạ",
+     "dia_chi": "72 Phạm Văn Đồng, Phường Vỹ Dạ",
+     "gio": "T2–CN: 7h30–18h",
+     "tinh_cu": "Huế"
+    },
+    {
+     "ten": "Hương Trà",
+     "dia_chi": "145 Cách Mạng Tháng 8, Hương Trà",
+     "gio": "T2–T7: 8h–12h, 14h–18h",
+     "tinh_cu": "Huế"
+    }
+   ]
+  },
+  {
+   "tinh": "Đà Nẵng",
+   "mien": "Trung",
+   "diem": [
+    {
+     "ten": "Hải Châu",
+     "dia_chi": "182-184, Đường 2/9, Phường Hòa Cường",
+     "gio": "T2–CN: 7h30–18h",
+     "tinh_cu": "Đà Nẵng"
+    },
+    {
+     "ten": "Hội An",
+     "dia_chi": "490 Hai Bà Trưng, Phường Hội An Tây",
+     "gio": "T2–T6: 7h30–18h; T7–CN: 7h30–11h30, 13h30–17h30",
+     "tinh_cu": "Quảng Nam"
+    },
+    {
+     "ten": "Tam Kỳ",
+     "dia_chi": "53 Phan Bội Châu, Phường Bàn Thạch",
+     "gio": "T2–T7: 7h30–12h, 13h30–18h",
+     "tinh_cu": "Quảng Nam"
+    },
+    {
+     "ten": "Đại Lộc",
+     "dia_chi": "02 Phạm Văn Đồng, Xã Đại Lộc",
+     "gio": "T2–T7: 7h30–11h30, 13h30–17h30",
+     "tinh_cu": "Quảng Nam"
+    }
+   ]
+  },
+  {
+   "tinh": "Quảng Ngãi",
+   "mien": "Trung",
+   "diem": [
+    {
+     "ten": "Quảng Ngãi",
+     "dia_chi": "249 Phan Bội Châu, Phường Trần Hưng Đạo",
+     "gio": "T2–T7: 7h30–12h, 13h30–18h",
+     "tinh_cu": "Quảng Ngãi"
+    },
+    {
+     "ten": "Kon Tum",
+     "dia_chi": "208 Phan Chu Trinh, Phường Kon Tum",
+     "gio": "T2–T7: 7h30–18h",
+     "tinh_cu": "Kon Tum"
+    },
+    {
+     "ten": "Ngọc Hồi",
+     "dia_chi": "771 Hùng Vương, Xã Bờ Y",
+     "gio": "T2–T7: 7h30–11h30, 13h30–17h30",
+     "tinh_cu": "Kon Tum"
+    }
+   ]
+  },
+  {
+   "tinh": "Gia Lai",
+   "mien": "Trung",
+   "diem": [
+    {
+     "ten": "Quy Nhơn",
+     "dia_chi": "94 Phạm Hùng, Phường Quy Nhơn",
+     "gio": "T2–CN: 7h30–18h",
+     "tinh_cu": "Bình Định"
+    },
+    {
+     "ten": "Bồng Sơn",
+     "dia_chi": "2689 Quang Trung, Phường Bồng Sơn",
+     "gio": "T2–T7: 7h30–11h30, 13h30–17h30",
+     "tinh_cu": "Bình Định"
+    },
+    {
+     "ten": "An Nhơn",
+     "dia_chi": "27 Ngô Gia Tự, Phường Bình Định",
+     "gio": "T2–T7: 7h30–11h30, 13h30–17h30",
+     "tinh_cu": "Bình Định"
+    },
+    {
+     "ten": "Phù Cát",
+     "dia_chi": "466 Quang Trung, Xã Phù Cát",
+     "gio": "T2–T7: 8h–12h, 13h30–17h30",
+     "tinh_cu": "Bình Định"
+    },
+    {
+     "ten": "Phù Mỹ",
+     "dia_chi": "383 Quang Trung, Xã Phù Mỹ",
+     "gio": "T2–T7: 7h30–11h30, 13h30–17h30",
+     "tinh_cu": "Bình Định"
+    },
+    {
+     "ten": "Tây Sơn",
+     "dia_chi": "234 Phan Đình Phùng, Xã Tây Sơn",
+     "gio": "T2–T7: 7h30–11h30, 13h30–17h30",
+     "tinh_cu": "Bình Định"
+    },
+    {
+     "ten": "Tuy Phước",
+     "dia_chi": "Thôn Kim Tây, Xã Tuy Phước Đông",
+     "gio": "T2–T7: 8h–12h, 13h30–17h30",
+     "tinh_cu": "Bình Định"
+    },
+    {
+     "ten": "Gia Lai",
+     "dia_chi": "67 Tăng Bạt Hổ, Phường Diên Hồng",
+     "gio": "T2–CN: 7h30–18h",
+     "tinh_cu": "Gia Lai"
+    },
+    {
+     "ten": "Chư Sê",
+     "dia_chi": "881 Hùng Vương, Xã Chư Sê",
+     "gio": "T2–CN: 8h–12h, 13h30–17h30",
+     "tinh_cu": "Gia Lai"
+    },
+    {
+     "ten": "Ayun Pa",
+     "dia_chi": "Lô số 09 Lê Hồng Phong, Phường Ayun Pa",
+     "gio": "T2–CN: 8h–12h, 13h30–17h30",
+     "tinh_cu": "Gia Lai"
+    }
+   ]
+  },
+  {
+   "tinh": "Đắk Lắk",
+   "mien": "Trung",
+   "diem": [
+    {
+     "ten": "Buôn Ma Thuột",
+     "dia_chi": "11 Trần Hưng Đạo, Phường Buôn Ma Thuột",
+     "gio": "T2–CN: 7h30–18h",
+     "tinh_cu": "Đắk Lắk"
+    },
+    {
+     "ten": "Buôn Hồ",
+     "dia_chi": "749 Hùng Vương, Phường Buôn Hồ",
+     "gio": "T2–T7: 7h30–11h30, 13h30–17h30",
+     "tinh_cu": "Đắk Lắk"
+    },
+    {
+     "ten": "Krông Pắc",
+     "dia_chi": "430 Giải Phóng, Xã Krông Pắc",
+     "gio": "T2–T7: 7h30–11h30, 13h30–17h30",
+     "tinh_cu": "Đắk Lắk"
+    },
+    {
+     "ten": "Ea Kar",
+     "dia_chi": "218 Nguyễn Tất Thành, Xã Eakar",
+     "gio": "T2–T7: 7h30–12h, 13h30–18h",
+     "tinh_cu": "Đắk Lắk"
+    },
+    {
+     "ten": "Tuy Hòa",
+     "dia_chi": "A11 Khu Đô Thị Hưng Phú, Trần Phú, Phường Tuy Hoà",
+     "gio": "T2–CN: 7h30–18h",
+     "tinh_cu": "Phú Yên"
+    },
+    {
+     "ten": "Sông Cầu",
+     "dia_chi": "78 Hoàng Hoa Thám, Phường Sông Cầu",
+     "gio": "T2–T7: 8h–12h, 13h30–17h30",
+     "tinh_cu": "Phú Yên"
+    },
+    {
+     "ten": "Đông Hòa",
+     "dia_chi": "Đường Trần Hưng Đạo, Phường Đông Hoà",
+     "gio": "T2–T7: 8h–12h, 13h30–17h30",
+     "tinh_cu": "Phú Yên"
+    }
+   ]
+  },
+  {
+   "tinh": "Khánh Hòa",
+   "mien": "Trung",
+   "diem": [
+    {
+     "ten": "Nha Trang",
+     "dia_chi": "42 Lê Thành Phương, Phường Tây Nha Trang",
+     "gio": "T2–CN: 7h30–18h",
+     "tinh_cu": "Khánh Hòa"
+    },
+    {
+     "ten": "Cam Ranh",
+     "dia_chi": "467 Đường 3/4, Phường Cam Linh",
+     "gio": "T2–T7: 7h30–12h, 13h30–18h",
+     "tinh_cu": "Khánh Hòa"
+    },
+    {
+     "ten": "Vạn Ninh",
+     "dia_chi": "18 Nguyễn Huệ, Xã Vạn Ninh",
+     "gio": "T2–T7: 7h30–11h30, 13h30–17h30",
+     "tinh_cu": "Khánh Hòa"
+    },
+    {
+     "ten": "Diên Khánh",
+     "dia_chi": "Thôn Phú Ân Nam 4, Xã Diên Khánh",
+     "gio": "T2–T7: 7h30–11h30, 13h30–17h30",
+     "tinh_cu": "Khánh Hòa"
+    },
+    {
+     "ten": "Ninh Hòa",
+     "dia_chi": "10 Nguyễn Thị Ngọc Oanh, Phường Ninh Hòa",
+     "gio": "T2–T7: 7h30–11h30, 13h30–17h30",
+     "tinh_cu": "Khánh Hòa"
+    },
+    {
+     "ten": "Cam Lâm",
+     "dia_chi": "18B Nguyễn Du - TDP Tân Hoà - Xã Cam Lâm",
+     "gio": "T2–T7: 7h30–11h30, 13h30–18h",
+     "tinh_cu": "Khánh Hòa"
+    },
+    {
+     "ten": "Nam Nha Trang",
+     "dia_chi": "STH 22.32-STH 22.33, Đường số 4, KĐT Lê Hồng Phong I, Phường Nam Nha Trang",
+     "gio": "T2–T7: 7h30–12h, 13h30–18h",
+     "tinh_cu": "Khánh Hòa"
+    },
+    {
+     "ten": "Phan Rang",
+     "dia_chi": "352-354 Ngô Gia Tự, Phường Phan Rang",
+     "gio": "T2–T7: 7h30–12h, 13h30–18h; CN: 8h–12h, 13h30–17h30",
+     "tinh_cu": "Ninh Thuận"
+    },
+    {
+     "ten": "Ninh Sơn",
+     "dia_chi": "275 Lê Duẩn, Khu phố 2, Thị trấn Tân Sơn, Huyện Ninh Sơn",
+     "gio": "T2–T7: 8h–17h30",
+     "tinh_cu": "Ninh Thuận"
+    }
+   ]
+  },
+  {
+   "tinh": "Lâm Đồng",
+   "mien": "Trung",
+   "diem": [
+    {
+     "ten": "Đà Lạt",
+     "dia_chi": "36 Pasteur, Phường Xuân Hương - Đà Lạt",
+     "gio": "T2–T7: 8h–17h30",
+     "tinh_cu": "Lâm Đồng"
+    },
+    {
+     "ten": "Đức Trọng",
+     "dia_chi": "21 Đường 2/4, Xã Đức Trọng",
+     "gio": "T2–T7: 8h–12h, 13h30–17h30",
+     "tinh_cu": "Lâm Đồng"
+    },
+    {
+     "ten": "Bảo Lộc",
+     "dia_chi": "104A Phan Đình Phùng, Phường 2 Bảo Lộc",
+     "gio": "T2–CN: 8h–12h, 13h30–17h30",
+     "tinh_cu": "Lâm Đồng"
+    },
+    {
+     "ten": "Di Linh",
+     "dia_chi": "745A Hùng Vương, Xã Di Linh",
+     "gio": "T2–T7: 8h–12h, 13h30–17h30",
+     "tinh_cu": "Lâm Đồng"
+    },
+    {
+     "ten": "Phan Thiết",
+     "dia_chi": "59 Thủ Khoa Huân, Phường Phú Thuỷ",
+     "gio": "T2–CN: 8h–12h, 13h30–17h30",
+     "tinh_cu": "Bình Thuận"
+    },
+    {
+     "ten": "La Gi",
+     "dia_chi": "170 Thống Nhất, Phường La Gi",
+     "gio": "T2–T6: 7h30–12h, 13h–17h30; T7–CN: 7h30–11h30, 13h30–17h30",
+     "tinh_cu": "Bình Thuận"
+    },
+    {
+     "ten": "Tuy Phong",
+     "dia_chi": "59 Quang Trung, Xã Phan Rí Cửa",
+     "gio": "T2–T6: 7h30–12h, 13h–17h30; T7–CN: 7h30–11h30, 13h30–17h30",
+     "tinh_cu": "Bình Thuận"
+    },
+    {
+     "ten": "Đức Linh",
+     "dia_chi": "407-409 Cách Mạng Tháng Tám, Xã Đức Linh",
+     "gio": "T2–T7: 7h30–11h30, 13h30–17h30",
+     "tinh_cu": "Bình Thuận"
+    },
+    {
+     "ten": "Cư Jút",
+     "dia_chi": "83 Nguyễn Tất Thành, Xã Cư Jut",
+     "gio": "T2–T7: 7h30–11h30, 13h30–17h30",
+     "tinh_cu": "Đắk Nông"
+    },
+    {
+     "ten": "Đắk Mil",
+     "dia_chi": "21A Hùng Vương, Xã Đức Lập",
+     "gio": "T2–T7: 7h30–11h30, 13h30–17h30",
+     "tinh_cu": "Đắk Nông"
+    }
+   ]
+  },
+  {
+   "tinh": "Hà Nội",
+   "mien": "Bắc",
+   "diem": [
+    {
+     "ten": "Ba Đình",
+     "dia_chi": "48 Vạn Bảo, Phường Ngọc Hà",
+     "gio": "T2–T7: 8h–12h, 13h30–17h30",
+     "tinh_cu": "Hà Nội"
+    },
+    {
+     "ten": "Thanh Xuân",
+     "dia_chi": "154 Khuất Duy Tiến, Phường Thanh Xuân",
+     "gio": "T2–T7: 7h30–12h, 13h30–18h",
+     "tinh_cu": "Hà Nội"
+    },
+    {
+     "ten": "Hai Bà Trưng",
+     "dia_chi": "59 Nguyễn Công Trứ, Phường Hai Bà Trưng",
+     "gio": "T2–T7: 8h–12h, 13h30–18h",
+     "tinh_cu": "Hà Nội"
+    },
+    {
+     "ten": "Đống Đa",
+     "dia_chi": "402 Xã Đàn, Phường Văn Miếu - Quốc Tử Giám",
+     "gio": "T2–T7: 8h–12h, 13h30–18h",
+     "tinh_cu": "Hà Nội"
+    },
+    {
+     "ten": "Hà Đông",
+     "dia_chi": "V5-A10 Shophouse The Terra An Hưng, 102 Nguyễn Thanh Bình, Phường Hà Đông",
+     "gio": "T2–CN: 7h30–12h, 13h30–18h",
+     "tinh_cu": "Hà Nội"
+    },
+    {
+     "ten": "Đông Anh",
+     "dia_chi": "100, Tổ 3, Xã Đông Anh (Đối diện Honda Thắng Lợi)",
+     "gio": "T2–T7: 8h–12h, 13h30–17h30",
+     "tinh_cu": "Hà Nội"
+    },
+    {
+     "ten": "Long Biên",
+     "dia_chi": "256 Ngô Gia Tự, Phường Việt Hưng",
+     "gio": "T2–T7: 7h30–12h, 13h30–18h",
+     "tinh_cu": "Hà Nội"
+    },
+    {
+     "ten": "Sơn Tây",
+     "dia_chi": "35 Đường La Thành, Phường Sơn Tây",
+     "gio": "T2–T7: 8h–12h, 13h30–17h30",
+     "tinh_cu": "Hà Nội"
+    },
+    {
+     "ten": "Chương Mỹ",
+     "dia_chi": "Căn số 3, LK1 Khu đô thị Lộc Ninh Singashine, Phường Chương Mỹ",
+     "gio": "T2–CN: 8h–12h, 13h30–17h30",
+     "tinh_cu": "Hà Nội"
+    },
+    {
+     "ten": "Sóc Sơn",
+     "dia_chi": "Khu đô thị mới Sóc Sơn, Xã Sóc Sơn",
+     "gio": "T2–T7: 8h–12h, 13h30–17h30",
+     "tinh_cu": "Hà Nội"
+    },
+    {
+     "ten": "Xuân Mai",
+     "dia_chi": "2B, Tổ 11, Thôn Xuân Mai, Xã Xuân Mai",
+     "gio": "T2–CN: 8h–12h, 13h30–17h30",
+     "tinh_cu": "Hà Nội"
+    },
+    {
+     "ten": "Mê Linh",
+     "dia_chi": "Số 163 Lô E2-18 Khu Đô Thị Hà Phong, Mê Linh",
+     "gio": "T2–T6: 7h30–12h, 13h30–18h; T7: 8h–12h, 13h30–17h30",
+     "tinh_cu": "Hà Nội"
+    },
+    {
+     "ten": "Gia Lâm",
+     "dia_chi": "14 Nguyễn Mậu Tài, Xã Gia Lâm",
+     "gio": "T2–T7: 8h–12h, 13h30–17h30",
+     "tinh_cu": "Hà Nội"
+    },
+    {
+     "ten": "Ba Vì",
+     "dia_chi": "560 Phố Nả, Xã Quảng Oai",
+     "gio": "T2–T7: 8h–12h, 13h30–17h30",
+     "tinh_cu": "Hà Nội"
+    },
+    {
+     "ten": "Hoàng Mai",
+     "dia_chi": "959 - 961 Giải Phóng, Phường Hoàng Mai",
+     "gio": "T2–T7: 8h–12h, 13h30–18h",
+     "tinh_cu": "Hà Nội"
+    },
+    {
+     "ten": "Bắc Từ Liêm",
+     "dia_chi": "Số 92, Block 12, Đường số 23 KĐT Thành Phố Giao Lưu, Phường Đông Ngạc",
+     "gio": "T2–T7: 7h30–12h, 13h30–18h",
+     "tinh_cu": "Hà Nội"
+    },
+    {
+     "ten": "Phúc Thọ",
+     "dia_chi": "404 đường Lạc Trị, Tổ dân phố 6, Xã Phúc Thọ",
+     "gio": "T2–T7: 7h30–12h, 13h30–18h",
+     "tinh_cu": "Hà Nội"
+    },
+    {
+     "ten": "Quốc Oai",
+     "dia_chi": "192 đường Phủ Quốc, Xã Quốc Oai",
+     "gio": "T2–T7: 8h–12h, 13h30–17h30",
+     "tinh_cu": "Hà Nội"
+    },
+    {
+     "ten": "Nam Từ Liêm",
+     "dia_chi": "Ô số 26 - Lô LK27, Khu đô thị mới Vân Canh, Xã Sơn Đồng",
+     "gio": "T2–T7: 8h–12h, 13h30–17h30",
+     "tinh_cu": "Hà Nội"
+    },
+    {
+     "ten": "Hoài Đức",
+     "dia_chi": "LK 04 - 50 Khu đô thị Tân Tây Đô, Tân Lập, Xã Ô Diên",
+     "gio": "T2–T7: 7h30–12h, 13h30–18h",
+     "tinh_cu": "Hà Nội"
+    },
+    {
+     "ten": "Thường Tín",
+     "dia_chi": "Khu đất kinh doanh dịch vụ Xã Văn Bình, Huyện Thường Tín",
+     "gio": "T2–T7: 8h–12h, 13h30–17h30",
+     "tinh_cu": "Hà Nội"
+    },
+    {
+     "ten": "Thanh Trì",
+     "dia_chi": "Số 2 Tập thể Trung đoàn 17, Xã Thanh Trì",
+     "gio": "T2–T7: 8h–12h, 13h30–17h30",
+     "tinh_cu": "Hà Nội"
+    },
+    {
+     "ten": "Phú Xuyên",
+     "dia_chi": "14 Tiểu Khu Thao Chính, Xã Phú Xuyên",
+     "gio": "T2–T7: 8h–12h, 13h30–17h30",
+     "tinh_cu": "Hà Nội"
+    },
+    {
+     "ten": "Mỹ Đức",
+     "dia_chi": "Số 25 phố Đại Đồng, Xã Mỹ Đức",
+     "gio": "T2–T7: 8h–12h, 13h30–17h30",
+     "tinh_cu": "Hà Nội"
+    },
+    {
+     "ten": "Ứng Hòa",
+     "dia_chi": "Số 19 Trần Đăng Ninh, Xã Vân Đình",
+     "gio": "T2–CN: 8h–12h, 13h30–17h30",
+     "tinh_cu": "Hà Nội"
+    },
+    {
+     "ten": "Thanh Oai",
+     "dia_chi": "Số 130B phố Kim Bài, Tổ 2, Xã Thanh Oai",
+     "gio": "T2–CN: 8h–12h, 13h30–17h30",
+     "tinh_cu": "Hà Nội"
+    },
+    {
+     "ten": "Đan Phượng",
+     "dia_chi": "122 Tây Sơn, Thị trấn Phùng, Huyện Đan Phượng",
+     "gio": "T2–T7: 7h30–12h, 13h30–18h",
+     "tinh_cu": "Hà Nội"
+    },
+    {
+     "ten": "Cầu Giấy",
+     "dia_chi": "34 Trần Quốc Hoàn, Phường Nghĩa Đô",
+     "gio": "T2–T7: 8h–12h, 13h30–17h30",
+     "tinh_cu": "Hà Nội"
+    },
+    {
+     "ten": "Thạch Thất",
+     "dia_chi": "280 Đồng Cam, Xã Thạch Thất",
+     "gio": "T2–T7: 8h–12h, 13h30–17h30",
+     "tinh_cu": "Hà Nội"
+    }
+   ]
+  },
+  {
+   "tinh": "Hải Phòng",
+   "mien": "Bắc",
+   "diem": [
+    {
+     "ten": "Lê Chân",
+     "dia_chi": "Đường Bùi Viện, Phường Lê Chân",
+     "gio": "T2–T7: 7h30–18h; CN: 8h–12h, 13h30–17h30",
+     "tinh_cu": "Hải Phòng"
+    },
+    {
+     "ten": "Kiến An",
+     "dia_chi": "255 Phan Đăng Lưu, Phường Phù Liễn",
+     "gio": "T2–T7: 7h30–18h",
+     "tinh_cu": "Hải Phòng"
+    },
+    {
+     "ten": "Kiến Thụy",
+     "dia_chi": "114 Cầu Đen, Thị trấn Núi Đôi, Huyện Kiến Thụy",
+     "gio": "T2–T7: 8h–17h30",
+     "tinh_cu": "Hải Phòng"
+    },
+    {
+     "ten": "Thủy Nguyên",
+     "dia_chi": "Khu Đầm Tràng, Phường Thủy Nguyên",
+     "gio": "T2–T7: 8h–17h30",
+     "tinh_cu": "Hải Phòng"
+    },
+    {
+     "ten": "Vĩnh Bảo",
+     "dia_chi": "178 Đông Thái, Xã Vĩnh Bảo",
+     "gio": "T2–T7: 8h–17h30",
+     "tinh_cu": "Hải Phòng"
+    },
+    {
+     "ten": "Tiên Lãng",
+     "dia_chi": "146 Khu 8, Xã Tiên Lãng",
+     "gio": "T2–T7: 8h–17h30",
+     "tinh_cu": "Hải Phòng"
+    },
+    {
+     "ten": "An Dương",
+     "dia_chi": "63 TDP số 2, Phường An Dương",
+     "gio": "T2–T7: 8h–12h, 13h30–17h30",
+     "tinh_cu": "Hải Phòng"
+    },
+    {
+     "ten": "Hải Dương",
+     "dia_chi": "Số 18 Bà Triệu, Phường Lê Thanh Nghị",
+     "gio": "T2–T6: 7h30–18h; T7: 7h30–12h, 13h30–18h; CN: 7h30–11h30, 13h30–17h30",
+     "tinh_cu": "Hải Dương"
+    },
+    {
+     "ten": "Chí Linh",
+     "dia_chi": "264 Nguyễn Trãi 1, Phường Chu Văn An",
+     "gio": "T2–T7: 7h30–11h30, 13h30–17h30",
+     "tinh_cu": "Hải Dương"
+    },
+    {
+     "ten": "Kinh Môn",
+     "dia_chi": "14 Hữu Nghị, Phường Kinh Môn",
+     "gio": "T2–T7: 7h30–11h30, 13h30–17h30",
+     "tinh_cu": "Hải Dương"
+    },
+    {
+     "ten": "Bình Giang",
+     "dia_chi": "78 Thống Nhất, Xã Kẻ Sặt",
+     "gio": "T2–T7: 7h30–11h30, 13h30–17h30",
+     "tinh_cu": "Hải Dương"
+    },
+    {
+     "ten": "Ninh Giang",
+     "dia_chi": "Vòng Xuyến Nghĩa An, Xã Vĩnh Lại",
+     "gio": "T2–T7: 7h30–11h30, 13h30–17h30",
+     "tinh_cu": "Hải Dương"
+    },
+    {
+     "ten": "Thanh Miện",
+     "dia_chi": "35 Chu Văn An, Khu Vô Hối, Xã Thanh Miện",
+     "gio": "T2–T7: 7h30–12h, 13h30–18h",
+     "tinh_cu": "Hải Dương"
+    },
+    {
+     "ten": "Thanh Hà",
+     "dia_chi": "128 Đường 25-5, Xã Thanh Hà",
+     "gio": "T2–T7: 7h30–11h30, 13h30–17h30",
+     "tinh_cu": "Hải Dương"
+    },
+    {
+     "ten": "Cẩm Giàng",
+     "dia_chi": "Khu thương mại dịch vụ Ghẽ, Xã Tân Trường, Huyện Cẩm Giàng",
+     "gio": "T2–T7: 7h30–11h30, 13h30–17h30",
+     "tinh_cu": "Hải Dương"
+    },
+    {
+     "ten": "Nam Sách",
+     "dia_chi": "202 Nguyễn Đăng Lành, Xã Nam Sách",
+     "gio": "T2–T7: 7h30–11h30, 13h30–17h30",
+     "tinh_cu": "Hải Dương"
+    }
+   ]
+  },
+  {
+   "tinh": "Quảng Ninh",
+   "mien": "Bắc",
+   "diem": [
+    {
+     "ten": "Hạ Long",
+     "dia_chi": "351 - 353 Nguyễn Văn Cừ, Phường Hạ Long",
+     "gio": "T2–CN: 7h30–17h30",
+     "tinh_cu": "Quảng Ninh"
+    },
+    {
+     "ten": "Đông Triều",
+     "dia_chi": "633, Khu Vĩnh Hòa, Phường Mạo Khê",
+     "gio": "T2–T7: 7h30–11h30, 13h30–17h30",
+     "tinh_cu": "Quảng Ninh"
+    },
+    {
+     "ten": "Uông Bí",
+     "dia_chi": "258 Quang Trung, Phường Uông Bí",
+     "gio": "T2–T7: 7h30–11h30, 13h30–17h30",
+     "tinh_cu": "Quảng Ninh"
+    },
+    {
+     "ten": "Móng Cái",
+     "dia_chi": "21 Lý Tự Trọng, Phường Móng Cái 1",
+     "gio": "T2–T7: 7h30–11h30, 13h30–17h30",
+     "tinh_cu": "Quảng Ninh"
+    },
+    {
+     "ten": "Cẩm Phả",
+     "dia_chi": "922 Trần Phú, Phường Quang Hanh",
+     "gio": "T2–CN: 7h30–12h, 13h30–17h30",
+     "tinh_cu": "Quảng Ninh"
+    },
+    {
+     "ten": "Vân Đồn",
+     "dia_chi": "454 Khu 5, Đặc khu Vân Đồn",
+     "gio": "T2–T7: 7h30–11h30, 13h30–17h30",
+     "tinh_cu": "Quảng Ninh"
+    },
+    {
+     "ten": "Bãi Cháy",
+     "dia_chi": "152 An Tiêm, Phường Việt Hưng",
+     "gio": "T2–T7: 7h30–11h30, 13h30–17h30",
+     "tinh_cu": "Quảng Ninh"
+    },
+    {
+     "ten": "Quảng Yên",
+     "dia_chi": "34 Trần Hưng Đạo, Phường Quảng Yên",
+     "gio": "T2–T7: 7h30–11h30, 13h30–17h30",
+     "tinh_cu": "Quảng Ninh"
+    }
+   ]
+  },
+  {
+   "tinh": "Bắc Ninh",
+   "mien": "Bắc",
+   "diem": [
+    {
+     "ten": "Từ Sơn",
+     "dia_chi": "Số 6 Lý Thánh Tông, Phường Từ Sơn",
+     "gio": "T2–CN: 7h30–18h",
+     "tinh_cu": "Bắc Ninh"
+    },
+    {
+     "ten": "Thuận Thành",
+     "dia_chi": "Phố Khám, Phường Thuận Thành",
+     "gio": "T2–T7: 7h30–11h30, 13h30–18h",
+     "tinh_cu": "Bắc Ninh"
+    },
+    {
+     "ten": "Yên Phong",
+     "dia_chi": "248 Phố Mới, Xã Yên Phong",
+     "gio": "T2–T7: 8h–12h, 13h30–17h30",
+     "tinh_cu": "Bắc Ninh"
+    },
+    {
+     "ten": "Bắc Ninh",
+     "dia_chi": "Số 103, Đường Lê Thánh Tông, Phường Võ Cường",
+     "gio": "T2–CN: 7h30–18h",
+     "tinh_cu": "Bắc Ninh"
+    },
+    {
+     "ten": "Quế Võ",
+     "dia_chi": "Khu Nhà Ở Xã Hội Và Thương Mại Kinh Bắc, Phường Quế Võ",
+     "gio": "T2–T7: 7h30–11h30, 13h30–17h30",
+     "tinh_cu": "Bắc Ninh"
+    },
+    {
+     "ten": "Lương Tài",
+     "dia_chi": "Số 450 Hàn Thuyên, Xã Lương Tài",
+     "gio": "T2–T7: 7h30–11h30, 13h30–17h30",
+     "tinh_cu": "Bắc Ninh"
+    },
+    {
+     "ten": "Bắc Giang",
+     "dia_chi": "Lô A-LK 36-06, Khu số 2, Khu đô thị phía Nam, Phường Tân Tiến",
+     "gio": "T2–T6: 7h30–18h; T7–CN: 7h30–12h, 13h30–18h",
+     "tinh_cu": "Bắc Giang"
+    },
+    {
+     "ten": "Hiệp Hòa",
+     "dia_chi": "61 Hoàng Văn Thái, Xã Hiệp Hòa",
+     "gio": "T2–T7: 7h30–12h, 13h30–18h",
+     "tinh_cu": "Bắc Giang"
+    },
+    {
+     "ten": "Việt Yên",
+     "dia_chi": "494 Hoàng Hoa Thám, Phường Việt Yên",
+     "gio": "T2–T7: 7h30–11h30, 13h30–17h30",
+     "tinh_cu": "Bắc Giang"
+    },
+    {
+     "ten": "Tân Yên",
+     "dia_chi": "Thôn Tiến Phan 2, Xã Nhã Nam",
+     "gio": "T2–T7: 7h30–11h30, 13h30–17h30",
+     "tinh_cu": "Bắc Giang"
+    },
+    {
+     "ten": "Lục Nam",
+     "dia_chi": "Phố Bình Minh, Xã Lục Nam",
+     "gio": "T2–T7: 7h30–11h30, 13h30–17h30",
+     "tinh_cu": "Bắc Giang"
+    },
+    {
+     "ten": "Lục Ngạn",
+     "dia_chi": "Số nhà 289, TDP Mới, Đường Thân Cảnh Phúc, Phường Chũ",
+     "gio": "T2–T7: 7h30–11h30, 13h30–17h30",
+     "tinh_cu": "Bắc Giang"
+    },
+    {
+     "ten": "Yên Dũng",
+     "dia_chi": "Tổ dân phố 5, Phường Nham Biền",
+     "gio": "T2–T7: 7h30–11h30, 13h30–17h30",
+     "tinh_cu": "Bắc Giang"
+    }
+   ]
+  },
+  {
+   "tinh": "Hưng Yên",
+   "mien": "Bắc",
+   "diem": [
+    {
+     "ten": "Mỹ Hào",
+     "dia_chi": "Số 1, Khu Bến xe Mỹ Hào, Phường Mỹ Hào",
+     "gio": "T2–T7: 7h30–12h, 13h30–18h; CN: 7h30–11h30, 13h30–17h30",
+     "tinh_cu": "Hưng Yên"
+    },
+    {
+     "ten": "Văn Giang",
+     "dia_chi": "Số 401 Xã Văn Giang",
+     "gio": "T2–T7: 7h30–11h30, 13h30–17h30",
+     "tinh_cu": "Hưng Yên"
+    },
+    {
+     "ten": "Hưng Yên",
+     "dia_chi": "Số 88 Tuệ Tĩnh, Phường Phố Hiến",
+     "gio": "T2–T7: 7h30–11h30, 13h30–17h30",
+     "tinh_cu": "Hưng Yên"
+    },
+    {
+     "ten": "Khoái Châu",
+     "dia_chi": "Thị tứ Bô Thời, Xã Việt Tiến",
+     "gio": "T2–T7: 7h30–11h30, 13h30–17h30",
+     "tinh_cu": "Hưng Yên"
+    },
+    {
+     "ten": "Tiên Lữ",
+     "dia_chi": "434 Phố Nguyễn Trãi, Tiểu khu 3, Xã Hoàng Hoa Thám",
+     "gio": "T2–T7: 7h30–11h30, 13h30–17h30",
+     "tinh_cu": "Hưng Yên"
+    },
+    {
+     "ten": "Ân Thi",
+     "dia_chi": "Số 6, Khu trung tâm thương mại Xã Ân Thi",
+     "gio": "T2–T7: 7h30–11h30, 13h30–17h30",
+     "tinh_cu": "Hưng Yên"
+    },
+    {
+     "ten": "Thái Bình",
+     "dia_chi": "Số 168 Nguyễn Thị Minh Khai, Phường Thái Bình",
+     "gio": "T2–T7: 7h30–18h; CN: 7h30–11h30, 13h30–17h30",
+     "tinh_cu": "Thái Bình"
+    },
+    {
+     "ten": "Tiền Hải",
+     "dia_chi": "Thôn Đông, Xã Ái Quốc",
+     "gio": "T2–T7: 7h30–11h30, 13h30–17h30",
+     "tinh_cu": "Thái Bình"
+    },
+    {
+     "ten": "Thái Thụy",
+     "dia_chi": "83 Đồng Miễu, TDP Bao Trình, Xã Thái Thụy",
+     "gio": "T2–T7: 7h30–11h30, 13h30–17h30",
+     "tinh_cu": "Thái Bình"
+    },
+    {
+     "ten": "Đông Hưng",
+     "dia_chi": "Số 253 Tổ 1, Xã Đông Hưng",
+     "gio": "T2–T7: 7h30–11h30, 13h30–17h30",
+     "tinh_cu": "Thái Bình"
+    },
+    {
+     "ten": "Quỳnh Phụ",
+     "dia_chi": "Thôn Lương Cụ Bắc, Xã Quỳnh Phụ",
+     "gio": "T2–T7: 7h30–11h30, 13h30–17h30",
+     "tinh_cu": "Thái Bình"
+    }
+   ]
+  },
+  {
+   "tinh": "Ninh Bình",
+   "mien": "Bắc",
+   "diem": [
+    {
+     "ten": "Tam Điệp",
+     "dia_chi": "263 Quang Trung, Phường Trung Sơn",
+     "gio": "T2–T7: 7h30–11h30, 13h30–17h30",
+     "tinh_cu": "Ninh Bình"
+    },
+    {
+     "ten": "Kim Sơn",
+     "dia_chi": "Xóm 11, Xã Quang Thiện",
+     "gio": "T2–T7: 7h30–11h30, 13h30–17h30",
+     "tinh_cu": "Ninh Bình"
+    },
+    {
+     "ten": "Yên Khánh",
+     "dia_chi": "248 Lê Thánh Tông, Xã Yên Khánh",
+     "gio": "T2–T7: 7h30–11h30, 13h30–17h30",
+     "tinh_cu": "Ninh Bình"
+    },
+    {
+     "ten": "Nam Định",
+     "dia_chi": "6 Đông A, Phường Nam Định",
+     "gio": "T2–CN: 7h30–18h",
+     "tinh_cu": "Nam Định"
+    },
+    {
+     "ten": "Ý Yên",
+     "dia_chi": "Phạm Văn Nghị (QL 38B), Xã Ý Yên",
+     "gio": "T2–T7: 7h30–11h30, 13h30–17h30",
+     "tinh_cu": "Nam Định"
+    },
+    {
+     "ten": "Hải Hậu",
+     "dia_chi": "Số 97 Khu 5, Xã Hải Tiến",
+     "gio": "T2–T7: 7h30–11h30, 13h30–17h30",
+     "tinh_cu": "Nam Định"
+    },
+    {
+     "ten": "Trực Ninh",
+     "dia_chi": "Số 18 Đường Hữu Nghị, Xã Cổ Lễ",
+     "gio": "T2–T7: 7h30–11h30, 13h30–17h30",
+     "tinh_cu": "Nam Định"
+    },
+    {
+     "ten": "Giao Thủy",
+     "dia_chi": "470 Nguyễn Công Trứ, Xã Giao Thủy",
+     "gio": "T2–T7: 7h30–11h30, 13h30–17h30",
+     "tinh_cu": "Nam Định"
+    },
+    {
+     "ten": "Xuân Trường",
+     "dia_chi": "Số 350 đường Võ Nguyên Giáp, Xã Xuân Trường",
+     "gio": "T2–T7: 7h30–11h30, 13h30–17h30",
+     "tinh_cu": "Nam Định"
+    },
+    {
+     "ten": "Nghĩa Hưng",
+     "dia_chi": "25 phố Hải Đông, Nghĩa Hưng",
+     "gio": "T2–T7: 7h30–11h30, 13h30–17h30",
+     "tinh_cu": "Nam Định"
+    },
+    {
+     "ten": "Châu Cầu",
+     "dia_chi": "PG02-05 Khu nhà liền kề Vincom, Đường Châu Cầu, Phường Minh Khai, Thành phố Phủ Lý",
+     "gio": "T2–T7: 7h30–11h30, 13h30–17h30",
+     "tinh_cu": "Hà Nam"
+    },
+    {
+     "ten": "Duy Tiên",
+     "dia_chi": "KĐT Đồng Văn Xanh, Phường Duy Hải, Thị xã Duy Tiên",
+     "gio": "T2–T7: 7h30–11h30, 13h30–17h30",
+     "tinh_cu": "Hà Nam"
+    }
+   ]
+  },
+  {
+   "tinh": "Phú Thọ",
+   "mien": "Bắc",
+   "diem": [
+    {
+     "ten": "Phú Thọ",
+     "dia_chi": "1448 Đại lộ Hùng Vương, Phường Thanh Miếu",
+     "gio": "T2–T7: 7h30–12h, 13h30–18h; CN: 7h30–11h30, 13h30–17h30",
+     "tinh_cu": "Phú Thọ"
+    },
+    {
+     "ten": "Phú Thọ",
+     "dia_chi": "78 Phố Hòa Bình, Phường Âu Cơ",
+     "gio": "T2–T7: 7h30–11h30, 13h30–17h30",
+     "tinh_cu": "Phú Thọ"
+    },
+    {
+     "ten": "Phù Ninh",
+     "dia_chi": "192 Tổ 9, Khu Núi Miếu, Thị trấn Phong Châu, Huyện Phù Ninh",
+     "gio": "T2–T7: 7h30–11h30, 13h30–17h30",
+     "tinh_cu": "Phú Thọ"
+    },
+    {
+     "ten": "Lâm Thao",
+     "dia_chi": "Số 469 Khu 14, Thị trấn Hùng Sơn, Xã Lâm Thao",
+     "gio": "T2–T7: 7h30–11h30, 13h30–17h30",
+     "tinh_cu": "Phú Thọ"
+    },
+    {
+     "ten": "Thanh Thủy",
+     "dia_chi": "Khu 9, Xã Thanh Thủy",
+     "gio": "T2–T7: 7h30–11h30, 13h30–17h30",
+     "tinh_cu": "Phú Thọ"
+    },
+    {
+     "ten": "Cẩm Khê",
+     "dia_chi": "Số 395, Đường Hoa Khê, Xã Cẩm Khê",
+     "gio": "T2–T7: 7h30–18h",
+     "tinh_cu": "Phú Thọ"
+    },
+    {
+     "ten": "Đoan Hùng",
+     "dia_chi": "Số 338, Khu Tân Long, Xã Đoan Hùng",
+     "gio": "T2–T7: 7h30–18h",
+     "tinh_cu": "Phú Thọ"
+    },
+    {
+     "ten": "Vĩnh Yên",
+     "dia_chi": "TDP Gạch, Đường Hùng Vương, Phường Vĩnh Yên",
+     "gio": "T2–T7: 7h30–12h, 13h30–18h",
+     "tinh_cu": "Vĩnh Phúc"
+    },
+    {
+     "ten": "Phúc Yên",
+     "dia_chi": "18 Lê Quang Đạo, Phường Xuân Hòa",
+     "gio": "T2–T7: 7h30–11h30, 13h30–17h30",
+     "tinh_cu": "Vĩnh Phúc"
+    },
+    {
+     "ten": "Vĩnh Tường",
+     "dia_chi": "Đường Lê Xoay, Thị Trấn Vĩnh Tường, Huyện Vĩnh Tường",
+     "gio": "T2–T7: 7h30–11h30, 13h30–17h30",
+     "tinh_cu": "Vĩnh Phúc"
+    },
+    {
+     "ten": "Yên Lạc",
+     "dia_chi": "247 Khu 3 Đoài, Xã Yên Lạc",
+     "gio": "T2–T7: 7h30–11h30, 13h30–17h30",
+     "tinh_cu": "Vĩnh Phúc"
+    },
+    {
+     "ten": "Lập Thạch",
+     "dia_chi": "TDP Vĩnh Thịnh, Xã Lập Thạch",
+     "gio": "T2–T7: 7h30–11h30, 13h30–17h30",
+     "tinh_cu": "Vĩnh Phúc"
+    },
+    {
+     "ten": "Hòa Bình",
+     "dia_chi": "313 Trần Hưng Đạo, Phường Hoà Bình",
+     "gio": "T2–T7: 7h30–18h; CN: 7h30–11h30, 13h30–17h30",
+     "tinh_cu": "Hòa Bình"
+    },
+    {
+     "ten": "Tân Lạc",
+     "dia_chi": "Số 94 Khu Tân Hòa, Xã Tân Lạc",
+     "gio": "T2–T7: 7h30–11h30, 13h30–17h30",
+     "tinh_cu": "Hòa Bình"
+    },
+    {
+     "ten": "Lương Sơn",
+     "dia_chi": "Số 466 đường Trần Phú, Tiểu khu 6, Xã Lương Sơn",
+     "gio": "T2–T7: 7h30–11h30, 13h30–17h30",
+     "tinh_cu": "Hòa Bình"
+    },
+    {
+     "ten": "Kim Bôi",
+     "dia_chi": "Khu Lục Cả, Xã Kim Bôi",
+     "gio": "T2–T7: 7h30–11h30, 13h30–17h30",
+     "tinh_cu": "Hòa Bình"
+    },
+    {
+     "ten": "Lạc Thủy",
+     "dia_chi": "Số 500 Đường Trần Hưng Đạo, Tiểu khu 9, Xã Lạc Thuỷ",
+     "gio": "T2–T7: 7h30–11h30, 13h30–17h30",
+     "tinh_cu": "Hòa Bình"
+    }
+   ]
+  },
+  {
+   "tinh": "Thái Nguyên",
+   "mien": "Bắc",
+   "diem": [
+    {
+     "ten": "Thái Nguyên",
+     "dia_chi": "66 Bắc Sơn, Tổ 11, Phường Phan Đình Phùng",
+     "gio": "T2–T7: 7h30–18h; CN: 8h–12h, 13h30–17h30",
+     "tinh_cu": "Thái Nguyên"
+    },
+    {
+     "ten": "Phổ Yên",
+     "dia_chi": "Số 52, Đường Tôn Đức Thắng, Tổ 1, Phường Phổ Yên",
+     "gio": "T2–CN: 7h30–11h30, 13h30–17h30",
+     "tinh_cu": "Thái Nguyên"
+    },
+    {
+     "ten": "Đại Từ",
+     "dia_chi": "Số 836, Đường 1/8 Phố Đình, Xã Đại Phúc",
+     "gio": "T2–T7: 7h30–11h30, 13h30–17h30",
+     "tinh_cu": "Thái Nguyên"
+    },
+    {
+     "ten": "Phú Lương",
+     "dia_chi": "164, Tiểu khu Dương Tự Minh, Xã Phú Lương",
+     "gio": "T2–T7: 7h30–11h30, 13h30–17h30",
+     "tinh_cu": "Thái Nguyên"
+    },
+    {
+     "ten": "Phú Bình",
+     "dia_chi": "Xóm Đoàn Kết 2, Xã Phú Bình",
+     "gio": "T2–T7: 7h30–11h30, 13h30–17h30",
+     "tinh_cu": "Thái Nguyên"
+    },
+    {
+     "ten": "Bắc Kạn",
+     "dia_chi": "Số nhà 90, Tổ 5, Phường Phùng Chí Kiên",
+     "gio": "T2–CN: 7h30–11h30, 13h30–17h30",
+     "tinh_cu": "Bắc Kạn"
+    }
+   ]
+  },
+  {
+   "tinh": "Lào Cai",
+   "mien": "Bắc",
+   "diem": [
+    {
+     "ten": "Lào Cai",
+     "dia_chi": "228 Hoàng Liên, Phường Lào Cai",
+     "gio": "T2–CN: 7h30–12h, 13h30–18h",
+     "tinh_cu": "Lào Cai"
+    },
+    {
+     "ten": "Bảo Thắng",
+     "dia_chi": "39 Khuất Quang Chiến, Xã Bảo Thắng",
+     "gio": "T2–T7: 7h30–11h30, 13h30–17h30",
+     "tinh_cu": "Lào Cai"
+    },
+    {
+     "ten": "Sa Pa",
+     "dia_chi": "146 Thạch Sơn, Thị trấn Sa Pa, Huyện Sa Pa",
+     "gio": "T2–T7: 7h30–11h30, 13h30–17h30",
+     "tinh_cu": "Lào Cai"
+    },
+    {
+     "ten": "Yên Bái",
+     "dia_chi": "Nhà phố thương mại Số LK-D04, Tổ 8, Phường Yên Bái",
+     "gio": "T2–T6: 7h30–12h, 13h30–18h; T7: 8h–12h, 13h30–17h30",
+     "tinh_cu": "Yên Bái"
+    },
+    {
+     "ten": "Văn Yên",
+     "dia_chi": "176 Đường Tuệ Tĩnh, Xã Văn Yên",
+     "gio": "T2–T7: 7h30–11h30, 13h30–17h30",
+     "tinh_cu": "Yên Bái"
+    }
+   ]
+  },
+  {
+   "tinh": "Tuyên Quang",
+   "mien": "Bắc",
+   "diem": [
+    {
+     "ten": "Tuyên Quang",
+     "dia_chi": "118 Trần Phú, TDP Tân Quang 17, Phường Minh Xuân",
+     "gio": "T2–T6: 7h30–12h, 13h30–18h; T7: 7h30–11h30, 13h30–17h30",
+     "tinh_cu": "Tuyên Quang"
+    },
+    {
+     "ten": "Sơn Dương",
+     "dia_chi": "129 Thôn Quyết Thắng, Xã Sơn Dương",
+     "gio": "T2–T7: 7h30–11h30, 13h30–17h30",
+     "tinh_cu": "Tuyên Quang"
+    },
+    {
+     "ten": "Hà Giang",
+     "dia_chi": "PG02-03 và PG02-05A Khu liền kề Vincom. Tổ 12 Trần Phú, Phường Hà Giang 2",
+     "gio": "T2–T7: 7h30–11h30, 13h30–17h30",
+     "tinh_cu": "Hà Giang"
+    },
+    {
+     "ten": "Bắc Quang",
+     "dia_chi": "861A Trường Chinh, Thôn 7, Xã Bắc Quang",
+     "gio": "T2–T7: 7h30–11h30, 13h30–17h30",
+     "tinh_cu": "Hà Giang"
+    }
+   ]
+  },
+  {
+   "tinh": "Lạng Sơn",
+   "mien": "Bắc",
+   "diem": [
+    {
+     "ten": "Lạng Sơn",
+     "dia_chi": "322, Đường Bà Triệu, Phường Vĩnh Trại",
+     "gio": "T2–T7: 7h30–11h30, 13h30–17h30",
+     "tinh_cu": "Lạng Sơn"
+    },
+    {
+     "ten": "Lộc Bình",
+     "dia_chi": "57B khu Minh Khai, Thị trấn Lộc Bình, Huyện Lộc Bình",
+     "gio": "T2–T7: 8h–12h, 13h30–17h30",
+     "tinh_cu": "Lạng Sơn"
+    },
+    {
+     "ten": "Hữu Lũng",
+     "dia_chi": "Số 215, Đường Chi Lăng, Thị trấn Hữu Lũng, Huyện Hữu Lũng",
+     "gio": "T2–T7: 7h30–11h30, 13h30–17h30",
+     "tinh_cu": "Lạng Sơn"
+    },
+    {
+     "ten": "Lạng Sơn",
+     "dia_chi": "Số 286A, Đường Hùng Vương, Xã Mai Pha",
+     "gio": "T2–T7: 8h–12h, 13h30–17h30",
+     "tinh_cu": "Lạng Sơn"
+    }
+   ]
+  },
+  {
+   "tinh": "Cao Bằng",
+   "mien": "Bắc",
+   "diem": [
+    {
+     "ten": "Cao Bằng",
+     "dia_chi": "08 Kim Đồng, Tổ 12, Phường Thục Phán",
+     "gio": "T2–T7: 7h30–12h, 13h30–18h",
+     "tinh_cu": "Cao Bằng"
+    }
+   ]
+  },
+  {
+   "tinh": "Sơn La",
+   "mien": "Bắc",
+   "diem": [
+    {
+     "ten": "Sơn La",
+     "dia_chi": "Lô PG1-06, Đường Giảng Lắc, Phường Tô Hiệu",
+     "gio": "T2–T7: 7h30–17h30",
+     "tinh_cu": "Sơn La"
+    },
+    {
+     "ten": "Mai Sơn",
+     "dia_chi": "Tiểu khu 5, Xã Mai Sơn",
+     "gio": "T2–T7: 7h30–11h30, 13h30–17h30",
+     "tinh_cu": "Sơn La"
+    },
+    {
+     "ten": "Mộc Châu",
+     "dia_chi": "55 Tổ dân phố 4, Phường Mộc Sơn",
+     "gio": "T2–T7: 7h30–11h30, 13h30–17h30",
+     "tinh_cu": "Sơn La"
+    },
+    {
+     "ten": "Thuận Châu",
+     "dia_chi": "41, Tiểu khu 2, Xã Thuận Châu",
+     "gio": "T2–T7: 7h30–11h30, 13h30–17h30",
+     "tinh_cu": "Sơn La"
+    }
+   ]
+  },
+  {
+   "tinh": "Điện Biên",
+   "mien": "Bắc",
+   "diem": [
+    {
+     "ten": "Điện Biên",
+     "dia_chi": "584 Đường Võ Nguyên Giáp, Tổ Dân Phố 1, Phường Điện Biên Phủ",
+     "gio": "T2–T6: 7h30–12h, 13h30–17h30; T7–CN: 7h30–11h30, 13h30–17h30",
+     "tinh_cu": "Điện Biên"
+    }
+   ]
+  },
+  {
+   "tinh": "Lai Châu",
+   "mien": "Bắc",
+   "diem": [
+    {
+     "ten": "Lai Châu",
+     "dia_chi": "Số 030 đường Nguyễn Chí Thanh, Tổ 1, Phường Đoàn Kết",
+     "gio": "",
+     "tinh_cu": "Lai Châu"
+    }
+   ]
+  }
+ ]
+}
