@@ -29,9 +29,14 @@ __CHUNG__
   function sold(st, d, s) { return D.goi.filter(function (g) { return g.d === d && (!s || g.s === s) && price(st, g) !== null; }); }
   function promo(st, g) {
     var t = today(), k = D.km;
-    if (!k || !st.g || t < k.tu || t > k.den) { return null; }
+    if (!k || !st.g || t < k.tu || t > k.den || st.date > k.den) { return null; }
     var l = k.nhom[st.g] || k.nhom[st.g.replace(/[A-Z]$/, '')];
     return l && l.indexOf(g.ma) >= 0 ? k : null;
+  }
+  function kmMonths(k, on) {
+    var e = parse(k.den), l = [], d = new Date(on.getFullYear(), on.getMonth(), 1);
+    while (d <= e && l.length < k.th) { l.push(d.getMonth() + 1); d = new Date(d.getFullYear(), d.getMonth() + 1, 1); }
+    return l;
   }
   function label(v) { return v === -1 ? 'Chọn phường / xã' : (v ? fmt(v) + '/tháng' : 'Gọi báo giá'); }
   function fix(st) {
@@ -44,7 +49,7 @@ __CHUNG__
   function row(k, v, c) { return '<li class="dko__row' + (c ? ' dko__row--' + c : '') + '"><span class="dko__key">' + k + '</span><span class="dko__val">' + v + '</span></li>'; }
   function step(w, t) { return '<li class="dko__step"><span class="dko__when">' + w + '</span>' + t + '</li>'; }
   function quote(st, g, v) {
-    var d = dong(g.d), phi = d.phi || D.phi, km = st.pay === 'sau' ? promo(st, g) : null, k = st.nokm ? null : km, on = parse(st.date), rows = '', steps = '', total, sum;
+    var d = dong(g.d), phi = d.phi || D.phi, km = st.pay === 'sau' ? promo(st, g) : null, k = st.nokm ? null : km, on = parse(st.date), rows = '', steps = '', total, sum, ml = k ? kmMonths(k, on) : [], mt = 'tháng ' + ml.join(', ');
     if (!(v > 0)) {
       var tx = v === -1 ? 'Chọn phường / xã để xem giá' : 'Gọi báo giá';
       return { rows: row('Cước hằng tháng', tx) + row('Phí hoà mạng (đóng 1 lần)', fmt(phi)), steps: '', sum: tx };
@@ -52,7 +57,7 @@ __CHUNG__
     rows = row('Cước hằng tháng', fmt(v));
     if (st.pay === 'sau') {
       var cut = k ? Math.round(v * (100 - k.pt) / 10000) * 100 : v;
-      if (k) { rows += row('Ưu đãi ' + k.ma + ': giảm ' + k.pt + '% cước ' + k.th + ' tháng đầu', 'còn ' + fmt(cut), 'good'); }
+      if (k) { rows += row('Ưu đãi ' + k.ma + ': giảm ' + k.pt + '% cước ' + mt, 'còn ' + fmt(cut), 'good'); }
       rows += row('Phí hoà mạng (đóng 1 lần)', fmt(phi)) + row('Đặt cọc', 'Không có');
       total = phi;
       rows += row('Đóng khi lắp xong', fmt(total), 'total') + row('Nếu thanh toán online, giảm ' + fmt(D.online), 'còn ' + fmt(total - D.online), 'good');
@@ -60,7 +65,8 @@ __CHUNG__
       var due = new Date(on.getFullYear(), on.getMonth() + 1, 12), first = Math.round(cut * n / last.getDate() / 1000) * 1000;
       steps = step('Ngày lắp xong (' + dmy(on) + ')', 'Đóng phí hoà mạng ' + fmt(phi) + ', chưa đóng cước.')
         + step('Trước ngày ' + dmy(due), 'Đóng cước tháng đầu khoảng <strong>' + fmt(first) + '</strong>, tính ' + n + ' ngày dùng từ ' + dmy(on) + ' đến ' + dmy(last) + '.')
-        + step('Trước ngày 12 hằng tháng', k ? 'Đóng cước ' + fmt(cut) + '/tháng trong ' + k.th + ' tháng đầu, sau đó ' + fmt(v) + '/tháng.' : 'Các tháng tiếp theo đóng cước ' + fmt(v) + '/tháng.');
+        + ml.slice(1).map(function (x, i) { return step('Trước ngày ' + dmy(new Date(on.getFullYear(), on.getMonth() + 2 + i, 12)), 'Đóng cước tháng ' + x + ' là ' + fmt(cut) + ' (đã giảm ' + k.pt + '%).'); }).join('')
+        + step('Trước ngày 12 hằng tháng', k ? 'Từ cước tháng ' + (ml[ml.length - 1] % 12 + 1) + ' trở đi, đóng ' + fmt(v) + '/tháng.' : 'Các tháng tiếp theo đóng cước ' + fmt(v) + '/tháng.');
     } else {
       var m = +st.pay.slice(1), gift = m === 12;
       total = phi + v * m;
@@ -72,7 +78,7 @@ __CHUNG__
         + step((gift ? 13 : m) + ' tháng tiếp theo', 'Không phải đóng cước hằng tháng.')
         + step('Hết thời gian trả trước', 'Đóng cước ' + fmt(v) + '/tháng, trước ngày 12 hằng tháng.');
     }
-    sum = fmt(v) + '/tháng | ' + TEN[st.pay] + ' | Đóng khi lắp xong: ' + fmt(total) + (k ? ' | ' + k.ma + ' giảm ' + k.pt + '% ' + k.th + ' tháng' : (km ? ' | Không áp dụng ' + km.ma : ''));
+    sum = fmt(v) + '/tháng | ' + TEN[st.pay] + ' | Đóng khi lắp xong: ' + fmt(total) + (k ? ' | ' + k.ma + ' giảm ' + k.pt + '% cước ' + mt : (km ? ' | Không áp dụng ' + km.ma : ''));
     return { rows: rows, steps: steps, sum: sum };
   }
   function place(st) { var p = prov(st), r = p[3][st.r]; return p[1] + (st.ward ? ' - ' + st.ward : (r ? ' - khu vực ' + r[1] : '')); }
@@ -98,7 +104,7 @@ __CHUNG__
     }), 'dko__ver', 'goi', st.ma));
     html(q(root, '.dko-pay-list'), opts(Object.keys(TEN).map(function (k) { return [k, TEN[k]]; }), 'dko__opt', 'tra', st.pay));
     var km = v > 0 && st.pay === 'sau' ? promo(st, g) : null;
-    html(q(root, '.dko-km-list'), km ? opts([['1', 'Giảm ' + km.pt + '% cước ' + km.th + ' tháng đầu'], ['0', 'Không áp dụng']], 'dko__opt', 'km', st.nokm ? '0' : '1') : '');
+    html(q(root, '.dko-km-list'), km ? opts([['1', 'Giảm ' + km.pt + '% cước tháng ' + kmMonths(km, parse(st.date)).join(', ')], ['0', 'Không áp dụng']], 'dko__opt', 'km', st.nokm ? '0' : '1') : '');
     show(q(root, '.dko-km'), !!km);
     var o = quote(st, g, v), pic = q(root, '.dko__img');
     q(root, '.dko__name').textContent = g.ten;
