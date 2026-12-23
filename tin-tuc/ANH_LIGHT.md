@@ -17,6 +17,7 @@
 - Kỹ thuật viên phải đúng đồng phục: luôn dùng `{KTV}`. Kỹ thuật viên không mặc áo cam, không mũ, không tự thêm logo.
 - Thiết bị FPT: đính ảnh thật bằng `mau:` (ảnh ở /modem-access-point-fpt: `/Files/224/Modemaccesspoint/modem-fpt-<mã>.webp`), dặn "giữ nguyên, không vẽ thêm hay sửa chi tiết".
 - Modem mẫu chung (Thao 23/12): `modem-fpt-ax3000cv2.webp` (đứng, không ăng-ten; ảnh gốc chụp 3 góc → dặn "chỉ 1 chiếc, góc mặt trước") hoặc `modem-fpt-ax3000gz-v3.webp` (2 ăng-ten).
+- App FPT Play: đính biểu tượng thật bằng `mau:` (App Store id 646297996, artworkUrl512: vuông bo góc cam, tam giác trắng). Ảnh dùng lại được: `/Files/224/cai-dat-fpt-play-dien-thoai.jpg`, `/Files/224/cai-dat-fpt-play-tren-tivi-2.jpg` (23/12).
 - KHÔNG để Light vẽ cổng cắm, nút reset, dây vào máy: hay sai. Cần chỉ cổng thì dùng ảnh chụp thật; dây thì dặn đi khuất ra sau máy.
 - Chữ trên ảnh: để trong ngoặc kép, ghi "Chỉ có đúng N dòng chữ". Từ 11 dòng ngắn trở xuống đúng, 15 dòng sai 1 dấu ("Nghẽn" → "Nghển").
 - Tả rõ màn hình, khung phim hiện gì. Bỏ trống thì Light tự bịa (đã từng ra nhân vật hoạt hình có bản quyền).
