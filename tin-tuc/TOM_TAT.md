@@ -83,7 +83,7 @@ Gắn thư mục Mac: "viet bai tin tuc" (lưu bản HTML mỗi bài + file tả
 - Đề tài còn trống: modem G97RG6M, AC1000C, G97RG3 (chưa có bài).
 
 ## Đề tài chờ chọn (từ truy vấn khách cũ ở Ads)
-- (23/12, chưa kiểm trùng bài cũ) sự cố / lỗi mạng FPT không có internet · cách chặn kết nối WiFi FPT · tách 2 băng tần WiFi FPT · DNS FPT miền Nam · thiết lập WiFi FPT · app quản lý internet FPT
+- (23/12, chưa kiểm trùng bài cũ) sự cố / lỗi mạng FPT không có internet · cách chặn kết nối WiFi FPT · tách 2 băng tần WiFi FPT · DNS FPT miền Nam · thiết lập WiFi FPT · app quản lý internet FPT · sửa chữa WiFi FPT · nâng cấp WiFi FPT · test đường truyền mạng FPT
 
 ## Đề xuất chờ Thao duyệt (08/12)
 - A. Đưa sự thật giấy tờ vào chung.json (CCCD người đứng tên, không cần chủ nhà/hộ khẩu, DN cần GPKD + CCCD đại diện) + chung cư trả trước 6 tháng + lắp gấp trong ngày (Thao đã đồng ý 2 ý cuối).
