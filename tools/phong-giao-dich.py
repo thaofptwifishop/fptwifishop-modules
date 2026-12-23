@@ -39,6 +39,10 @@ DC = {'4433': 'Số 0539, Quốc lộ 80, Khu phố Tri Tôn, Xã Hòn Đất', 
 # label and schedule on fpt.vn disagree: follow the label
 LICH = {'13': 'T2–T7: 8h–12h, 13h30–17h30', '422': 'T2–T7: 8h–12h, 13h30–17h30', '4603': '8h–17h30', '4133': ''}
 
+# offices confirmed by Thao but missing from the fpt.vn list: shown only in the per-province tag, not counted in "all"
+BO_SUNG = [{'ten': 'Bàu Bàng', 'dia_chi': 'Số 6, Lô B1, Đường DH516, KDC Huỳnh Gia Phát, Lai Uyên, Bàu Bàng',
+            'gio': 'Gọi 1900 6600 hỏi giờ mở cửa trước khi đến', 'tinh_cu': 'Bình Dương'}]
+
 
 def gio(m):
     return '%dh%s' % (m // 60, '%02d' % (m % 60) if m % 60 else '')
@@ -95,7 +99,7 @@ def main():
                 diem.append({'ten': ten, 'dia_chi': dia_chi(x, tinh, CU.get(i, tinh)), 'gio': LICH.get(x['id'], lich(x['schedule'])), 'tinh_cu': CU.get(i, tinh)})
         ra.append({'tinh': tinh, 'mien': mien, 'diem': diem})
     assert not g, g.keys()
-    out = {'_nguon': 'fpt.vn trang phong giao dich', 'ngay': sys.argv[2], 'tinh': ra}
+    out = {'_nguon': 'fpt.vn trang phong giao dich', 'ngay': sys.argv[2], 'tinh': ra, 'bo_sung': BO_SUNG}
     json.dump(out, open(os.path.join(R, 'data/phong-giao-dich.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     print(len(ra), 'tinh', sum(len(t['diem']) for t in ra), 'diem')
 

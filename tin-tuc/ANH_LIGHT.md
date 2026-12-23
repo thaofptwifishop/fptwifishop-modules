@@ -13,7 +13,7 @@
 ## Quy tắc
 - Mỗi bài: 1 ảnh đại diện có chữ + 1–2 ảnh trong bài (Thao chốt 23/12). Ảnh trong bài mặc định sạch, không chữ; tuỳ trường hợp được có chữ, như ảnh hướng dẫn, các bước, so sánh.
 - Khách hàng trong ảnh: ưu tiên khách NỮ, dùng `{KH}` (Thao 23/12).
-- Nhân viên kinh doanh, tư vấn mặc áo cam: dùng `{KD}`. Không lẫn với áo kỹ thuật viên.
+- Nhân viên kinh doanh, tư vấn mặc áo cam: dùng `{KD}`, áo có logo FPT ở ngực trái (Thao 23/12) → luôn đính `mau: /Files/224/Album/01/logo-fpt2023mau.png`, vẽ xong phóng to soát logo. Cuối prompt ghi "không logo nào khác ngoài logo trên áo". Không lẫn với áo kỹ thuật viên.
 - Kỹ thuật viên phải đúng đồng phục: luôn dùng `{KTV}`. Kỹ thuật viên không mặc áo cam, không mũ, không tự thêm logo.
 - Thiết bị FPT: đính ảnh thật bằng `mau:` (ảnh ở /modem-access-point-fpt: `/Files/224/Modemaccesspoint/modem-fpt-<mã>.webp`), dặn "giữ nguyên, không vẽ thêm hay sửa chi tiết".
 - Modem mẫu chung (Thao 23/12): `modem-fpt-ax3000cv2.webp` (đứng, không ăng-ten; ảnh gốc chụp 3 góc → dặn "chỉ 1 chiếc, góc mặt trước") hoặc `modem-fpt-ax3000gz-v3.webp` (2 ăng-ten).
@@ -35,7 +35,7 @@ Gọi chọn gói cước → gửi họ tên, địa chỉ, số điện thoạ
 Đồng phục kỹ thuật viên: áo sơ mi bảo hộ dài tay cài nút, thân áo và hai tay áo màu xanh tím than đậm, phần vai và ngực trên màu xám nhạt, một sọc ngang màu cam rộng khoảng 2 cm chạy ngang ngực đúng chỗ giáp giữa phần xám và phần xanh, cổ áo màu xanh tím than, hai túi ngực có nắp nằm ngay dưới sọc cam; quần dài cùng màu xanh tím than. Áo trơn, không chữ, không logo.
 
 ## {KD} – nhân viên kinh doanh FPT
-Trang phục nhân viên: áo thun có cổ ngắn tay màu cam trơn, quần tây đen, không mũ. Áo trơn, không chữ, không logo.
+Trang phục nhân viên: áo thun có cổ ngắn tay màu cam trơn, quần tây đen, không mũ. Ngực trái áo có đúng 1 logo FPT nhỏ, chép y nguyên hình dáng, màu sắc và chữ của logo trong ảnh đính kèm, in thẳng trên nền áo cam, không khung. Ngoài logo đó áo không có chữ nào khác.
 
 ## {KH} – khách hàng
 Khách hàng là một phụ nữ Việt Nam khoảng 30 tuổi, gương mặt xinh tươi tự nhiên, tóc đen dài ngang vai, áo sơ mi màu kem kín đáo.
