@@ -4,8 +4,11 @@
 1. Chọn mẫu gần nhất ở dưới, đổi cảnh theo bài. Không viết câu ngắn chung chung.
 2. `python3 tools/bai.py anh <<'E'` + prompt + `E`. Dòng đầu tuỳ chọn: `khung: 16:9` (mặc định 3:2; có 1:1, 2:3, 9:16, 3:1), `mau: /Files/224/...` (ảnh thiết bị thật, nhiều ảnh thì nhiều dòng). Gõ `{KTV}` / `{KD}` / `{KH}` ở chỗ tả kỹ thuật viên / nhân viên kinh doanh / khách.
 3. Chạy lệnh in ra ở tab ManageProduct?type=blog → `await __anhCho()` lặp tới `xong:true` (~25 giây). Không cần bài nháp.
-4. XEM ảnh, phóng to soát dấu từng chữ. Sai thì sửa prompt đúng chỗ sai rồi vẽ lại. Gửi Thao xem trước khi đăng.
-5. Gắn vào bài: `bai.py sua` → `@n= ![alt](src WxH)`.
+4. XEM ảnh, phóng to soát dấu từng chữ. Sai thì sửa prompt đúng chỗ sai rồi vẽ lại.
+5. Gắn vào bài: `bai.py sua` → bài chưa có ảnh ở đó: `@n+ ![alt](src WxH)`; thay ảnh cũ: xoá ảnh cũ `@41x` rồi `@40+` ảnh mới (không dùng `@n=` trên khối có ảnh). `__baiDang` báo "web co 1 anh chua co trong repo" và đúng là ảnh vừa bỏ → chạy với `{boAnh:true}`.
+6. Ảnh đại diện (Zalo, Facebook, danh sách tin): khung 16:9, nạp `tools/doi-chu.js` ở tab ManageProduct?type=blog → `await __dc.anh('<id>','/Files/224/x.jpg')` → `loi:{}` là xong.
+
+**Thao 23/12: bài đang viết hoặc đang sửa thì LÀM LUÔN ảnh, gồm ảnh đại diện, ảnh cũ sai số điện thoại / sai đồng phục / khuyến mãi cũ; không hỏi trước, làm xong báo.** Chưa rõ sự thật (giá, chính sách, thủ tục) thì vẫn hỏi. Không làm hàng loạt bài khác.
 
 ## Quy tắc
 - Mỗi bài: 1 ảnh đại diện có chữ + 1–2 ảnh trong bài (Thao chốt 23/12). Ảnh trong bài mặc định sạch, không chữ; tuỳ trường hợp được có chữ, như ảnh hướng dẫn, các bước, so sánh.
@@ -103,3 +106,18 @@ Bảng thông tin nền trắng, chữ xanh đậm, kẻ ô rõ ràng, 2 cột v
 Ảnh: /Files/224/modem-trang-rut-phich-cam.jpg · Hợp với: bài xử lý lỗi, khởi động lại modem · `mau: /Files/224/Modemaccesspoint/modem-fpt-ax3000gz-v3.webp` · chữ nhỏ cạnh đèn, mã QR có thể sai → không dùng để chỉ tên đèn
 
 Ảnh chụp thật, ánh sáng ban ngày. Dùng đúng chiếc modem trong ảnh đính kèm, giữ nguyên hình dáng, màu trắng, hai ăng-ten xoè hai bên và chữ trên mặt máy, không vẽ thêm hay sửa chi tiết. Modem dựng đứng trên kệ tivi gỗ trong phòng khách nhà Việt Nam, nhìn chính diện mặt trước. Ở bên phải, một bàn tay đang rút phích cắm nguồn màu đen khỏi ổ điện trên tường. Sợi dây nguồn đi khuất ra phía sau lưng modem, không thấy chỗ cắm vào máy, không có dây nào cắm vào cạnh hông hay mặt trước modem. Hậu cảnh gọn, hơi mờ. Không thêm chữ nào ngoài chữ có sẵn trên modem, không biểu tượng.
+
+### Ảnh đại diện: khách nữ đón kỹ thuật viên
+Ảnh: /Files/224/dang-ky-lap-mang-fpt-tai-nha.jpg · `khung: 16:9`
+
+Ảnh bìa bài viết khung ngang. Bên trái, chiếm một nửa khung, trên nền trắng: dòng tiêu đề chữ xanh đậm, không nghiêng, rất to, xếp 2 hàng "Đăng ký lắp mạng FPT tại nhà", bên dưới dòng nhỏ hơn màu cam "4 bước, chỉ cần CCCD". Bên phải: ảnh chụp thật trong phòng khách nhà Việt Nam sáng sủa, khách đứng ở cửa phòng khách mỉm cười chào, một kỹ thuật viên nam người Việt khoảng 30 tuổi bước vào, một tay xách túi đồ nghề màu đen, tay kia ôm một cuộn dây mạng màu trắng. {KH} {KTV} Không ai nhìn vào máy ảnh. Mọi chữ cách mép ảnh ít nhất 12%. Chỉ có đúng 2 dòng chữ trên, không số điện thoại, không logo.
+
+### Khách nữ gọi tư vấn, con học laptop
+Ảnh: /Files/224/me-goi-tu-van-lap-mang.jpg · `mau: /Files/224/Modemaccesspoint/modem-fpt-ax3000cv2.webp`
+
+Ảnh chụp thật, ánh sáng ban ngày tự nhiên, màu ấm nhẹ. Phòng khách gia đình Việt Nam sáng sủa, gọn gàng. Ở giữa, khách ngồi trên sofa, một tay áp điện thoại lên tai đang gọi điện tư vấn, mỉm cười, mắt nhìn sang con. {KH} Bên cạnh, một bé trai khoảng 8 tuổi mặc áo thun xanh dương đang học trên laptop, laptop quay lưng về phía máy ảnh. Phía trước, trên bàn gỗ bên trái, đặt đúng 1 chiếc modem lấy theo ảnh đính kèm (ảnh đính kèm chụp 3 góc của cùng một máy, chỉ vẽ 1 chiếc dựng đứng, quay mặt hông hẹp có chữ FPT hơi chéo về phía máy ảnh), giữ nguyên hình dáng và lỗ thoáng khí, không ăng-ten, không dây. Hậu cảnh hơi mờ có tivi đang tắt và chậu cây. Không ai nhìn vào máy ảnh. Không chữ nào khác trong ảnh, không số điện thoại, không biểu tượng, không logo trên laptop.
+
+### Gia đình 4 người dùng Internet, modem 2 ăng-ten
+Ảnh: /Files/224/gia-dinh-su-dung-mang-wifi.jpg · `mau: /Files/224/Modemaccesspoint/modem-fpt-ax3000gz-v3.webp`
+
+Ảnh chụp thật, ánh sáng ban ngày tự nhiên, màu ấm nhẹ. Phòng khách nhà Việt Nam sáng sủa, gọn gàng, nhìn chính diện. Một gia đình Việt Nam 4 người quây quần trên sofa màu be: người mẹ khoảng 32 tuổi, xinh tươi tự nhiên, tóc đen buộc thấp, áo len mỏng màu xanh nhạt kín đáo, ngồi giữa cầm máy tính bảng; bé gái khoảng 8 tuổi mặc áo vàng nhạt ngồi cạnh mẹ cùng nhìn vào máy tính bảng; bố khoảng 35 tuổi mặc áo sơ mi trắng ngồi bên phải dùng laptop, laptop quay lưng về phía máy ảnh; bé trai khoảng 5 tuổi mặc áo sọc ngồi cạnh bố. Cả nhà cười tự nhiên. Phía trước, trên bàn gỗ thấp bên trái, dựng đứng chiếc modem lấy đúng theo ảnh đính kèm, giữ nguyên hình dáng, màu trắng, hai ăng-ten xoè hai bên và chữ trên mặt máy, không vẽ thêm hay sửa chi tiết, không thấy dây cắm. Hậu cảnh hơi mờ có kệ gỗ và cây xanh. Không ai nhìn vào máy ảnh. Không thêm chữ nào ngoài chữ có sẵn trên modem, không số điện thoại, không biểu tượng, không logo trên laptop.

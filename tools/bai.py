@@ -272,7 +272,7 @@ def anh(txt):
     print('LIGHT (tab ManageProduct?type=blog):')
     print("eval(await (await fetch('%s%s/tools/light-tools.js')).text()); await __anhVe(%s,%s)" % (
         REPO, sha, json.dumps(p, ensure_ascii=False), json.dumps(o)))
-    print('Roi: await __anhCho()   (lap den khi xong:true) -> xem anh, soat dau -> gui Thao -> bai.py sua: @n= ![alt](src WxH)')
+    print('Roi: await __anhCho()   (lap den khi xong:true) -> xem anh, soat dau -> bai.py sua: @n+ ![alt](src WxH)')
 
 
 def main(a):
