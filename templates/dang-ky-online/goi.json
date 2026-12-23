@@ -35,22 +35,22 @@
   {"ma": "LUX 800", "d": "dn", "s": "net", "v": "Lux 800", "h": "800 Mbps, 50 thiết bị", "tb": ["HV2", "APC"]}
  ],
  "thiet_bi": {
-  "M6": ["1 Modem Wi-Fi 6", "AX3000CV2 băng tần kép", "/modem-fpt-ax3000cv2"],
-  "M6B": ["1 Modem Wi-Fi 6", "Băng tần kép", ""],
-  "MESH1": ["1 Mesh Wi-Fi 6", "Mở rộng sóng lên lầu", ""],
-  "MESH2": ["2 Mesh Wi-Fi 6", "Mở rộng sóng cho 2 lầu", ""],
-  "MESH3": ["3 Mesh Wi-Fi 6", "Mở rộng sóng cho 3 lầu", ""],
-  "VVIP": ["App xem truyền hình FPT Play gói V.VIP", "Xem Ngoại hạng Anh trên ứng dụng FPT Play", ""],
-  "TV120": ["Truyền hình FPT Play", "Gần 120 kênh trên ứng dụng FPT Play", ""],
-  "PLAY4": ["1 Camera Play 4", "Camera AI trong nhà", "/camera-fpt-play-4"],
-  "IQ4S": ["1 Camera IQ4S", "Camera AI ngoài trời", "/camera-fpt-iq4s"],
-  "CLOUD7": ["Cloud An Tâm 7", "Xem lại camera 7 ngày", ""],
-  "M7": ["1 Modem Wi-Fi 7", "Công nghệ XGS-PON", ""],
-  "AP7": ["1 Access Point Wi-Fi 7", "Mở rộng vùng phủ sóng", ""],
+  "M6": ["1 Modem Wi-Fi 6", "AX3000CV2 băng tần kép", "/modem-fpt-ax3000cv2", "/Files/224/Modemaccesspoint/modem-fpt-ax3000cv2.webp", "/modem-fpt-ax3000cv2"],
+  "M6B": ["1 Modem Wi-Fi 6", "Băng tần kép", "", "/Files/224/Modemaccesspoint/modem-fpt-ax3000cv2.webp", "/modem-access-point-fpt"],
+  "MESH1": ["1 Mesh Wi-Fi 6", "Mở rộng sóng lên lầu", "", "/Files/224/Modemaccesspoint/modem-fpt-ax3000c.webp", "/modem-access-point-fpt"],
+  "MESH2": ["2 Mesh Wi-Fi 6", "Mở rộng sóng cho 2 lầu", "", "/Files/224/Modemaccesspoint/modem-fpt-ax3000c.webp", "/modem-access-point-fpt"],
+  "MESH3": ["3 Mesh Wi-Fi 6", "Mở rộng sóng cho 3 lầu", "", "/Files/224/Modemaccesspoint/modem-fpt-ax3000c.webp", "/modem-access-point-fpt"],
+  "VVIP": ["App xem truyền hình FPT Play gói V.VIP", "Xem Ngoại hạng Anh trên ứng dụng FPT Play", "", "/Files/224/tn-truyen-hinh-fpt-play-05.jpg", "/huong-dan-xem-ngoai-hang-anh"],
+  "TV120": ["Truyền hình FPT Play", "Gần 120 kênh trên ứng dụng FPT Play", "", "/Files/224/tn-truyen-hinh-fpt-play-02.jpg", "/lap-dat-fpt-play"],
+  "PLAY4": ["1 Camera Play 4", "Camera AI trong nhà", "/camera-fpt-play-4", "/Files/224/camera-fpt-play-4.webp", "/camera-fpt-play-4"],
+  "IQ4S": ["1 Camera IQ4S", "Camera AI ngoài trời", "/camera-fpt-iq4s", "/Files/224/camera-fpt-iq4s.webp", "/camera-fpt-iq4s"],
+  "CLOUD7": ["Cloud An Tâm 7", "Xem lại camera 7 ngày", "", "", "/goi-an-tam-fpt-camera"],
+  "M7": ["1 Modem Wi-Fi 7", "Công nghệ XGS-PON", "", "/Files/224/Modemaccesspoint/modem-fpt-hup-be6500c.webp", "/wifi-7-fpt-speedx"],
+  "AP7": ["1 Access Point Wi-Fi 7", "Mở rộng vùng phủ sóng", "", "/Files/224/Modemaccesspoint/modem-fpt-ap-be6500c.webp", "/wifi-7-fpt-speedx"],
   "CBT": ["1 Cân bằng tải Mikrotik", "RB760iGS", ""],
   "UNIFI": ["1 Access Point Unifi Lite", "Phát Wi-Fi cho văn phòng", ""],
   "IP": ["IP tĩnh", "Tích hợp sẵn trong gói", ""],
-  "HV2": ["1 Modem Wi-Fi 6", "AX3000HV2", "/modem-fpt-ax3000hv2"],
-  "APC": ["Access Point AX3000C V2", "Mở rộng vùng phủ sóng", ""]
+  "HV2": ["1 Modem Wi-Fi 6", "AX3000HV2", "/modem-fpt-ax3000hv2", "/Files/224/Modemaccesspoint/modem-fpt-ax3000hv2.webp", "/modem-fpt-ax3000hv2"],
+  "APC": ["Access Point AX3000C V2", "Mở rộng vùng phủ sóng", "", "/Files/224/Modemaccesspoint/modem-fpt-ax3000c.webp", "/modem-access-point-fpt"]
  }
 }
