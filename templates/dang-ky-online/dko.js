@@ -30,6 +30,7 @@ __CHUNG__
   }
   function sold(st, d, s) { return D.goi.filter(function (g) { return g.d === d && (!s || g.s === s) && price(st, g) !== null; }); }
   function payOf(ma) { return / F[12]( |$)/.test(ma) ? ['t3', 't6', 't12'] : (/ F3( |$)/.test(ma) ? ['t6', 't12'] : ['sau', 't6', 't12']); }
+  function camOf(st, g) { return st.pay === 't12' && !!g.cam; }
   function promo(st, g) {
     var t = today(), k = D.km;
     if (!k || !st.g || st.pay === 't12' || t < k.tu || t > k.den || st.date > k.den) { return null; }
@@ -83,25 +84,25 @@ __CHUNG__
       var pays = [['Ngày lắp xong (' + dmy(on) + ')', 'Phí hoà mạng ' + fmt(phi) + ' + ' + m + ' tháng cước (' + fmt(v) + ' × ' + m + ' = ' + fmt(v * m) + ')' + (k ? ' − ưu đãi ' + fmt(off) : ''), fmt(total)], [(gift ? 13 : m) + ' tháng tiếp theo', gift ? 'Gồm 12 tháng đã trả trước và 1 tháng được tặng' : 'Đã trả trước, không phải đóng cước hằng tháng', '0đ'], ['Hết thời gian trả trước', 'Đóng trước ngày 12 hằng tháng', fmt(v) + '/tháng']];
       rows += row('Cước ' + m + ' tháng', fmt(v * m)) + (k ? row('Ưu đãi ' + k.ma + ': giảm ' + k.pt + '% cước ' + mt, '-' + fmt(off), 'good') : '') + row('Phí hoà mạng (đóng 1 lần)', fmt(phi));
       if (gift) { rows += row('Tặng thêm 1 tháng cước', 'dùng 13 tháng', 'good'); }
-      if (gift && g.cam) { rows += row('Tặng Camera AI (Play 4 hoặc IQ4S) + Cloud 12 tháng', 'Miễn phí', 'good'); }
+      if (st.cam && camOf(st, g)) { rows += row('Tặng Camera AI (Play 4 hoặc IQ4S) + Cloud 12 tháng', 'Miễn phí', 'good'); }
       rows += row('Đóng khi lắp xong', fmt(total), 'total');
       steps = step('Ngày lắp xong (' + dmy(on) + ')', 'Đóng ' + fmt(total) + ', gồm phí hoà mạng và ' + m + ' tháng cước' + (k ? ' (đã giảm ' + k.pt + '% cước ' + mt + ')' : '') + '.')
         + step((gift ? 13 : m) + ' tháng tiếp theo', 'Không phải đóng cước hằng tháng.')
         + step('Hết thời gian trả trước', 'Đóng cước ' + fmt(v) + '/tháng, trước ngày 12 hằng tháng.');
     }
-    sum = fmt(v) + '/tháng | ' + TEN[st.pay] + ' | Đóng khi lắp xong: ' + fmt(total) + (k ? ' | ' + k.ma + ' giảm ' + k.pt + '% cước ' + mt : (km ? ' | Không áp dụng ' + km.ma : ''));
+    sum = fmt(v) + '/tháng | ' + TEN[st.pay] + ' | Đóng khi lắp xong: ' + fmt(total) + (k ? ' | ' + k.ma + ' giảm ' + k.pt + '% cước ' + mt : (km ? ' | Không áp dụng ' + km.ma : '')) + (st.cam && camOf(st, g) ? ' | Nhận camera tặng' : '');
     return { rows: rows, steps: steps, sum: sum, pays: pays, k: k, mt: mt, total: total };
   }
   function place(st) { var p = prov(st), r = p[3][st.r]; return p[1] + (st.ward ? ' - ' + st.ward : (r ? ' - khu vực ' + r[1] : '')); }
   function link(root, st, full) {
-    var u = new URL(location.href), o = { tinh: prov(st)[0], vung: st.ws || st.r < 1 && prov(st)[4] < 1 ? '' : String(st.r), phuong: st.ws, goi: slug(st.ma), tra: st.pay, km: st.nokm && promo(st, find(st.ma)) ? '0' : '', ngay: full === undefined ? '' : st.date, xem: full ? 'chi-tiet' : '' };
+    var u = new URL(location.href), o = { tinh: prov(st)[0], vung: st.ws || st.r < 1 && prov(st)[4] < 1 ? '' : String(st.r), phuong: st.ws, goi: slug(st.ma), tra: st.pay, km: st.nokm && promo(st, find(st.ma)) ? '0' : '', cam: st.cam && camOf(st, find(st.ma)) ? '1' : '', ngay: full === undefined ? '' : st.date, xem: full ? 'chi-tiet' : '' };
     Object.keys(o).forEach(function (k) { if (o[k]) { u.searchParams.set(k, o[k]); } else { u.searchParams.delete(k); } });
     if (full !== undefined) { u.hash = ''; }
     return u.toString();
   }
   function gifts(st, g) {
     var l = g.tb.map(function (t) { var x = D.tb[t]; return { n: x[0], d: x[1], i: x[3], u: x[4] }; });
-    if (st.pay === 't12' && g.cam) {
+    if (st.cam && camOf(st, g)) {
       ['PLAY4', 'IQ4S'].forEach(function (t, i) { var x = D.tb[t]; l.push({ n: (i ? 'Hoặc ' : 'Tặng ') + x[0], d: x[1] + ', kèm Cloud 12 tháng. Chọn 1 trong 2 camera', i: x[3], u: x[4], g: 1 }); });
     }
     return l;
@@ -213,6 +214,9 @@ __CHUNG__
     var km = v > 0 ? promo(st, g) : null;
     html(q(root, '.dko-km-list'), km ? opts([['1', 'Giảm ' + km.pt + '% cước tháng ' + kmMonths(km, parse(st.date)).join(', ')], ['0', 'Không áp dụng']], 'dko__opt', 'km', st.nokm ? '0' : '1') : '');
     show(q(root, '.dko-km'), !!km);
+    var cam = v > 0 && camOf(st, g);
+    html(q(root, '.dko-cam-list'), cam ? opts([['0', 'Không nhận camera'], ['1', 'Nhận 1 camera tặng']], 'dko__opt', 'cam', st.cam ? '1' : '0') : '');
+    show(q(root, '.dko-cam'), cam);
     var o = quote(st, g, v), pic = q(root, '.dko__img');
     q(root, '.dko__name').textContent = g.ten;
     q(root, '.dko__place').textContent = place(st);
@@ -336,8 +340,9 @@ __CHUNG__
         else if (a('goi')) { st.ma = a('goi'); }
         else if (a('tra')) { st.pay = a('tra'); }
         else if (a('km')) { st.nokm = a('km') === '0'; }
+        else if (a('cam')) { st.cam = a('cam') === '1'; }
         else { return; }
-        var c = b.className.split(' ')[0], keys = ['dong', 'vung', 'dv', 'goi', 'tra', 'km'].filter(a)[0], val = a(keys);
+        var c = b.className.split(' ')[0], keys = ['dong', 'vung', 'dv', 'goi', 'tra', 'km', 'cam'].filter(a)[0], val = a(keys);
         render(root, st); save(root, st);
         root.querySelectorAll('.' + c + '[data-' + keys + ']').forEach(function (x) { if (x.getAttribute('data-' + keys) === val) { x.focus({ preventScroll: true }); } });
         return;
@@ -400,6 +405,7 @@ __CHUNG__
     D.goi.forEach(function (g) { if (slug(g.ma) === u.get('goi')) { st.d = g.d; st.s = g.s; st.ma = g.ma; } });
     if (TEN[u.get('tra')]) { st.pay = u.get('tra'); }
     st.nokm = u.get('km') === '0';
+    st.cam = u.get('cam') === '1';
     var day = parse(u.get('ngay'));
     if (day && iso(day) >= dt.min) { st.date = iso(day); dt.value = st.date; }
     st.full = u.get('xem') === 'chi-tiet' && !isEdit(root);
