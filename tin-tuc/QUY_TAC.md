@@ -13,11 +13,7 @@ Bài là hướng dẫn, không phải trang bán hàng. Xưng "bạn". Bản g�
 5. LIGHT: chạy dòng in sẵn trong tab ManageProduct?type=blog, lặp y nguyên tới khi `{xong:true, id}` (báo "page navigated" là bình thường, chạy lại). `__baiDang` tự chọn tạo mới/dán lại, kiểm, gán footer + cột phải. Không chụp màn hình trừ khi báo lỗi. Báo "ảnh chưa có trong repo" → bước 7, hoặc `{boAnh:true}` nếu Thao đồng ý bỏ ảnh cũ.
    Chỉ đổi link (chữ và ảnh giữ nguyên) → `__baiDang` tưởng đã khớp, phải dùng `await __baiDan(slug, SHA)`.
 6. `bai.py dang <slug> <id> "<việc>" <mới|sửa lớn|sửa nhỏ>` → trạng thái + can-index.csv; thêm dòng in ra vào Google Sheet index.
-7. ẢNH (Thao 22/12: vẽ trong BÀI NHÁP riêng, ~45 giây, ~16.000 điểm A.I/ảnh): `python3 tools/bai.py anh <<'E'` (dòng 1 = cảnh muốn vẽ, các dòng sau = chữ trên ảnh, dòng chữ đầu = tiêu đề) → chạy lệnh in ra ở tab ManageProduct?type=blog → `await __anhCho()` → XEM ảnh, soát chữ → `bai.py sua`: `@n= ![alt](src 1536x1024)` → bước 4–5. Vẽ xong ảnh rồi mới đăng bài, dán 1 lần.
-   - THỬ từ bài sau (Thao 22/12): dòng 1 tả cảnh CỤ THỂ, màn hình thiết bị hiện đúng việc bài đang hướng dẫn, không vẽ chung chung cả nhà ngồi xem. Vd bài tải app: "màn hình tivi hiện trang ứng dụng FPT Play trong kho ứng dụng, có nút Cài đặt và thanh tiến trình tải xuống; tay cầm remote bấm nút". Màn hình là minh hoạ, không phải ảnh chụp thật. Gửi ảnh cho Thao xem trước khi đăng.
-   - Bài nháp: `/nhap-tao-anh` (id 449007), noindex, không danh mục, không sitemap. KHÔNG xoá, không gắn danh mục. `__anhNhap` tự đổi tiêu đề, meta, nội dung theo từng ảnh rồi lưu, vì Light lấy tiêu đề và nội dung của bài ĐÃ LƯU; vẽ trong bài khác chủ đề là bị lẫn chữ.
-   - Light vẫn có thể tự thêm chữ hoặc sai dấu ("giáy") → luôn xem ảnh trước khi dùng. Không cho vẽ nút reset, vị trí cổng, đèn của thiết bị (hay sai).
-   - Không giá, khuyến mãi, mặt cầu thủ/người nổi tiếng, logo giải đấu, câu lạc bộ trên ảnh. Ảnh tự lưu ở `/Files/224/`, không cần bấm chèn.
+7. ẢNH (Thao 23/12): đọc `tin-tuc/ANH_LIGHT.md` (các bước, quy tắc, prompt mẫu) → `bai.py anh` → `await __anhCho()` → soát chữ → gửi Thao xem → `bai.py sua`: `@n= ![alt](src WxH)` → bước 4–5. Ảnh trong bài không chữ, chỉ ảnh đại diện và ảnh các bước có chữ. Vẽ xong ảnh rồi mới đăng bài, dán 1 lần. Bài nháp /nhap-tao-anh (id 449007) không cần nữa nhưng KHÔNG xoá khi Thao chưa bảo.
    - Thao tự tạo ảnh trên web: `await __baiAnh(slug, SHA)` → `python3 tools/them-anh.py <slug> '<JSON>'` → bước 4–5.
 Hoàn tác trên Light: mở Sửa → `__baiUndo(slug)`. Lighthouse: `node tools/lighthouse.js <file>`.
 

@@ -13,6 +13,7 @@ Mở chat mới: gắn đúng thư mục ở cột "Gắn", dán câu mở chat.
 | Trang tính chi phí /dang-ky-online | repo `CONG_CU_LIGHT.md` mục "Trang /dang-ky-online" | repo | kết nối repo, làm tiếp /dang-ky-online |
 | Trang tạo báo giá /bao-gia-internet-fpt | repo `CONG_CU_LIGHT.md` mục "Trang /bao-gia-internet-fpt" | repo | kết nối repo, làm tiếp /bao-gia-internet-fpt |
 | Sửa lỗi SEO toàn site | repo `CONG_CU_LIGHT.md` mục "Sửa lỗi SEO" | repo | kết nối repo, khám SEO bằng tools/seo/tat-ca.js |
+| Tạo ảnh bằng Light (bài, trang) | repo `tin-tuc/ANH_LIGHT.md` | repo | kết nối repo, đọc tin-tuc/ANH_LIGHT.md, tạo ảnh cho <bài/trang> |
 | Tin tức | repo `tin-tuc/TOM_TAT.md` | repo + "viet bai tin tuc" | khối COPY trong file |
 
 ## ⏰ VIỆC CHỜ – Claude NHẮC Thao khi mở chat mới (ghi 23/12/2026)

@@ -10,7 +10,7 @@
 #   bai.py xong <slug> [slug...]    build + cham + commit + push, in 1 dong lenh Light + 1 dong lenh Mac
 #   bai.py xong --nho <slug> [...]  sua nho bai cu chua dat chuan: chi chan LOI MOI (so voi ban goc luc nhap / commit truoc)
 #   bai.py dang <slug> <id> "<viec>" <mới|sửa lớn|sửa nhỏ>   sau khi len web: trang thai + can-index.csv + push
-#   bai.py anh < y-anh.txt         dong 1 = canh muon ve, cac dong sau = chu tren anh -> in lenh Light tao 1 anh
+#   bai.py anh < prompt.txt        ca doan = prompt; dong dau tuy chon 'khung: 16:9', 'mau: /Files/224/x.webp'; {KTV} = dong phuc -> in lenh Light (tin-tuc/ANH_LIGHT.md)
 #   bai.py nhap <trang.html> [slug] lay bai cu tu file trang web vao nguon/
 import csv
 import datetime
@@ -242,16 +242,34 @@ def dang(slug, id_, viec, muc):
 
 
 def anh(txt):
-    l = [x.strip() for x in txt.strip().split('\n') if x.strip()]
-    if len(l) < 2:
-        sys.exit('dong 1 = canh muon ve, tu dong 2 = chu tren anh')
-    if re.search(r'\d{2,3}[.,]\d{3}\s*đ|giảm\s*\d+\s*%', '\n'.join(l), re.I):
+    khung, mau, l = '3:2', [], []
+    for x in (y.strip() for y in txt.strip().split('\n')):
+        m = re.match(r'(khung|mau):\s*(\S+)$', x)
+        if m and m.group(1) == 'khung':
+            khung = m.group(2)
+        elif m:
+            mau.append(m.group(2))
+        elif x:
+            l.append(x)
+    p = ' '.join(l)
+    if '{KTV}' in p:
+        p = p.replace('{KTV}', re.search(r'^## \{KTV\}.*\n(.+)$', open('tin-tuc/ANH_LIGHT.md', encoding='utf-8').read(), re.M).group(1))
+    elif re.search(r'kỹ thuật viên', p, re.I):
+        sys.exit('co ky thuat vien ma thieu {KTV} (dong phuc)')
+    if len(p) < 120:
+        sys.exit('prompt qua ngan, Light se tu bia. Mau: tin-tuc/ANH_LIGHT.md')
+    if re.search(r'\d{2,3}[.,]\d{3}\s*đ|giảm\s*\d+\s*%', p, re.I):
         sys.exit('khong dua gia / khuyen mai vao anh (gia doi thi anh sai)')
+    if not re.search(r'chỉ có đúng|không (có )?chữ', p, re.I):
+        sys.exit('ghi ro: "Khong chu trong anh" hoac "Chi co dung N dong chu: ..."')
     sha = run('git', 'rev-parse', 'origin/main').stdout.strip()
-    print('LIGHT (tab ManageProduct?type=blog, tu doi va mo bai nhap /nhap-tao-anh; bao tiep trang tai lai thi chay lai):')
-    print("eval(await (await fetch('%s%s/tools/light-tools.js')).text()); await __anhNhap(%s,%s)" % (
-        REPO, sha, json.dumps(l[1:], ensure_ascii=False), json.dumps(l[0], ensure_ascii=False)))
-    print('Roi: await __anhCho()   (lap den khi xong:true) -> xem anh -> bai.py sua: @n= ![alt](src WxH)')
+    o = {'khung': khung}
+    if mau:
+        o['mau'] = mau
+    print('LIGHT (tab ManageProduct?type=blog):')
+    print("eval(await (await fetch('%s%s/tools/light-tools.js')).text()); await __anhVe(%s,%s)" % (
+        REPO, sha, json.dumps(p, ensure_ascii=False), json.dumps(o)))
+    print('Roi: await __anhCho()   (lap den khi xong:true) -> xem anh, soat dau -> gui Thao -> bai.py sua: @n= ![alt](src WxH)')
 
 
 def main(a):
