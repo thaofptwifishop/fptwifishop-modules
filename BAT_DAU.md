@@ -15,6 +15,15 @@ Mở chat mới: gắn đúng thư mục ở cột "Gắn", dán câu mở chat.
 | Sửa lỗi SEO toàn site | repo `CONG_CU_LIGHT.md` mục "Sửa lỗi SEO" | repo | kết nối repo, khám SEO bằng tools/seo/tat-ca.js |
 | Tin tức | repo `tin-tuc/TOM_TAT.md` | repo + "viet bai tin tuc" | khối COPY trong file |
 
+## ⏰ VIỆC CHỜ – Claude NHẮC Thao khi mở chat mới (ghi 23/12/2026)
+**Sửa chữ "Giảm 30% cước 3 tháng đầu" (FTEL30)** – sai với khách đăng ký từ tháng 12. Đúng: chỉ giảm cước tháng 11, 12, 1 (đăng ký tháng 12 giảm 2 tháng, tháng 1 giảm 1 tháng). Luật ở `data/chung.json` → `thang_duoc_giam`. Khuyến mãi hết 31/01/2027. Thao bảo sửa sau, hỏi Thao câu chữ thay trước khi làm.
+- [ ] Bảng giá trang chủ (cop284), /lap-mang-fpt (cop1098), 34 trang tỉnh (m1-bang-gia): `nhan`, `tieu_de` trong `data/chung.json`
+- [ ] /khuyen-mai-lap-mang-fpt: m1-hero, m2-combo, m4-faq (`templates/khuyen-mai/`)
+- [ ] Tin tức: khuyen-mai-fpt-giam-30-cuoc-3-thang-dau-den-31012027 (giữ link), goi-cuoc-fpt-uu-dai-lap-wifi-nhanh-gia-re, wifi-fpt-gia-bao-nhieu
+- [ ] /bao-gia-internet-fpt: dòng "Cước 3 tháng đầu (giảm 30%)"
+- [ ] Google Ads: kiểm mẫu quảng cáo + tài sản khuyến mãi (chưa mở xem)
+- [x] /dang-ky-online: xong 23/12. Chờ Thao: Combo Sky F1 có giảm 30% không; trả trước 3, 6 tháng có giảm không; trả trước 3 tháng có áp dụng mọi gói không
+
 ## Quy tắc chung
 - Cần dùng nút/trang quản trị nào của Light: đọc `CONG_CU_LIGHT.md`, không dò lại bảng công cụ.
 - **Repo này CÔNG KHAI** (light-tools tải code qua raw GitHub nên không khoá được). KHÔNG đưa lên repo: số liệu/chiến lược Google Ads, IP click tặc, sheet bot (có SĐT khách), token, mật khẩu. Hai việc Ads + chặn click ở lại thư mục Mac.
