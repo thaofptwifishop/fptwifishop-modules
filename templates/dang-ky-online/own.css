@@ -20,6 +20,37 @@
 .w1-freecustom-copN .dko__refer{margin:0 0 2rem;padding:1.6rem 2rem;border-radius:1.2rem;background:#15803d;color:#fff;font-size:1.5rem;line-height:1.55;text-align:center}
 .w1-freecustom-copN .dko__refer-main{display:block;margin-bottom:.4rem;font-size:2.2rem;font-weight:700;line-height:1.35}
 .w1-freecustom-copN .dko__refer-note{display:block;margin-top:.4rem;font-size:1.25rem}
+.w1-freecustom-copN .dko__sheet--js-own{width:100rem;padding:2rem 2.4rem 1.6rem;border-radius:0;box-shadow:none}
+.w1-freecustom-copN .dko__sheet--js-own .dko__refer{margin:0 0 1.4rem;padding:1.2rem 1.6rem}
+.w1-freecustom-copN .dko__sheet--js-own .dko__refer-main{margin:0;font-size:2.4rem}
+.w1-freecustom-copN .dko__sheet--js-own .dko__hero-pic{width:15rem;min-width:15rem}
+.w1-freecustom-copN .dko__sheet--js-own .dko__name{font-size:2.6rem}
+.w1-freecustom-copN .dko__sheet--js-own .dko__place{margin-top:.2rem;font-size:1.6rem}
+.w1-freecustom-copN .dko__sheet--js-own .dko__big{min-width:28rem;padding:1.2rem 1.6rem}
+.w1-freecustom-copN .dko__sheet--js-own .dko__big-val{font-size:3.2rem}
+.w1-freecustom-copN .dko__sheet--js-own .dko__big-sub{font-size:1.5rem}
+.w1-freecustom-copN .dko__sheet--js-own .dko__who{margin-top:1.4rem}
+.w1-freecustom-copN .dko__sheet--js-own .dko__who-item{font-size:1.4rem}
+.w1-freecustom-copN .dko__sheet--js-own .dko__who-val{font-size:1.9rem}
+.w1-freecustom-copN .dko__sheet--js-own .dko__h{margin:1.4rem 0 .6rem;font-size:1.8rem}
+.w1-freecustom-copN .dko__sheet--js-own .dko__h--gift{display:none}
+.w1-freecustom-copN .dko__sheet--js-own .dko__gifts{margin-top:1.4rem}
+.w1-freecustom-copN .dko__sheet--js-own .dko__gift{margin-bottom:0;padding:1rem}
+.w1-freecustom-copN .dko__sheet--js-own .dko__gift-pic{height:7rem;margin-bottom:.4rem}
+.w1-freecustom-copN .dko__sheet--js-own .dko__gift-img{max-height:7rem}
+.w1-freecustom-copN .dko__sheet--js-own .dko__gift-name{font-size:1.5rem;line-height:1.35}
+.w1-freecustom-copN .dko__sheet--js-own .dko__gift-desc{font-size:1.3rem;line-height:1.35}
+.w1-freecustom-copN .dko__sheet--js-own .dko__perks{margin-top:.4rem}
+.w1-freecustom-copN .dko__sheet--js-own .dko__perk{margin-bottom:.2rem;font-size:1.4rem}
+.w1-freecustom-copN .dko__sheet--js-own .dko__col{width:calc(50% - 1.2rem)}
+.w1-freecustom-copN .dko__sheet--js-own .dko__row{padding:.7rem 0}
+.w1-freecustom-copN .dko__sheet--js-own .dko__row--total{padding:.9rem 0;font-size:2rem}
+.w1-freecustom-copN .dko__sheet--js-own .dko__pay{padding:.7rem 0;line-height:1.4}
+.w1-freecustom-copN .dko__sheet--js-own .dko__care{margin:0;padding:1.2rem}
+.w1-freecustom-copN .dko__sheet--js-own .dko__foot{margin-top:1rem}
+.w1-freecustom-copN .dko__sheet--js-own .dko__care-main{font-size:1.7rem}
+.w1-freecustom-copN .dko__sheet--js-own .dko__fact{width:100%;margin-bottom:.4rem;line-height:1.4}
+.w1-freecustom-copN .dko__sheet--js-own .dko__foot{padding:.9rem}
 @media only screen and (max-width:767px){
 .w1-freecustom-copN .dko__refer{padding:1.4rem 1.2rem}
 .w1-freecustom-copN .dko__refer-main{font-size:1.9rem}

@@ -209,8 +209,8 @@ __CHUNG__
       }).join('') + '<li class="dko__gift dko__gift--free"><span class="dko__gift-name">' + m.perkName + '</span><ul class="dko__perks">' + m.perks.map(function (t) { return '<li class="dko__perk">✓ ' + t + '</li>'; }).join('') + '</ul></li></ul>'
       + '<div class="dko__cols"><div class="dko__col"><h3 class="dko__h">Chi phí</h3><ul class="dko__rows">' + m.rows + '</ul></div>'
       + (m.pays ? '<div class="dko__col"><h3 class="dko__h">Lịch đóng tiền</h3><ul class="dko__rows">' + m.pays.map(function (p) { return '<li class="dko__pay"><span class="dko__pay-text"><span class="dko__when">' + p[0] + '</span>' + p[1] + '</span><span class="dko__val">' + p[2] + '</span></li>'; }).join('') + '</ul></div>' : '') + '</div>'
-      + (own ? care(st) : '') + '<h3 class="dko__h">Điều cần biết</h3><ul class="dko__facts">' + (own ? ownFacts(st).concat(m.keep || []) : m.facts).map(li).join('')
-      + '</ul><p class="dko__foot">' + (own ? 'Cảm ơn anh/chị đã dùng mạng FPT. Hỗ trợ' : 'Tư vấn, đăng ký') + ': 0933 000 870 (gọi / Zalo) · fptwifishop.vn · Ngày ' + dmy(parse(today())) + '</p></div>'
+      + (own ? '<div class="dko__cols"><div class="dko__col">' + care(st) + '</div><div class="dko__col">' : '') + '<h3 class="dko__h">Điều cần biết</h3><ul class="dko__facts">' + (own ? ownFacts(st).concat(m.keep || []) : m.facts).map(li).join('')
+      + '</ul>' + (own ? '</div></div>' : '') + '<p class="dko__foot">' + (own ? 'Cảm ơn anh/chị đã dùng mạng FPT. Hỗ trợ' : 'Tư vấn, đăng ký') + ': 0933 000 870 (gọi / Zalo) · fptwifishop.vn · Ngày ' + dmy(parse(today())) + '</p></div>'
       + '<div class="dko__links" data-html2canvas-ignore><a class="dko__link" href="tel:0933000870">Gọi 0933 000 870</a><a class="dko__link dko__link--zalo" href="https://zalo.me/0933000870" target="_blank" rel="nofollow noopener">Nhắn Zalo</a></div>');
   }
   function detail(root, st, g, v, o) {
@@ -303,13 +303,22 @@ __CHUNG__
       document.head.appendChild(s);
     }).then(function () { return window.html2canvas; }, function () { return loadShot(i + 1); });
   }
-  function shot(root) {
+  function shot(root, own) {
     var sheet = q(root, '.dko__sheet');
     return loadShot(0).then(function (h2c) {
       return h2c(sheet, {
-        scale: 2, backgroundColor: '#ffffff', logging: false, useCORS: true, windowWidth: 800, scrollX: 0, scrollY: 0,
+        scale: 2, backgroundColor: '#ffffff', logging: false, useCORS: true, windowWidth: own ? 1200 : 800, scrollX: 0, scrollY: 0,
         ignoreElements: function (e) { return e.tagName === 'IFRAME' || e.tagName === 'VIDEO' || (e.tagName === 'SECTION' && !e.contains(sheet)); },
-        onclone: function (doc, el) { el.classList.add('dko__sheet--js-shot'); }
+        onclone: function (doc, el) {
+          var c = el.querySelectorAll('.dko__col'), g = el.querySelectorAll('.dko__gift');
+          el.classList.add(own ? 'dko__sheet--js-own' : 'dko__sheet--js-shot');
+          if (!own) { return; }
+          if (c.length === 4) { [0, 1].forEach(function (i) { while (c[i + 2].firstChild) { c[i].appendChild(c[i + 2].firstChild); } }); }
+          g.forEach(function (x) { x.style.width = 'calc(' + (100 / g.length).toFixed(3) + '% - 1.2rem)'; });
+          var ul = el.querySelector('.dko__facts'), l2 = ul.cloneNode(false), low = function (x) { return x.lastElementChild.getBoundingClientRect().bottom; };
+          l2.style.marginTop = '1rem'; c[0].appendChild(l2);
+          while (ul.children.length > 2 && low(c[1]) - low(c[0]) > ul.lastElementChild.offsetHeight) { l2.insertBefore(ul.lastElementChild, l2.firstChild); }
+        }
       });
     }).then(function (c) { return new Promise(function (ok, no) { c.toBlob(function (b) { if (b) { ok(b); } else { no(new Error('blob')); } }, 'image/jpeg', 0.93); }); });
   }
@@ -325,7 +334,7 @@ __CHUNG__
     b.textContent = name;
     if (had) { shareShot(had, b, say); return; }
     b.disabled = true; b.textContent = 'Đang tạo ảnh...'; say('');
-    shot(root).then(function (blob) {
+    shot(root, !!st.own).then(function (blob) {
       var full = st.own ? 'goi-cuoc-' + slug(st.own.code) + '.jpg' : 'chi-phi-' + (st.d === 'cam' ? 'camera' : slug(st.ma)) + '-' + (st.ws || prov(st)[0]) + '.jpg', f = null, u;
       b.textContent = name;
       if (ios) {
