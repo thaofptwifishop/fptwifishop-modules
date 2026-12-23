@@ -20,9 +20,9 @@ h = rd(R, 'templates', 'tinh', 'hero.html')
 li = lambda t, first: '<li class="cop41-hero__item ws1adsitem%s"><i class="cop41-hero__item-icon fas fa-check-circle"></i><span class="cop41-hero__item-text ws1Name">%s</span></li>' % (' ws1NoDelete' if first else '', t)
 hl = lambda t: '<b class="cop41-hero__item-hl">%s</b>' % t
 ul = lambda cls, L: '<ul class="cop41-hero__list %s">%s</ul>' % (cls, ''.join(li(t, i == 0) for i, t in enumerate(L)))
-on = '<p class="cop41-hero__deal ws1Des">Giảm 30% cước 3 tháng đầu</p>' + ul('cop41-hero-on', [
-    'Đăng ký mới ' + hl('Combo Internet + Truyền hình') + ': Giga, Sky, Meta V.VIP',
-    'Áp dụng đến hết ' + hl(DENVN),
+on = '<p class="cop41-hero__deal ws1Des">Giảm 30% cước đến hết ' + DENVN + '</p>' + ul('cop41-hero-on', [
+    'Đăng ký mới ' + hl('Combo Internet + App xem truyền hình FPT Play gói V.VIP') + ': Giga, Sky, Sky F1, Meta',
+    'Giảm cước ' + hl('tháng 12/2026 và tháng 1/2027') + ', đăng ký tháng 1 được giảm cước tháng 1',
     'Hoặc chọn ' + hl('tặng Camera AI + Cloud 12 tháng') + ' khi trả trước 12 tháng'])
 off = ul('cop41-hero-off', [
     hl('Tặng Camera AI + Cloud 12 tháng') + ' khi trả trước 12 tháng',
@@ -61,9 +61,9 @@ wr('m3-chon-tinh_copN.html', rd(R, 'modules', 'trang-chu', 'chon-tinh_copN.html'
 
 # 4. FAQ
 Q = [
- ('Khuyến mãi lắp mạng FPT giảm 30% áp dụng trong bao lâu?', 'Giảm 30%% cước trong 3 tháng đầu, dành cho khách đăng ký mới từ 01/12/2026 đến %s. Từ tháng thứ 4, cước trở về giá gốc của gói.' % DENVN),
- ('Gói nào được giảm 30% cước?', 'Các gói Combo Giga V.VIP, Combo Sky V.VIP và Combo Meta V.VIP trong bảng giá trên. Nội thành Hà Nội và TP.HCM có giá và gói áp dụng riêng, quý khách gọi 0933 000 870 để kiểm tra theo địa chỉ.'),
- ('Có được vừa giảm 30% vừa tặng camera không?', 'Không. Quý khách chọn một trong hai: giảm 30% cước 3 tháng đầu, hoặc nhận Camera AI và Cloud 12 tháng khi trả trước 12 tháng.'),
+ ('Khuyến mãi lắp mạng FPT giảm 30% áp dụng trong bao lâu?', 'Giảm 30%% cước tháng 12/2026 và tháng 1/2027 cho khách đăng ký mới gói Combo từ 01/12/2026 đến %s. Đăng ký tháng 1 được giảm cước tháng 1. Sau đó cước trở về giá gốc của gói.' % DENVN),
+ ('Gói nào được giảm 30% cước?', 'Các gói Combo Giga V.VIP, Combo Sky V.VIP, Combo Sky F1 V.VIP và Combo Meta V.VIP. Nội thành Hà Nội và TP.HCM có giá và gói áp dụng riêng, quý khách gọi 0933 000 870 để kiểm tra theo địa chỉ.'),
+ ('Có được vừa giảm 30% vừa tặng camera không?', 'Không. Quý khách chọn một trong hai: giảm 30% cước đến hết ' + DENVN + ', hoặc nhận Camera AI và Cloud 12 tháng khi trả trước 12 tháng.'),
  ('Chỉ lắp Internet, không lấy truyền hình thì có ưu đãi gì?', 'Trả trước 12 tháng được tặng 1 tháng cước và 01 Camera AI kèm Cloud 12 tháng. Nếu trả sau hằng tháng, quý khách được giảm 50.000đ.'),
  ('Đăng ký mới cần đóng những khoản nào?', 'Phí hoà mạng 300.000đ. Miễn phí công lắp, modem WiFi 6 đi kèm gói, không đặt cọc.'),
  ('Tôi đang dùng mạng FPT thì có được ưu đãi không?', 'Khách đang dùng dịch vụ FPT vui lòng gọi tổng đài FPT 1900 6600 hoặc xem trên ứng dụng Hi FPT để biết ưu đãi dành cho thuê bao hiện tại.'),
