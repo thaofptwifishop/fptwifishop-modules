@@ -17,7 +17,12 @@
 .w1-freecustom-copN .dko__qr-img{display:block;width:100%;height:auto;opacity:1}
 .w1-freecustom-copN .dko__care-text{min-width:0;color:#1f2a44;font-size:1.5rem;line-height:1.55}
 .w1-freecustom-copN .dko__care-main{display:block;margin-bottom:.4rem;color:#2a52c9;font-size:1.8rem;font-weight:700;line-height:1.4}
+.w1-freecustom-copN .dko__refer{margin:0 0 2rem;padding:1.6rem 2rem;border-radius:1.2rem;background:#15803d;color:#fff;font-size:1.5rem;line-height:1.55;text-align:center}
+.w1-freecustom-copN .dko__refer-main{display:block;margin-bottom:.4rem;font-size:2.2rem;font-weight:700;line-height:1.35}
+.w1-freecustom-copN .dko__refer-note{display:block;margin-top:.4rem;font-size:1.25rem}
 @media only screen and (max-width:767px){
+.w1-freecustom-copN .dko__refer{padding:1.4rem 1.2rem}
+.w1-freecustom-copN .dko__refer-main{font-size:1.9rem}
 .w1-freecustom-copN .dko__who-item{width:50%}
 .w1-freecustom-copN .dko__qr{width:9.6rem;min-width:9.6rem;margin-right:1.2rem}
 }
