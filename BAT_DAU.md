@@ -16,22 +16,14 @@ Mở chat mới: gắn đúng thư mục ở cột "Gắn", dán câu mở chat.
 | Tin tức | repo `tin-tuc/TOM_TAT.md` | repo + "viet bai tin tuc" | khối COPY trong file |
 
 ## ⏰ VIỆC CHỜ – Claude NHẮC Thao khi mở chat mới (ghi 23/12/2026)
-**Sửa chữ "Giảm 30% cước 3 tháng đầu" (FTEL30)** – sai với khách đăng ký từ tháng 12. Đúng: chỉ giảm cước tháng 11, 12, 1 (đăng ký tháng 12 giảm 2 tháng, tháng 1 giảm 1 tháng). Luật ở `data/chung.json` → `thang_duoc_giam`. Khuyến mãi hết 31/01/2027. Thao bảo sửa sau, hỏi Thao câu chữ thay trước khi làm.
-- [x] Bảng giá trang chủ (cop284), /lap-mang-fpt (cop1098), 34 trang tỉnh (m1), bảng giá chung cop59: ✅ LIVE 23/12, nhãn "Giảm 30% cước đến hết 31/01/2027"
-- [ ] /khuyen-mai-lap-mang-fpt: m1-hero, m2-combo, m4-faq (`templates/khuyen-mai/`)
-- [ ] Tin tức: khuyen-mai-fpt-giam-30-cuoc-3-thang-dau-den-31012027 (giữ link), goi-cuoc-fpt-uu-dai-lap-wifi-nhanh-gia-re, wifi-fpt-gia-bao-nhieu
-- [x] /bao-gia-internet-fpt: ✅ LIVE 23/12 (tháng giảm theo ngày lắp, nút không giảm 30%, trả trước 3 tháng, F1/F2/F3 không trả sau)
-- [ ] Google Ads: kiểm mẫu quảng cáo + tài sản khuyến mãi (chưa mở xem)
-- [x] /dang-ky-online: ✅ LIVE 23/12. Thao chốt 23/12:
-  - [x] Combo Sky F1 CÓ giảm 30% → đã thêm tay vào `data/km-ftel30.json` (60 nhóm). Quét lại km-ftel30 thì phải thêm lại
-  - [x] Trả trước 3, 6 tháng lắp giữa tháng: tháng lắp chỉ giảm theo số ngày dùng (30% cước tháng ÷ số ngày × ngày dùng)
-  - [ ] Trả sau không áp dụng F1, F2, F3 (Thao 23/12): 2 trang tính đã đúng; các trang khác còn cho trả sau → rà, sửa
-  - [x] 23/12 đã sửa /fpt-camera (7 module + schema), /camera-fpt-play-4, /camera-fpt-iq4s: bảo hành 24 tháng, miễn phí lắp + 5m dây LAN/camera. Bản cũ: localStorage `__modBak_<slug>_<cop>_23_12`, `__headBak_fpt-camera`
-  - [ ] Để sau (Thao 23/12): trang con các camera khác (Dome, Bullet...) còn ghi "phí lắp đặt theo khu vực" trong form → hỏi Thao chính sách từng dòng rồi sửa
-  - [ ] Camera cho khách doanh nghiệp: triển khai sau
-  - [x] Triple Giga F1, SpeedX1 F1 được trả trước 3 tháng; 3 gói Wi-Fi 7 không giảm 30% (trang đã đúng)
-  - [x] Đổi sang "App xem truyền hình FPT Play gói V.VIP" (box bán thêm 550k), gồm cả Triple Giga, Triple Sky: ✅ LIVE 23/12 ở 2 trang tính, 34 trang tỉnh (m1, m5, m6), /lap-mang-fpt (cop191, cop1134, cop1161), trang chủ cop284, cop59, /bang-gia-fpt cop422 (bản cũ: `__bgf_bk_20261223a`, `__modBak_bang-gia-fpt_cop422_23_12`). Chưa đổi: /wifi-7-fpt-speedx, /goi-cuoc-fpt-gia-re, Bé AI, bài SEO, bài tin tức
-  - [x] /bao-gia-internet-fpt: thêm nút không giảm 30% + trả trước 3 tháng
+**FTEL30**: chỉ giảm cước tháng 11, 12, 1 (luật ở `data/chung.json` → `thang_duoc_giam`), hết 31/01/2027. ✅ 23/12 đã sửa hết trên web, dò 491 trang không còn "3 tháng đầu". Câu Thao duyệt: "Giảm 30% cước tháng 12/2026 và tháng 1/2027 cho khách đăng ký mới gói Combo. Đăng ký tháng 1 được giảm cước tháng 1."
+- [ ] Google Ads: kiểm mẫu quảng cáo + tài sản khuyến mãi còn "3 tháng đầu" không (chưa mở xem)
+- [ ] Hỏi Thao: bài khuyến mãi + bài gói cước ưu đãi ghi Combo Camera, Triple Camera cũng giảm 30%, nhưng bảng giá và /dang-ky-online không giảm Triple → bên nào đúng
+- [ ] Trả sau không áp dụng F1, F2, F3 (Thao 23/12): 2 trang tính đã đúng; các trang khác còn cho trả sau → rà, sửa
+- [ ] Chưa đổi "App xem truyền hình FPT Play gói V.VIP" (box bán thêm 550k): /wifi-7-fpt-speedx, /goi-cuoc-fpt-gia-re, Bé AI, bài SEO; ảnh thẻ Combo còn in "Internet - Truyền hình"
+- [ ] Để sau: trang con các camera khác (Dome, Bullet...) còn ghi "phí lắp đặt theo khu vực" trong form → hỏi Thao chính sách từng dòng rồi sửa
+- [ ] Để sau: camera cho khách doanh nghiệp
+- Lưu ý: Combo Sky F1 thêm tay vào `data/km-ftel30.json` (60 nhóm) → quét lại thì phải thêm lại. Bản cũ trên Light: `__bgf_bk_20261223a`, `__modBak_bang-gia-fpt_cop422_23_12`, `__metaBak_khuyen-mai_23_12`, camera `__modBak_<slug>_<cop>_23_12`.
 
 ## Quy tắc chung
 - Cần dùng nút/trang quản trị nào của Light: đọc `CONG_CU_LIGHT.md`, không dò lại bảng công cụ.
