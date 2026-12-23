@@ -35,6 +35,7 @@ Trạng thái: ✅ đã thử · 👁 mới đọc giao diện, chưa chạy · 
 - Muốn bỏ module cũ mà chưa xoá: dán khung rỗng (input ẩn + 1 div) vào module đó, còn khôi phục được.
 - Sửa nhiều module 1 lượt bằng `__patch`: chờ ~1,2s giữa các module + kiểm trang thật (15/12: 1 module không ăn).
 - Dán nhiều trang chạy nền (✅ 15/12, 34 trang ~10 phút): tab mẹ PHẢI mở `EditViewLight?url=thu-repo`, mỗi trang 1 iframe EditViewLight + `contentWindow.eval(light-tools)` → `__dang`. Tab mẹ là trang thường thì JS module tưởng đang ở trang khách → lưu cứng giá khuyến mãi vào HTML (kiểm: HTML trang thật không được có `fkm-add`).
+- 23/12: dán 3 khối × 34 tỉnh (~25 phút): thỉnh thoảng 1 khối không ăn (khối đó giữ bản cũ) → chỉ dán lại khối có `live:false`, lần 2 là được. Trước khi dán so bản live với SHA cũ để không ghi đè chỗ sửa tay.
 - Nút "Xóa Module này" gửi POST `/Home/SetDeleteModule` {ID, type:"undefined"} (✅ 15/12).
 - 👁 Ô "Tự động chia sẻ Module này khi thêm trang mới": có thể gắn vào MỌI loại trang mới → thử trước khi bật.
 
