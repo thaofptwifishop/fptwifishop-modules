@@ -30,7 +30,7 @@ Mở chat mới: gắn đúng thư mục ở cột "Gắn", dán câu mở chat.
   - [ ] Để sau (Thao 23/12): trang con các camera khác (Dome, Bullet...) còn ghi "phí lắp đặt theo khu vực" trong form → hỏi Thao chính sách từng dòng rồi sửa
   - [ ] Camera cho khách doanh nghiệp: triển khai sau
   - [x] Triple Giga F1, SpeedX1 F1 được trả trước 3 tháng; 3 gói Wi-Fi 7 không giảm 30% (trang đã đúng)
-  - [ ] Đổi sang "App xem truyền hình FPT Play gói V.VIP" (box bán thêm 550k): ✅ code xong 2 trang tính, 34 trang tỉnh (m1, m5, m6), /lap-mang-fpt (cop1134, cop1161), bảng giá chung cop59, CHƯA dán. Còn sửa thẳng trên Light bằng `__patch`: thẻ Combo trang chủ cop284, /lap-mang-fpt cop74, /bang-gia-fpt cop422. Triple Giga, Triple Sky đang ghi "App xem truyền hình FPT Play, gần 120 kênh" (không ghi V.VIP) → hỏi Thao
+  - [ ] Đổi sang "App xem truyền hình FPT Play gói V.VIP" (box bán thêm 550k): ✅ code xong 2 trang tính, 34 trang tỉnh (m1, m5, m6), /lap-mang-fpt (cop1134, cop1161), bảng giá chung cop59, CHƯA dán. Còn sửa thẳng trên Light bằng `__patch`: thẻ Combo trang chủ cop284, /lap-mang-fpt cop74, /bang-gia-fpt cop422. Triple Giga, Triple Sky cũng là gói V.VIP (Thao 23/12), đã sửa
   - [x] /bao-gia-internet-fpt: thêm nút không giảm 30% + trả trước 3 tháng
 
 ## Quy tắc chung
