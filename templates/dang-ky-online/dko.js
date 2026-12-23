@@ -198,12 +198,12 @@ __CHUNG__
     if (st.pay !== 'sau') { return [['Đã trả trước đến hết ngày', dmy(prepaid(st, v).end)], ['Cước hằng tháng', fmt(v)]]; }
     var l = o.pays.slice(1);
     l.splice(l.length - 2, 1);
-    return l.map(function (x, i) { return [i === l.length - 1 ? 'Các tháng sau, trước ngày 12' : x[0], x[2].replace('/tháng', '')]; });
+    return l.map(function (x, i) { return [i === l.length - 1 ? 'Các tháng sau' : x[0], x[2].replace('/tháng', '')]; });
   }
   function mini(st, m) {
     var o = st.own, pre = st.d !== 'cam' && st.pay !== 'sau';
     return '<div class="dko__mini dko__off--js" data-hj-suppress data-clarity-mask="True"><p class="dko__mini-hi">Khách hàng: <strong>' + esc(o.name) + '</strong></p><p class="dko__mini-plan">' + esc(m.name) + '</p><p class="dko__mini-code">Số hợp đồng: <strong>' + esc(o.code) + '</strong></p>'
-      + '<div class="dko__mini-box"><p class="dko__mini-h">Tiền cước cần đóng</p>' + m.mini.map(function (x) { return '<p class="dko__mini-row"><span class="dko__mini-key">' + x[0] + '</span><span class="dko__mini-val">' + x[1] + '</span></p>'; }).join('') + (pre ? '<p class="dko__mini-tip">Gần hết hạn, anh/chị nhắn Zalo để được hỗ trợ đóng tiếp.</p>' : '') + '</div>'
+      + '<div class="dko__mini-box"><p class="dko__mini-h">Tiền cước cần đóng</p>' + (pre ? '' : '<p class="dko__mini-due">Đóng trước ngày 12 hằng tháng</p>') + m.mini.map(function (x) { return '<p class="dko__mini-row"><span class="dko__mini-key">' + x[0] + '</span><span class="dko__mini-val">' + x[1] + '</span></p>'; }).join('') + (pre ? '<p class="dko__mini-due">Hết hạn trả trước: đóng trước ngày 12 hằng tháng</p><p class="dko__mini-tip">Muốn trả trước tiếp, anh/chị nhắn Zalo để được hỗ trợ.</p>' : '') + '</div>'
       + '<div class="dko__mini-call"><figure class="dko__mini-qr"><img class="dko__qr-img" src="' + QR + '" alt="Mã QR Zalo 0933 000 870"></figure><div class="dko__mini-text">Mạng hư, cần hỗ trợ<br>gọi hoặc nhắn Zalo<span class="dko__mini-tel">0933 000 870</span></div></div>'
       + '<p class="dko__mini-gift">Giới thiệu bạn bè lắp mạng FPT<br>tặng anh/chị 1 tháng cước<span class="dko__mini-sub">Tính theo gói cao hơn trong 2 gói</span><span class="dko__mini-note">Tặng khi bạn bè lắp mới xong. Quà riêng của tư vấn viên, không phải của FPT</span></p></div>';
   }
@@ -261,7 +261,7 @@ __CHUNG__
   function camSheet(root, st, m) {
     sheet(root, st, {
       title: 'Chi tiết chi phí camera FPT', name: m.n + ' Camera', img: '', total: m.total, sub: 'Cloud ' + fmt(m.cl.v) + '/tháng', rows: m.rows, pays: m.pays, perkName: 'Quyền lợi',
-      lines: [m.list, place(st)].concat(st.own ? [] : ['Dự kiến lắp xong ' + dmy(parse(st.date))]), own: ['Cước Cloud', fmt(m.cl.v), 'Đóng trước ngày 12 hằng tháng'], mini: [['Cloud, trước ngày 12 hằng tháng', fmt(m.cl.v)]], keep: ['Camera bảo hành 24 tháng, chỉ lưu đoạn video có chuyển động.'],
+      lines: [m.list, place(st)].concat(st.own ? [] : ['Dự kiến lắp xong ' + dmy(parse(st.date))]), own: ['Cước Cloud', fmt(m.cl.v), 'Đóng trước ngày 12 hằng tháng'], mini: [['Cước Cloud hằng tháng', fmt(m.cl.v)]], keep: ['Camera bảo hành 24 tháng, chỉ lưu đoạn video có chuyển động.'],
       gifts: m.use.map(function (x) { return { n: x.n + ' ' + x.ten, d: x.t[1], i: x.t[3], u: x.t[4] }; }).concat([{ n: m.cl.ten, d: 'Lưu video ' + m.cl.id + ' ngày trên Cloud FPT' + (m.max ? ', dùng chung cho tất cả camera' : ''), i: '', u: '/goi-an-tam-fpt-camera' }]),
       perks: ['Miễn phí lắp đặt', 'Miễn phí ' + m.free + 'm dây LAN', 'Bảo hành 24 tháng', 'Xem bằng app FPT Life'],
       facts: [
