@@ -1,16 +1,19 @@
-# ẢNH BẰNG LIGHT – cách làm + prompt mẫu (thử 17 ảnh, cùng Thao 23/12/2026)
+# ẢNH BẰNG LIGHT – cách làm + prompt mẫu (thử 20 ảnh, cùng Thao 23/12/2026)
 
 ## Các bước
 1. Chọn mẫu gần nhất ở dưới, đổi cảnh theo bài. Không viết câu ngắn chung chung.
-2. `python3 tools/bai.py anh <<'E'` + prompt + `E`. Dòng đầu tuỳ chọn: `khung: 16:9` (mặc định 3:2; có 1:1, 2:3, 9:16, 3:1), `mau: /Files/224/...` (ảnh thiết bị thật, nhiều ảnh thì nhiều dòng). Gõ `{KTV}` ở chỗ tả áo kỹ thuật viên.
+2. `python3 tools/bai.py anh <<'E'` + prompt + `E`. Dòng đầu tuỳ chọn: `khung: 16:9` (mặc định 3:2; có 1:1, 2:3, 9:16, 3:1), `mau: /Files/224/...` (ảnh thiết bị thật, nhiều ảnh thì nhiều dòng). Gõ `{KTV}` / `{KD}` / `{KH}` ở chỗ tả kỹ thuật viên / nhân viên kinh doanh / khách.
 3. Chạy lệnh in ra ở tab ManageProduct?type=blog → `await __anhCho()` lặp tới `xong:true` (~25 giây). Không cần bài nháp.
 4. XEM ảnh, phóng to soát dấu từng chữ. Sai thì sửa prompt đúng chỗ sai rồi vẽ lại. Gửi Thao xem trước khi đăng.
 5. Gắn vào bài: `bai.py sua` → `@n= ![alt](src WxH)`.
 
 ## Quy tắc
-- Ảnh TRONG BÀI để sạch, không chữ. Chỉ ảnh đại diện và ảnh các bước mới có chữ (Thao chốt 23/12).
-- Kỹ thuật viên phải đúng đồng phục: luôn dùng `{KTV}`. Không áo cam, không mũ, không tự thêm logo.
+- Mỗi bài: 1 ảnh đại diện có chữ + 1–2 ảnh trong bài (Thao chốt 23/12). Ảnh trong bài mặc định sạch, không chữ; tuỳ trường hợp được có chữ, như ảnh hướng dẫn, các bước, so sánh.
+- Khách hàng trong ảnh: ưu tiên khách NỮ, dùng `{KH}` (Thao 23/12).
+- Nhân viên kinh doanh, tư vấn mặc áo cam: dùng `{KD}`. Không lẫn với áo kỹ thuật viên.
+- Kỹ thuật viên phải đúng đồng phục: luôn dùng `{KTV}`. Kỹ thuật viên không mặc áo cam, không mũ, không tự thêm logo.
 - Thiết bị FPT: đính ảnh thật bằng `mau:` (ảnh ở /modem-access-point-fpt: `/Files/224/Modemaccesspoint/modem-fpt-<mã>.webp`), dặn "giữ nguyên, không vẽ thêm hay sửa chi tiết".
+- Modem mẫu chung (Thao 23/12): `modem-fpt-ax3000cv2.webp` (đứng, không ăng-ten; ảnh gốc chụp 3 góc → dặn "chỉ 1 chiếc, góc mặt trước") hoặc `modem-fpt-ax3000gz-v3.webp` (2 ăng-ten).
 - KHÔNG để Light vẽ cổng cắm, nút reset, dây vào máy: hay sai. Cần chỉ cổng thì dùng ảnh chụp thật; dây thì dặn đi khuất ra sau máy.
 - Chữ trên ảnh: để trong ngoặc kép, ghi "Chỉ có đúng N dòng chữ". Từ 11 dòng ngắn trở xuống đúng, 15 dòng sai 1 dấu ("Nghẽn" → "Nghển").
 - Tả rõ màn hình, khung phim hiện gì. Bỏ trống thì Light tự bịa (đã từng ra nhân vật hoạt hình có bản quyền).
@@ -26,9 +29,25 @@ Gọi chọn gói cước → gửi họ tên, địa chỉ, số điện thoạ
 [Loại ảnh: ảnh chụp thật / hình minh hoạ phẳng]. [Góc nhìn: từ sau vai, chính diện, cận cảnh]. [Ai, ở đâu, đang làm gì]. [Vật chính nằm chỗ nào, chiếm bao nhiêu khung hình]. [Trên màn hình hiện đúng những gì]. [Ánh sáng, hậu cảnh]. Trong ảnh chỉ có đúng [số] dòng chữ: "[dòng 1]", "[dòng 2]". Không thêm chữ nào khác, không logo, không nhân vật hoạt hình, không người nổi tiếng, không giá.
 
 ## {KTV} – đồng phục kỹ thuật viên FPT
-Đồng phục: áo sơ mi bảo hộ dài tay cài nút, thân áo và hai tay áo màu xanh tím than đậm, phần vai và ngực trên màu xám nhạt, một sọc ngang màu cam rộng khoảng 2 cm chạy ngang ngực đúng chỗ giáp giữa phần xám và phần xanh, cổ áo màu xanh tím than, hai túi ngực có nắp nằm ngay dưới sọc cam; quần dài cùng màu xanh tím than. Áo trơn, không chữ, không logo.
+Đồng phục kỹ thuật viên: áo sơ mi bảo hộ dài tay cài nút, thân áo và hai tay áo màu xanh tím than đậm, phần vai và ngực trên màu xám nhạt, một sọc ngang màu cam rộng khoảng 2 cm chạy ngang ngực đúng chỗ giáp giữa phần xám và phần xanh, cổ áo màu xanh tím than, hai túi ngực có nắp nằm ngay dưới sọc cam; quần dài cùng màu xanh tím than. Áo trơn, không chữ, không logo.
+
+## {KD} – nhân viên kinh doanh FPT
+Trang phục nhân viên: áo thun có cổ ngắn tay màu cam trơn, quần tây đen, không mũ. Áo trơn, không chữ, không logo.
+
+## {KH} – khách hàng
+Khách hàng là một phụ nữ Việt Nam khoảng 30 tuổi, gương mặt xinh tươi tự nhiên, tóc đen dài ngang vai, áo sơ mi màu kem kín đáo.
 
 ## Prompt mẫu đã ra đúng
+
+### Nhân viên kinh doanh tư vấn khách nữ, modem AX3000CV2 thật
+Ảnh: /Files/224/nhan-vien-tu-van-goi-mang-modem-fpt.jpg · Hợp với: bài gói cước, đăng ký, trang đích · `mau: /Files/224/Modemaccesspoint/modem-fpt-ax3000cv2.webp`
+
+Ảnh chụp thật, ánh sáng ban ngày tự nhiên, màu trung tính. Phòng khách nhà Việt Nam gọn gàng. Bên trái, một nhân viên kinh doanh nam người Việt khoảng 28 tuổi ngồi trên ghế, tay cầm máy tính bảng nghiêng về phía khách, đang giới thiệu gói mạng. {KD} Bên phải, khách ngồi nghe, nhìn vào máy tính bảng, mỉm cười nhẹ. {KH} Trên bàn gỗ ở giữa, phía trước, đặt đúng 1 chiếc modem lấy theo ảnh đính kèm (ảnh đính kèm chụp 3 góc của cùng một máy, chỉ vẽ 1 chiếc dựng đứng, quay mặt hông hẹp có chữ FPT hơi chéo về phía máy ảnh), giữ nguyên hình dáng và lỗ thoáng khí, không ăng-ten, không dây. Màn hình máy tính bảng không đọc được chữ. Không ai nhìn vào máy ảnh. Không chữ nào khác trong ảnh, không biểu tượng.
+
+### Ảnh đại diện có chữ + khách nữ ký với kỹ thuật viên
+Ảnh: /Files/224/khach-hang-ky-may-tinh-bang-2.jpg · Hợp với: ảnh đại diện bài thủ tục · `khung: 16:9`
+
+Ảnh bìa bài viết khung ngang. Bên trái, chiếm một nửa khung, trên nền trắng: dòng tiêu đề chữ xanh đậm, không nghiêng, rất to "Lắp mạng FPT cần gì?", bên dưới dòng nhỏ hơn màu cam "Thủ tục đơn giản tại nhà". Bên phải: ảnh chụp thật trong phòng khách sáng, khách ngồi sofa dùng ngón tay ký lên máy tính bảng, một kỹ thuật viên nam người Việt đứng cạnh cầm giữ máy tính bảng. {KH} {KTV} Màn hình nghiêng, không đọc được chữ. Mọi chữ cách mép ảnh ít nhất 10%. Chỉ có đúng 2 dòng chữ trên, không số điện thoại, không logo.
 
 ### Kỹ thuật viên đúng đồng phục, lắp modem
 Ảnh: /Files/224/ky-thuat-vien-lap-modem-wifi.jpg · Hợp với: Trang đích, trang tỉnh, bài lắp mạng

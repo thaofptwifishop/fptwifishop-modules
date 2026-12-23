@@ -10,7 +10,7 @@
 #   bai.py xong <slug> [slug...]    build + cham + commit + push, in 1 dong lenh Light + 1 dong lenh Mac
 #   bai.py xong --nho <slug> [...]  sua nho bai cu chua dat chuan: chi chan LOI MOI (so voi ban goc luc nhap / commit truoc)
 #   bai.py dang <slug> <id> "<viec>" <mới|sửa lớn|sửa nhỏ>   sau khi len web: trang thai + can-index.csv + push
-#   bai.py anh < prompt.txt        ca doan = prompt; dong dau tuy chon 'khung: 16:9', 'mau: /Files/224/x.webp'; {KTV} = dong phuc -> in lenh Light (tin-tuc/ANH_LIGHT.md)
+#   bai.py anh < prompt.txt        ca doan = prompt; dong dau tuy chon 'khung: 16:9', 'mau: /Files/224/x.webp'; {KTV} {KD} {KH} = ky thuat vien, kinh doanh, khach nu -> in lenh Light (tin-tuc/ANH_LIGHT.md)
 #   bai.py nhap <trang.html> [slug] lay bai cu tu file trang web vao nguon/
 import csv
 import datetime
@@ -252,10 +252,13 @@ def anh(txt):
         elif x:
             l.append(x)
     p = ' '.join(l)
-    if '{KTV}' in p:
-        p = p.replace('{KTV}', re.search(r'^## \{KTV\}.*\n(.+)$', open('tin-tuc/ANH_LIGHT.md', encoding='utf-8').read(), re.M).group(1))
-    elif re.search(r'kỹ thuật viên', p, re.I):
-        sys.exit('co ky thuat vien ma thieu {KTV} (dong phuc)')
+    md = open('tin-tuc/ANH_LIGHT.md', encoding='utf-8').read()
+    for k, w in (('KTV', 'kỹ thuật viên'), ('KD', 'nhân viên (kinh doanh|tư vấn)')):
+        if re.search(w, p, re.I) and '{%s}' % k not in p:
+            sys.exit('co %s ma thieu {%s} (trang phuc)' % (w, k))
+    for k in ('KTV', 'KD', 'KH'):
+        m = re.search(r'^## \{%s\}.*\n(.+)$' % k, md, re.M)
+        p = p.replace('{%s}' % k, m.group(1))
     if len(p) < 120:
         sys.exit('prompt qua ngan, Light se tu bia. Mau: tin-tuc/ANH_LIGHT.md')
     if re.search(r'\d{2,3}[.,]\d{3}\s*đ|giảm\s*\d+\s*%', p, re.I):
