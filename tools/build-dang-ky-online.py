@@ -29,7 +29,7 @@ def price(d, grp, ma):
     return info[ma].get('gia') or d['nhom'][grp]['gia'].get(ma) or None
 
 
-DATA = {'dong': C['dong'], 'dv': C['dich_vu'], 'goi': C['goi'], 'tb': C['thiet_bi'], 'phi': chung['phi_hoa_mang'], 'online': chung['gia_chung']['Giảm thanh toán online'],
+DATA = {'dong': C['dong'], 'dv': C['dich_vu'], 'goi': C['goi'], 'tb': C['thiet_bi'], 'cam': C['camera'], 'phi': chung['phi_hoa_mang'], 'online': chung['gia_chung']['Giảm thanh toán online'],
         'km': {'ma': KM['ma'], 'tu': KM['tu'], 'den': KM['den'], 'pt': KM['phan_tram'], 'th': KM['so_thang'], 'nhom': KM['nhom']},
         'p': [[d['slug'], d['ten'], d['mac_dinh'], [[v['nhan'], v['ten'], v['nhom'], v['gia']] for v in d.get('vung') or []], d.get('vung_mac_dinh', 0) if d.get('vung') else -1] for d in TINH],
         'g': {d['slug']: {n: [price(d, n, g['ma']) for g in C['goi']] for n in d['nhom']} for d in TINH}}

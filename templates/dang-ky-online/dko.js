@@ -95,7 +95,8 @@ __CHUNG__
   }
   function place(st) { var p = prov(st), r = p[3][st.r]; return p[1] + (st.ward ? ' - ' + st.ward : (r ? ' - khu vực ' + r[1] : '')); }
   function link(root, st, full) {
-    var u = new URL(location.href), o = { tinh: prov(st)[0], vung: st.ws || st.r < 1 && prov(st)[4] < 1 ? '' : String(st.r), phuong: st.ws, goi: slug(st.ma), tra: st.pay, km: st.nokm && promo(st, find(st.ma)) ? '0' : '', cam: st.cam && camOf(st, find(st.ma)) ? '1' : '', ngay: full === undefined ? '' : st.date, xem: full ? 'chi-tiet' : '' };
+    var u = new URL(location.href), cm = st.d === 'cam', o = { tinh: prov(st)[0], vung: st.ws || st.r < 1 && prov(st)[4] < 1 ? '' : String(st.r), phuong: st.ws, goi: cm ? 'camera' : slug(st.ma), tra: cm ? '' : st.pay, km: !cm && st.nokm && promo(st, find(st.ma)) ? '0' : '', cam: !cm && st.cam && camOf(st, find(st.ma)) ? '1' : '',
+      p4: cm ? String(st.n[0]) : '', iq4s: cm ? String(st.n[1]) : '', cloud: cm ? st.cl : '', mang: cm && st.use === 'chua' ? 'chua' : '', ngay: full === undefined ? '' : st.date, xem: full ? 'chi-tiet' : '' };
     Object.keys(o).forEach(function (k) { if (o[k]) { u.searchParams.set(k, o[k]); } else { u.searchParams.delete(k); } });
     if (full !== undefined) { u.hash = ''; }
     return u.toString();
@@ -107,30 +108,97 @@ __CHUNG__
     }
     return l;
   }
-  function detail(root, st, g, v, o) {
-    var box = q(root, '.dko__detail'), sau = st.pay === 'sau', k = o.k, d = dong(g.d);
-    var li = function (t) { return '<li class="dko__fact"><span class="dko__tick">✓</span><span class="dko__fact-text">' + t + '</span></li>'; };
-    var perk = function (t) { return '<li class="dko__perk">✓ ' + t + '</li>'; };
+  function sheet(root, st, m) {
+    var box = q(root, '.dko__detail'), li = function (t) { return '<li class="dko__fact"><span class="dko__tick">✓</span><span class="dko__fact-text">' + t + '</span></li>'; };
     show(q(root, '.dko__tabs'), false); show(q(root, '.dko__main'), false); show(q(root, '.dko__desc'), false); show(box, true);
-    q(root, '.dko__title').textContent = 'Chi tiết chi phí lắp mạng FPT';
-    document.title = 'Chi tiết chi phí ' + g.ten + ' FPT';
+    q(root, '.dko__title').textContent = m.title;
+    document.title = 'Chi tiết chi phí ' + m.name + ' FPT';
     html(box, '<div class="dko__acts" data-html2canvas-ignore><button type="button" class="dko__act dko__act--save">Lưu thành ảnh gửi khách</button><a class="dko__act" href="' + esc(link(root, st, false)) + '">Đăng ký hoặc đổi gói</a></div><p class="dko__msg" role="status" data-html2canvas-ignore></p>'
-      + '<div class="dko__sheet"><div class="dko__hero">' + (g.img ? '<figure class="dko__hero-pic"><img class="dko__hero-img" src="' + g.img + '" alt="Gói ' + esc(g.ten) + ' FPT"></figure>' : '')
-      + '<div class="dko__hero-info"><h2 class="dko__name">' + esc(g.ten) + '</h2><p class="dko__place">' + esc(d.ten + ' ' + d.tag + ' · ' + g.h) + '</p><p class="dko__place">' + esc(place(st)) + '</p><p class="dko__place">' + TEN[st.pay] + ', dự kiến lắp xong ' + dmy(parse(st.date)) + '</p></div>'
-      + (o.pays ? '<div class="dko__big"><span class="dko__big-key">Đóng khi lắp xong</span><span class="dko__big-val">' + fmt(o.total) + '</span><span class="dko__big-sub">Cước ' + fmt(v) + '/tháng</span></div>' : '') + '</div>'
-      + '<h3 class="dko__h dko__h--gift">Khách hàng nhận được gì?</h3><ul class="dko__gifts">' + gifts(st, g).map(function (x) {
+      + '<div class="dko__sheet"><div class="dko__hero">' + (m.img ? '<figure class="dko__hero-pic"><img class="dko__hero-img" src="' + m.img + '" alt="' + esc(m.name) + ' FPT"></figure>' : '')
+      + '<div class="dko__hero-info"><h2 class="dko__name">' + esc(m.name) + '</h2>' + m.lines.map(function (t) { return '<p class="dko__place">' + esc(t) + '</p>'; }).join('') + '</div>'
+      + (m.pays ? '<div class="dko__big"><span class="dko__big-key">Đóng khi lắp xong</span><span class="dko__big-val">' + fmt(m.total) + '</span><span class="dko__big-sub">' + m.sub + '</span></div>' : '') + '</div>'
+      + '<h3 class="dko__h dko__h--gift">Khách hàng nhận được gì?</h3><ul class="dko__gifts">' + m.gifts.map(function (x) {
         return '<li class="dko__gift' + (x.g ? ' dko__gift--free' : '') + '">' + (x.i ? '<figure class="dko__gift-pic"><img class="dko__gift-img" src="' + x.i + '" alt="' + esc(x.n) + '"></figure>' : '') + '<span class="dko__gift-name">' + esc(x.n) + '</span><span class="dko__gift-desc">' + esc(x.d) + '</span>' + (x.u ? '<a class="dko__gift-link" href="' + x.u + '" target="_blank" rel="noopener" data-html2canvas-ignore>Xem chi tiết</a>' : '') + '</li>';
-      }).join('') + '<li class="dko__gift dko__gift--free"><span class="dko__gift-name">Ưu đãi, miễn phí</span><ul class="dko__perks">' + (k ? perk('Giảm ' + k.pt + '% cước ' + o.mt) : '') + (st.pay === 't12' ? perk('Tặng 1 tháng cước') : '') + perk('Miễn phí công lắp') + perk('Miễn phí 10m dây LAN đầu') + (sau ? perk('Không cần đặt cọc') : '') + '</ul></li></ul>'
-      + '<div class="dko__cols"><div class="dko__col"><h3 class="dko__h">Chi phí</h3><ul class="dko__rows">' + o.rows + '</ul></div>'
-      + (o.pays ? '<div class="dko__col"><h3 class="dko__h">Lịch đóng tiền</h3><ul class="dko__rows">' + o.pays.map(function (p) { return '<li class="dko__pay"><span class="dko__pay-text"><span class="dko__when">' + p[0] + '</span>' + p[1] + '</span><span class="dko__val">' + p[2] + '</span></li>'; }).join('') + '</ul></div>' : '') + '</div>'
-      + '<h3 class="dko__h">Điều cần biết</h3><ul class="dko__facts">'
-      + (k ? li('Ưu đãi giảm ' + k.pt + '% chỉ áp dụng cho cước ' + o.mt + ', sau đó cước về giá gốc ' + fmt(v) + '/tháng.') : '')
-      + li('Phí hoà mạng chỉ đóng 1 lần, không hoàn lại. <a class="dko__dev-link" href="/phi-lap-dat-mang-fpt" target="_blank" rel="noopener" data-html2canvas-ignore>Xem chi tiết</a>')
-      + li('Thiết bị Wi-Fi do FPT cho mượn, được đổi trong quá trình sử dụng và trả lại khi ngừng dùng.')
-      + li('Khi đăng ký cần CCCD của người đứng tên hợp đồng, địa chỉ trên CCCD cũ hay mới đều được.')
-      + li('Giá đã gồm VAT, áp dụng theo khu vực và chương trình tại thời điểm đăng ký. Hình thiết bị là hình minh hoạ.')
+      }).join('') + '<li class="dko__gift dko__gift--free"><span class="dko__gift-name">' + m.perkName + '</span><ul class="dko__perks">' + m.perks.map(function (t) { return '<li class="dko__perk">✓ ' + t + '</li>'; }).join('') + '</ul></li></ul>'
+      + '<div class="dko__cols"><div class="dko__col"><h3 class="dko__h">Chi phí</h3><ul class="dko__rows">' + m.rows + '</ul></div>'
+      + (m.pays ? '<div class="dko__col"><h3 class="dko__h">Lịch đóng tiền</h3><ul class="dko__rows">' + m.pays.map(function (p) { return '<li class="dko__pay"><span class="dko__pay-text"><span class="dko__when">' + p[0] + '</span>' + p[1] + '</span><span class="dko__val">' + p[2] + '</span></li>'; }).join('') + '</ul></div>' : '') + '</div>'
+      + '<h3 class="dko__h">Điều cần biết</h3><ul class="dko__facts">' + m.facts.map(li).join('')
       + '</ul><p class="dko__foot">Tư vấn, đăng ký: 0933 000 870 (gọi / Zalo) · fptwifishop.vn · Ngày ' + dmy(parse(today())) + '</p></div>'
       + '<div class="dko__links" data-html2canvas-ignore><a class="dko__link" href="tel:0933000870">Gọi 0933 000 870</a><a class="dko__link dko__link--zalo" href="https://zalo.me/0933000870" target="_blank" rel="nofollow noopener">Nhắn Zalo</a></div>');
+  }
+  function detail(root, st, g, v, o) {
+    var k = o.k, d = dong(g.d), some = function (l) { return l.filter(Boolean); };
+    sheet(root, st, {
+      title: 'Chi tiết chi phí lắp mạng FPT', name: g.ten, img: g.img, total: o.total, sub: 'Cước ' + fmt(v) + '/tháng', rows: o.rows, pays: o.pays, gifts: gifts(st, g), perkName: 'Ưu đãi, miễn phí',
+      lines: [d.ten + ' ' + d.tag + ' · ' + g.h, place(st), TEN[st.pay] + ', dự kiến lắp xong ' + dmy(parse(st.date))],
+      perks: some([k && 'Giảm ' + k.pt + '% cước ' + o.mt, st.pay === 't12' && 'Tặng 1 tháng cước', 'Miễn phí công lắp', 'Miễn phí 10m dây LAN đầu', st.pay === 'sau' && 'Không cần đặt cọc']),
+      facts: some([
+        k && 'Ưu đãi giảm ' + k.pt + '% chỉ áp dụng cho cước ' + o.mt + ', sau đó cước về giá gốc ' + fmt(v) + '/tháng.',
+        'Phí hoà mạng chỉ đóng 1 lần, không hoàn lại. <a class="dko__dev-link" href="/phi-lap-dat-mang-fpt" target="_blank" rel="noopener" data-html2canvas-ignore>Xem chi tiết</a>',
+        'Thiết bị Wi-Fi do FPT cho mượn, được đổi trong quá trình sử dụng và trả lại khi ngừng dùng.',
+        'Khi đăng ký cần CCCD của người đứng tên hợp đồng, địa chỉ trên CCCD cũ hay mới đều được.',
+        'Giá đã gồm VAT, áp dụng theo khu vực và chương trình tại thời điểm đăng ký. Hình thiết bị là hình minh hoạ.'])
+    });
+  }
+  function camModel(st) {
+    var C = D.cam, n = st.n[0] + st.n[1], sale = n >= 3 ? 3 * C.gia - C.gia3 : 0, total = n * C.gia - sale, on = parse(st.date);
+    var bill = new Date(on.getFullYear(), on.getMonth() + 1, 2), due = new Date(on.getFullYear(), on.getMonth() + 1, 12), max = n > 1;
+    var clouds = C.cloud.map(function (c) { return { id: c[0], ten: 'Gói ' + c[1] + (max ? ' Max' : ''), v: c[max ? 3 : 2], one: c[2] * n }; });
+    var cl = clouds.filter(function (c) { return c.id === st.cl; })[0], use = C.loai.map(function (x, i) { return { t: D.tb[x[0]], ten: x[2], n: st.n[i] }; }).filter(function (x) { return x.n; });
+    var list = use.map(function (x) { return x.n + ' ' + x.ten; }).join(' + ');
+    var rows = use.map(function (x) { return row(x.n + ' ' + x.ten + ' × ' + fmt(C.gia), fmt(x.n * C.gia)); }).join('')
+      + (sale ? row('Ưu đãi mua 3 camera', '-' + fmt(sale), 'good') : '') + row('Đóng khi lắp xong', fmt(total), 'total')
+      + row(cl.ten + ', lưu video ' + cl.id + ' ngày', fmt(cl.v) + '/tháng') + row('Phí lắp đặt', 'Báo khi tư vấn')
+      + (st.use === 'chua' ? row('Cước và phí hoà mạng Internet', 'Tính riêng') : '');
+    var pays = [['Ngày lắp xong (' + dmy(on) + ')', 'Tiền ' + n + ' camera. Chưa đóng cước Cloud.', fmt(total)],
+      ['Trước ngày 12 hằng tháng', 'Cước Cloud trả sau, gộp chung vào cước Internet hằng tháng.', fmt(cl.v) + '/tháng'],
+      ['Nếu Internet đã trả trước, còn hạn', 'Cước Cloud đóng theo từng tháng. Kỳ đầu ra hoá đơn ngày ' + dmy(bill) + ', đóng trước ngày ' + dmy(due) + '.', fmt(cl.v) + '/tháng']];
+    return { n: n, total: total, clouds: clouds, cl: cl, max: max, list: list, rows: rows, pays: pays, use: use };
+  }
+  function camSheet(root, st, m) {
+    sheet(root, st, {
+      title: 'Chi tiết chi phí camera FPT', name: m.n + ' Camera', img: '', total: m.total, sub: 'Cloud ' + fmt(m.cl.v) + '/tháng', rows: m.rows, pays: m.pays, perkName: 'Quyền lợi',
+      lines: [m.list, place(st), 'Dự kiến lắp xong ' + dmy(parse(st.date))],
+      gifts: m.use.map(function (x) { return { n: x.n + ' ' + x.ten, d: x.t[1], i: x.t[3], u: x.t[4] }; }).concat([{ n: m.cl.ten, d: 'Lưu video ' + m.cl.id + ' ngày trên Cloud FPT' + (m.max ? ', dùng chung cho tất cả camera' : ''), i: '', u: '/goi-an-tam-fpt-camera' }]),
+      perks: ['Xem trên điện thoại bằng app FPT Life', 'Cloud đặt tại Việt Nam', 'Bảo hành 1 đổi 1 trọn đời khi duy trì Gói An Tâm'],
+      facts: [
+        st.use === 'chua' ? 'Giá này áp dụng khi đăng ký mạng FPT kèm camera. Cước và phí hoà mạng Internet tính riêng theo gói mạng.' : 'Giá này dành cho khách đang dùng mạng FPT.',
+        'Camera chỉ lưu đoạn video có chuyển động.',
+        'Phí lắp đặt theo khu vực, chưa gồm trong số tiền trên. Nhân viên FPT báo khi tư vấn.',
+        'Giá áp dụng tại thời điểm đăng ký. Nhân viên FPT gọi lại xác nhận trước khi lắp.']
+    });
+  }
+  function mode(root, cam) {
+    ['.dko-net', '.dko-wifi-note', '.dko-net-note'].forEach(function (c) { show(q(root, c), !cam); });
+    show(q(root, '.dko-camera'), cam);
+  }
+  function renderCam(root, st) {
+    var C = D.cam, m = camModel(st), pic = q(root, '.dko__img'), img = m.use[0].t[3];
+    show(q(root, '.dko__hint'), false);
+    html(q(root, '.dko-use-list'), opts([['co', 'Đang dùng mạng FPT'], ['chua', 'Chưa dùng mạng FPT']], 'dko__opt', 'mang', st.use));
+    show(q(root, '.dko__ask'), st.use === 'chua');
+    html(q(root, '.dko-qty-list'), C.loai.map(function (x, i) {
+      var b = function (d, t, off) { return '<button type="button" class="dko__step-btn" data-sl="' + i + d + '" aria-label="' + (d === '+' ? 'Thêm ' : 'Bớt ') + x[2] + '"' + (off ? ' disabled' : '') + '>' + t + '</button>'; };
+      return '<div class="dko__qty"><span class="dko__qty-text"><span class="dko__ver-name">' + x[2] + '</span>' + x[3] + '</span>' + b('-', '−', !st.n[i] || m.n < 2) + '<span class="dko__qty-num">' + st.n[i] + '</span>' + b('+', '+', m.n >= C.max) + '</div>';
+    }).join(''));
+    html(q(root, '.dko-cloud-list'), opts(m.clouds.map(function (c) {
+      return [c.id, '<span class="dko__ver-name">' + c.ten + '</span><span class="dko__ver-fit">Lưu ' + c.id + ' ngày' + (m.max ? ', chung cho ' + m.n + ' camera' : '') + '</span><span class="dko__ver-price">' + fmt(c.v) + '/tháng</span>'];
+    }), 'dko__ver', 'cloud', st.cl));
+    q(root, '.dko__name').textContent = m.n + ' Camera FPT';
+    q(root, '.dko__place').textContent = m.list + '. ' + place(st);
+    show(q(root, '.dko__pic'), true);
+    if (pic.getAttribute('src') !== img) { pic.setAttribute('src', img); }
+    pic.setAttribute('alt', m.use[0].ten + ' FPT');
+    html(q(root, '.dko__rows'), m.rows);
+    html(q(root, '.dko__steps'), m.pays.map(function (p, i) { return step(p[0], i ? p[1] + ' ' + p[2] + '.' : 'Đóng ' + p[2] + '. Chưa đóng cước Cloud.'); }).join(''));
+    show(q(root, '.dko-when'), true); show(q(root, '.dko__more'), true);
+    if (!isEdit(root)) { q(root, '.dko__more').setAttribute('href', link(root, st, true)); }
+    html(q(root, '.dko__devs'), m.use.map(function (x) { return [x.n + ' ' + x.ten, x.t[1], x.t[4]]; }).concat([[m.cl.ten, 'Lưu video ' + m.cl.id + ' ngày', '/goi-an-tam-fpt-camera']]).map(function (x) {
+      return '<li class="dko__dev"><span class="dko__dev-name">' + esc(x[0]) + '</span><a class="dko__dev-link" href="' + x[2] + '">' + esc(x[1]) + '</a></li>';
+    }).join(''));
+    st.sum = 'Đăng ký online | Camera: ' + m.list + ' | ' + m.cl.ten + ' ' + fmt(m.cl.v) + '/tháng | Tiền camera: ' + fmt(m.total) + ' | ' + (st.use === 'chua' ? 'CHƯA dùng mạng FPT, cần tư vấn gói mạng' : 'Đang dùng mạng FPT') + ' | Ngày dự kiến lắp: ' + dmy(parse(st.date));
+    form(root, st);
+    if (st.full) { camSheet(root, st, m); }
   }
   function loadShot(i) {
     if (window.html2canvas) { return Promise.resolve(window.html2canvas); }
@@ -164,7 +232,7 @@ __CHUNG__
     if (had) { shareShot(had, b, say); return; }
     b.disabled = true; b.textContent = 'Đang tạo ảnh...'; say('');
     shot(root).then(function (blob) {
-      var full = 'chi-phi-' + slug(st.ma) + '-' + (st.ws || prov(st)[0]) + '.jpg', f = null, u;
+      var full = 'chi-phi-' + (st.d === 'cam' ? 'camera' : slug(st.ma)) + '-' + (st.ws || prov(st)[0]) + '.jpg', f = null, u;
       b.textContent = name;
       if (ios) {
         try { f = new File([blob], full, { type: blob.type }); if (!navigator.canShare || !navigator.canShare({ files: [f] })) { f = null; } } catch (e) { f = null; }
@@ -194,14 +262,16 @@ __CHUNG__
     return list.map(function (o) { return '<button type="button" class="' + cls + (o[0] === cur ? ' ' + cls + '--js-on' : '') + '" data-' + attr + '="' + esc(o[0]) + '" aria-pressed="' + (o[0] === cur) + '">' + o[1] + '</button>'; }).join('');
   }
   function render(root, st) {
-    fix(st);
-    var g = find(st.ma), v = price(st, g), p = prov(st);
-    html(q(root, '.dko__tabs'), opts(D.dong.filter(function (d) { return sold(st, d.id).length; }).map(function (d) { return [d.id, esc(d.ten) + '<span class="dko__tab-tag' + (d.id === st.d ? ' dko__tab-tag--js-on' : '') + '">' + esc(d.tag) + '</span>']; }), 'dko__tab', 'dong', st.d));
+    var isCam = st.d === 'cam', p = prov(st);
+    if (!isCam) { fix(st); }
+    mode(root, isCam);
+    html(q(root, '.dko__tabs'), opts(D.dong.filter(function (d) { return sold(st, d.id).length; }).concat([{ id: 'cam', ten: 'Camera', tag: 'Play 4, IQ4S' }]).map(function (d) { return [d.id, esc(d.ten) + '<span class="dko__tab-tag' + (d.id === st.d ? ' dko__tab-tag--js-on' : '') + '">' + esc(d.tag) + '</span>']; }), 'dko__tab', 'dong', st.d));
     q(root, '.dko-cur-prov').textContent = p[1];
     q(root, '.dko-cur-ward').textContent = st.ward || 'Chọn phường / xã';
     html(q(root, '.dko__regions'), opts(p[3].map(function (r, i) { return [String(i), esc(r[0])]; }), 'dko__opt', 'vung', String(st.r)));
     show(q(root, '.dko__regions'), p[3].length > 1);
-    var hint = q(root, '.dko__hint'), many = codesOf(st).length > 1;
+    if (isCam) { renderCam(root, st); return; }
+    var g = find(st.ma), v = price(st, g), hint = q(root, '.dko__hint'), many = codesOf(st).length > 1;
     hint.textContent = !st.g ? 'Khu vực này có nhiều mức giá. Anh/chị chọn phường / xã để xem đúng giá.' : 'Giá dưới đây là giá phổ biến của khu vực. Anh/chị chọn phường / xã để xem đúng giá.';
     show(hint, !st.ward && (many || !st.g));
     var sv = Object.keys(D.dv).filter(function (s) { return sold(st, st.d, s).length; });
@@ -324,7 +394,7 @@ __CHUNG__
   function start(root) {
     if (S.has(root)) { return; }
     var min = parse(today()), d1 = new Date(min.getFullYear(), min.getMonth(), min.getDate() + 1), dt = q(root, '.dko__date');
-    var st = { d: 'sky', s: 'net', ma: 'SKY', pay: 'sau', date: iso(d1), wards: null };
+    var st = { d: 'sky', s: 'net', ma: 'SKY', pay: 'sau', n: [1, 0], cl: '7', use: 'co', date: iso(d1), wards: null };
     shut(root);
     setProv(root, st, 0, -1);
     dt.min = iso(min);
@@ -334,7 +404,11 @@ __CHUNG__
       if (b && b.classList.contains('dko__act--save')) { saveShot(root, st, b); return; }
       if (b && root.contains(b)) {
         var a = function (n) { return b.getAttribute('data-' + n); };
-        if (a('dong')) { st.d = a('dong'); st.s = ''; st.ma = ''; }
+        if (a('dong') === 'cam') { st.d = 'cam'; }
+        else if (a('dong')) { st.d = a('dong'); st.s = ''; st.ma = ''; }
+        else if (a('mang')) { st.use = a('mang'); }
+        else if (a('cloud')) { st.cl = a('cloud'); }
+        else if (a('sl')) { st.n[+a('sl').charAt(0)] += a('sl').charAt(1) === '+' ? 1 : -1; }
         else if (a('vung')) { setRegion(st, +a('vung')); }
         else if (a('dv')) { st.s = a('dv'); }
         else if (a('goi')) { st.ma = a('goi'); }
@@ -342,7 +416,7 @@ __CHUNG__
         else if (a('km')) { st.nokm = a('km') === '0'; }
         else if (a('cam')) { st.cam = a('cam') === '1'; }
         else { return; }
-        var c = b.className.split(' ')[0], keys = ['dong', 'vung', 'dv', 'goi', 'tra', 'km', 'cam'].filter(a)[0], val = a(keys);
+        var c = b.className.split(' ')[0], keys = ['dong', 'vung', 'dv', 'goi', 'tra', 'km', 'cam', 'mang', 'cloud', 'sl'].filter(a)[0], val = a(keys);
         render(root, st); save(root, st);
         root.querySelectorAll('.' + c + '[data-' + keys + ']').forEach(function (x) { if (x.getAttribute('data-' + keys) === val) { x.focus({ preventScroll: true }); } });
         return;
@@ -406,6 +480,11 @@ __CHUNG__
     if (TEN[u.get('tra')]) { st.pay = u.get('tra'); }
     st.nokm = u.get('km') === '0';
     st.cam = u.get('cam') === '1';
+    if (u.get('goi') === 'camera') {
+      var num = function (k) { return Math.min(Math.max(parseInt(u.get(k), 10) || 0, 0), D.cam.max); }, n1 = num('p4'), n2 = Math.min(num('iq4s'), D.cam.max - n1);
+      st.d = 'cam'; st.n = n1 + n2 ? [n1, n2] : [1, 0]; st.use = u.get('mang') === 'chua' ? 'chua' : 'co';
+      if (D.cam.cloud.some(function (c) { return c[0] === u.get('cloud'); })) { st.cl = u.get('cloud'); }
+    }
     var day = parse(u.get('ngay'));
     if (day && iso(day) >= dt.min) { st.date = iso(day); dt.value = st.date; }
     st.full = u.get('xem') === 'chi-tiet' && !isEdit(root);
