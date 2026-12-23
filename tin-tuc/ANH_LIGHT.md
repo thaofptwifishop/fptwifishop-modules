@@ -79,3 +79,8 @@ Hình minh hoạ nhà ống Việt Nam 3 tầng cắt dọc nhìn thấy bên tr
 Ảnh: /Files/224/bang-huong-dan-xu-ly-wifi-cham.jpg · Hợp với: Ảnh chia sẻ Zalo, Facebook
 
 Bảng thông tin nền trắng, chữ xanh đậm, kẻ ô rõ ràng, 2 cột và đúng 4 hàng nội dung, chữ to dễ đọc trên điện thoại, chừa lề trắng 6% quanh bảng. Tiêu đề trên cùng: "WiFi chậm: nên làm gì?". Đầu cột nền cam chữ trắng: "Dấu hiệu" | "Nên làm". Hàng 1: "Chậm vào buổi tối" | "Chuyển sang sóng 5GHz". Hàng 2: "Đèn LOS nháy đỏ" | "Gọi 1900 6600, bấm phím 2". Hàng 3: "Yếu ở tầng trên" | "Gắn thêm Mesh WiFi". Hàng 4: "Treo sau nhiều ngày" | "Rút nguồn 30 giây rồi cắm lại". Chép đúng từng chữ, đúng dấu tiếng Việt. Không thêm chữ khác, không logo.
+
+### Modem thật + thao tác rút nguồn (dây khuất sau máy)
+Ảnh: /Files/224/modem-trang-rut-phich-cam.jpg · Hợp với: bài xử lý lỗi, khởi động lại modem · `mau: /Files/224/Modemaccesspoint/modem-fpt-ax3000gz-v3.webp` · chữ nhỏ cạnh đèn, mã QR có thể sai → không dùng để chỉ tên đèn
+
+Ảnh chụp thật, ánh sáng ban ngày. Dùng đúng chiếc modem trong ảnh đính kèm, giữ nguyên hình dáng, màu trắng, hai ăng-ten xoè hai bên và chữ trên mặt máy, không vẽ thêm hay sửa chi tiết. Modem dựng đứng trên kệ tivi gỗ trong phòng khách nhà Việt Nam, nhìn chính diện mặt trước. Ở bên phải, một bàn tay đang rút phích cắm nguồn màu đen khỏi ổ điện trên tường. Sợi dây nguồn đi khuất ra phía sau lưng modem, không thấy chỗ cắm vào máy, không có dây nào cắm vào cạnh hông hay mặt trước modem. Hậu cảnh gọn, hơi mờ. Không thêm chữ nào ngoài chữ có sẵn trên modem, không biểu tượng.
