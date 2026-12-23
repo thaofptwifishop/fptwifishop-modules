@@ -74,6 +74,7 @@ Gắn thư mục Mac: "viet bai tin tuc" (lưu bản HTML mỗi bài + file tả
 - Khoảng 12/01/2027 so Search Console 3 trang trên.
 - Sự thật (Thao 22/12): combo KHÔNG còn tặng FPT Play Box; lắp mới thêm box 550.000đ, khách đang dùng 660.000đ; gói F1, F2 trả trước từ 3 tháng.
 - ✅ 23/12 Viết lại /kiem-tra-ha-tang-fpt-chung-cu (id 315595, từ khoá "lắp mạng FPT chung cư", 1 ảnh trong bài + ảnh đại diện mới; HTML cũ: Mac `tam/gop-23-12/`). Sự thật chung cư: data/chung.json `chung_cu_chi_tiet`. Khoảng 13/01/2027 so Search Console trước/sau.
+- ĐANG LÀM (23/12, chờ Thao duyệt dàn ý): viết lại /danh-sach-diem-giao-dich-fpt-telecom-toan-quoc-moi-nhat-2025. Nguồn chuẩn: trang phòng giao dịch fpt.vn (302 điểm, địa chỉ phường mới, có giờ mở cửa), đã lưu Mac `tam/phong-giao-dich-fpt-vn-23-12.json`; HTML cũ Mac `tam/gop-23-12/`. Đề xuất: danh sách gập theo 34 tỉnh, gộp 301 /fpt-telecom-gan-day-…, giữ và sửa /danh-sach-diem-giao-dich-tai-binh-duong (fpt.vn có 7 điểm, giờ và địa chỉ Tân Uyên, Bến Cát lệch).
 - Đề tài còn trống: modem G97RG6M, AC1000C, G97RG3 (chưa có bài).
 
 ## Đề tài chờ chọn (từ truy vấn khách cũ ở Ads)
