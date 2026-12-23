@@ -22,7 +22,7 @@ Mở chat mới: gắn đúng thư mục ở cột "Gắn", dán câu mở chat.
 - [ ] Tin tức: khuyen-mai-fpt-giam-30-cuoc-3-thang-dau-den-31012027 (giữ link), goi-cuoc-fpt-uu-dai-lap-wifi-nhanh-gia-re, wifi-fpt-gia-bao-nhieu
 - [ ] /bao-gia-internet-fpt: dòng "Cước 3 tháng đầu (giảm 30%)"
 - [ ] Google Ads: kiểm mẫu quảng cáo + tài sản khuyến mãi (chưa mở xem)
-- [x] /dang-ky-online: xong 23/12. Chờ Thao: Combo Sky F1 có giảm 30% không; trả trước 3, 6 tháng có giảm không; trả trước 3 tháng có áp dụng mọi gói không
+- [x] /dang-ky-online: xong 23/12. Chờ Thao kiểm tra: Combo Sky F1 có giảm 30% không (có → thêm vào `data/km-ftel30.json`)
 
 ## Quy tắc chung
 - Cần dùng nút/trang quản trị nào của Light: đọc `CONG_CU_LIGHT.md`, không dò lại bảng công cụ.

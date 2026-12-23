@@ -25,7 +25,7 @@
    "ten": "Mừng FPT 30 năm: giảm 30% cước 3 tháng đầu (Combo) hoặc tặng 30K FGold",
    "tu": "2026-12-01",
    "den": "2027-01-31",
-   "thang_duoc_giam": "Thao 23/12/2026: chỉ giảm cước các tháng 11, 12, 1. Đăng ký tháng 11 giảm đủ 3 tháng; tháng 12 giảm 2 tháng (12, 1); tháng 1 giảm 1 tháng (1)",
+   "thang_duoc_giam": "Thao 23/12/2026: chỉ giảm cước các tháng 11, 12, 1. Đăng ký tháng 11 giảm đủ 3 tháng; tháng 12 giảm 2 tháng (12, 1); tháng 1 giảm 1 tháng (1). Trả trước 3, 6 tháng cũng được giảm; 12 tháng không (đã có quà)",
    "dau_hieu": "giảm\\s*30\\s*%|30\\s*%\\s*cước|FTEL\\s*30|FPT\\s*30\\s*năm|30K\\s*FGold",
    "noi_dung": [
     "tin-tuc/bai/khuyen-mai-fpt-giam-30-cuoc-3-thang-dau-den-31012027.html (/khuyen-mai-fpt-giam-30-cuoc-3-thang-dau-den-31012027)",
@@ -58,7 +58,7 @@
  ],
  "modem": "AX3000CV2",
  "chung_cu": "trả trước 6 tháng",
- "goi_f1_f2": "Thao 22/12/2026: gói F1, F2 trả trước từ 3 tháng (không bắt buộc 6 tháng)",
+ "goi_f1_f2": "Thao 22/12/2026: gói F1, F2 trả trước từ 3 tháng (không bắt buộc 6 tháng); 23/12: trả trước 3 tháng áp dụng cho F1, F2 nếu phường đó có bán gói",
  "cccd": "địa chỉ cũ hay mới đều được",
  "khach_dang_dung": {
   "tong_dai": "1900 6600",
