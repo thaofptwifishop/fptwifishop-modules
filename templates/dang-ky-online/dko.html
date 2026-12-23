@@ -53,7 +53,7 @@
 </div>
 </div>
 <div class="dko__detail dko__off--js"></div>
-<div class="dko__own"><button type="button" class="dko__own-btn">Đã đăng ký kéo xong</button></div>
+<div class="dko__own"><button type="button" class="dko__own-btn">Đã đăng ký kéo xong</button><button type="button" class="dko__own-btn dko-old-btn">Khách cũ</button></div>
 </div>
 <div class="dko__pop"><div class="dko__pop-box" role="dialog" aria-modal="true" aria-label="Khách đã kéo xong">
 <button type="button" class="dko__pop-close" aria-label="Đóng">×</button>
@@ -62,7 +62,9 @@
 <div class="dko__field"><input class="dko__input dko-own-name" type="text" placeholder="Tên khách hàng *" aria-label="Tên khách hàng" autocomplete="off" maxlength="60"><p class="dko__err allowedit">Vui lòng nhập tên khách hàng.</p></div>
 <div class="dko__field"><input class="dko__input dko-own-code" type="text" placeholder="Số hợp đồng *" aria-label="Số hợp đồng" autocomplete="off" autocapitalize="characters" spellcheck="false" maxlength="20"><p class="dko__err allowedit">Số hợp đồng chưa đúng (chữ và số, từ 5 ký tự).</p></div>
 <div class="dko__field"><input class="dko__input dko-own-phone" type="tel" inputmode="tel" placeholder="Số điện thoại *" aria-label="Số điện thoại khách" autocomplete="off" maxlength="16"><p class="dko__err allowedit">Số điện thoại chưa đúng (10 số, bắt đầu bằng 0).</p></div>
-<div class="dko__field"><p class="dko__pop-label allowedit">Ngày lắp xong</p><input class="dko__input dko-own-date" type="date" aria-label="Ngày lắp xong"><p class="dko__err allowedit">Ngày lắp xong chưa đúng.</p></div>
+<div class="dko__field dko-f-old"><input class="dko__input dko-old-fee" type="text" inputmode="numeric" placeholder="Tiền cước hằng tháng, ví dụ 239.000" aria-label="Tiền cước hằng tháng" autocomplete="off" maxlength="14"><p class="dko__err allowedit">Tiền cước chưa đúng.</p></div>
+<div class="dko__field dko-f-old"><p class="dko__pop-label allowedit">Ngày thanh toán (sửa được, ví dụ: Đã trả trước đến 23/03/2027)</p><input class="dko__input dko-old-due" type="text" value="Trước ngày 12 hằng tháng" aria-label="Ngày thanh toán" autocomplete="off" maxlength="50"></div>
+<div class="dko__field dko-f-new"><p class="dko__pop-label allowedit">Ngày lắp xong</p><input class="dko__input dko-own-date" type="date" aria-label="Ngày lắp xong"><p class="dko__err allowedit">Ngày lắp xong chưa đúng.</p></div>
 <button type="button" class="dko__pop-go">Tiếp tục</button>
 <p class="dko__sub allowedit">Thông tin chỉ hiện trên máy này, không gửi đi và không lưu lại.</p>
 </div></div>
