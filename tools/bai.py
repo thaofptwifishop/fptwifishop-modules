@@ -260,7 +260,7 @@ def anh(txt):
         sys.exit('prompt qua ngan, Light se tu bia. Mau: tin-tuc/ANH_LIGHT.md')
     if re.search(r'\d{2,3}[.,]\d{3}\s*đ|giảm\s*\d+\s*%', p, re.I):
         sys.exit('khong dua gia / khuyen mai vao anh (gia doi thi anh sai)')
-    if not re.search(r'chỉ có đúng|không (có )?chữ', p, re.I):
+    if not re.search(r'chỉ có đúng|không (có |thêm )?chữ', p, re.I):
         sys.exit('ghi ro: "Khong chu trong anh" hoac "Chi co dung N dong chu: ..."')
     sha = run('git', 'rev-parse', 'origin/main').stdout.strip()
     o = {'khung': khung}
