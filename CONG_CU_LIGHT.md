@@ -51,6 +51,7 @@ Trạng thái: ✅ đã thử · 👁 mới đọc giao diện, chưa chạy · 
 | ❌ `/Light1SetUp/GeneralSetUp` | Affiliate, email form, tin đăng – không liên quan làm trang |
 
 ## Sitemap + noindex (✅ 15/12)
+- **✅ 23/12: Search Console chỉ có `sitemap.xml` (811); `sitemap-thang-12.xml` (863) chưa từng được gửi.** Đã gộp 108 trang chỉ có ở 863 vào 811 → 811 đủ 408 trang, có cả /bao-gia-internet-fpt (trước bị sót ở cả hai). Từ nay trang/bài MỚI luôn thêm vào **811**; gỡ trang thì gỡ ở cả hai. Bản cũ: localStorage `__smBak_811_23_12_gop`, `__smBak_863_23_12_baogia`. `lastmod` Light tự ghi khi lưu bài, không cần sửa tay. robots.txt chưa có dòng `Sitemap:` (chưa thấy chỗ sửa trong Light).
 - Thêm/gỡ trang: `/Light1Sitemap/AddPageToSitemap?sitemapID=<811|863>&categoryID=0` hiện đủ trang đang có → bấm `.mn1AddPageToSitemapBtn` ở dòng của trang → kiểm `.mn1StringPageID` (danh sách "landing-<id>,productlist-<id>") mất/thêm đúng trang → LƯU (`.mn1SaveAddPageToSitemap`). Nút LƯU hiện `confirm` "Bạn có muốn lưu toàn bộ thay đổi?" mà trình duyệt app tự đóng → không ghi gì; gán `window.confirm` trả true đúng cho câu này trước khi bấm, rồi tải lại trang đếm lại (23/12). Trang chủ có nút riêng `.mn1AddHomePageToSitemap` (ghi ngay).
 - Đợt 3 (17/12): gỡ 5 trang nhóm phí lắp đặt đã 301 (811: 5 trang, 863: 3 trang).
 - Noindex: `/Light1Category/ManageCategory?type=landing&name=<tên>` (danh mục sản phẩm: type=productlist) → Sửa → `#Robots` = noindex,follow → Cập nhật. Đổi xong so lại title: tên có `<br>` cuối thì Light chèn chữ "<br>" vào title (gặp ở backup-2, đã sửa).
