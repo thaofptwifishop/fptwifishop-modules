@@ -492,7 +492,7 @@
   function feeOf(v) { var n = +String(v).replace(/\D/g, ''); return n && n < 10000 ? n * 1000 : n; }
   function oldText(o) {
     return ['Chào anh/chị ' + o.name + ', em gửi anh/chị thông tin hợp đồng mạng FPT:', '- Số hợp đồng: ' + o.code, '- Số điện thoại: ' + o.phone].concat(o.fee ? ['- Tiền cước hằng tháng: ' + fmt(o.fee)] : [], o.due ? ['- Thanh toán: ' + o.due] : [],
-      ['Cần bảo trì, sửa chữa anh/chị nhắn thẳng Zalo 0933 000 870 kèm số hợp đồng. Khi gấp gọi 1900 6600, bấm phím 2.', 'Bạn bè, người thân cần lắp mạng FPT, anh/chị giới thiệu giúp em số này nhé. Cảm ơn anh/chị!']).join('\n');
+      ['Cần bảo trì, sửa chữa anh/chị nhắn thẳng Zalo 0933 000 870 kèm số hợp đồng. Khi gấp gọi 1900 6600, bấm phím 2.', 'QUÀ GIỚI THIỆU: bạn bè, người thân của anh/chị lắp mới xong, em tặng ngay anh/chị 1 tháng cước sử dụng, tính theo gói cao hơn trong 2 gói, tối đa 500.000đ (chuyển khoản, tiền mặt hoặc đóng cước thay). Quà em tặng riêng, không phải chương trình của FPT. Cảm ơn anh/chị!']).join('\n');
   }
   function oldCard(root, st) {
     var o = st.kc, box = q(root, '.dko__detail'), r = function (k, v) { return '<p class="dko__mini-row"><span class="dko__mini-key">' + k + '</span><span class="dko__mini-val">' + v + '</span></p>'; };
@@ -503,7 +503,7 @@
       + '<div class="dko__mini dko__mini--view" data-hj-suppress data-clarity-mask="True"><p class="dko__mini-hi">Khách hàng</p><p class="dko__mini-plan">' + esc(o.name) + '</p>'
       + '<div class="dko__mini-box">' + r('Số hợp đồng', esc(o.code)) + r('Số điện thoại', esc(o.phone)) + (o.fee ? r('Cước hằng tháng', fmt(o.fee)) : '') + (o.due ? '<p class="dko__mini-due">Thanh toán: ' + esc(o.due.charAt(0).toLowerCase() + o.due.slice(1)) + '</p>' : '') + '</div>'
       + '<div class="dko__mini-call"><figure class="dko__mini-qr"><img class="dko__qr-img" src="' + QR + '" alt="Mã QR Zalo 0933 000 870"></figure><div class="dko__mini-text">Mạng hư, cần hỗ trợ<br>nhắn thẳng Zalo<span class="dko__mini-tel">0933 000 870</span><span class="dko__mini-more">Khi gấp gọi 1900 6600, bấm phím 2</span></div></div>'
-      + '<p class="dko__mini-gift">Bạn bè, người thân cần lắp mạng FPT<br>nhắn Zalo 0933 000 870</p></div>');
+      + '<p class="dko__mini-gift">Giới thiệu bạn bè, người thân lắp mạng<br>tặng anh/chị 1 tháng cước sử dụng<span class="dko__mini-sub">Tính theo gói cao hơn trong 2 gói, tối đa 500.000đ</span><span class="dko__mini-note">Tặng khi bạn bè lắp mới xong. Quà riêng của tư vấn viên, không phải của FPT</span></p></div>');
     q(box, '.dko__mini').style.zoom = Math.min(0.6, box.clientWidth / q(box, '.dko__mini').offsetWidth);
   }
   function popOld(root, on) {
