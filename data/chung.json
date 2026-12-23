@@ -115,7 +115,7 @@
   "_nguon": "fptwifishop.vn/lap-dat-fpt-play, lấy 08/12/2026 (giá app FPT Play không kèm Internet, toàn quốc; Camera trả sau = phần cước cộng thêm/tháng, Thao 08/12). Dùng {GIA:<MÃ>@chung}",
   "V.VIP 1": 130000,
   "V.VIP 2": 160000,
-  "FPT Play Box": 550000,
+  "Dây LAN 1 mét": 11000, "FPT Play Box": 550000,
   "FPT Play Box lắp thêm": 660000,
   "_nguon_box": "Thao 22/12/2026: đăng ký combo KHÔNG còn tặng FPT Play Box. Lắp mới thêm box 550.000đ; khách đang dùng lắp thêm box 660.000đ",
   "Camera trả sau": 10000,
@@ -148,8 +148,8 @@
    "ly_do": "Thao 08/12/2026: giữ nguyên câu ưu đãi camera trên /lap-dat-fpt-play"
   }
  ],
- "camera_ban_le": "Thao 23/12/2026: khách đang dùng mạng FPT hoặc lắp mạng mới kèm camera (Play 4, IQ4S): 1 camera 400.000đ, 2 camera 800.000đ, 3 camera 1.000.000đ; trang sản phẩm vẫn ghi 500.000đ. Khách CHƯA dùng mạng FPT: hiện không bán camera, hướng đăng ký mạng (doanh nghiệp vẫn bán, làm sau). Phí lắp đặt: nhân viên báo. Cloud trả sau, gộp cước Internet hằng tháng; Internet đã trả trước còn hạn thì Cloud đóng từng tháng, hoá đơn ngày 2 tháng kế tiếp, đóng trước ngày 12",
- "camera_bao_hanh": "1 đổi 1 trọn đời khi duy trì Gói An Tâm (lỗi phần cứng, đổi cùng hoặc tương đương) — trang /fpt-camera 08/12/2026",
+ "camera_ban_le": "Thao 23/12/2026: khách đang dùng mạng FPT hoặc lắp mạng mới kèm camera (Play 4, IQ4S): 1 camera 400.000đ, 2 camera 800.000đ, 3 camera 1.000.000đ; trang sản phẩm vẫn ghi 500.000đ. Khách CHƯA dùng mạng FPT: hiện không bán camera, hướng đăng ký mạng (doanh nghiệp vẫn bán, làm sau). Phí lắp đặt miễn phí; mỗi camera miễn phí 5m dây LAN (3 camera = 15m), mua thêm 11.000đ/mét; giá đã gồm VAT. Cloud trả sau, gộp cước Internet hằng tháng; Internet đã trả trước còn hạn thì Cloud đóng từng tháng, hoá đơn ngày 2 tháng kế tiếp, đóng trước ngày 12",
+ "camera_bao_hanh": "Thao 23/12/2026: 24 tháng (thay câu 1 đổi 1 trọn đời cũ). Hết hạn: mua camera mới theo chính sách chăm sóc khách hàng tại thời điểm đó, thường rẻ hơn mua mới",
  "giai_fpt_play": [
   {
    "ten": "Ngoại hạng Anh",
