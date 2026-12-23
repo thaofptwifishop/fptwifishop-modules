@@ -243,7 +243,6 @@ def phong_giao_dich(arg):
     ul = lambda v: '<ul style="margin:0;padding:0;">' + ''.join(li(x) for x in v) + '</ul>'
     if arg.strip() != 'all':
         v = [x for t in d['tinh'] for x in t['diem'] if x['tinh_cu'] == arg.strip()]
-        v += [x for x in d.get('bo_sung', []) if x['tinh_cu'] == arg.strip()]
         if not v:
             raise ValueError('khong co tinh cu nay')
         return '<!--wf7-->' + ul(v) + '<!--/wf7-->'
