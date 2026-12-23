@@ -26,6 +26,7 @@ Mở chat mới: gắn đúng thư mục ở cột "Gắn", dán câu mở chat.
   - [ ] Combo Sky F1 có giảm 30% không (có → thêm vào `data/km-ftel30.json`; trả trước 3 tháng khi đó mới hiện nút giảm)
   - [ ] Trả trước 6 tháng lắp giữa tháng 12: giảm 30% trọn cước tháng 12 hay chỉ những ngày dùng (trang đang tính trọn tháng)
   - [ ] Trả sau không áp dụng F1, F2, F3 (Thao 23/12): /bao-gia-internet-fpt và các trang khác còn cho trả sau → sửa
+  - [ ] Combo Sky F1 KHÔNG tặng camera kể cả trả trước 12 tháng (Thao 23/12): đã sửa /dang-ky-online; còn /bao-gia-internet-fpt (sinh lại + dán) và thẻ gói `templates/tinh/cards.json` (đang ghi "Nhận Camera AI + Cloud 12T miễn phí") ở trang chủ, /lap-mang-fpt, 34 tỉnh. Hỏi Thao: Sky F1, F2, F3, Meta F1 có tặng không
   - [ ] SpeedX1 F1 và Triple Giga F1 có được trả trước 3 tháng không (trang đang cho)
   - [ ] Đổi "Truyền hình FPT Play V.VIP" → "App xem truyền hình FPT Play gói V.VIP" ở nút dịch vụ, gói Triple, /bao-gia-internet-fpt không
   - [ ] /bao-gia-internet-fpt: có thêm nút không giảm 30% + trả trước 3 tháng không

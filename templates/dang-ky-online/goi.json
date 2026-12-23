@@ -18,7 +18,7 @@
   {"ma": "SKY F2", "d": "sky", "s": "net", "v": "Bản F2", "h": "Nhà 1 trệt 2 lầu", "tb": ["M6", "MESH2"], "cam": 1},
   {"ma": "SKY F3", "d": "sky", "s": "net", "v": "Bản F3", "h": "Nhà 1 trệt 3 lầu", "tb": ["M6", "MESH3"], "cam": 1},
   {"ma": "COMBO SKY V.VIP", "d": "sky", "s": "tv", "v": "Gói thường", "h": "Nhà trệt (không có lầu)", "tb": ["M6", "VVIP"], "cam": 1},
-  {"ma": "COMBO SKY F1 V.VIP", "d": "sky", "s": "tv", "v": "Bản F1", "h": "Nhà 1 trệt 1 lầu", "tb": ["M6", "MESH1", "VVIP"], "cam": 1},
+  {"ma": "COMBO SKY F1 V.VIP", "d": "sky", "s": "tv", "v": "Bản F1", "h": "Nhà 1 trệt 1 lầu", "tb": ["M6", "MESH1", "VVIP"]},
   {"ma": "TRIPLE SKY AN TAM 7", "d": "sky", "s": "tri", "v": "Gói thường", "h": "Nhà trệt (không có lầu)", "tb": ["M6B", "TV120", "PLAY4", "CLOUD7"]},
   {"ma": "META", "d": "meta", "s": "net", "v": "Gói thường", "h": "Nhà trệt (không có lầu)", "tb": ["M6"], "cam": 1},
   {"ma": "META F1", "d": "meta", "s": "net", "v": "Bản F1", "h": "Nhà 1 trệt 1 lầu", "tb": ["M6", "MESH1"], "cam": 1},
