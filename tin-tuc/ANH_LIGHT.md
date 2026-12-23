@@ -35,7 +35,7 @@ Gọi chọn gói cước → gửi họ tên, địa chỉ, số điện thoạ
 Đồng phục kỹ thuật viên: áo sơ mi bảo hộ dài tay cài nút, thân áo và hai tay áo màu xanh tím than đậm, phần vai và ngực trên màu xám nhạt, một sọc ngang màu cam rộng khoảng 2 cm chạy ngang ngực đúng chỗ giáp giữa phần xám và phần xanh, cổ áo màu xanh tím than, hai túi ngực có nắp nằm ngay dưới sọc cam; quần dài cùng màu xanh tím than. Áo trơn, không chữ, không logo.
 
 ## {KD} – nhân viên kinh doanh FPT
-Trang phục nhân viên: áo thun có cổ ngắn tay màu cam trơn, quần tây đen, không mũ. Ngực trái áo có đúng 1 logo FPT nhỏ, chép y nguyên hình dáng, màu sắc và chữ của logo trong ảnh đính kèm, in thẳng trên nền áo cam, không khung. Ngoài logo đó áo không có chữ nào khác.
+Trang phục nhân viên: áo thun có cổ ngắn tay màu cam trơn, quần tây đen, không mũ. Ngực trái áo có đúng 1 logo FPT nhỏ, chép y nguyên hình dáng, màu sắc và chữ của logo trong ảnh đính kèm (3 khối nghiêng xanh dương, cam, xanh lá, chữ F, P, T màu trắng), có viền trắng mảnh ôm sát quanh cả 3 khối để nổi trên nền áo cam, bỏ ký hiệu chữ R tròn. Ngoài logo đó áo không có chữ nào khác.
 
 ## {KH} – khách hàng
 Khách hàng là một phụ nữ Việt Nam khoảng 30 tuổi, gương mặt xinh tươi tự nhiên, tóc đen dài ngang vai, áo sơ mi màu kem kín đáo.
@@ -121,3 +121,8 @@ Bảng thông tin nền trắng, chữ xanh đậm, kẻ ô rõ ràng, 2 cột v
 Ảnh: /Files/224/gia-dinh-su-dung-mang-wifi.jpg · `mau: /Files/224/Modemaccesspoint/modem-fpt-ax3000gz-v3.webp`
 
 Ảnh chụp thật, ánh sáng ban ngày tự nhiên, màu ấm nhẹ. Phòng khách nhà Việt Nam sáng sủa, gọn gàng, nhìn chính diện. Một gia đình Việt Nam 4 người quây quần trên sofa màu be: người mẹ khoảng 32 tuổi, xinh tươi tự nhiên, tóc đen buộc thấp, áo len mỏng màu xanh nhạt kín đáo, ngồi giữa cầm máy tính bảng; bé gái khoảng 8 tuổi mặc áo vàng nhạt ngồi cạnh mẹ cùng nhìn vào máy tính bảng; bố khoảng 35 tuổi mặc áo sơ mi trắng ngồi bên phải dùng laptop, laptop quay lưng về phía máy ảnh; bé trai khoảng 5 tuổi mặc áo sọc ngồi cạnh bố. Cả nhà cười tự nhiên. Phía trước, trên bàn gỗ thấp bên trái, dựng đứng chiếc modem lấy đúng theo ảnh đính kèm, giữ nguyên hình dáng, màu trắng, hai ăng-ten xoè hai bên và chữ trên mặt máy, không vẽ thêm hay sửa chi tiết, không thấy dây cắm. Hậu cảnh hơi mờ có kệ gỗ và cây xanh. Không ai nhìn vào máy ảnh. Không thêm chữ nào ngoài chữ có sẵn trên modem, không số điện thoại, không biểu tượng, không logo trên laptop.
+
+### Ảnh đại diện: nhân viên áo cam có logo FPT tư vấn tại quầy
+Ảnh: /Files/224/diem-giao-dich-fpt-binh-duong-2.jpg · `khung: 16:9` · Hợp với: bài điểm giao dịch, tổng đài, tư vấn · thêm logo vào ảnh đã có: `mau:` ảnh gốc + `mau:` logo, prompt "Dùng ảnh đính kèm thứ nhất làm gốc, giữ nguyên… Chỉ thay đổi một chỗ: thêm logo FPT theo ảnh đính kèm thứ hai lên ngực trái áo cam"
+
+Ảnh bìa bài viết khung ngang. Bên trái, chiếm một nửa khung, trên nền trắng: dòng tiêu đề chữ xanh đậm, không nghiêng, rất to, xếp 2 hàng "Điểm giao dịch FPT Bình Dương", bên dưới dòng nhỏ hơn màu cam "8 địa chỉ và giờ mở cửa". Bên phải: ảnh chụp thật trong một văn phòng giao dịch sáng sủa, khách ngồi trước quầy màu trắng, một nhân viên kinh doanh nam người Việt khoảng 28 tuổi ngồi sau quầy đang tư vấn, mỉm cười nhẹ. {KH} {KD} Tường phía sau màu xám nhạt để trơn, có một chậu cây xanh, không bảng hiệu, không màn hình. Không ai nhìn vào máy ảnh. Mọi chữ cách mép ảnh ít nhất 12%. Chỉ có đúng 2 dòng chữ trên, không số điện thoại, không logo nào khác ngoài logo trên áo.

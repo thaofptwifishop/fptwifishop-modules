@@ -77,7 +77,9 @@ Gắn thư mục Mac: "viet bai tin tuc" (lưu bản HTML mỗi bài + file tả
 - ✅ 23/12 Viết lại /danh-sach-diem-giao-dich-fpt-telecom-toan-quoc-moi-nhat-2025 (id 163577, từ khoá "điểm giao dịch FPT", 302 điểm gập theo 34 tỉnh, 2 ảnh Light mới, Thao cho vượt 1.500 chữ). Gộp 301 + gỡ 2 sitemap: /fpt-telecom-gan-day-… (blog-299197); đổi link ở 432042, 433736 (`__soBak_<id>`). HTML cũ: Mac `tam/gop-23-12/`; sitemap cũ `__smBak_<811|863>_23_12_diemgd`. Khoảng 13/01/2027 so Search Console trước/sau.
 - Danh sách điểm giao dịch dùng chung: `data/phong-giao-dich.json`, thẻ `{PHONG_GIAO_DICH:all}` hoặc `{PHONG_GIAO_DICH:Bình Dương}` (tên tỉnh cũ). Cập nhật: lấy lại `offices` ở trang phòng giao dịch fpt.vn → `python3 tools/phong-giao-dich.py <raw.json> <ngày>` → build lại bài, sửa số 302 và ngày trong bài.
 - Sự thật (Thao 23/12): đổi modem kỹ thuật viên hỗ trợ tại nhà; hủy hợp đồng làm online được nếu khách đã đóng đủ cước, có nhân viên liên hệ hướng dẫn; 7 điểm Bình Dương và giờ mở cửa trên fpt.vn là đúng.
-- VIỆC TIẾP (Thao đã duyệt 23/12): viết lại /danh-sach-diem-giao-dich-tai-binh-duong thành bài riêng, dùng `{PHONG_GIAO_DICH:Bình Dương}`. Lỗi của bản đang chạy: ghi 6 điểm (đúng 7, thêm Dầu Tiếng), giờ 8h–17h nghỉ Chủ Nhật (sai), địa chỉ Tân Uyên, Bến Cát cũ, "Giga từ 195.000đ", "lắp trong 24–48h", tên + chức danh Thao. HTML cũ: Mac `tam/gop-23-12/`.
+- ✅ 23/12 Viết lại /danh-sach-diem-giao-dich-tai-binh-duong (id 163576, từ khoá "điểm giao dịch FPT Bình Dương", 8 điểm, giữ ảnh tập thể thật, ảnh đại diện mới áo cam có logo FPT). HTML cũ: Mac `tam/gop-23-12/`. Khoảng 13/01/2027 so Search Console trước/sau.
+- Điểm Bàu Bàng (Thao 23/12: còn mở) không có trong danh sách fpt.vn → nằm ở `BO_SUNG` của tools/phong-giao-dich.py, chỉ hiện ở thẻ theo tỉnh, bài toàn quốc vẫn 302. CHỜ THAO: giờ mở cửa Bàu Bàng (đang ghi "gọi 1900 6600 hỏi giờ").
+- Sự thật (Thao 23/12): ra quầy đóng tiền chỉ cần mã khách hàng; không cầm CCCD thì dùng VNeID; khách hay tự ra quầy để hủy hợp đồng hoặc báo lỗi đường truyền.
 - Đề tài còn trống: modem G97RG6M, AC1000C, G97RG3 (chưa có bài).
 
 ## Đề tài chờ chọn (từ truy vấn khách cũ ở Ads)
