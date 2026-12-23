@@ -37,8 +37,8 @@ assert next(x for x in C['dong'] if x['id'] == 'wifi7')['phi'] == chung['phi_hoa
 assert next(x for x in C['dong'] if x['id'] == 'dn')['phi'] == chung['phi_hoa_mang_doanh_nghiep']
 dls = rd('templates/tinh/dls.js'); share = dls[dls.index('  var TYPE'):dls.index('  function loadData')].replace('form-cop7', 'dko').rstrip('\n')
 sha = rd('data/phuong.sha').strip(); assert re.fullmatch('[0-9a-f]{40}', sha)
-J = rd(T + 'dko.js').replace('__DATA__', js(DATA)).replace('__PHUONG__', 'thaofptwifishop/fptwifishop-modules@%s/data/phuong/' % sha).replace('__CHUNG__', share)
-out = ('<input type="hidden" class="display-none preventedit" data-ws1light1class="w1-freecustom-copN">\n<style>\n' + rd(T + 'dko.css') + '</style>\n'
+J = rd(T + 'dko.js').replace('__DATA__', js(DATA)).replace('__PHUONG__', 'thaofptwifishop/fptwifishop-modules@%s/data/phuong/' % sha).replace('__CHUNG__', share).replace('__QR__', rd(T + 'qr-zalo.txt').strip())
+out = ('<input type="hidden" class="display-none preventedit" data-ws1light1class="w1-freecustom-copN">\n<style>\n' + rd(T + 'dko.css') + rd(T + 'own.css') + '</style>\n'
        + rd(T + 'dko.html').replace('{{IMG}}', info['SKY']['img'][0]) + '<script>\n' + J + '</script>\n')
 os.makedirs('modules/dang-ky-online', exist_ok=True)
 open('modules/dang-ky-online/tinh-chi-phi_copN.html', 'w', encoding='utf-8').write(out)

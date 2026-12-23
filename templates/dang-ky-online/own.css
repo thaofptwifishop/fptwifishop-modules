@@ -1,0 +1,23 @@
+.w1-freecustom-copN .dko--js-pop{z-index:3}
+.w1-freecustom-copN .dko__own{margin-top:1.6rem;text-align:right}
+.w1-freecustom-copN .dko__own-btn{padding:.6rem 1rem;border:0;background:transparent;color:#5b6475;font-family:inherit;font-size:1.2rem;line-height:1.4;cursor:pointer}
+.w1-freecustom-copN .dko__pop{display:none;position:fixed;z-index:4;top:0;left:0;width:100%;height:100%;padding:1.6rem;background:rgba(15,23,42,.6);overflow-y:auto;box-sizing:border-box}
+.w1-freecustom-copN .dko__pop--js-open{display:flex}
+.w1-freecustom-copN .dko__pop-box{position:relative;width:100%;max-width:44rem;margin:auto;padding:2.4rem 2rem;border-radius:1.6rem;background:#fff;box-sizing:border-box}
+.w1-freecustom-copN .dko__pop-close{position:absolute;top:.8rem;right:.8rem;width:4.4rem;height:4.4rem;padding:0;border:0;background:transparent;color:#4b5563;font-size:2.8rem;line-height:1;cursor:pointer}
+.w1-freecustom-copN .dko__pop-title{margin:0 4rem 1rem 0;color:#1d1d1d;font-size:2rem;font-weight:700;line-height:1.35}
+.w1-freecustom-copN .dko__pop-plan{margin:0 0 1.4rem;padding:1rem 1.2rem;border-radius:.8rem;background:#fff7f0;color:#7c2d12;font-size:1.45rem;line-height:1.5}
+.w1-freecustom-copN .dko__pop-label{margin:0 0 .4rem;color:#4b5563;font-size:1.4rem;line-height:1.4}
+.w1-freecustom-copN .dko__pop-go{display:block;width:100%;min-height:5rem;margin:0 0 1rem;border:0;border-radius:1rem;background:#c2410c;color:#fff;font-family:inherit;font-size:1.7rem;font-weight:700;cursor:pointer}
+.w1-freecustom-copN .dko__who{display:flex;flex-wrap:wrap;margin:1.8rem 0 0;padding:.6rem 0;border-radius:1.2rem;background:#fff7f0;list-style:none}
+.w1-freecustom-copN .dko__who-item{width:25%;margin:0;padding:.8rem 1.4rem;color:#4b5563;font-size:1.35rem;line-height:1.45;list-style:none;box-sizing:border-box}
+.w1-freecustom-copN .dko__who-val{display:block;color:#1d1d1d;font-size:1.7rem;font-weight:700;overflow-wrap:anywhere}
+.w1-freecustom-copN .dko__care{display:flex;align-items:center;margin:0 0 1.4rem;padding:1.4rem;border:.15rem solid #2a52c9;border-radius:1.2rem;background:#f3f6ff}
+.w1-freecustom-copN .dko__qr{width:12rem;min-width:12rem;margin:0 1.6rem 0 0}
+.w1-freecustom-copN .dko__qr-img{display:block;width:100%;height:auto;opacity:1}
+.w1-freecustom-copN .dko__care-text{min-width:0;color:#1f2a44;font-size:1.5rem;line-height:1.55}
+.w1-freecustom-copN .dko__care-main{display:block;margin-bottom:.4rem;color:#2a52c9;font-size:1.8rem;font-weight:700;line-height:1.4}
+@media only screen and (max-width:767px){
+.w1-freecustom-copN .dko__who-item{width:50%}
+.w1-freecustom-copN .dko__qr{width:9.6rem;min-width:9.6rem;margin-right:1.2rem}
+}
