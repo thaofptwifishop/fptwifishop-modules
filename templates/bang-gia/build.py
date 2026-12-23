@@ -14,7 +14,7 @@ IMG = {
 }
 W6 = 'Modem WiFi 6 AX3000CV2'
 W6F1 = 'Trang bị 2 thiết bị WiFi 6 AX3000CV2'
-TV = ['FPT Play V.VIP gần 120 kênh giải trí, thể thao', 'Xem Ngoại hạng Anh 2026/27']
+TV = ['App xem truyền hình FPT Play gói V.VIP, gần 120 kênh giải trí, thể thao', 'Xem Ngoại hạng Anh 2026/27']
 SECS = [
     ('ca-nhan', 'Gói Internet cá nhân', 'Internet cá nhân', [
         ('GIGA', 'Internet Giga', '300 Mbps', '300 Mbps', [W6, 'Phù hợp 3 – 6 thiết bị']),
@@ -28,7 +28,7 @@ SECS = [
         ('META', 'Internet Meta', '1 Gbps', '1 Gbps', [W6, 'Phù hợp trên 14 thiết bị']),
         ('META F1', 'Internet Meta F1', '1 Gbps', '1 Gbps', [W6F1, 'Phù hợp trên 14 thiết bị']),
     ]),
-    ('combo', 'Combo Internet + Truyền hình FPT Play V.VIP', 'Internet + Truyền hình FPT Play V.VIP', [
+    ('combo', 'Combo Internet + App xem truyền hình FPT Play gói V.VIP', 'Internet + App xem truyền hình FPT Play gói V.VIP', [
         ('COMBO GIGA V.VIP', 'Combo Giga - V.VIP', '300 Mbps', '300 Mbps', [W6] + TV),
         ('COMBO GIGA F1 V.VIP', 'Combo Giga F1 - V.VIP', '300 Mbps', '300 Mbps', [W6F1] + TV),
         ('COMBO SKY V.VIP', 'Combo Sky - V.VIP', '1 Gbps', '300 Mbps', [W6] + TV),

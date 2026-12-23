@@ -29,7 +29,7 @@ var html = '<b>' + k.ma + '</b> ' + k.nhan; var tg = c.tag ? el.querySelector(c.
 if(tg){ tg.setAttribute('data-fkm-tag', tg.innerHTML); tg.innerHTML = html; tg.classList.add('fkm-tag'); } else { cost.parentNode.insertBefore(add('div', 'fkm-tag', html), cost); }
 cost.parentNode.insertBefore(add('span', 'fkm-old', fmt(base) + '/tháng'), cost);
 pe.setAttribute('data-fkm-goc', pe.textContent); pe.textContent = fmt(moi); pe.setAttribute('data-fkm-moi', pe.textContent); pe.classList.add('fkm-amt');
-cost.parentNode.insertBefore(add('p', 'fkm-note', k.thang + ' tháng đầu, sau đó ' + fmt(base) + '/tháng<br>' + k.ghi), cost.nextSibling);
+cost.parentNode.insertBefore(add('p', 'fkm-note', 'Đến hết ' + k.den.split('-').reverse().join('/') + ', sau đó ' + fmt(base) + '/tháng<br>' + k.ghi), cost.nextSibling);
 if(k.an){ var re = new RegExp(k.an, 'i'), f = el.querySelectorAll(c.feat); for(var i = 0; i < f.length; i++){ if(re.test(f[i].textContent)){ f[i].classList.add('fkm-hid'); } } }
 el.classList.add('fkm-on');
 }
@@ -40,7 +40,7 @@ var list = on[i].parentNode; if(seen.indexOf(list) >= 0){ continue; } seen.push(
 for(var j = 0; j < list.children.length; j++){
 var el = list.children[j]; if(el.classList.contains('fkm-on') || !el.matches(c.card)){ continue; }
 var cost = el.querySelector(c.cost); if(!cost){ continue; }
-if(!c.tag){ cost.parentNode.insertBefore(add('div', 'fkm-ph', '<div class="fkm-tag"><b>.</b> .</div><span class="fkm-old">.</span>'), cost); } else { cost.parentNode.insertBefore(add('span', 'fkm-ph fkm-old', '.'), cost); }
+if(!c.tag){ cost.parentNode.insertBefore(add('div', 'fkm-ph', '<div class="fkm-tag"><b>' + active().ma + '</b> ' + active().nhan + '</div><span class="fkm-old">.</span>'), cost); } else { cost.parentNode.insertBefore(add('span', 'fkm-ph fkm-old', '.'), cost); }
 cost.parentNode.insertBefore(add('p', 'fkm-ph fkm-note', '.<br>.'), cost.nextSibling);
 }
 }

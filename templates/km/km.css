@@ -1,5 +1,5 @@
-.fkm-tag{display:inline-flex;align-items:center;gap:.6rem;margin:0 0 .6rem;padding:.35rem .9rem .35rem .4rem;border:1px solid #F57C00;border-radius:2rem;background:#fff;color:#F57C00;font-size:1.25rem;font-weight:600;line-height:1.3;white-space:nowrap;max-width:100%}
-.fkm-tag b{background:#F57C00;color:#fff;border-radius:1rem;padding:.1rem .7rem;font-size:1.2rem}
+.fkm-tag{display:inline-flex;align-items:center;gap:.6rem;margin:0 0 .6rem;padding:.35rem .9rem .35rem .4rem;border:1px solid #F57C00;border-radius:2rem;background:#fff;color:#F57C00;font-size:1.25rem;font-weight:600;line-height:1.3;white-space:normal;text-align:left;max-width:100%;box-sizing:border-box}
+.fkm-tag b{white-space:nowrap;background:#F57C00;color:#fff;border-radius:1rem;padding:.1rem .7rem;font-size:1.2rem}
 .fkm-old{display:block;color:#8a8a8a;text-decoration:line-through;font-size:1.5rem;font-weight:500;line-height:1.3}
 .fkm-amt{color:#F57C00!important}
 .fkm-note{margin:.4rem 0 0;font-size:1.25rem;line-height:1.5;color:#555;min-height:3.75em}
