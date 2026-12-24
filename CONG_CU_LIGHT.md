@@ -187,3 +187,11 @@ Biết thêm gì về công cụ Light → sửa thẳng vào file này, không 
 - Trang id 96678, module cop1176 (data-id 1220167), index,follow; đã gán menu cop1155 + footer cop290. Danh sách gán cũ: localStorage `__shareBak_<adsID>_22_12_baogia`. `__dang` báo live:false là báo giả (như /dang-ky-online).
 - ✅ 22/12 đã gắn link: menu cop1155 (mục Internet → "Tạo báo giá"), /fpt-doanh-nghiep cop226 (nút `.dnp-table__quotelink` dưới bảng so sánh, sửa thẳng trên Light; bản cũ: localStorage `__modBak_cop226_22_12`).
 - (22/12) Light báo 502 khi ghi bài (UpdateProduct) lúc máy chủ quá tải: bài giữ nguyên bản cũ, chờ ~4 phút ghi lại là được. Đừng quét cả sitemap song song với `__dc.tai()`.
+
+## Trang gói cước dạng landing (24/12) – đang làm /goi-sky-fpt
+- Mẫu bố cục fptisp.net/internet-wifi-fpt/goi-sky-fpt, màu theo trang mình. Trang tạm `/goi-sky-fpt-moi` id 97415 (noindex, CHƯA vào sitemap), đã có menu cop1155 + footer cop290.
+- Module: ✅ cop1180 bảng tính giá (data-id 1226791, vị trí 6), sinh bằng `python3 tools/build-goi-tinh-gia.py goi-sky-fpt sky "gói Sky FPT"` (gói khác đổi 3 tham số; giá + luật tính dùng chung /dang-ky-online). Đổi giá → chạy lại rồi dán (dong-bo-geo.sh CHƯA tự gọi). `__dang` báo live:false là báo giả.
+- Còn làm: đầu trang (vị trí 5) · so sánh F1–F3 + combo (7) · ai nên chọn, phí lắp (8) · hỏi đáp (9) · head (schema, mô tả, og:image).
+- Đổi địa chỉ (làm SAU CÙNG): bài tin id 249102 `/goi-sky-fpt` → địa chỉ mới → landing 97415 nhận `/goi-sky-fpt`, index,follow, thêm sitemap 811. Kiểm 301 đang trỏ về /goi-sky-fpt còn chạy. Sửa danh-sach.json, trang.json.
+- Sao lưu danh sách gán: localStorage `__shareBak_<1203138|1192274>_24_12_goisky`.
+- Trả trước 3 tháng cho mọi gói cá nhân (Thao 24/12): /dang-ky-online đã dán; /bao-gia-internet-fpt CHƯA sửa (`payOf` trong `templates/bao-gia/bgo.js`).
