@@ -1,14 +1,20 @@
 [
  {
-  "mota": "Hình minh hoạ phẳng, sạch, hiện đại, nền trắng, khung ngang, chia 2 nửa trái phải bằng khoảng trắng rộng. Mỗi nửa là một con đường nhìn từ trên cao hơi nghiêng, chạy từ dưới lên trên. Nửa trái: con đường 2 làn màu xám đậm, có 4 chiếc xe tải nhỏ màu xanh dương đậm chở ít thùng hàng, chạy nối đuôi nhau, hơi chật. Nửa phải: con đường rộng gấp đôi, 4 làn màu xám đậm, có 6 chiếc xe tải màu cam chở đầy thùng hàng, chạy thoáng, cách xa nhau. Phía trên nửa trái là chữ xanh dương đậm rất to \"WiFi 6\", ngay dưới là chữ xám đậm nhỏ hơn \"Kênh 160 MHz\". Phía trên nửa phải là chữ màu cam rất to \"WiFi 7\", ngay dưới là chữ xám đậm nhỏ hơn \"Kênh 320 MHz\". Mọi chữ cách mép ảnh ít nhất 8%. Chỉ có đúng 4 dòng chữ trên, không chữ nào khác trên xe hay trên đường, không logo, không người, không giá.",
+  "mota": "Ảnh bìa bài viết khung ngang. Bên trái, chiếm một nửa khung, trên nền trắng: dòng tiêu đề chữ xanh đậm, không nghiêng, rất to \"WiFi 6 FPT\", bên dưới dòng nhỏ hơn màu cam \"Gói cước, modem và cách chọn\". Bên phải: ảnh chụp thật trong phòng khách sáng, một modem trắng trong ảnh đính kèm đặt trên kệ gỗ thấp ở tiền cảnh, chỉ 1 chiếc, góc mặt trước, giữ nguyên hình dáng, không vẽ thêm hay sửa chi tiết, dây đi khuất ra sau máy. Phía sau, khách ngồi sofa dùng điện thoại, màn hình điện thoại quay về phía khách, không nhìn thấy nội dung. Khách hàng là một phụ nữ Việt Nam khoảng 30 tuổi, gương mặt xinh tươi tự nhiên, tóc đen dài ngang vai, áo sơ mi màu kem kín đáo. Mọi chữ cách mép ảnh ít nhất 12%. Chỉ có đúng 2 dòng chữ trên, không số điện thoại, không logo nào khác, không giá.",
   "exp": {
-   "khung": "3:2"
+   "khung": "16:9",
+   "mau": [
+    "/Files/224/Modemaccesspoint/modem-fpt-ax3000cv2.webp"
+   ]
   }
  },
  {
-  "mota": "Bảng chọn gói nền trắng, khung ngang, phong cách phẳng, kẻ ô rõ ràng, chữ to dễ đọc trên điện thoại, chừa lề trắng 6% quanh bảng. Tiêu đề trên cùng chữ xanh dương đậm rất to: \"Nên lắp gói nào?\". Bên dưới là đúng 4 hàng, mỗi hàng là một khung bo góc viền xám nhạt: bên trái một biểu tượng phẳng đơn giản, ở giữa là chữ xanh dương đậm, bên phải là một ô bo góc nền cam chữ trắng đậm. Hàng 1: biểu tượng điện thoại, chữ \"Có máy WiFi 7\", ô cam \"SpeedX1\". Hàng 2: biểu tượng ngôi nhà 2 tầng, chữ \"Nhà nhiều tầng\", ô cam \"SpeedX1 F1\". Hàng 3: biểu tượng máy quay phim, chữ \"Hay livestream\", ô cam \"Meta\". Hàng 4: biểu tượng tivi, chữ \"Xem phim, lướt mạng\", ô cam \"Sky\". Chép đúng từng chữ, đúng dấu tiếng Việt. Chỉ có đúng 9 cụm chữ trên, không thêm chữ khác, không logo, không người, không giá.",
+  "mota": "Ảnh chụp thật, chính diện, phòng khách nhà phố Việt Nam ban ngày. Một modem trắng trong ảnh đính kèm đặt trên kệ tivi gỗ ở bên phải khung hình, chỉ 1 chiếc, góc mặt trước, giữ nguyên hình dáng, không vẽ thêm hay sửa chi tiết, dây đi khuất ra sau máy. Khách ngồi sofa dùng laptop, một bé trai khoảng 9 tuổi mặc áo thun xanh ngồi bàn học bằng máy tính bảng, một người đàn ông khoảng 35 tuổi mặc áo polo xám đứng xem điện thoại. Khách hàng là một phụ nữ Việt Nam khoảng 30 tuổi, gương mặt xinh tươi tự nhiên, tóc đen dài ngang vai, áo sơ mi màu kem kín đáo. Mọi màn hình đều quay lưng về máy ảnh, không nhìn thấy nội dung, tivi tắt màn hình đen. Không ai nhìn vào máy ảnh. Ánh sáng tự nhiên. Không có chữ, không logo, không nhân vật hoạt hình, không người nổi tiếng.",
   "exp": {
-   "khung": "3:2"
+   "khung": "3:2",
+   "mau": [
+    "/Files/224/Modemaccesspoint/modem-fpt-ax3000cv2.webp"
+   ]
   }
  }
 ]
