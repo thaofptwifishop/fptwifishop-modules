@@ -66,6 +66,7 @@ Tách từ TOM_TAT.md ngày 24/12/2026, giữ nguyên văn. Việc mới xong: t
 - ✅ 24/12 Gộp 301 bằng `__gop`: /lap-wifi-lap-mang-fpt-cho-quan-cafe-binh-duong → /huong-dan-chon-goi-wifi-phu-hop-cho-quan-cafe. Bản cũ (localStorage): `__gopBak_<slug>`, `__soBak_<id>`, `__smBak_<811|863>_2026-12-24_<id bài giữ>`.
 - ✅ 24/12 Gộp 301 bằng `__gop`: /lap-mang-fpt-cho-sinh-vien-phong-tro → /wifi-the-la-gi-vi-sao-nguoi-thue-tro-nen-lap-mang-rieng-tu-fpt. Bản cũ (localStorage): `__gopBak_<slug>`, `__soBak_<id>`, `__smBak_<811|863>_2026-12-24_<id bài giữ>`.
 - ✅ 24/12 Gộp 301 bằng `__gop`: /goi-sky-f1-f2-f3-fpt-khac-gi-nhau → /goi-sky-fpt. Bản cũ (localStorage): `__gopBak_<slug>`, `__soBak_<id>`, `__smBak_<811|863>_2026-12-24_<id bài giữ>`.
+- ✅ 24/12 Gộp 301 bằng `__gop`: /lap-wifi-vung-tau-dang-ky-mang-fpt-nhanh-chong-uy-tin → /dang-ky-lap-mang-fpt-vung-tau-xem-ngoai-hang-anh-tron-goi-tu-269k. Bản cũ (localStorage): `__gopBak_<slug>`, `__soBak_<id>`, `__smBak_<811|863>_2026-12-24_<id bài giữ>`.
 
 # Mục đề tài, đề xuất, còn chờ Thao trong bản TOM_TAT cũ (chép ngày 24/12/2026; bản đang dùng ở TOM_TAT.md)
 
