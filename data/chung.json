@@ -75,6 +75,7 @@
    "hi_fpt_zalo": "Thao 24/12: mini app Hi FPT trên Zalo còn dùng được Thanh toán, Báo hỏng nhanh; mục Quản lý dịch vụ KHÔNG còn chạy (khởi động lại modem, chia sẻ WiFi, xem thiết bị, đổi mật khẩu WiFi) → hướng dẫn khách dùng app Hi FPT",
    "vung_tau": "Thao 24/12: xã Long Sơn phải kiểm tra từng địa chỉ; đặc khu Côn Đảo có hạ tầng nhưng chưa nhiều, cần kiểm tra trước; người nước ngoài đăng ký được bằng hộ chiếu; điểm Phú Mỹ là 38 Hùng Vương (fpt.vn); homestay thường không xem Ngoại hạng Anh mà gắn máy chiếu xem phim FPT Play hoặc Netflix, chọn gói tuỳ mô hình",
    "giga": "Thao 22/12: gói Internet Giga lẻ NGỪNG BÁN, chỉ còn Combo Giga V.VIP; trang chung ghi Sky từ 195.000đ dù vài nơi 190.000đ",
+   "triple": "Thao 24/12/2026: Triple Giga (có 1 camera) lắp xong chỉ đóng 300.000đ hoà mạng, camera không thu thêm",
    "diem_giao_dich": "Thao 23/12: đóng tiền chỉ cần mã khách hàng; không cầm CCCD thì dùng VNeID; khách hay ra quầy để hủy hợp đồng hoặc báo lỗi; hủy hợp đồng làm online được nếu đã đóng đủ cước; đổi modem kỹ thuật viên hỗ trợ tại nhà; điểm Bàu Bàng còn mở (BO_SUNG trong tools/phong-giao-dich.py)"
  },
  "khach_dang_dung": {

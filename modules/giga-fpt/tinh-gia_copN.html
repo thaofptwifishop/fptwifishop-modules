@@ -1,0 +1,412 @@
+<input type="hidden" class="display-none preventedit" data-ws1light1class="w1-freecustom-copN">
+<style>
+.w1-freecustom-copN .tgoi{position:relative;z-index:1;width:100%;padding:4rem 0 5.6rem;background:#f3f5fb;color:#1f2a44}
+.w1-freecustom-copN .tgoi__container{max-width:120rem;margin:0 auto;padding-left:1.6rem;padding-right:1.6rem;box-sizing:border-box}
+.w1-freecustom-copN .tgoi__title{margin:0 0 .8rem;color:#1d1d1d;font-size:3.2rem;font-weight:700;line-height:1.3;text-align:center}
+.w1-freecustom-copN .tgoi__desc{max-width:76rem;margin:0 auto 2.4rem;color:#4b5563;font-size:1.6rem;line-height:1.6;text-align:center}
+.w1-freecustom-copN .tgoi__main{display:flex;flex-wrap:wrap;align-items:flex-start;justify-content:space-between}
+.w1-freecustom-copN .tgoi__card{width:calc(56% - 1rem);padding:2.4rem;border-radius:1.6rem;background:#fff;box-shadow:0 .6rem 1.8rem rgba(30,50,120,.08);box-sizing:border-box}
+.w1-freecustom-copN .tgoi__card--sum{width:calc(44% - 1rem)}
+.w1-freecustom-copN .tgoi__label{margin:2rem 0 1rem;color:#1d1d1d;font-size:1.6rem;font-weight:700;line-height:1.4}
+.w1-freecustom-copN .tgoi__label--first{margin-top:0}
+.w1-freecustom-copN .tgoi__pickers{display:flex;flex-wrap:wrap;justify-content:space-between}
+.w1-freecustom-copN .tgoi__picker{position:relative;width:calc(50% - .6rem)}
+.w1-freecustom-copN .tgoi__head{display:flex;align-items:center;justify-content:space-between;min-height:4.8rem;padding:.8rem 1.4rem;border:.15rem solid #c2410c;border-radius:1rem;background:#fff;color:#1d1d1d;font-size:1.5rem;font-weight:700;line-height:1.35;cursor:pointer;list-style:none;box-sizing:border-box}
+.w1-freecustom-copN .tgoi__cur{min-width:0;overflow-wrap:anywhere}
+.w1-freecustom-copN .tgoi__arrow{width:.8rem;min-width:.8rem;height:.8rem;margin:0 .3rem .4rem 1rem;border-right:.2rem solid #c2410c;border-bottom:.2rem solid #c2410c;transform:rotate(45deg)}
+.w1-freecustom-copN .tgoi__box{position:absolute;z-index:2;top:100%;left:0;width:100%;margin-top:.4rem;padding:1rem;border:.1rem solid #e3e6ee;border-radius:1rem;background:#fff;box-shadow:0 .8rem 2.4rem rgba(30,50,120,.18);box-sizing:border-box}
+.w1-freecustom-copN .tgoi__search{display:block;width:100%;height:4.4rem;padding:0 1.2rem;border:.1rem solid #cfd5e3;border-radius:.8rem;background:#fff;color:#1d1d1d;font-family:inherit;font-size:1.6rem;box-sizing:border-box}
+.w1-freecustom-copN .tgoi__wards{max-height:28rem;margin:.6rem 0 0;padding:0;overflow-y:auto;list-style:none}
+.w1-freecustom-copN .tgoi__ward{margin:0;padding:.9rem 1rem;border-radius:.6rem;color:#1d1d1d;font-size:1.5rem;line-height:1.4;cursor:pointer;list-style:none}
+.w1-freecustom-copN .tgoi__ward:hover{background:#fff1e6}
+.w1-freecustom-copN .tgoi__ward--none{cursor:default}
+.w1-freecustom-copN .tgoi__ward-old{display:block;margin-top:.2rem;color:#5b6475;font-size:1.25rem}
+.w1-freecustom-copN .tgoi__ward-link{color:#c2410c;font-weight:700;text-decoration:underline}
+.w1-freecustom-copN .tgoi__regions{display:flex;flex-wrap:wrap;margin:1rem -.4rem 0}
+.w1-freecustom-copN .tgoi__hint{margin:1rem 0 0;padding:1rem 1.2rem;border-radius:.8rem;background:#fff7f0;color:#7c2d12;font-size:1.4rem;line-height:1.5}
+.w1-freecustom-copN .tgoi__opts{display:flex;flex-wrap:wrap;margin:0 -.4rem}
+.w1-freecustom-copN .tgoi__opt{margin:0 .4rem .8rem;padding:.9rem 1.5rem;border:.15rem solid #cfd5e3;border-radius:10rem;background:#fff;color:#1d1d1d;font-family:inherit;font-size:1.5rem;font-weight:600;line-height:1.35;cursor:pointer}
+.w1-freecustom-copN .tgoi__opt--js-on{border-color:#c2410c;background:#c2410c;color:#fff}
+.w1-freecustom-copN .tgoi__ver{width:calc(50% - .8rem);margin:0 .4rem .8rem;padding:1.2rem 1.4rem;border:.15rem solid #cfd5e3;border-radius:1.2rem;background:#fff;color:#1f2a44;font-family:inherit;font-size:1.4rem;line-height:1.45;text-align:left;cursor:pointer}
+.w1-freecustom-copN .tgoi__ver--js-on{border-color:#c2410c;background:#fff7f0;box-shadow:0 0 0 .15rem #c2410c}
+.w1-freecustom-copN .tgoi__ver-name{display:block;color:#1d1d1d;font-size:1.6rem;font-weight:700}
+.w1-freecustom-copN .tgoi__ver-fit{display:block;color:#4b5563}
+.w1-freecustom-copN .tgoi__ver-price{display:block;margin-top:.4rem;color:#c2410c;font-size:1.7rem;font-weight:700}
+.w1-freecustom-copN .tgoi__sub{margin:.2rem 0 0;color:#5b6475;font-size:1.35rem;line-height:1.5}
+.w1-freecustom-copN .tgoi__name{margin:0;color:#1d1d1d;font-size:2.2rem;font-weight:700;line-height:1.3}
+.w1-freecustom-copN .tgoi__place{margin:.4rem 0 0;color:#4b5563;font-size:1.4rem;line-height:1.45}
+.w1-freecustom-copN .tgoi__rows{margin:0;padding:0;list-style:none}
+.w1-freecustom-copN .tgoi__row{display:flex;align-items:baseline;justify-content:space-between;margin:0;padding:1rem 0;border-bottom:.1rem solid #e3e6ee;font-size:1.5rem;line-height:1.45;list-style:none}
+.w1-freecustom-copN .tgoi__row--good{color:#15803d}
+.w1-freecustom-copN .tgoi__row--total{padding:1.4rem 0;border-bottom:.2rem solid #fdba8c;color:#c2410c;font-size:1.8rem;font-weight:700}
+.w1-freecustom-copN .tgoi__key{min-width:0;padding-right:1.2rem}
+.w1-freecustom-copN .tgoi__val{font-weight:700;text-align:right;white-space:nowrap}
+.w1-freecustom-copN .tgoi__step{margin:0 0 .8rem;padding:.2rem 0 .2rem 1.4rem;border-left:.3rem solid #fdba8c;font-size:1.5rem;line-height:1.5;list-style:none}
+.w1-freecustom-copN .tgoi__when{display:block;color:#c2410c;font-weight:700}
+.w1-freecustom-copN .tgoi__form{margin-top:2.2rem;padding-top:.2rem;border-top:.1rem solid #e3e6ee}
+.w1-freecustom-copN .tgoi__hidden{position:absolute;left:0;top:0;width:.1rem;height:.1rem;padding:0;border:0;opacity:0;pointer-events:none}
+.w1-freecustom-copN .tgoi__field{margin:0 0 1.2rem}
+.w1-freecustom-copN .tgoi__input{display:block;width:100%;height:4.8rem;padding:0 1.4rem;border:.15rem solid #cfd5e3;border-radius:1rem;background:#fff;color:#1d1d1d;font-family:inherit;font-size:1.6rem;box-sizing:border-box}
+.w1-freecustom-copN .tgoi__input:focus{border-color:#c2410c;outline:none}
+.w1-freecustom-copN .tgoi__err{display:none;margin:.4rem 0 0;color:#b91c1c;font-size:1.35rem;line-height:1.4}
+.w1-freecustom-copN .tgoi__err--js-show{display:block}
+.w1-freecustom-copN .tgoi__sendbox{cursor:pointer}
+.w1-freecustom-copN .tgoi__send{display:flex;align-items:center;justify-content:center;min-height:5.2rem;padding:.8rem;border-radius:1rem;background:#c2410c;color:#fff;font-size:1.7rem;font-weight:700;text-decoration:none;box-sizing:border-box}
+.w1-freecustom-copN .tgoi__send--js-off{opacity:.55;pointer-events:none}
+.w1-freecustom-copN .tgoi__links{display:flex;flex-wrap:wrap;justify-content:space-between;margin-top:1rem}
+.w1-freecustom-copN .tgoi__link{display:flex;align-items:center;justify-content:center;width:calc(50% - .5rem);min-height:4.8rem;padding:.6rem;border:.15rem solid #c2410c;border-radius:1rem;background:#fff;color:#c2410c;font-size:1.5rem;font-weight:700;text-align:center;text-decoration:none;box-sizing:border-box}
+.w1-freecustom-copN .tgoi__link--zalo{border-color:#2a52c9;color:#2a52c9}
+.w1-freecustom-copN .tgoi__note{margin:1.4rem 0 0;color:#5b6475;font-size:1.3rem;line-height:1.55}
+.w1-freecustom-copN .tgoi__off--js{display:none}
+@media only screen and (max-width:991px){
+.w1-freecustom-copN .tgoi__card{width:100%;margin-bottom:1.6rem}
+}
+@media only screen and (max-width:767px){
+.w1-freecustom-copN .tgoi{padding:2.4rem 0 3.2rem}
+.w1-freecustom-copN .tgoi__title{font-size:2.4rem}
+.w1-freecustom-copN .tgoi__desc{margin-bottom:1.6rem;font-size:1.5rem}
+.w1-freecustom-copN .tgoi__card{padding:1.8rem 1.4rem}
+.w1-freecustom-copN .tgoi__picker{width:100%;margin-bottom:.8rem}
+.w1-freecustom-copN .tgoi__ver{padding:1rem}
+.w1-freecustom-copN .tgoi__name{font-size:2rem}
+}
+.w1-freecustom-copN .tgoi__off--js{display:none}
+.w1-freecustom-copN .tgoi__detail-link{display:block;margin-top:1.2rem;color:#2a52c9;font-size:1.5rem;line-height:1.5;text-align:center;text-decoration:underline}
+.w1-freecustom-copN .tgoi__name{line-height:1.3}
+.w1-freecustom-copN .tgoi__form{margin-top:1.6rem;padding-top:1.6rem}
+.w1-freecustom-copN .tgoi__rows{margin-top:.8rem}
+.w1-freecustom-copN .tgoi__send--js-off{background:#f3d9cc;color:#7a2a0a;opacity:1}
+</style>
+<div class="tgoi"><div class="tgoi__container ws1DefaultWidth">
+<h2 class="tgoi__title ws1Name">Tính giá gói Combo Giga FPT theo khu vực</h2>
+<p class="tgoi__desc ws1Des">Chọn phường, xã và cách trả để xem số tiền đóng khi lắp xong.</p>
+<div class="tgoi__main">
+<div class="tgoi__card">
+<p class="tgoi__label tgoi__label--first allowedit">Nơi lắp đặt</p>
+<div class="tgoi__pickers">
+<details class="tgoi__picker tgoi__picker--prov"><summary class="tgoi__head"><span class="tgoi__cur tgoi-cur-prov">Chọn tỉnh / thành</span><span class="tgoi__arrow"></span></summary><div class="tgoi__box"><input type="text" class="tgoi__search tgoi-search-prov" placeholder="Gõ tên tỉnh, cũ hoặc mới" autocomplete="off" aria-label="Tìm tỉnh / thành"><ul class="tgoi__wards tgoi-list-prov"></ul></div></details>
+<details class="tgoi__picker tgoi__picker--ward"><summary class="tgoi__head"><span class="tgoi__cur tgoi-cur-ward">Chọn phường / xã</span><span class="tgoi__arrow"></span></summary><div class="tgoi__box"><input type="text" class="tgoi__search tgoi-search-ward" placeholder="Gõ phường, xã hoặc quận, huyện cũ" autocomplete="off" aria-label="Tìm phường / xã"><ul class="tgoi__wards tgoi-list-ward"></ul></div></details>
+</div>
+<div class="tgoi__regions"></div>
+<p class="tgoi__hint"></p>
+<p class="tgoi__label allowedit">Dịch vụ</p><div class="tgoi__opts tgoi-svc-list"></div>
+<p class="tgoi__label allowedit">Phiên bản thiết bị WiFi</p><div class="tgoi__opts tgoi-ver-list"></div>
+<p class="tgoi__label allowedit">Hình thức thanh toán</p><div class="tgoi__opts tgoi-pay-list"></div>
+<p class="tgoi__sub tgoi-pay-note allowedit">Trả trước được 3, 6 hoặc 12 tháng. Bản F1, F2, F3 không áp dụng trả sau.</p>
+</div>
+<div class="tgoi__card tgoi__card--sum">
+<h3 class="tgoi__name"></h3><p class="tgoi__place"></p>
+<ul class="tgoi__rows"></ul>
+<a class="tgoi__detail-link" href="/dang-ky-online">Xem lịch đóng tiền và thiết bị đi kèm</a>
+<div class="tgoi__form ws1GeneralForm">
+<input type="text" class="tgoi__hidden tgoi-sum ws1GeneralFormInput" data-formname="goicuoc" value="gói Combo Giga FPT" tabindex="-1" autocomplete="off" aria-hidden="true">
+<input type="text" class="tgoi__hidden tgoi-area ws1GeneralFormInput" data-formname="tinhthanh" value="" tabindex="-1" autocomplete="off" aria-hidden="true">
+<div class="tgoi__field ws1adsitem ws1NoDelete"><input class="tgoi__input tgoi-name ws1GeneralFormInput" type="text" data-formname="hoten" placeholder="Họ và tên *" aria-label="Họ và tên" autocomplete="name" maxlength="60"><p class="tgoi__err allowedit">Vui lòng nhập họ và tên.</p></div>
+<div class="tgoi__field ws1adsitem"><input class="tgoi__input tgoi-phone ws1GeneralFormInput" type="tel" inputmode="tel" data-formname="dienthoai" placeholder="Số điện thoại *" aria-label="Số điện thoại" autocomplete="tel" maxlength="16"><p class="tgoi__err allowedit">Số điện thoại chưa đúng (10 số, bắt đầu bằng 0).</p></div>
+<div class="tgoi__sendbox"><a class="tgoi__send ws1GeneralFormSendBtn ws1Link" href="/thank-you">Đăng ký gói này</a></div>
+</div>
+<div class="tgoi__links"><a class="tgoi__link ws1Link" href="tel:0933000870">Gọi 0933 000 870</a><a class="tgoi__link tgoi__link--zalo ws1Link" href="https://zalo.me/0933000870" target="_blank" rel="nofollow noopener">Nhắn Zalo</a></div>
+<p class="tgoi__note allowedit">Giá đã gồm VAT, áp dụng theo khu vực tại thời điểm đăng ký. Nhân viên FPT gọi lại xác nhận trước khi lắp.</p>
+</div>
+</div>
+</div></div>
+<script>
+(function () {
+  if (window.tgoiTinh && window.tgoiTinh.destroy) { window.tgoiTinh.destroy(); }
+  var D = {"src":"Trang gói Combo Giga FPT","dong":[{"id":"giga","ten":"GIGA","tag":"300 Mbps"}],"dv":{"net":"Chỉ Internet","tv":"Internet + truyền hình FPT Play V.VIP","tri":"Internet + truyền hình + 1 camera"},"phi":300000,"online":50000,"goi":[{"ma":"COMBO GIGA V.VIP","d":"giga","s":"tv","v":"Gói thường","h":"Cá nhân, phòng trọ","w":"1 Modem WiFi 6","ten":"Combo Giga - V.VIP"},{"ma":"TRIPLE GIGA AN TAM 7","d":"giga","s":"tri","v":"Gói thường","h":"Nhà trệt (không có lầu)","w":"1 Modem WiFi 6","ten":"Triple Giga An Tâm 7 - Play4 (1 cam)"},{"ma":"TRIPLE GIGA F1 AN TAM 7","d":"giga","s":"tri","v":"Bản F1","h":"Nhà 1 trệt 1 lầu","w":"1 Modem + 1 Mesh WiFi 6","ten":"Triple Giga F1 An Tâm 7 - Play4 (1 cam)"}],"km":{"ma":"FTEL30","tu":"2026-12-01","den":"2027-01-31","pt":30,"th":3,"nhom":{"N6":["COMBO GIGA V.VIP"],"N9":["COMBO GIGA V.VIP"],"N11":["COMBO GIGA V.VIP"],"N12":["COMBO GIGA V.VIP"],"N13":[],"N14":["COMBO GIGA V.VIP"],"N15":["COMBO GIGA V.VIP"],"N16":["COMBO GIGA V.VIP"],"N17":["COMBO GIGA V.VIP"],"N18":["COMBO GIGA V.VIP"],"N19":["COMBO GIGA V.VIP"],"N20":["COMBO GIGA V.VIP"],"N21":["COMBO GIGA V.VIP"],"N22":["COMBO GIGA V.VIP"],"N23":["COMBO GIGA V.VIP"],"N24":["COMBO GIGA V.VIP"],"N25":["COMBO GIGA V.VIP"],"N26":["COMBO GIGA V.VIP"],"N27":["COMBO GIGA V.VIP"],"N28":["COMBO GIGA V.VIP"],"N29":["COMBO GIGA V.VIP"],"N30":["COMBO GIGA V.VIP"],"N31":["COMBO GIGA V.VIP"],"N32":["COMBO GIGA V.VIP"],"N33":["COMBO GIGA V.VIP"],"N34":["COMBO GIGA V.VIP"],"N35":["COMBO GIGA V.VIP"],"N36":["COMBO GIGA V.VIP"],"N37":["COMBO GIGA V.VIP"],"N38":["COMBO GIGA V.VIP"],"N39":["COMBO GIGA V.VIP"],"N40":["COMBO GIGA V.VIP"],"N41":["COMBO GIGA V.VIP"],"N42":["COMBO GIGA V.VIP"],"N43":["COMBO GIGA V.VIP"],"N44":["COMBO GIGA V.VIP"],"N45":["COMBO GIGA V.VIP"],"N46":["COMBO GIGA V.VIP"],"N47":["COMBO GIGA V.VIP"],"N48":["COMBO GIGA V.VIP"],"N49":["COMBO GIGA V.VIP"],"N50":["COMBO GIGA V.VIP"],"N51":["COMBO GIGA V.VIP"],"N52":["COMBO GIGA V.VIP"],"N53":["COMBO GIGA V.VIP"],"N54":["COMBO GIGA V.VIP"],"N55":[],"N56":["COMBO GIGA V.VIP"],"N58":["COMBO GIGA V.VIP"],"N59":["COMBO GIGA V.VIP"],"N60":["COMBO GIGA V.VIP"],"N61":["COMBO GIGA V.VIP"],"N62":["COMBO GIGA V.VIP"],"N63":["COMBO GIGA V.VIP"],"N64":["COMBO GIGA V.VIP"],"N65":["COMBO GIGA V.VIP"],"N67":["COMBO GIGA V.VIP"],"N68":["COMBO GIGA V.VIP"],"N69":["COMBO GIGA V.VIP"],"N70":["COMBO GIGA V.VIP"]}},"p":[["ho-chi-minh","TP. Hồ Chí Minh","N12",[["TP.HCM","TP.HCM cũ",["N9","N13","N15"],""],["Bình Dương","Bình Dương cũ",["N12"],"N12"],["Vũng Tàu","Vũng Tàu cũ",["N14","N58"],"N14"]],1],["dong-nai","Đồng Nai","N6",[["Đồng Nai","Đồng Nai cũ",["N6","N63"],"N6"],["Bình Phước","Bình Phước cũ",["N6B"],"N6B"]],0],["ha-noi","Hà Nội","N54",[],-1],["an-giang","An Giang","N17",[["An Giang","An Giang cũ",["N17"],"N17"],["Kiên Giang","Kiên Giang cũ",["N17B"],"N17B"]],0],["bac-ninh","Bắc Ninh","N44",[["Bắc Ninh","Bắc Ninh cũ",["N44"],"N44"],["Bắc Giang","Bắc Giang cũ",["N44B"],"N44B"]],0],["ca-mau","Cà Mau","N18",[["Cà Mau","Cà Mau cũ",["N18"],"N18"],["Bạc Liêu","Bạc Liêu cũ",["N18B"],"N18B"]],0],["can-tho","Cần Thơ","N19",[["Cần Thơ","Cần Thơ cũ",["N19"],"N19"],["Sóc Trăng","Sóc Trăng cũ",["N19B"],"N19B"],["Hậu Giang","Hậu Giang cũ",["N19C"],"N19C"]],0],["cao-bang","Cao Bằng","N50",[],-1],["da-nang","Đà Nẵng","N30",[["Đà Nẵng","Đà Nẵng cũ",["N29","N30"],"N30"],["Quảng Nam","Quảng Nam cũ",["N29B","N60B"],"N29B"]],0],["dak-lak","Đắk Lắk","N34",[["Đắk Lắk","Đắk Lắk cũ",["N34","N61"],"N34"],["Phú Yên","Phú Yên cũ",["N34B","N61B"],"N34B"]],0],["dien-bien","Điện Biên","N52",[],-1],["dong-thap","Đồng Tháp","N20",[["Đồng Tháp","Đồng Tháp cũ",["N20"],"N20"],["Tiền Giang","Tiền Giang cũ",["N20B"],"N20B"]],0],["gia-lai","Gia Lai","N35",[["Gia Lai","Gia Lai cũ",["N35","N69"],"N35"],["Bình Định","Bình Định cũ",["N35B","N69B"],"N35B"]],0],["ha-tinh","Hà Tĩnh","N36",[],-1],["hai-phong","Hải Phòng","N41",[["Hải Phòng","Hải Phòng cũ",["N41"],"N41"],["Hải Dương","Hải Dương cũ",["N42"],"N42"]],0],["hue","Huế","N32",[],-1],["hung-yen","Hưng Yên","N40",[["Hưng Yên","Hưng Yên cũ",["N40"],"N40"],["Thái Bình","Thái Bình cũ",["N40B"],"N40B"]],0],["khanh-hoa","Khánh Hòa","N22",[["Khánh Hòa","Khánh Hòa cũ",["N22","N23","N67"],"N22"],["Ninh Thuận","Ninh Thuận cũ",["N24","N25","N22B","N70"],"N24"]],0],["lai-chau","Lai Châu","N53",[],-1],["lam-dong","Lâm Đồng","N26",[["Lâm Đồng","Lâm Đồng cũ",["N26","N27"],"N26"],["Bình Thuận","Bình Thuận cũ",["N26B","N27B"],"N26B"],["Đắk Nông","Đắk Nông cũ",["N28","N62"],"N28"]],0],["lang-son","Lạng Sơn","N49",[],-1],["lao-cai","Lào Cai","N48",[["Lào Cai","Lào Cai cũ",["N48"],"N48"],["Yên Bái","Yên Bái cũ",["N48B"],"N48B"]],0],["nghe-an","Nghệ An","N37",[],-1],["ninh-binh","Ninh Bình","N39",[["Ninh Bình","Ninh Bình cũ",["N39"],"N39"],["Nam Định","Nam Định cũ",["N39B"],"N39B"],["Hà Nam","Hà Nam cũ",["N39C"],"N39C"]],0],["phu-tho","Phú Thọ","N46",[["Phú Thọ","Phú Thọ cũ",["N46"],"N46"],["Hòa Bình","Hòa Bình cũ",["N46B"],"N46B"],["Vĩnh Phúc","Vĩnh Phúc cũ",["N46C"],"N46C"]],0],["quang-ngai","Quảng Ngãi","N31",[["Quảng Ngãi","Quảng Ngãi cũ",["N31","N68"],"N31"],["Kon Tum","Kon Tum cũ",["N31B","N68B"],"N31B"]],0],["quang-ninh","Quảng Ninh","N43",[],-1],["quang-tri","Quảng Trị","N33",[["Quảng Trị","Quảng Trị cũ",["N33","N65"],"N33"],["Quảng Bình","Quảng Bình cũ",["N33B","N65B"],"N33B"]],0],["son-la","Sơn La","N51",[],-1],["tay-ninh","Tây Ninh","N11",[["Tây Ninh","Tây Ninh cũ",["N11","N16"],"N11"],["Long An","Long An cũ",["N11B","N16B"],"N11B"]],0],["thai-nguyen","Thái Nguyên","N45",[["Thái Nguyên","Thái Nguyên cũ",["N45"],"N45"],["Bắc Kạn","Bắc Kạn cũ",["N45B"],"N45B"]],0],["thanh-hoa","Thanh Hóa","N38",[],-1],["tuyen-quang","Tuyên Quang","N47",[["Tuyên Quang","Tuyên Quang cũ",["N47"],"N47"],["Hà Giang","Hà Giang cũ",["N47B"],"N47B"]],0],["vinh-long","Vĩnh Long","N21",[["Vĩnh Long","Vĩnh Long cũ",["N21"],"N21"],["Bến Tre","Bến Tre cũ",["N21B"],"N21B"],["Trà Vinh","Trà Vinh cũ",["N21C"],"N21C"]],0]],"g":{"ho-chi-minh":{"N9":[220000,230000,250000],"N13":[null,255000,null],"N15":[220000,230000,250000],"N12":[220000,230000,260000],"N14":[220000,230000,250000],"N58":[220000,230000,250000]},"dong-nai":{"N6":[220000,220000,250000],"N6B":[220000,220000,250000],"N63":[220000,230000,260000]},"ha-noi":{"N54":[220000,230000,250000],"N55":[null,255000,null]},"an-giang":{"N17":[220000,220000,250000],"N17B":[220000,220000,250000]},"bac-ninh":{"N44":[220000,220000,240000],"N44B":[220000,220000,240000]},"ca-mau":{"N18":[220000,220000,250000],"N18B":[220000,220000,250000]},"can-tho":{"N19":[220000,220000,250000],"N19B":[220000,220000,250000],"N19C":[220000,220000,250000]},"cao-bang":{"N50":[220000,220000,240000]},"da-nang":{"N29":[220000,230000,240000],"N30":[220000,230000,240000],"N29B":[220000,230000,240000],"N60B":[220000,220000,230000]},"dak-lak":{"N34":[220000,230000,240000],"N34B":[220000,230000,240000],"N61":[220000,220000,230000],"N61B":[220000,220000,230000]},"dien-bien":{"N52":[220000,230000,250000]},"dong-thap":{"N20":[220000,220000,250000],"N20B":[220000,220000,250000]},"gia-lai":{"N35":[220000,220000,230000],"N35B":[220000,220000,230000],"N69":[220000,230000,240000],"N69B":[220000,230000,240000]},"ha-tinh":{"N36":[220000,230000,250000]},"hai-phong":{"N41":[220000,230000,250000],"N42":[220000,230000,250000]},"hue":{"N32":[220000,230000,240000],"N64":[220000,220000,230000]},"hung-yen":{"N40":[220000,230000,250000],"N40B":[220000,230000,250000]},"khanh-hoa":{"N22":[220000,230000,240000],"N23":[220000,230000,240000],"N24":[220000,230000,250000],"N25":[220000,230000,250000],"N67":[220000,220000,230000],"N22B":[220000,230000,240000],"N70":[220000,230000,250000]},"lai-chau":{"N53":[220000,230000,250000]},"lam-dong":{"N26":[220000,230000,250000],"N27":[220000,230000,250000],"N26B":[220000,230000,250000],"N27B":[220000,230000,250000],"N28":[220000,230000,240000],"N62":[220000,220000,230000]},"lang-son":{"N49":[220000,220000,240000]},"lao-cai":{"N48":[220000,220000,240000],"N48B":[220000,220000,240000]},"nghe-an":{"N37":[220000,230000,250000]},"ninh-binh":{"N39":[220000,230000,250000],"N39B":[220000,230000,250000],"N39C":[220000,230000,250000]},"phu-tho":{"N46":[220000,220000,240000],"N46B":[220000,220000,240000],"N46C":[220000,220000,240000]},"quang-ngai":{"N31":[220000,230000,240000],"N31B":[220000,230000,240000],"N68":[220000,220000,230000],"N68B":[220000,220000,230000]},"quang-ninh":{"N43":[220000,230000,250000]},"quang-tri":{"N33":[220000,230000,240000],"N33B":[220000,230000,240000],"N65":[220000,220000,230000],"N65B":[220000,220000,230000]},"son-la":{"N51":[220000,230000,250000]},"tay-ninh":{"N11":[220000,230000,250000],"N16":[220000,230000,250000],"N11B":[220000,230000,250000],"N16B":[220000,230000,250000]},"thai-nguyen":{"N45":[220000,220000,240000],"N45B":[220000,220000,240000]},"thanh-hoa":{"N38":[220000,230000,250000]},"tuyen-quang":{"N47":[220000,220000,240000],"N47B":[220000,220000,240000]},"vinh-long":{"N21":[220000,220000,250000],"N21B":[220000,220000,250000],"N21C":[220000,220000,250000]}}};
+  var PH = 'thaofptwifishop/fptwifishop-modules@e0e625602d49254f92a883238da86c83d0cd563d/data/phuong/';
+  var S = new WeakMap();
+  var files = {};
+  var TEN = { sau: 'Trả sau', t3: 'Trả trước 3 tháng', t6: 'Trả trước 6 tháng', t12: 'Trả trước 12 tháng' };
+  var TYPE = { phuong: 'p', p: 'p', f: 'p', quan: 'q', q: 'q', huyen: 'h', h: 'h', xa: 'x', x: 'x', 'thi tran': 'tt', tt: 'tt', 'thi xa': 'tx', tx: 'tx', 'thanh pho': 'tp', tp: 'tp', 'dac khu': 'dk', dk: 'dk' };
+  var GLUE = /(^| )(thi tran|thi xa|thanh pho|dac khu|phuong|quan|huyen|xa|tt|tx|tp|dk|p|q|h|x|f) ?0*(\d+)(?= |$)/g;
+  var DROP = /(^| )(thi tran|thi xa|thanh pho|dac khu|phuong|quan|huyen|xa|tt|tx|tp|dk|p|q|h|x|f)(?= |$)/g;
+  var MULTI = /(^| )(thi tran|thi xa|thanh pho|dac khu)(?= )/g;
+  var NONE = '<li class="tgoi__ward tgoi__ward--none">Không thấy phường / xã này. <a class="tgoi__ward-link" href="tel:0933000870">Gọi</a> hoặc <a class="tgoi__ward-link" href="https://zalo.me/0933000870" target="_blank" rel="nofollow noopener">nhắn Zalo 0933 000 870</a>.</li>';
+  function fold(s) { return (s || '').toLowerCase().replace(/đ/g, 'd').normalize('NFD').replace(/[̀-ͯ]/g, ''); }
+  function slug(s) { return fold(s).replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, ''); }
+  function norm(s) { return (' ' + fold(s).replace(/[^a-z0-9]+/g, ' ') + ' ').replace(GLUE, function (m, a, k, n) { return a + TYPE[k] + n; }).replace(MULTI, function (m, a, k) { return a + TYPE[k]; }).replace(/\s+/g, ' ').trim(); }
+  function terms(q) { var s = ' ' + norm(q) + ' '; s = s.replace(DROP, ' ').replace(DROP, ' '); return s.trim() ? s.trim().split(' ') : []; }
+  function hit(tk, words, ph) {
+    if (ph && (' ' + words.join(' ')).indexOf(' ' + tk.join(' ')) < 0) { return false; }
+    return tk.every(function (t) {
+      if (/^[a-z]+\d+$/.test(t)) { return words.indexOf(t) >= 0; }
+      if (/^\d+$/.test(t)) { return words.some(function (w) { return /^[a-z]+\d+$/.test(w) && w.replace(/^[a-z]+/, '') === t; }); }
+      return words.some(function (w) { return w.indexOf(t) === 0; });
+    });
+  }
+  function short(s) { return s.replace(/^Thành phố /, 'TP. ').replace(/^Thị xã /, 'TX. ').replace(/^Thị trấn /, 'TT. ').replace(/^Quận /, 'Q. ').replace(/^Huyện /, 'H. ').replace(/^Phường /, 'P. ').replace(/^Xã /, 'X. '); }
+  function esc(s) { return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/"/g, '&quot;'); }
+  function isEdit(root) {
+    if (/EditViewLight/i.test(location.href)) { return true; }
+    try { if (window.top !== window && /EditViewLight/i.test(window.top.location.href)) { return true; } } catch (err) { }
+    return !!root.closest('.divWs1LightMainFrame');
+  }
+  function cleanPhone(v) { v = (v || '').replace(/[^\d+]/g, ''); var plus = v.charAt(0) === '+'; v = v.replace(/\+/g, ''); return (plus ? '+' : '') + v; }
+  function isPhone(v) { var d = (v || '').replace(/\D/g, ''); if (d.length === 11 && d.indexOf('84') === 0) { d = '0' + d.slice(2); } return /^0[35789]\d{8}$/.test(d) || /^02\d{9}$/.test(d); }
+  function q(r, s) { return r.querySelector(s); }
+  function fmt(v) { return String(Math.round(v)).replace(/\B(?=(\d{3})+(?!\d))/g, '.') + 'đ'; }
+  function two(n) { return (n < 10 ? '0' : '') + n; }
+  function dmy(d) { return two(d.getDate()) + '/' + two(d.getMonth() + 1) + '/' + d.getFullYear(); }
+  function iso(d) { return d.getFullYear() + '-' + two(d.getMonth() + 1) + '-' + two(d.getDate()); }
+  function today() { return new Date(Date.now() + 7 * 3600000).toISOString().slice(0, 10); }
+  function parse(s) { var m = /^(\d{4})-(\d\d)-(\d\d)$/.exec(s || ''); return m ? new Date(+m[1], +m[2] - 1, +m[3]) : null; }
+  function html(el, h) { if (el && el.innerHTML !== h) { el.innerHTML = h; } }
+  function show(el, on) { if (el) { el.classList.toggle('tgoi__off--js', !on); } }
+  function find(ma) { return D.goi.filter(function (g) { return g.ma === ma; })[0]; }
+  function dong(id) { return D.dong.filter(function (d) { return d.id === id; })[0]; }
+  function prov(st) { return D.p[st.p]; }
+  function codesOf(st) { var r = prov(st)[3][st.r]; return r ? r[2] : Object.keys(D.g[prov(st)[0]]); }
+  function price(st, g) {
+    var G = D.g[prov(st)[0]], i = D.goi.indexOf(g);
+    if (st.g) { return G[st.g][i]; }
+    var vs = codesOf(st).map(function (c) { return G[c][i]; }).filter(function (v) { return v !== null; });
+    if (!vs.length) { return null; }
+    return vs.every(function (v) { return v === vs[0]; }) ? vs[0] : -1;
+  }
+  function sold(st, d, s) { return D.goi.filter(function (g) { return g.d === d && (!s || g.s === s) && price(st, g) !== null; }); }
+  function promo(st, g) {
+    var t = today(), k = D.km;
+    if (!k || !st.g || st.pay === 't12' || t < k.tu || t > k.den || st.date > k.den) { return null; }
+    var l = k.nhom[st.g] || k.nhom[st.g.replace(/[A-Z]$/, '')];
+    return l && l.indexOf(g.ma) >= 0 ? k : null;
+  }
+  function camOf(st, g) { return st.pay === 't12' && !!g.cam; }
+  function kmMonths(k, on) {
+    var e = parse(k.den), l = [], d = new Date(on.getFullYear(), on.getMonth(), 1);
+    while (d <= e && l.length < k.th) { l.push(d.getMonth() + 1); d = new Date(d.getFullYear(), d.getMonth() + 1, 1); }
+    return l;
+  }
+  function offOf(v, k, on, m) {
+    var last = new Date(on.getFullYear(), on.getMonth() + 1, 0).getDate(), n = last - on.getDate() + 1, c = Math.min(kmMonths(k, on).length, m), one = Math.round(v * k.pt / 10000) * 100;
+    return c ? Math.round(one * n / last / 100) * 100 + one * (c - 1) : 0;
+  }
+  function kmDays(k, on) {
+    var n = new Date(on.getFullYear(), on.getMonth() + 1, 0).getDate() - on.getDate() + 1;
+    return kmMonths(k, on).map(function (x, i) { return 'tháng ' + x + (i || on.getDate() === 1 ? '' : ' (' + n + ' ngày)'); }).join(', ');
+  }
+  function label(v) { return v === -1 ? 'Chọn phường / xã' : (v ? fmt(v) + '/tháng' : 'Gọi báo giá'); }
+  function fix(st) {
+    var l = sold(st, st.d);
+    if (!l.length) { st.d = 'sky'; l = sold(st, 'sky'); }
+    if (!l.some(function (g) { return g.s === st.s; })) { st.s = l[0].s; }
+    l = l.filter(function (g) { return g.s === st.s; });
+    if (!l.some(function (g) { return g.ma === st.ma; })) { st.ma = l[0].ma; }
+    if (payOf(st.ma).indexOf(st.pay) < 0) { st.pay = payOf(st.ma)[0]; }
+  }
+  function row(k, v, c) { return '<li class="tgoi__row' + (c ? ' tgoi__row--' + c : '') + '"><span class="tgoi__key">' + k + '</span><span class="tgoi__val">' + v + '</span></li>'; }
+  function step(w, t) { return '<li class="tgoi__step"><span class="tgoi__when">' + w + '</span>' + t + '</li>'; }
+  function quote(st, g, v) {
+    var d = dong(g.d), phi = d.phi || D.phi, km = promo(st, g), k = st.nokm ? null : km, on = parse(st.date), rows = '', steps = '', total, sum, ml = k ? kmMonths(k, on) : [], mt = 'tháng ' + ml.join(', ');
+    if (!(v > 0)) {
+      var tx = v === -1 ? 'Chọn phường / xã để xem giá' : 'Gọi báo giá';
+      return { rows: row('Cước hằng tháng', tx) + row('Phí hoà mạng (đóng 1 lần)', fmt(phi)), steps: '', sum: tx };
+    }
+    rows = row('Cước hằng tháng', fmt(v));
+    if (st.pay === 'sau') {
+      var cut = k ? Math.round(v * (100 - k.pt) / 10000) * 100 : v;
+      if (k) { rows += row('Ưu đãi ' + k.ma + ': giảm ' + k.pt + '% cước ' + mt, 'còn ' + fmt(cut), 'good'); }
+      rows += row('Phí hoà mạng (đóng 1 lần)', fmt(phi)) + row('Đặt cọc', 'Không có');
+      total = phi;
+      rows += row('Đóng khi lắp xong', fmt(total), 'total') + row('Nếu thanh toán online, giảm ' + fmt(D.online), 'còn ' + fmt(total - D.online), 'good');
+      var last = new Date(on.getFullYear(), on.getMonth() + 1, 0), n = last.getDate() - on.getDate() + 1;
+      var due = new Date(on.getFullYear(), on.getMonth() + 1, 12), first = Math.round(cut * n / last.getDate() / 1000) * 1000;
+      var mon = function (i) { return new Date(on.getFullYear(), on.getMonth() + i, 1); }, pays = [['Ngày lắp xong (' + dmy(on) + ')', 'Phí hoà mạng, đóng 1 lần. Chưa đóng cước.', fmt(phi)], ['Trước ngày ' + dmy(due), 'Cước tháng ' + (on.getMonth() + 1) + ', tính ' + n + ' ngày dùng từ ' + dmy(on) + ' đến ' + dmy(last) + ' (' + fmt(cut) + ' ÷ ' + last.getDate() + ' ngày × ' + n + ' ngày)' + (k ? '. Đã giảm ' + k.pt + '%' : ''), 'khoảng ' + fmt(first)]];
+      for (var i = 1; i < Math.max(ml.length, 1) + 1; i += 1) {
+        var lo = i < ml.length;
+        pays.push(['Trước ngày ' + dmy(new Date(on.getFullYear(), on.getMonth() + i + 1, 12)), 'Cước tháng ' + (mon(i).getMonth() + 1) + (lo ? '. Đã giảm ' + k.pt + '%' : (k ? '. Giá gốc, hết giảm' : '')), fmt(lo ? cut : v)]);
+      }
+      pays.push(['Các tháng sau', 'Đóng trước ngày 12 hằng tháng', fmt(v) + '/tháng']);
+      steps = step('Ngày lắp xong (' + dmy(on) + ')', 'Đóng phí hoà mạng ' + fmt(phi) + ', chưa đóng cước.')
+        + step('Trước ngày ' + dmy(due), 'Đóng cước tháng đầu khoảng <strong>' + fmt(first) + '</strong>, tính ' + n + ' ngày dùng từ ' + dmy(on) + ' đến ' + dmy(last) + '.')
+        + ml.slice(1).map(function (x, i) { return step('Trước ngày ' + dmy(new Date(on.getFullYear(), on.getMonth() + 2 + i, 12)), 'Đóng cước tháng ' + x + ' là ' + fmt(cut) + ' (đã giảm ' + k.pt + '%).'); }).join('')
+        + step('Trước ngày 12 hằng tháng', k ? 'Từ cước tháng ' + (ml[ml.length - 1] % 12 + 1) + ' trở đi, đóng ' + fmt(v) + '/tháng.' : 'Các tháng tiếp theo đóng cước ' + fmt(v) + '/tháng.');
+    } else {
+      var m = +st.pay.slice(1), gift = m === 12, off = k ? offOf(v, k, on, m) : 0;
+      if (k) { mt = kmDays(k, on); }
+      total = phi + v * m - off;
+      var pays = [['Ngày lắp xong (' + dmy(on) + ')', 'Phí hoà mạng ' + fmt(phi) + ' + ' + m + ' tháng cước (' + fmt(v) + ' × ' + m + ' = ' + fmt(v * m) + ')' + (k ? ' − ưu đãi ' + fmt(off) : ''), fmt(total)], [(gift ? 13 : m) + ' tháng tiếp theo', gift ? 'Gồm 12 tháng đã trả trước và 1 tháng được tặng' : 'Đã trả trước, không phải đóng cước hằng tháng', '0đ'], ['Hết thời gian trả trước', 'Đóng trước ngày 12 hằng tháng', fmt(v) + '/tháng']];
+      rows += row('Cước ' + m + ' tháng', fmt(v * m)) + (k ? row('Ưu đãi ' + k.ma + ': giảm ' + k.pt + '% cước ' + mt, '-' + fmt(off), 'good') : '') + row('Phí hoà mạng (đóng 1 lần)', fmt(phi));
+      if (gift) { rows += row('Tặng thêm 1 tháng cước', 'dùng 13 tháng', 'good'); }
+      if (st.cam && camOf(st, g)) { rows += row('Tặng Camera AI (Play 4 hoặc IQ4S) + Cloud 12 tháng', 'Miễn phí', 'good'); }
+      rows += row('Đóng khi lắp xong', fmt(total), 'total');
+      steps = step('Ngày lắp xong (' + dmy(on) + ')', 'Đóng ' + fmt(total) + ', gồm phí hoà mạng và ' + m + ' tháng cước' + (k ? ' (đã giảm ' + k.pt + '% cước ' + mt + ')' : '') + '.')
+        + step((gift ? 13 : m) + ' tháng tiếp theo', 'Không phải đóng cước hằng tháng.')
+        + step('Hết thời gian trả trước', 'Đóng cước ' + fmt(v) + '/tháng, trước ngày 12 hằng tháng.');
+    }
+    sum = fmt(v) + '/tháng | ' + TEN[st.pay] + ' | Đóng khi lắp xong: ' + fmt(total) + (k ? ' | ' + k.ma + ' giảm ' + k.pt + '% cước ' + mt : (km ? ' | Không áp dụng ' + km.ma : '')) + (st.cam && camOf(st, g) ? ' | Nhận camera tặng' : '');
+    return { rows: rows, steps: steps, sum: sum, pays: pays, k: k, mt: mt, total: total };
+  }
+  function place(st) { var p = prov(st), r = p[3][st.r]; return p[1] + (st.ward ? ' - ' + st.ward : (r ? ' - khu vực ' + r[1] : '')); }
+  function opts(list, cls, attr, cur) {
+    return list.map(function (o) { return '<button type="button" class="' + cls + (o[0] === cur ? ' ' + cls + '--js-on' : '') + '" data-' + attr + '="' + esc(o[0]) + '" aria-pressed="' + (o[0] === cur) + '">' + o[1] + '</button>'; }).join('');
+  }
+  function loadWards(slug) {
+    if (files[slug]) { return files[slug]; }
+    var u = ['https://cdn.jsdelivr.net/gh/' + PH + slug + '.json', 'https://raw.githubusercontent.com/' + PH.replace('@', '/') + slug + '.json'];
+    files[slug] = (function next(i) {
+      if (i >= u.length) { files[slug] = null; return Promise.resolve(null); }
+      return fetch(u[i]).then(function (r) { if (!r.ok) { throw 0; } return r.json(); }).catch(function () { return next(i + 1); });
+    })(0);
+    return files[slug];
+  }
+  function useWards(st, f) {
+    var key = function (s) { return fold(s.replace(/^(Phường|Xã|Đặc khu) /, '')); }, seen = {};
+    st.olds = {};
+    st.wards = f.w.map(function (w) { return [w[0], w[1]]; }).sort(function (a, b) { return key(a[0]).localeCompare(key(b[0])); });
+    st.wards.forEach(function (w) { var k = slug(w[0]); seen[k] = (seen[k] || 0) + 1; w[2] = seen[k] > 1 ? k + '-' + seen[k] : k; w[3] = norm(w[0]).split(' '); });
+    Object.keys(f.o).forEach(function (name) {
+      st.olds[name] = f.o[name].split(';').reduce(function (l, part) {
+        var i = part.indexOf('='), d = part.slice(0, i).trim(), nd = norm(d).split(' ');
+        return l.concat(part.slice(i + 1).split(',').map(function (x) { x = x.trim(); return { w: x, d: d, nd: nd, nw: norm(x + ' ' + d).split(' ') }; }));
+      }, []);
+    });
+  }
+  function needWards(root, st) {
+    var at = prov(st)[0], ul = q(root, '.tgoi-list-ward');
+    if (st.wards) { fillWards(root, st); return Promise.resolve(true); }
+    ul.innerHTML = '<li class="tgoi__ward tgoi__ward--none">Đang tải danh sách...</li>';
+    return loadWards(at).then(function (f) {
+      if (prov(st)[0] !== at) { return false; }
+      if (!f) { ul.innerHTML = NONE.replace('Không thấy phường / xã này.', 'Chưa tải được danh sách.'); return false; }
+      if (!st.wards) { useWards(st, f); }
+      fillWards(root, st);
+      return true;
+    });
+  }
+  function listWards(st, tk, ph, scope) {
+    var top = '', rest = '';
+    st.wards.forEach(function (w) {
+      if (scope && scope.indexOf(w[1]) < 0) { return; }
+      var note = '';
+      if (tk.length && !hit(tk, w[3], ph)) {
+        var o = null, only = false;
+        (st.olds[w[0]] || []).some(function (e) {
+          if (hit(tk, e.nd, ph)) { o = e; only = true; return true; }
+          if (!o && e.w && hit(tk, e.nw, ph)) { o = e; }
+          return false;
+        });
+        if (!o) { return; }
+        note = '<span class="tgoi__ward-old">Trước đây: ' + esc(only || !o.w ? 'thuộc ' + short(o.d) : short(o.w) + ', ' + short(o.d)) + '</span>';
+      }
+      var li = '<li class="tgoi__ward" data-value="' + esc(w[0]) + '">' + esc(w[0]) + note + '</li>';
+      if (note) { rest += li; } else { top += li; }
+    });
+    return top + rest;
+  }
+  function fillWards(root, st) {
+    var tk = terms(q(root, '.tgoi-search-ward').value), h = listWards(st, tk, true, tk.length ? null : codesOf(st));
+    if (!h && tk.length) { h = listWards(st, tk, false, null); }
+    q(root, '.tgoi-list-ward').innerHTML = h || NONE;
+  }
+  function fillProv(root) {
+    var k = fold(q(root, '.tgoi-search-prov').value).trim();
+    q(root, '.tgoi-list-prov').innerHTML = D.p.map(function (p, i) {
+      var at = -1;
+      if (k && fold(p[1]).indexOf(k) < 0) { p[3].forEach(function (r, n) { if (at < 0 && fold(r[1]).indexOf(k) >= 0) { at = n; } }); if (at < 0) { return ''; } }
+      return '<li class="tgoi__ward" data-tinh="' + i + '" data-vung="' + at + '">' + esc(p[1]) + (p[3].length > 1 ? '<span class="tgoi__ward-old">Gồm ' + esc(p[3].map(function (r) { return r[1]; }).join(', ')) + '</span>' : '') + '</li>';
+    }).join('') || '<li class="tgoi__ward tgoi__ward--none">Không thấy tỉnh / thành này.</li>';
+  }
+  function setRegion(st, i) { var r = prov(st)[3][i]; st.r = r ? i : -1; st.g = r ? r[3] : prov(st)[2]; st.ward = ''; st.ws = ''; }
+  function setProv(root, st, i, r) { st.p = i; st.wards = null; q(root, '.tgoi-search-ward').value = ''; setRegion(st, r >= 0 ? r : D.p[i][4]); }
+  function setWard(st, name) {
+    var w = (st.wards || []).filter(function (x) { return x[0] === name || x[2] === name; })[0];
+    if (!w) { return; }
+    prov(st)[3].forEach(function (r, i) { if (r[2].indexOf(w[1]) >= 0) { st.r = i; } });
+    st.ward = w[0]; st.ws = w[2]; st.g = w[1];
+  }
+  function shut(root, keep) { root.querySelectorAll('.tgoi__picker').forEach(function (d) { if (d !== keep) { d.open = false; } }); }
+  function payOf(ma) { return / F[123]( |$)/.test(ma) ? ['t3', 't6', 't12'] : (/BIZ|LUX/i.test(ma) ? ['sau', 't6', 't12'] : ['sau', 't3', 't6', 't12']); }
+  function more(st) {
+    var p = prov(st), o = [['tinh', p[0]], ['vung', st.ws || st.r < 1 && p[4] < 1 ? '' : st.r], ['phuong', st.ws], ['goi', slug(st.ma)], ['tra', st.pay]];
+    return '/dang-ky-online?' + o.filter(function (x) { return x[1] !== ''; }).map(function (x) { return x[0] + '=' + encodeURIComponent(x[1]); }).join('&');
+  }
+  function render(root, st) {
+    fix(st);
+    var p = prov(st), g = find(st.ma), v = price(st, g), hint = q(root, '.tgoi__hint'), o = quote(st, g, v);
+    q(root, '.tgoi-cur-prov').textContent = p[1];
+    q(root, '.tgoi-cur-ward').textContent = st.ward || 'Chọn phường / xã';
+    html(q(root, '.tgoi__regions'), opts(p[3].map(function (r, i) { return [String(i), esc(r[0])]; }), 'tgoi__opt', 'vung', String(st.r)));
+    show(q(root, '.tgoi__regions'), p[3].length > 1);
+    hint.textContent = !st.g ? 'Khu vực này có nhiều mức giá. Bạn chọn phường / xã để xem đúng giá.' : 'Đây là giá phổ biến của khu vực. Bạn chọn phường / xã để xem đúng giá.';
+    show(hint, !st.ward && (codesOf(st).length > 1 || !st.g));
+    html(q(root, '.tgoi-svc-list'), opts(['net', 'tv', 'tri'].filter(function (s) { return D.dv[s] && sold(st, st.d, s).length; }).map(function (s) { return [s, D.dv[s]]; }), 'tgoi__opt', 'dv', st.s));
+    html(q(root, '.tgoi-ver-list'), opts(sold(st, st.d, st.s).map(function (x) {
+      return [x.ma, '<span class="tgoi__ver-name">' + esc(x.v) + '</span><span class="tgoi__ver-fit">' + esc(x.w) + '</span><span class="tgoi__ver-fit">' + esc(x.h) + '</span><span class="tgoi__ver-price">' + label(price(st, x)) + '</span>'];
+    }), 'tgoi__ver', 'goi', st.ma));
+    html(q(root, '.tgoi-pay-list'), opts(payOf(st.ma).map(function (k) { return [k, TEN[k]]; }), 'tgoi__opt', 'tra', st.pay));
+    q(root, '.tgoi__name').textContent = 'Gói ' + g.ten;
+    q(root, '.tgoi__place').textContent = place(st);
+    html(q(root, '.tgoi__rows'), o.rows);
+    if (!isEdit(root)) { q(root, '.tgoi__detail-link').setAttribute('href', more(st)); }
+    st.sum = D.src + ' | ' + g.ten + ' | ' + o.sum;
+    form(root, st);
+  }
+  function form(root, st) {
+    var n = q(root, '.tgoi-name'), t = q(root, '.tgoi-phone'), ed = isEdit(root), okN = n.value.trim().length > 1, okT = isPhone(t.value);
+    q(root, '.tgoi-sum').value = st.sum;
+    q(root, '.tgoi-area').value = place(st);
+    q(root, '.tgoi__send').classList.toggle('tgoi__send--js-off', !ed && !(okN && okT));
+    q(n.parentNode, '.tgoi__err').classList.toggle('tgoi__err--js-show', !ed && !okN && !!st.tn);
+    q(t.parentNode, '.tgoi__err').classList.toggle('tgoi__err--js-show', !ed && !okT && !!st.tt);
+  }
+  function start(root) {
+    if (S.has(root)) { return; }
+    var a0 = parse(today()), st = { d: D.dong[0].id, s: 'net', ma: '', pay: 'sau', date: iso(new Date(a0.getFullYear(), a0.getMonth(), a0.getDate() + 1)), wards: null };
+    shut(root);
+    setProv(root, st, 0, -1);
+    var click = function (e) {
+      var t = e.target, b = t.closest('button'), w = t.closest('.tgoi__ward');
+      if (b && root.contains(b)) {
+        var k = ['vung', 'dv', 'goi', 'tra'].filter(function (n) { return b.hasAttribute('data-' + n); })[0], v = k && b.getAttribute('data-' + k), c = b.className.split(' ')[0];
+        if (!k) { return; }
+        if (k === 'vung') { setRegion(st, +v); } else if (k === 'dv') { st.s = v; } else if (k === 'goi') { st.ma = v; } else { st.pay = v; }
+        render(root, st);
+        root.querySelectorAll('.' + c).forEach(function (x) { if (x.getAttribute('data-' + k) === v) { x.focus({ preventScroll: true }); } });
+        return;
+      }
+      if (w && w.hasAttribute('data-tinh')) { setProv(root, st, +w.getAttribute('data-tinh'), +w.getAttribute('data-vung')); }
+      else if (w && w.getAttribute('data-value')) { setWard(st, w.getAttribute('data-value')); }
+      else {
+        if (t.closest('.tgoi__sendbox') && !isEdit(root)) {
+          st.tn = st.tt = 1; form(root, st);
+          if (q(root, '.tgoi__send').classList.contains('tgoi__send--js-off')) { q(root, q(root, '.tgoi-name').value.trim().length > 1 ? '.tgoi-phone' : '.tgoi-name').focus(); }
+        }
+        return;
+      }
+      q(root, '.tgoi-search-prov').value = ''; q(root, '.tgoi-search-ward').value = '';
+      shut(root); render(root, st);
+    };
+    var input = function (e) {
+      var c = e.target.classList;
+      if (c.contains('tgoi-search-prov')) { fillProv(root); }
+      else if (c.contains('tgoi-search-ward')) { if (st.wards) { fillWards(root, st); } }
+      else if (c.contains('tgoi__input')) {
+        if (c.contains('tgoi-phone')) { var v = cleanPhone(e.target.value); if (v !== e.target.value) { e.target.value = v; } }
+        form(root, st);
+      }
+    };
+    var blur = function (e) {
+      if (!e.target.value) { return; }
+      if (e.target.classList.contains('tgoi-name')) { st.tn = 1; form(root, st); }
+      if (e.target.classList.contains('tgoi-phone')) { st.tt = 1; form(root, st); }
+    };
+    var toggle = function (e) {
+      var d = e.target;
+      if (!d.open || !d.classList.contains('tgoi__picker')) { return; }
+      shut(root, d);
+      if (d.classList.contains('tgoi__picker--prov')) { fillProv(root); } else { needWards(root, st); }
+    };
+    var doc = function (e) { if (!e.target.closest || !e.target.closest('.tgoi__picker')) { shut(root); } };
+    var key = function (e) { if (e.key === 'Escape') { shut(root); } };
+    var on = [[root, 'click', click], [root, 'input', input], [root, 'focusout', blur], [root, 'toggle', toggle, true], [document, 'click', doc], [document, 'keydown', key]];
+    on.forEach(function (x) { x[0].addEventListener(x[1], x[2], !!x[3]); });
+    S.set(root, function () { on.forEach(function (x) { x[0].removeEventListener(x[1], x[2], !!x[3]); }); });
+    render(root, st);
+  }
+  function init() { document.querySelectorAll('.tgoi').forEach(start); }
+  function destroy() { document.querySelectorAll('.tgoi').forEach(function (r) { if (S.has(r)) { S.get(r)(); S.delete(r); } }); }
+  window.tgoiTinh = { init: init, destroy: destroy };
+  if (document.readyState === 'loading') { document.addEventListener('DOMContentLoaded', init); } else { init(); }
+})();
+</script>

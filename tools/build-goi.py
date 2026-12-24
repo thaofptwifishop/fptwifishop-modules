@@ -46,7 +46,7 @@ wr('dau-trang', f'''<div class="gsky" role="main"><div class="gsky__container ws
 <div class="gsky__content">
 <h1 class="gsky__title ws1Name">{K['h1']}</h1>
 <p class="gsky__desc ws1Des">{t(K['mo_dau'])}</p>
-<p class="gsky__price"><span class="gsky__num allowedit">Từ {d(mm(K['vi_du'])[0])}</span>/tháng, tuỳ khu vực</p>
+<p class="gsky__price"><span class="gsky__num allowedit">{'' if K.get('gia_chu') else 'Từ '}{d(mm(K['vi_du'])[0])}</span>/tháng{K.get('gia_chu') or ', tuỳ khu vực'}</p>
 <ul class="gsky__list">
 ''' + ''.join(f'<li class="gsky__item{na(i)}"><span class="gsky__text allowedit">{t(x)}</span></li>\n' for i, x in enumerate(K['y_chinh'])) + f'''</ul>
 <div class="gsky__cta"><a class="gsky__btn gsky-go ws1Link" href="#tinh-gia">Tính giá &amp; đăng ký</a><a class="gsky__btn gsky__btn--line ws1Link" href="tel:{HL['tel']}">Gọi {HL['so']}</a></div>
@@ -66,7 +66,7 @@ def bang(rows, dv, HEAD=HEAD):
     for i, (ma, ten, tb, nha, tra, *url) in enumerate(rows):
         gia, nut = 'Gọi báo giá', f'<a class="gskc__btn ws1Link" href="tel:{HL["tel"]}" aria-label="Gọi hỏi giá gói {ten}">Gọi hỏi giá</a>'  # empty code = no price in data
         if ma:
-            lo, hi = mm(ma); gia = f'{d(lo)} – {d(hi)}'
+            lo, hi = mm(ma); gia = d(lo) if lo == hi else f'{d(lo)} – {d(hi)}'
             nut = f'<a class="gskc__btn ws1Link" href="#tinh-gia" data-code="{dv}" data-value="{ma}" aria-label="Tính giá gói {ten}">Tính giá</a>'
         if url:  # 6th item = package sold on another page: link there instead of picking it in the calculator
             nut = f'<a class="gskc__btn ws1Link" href="{url[0]}" aria-label="Xem gói {ten}">Xem gói</a>'
@@ -98,7 +98,7 @@ wr('ai-chon', f'''<div class="gskn"><div class="gskn__container ws1DefaultWidth"
 <div class="gskn__col"><h3 class="gskn__sub ws1Name">Nên xem gói khác nếu</h3><ul class="gskn__list">{khac}</ul></div>
 </div>
 <h2 class="gskn__title gskn__title--two ws1Name">Lắp gói {K['ten']} đóng bao nhiêu tiền?</h2>
-<p class="gskn__desc ws1Des">Ví dụ gói {K['ten']} {d(V)}/tháng. Phí hoà mạng {d(PHI)} đóng 1 lần, miễn phí công lắp, không đặt cọc.</p>
+<p class="gskn__desc ws1Des">Ví dụ gói {K.get('ten_vi_du') or K['ten']} {d(V)}/tháng. Phí hoà mạng {d(PHI)} đóng 1 lần, miễn phí công lắp, không đặt cọc.</p>
 <table class="gskn__table"><thead class="gskn__thead"><tr class="gskn__hrow">{''.join(f'<th class="gskn__th allowedit" scope="col">{x}</th>' for x in H2)}</tr></thead>
 <tbody class="gskn__tbody">
 {rows}</tbody></table>

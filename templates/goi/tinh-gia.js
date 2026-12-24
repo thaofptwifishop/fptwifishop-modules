@@ -21,7 +21,7 @@ __DKO__
     show(q(root, '.tgoi__regions'), p[3].length > 1);
     hint.textContent = !st.g ? 'Khu vực này có nhiều mức giá. Bạn chọn phường / xã để xem đúng giá.' : 'Đây là giá phổ biến của khu vực. Bạn chọn phường / xã để xem đúng giá.';
     show(hint, !st.ward && (codesOf(st).length > 1 || !st.g));
-    html(q(root, '.tgoi-svc-list'), opts(['net', 'tv'].filter(function (s) { return sold(st, st.d, s).length; }).map(function (s) { return [s, D.dv[s]]; }), 'tgoi__opt', 'dv', st.s));
+    html(q(root, '.tgoi-svc-list'), opts(['net', 'tv', 'tri'].filter(function (s) { return D.dv[s] && sold(st, st.d, s).length; }).map(function (s) { return [s, D.dv[s]]; }), 'tgoi__opt', 'dv', st.s));
     html(q(root, '.tgoi-ver-list'), opts(sold(st, st.d, st.s).map(function (x) {
       return [x.ma, '<span class="tgoi__ver-name">' + esc(x.v) + '</span><span class="tgoi__ver-fit">' + esc(x.w) + '</span><span class="tgoi__ver-fit">' + esc(x.h) + '</span><span class="tgoi__ver-price">' + label(price(st, x)) + '</span>'];
     }), 'tgoi__ver', 'goi', st.ma));

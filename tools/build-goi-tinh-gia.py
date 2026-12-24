@@ -4,7 +4,7 @@
 # Shares data, price rules and ward search with /dang-ky-online (templates/dang-ky-online, build-dang-ky-online.py).
 import contextlib, io, os, re, runpy, sys
 R = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); os.chdir(R)
-page, line, ten = sys.argv[1:4]
+page, line, ten = sys.argv[1:4]  # 4th arg 'tri' = also offer the Triple (camera) packages
 keep = {p: open(p, encoding='utf-8').read() for p in ['modules/dang-ky-online/tinh-chi-phi_copN.html']}
 with contextlib.redirect_stdout(io.StringIO()):
     B = runpy.run_path('tools/build-dang-ky-online.py')
@@ -12,6 +12,8 @@ for p, t in keep.items():
     open(p, 'w', encoding='utf-8').write(t)
 rd, js, A = B['rd'], B['js'], B['DATA']
 dv = {'net': 'Chỉ Internet', 'tv': 'Internet + truyền hình FPT Play V.VIP'}
+if sys.argv[4:] == ['tri']:
+    dv['tri'] = 'Internet + truyền hình + 1 camera'
 ix = [i for i, g in enumerate(A['goi']) if g['d'] == line and g['s'] in dv]
 assert ix, line
 wifi = lambda g: ' + '.join(re.sub(r' Wi-Fi 6$', '', A['tb'][t][0]) for t in g['tb'] if t.startswith('M')) + ' WiFi 6'
