@@ -23,7 +23,7 @@ Mở chat mới: gắn đúng thư mục ở cột "Gắn", dán câu mở chat.
 - [ ] **Thao hẹn làm 25/12**: cho các chỗ còn lại của FTEL30 tự ẩn. Hết 31/01/2027. Tự ẩn sẵn: bảng giá mọi trang, /dang-ky-online, /bao-gia-internet-fpt, hero /khuyen-mai-lap-mang-fpt, trang gói Sky, Meta. KHÔNG tự ẩn được, phải sửa tay 01/02/2027: title + mô tả + hỏi đáp (cop1159) của /khuyen-mai-lap-mang-fpt; 3 bài /goi-cuoc-fpt-uu-dai-lap-wifi-nhanh-gia-re, /khuyen-mai-fpt-giam-30-cuoc-3-thang-dau-den-31012027, /wifi-fpt-gia-bao-nhieu
 - [ ] Hỏi Thao: bài khuyến mãi + bài gói cước ưu đãi ghi Combo Camera, Triple Camera cũng giảm 30%, nhưng bảng giá và /dang-ky-online không giảm Triple → bên nào đúng
 - [ ] Trả sau không áp dụng F1, F2, F3 (Thao 23/12): 2 trang tính đã đúng; các trang khác còn cho trả sau → rà, sửa
-- [ ] Chưa đổi "App xem truyền hình FPT Play gói V.VIP" (box bán thêm 550k): /wifi-7-fpt-speedx, /goi-cuoc-fpt-gia-re, Bé AI, bài SEO; ảnh thẻ Combo còn in "Internet - Truyền hình"
+- [ ] Chưa đổi "App xem truyền hình FPT Play gói V.VIP" (box bán thêm 550k): /goi-cuoc-fpt-gia-re, Bé AI, bài SEO; ảnh thẻ Combo còn in "Internet - Truyền hình"
 - [ ] Để sau: trang con các camera khác (Dome, Bullet...) còn ghi "phí lắp đặt theo khu vực" trong form → hỏi Thao chính sách từng dòng rồi sửa
 - [ ] Để sau: camera cho khách doanh nghiệp
 - Lưu ý: Combo Sky F1 thêm tay vào `data/km-ftel30.json` (60 nhóm) → quét lại thì phải thêm lại. Bản cũ trên Light: `__bgf_bk_20261223a`, `__modBak_bang-gia-fpt_cop422_23_12`, `__metaBak_khuyen-mai_23_12`, camera `__modBak_<slug>_<cop>_23_12`.
