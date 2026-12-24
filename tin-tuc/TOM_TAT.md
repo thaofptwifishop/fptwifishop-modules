@@ -20,6 +20,7 @@ Gắn thư mục Mac: "viet bai tin tuc". Không đọc lại chat cũ, không �
 
 ## Đã viết lại, CHỜ so Search Console trước/sau (`gsc_so_sanh`), đừng sửa lại trước ngày này
 - 07/01/2027 (mốc 17/12): phi-lap-dat-mang-fpt, chi-phi-lap-dat-internet-wifi-la-bao-nhieu, lap-mang-fpt-binh-duong-co-mat-phi-gi-khong, wifi-fpt-bat-dang-nhap, goi-an-tam-fpt-camera, chuyen-dia-diem-mang-fpt. Tụt rõ → bổ sung ý thiếu hoặc khôi phục (NHAT_KY)
+- 08/01 (mốc 18/12): cach-tra-cuu-ma-khach-hang-fpt (đang tụt từ trước khi sửa, xem kỹ)
 - 12/01 (mốc 21–22/12): sua-loi-mang-fpt-cham-…, nen-lap-mang-internet-nao-…, huong-dan-sua-loi-mang-fpt-…, doi-mat-khau-wifi-fpt, huong-dan-do-speedtest-…, Kiem-tra-mang-Fpt, camera-fpt-offline-…, huong-dan-xem-ngoai-hang-anh, xem-ngoai-hang-anh-tren-k-plus, xem-ngoai-hang-anh-tren-dien-thoai, tong-dai-fpt-thu-dau-mot-…, cach-tach-song-wifi-…, goi-cuoc-fpt-gia-re, cac-goi-mang-fpt
 - 13/01 (mốc 23/12): kiem-tra-ha-tang-fpt-chung-cu, 2 bài điểm giao dịch
 - 14/01 (mốc 24/12): bảo trì Hi FPT, đèn modem, Hi FPT là gì, đóng tiền mạng FPT, tra cứu hóa đơn FPT, xem Ngoại hạng Anh trên tivi, meta-fpt, hủy mạng FPT, tổng đài Dĩ An, WiFi quán cafe, WiFi thẻ/phòng trọ, ẩn WiFi FPT
