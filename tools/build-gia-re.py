@@ -83,7 +83,7 @@ body = ''.join([
  '<p class="cop0-gcr__caption">Combo Sky V.VIP: Internet 1 Gbps kèm truyền hình FPT Play</p>',
  h2('Cách chọn gói WiFi FPT giá rẻ mà không trả thừa'),
  ds([b('Nhà nhỏ, phòng trọ:') + ' Internet Sky là đủ dùng.',
-     b('Nhà nhiều tầng:') + ' chọn F1 hoặc F2 để có thêm WiFi Mesh. Xem ' + a('/goi-sky-f1-f2-f3-fpt-khac-gi-nhau', 'gói Sky F1, F2, F3 khác nhau thế nào') + '.',
+     b('Nhà nhiều tầng:') + ' chọn F1 hoặc F2 để có thêm WiFi Mesh. Xem ' + a('/goi-sky-fpt', 'gói Sky F1, F2, F3 khác nhau thế nào') + '.',
      b('Livestream, gửi file nặng:') + ' chọn gói Meta, tải lên 1 Gbps.',
      b('Có tivi:') + ' đăng ký combo ngay từ đầu.'], 'ol'),
  h2('Đăng ký gói cước FPT giá rẻ thế nào?'),
