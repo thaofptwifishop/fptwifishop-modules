@@ -1,4 +1,4 @@
-# TIN TỨC fptwifishop.vn – tóm tắt (cập nhật 18/12/2026)
+# TIN TỨC fptwifishop.vn – tóm tắt (cập nhật 24/12/2026)
 
 ---- COPY VÀO CHAT MỚI ----
 kết nối repo. Viết bài tin tức: <đề tài / từ khoá> (hoặc: sửa bài Light AI <link>).
@@ -80,6 +80,10 @@ Gắn thư mục Mac: "viet bai tin tuc" (lưu bản HTML mỗi bài + file tả
 - ✅ 23/12 Viết lại /danh-sach-diem-giao-dich-tai-binh-duong (id 163576, từ khoá "điểm giao dịch FPT Bình Dương", 8 điểm, giữ ảnh tập thể thật, ảnh đại diện mới áo cam có logo FPT). HTML cũ: Mac `tam/gop-23-12/`. Khoảng 13/01/2027 so Search Console trước/sau.
 - Điểm Bàu Bàng (Thao 23/12: còn mở, giờ theo quy định chung của công ty như các chi nhánh khác) không có trong danh sách fpt.vn → `BO_SUNG` của tools/phong-giao-dich.py tự chèn sau nhóm Bình Dương; tổng toàn quốc = 303.
 - Sự thật (Thao 23/12): ra quầy đóng tiền chỉ cần mã khách hàng; không cầm CCCD thì dùng VNeID; khách hay tự ra quầy để hủy hợp đồng hoặc báo lỗi đường truyền.
+- ✅ 24/12 Viết lại 3 bài: /huong-dan-tao-yeu-cau-bao-tri-mang-fpt-qua-ung-dung-hi-fpt (id 233854, "bảo trì mạng FPT"), /den-modem-fpt-bao-loi-y-nghia-tung-mau (id 321999), /huong-dan-su-dung-hi-fpt-moi-nhat (id 155333, "Hi FPT là gì"). Gộp 301 + gỡ 2 sitemap + đổi link/bài liên quan 17 bài: blog-235411, 240816, 240784, 298729 → bài bảo trì; 154577 → bài Hi FPT. HTML cũ: `__gopBak_<slug>` + Mac `tam/gop-24-12/`; sitemap cũ `__smBak_<811|863>_24_12_hifpt`; bài liên quan `__soBak_<id>`. Khoảng 14/01/2027 so Search Console trước/sau.
+- Bảng đèn modem lấy từ các bài /huong-dan-su-dung-…: AX3000CV2 chỉ 1 đèn STATUS (trắng = bình thường), AX8000C bình thường thì đèn TẮT, AC1200Z đèn POWER đỏ là bình thường.
+- Chờ Thao: ai gọi lại cho khách sau khi tạo yêu cầu trên Hi FPT (bài đang không ghi); /los-tren-wifi-la-gi-cach-khac-phuc-loi-los-nhanh-nhat trùng một phần với bài đèn modem → gộp 301?
+- Không thêm `baseSalary` vào JobPosting bài tuyển CTV: chỉ có hoa hồng, không có lương cơ bản; cảnh báo Search Console 23/12 là không nghiêm trọng.
 - Đề tài còn trống: modem G97RG6M, AC1000C, G97RG3 (chưa có bài).
 
 ## Đề tài chờ chọn (từ truy vấn khách cũ ở Ads)
