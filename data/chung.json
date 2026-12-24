@@ -64,7 +64,8 @@
  "khach_dang_dung": {
   "tong_dai": "1900 6600",
   "app": "Hi FPT",
-  "url": "/hi-fpt"
+  "url": "/hi-fpt",
+  "goi_lai": "Thao 24/12/2026: khách tạo yêu cầu trên Hi FPT xong thì kỹ thuật viên gọi lại cho khách"
  },
  "sai": [
   {
