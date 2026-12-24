@@ -26,7 +26,8 @@ BO = set('fpt la gi sao j cua co khong duoc va thi cho tren o tai bi bao nhieu c
 
 def tu(x):
     x = unicodedata.normalize('NFD', x.lower().replace('đ', 'd'))
-    w = re.findall(r'[a-z0-9]+', ''.join(c for c in x if unicodedata.category(c) != 'Mn'))
+    x = ''.join(c for c in x if unicodedata.category(c) != 'Mn')
+    w = re.findall(r'[a-z0-9]+', re.sub(r'\bca\s+phe\b', 'cafe', x))
     return ['wifi' if c in ('mang', 'internet') else c for c in w]
 
 
@@ -55,22 +56,31 @@ def link(x):
     print('JS (chay trong tab do): ' + JS)
 
 
-def compare(slug, title, src, rows):
+def compare(slug, title, src, rows, url=''):
     B = gon.blocks(src)
     bs = [b['text'] for b in B]
     dau = [title] + [b['text'] for b in B if re.fullmatch(r'h[1-4]', b['tag'])]
-    kq, n = {'THIEU': [], 'CHI TRONG THAN': [], 'OK': []}, 0
+    kq, n, thap = {'THIEU': [], 'CHI TRONG THAN': [], 'OK': []}, 0, {}
+    m = re.match(r'\s*/(\S+) \| ', rows)
+    if m and m.group(1) not in (slug, url):
+        sys.exit('dan nham: ket qua cua /%s, dang so bai /%s' % (m.group(1), url or slug))
+    cat = re.search(r'^còn (\d+) dòng', rows, re.M)
+    if cat:
+        print('NHAC: ket qua bi cat, con %s cum (thuong la cum hang thap) -> goi lai gsc_bai voi limit=200' % cat.group(1))
     for l in rows.split('\n'):
         c = [x.strip() for x in l.split(' | ')]
         if l.startswith(('#', '/')) or len(c) < 5:
             continue
         n += 1
         nhap, ht, vt = so(c[-4]), so(c[-3]), so(c[-1])
-        if not (nhap >= 2 or (ht >= 3 and (nhap or vt <= 15))):
-            continue
         q = ' | '.join(c[:-4])
         w = set(tu(q)) - BO
         if not w or not any(x.isalpha() and len(x) > 1 for x in w):
+            continue
+        if not (nhap >= 2 or (ht >= 3 and (nhap or vt <= 15))):
+            if not any(khop(q, d) for d in dau):
+                con = w - set().union(*map(tu, dau))
+                thap.setdefault(' '.join(sorted(con)), []).append((ht, vt, q, any(khop(q, t) for t in bs)))
             continue
         k, ghi = 'OK', ''
         if not any(khop(q, d) for d in dau):
@@ -79,6 +89,9 @@ def compare(slug, title, src, rows):
                 con = w - max((set(tu(d)) for d in dau + bs), key=lambda d: len(w & d))
                 ghi = '  <- thieu chu: ' + ' '.join(dict.fromkeys(x for x in tu(q) if x in con)) if con else '  <- du chu nhung bi tach roi'
         kq[k].append((nhap, ht, '  %s (%d nhap, %d hien thi, vi tri %s)%s' % (q, nhap, ht, c[-1], ghi)))
+    if not n and re.search(r'không có cụm nào|khong co dong nao', rows):
+        print('%s: Search Console chua co cum nao (bai moi hoac chua index)' % slug)
+        return kq
     if not n:
         sys.exit('khong co dong du lieu nao: kiem dung tai khoan, hoac bai chua index (o Kiem tra URL)')
     print('%s: %d cum, xet %d cum dang giu' % (slug, n, sum(map(len, kq.values()))))
@@ -87,7 +100,24 @@ def compare(slug, title, src, rows):
             print('%s (%d)' % (k, len(kq[k])) + (':' if k != 'OK' else ' trong tieu de/H2/H3'))
             if k != 'OK':
                 print('\n'.join(x[2] for x in sorted(kq[k], reverse=True)))
+    in_thap(thap)
     return kq
+
+
+def in_thap(thap):
+    """low-rank / rare queries not covered by a heading, grouped by the words no heading has."""
+    g = sorted(((sum(x[0] for x in v), c, sorted(v, reverse=True)) for c, v in thap.items()), reverse=True)
+    g = [x for x in g if x[0] >= 3]
+    if not g:
+        return
+    print('HANG THAP / IT NGUOI TIM, chua co trong tieu de/H2/H3 (%d nhom, gom theo chu thieu):' % len(g))
+    for t, c, v in g[:12]:
+        vt = [x[1] for x in v]
+        r = '%d' % min(vt) if round(min(vt)) == round(max(vt)) else '%d-%d' % (min(vt), max(vt))
+        print('  [%s] %d hien thi, vi tri %s%s: %s%s' % (c or 'du chu, bi tach roi', t, r, ', co trong than' if all(x[3] for x in v) else '',
+              '; '.join(x[2] for x in v[:3]), '; +%d cum' % (len(v) - 3) if len(v) > 3 else ''))
+    if len(g) > 12:
+        print('  ... con %d nhom nho hon' % (len(g) - 12))
 
 
 if __name__ == '__main__':
@@ -100,6 +130,6 @@ if __name__ == '__main__':
         if not p:
             sys.exit('chua co %s trong repo: viet (bai.py viet) xong moi so duoc' % a[1])
         e = next((x for x in json.load(open(os.path.join(R, 'tin-tuc', 'danh-sach.json'), encoding='utf-8')) if x['file'] == a[1] + '.html'), {})
-        compare(a[1], e.get('title', ''), open(p, encoding='utf-8').read(), sys.stdin.read())
+        compare(a[1], e.get('title', ''), open(p, encoding='utf-8').read(), sys.stdin.read(), e.get('url', '').strip('/'))
     else:
         sys.exit(open(__file__, encoding='utf-8').read().split('\nimport')[0])

@@ -7,10 +7,10 @@
 #   bai.py xem <slug> [dan-y | 10-30 | "chu"]   doc bai danh so khoi
 #   bai.py sua <slug> < lenh.txt    @12= thay | @12x xoa | @12-15x | @12+ them sau | ~cu => moi | title: / desc: / kw: / img: ...   -> build + cham
 #   bai.py cham <slug>              build + cham, loi kem so khoi
-#   bai.py xong <slug> [slug...]    build + cham + commit + push, in 1 dong lenh Light + 1 dong lenh Mac
+#   bai.py xong <slug> [slug...]    (bai vua 'viet' phai chay gsc-so truoc) build + cham + commit + push, in 1 dong lenh Light + 1 dong lenh Mac
 #   bai.py xong --nho <slug> [...]  sua nho bai cu chua dat chuan: chi chan LOI MOI (so voi ban goc luc nhap / commit truoc)
 #   bai.py dang <slug> <id> "<viec>" <mới|sửa lớn|sửa nhỏ>   sau khi len web: trang thai + can-index.csv + push
-#   bai.py anh < prompt.txt        ca doan = prompt; dong dau tuy chon 'khung: 16:9', 'mau: /Files/224/x.webp'; {KTV} {KD} {KH} = ky thuat vien, kinh doanh, khach nu -> in lenh Light (tin-tuc/ANH_LIGHT.md)
+#   bai.py anh < prompt.txt        nhieu anh: ngan bang dong ===; moi doan = 1 prompt; dong dau tuy chon 'khung: 16:9', 'mau: /Files/224/x.webp'; {KTV} {KD} {KH} = ky thuat vien, kinh doanh, khach nu -> in lenh Light (tin-tuc/ANH_LIGHT.md)
 #   bai.py anh-mau [so|chu]        danh sach prompt mau, hoac in dung 1 mau (tin-tuc/ANH_MAU.md)
 #   bai.py gop <bai giu> <bai cu> [...]          in lenh Light: xem truoc -> gop (301, sitemap, danh muc, link, bai lien quan) + noi trong repo con nhac bai cu
 #   bai.py gop --ghi <bai giu> <bai cu> [...]    sau khi Light bao xong:true: doi link trong nguon/, bo khoi trang.json, ghi NHAT_KY, push
@@ -95,6 +95,10 @@ def cham(slug):
     return not c.returncode
 
 
+def gsc_path(slug):
+    return os.path.join(R, '.git', 'cho-gsc-so', slug)
+
+
 def dat_meta(slug, kv):
     if 'img' in kv and not re.fullmatch(r'/Files/\S+\.(jpe?g|png|webp)', kv['img'], re.I):
         sys.exit('img: phai dang /Files/224/ten.jpg')
@@ -124,6 +128,8 @@ def viet(txt):
     html = '%s\n<div class="fpt-article">\n%s\n</div>\n' % (style, gon.compile_(than))
     open(p, 'w', encoding='utf-8').write(re.sub(r'\n{3,}', '\n\n', html))
     dat_meta(slug, kv)
+    os.makedirs(os.path.dirname(gsc_path(slug)), exist_ok=True)
+    open(gsc_path(slug), 'w').close()
     cham(slug)
 
 
@@ -203,16 +209,17 @@ def sua(slug, txt):
     cham(slug)
 
 
-def day(msg):
-    run('git', 'add', 'tin-tuc', 'data/trang.json', 'data/chung.json', 'data/tu-da-chot.json')
-    if run('git', 'diff', '--cached', '--quiet').returncode:
-        run('git', 'commit', '-qm', msg + TAIL)
+def day(msg, chi=None):
+    f = [chi] if chi else ['tin-tuc', 'data/trang.json', 'data/chung.json', 'data/tu-da-chot.json']
+    run('git', 'add', *f)
+    if run('git', 'diff', '--cached', '--quiet', '--', *f).returncode:
+        run('git', 'commit', '-qm', msg + TAIL, *(['--', chi] if chi else []))
     for _ in range(2):
         p = run('git', '-c', 'push.negotiate=true', 'push', '-q', 'origin', 'HEAD:main')
         if not p.returncode:
             return run('git', 'rev-parse', 'HEAD').stdout.strip()
         run('git', 'fetch', '-q', '--depth=50', 'origin', 'main')
-        if run('git', 'rebase', '-q', 'origin/main').returncode:
+        if run('git', 'rebase', '-q', '--autostash', 'origin/main').returncode:
             run('git', 'rebase', '--abort')
             break
     sys.exit('push loi: ' + p.stderr)
@@ -221,6 +228,10 @@ def day(msg):
 def xong(slugs):
     nho = '--nho' in slugs
     slugs = [tim(s) for s in slugs if s != '--nho']
+    thieu = [s for s in slugs if os.path.exists(gsc_path(s))]
+    if thieu:
+        sys.exit('CHUA SO Search Console, chua day gi len:\n' + '\n'.join(
+            '  %s: MCP gsc_bai(limit=200) -> bai.py gsc-so %s <<E + dan nguyen ket qua (bai moi: dan ca dong "không có cụm nào")' % (s, s) for s in thieu))
     if not all([(cham_nho if nho else cham)(s) for s in slugs]):
         sys.exit('con LOI -> sua roi chay lai')
     sha = day('tin tuc: ' + ', '.join(slugs))
@@ -316,7 +327,7 @@ def anh_mau(x=''):
     print('\n'.join('### ' + m.strip() for m in c[:2]) or 'khong co mau "%s"' % x)
 
 
-def anh(txt):
+def anh1(txt):
     khung, mau, l = '3:2', [], []
     for x in (y.strip() for y in txt.strip().split('\n')):
         m = re.match(r'(khung|mau):\s*(\S+)$', x)
@@ -340,14 +351,30 @@ def anh(txt):
         sys.exit('khong dua gia / khuyen mai vao anh (gia doi thi anh sai)')
     if not re.search(r'chỉ có đúng|không (có |thêm )?chữ', p, re.I):
         sys.exit('ghi ro: "Khong chu trong anh" hoac "Chi co dung N dong chu: ..."')
-    sha = run('git', 'rev-parse', 'origin/main').stdout.strip()
     o = {'khung': khung}
     if mau:
         o['mau'] = mau
-    print('LIGHT (tab ManageProduct?type=blog):')
-    print("eval(await (await fetch('%s%s/tools/light-tools.js')).text()); await __anhVe(%s,%s)" % (
-        REPO, sha, json.dumps(p, ensure_ascii=False), json.dumps(o)))
-    print('Roi: await __anhCho()   (lap den khi xong:true) -> xem anh, soat dau -> bai.py sua: @n+ ![alt](src WxH)')
+    return {'mota': p, 'exp': o}
+
+
+def anh(txt):
+    doan = [x for x in re.split(r'^===+\s*$', txt, flags=re.M) if x.strip()]
+    if not 1 <= len(doan) <= 6:
+        sys.exit('1-6 anh moi lan, ngan nhau bang dong ===')
+    l = []
+    for i, x in enumerate(doan, 1):
+        try:
+            l.append(anh1(x))
+        except SystemExit as e:
+            sys.exit('ANH %d: %s' % (i, e))
+    p = 'tin-tuc/anh-cho.json'
+    open(p, 'w', encoding='utf-8').write(json.dumps(l, ensure_ascii=False, indent=1) + '\n')
+    sha = day('anh cho ve: %d' % len(l), p)
+    print('LIGHT (tab ManageProduct?type=blog), %d anh:' % len(l))
+    print("eval(await (await fetch('%s%s/tools/light-tools.js')).text()); await __anhNhieu('%s')" % (REPO, sha, sha))
+    print('Roi: await __anhCho()   (lap den khi xong:true, KHONG tai lai trang) -> xem tung anh, soat dau -> bai.py sua: @n+ ![alt](src WxH)')
+    if len(l) > 1:
+        print("Ve lai rieng anh 2: sua prompt, chay lai bai.py anh chi voi anh do")
 
 
 def main(a):
@@ -359,7 +386,11 @@ def main(a):
         print('LINK GOI Y:\n' + '\n'.join(l[:8]))
     elif c in ('gsc', 'gsc-so') and n == 2:
         sys.stdout.flush()
-        sys.exit(subprocess.run(['python3', 'tools/gsc.py', 'link' if c == 'gsc' else 'so', a[1]]).returncode)
+        x = a[1] if c == 'gsc' else tim(a[1])
+        r = subprocess.run(['python3', 'tools/gsc.py', 'link' if c == 'gsc' else 'so', x]).returncode
+        if c == 'gsc-so' and not r and os.path.exists(gsc_path(x)):
+            os.remove(gsc_path(x))
+        sys.exit(r)
     elif c == 'viet' and n == 1:
         viet(sys.stdin.read())
     elif c == 'xem' and n in (2, 3):
