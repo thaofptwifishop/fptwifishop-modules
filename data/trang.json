@@ -3129,11 +3129,22 @@
   "sua_tay": []
  },
  {
-  "url": "/meta-fpt",
-  "title": "Gói FPT Meta: Internet 1Gbps Upload/Download - Chuyên Livestream, Bán Hàng",
+  "url": "/mang-fpt-cho-livestream",
+  "title": "Mạng FPT cho livestream: chọn gói nào, đấu nối ra sao?",
   "loai": "tin-tuc",
   "tinh": null,
-  "tu_khoa_chinh": "Gói FPT Meta",
+  "tu_khoa_chinh": "mạng FPT cho livestream",
+  "ads": false,
+  "sitemap": true,
+  "robots": "index,follow",
+  "sua_tay": []
+ },
+ {
+  "url": "/meta-fpt",
+  "title": "Gói Meta FPT: giá Meta, Meta F1 và Combo, tải lên 1 Gbps",
+  "loai": "landing",
+  "tinh": null,
+  "tu_khoa_chinh": "gói Meta FPT",
   "ads": false,
   "sitemap": true,
   "robots": "index,follow",

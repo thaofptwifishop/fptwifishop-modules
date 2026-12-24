@@ -427,15 +427,6 @@
     "status": "Đã đăng 24/12/2026 (id 244617). Viết lại: xem Ngoại hạng Anh trên tivi, bỏ gói và quà cũ, thêm FPT Play Box T650, gộp 301 bài Box T650 + nhiều thiết bị, ảnh đại diện mới"
   },
   {
-    "file": "meta-fpt.html",
-    "title": "Gói Meta FPT là gì? Giá cước, tốc độ và ai nên lắp",
-    "desc": "Gói Meta FPT là gói Internet 1 Gbps cả tải xuống và tải lên, hợp livestream, gửi file nặng. Xem giá Meta, Meta F1, so sánh với Sky, F-Game và phí lắp mới.",
-    "keyword": "gói Meta FPT",
-    "url": "/meta-fpt",
-    "status": "Đã đăng 24/12/2026 (id 251320). Viết lại theo từ khoá gói Meta FPT, thẻ giá, ảnh mới",
-    "img": "/Files/224/bia-goi-meta-fpt-nu-khach-hang-modem.jpg"
-  },
-  {
     "file": "cach-huy-hop-dong-fpt-thanh-ly-tam-ngung-mang-2026.html",
     "title": "Hủy mạng FPT: thủ tục, chi phí và cách tạm ngưng 2026",
     "desc": "Hủy mạng FPT qua tổng đài 1900 6600, app Hi FPT hoặc quầy giao dịch. Xem hủy hợp đồng FPT có mất phí không, giấy tờ cần mang, trả modem và cách tạm ngưng.",
@@ -524,5 +515,14 @@
     "url": "/chon-goi-sky-f1-f2-f3-theo-so-tang",
     "status": "Đã đăng 24/12/2026 (id 249102). đổi địa chỉ từ /goi-sky-fpt, viết gọn: chọn gói theo số tầng",
     "img": "/Files/224/goi-sky-fpt-gia-dinh.jpg"
+  },
+  {
+    "file": "mang-fpt-cho-livestream.html",
+    "title": "Mạng FPT cho livestream: chọn gói nào, đấu nối ra sao?",
+    "desc": "Mạng FPT cho livestream nên chọn gói có tải lên cao như Meta 1 Gbps. Xem khi nào Sky là đủ, cách cắm dây, chọn sóng 5GHz và kiểm tra trước giờ live bán hàng.",
+    "keyword": "mạng FPT cho livestream",
+    "url": "/mang-fpt-cho-livestream",
+    "status": "Claude viết, chưa đăng",
+    "img": "/Files/224/mang-fpt-livestream-ban-quan-ao.jpg"
   }
 ]
