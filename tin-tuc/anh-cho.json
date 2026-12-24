@@ -1,8 +1,17 @@
 [
  {
-  "mota": "Ảnh bìa bài viết khung ngang. Bên trái, chiếm khoảng 45% khung, trên nền trắng: dòng tiêu đề chữ xanh đậm, không nghiêng, rất to \"App FPT Life\", bên dưới dòng nhỏ hơn màu cam \"Xem camera trên điện thoại\". Bên phải: ảnh chụp thật, nhìn từ sau vai Khách hàng là một phụ nữ Việt Nam khoảng 30 tuổi, gương mặt xinh tươi tự nhiên, tóc đen dài ngang vai, áo sơ mi màu kem kín đáo. Khách ngồi trong quán cà phê sáng, một tay cầm điện thoại thông minh dựng đứng, màn hình quay về phía máy ảnh, rõ nét, chiếm khoảng một phần ba chiều cao khung. Nửa trên màn hình điện thoại hiện hình ảnh trực tiếp từ camera an ninh đặt trên cao: một phòng khách nhà Việt Nam gọn gàng, có ghế sofa, bàn gỗ, một chú chó nhỏ nằm trên thảm. Nửa dưới màn hình là nền trắng với một nút tròn màu cam hình micro và một hàng 5 biểu tượng nhỏ màu xám. Màn hình điện thoại không có chữ. Ánh sáng ban ngày tự nhiên, hậu cảnh mờ. Mọi chữ cách mép ảnh ít nhất 10%. Chỉ có đúng 2 dòng chữ trên, không chữ nào khác, không logo, không vẽ thiết bị camera, không giá.",
+  "mota": "Ảnh bìa bài viết khung ngang. Bên trái, chiếm khoảng 45% khung, trên nền trắng: dòng tiêu đề chữ xanh đậm, không nghiêng, rất to \"Gói Ngoại hạng Anh FPT\", bên dưới dòng nhỏ hơn màu cam \"Giá và cách đăng ký\". Bên phải: ảnh chụp thật, phòng khách buổi tối, nhìn từ sau vai Khách hàng là một phụ nữ Việt Nam khoảng 30 tuổi, gương mặt xinh tươi tự nhiên, tóc đen dài ngang vai, áo sơ mi màu kem kín đáo. Khách ngồi trên sofa cùng chồng khoảng 32 tuổi mặc áo thun xanh navy trơn, cả hai nhìn về phía tivi 55 inch treo tường. Màn hình tivi hiện trận bóng đá nhìn từ trên cao toàn cảnh: sân cỏ xanh, các cầu thủ rất nhỏ mặc áo trơn xanh dương và trắng, không thấy mặt, không bảng tỉ số, không chữ. Đèn vàng ấm, hậu cảnh hơi mờ. Mọi chữ cách mép ảnh ít nhất 10%. Chỉ có đúng 2 dòng chữ trên, không chữ nào khác, không logo, không giá, không người nổi tiếng.",
   "exp": {
    "khung": "16:9"
+  }
+ },
+ {
+  "mota": "Ảnh chụp thật, ánh sáng ban ngày tự nhiên. Phòng khách nhà Việt Nam gọn gàng, tivi 55 inch đặt trên kệ gỗ thấp, chiếm nửa khung hình, nhìn hơi chéo. Màn hình tivi hiện trận bóng đá nhìn từ trên cao toàn cảnh, cầu thủ rất nhỏ mặc áo trơn, không thấy mặt, không bảng tỉ số. Trên kệ cạnh tivi đặt đúng 1 chiếc modem lấy theo ảnh đính kèm (ảnh đính kèm chụp 3 góc của cùng một máy, chỉ vẽ 1 chiếc dựng đứng, góc mặt trước), giữ nguyên, không vẽ thêm hay sửa chi tiết, dây đi khuất ra sau kệ. Bên phải, Khách hàng là một phụ nữ Việt Nam khoảng 30 tuổi, gương mặt xinh tươi tự nhiên, tóc đen dài ngang vai, áo sơ mi màu kem kín đáo. Khách ngồi trên thảm, tay cầm điều khiển tivi, mỉm cười nhìn màn hình. Không chữ trong ảnh ngoài chữ có sẵn trên modem, không logo khác, không người nổi tiếng.",
+  "exp": {
+   "khung": "3:2",
+   "mau": [
+    "/Files/224/Modemaccesspoint/modem-fpt-ax3000cv2.webp"
+   ]
   }
  }
 ]
