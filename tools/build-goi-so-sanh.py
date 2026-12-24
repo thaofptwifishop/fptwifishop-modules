@@ -6,6 +6,9 @@ import glob, json, os, re
 R = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); os.chdir(R)
 C = json.load(open('data/chung.json'))
 G = [n['gia'] for f in sorted(glob.glob('data/tinh-*.json')) for n in json.load(open(f))['nhom'].values()]
+KM = next(k for k in C['dot_khuyen_mai'] if k['ma'] == 'FTEL30')
+# Promo line: hidden by CSS, JS shows it only from tu to den (GMT+7), so it disappears by itself after den.
+KM_CHU = '<strong>Giảm 30% cước tháng 12/2026 và tháng 1/2027</strong> cho khách đăng ký mới gói Combo đến hết ' + '/'.join(KM['den'].split('-')[::-1]) + '. Đăng ký tháng 1 được giảm cước tháng 1.'
 SAN = {'SKY': 195000}  # Thao 22/12: common pages say "from 195.000d" although a few places are 190.000d
 d = lambda v: format(v, ',').replace(',', '.') + 'đ'
 
@@ -55,6 +58,9 @@ css = '''
 .gskc__gia{color:#c2410c;font-size:1.7rem;font-weight:700;white-space:nowrap}
 .gskc__act{width:12rem;height:auto;overflow:visible;border:0;padding:1.2rem 0;text-align:right;vertical-align:middle}
 .gskc__btn{display:inline-block;min-width:11rem;padding:1.1rem 1.4rem;border:.15rem solid #c2410c;border-radius:1rem;background:#fff;color:#c2410c;font-size:1.5rem;font-weight:700;line-height:1.3;text-align:center;text-decoration:none;box-sizing:border-box}
+.gskc__km{display:none;margin:0 0 1.8rem;padding:1.2rem 1.6rem;border-radius:1rem;background:#fff1e6;color:#9a3412;font-size:1.6rem;line-height:1.5}
+.gskc__km--js-on{display:block}
+.gskc__tel{color:#c2410c;font-weight:700;text-decoration:none}
 .gskc__note{margin:1.4rem 0 0;color:#4b5563;font-size:1.5rem;line-height:1.6}
 @media only screen and (max-width:767px){
 .gskc{padding:2.8rem 0}
@@ -78,11 +84,12 @@ html = f'''<div class="gskc"><div class="gskc__container ws1DefaultWidth">
 <h2 class="gskc__title ws1Name">Sky, Sky F1, F2, F3 khác nhau thế nào?</h2>
 <p class="gskc__desc ws1Des">Cả 4 bản cùng tốc độ 1 Gbps tải xuống, 300 Mbps tải lên. Khác nhau ở số Mesh WiFi đi kèm, bạn chọn theo số tầng của nhà.</p>
 {bang(NET, 'net')}
-<p class="gskc__note allowedit">Giá tuỳ khu vực, đã gồm VAT. Bản F2, F3 chỉ có ở một số nơi. Đang dùng Sky mà muốn thêm Mesh thì chuyển lên F1 được.</p>
+<p class="gskc__note allowedit">Giá tuỳ khu vực, đã gồm VAT. Bản F2, F3 chỉ có ở một số nơi, gọi <a class="gskc__tel ws1Link" href="tel:{C['hotline']['tel']}">{C['hotline']['so']}</a> để kiểm tra nơi bạn ở. Đang dùng Sky mà muốn thêm Mesh thì chuyển lên F1 được.</p>
 <h2 class="gskc__title gskc__title--two ws1Name">Combo Sky: Internet kèm truyền hình FPT Play</h2>
 <p class="gskc__desc ws1Des">Tốc độ Internet giống gói Sky, thêm truyền hình FPT Play gói V.VIP. Nhà hay xem bóng đá, phim trên tivi thì chọn combo.</p>
+<p class="gskc__km allowedit">{KM_CHU}</p>
 {bang(TV, 'tv')}
-<p class="gskc__note allowedit">Smart TV từ năm 2018 xem được bằng ứng dụng FPT Play. Tivi đời cũ gắn thêm FPT Play Box {d(C['gia_chung']['FPT Play Box'])}.</p>
+<p class="gskc__note allowedit">Smart TV từ năm 2018 xem được bằng ứng dụng FPT Play. Tivi đời cũ gắn thêm FPT Play Box {d(C['gia_chung']['FPT Play Box'])}. Combo Sky F2, F3 tuỳ khu vực, bạn gọi <a class="gskc__tel ws1Link" href="tel:{C['hotline']['tel']}">{C['hotline']['so']}</a> để kiểm tra.</p>
 </div></div>'''
 js = '''(function () {
   if (window.gskySo && window.gskySo.destroy) { window.gskySo.destroy(); }
@@ -98,9 +105,15 @@ js = '''(function () {
     pick(t, 'goi', b.getAttribute('data-value'));
     window.scrollTo({ top: t.getBoundingClientRect().top + window.pageYOffset - 70, behavior: 'smooth' });
   };
+  var init = function () {
+    var t = new Date(Date.now() + 7 * 3600000).toISOString().slice(0, 10), ed = /EditViewLight/i.test(location.href);
+    try { ed = ed || /EditViewLight/i.test(window.top.location.href); } catch (e) { }
+    document.querySelectorAll('.gskc__km').forEach(function (k) { k.classList.toggle('gskc__km--js-on', ed || (t >= '__TU__' && t <= '__DEN__')); });
+  };
+  init();
   document.addEventListener('click', go);
-  window.gskySo = { init: function () { }, destroy: function () { document.removeEventListener('click', go); } };
-})();'''
+  window.gskySo = { init: init, destroy: function () { document.removeEventListener('click', go); } };
+})();'''.replace('__TU__', KM['tu']).replace('__DEN__', KM['den'])
 out = f'<input type="hidden" class="display-none preventedit" data-ws1light1class="w1-freecustom-copN">\n<style>\n{css}\n</style>\n{html}\n<script>\n{js}\n</script>\n'
 f = 'modules/goi-sky-fpt/so-sanh_copN.html'
 open(f, 'w', encoding='utf-8').write(out); print(f, len(out.encode()))
