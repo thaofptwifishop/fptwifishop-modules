@@ -341,17 +341,6 @@
   "sua_tay": []
  },
  {
-  "url": "/internet-cho-game-thu",
-  "title": "Internet cho game thủ",
-  "loai": "landing",
-  "tinh": null,
-  "tu_khoa_chinh": "Internet cho game thủ",
-  "ads": false,
-  "sitemap": true,
-  "robots": "index,follow",
-  "sua_tay": []
- },
- {
   "url": "/internet-gia-dinh",
   "title": "Internet gia dinh",
   "loai": "landing",
@@ -390,17 +379,6 @@
   "loai": "landing",
   "tinh": null,
   "tu_khoa_chinh": "Gói Internet FPT Cá Nhân",
-  "ads": false,
-  "sitemap": true,
-  "robots": "index,follow",
-  "sua_tay": []
- },
- {
-  "url": "/internet-wifi-cho-game-thu",
-  "title": "Internet FPT Cho Game Thủ – Gói F-Game | FPT WiFi Shop",
-  "loai": "landing",
-  "tinh": null,
-  "tu_khoa_chinh": "Internet FPT Cho Game Thủ",
   "ads": false,
   "sitemap": true,
   "robots": "index,follow",
@@ -1107,17 +1085,6 @@
   "loai": "tin-tuc",
   "tinh": null,
   "tu_khoa_chinh": "đổi mật khẩu wifi fpt",
-  "ads": false,
-  "sitemap": true,
-  "robots": "index,follow",
-  "sua_tay": []
- },
- {
-  "url": "/f-game-fpt",
-  "title": "Gói FPT F-Game: Internet 1Gbps Chuyên Game, Giảm Ping, Anti-Lag",
-  "loai": "tin-tuc",
-  "tinh": null,
-  "tu_khoa_chinh": "Gói FPT F-Game",
   "ads": false,
   "sitemap": true,
   "robots": "index,follow",
@@ -4068,5 +4035,27 @@
    "tinh",
    "tu_khoa_chinh"
   ]
+ },
+ {
+  "url": "/f-game-fpt",
+  "title": "Gói F-Game FPT: giá theo khu vực, Internet cho game thủ",
+  "loai": "landing",
+  "tinh": null,
+  "tu_khoa_chinh": "gói F-Game FPT",
+  "ads": false,
+  "sitemap": true,
+  "robots": "index,follow",
+  "sua_tay": []
+ },
+ {
+  "url": "/ultra-fast-fpt-la-gi",
+  "title": "Ultra Fast FPT là gì? Giá, cách kích hoạt và game hỗ trợ",
+  "loai": "tin-tuc",
+  "tinh": null,
+  "tu_khoa_chinh": "Ultra Fast FPT",
+  "ads": false,
+  "sitemap": true,
+  "robots": "index,follow",
+  "sua_tay": []
  }
 ]
