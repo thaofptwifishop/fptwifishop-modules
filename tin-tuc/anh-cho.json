@@ -1,20 +1,14 @@
 [
  {
-  "mota": "Ảnh bìa bài viết khung ngang. Bên trái, chiếm một nửa khung, trên nền trắng: dòng tiêu đề chữ xanh đậm, không nghiêng, rất to \"WiFi 6 FPT\", bên dưới dòng nhỏ hơn màu cam \"Gói cước, modem và cách chọn\". Bên phải: ảnh chụp thật trong phòng khách sáng, một modem trắng trong ảnh đính kèm đặt trên kệ gỗ thấp ở tiền cảnh, chỉ 1 chiếc, góc mặt trước, giữ nguyên hình dáng, không vẽ thêm hay sửa chi tiết, dây đi khuất ra sau máy. Phía sau, khách ngồi sofa dùng điện thoại, màn hình điện thoại quay về phía khách, không nhìn thấy nội dung. Khách hàng là một phụ nữ Việt Nam khoảng 30 tuổi, gương mặt xinh tươi tự nhiên, tóc đen dài ngang vai, áo sơ mi màu kem kín đáo. Mọi chữ cách mép ảnh ít nhất 12%. Chỉ có đúng 2 dòng chữ trên, không số điện thoại, không logo nào khác, không giá.",
+  "mota": "Ảnh bìa bài viết khung ngang. Bên trái, chiếm một nửa khung, trên nền trắng: dòng tiêu đề chữ xanh đậm, không nghiêng, rất to \"Combo Internet truyền hình FPT\", bên dưới dòng nhỏ hơn màu cam \"Chọn gói nào hợp nhà bạn?\". Bên phải: ảnh chụp thật nhìn từ sau lưng một gia đình Việt Nam 3 người ngồi sofa trong phòng khách buổi tối, xem tivi 55 inch treo tường; màn hình tivi hiện cảnh sân bóng đá trên cao với cỏ xanh và khán đài sáng đèn, không có cầu thủ, không có bảng tỉ số. Đèn vàng nhẹ, hậu cảnh gọn gàng. Mọi chữ cách mép ảnh ít nhất 10%. Chỉ có đúng 2 dòng chữ trên, không số điện thoại, không logo, không giá.",
   "exp": {
-   "khung": "16:9",
-   "mau": [
-    "/Files/224/Modemaccesspoint/modem-fpt-ax3000cv2.webp"
-   ]
+   "khung": "16:9"
   }
  },
  {
-  "mota": "Ảnh chụp thật, chính diện, phòng khách nhà phố Việt Nam ban ngày. Một modem trắng trong ảnh đính kèm đặt trên kệ tivi gỗ ở bên phải khung hình, chỉ 1 chiếc, góc mặt trước, giữ nguyên hình dáng, không vẽ thêm hay sửa chi tiết, dây đi khuất ra sau máy. Khách ngồi sofa dùng laptop, một bé trai khoảng 9 tuổi mặc áo thun xanh ngồi bàn học bằng máy tính bảng, một người đàn ông khoảng 35 tuổi mặc áo polo xám đứng xem điện thoại. Khách hàng là một phụ nữ Việt Nam khoảng 30 tuổi, gương mặt xinh tươi tự nhiên, tóc đen dài ngang vai, áo sơ mi màu kem kín đáo. Mọi màn hình đều quay lưng về máy ảnh, không nhìn thấy nội dung, tivi tắt màn hình đen. Không ai nhìn vào máy ảnh. Ánh sáng tự nhiên. Không có chữ, không logo, không nhân vật hoạt hình, không người nổi tiếng.",
+  "mota": "Ảnh chụp thật bằng ống kính 35mm, góc nhìn từ phía sau sofa, phòng khách nhà phố Việt Nam ban ngày. Tivi 55 inch treo tường ở giữa khung hình, nhìn chính diện, màn hình hiện lưới 6 khung ảnh chỉ gồm phong cảnh: núi, biển, rừng, thành phố ban đêm, cánh đồng, sân cỏ trống. Một kỹ thuật viên nam người Việt khoảng 30 tuổi đứng bên trái tivi, thấy rõ phần ngực áo, tay cầm điều khiển tivi màu đen hướng dẫn khách. Đồng phục kỹ thuật viên: áo sơ mi bảo hộ dài tay cài nút, thân áo và hai tay áo màu xanh tím than đậm, phần vai và ngực trên màu xám nhạt, một sọc ngang màu cam rộng khoảng 2 cm chạy ngang ngực đúng chỗ giáp giữa phần xám và phần xanh, cổ áo màu xanh tím than, hai túi ngực có nắp nằm ngay dưới sọc cam; quần dài cùng màu xanh tím than. Áo trơn, không chữ, không logo. Khách hàng là một phụ nữ Việt Nam khoảng 30 tuổi, gương mặt xinh tươi tự nhiên, tóc đen dài ngang vai, áo sơ mi màu kem kín đáo. Khách đứng bên phải nhìn lên màn hình. Ánh sáng tự nhiên. Không có chữ trong ảnh, không logo, không nhân vật hoạt hình, không người nổi tiếng.",
   "exp": {
-   "khung": "3:2",
-   "mau": [
-    "/Files/224/Modemaccesspoint/modem-fpt-ax3000cv2.webp"
-   ]
+   "khung": "3:2"
   }
  }
 ]
