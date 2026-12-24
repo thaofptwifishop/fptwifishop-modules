@@ -41,7 +41,7 @@ RULES=r'''[
 ]'''
 S0=BAI['gia'][:5]
 li='\n'.join(f'<div class="tbs__post ws1adsitem{" ws1NoDelete" if i==0 else ""}"><a class="tbs__postlink ws1Link" href="/{u}"><span class="tbs__posttext allowedit">{t}</span></a></div>' for i,(u,t) in enumerate(S0))
-DV=[('/internet-wifi-ca-nhan','Internet gia đình'),('/lap-dat-fpt-play','Truyền hình'),('/fpt-camera','Camera'),('/internet-wifi-cho-game-thu','Gói F-Game'),('/fpt-ra-mat-goi-cuoc-speedx-wi-fi-7','Wi-Fi 7'),('/fpt-doanh-nghiep','Doanh nghiệp'),('/khuyen-mai-lap-mang-fpt','Khuyến mãi')]
+DV=[('/internet-wifi-ca-nhan','Internet gia đình'),('/lap-dat-fpt-play','Truyền hình'),('/fpt-camera','Camera'),('/f-game-fpt','Gói F-Game'),('/fpt-ra-mat-goi-cuoc-speedx-wi-fi-7','Wi-Fi 7'),('/fpt-doanh-nghiep','Doanh nghiệp'),('/khuyen-mai-lap-mang-fpt','Khuyến mãi')]
 dv='\n'.join(f'<div class="tbs__item ws1adsitem{" ws1NoDelete" if i==0 else ""}"><a class="tbs__link ws1Link" href="{u}"><span class="tbs__linktext allowedit">{t}</span></a></div>' for i,(u,t) in enumerate(DV))
 css=f'''{M}.tbs{{padding:0 0 3.2rem;background:rgb(255,255,255)}}
 {M}.tbs__container{{max-width:120rem;margin:0 auto;padding-left:1.6rem;padding-right:1.6rem;box-sizing:border-box}}

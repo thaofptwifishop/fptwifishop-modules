@@ -17,7 +17,7 @@ MENU = [
     ('Internet', '/lap-mang-fpt', 'fa-wifi', [
         ('Internet cá nhân', '/internet-wifi-ca-nhan', 'fa-user'),
         ('Internet gia đình', '/lap-mang-fpt', 'fa-home-heart'),
-        ('Internet game thủ', '/internet-wifi-cho-game-thu', 'fa-gamepad-alt'),
+        ('Internet game thủ', '/f-game-fpt', 'fa-gamepad-alt'),
         ('Internet doanh nghiệp', '/fpt-doanh-nghiep', 'fa-building'),
         ('Gói giá rẻ nhất', '/goi-cuoc-fpt-gia-re', 'fa-tags'),
         ('Tính chi phí online', '/dang-ky-online', 'fa-calculator'),

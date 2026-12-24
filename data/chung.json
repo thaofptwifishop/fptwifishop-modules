@@ -4,7 +4,8 @@
  "phi_hoa_mang_wifi7": 750000,
  "phi_hoa_mang_doanh_nghiep": 400000,
  "ngay_dong_cuoc": "Thao 22/12/2026: cước trả sau đóng trước ngày 12 hằng tháng (cả tháng đầu và các tháng sau)",
- "tra_truoc_12t_moi_goi": "Thao 22/12/2026: F-Game, Wi-Fi 7, doanh nghiệp trả trước 12 tháng cũng tặng 1 tháng cước; phí hoà mạng Wi-Fi 7 và doanh nghiệp thanh toán online cũng giảm 50K",
+ "tra_truoc_12t_moi_goi": "Thao 22/12/2026: F-Game, Wi-Fi 7, doanh nghiệp trả trước 12 tháng cũng tặng 1 tháng cước; phí hoà mạng Wi-Fi 7 và doanh nghiệp thanh toán online cũng giảm 50K. Thao 24/12: F-Game trả trước 12 tháng CÓ tặng camera như các gói cá nhân",
+ "goi_fgame": "Thao 24/12/2026: F-Game có bản thêm Mesh cho nhà nhiều lầu, tương tự gói Sky, Meta (F1, F2; giá chưa có trong bảng giá → gọi báo giá). Ultra Fast vẫn hỗ trợ Liên Quân Mobile, FC Online, Valorant. fpt.vn 24/12: có F-Game F1 (modem + 1 Access Point) và Combo F-Game",
  "cong_lap": "miễn phí",
  "dat_coc": "không đặt cọc, cước trả sau theo tháng",
  "hotline": {
@@ -140,6 +141,8 @@
   "FPT Play Box lắp thêm": 660000,
   "_nguon_box": "Thao 22/12/2026: đăng ký combo KHÔNG còn tặng FPT Play Box. Lắp mới thêm box 550.000đ; khách đang dùng lắp thêm box 660.000đ",
   "Camera trả sau": 10000,
+  "Ultra Fast 1 tháng": 39900, "Ultra Fast 6 tháng": 239400, "Ultra Fast 13 tháng": 518700,
+  "_nguon_ultrafast": "fpt.vn/dich-vu-so/ultrafast, lấy 24/12/2026: bán dạng mã, không tự gia hạn, chỉ dùng trên đường truyền Internet FPT; gói F-Game có sẵn",
   "Giảm thanh toán online": 50000,
   "_nguon_online": "Thao 17/12/2026: trả sau lắp xong chỉ đóng phí hoà mạng 300.000đ, thanh toán online giảm 50K; cước tháng đầu tính từ ngày dùng được đến hết tháng, đóng trước ngày 12 tháng sau",
   "_nguon_camera": "fptwifishop.vn/fpt-camera, lấy 08/12/2026: giá camera Play 4, IQ4S khi đăng ký Gói An Tâm; An Tâm 7/15/30 tính theo tháng mỗi camera",

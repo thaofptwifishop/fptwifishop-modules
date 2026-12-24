@@ -24,7 +24,7 @@
   {"ma": "META F1", "d": "meta", "s": "net", "v": "Bản F1", "h": "Nhà 1 trệt 1 lầu", "tb": ["M6", "MESH1"], "cam": 1},
   {"ma": "COMBO META V.VIP", "d": "meta", "s": "tv", "v": "Gói thường", "h": "Nhà hàng, quán cafe", "tb": ["M6", "VVIP"], "cam": 1},
   {"ma": "TRIPLE META AN TAM 7", "d": "meta", "s": "tri", "v": "Gói thường", "h": "Có camera ngoài trời", "tb": ["M6B", "VVIP", "IQ4S", "CLOUD7"]},
-  {"ma": "FGAME", "d": "fgame", "s": "net", "v": "F-Game", "h": "Game thủ, chơi game online", "tb": ["M6"]},
+  {"ma": "FGAME", "d": "fgame", "s": "net", "v": "F-Game", "h": "Game thủ, chơi game online", "tb": ["M6"], "cam": 1},
   {"ma": "SpeedX1", "d": "wifi7", "s": "net", "v": "SpeedX1", "h": "Nhà nhiều thiết bị", "tb": ["M7"]},
   {"ma": "SpeedX1 F1", "d": "wifi7", "s": "net", "v": "SpeedX1 F1", "h": "Nhà cần phủ sóng rộng", "tb": ["M7", "AP7"]},
   {"ma": "COMBO SPEEDX1 V.VIP", "d": "wifi7", "s": "tv", "v": "Combo SpeedX1", "h": "Nhà nhiều thiết bị", "tb": ["M7", "VVIP"]},
