@@ -27,38 +27,44 @@ def doc(f):
             best = t
         if sum(k in ('h2', 'h3') for k, _ in best) >= 3:
             break
-    dau, chu, anh, bang = [], [], 0, 0
+    dau, chu, anh, bang, muc = [], [], 0, 0, [[]]
     for k, v in best:
         if k in ('h2', 'h3', 'h4'):
             if D.HET.match(v):
                 break
             if v and D.dem(v) <= 30:
+                v = re.sub(r'^\W*(\d+|[A-H])([.*]\d+)*[.*)\s:]+(?=\D)|^\W+', '', v)
                 dau.append(v)
                 chu.append(v)
+                muc.append([])
+                muc[-1].append(v)
         elif k == 'img':
             anh += 1
         elif k == 'table':
             bang += 1
         else:
             chu.append(v)
-    return dau, chu, anh, bang, 'FAQPage' in h
+            muc[-1].append(v)
+    return dau, chu, anh, bang, 'FAQPage' in h, [' '.join(m) for m in muc]
 
 
-tu = lambda x: [w.replace('wi-fi', 'wifi') for w in re.findall(r'[\w][\w.\-]*\w|\w', x.lower())]
+tu = lambda x: re.findall(r'\w[\w.\-]*\w|\w', re.sub(r'wi-fi', 'wifi', re.sub(r'(\d) (?=[gm](hz|bps))', r'\1', x.lower())))
+TEN = re.compile(r'(?<![\w-])(?=[\w-]*[A-Z0-9])(?:[A-Z][A-Z0-9]*(?:-[A-Z0-9]+)+|[A-Z]{3,}\d*|[A-Z]+\d+[A-Z0-9]*|\d+-?[A-Z]{2,})(?![\w-])')
+CHUNG = re.compile(r'kết nối|ổn định|công nghệ|khả năng|hiệu (suất|quả)|trải nghiệm|tối (đa|ưu)|cung cấp|người dùng|nhu cầu|phù hợp|hiện (nay|đại|hành)|thông tin|sản phẩm|dịch vụ|thời gian|chất lượng|nâng cao|cải thiện|đảm bảo|hỗ trợ|đáp ứng|vượt trội|nhanh chóng|lựa chọn|gia đình|thiết bị|hệ thống|gói cước|khu vực|tốc độ|truy cập|băng thông|dữ liệu|giải trí|mở rộng')
 
 
 def cum(chu):
+    """Vietnamese 2-3 word phrases, generic marketing words left out"""
     c = Counter()
     for d in chu:
         w = tu(d)
-        for n in (1, 2, 3):
+        for n in (2, 3):
             for i in range(len(w) - n + 1):
                 g = w[i:i + n]
-                if g[0] in BO or g[-1] in BO or any(len(x) < 2 and not x.isdigit() for x in g) or all(re.fullmatch(r'[\d.,\-]+', x) for x in g):
+                t = ' '.join(g)
+                if g[0] in BO or g[-1] in BO or CHUNG.search(t) or any(len(x) < 2 or re.search(r'\d', x) for x in g):
                     continue
-                if n == 1 and not re.search(r'[a-z]\d|\d[a-z]|^[a-z]{3,}$', g[0]):
-                    continue
-                c[' '.join(g)] += 1
+                c[t] += 1
     return c
 
 
@@ -86,16 +92,27 @@ def main(a):
     for g in sorted(diem, key=lambda g: diem[g], reverse=True):
         if not any(g in r or r in g for r in ra):
             ra.append(g)
-    print('CHU >=%d TRANG TOP CO, MINH KHONG: %s' % (can, ', '.join('%s (%d)' % (g, diem[g][0]) for g in ra[:25]) or 'khong'))
-    W = lambda t: set(tu(t)) - BO
-    co = [W(t) for t in minh[1]]
+    ten = [set(TEN.findall(' '.join(x[1]).replace('Wi-Fi', 'WiFi'))) for _, x in khac]
+    tm = ' '.join(minh[1]).lower()
+    tr = Counter(t for k in ten for t in k if t.lower() not in tm and not t.isdigit())
+    print('TEN, THUAT NGU >=%d TRANG CO, MINH KHONG: %s' % (can, ', '.join('%s (%d)' % x for x in tr.most_common(15) if x[1] >= can) or 'khong'))
+    print('CHU >=%d TRANG CO, MINH KHONG: %s' % (can, ', '.join('%s (%d)' % (g, diem[g][0]) for g in ra[:14]) or 'khong'))
+    W = lambda t: set(w for w in tu(t) if len(w) > 1 or w.isdigit()) - BO
+    co = [W(t) for t in minh[5]]
     chung = W(' '.join(minh[0][:1]))
     print('MUC TRANG TOP CO, MINH CHUA NOI TOI:')
-    for ten, x in khac:
-        t = [d for d in x[0] if not QC.search(d) and len(W(d) - chung) >= 1 and max((len((W(d) - chung) & m) / len(W(d) - chung) for m in co), default=0) < 0.6]
-        print('  %s: %s' % (ten, ' · '.join(d[:75] for d in t[:8]) or 'khong'))
-    ho = [W(t) for _, x in khac for t in x[1]]
-    r = [d for d in minh[0] if not QC.search(d) and len(W(d) - chung) >= 2 and max((len((W(d) - chung) & m) / len(W(d) - chung) for m in ho), default=0) < 0.6]
+    da = []
+    for t_, x in khac:
+        t = []
+        for d in x[0]:
+            k = W(d) - chung
+            if QC.search(d) or len(k) < 2 or k in da or max((len(k & m) / len(k) for m in co), default=0) >= 0.7:
+                continue
+            da.append(k)
+            t.append(d)
+        print('  %s: %s' % (t_, ' · '.join(d[:75] for d in t[:7]) or 'khong'))
+    ho = [W(t) for _, x in khac for t in x[5]]
+    r = [d for d in minh[0] if not QC.search(d) and len(W(d) - chung) >= 2 and max((len((W(d) - chung) & m) / len(W(d) - chung) for m in ho), default=0) < 0.7]
     print('MINH CO, TRANG TOP KHONG (goi y dong hon:): %s' % (' · '.join(d[:80] for d in r[:8]) or 'KHONG CO GI RIENG -> them kinh nghiem that, anh that, bang tra'))
 
 
