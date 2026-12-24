@@ -1,8 +1,8 @@
 [
  {
-  "mota": "Ảnh chụp thật, góc nhìn từ phía sau vai, hơi lệch bên phải. Khách hàng là một phụ nữ Việt Nam khoảng 30 tuổi, gương mặt xinh tươi tự nhiên, tóc đen dài ngang vai, áo sơ mi màu kem kín đáo. Chị ngồi ghế trong phòng khách gọn gàng buổi tối, đeo tai nghe chụp tai màu trắng trơn, hai tay đặt trên bàn phím và chuột, thấy nửa mặt đang cười chăm chú. Trước mặt là một màn hình máy tính lớn quay về phía máy ảnh, trên màn hình là một game đua xe tự nghĩ ra: một chiếc xe thể thao màu xanh dương chạy trên đường ven biển lúc hoàng hôn, không có chữ, không có số, không bảng điểm. Bên trái màn hình, trên mặt bàn gỗ, có đúng 1 modem WiFi trắng, chép y nguyên modem trong ảnh đính kèm, chỉ 1 chiếc, góc mặt trước, không ăng-ten, giữ nguyên không vẽ thêm hay sửa chi tiết, dây đi khuất ra sau bàn. Đèn bàn sáng vàng ấm, hậu cảnh kệ sách mờ nhẹ. Trong ảnh không có dòng chữ nào ngoài chữ FPT nhỏ trên modem, không logo khác, không nhân vật hoạt hình, không người nổi tiếng, không giá.",
+  "mota": "Ảnh bìa bài viết khung ngang. Bên trái, chiếm một nửa khung, trên nền trắng sạch: dòng tiêu đề chữ xanh dương đậm, không nghiêng, rất to, xếp 2 hàng \"Ultra Fast FPT\" và \"là gì?\", bên dưới dòng nhỏ hơn màu cam \"Giảm ping khi chơi game\". Bên phải: ảnh chụp thật, góc nhìn ngang tầm vai. Khách hàng là một phụ nữ Việt Nam khoảng 30 tuổi, gương mặt xinh tươi tự nhiên, tóc đen dài ngang vai, áo sơ mi màu kem kín đáo. Chị ngồi trên ghế sofa trong phòng khách sáng, hai tay cầm tay cầm chơi game màu trắng trơn, mắt nhìn sang phải ra ngoài khung hình, cười vui. Trên kệ gỗ thấp phía sau có đúng 1 modem WiFi trắng, chép y nguyên modem trong ảnh đính kèm, chỉ 1 chiếc, góc mặt trước, không ăng-ten, giữ nguyên không vẽ thêm hay sửa chi tiết, dây đi khuất ra sau kệ. Không có tivi, không có màn hình nào trong ảnh. Ánh sáng ban ngày dịu, hậu cảnh mờ nhẹ. Mọi chữ cách mép ảnh ít nhất 10%. Chỉ có đúng 3 dòng chữ trên, không chữ nào khác ngoài chữ FPT nhỏ trên modem, không logo khác, không nhân vật hoạt hình, không người nổi tiếng, không giá.",
   "exp": {
-   "khung": "3:2",
+   "khung": "16:9",
    "mau": [
     "/Files/224/Modemaccesspoint/modem-fpt-ax3000cv2.webp"
    ]
