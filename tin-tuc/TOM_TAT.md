@@ -7,7 +7,7 @@ kết nối repo, đọc tin-tuc/QUY_TAC.md, chọn bài cũ viết lại hôm n
 Gắn thư mục Mac: "viet bai tin tuc". Không đọc lại chat cũ, không đọc CONG_CU_LIGHT.md, NHAT_KY.md.
 
 ## File
-- `QUY_TAC.md` quy trình + văn phong · `ANH_LIGHT.md` tạo ảnh (chỉ mở khi vẽ) · `NHAT_KY.md` việc đã xong, tên bản sao lưu để hoàn tác
+- `QUY_TAC.md` quy trình + văn phong · `ANH_LIGHT.md` tạo ảnh (chỉ mở khi vẽ; mẫu: `bai.py anh-mau`) · `NHAT_KY.md` việc đã xong, tên bản sao lưu để hoàn tác
 - `danh-sach.json` tiêu đề, trạng thái từng bài · `can-index.csv` + Google Sheet index (id 12oCRWRv9R9LMg-X6suxZ9jYgbRbo_DFvrvf-qpl_d78): mỗi lần đăng/sửa thêm dòng ở cả 2, Thao ghi ngày đã index
 - `trang-con-box-f1.md` tra trước khi sửa bài; sửa xong xoá dòng
 - Sự thật Thao đã chốt: `data/chung.json` (`su_that_bai_viet`, `khach_dang_dung`, `xem_tren_tivi`…). Điểm giao dịch: `data/phong-giao-dich.json`, thẻ `{PHONG_GIAO_DICH:all}`
@@ -15,7 +15,7 @@ Gắn thư mục Mac: "viet bai tin tuc". Không đọc lại chat cũ, không �
 
 ## Mục tiêu
 - 10.000 nhấp/tháng từ Google tự nhiên, không backlink (Thao 18/12). Mỗi ngày 2–3 bài cũ, Claude đề xuất, Thao chọn, gửi dàn ý trước khi viết.
-- Chọn bài: `bash bai.sh cu 15` + Search Console (`gsc_co_hoi`, `gsc_tut`), ưu tiên bài đang có hiển thị. Bài 0 hiển thị → xét gộp 301.
+- Chọn bài: `bash bai.sh cu 1` → `gsc_chon_bai` (1 bảng theo hiển thị); thêm `gsc_co_hoi`, `gsc_tut` khi cần. Bài 0 hiển thị → xét gộp 301.
 - Đề tài mới: cụm từ bot 247 Thao gửi hằng ngày, truy vấn khách cũ bị phủ định ở Ads.
 
 ## Đã viết lại, CHỜ so Search Console trước/sau (`gsc_so_sanh`), đừng sửa lại trước ngày này
@@ -38,6 +38,6 @@ Gắn thư mục Mac: "viet bai tin tuc". Không đọc lại chat cũ, không �
 3. /doi-ten-wifi-fpt trùng /cach-doi-ten-wifi-fpt-bang-dien-thoai-… → giữ hay gộp?
 4. /hi-fpt là bài "theo dõi tiến trình hỗ trợ" → có cần gộp vào bài Hi FPT không?
 5. 48 bài cũ có giá gõ tay trong tiêu đề → chọn bài chuyển sang thẻ giá
-6. Ảnh trên web chưa có trong repo: /tong-dai-camera-fpt (1), /reset-modem-fpt-dung-cach… (4) → `__baiAnh` + `them-anh.py` trước khi dán lại
+6. 28 ảnh có trên web, chưa có trong repo (14 bài, soi 24/12) → đợt đồng bộ giá sẽ báo lỗi, không dán các bài này: `__baiAnh` + `them-anh.py`. cach-doi-ten-wifi 3, cach-dang-nhap-modem 5, reset-modem 4, tong-dai-…-1900 3, nen-lap-mang 2, xem-truc-tiep-bong-da 2, huong-dan-sua-loi 2; 1 ảnh: tong-dai-camera, chi-phi-lap-dat, lap-mang-…-mat-phi, chuyen-dia-diem, sua-loi-…-cham, ma-kich-hoat, Kiem-tra-mang
 7. Skill seo-viet ghi phí hoà mạng 299.000đ (đúng 300.000đ) → Thao sửa skill
 8. Để sau: đếm bài nào ra khách từ tab KhachDeLai của bot

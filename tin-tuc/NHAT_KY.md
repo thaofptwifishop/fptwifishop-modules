@@ -62,6 +62,7 @@ Tách từ TOM_TAT.md ngày 24/12/2026, giữ nguyên văn. Việc mới xong: t
 - ✅ 24/12 Viết lại /xem-ngoai-hang-anh-tren-smart-tv (id 244617, "xem Ngoại hạng Anh trên tivi"). Gộp 301 + gỡ sitemap + đổi bài liên quan: blog-244508 (Box T650), blog-244756 (nhiều thiết bị). HTML cũ: `__gopBak_<slug>` + Mac `tam/gop-24-12/`; sitemap cũ `__smBak_<811|863>_24_12_tivi`; danh mục cũ `__dmBak_24_12_tivi`. Bỏ khung "khách hàng may mắn, voucher 100K" (Thao: hỗ trợ riêng bằng tiền cá nhân). Khoảng 14/01/2027 so Search Console trước/sau.
 - Không thêm `baseSalary` vào JobPosting bài tuyển CTV: chỉ có hoa hồng, không có lương cơ bản; cảnh báo Search Console 23/12 là không nghiêm trọng.
 - Đề tài còn trống: modem G97RG6M, AC1000C, G97RG3 (chưa có bài).
+- ✅ 24/12 5 cải tiến công cụ: `bai.py gop` + `tools/gop-bai.js` (gộp bài 1 lệnh), `bai.sh top` + `tools/dan-y.py` (dàn ý bài top), `__baiDang` dán + kiểm 1 lần, MCP `gsc_chon_bai` (bảng chọn bài, code ở Mac `mcp-gsc/server.py`), tách `ANH_MAU.md` khỏi `ANH_LIGHT.md` + `bai.py anh-mau`.
 
 # Mục đề tài, đề xuất, còn chờ Thao trong bản TOM_TAT cũ (chép ngày 24/12/2026; bản đang dùng ở TOM_TAT.md)
 

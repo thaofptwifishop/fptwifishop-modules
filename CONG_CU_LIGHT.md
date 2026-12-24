@@ -144,6 +144,11 @@ Biết thêm gì về công cụ Light → sửa thẳng vào file này, không 
 - ✅ 22/12 (Thao duyệt) bỏ 13 bài đã 301 khỏi danh mục Tin tức (parentID rỗng), còn 152 bài; danh sách cũ: localStorage `__dmBak_22_12_bai301`. Từ nay gộp 301 bài nào thì bỏ danh mục bài đó luôn.
 - VIỆC RIÊNG, chưa làm: vài mô tả cũ dính chữ "Meta Description:"; 6 bài chưa thuộc nhóm lọc nào, chờ Thao xếp.
 
+## Gộp bài + dán bài không mở form (24/12)
+- `tools/gop-bai.js` (`__gop.thu/chay/cho`), lệnh in bằng `bai.py gop`. Cần `light-tools.js` + `doi-chu.js` (`__dc.v>=2`). Trạng thái: ✅ xem trước trên web thật; ✅ phần ghi mới thử với máy chủ GIẢ LẬP → lần gộp thật đầu tiên phải đọc kỹ kết quả.
+- `__baiDang` ghi thẳng `UpdateProduct` (✅ thử ghi + hoàn tác trên /nhap-tao-anh, ~2 giây). Bài MỚI: tạo trong iframe ẩn (✅ thử tới bước điền form, CHƯA bấm tạo thật).
+- `__smSua(thêm[],bỏ[],nhãn)`: sửa sitemap 811 + 863, thêm chỉ vào 811, đọc lại để kiểm; nhãn `null` = chỉ xem.
+
 ## Đổi chữ hàng loạt (✅ 16/12)
 - Đổi số điện thoại, câu chữ trong nhiều bài: `tools/doi-chu.js` (nạp ở tab ManageProduct?type=blog): `__dc.tim` → `__dc.thu` → `__dc.ghi`; dò toàn site (485 trang): `__dc.quet(/re/)`. Không mở từng bài, không in HTML ra chat.
 - Đổi CÂU theo danh sách, mỗi bài một kiểu: nạp `doi-chu.js` rồi `tools/doi-cau.js` → `__dc.tai()` → `__dcau.thu({id:["cũ => mới"]})` (giữ thẻ HTML, báo câu không khớp / link lệch / schema hỏng) → `__dc.ghi()`. Câu trong schema FAQ hay khác câu trên trang → phải dò riêng.

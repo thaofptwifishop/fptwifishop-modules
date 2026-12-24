@@ -5,12 +5,15 @@
 #   bai.py gsc-so <slug> < ket-qua  cum khach dang tim ma bai (nguon) con thieu trong tieu de/H2/H3
 #   bai.py viet < bai.txt           dau bai url/title/desc/kw, dong ---, roi than bai chu gon -> nguon + build + cham (bai moi lan viet lai)
 #   bai.py xem <slug> [dan-y | 10-30 | "chu"]   doc bai danh so khoi
-#   bai.py sua <slug> < lenh.txt    @12= thay | @12x xoa | @12-15x | @12+ them sau | ~cu => moi | title: / desc: / kw: ...   -> build + cham
+#   bai.py sua <slug> < lenh.txt    @12= thay | @12x xoa | @12-15x | @12+ them sau | ~cu => moi | title: / desc: / kw: / img: ...   -> build + cham
 #   bai.py cham <slug>              build + cham, loi kem so khoi
 #   bai.py xong <slug> [slug...]    build + cham + commit + push, in 1 dong lenh Light + 1 dong lenh Mac
 #   bai.py xong --nho <slug> [...]  sua nho bai cu chua dat chuan: chi chan LOI MOI (so voi ban goc luc nhap / commit truoc)
 #   bai.py dang <slug> <id> "<viec>" <mới|sửa lớn|sửa nhỏ>   sau khi len web: trang thai + can-index.csv + push
 #   bai.py anh < prompt.txt        ca doan = prompt; dong dau tuy chon 'khung: 16:9', 'mau: /Files/224/x.webp'; {KTV} {KD} {KH} = ky thuat vien, kinh doanh, khach nu -> in lenh Light (tin-tuc/ANH_LIGHT.md)
+#   bai.py anh-mau [so|chu]        danh sach prompt mau, hoac in dung 1 mau (tin-tuc/ANH_MAU.md)
+#   bai.py gop <bai giu> <bai cu> [...]          in lenh Light: xem truoc -> gop (301, sitemap, danh muc, link, bai lien quan) + noi trong repo con nhac bai cu
+#   bai.py gop --ghi <bai giu> <bai cu> [...]    sau khi Light bao xong:true: doi link trong nguon/, bo khoi trang.json, ghi NHAT_KY, push
 #   bai.py nhap <trang.html> [slug] lay bai cu tu file trang web vao nguon/
 import csv
 import datetime
@@ -93,6 +96,8 @@ def cham(slug):
 
 
 def dat_meta(slug, kv):
+    if 'img' in kv and not re.fullmatch(r'/Files/\S+\.(jpe?g|png|webp)', kv['img'], re.I):
+        sys.exit('img: phai dang /Files/224/ten.jpg')
     d = ds()
     e = next((x for x in d if x['file'] == slug + '.html'), None)
     if not e:
@@ -105,7 +110,7 @@ def dat_meta(slug, kv):
 
 def viet(txt):
     dau, _, than = txt.partition('\n---\n')
-    kv = dict(re.findall(r'^(url|title|desc|kw):\s*(.+?)\s*$', dau, re.M))
+    kv = dict(re.findall(r'^(url|title|desc|kw|img):\s*(.+?)\s*$', dau, re.M))
     thieu = [k for k in ('url', 'title', 'desc', 'kw') if k not in kv]
     if thieu or not than.strip():
         sys.exit('thieu %s (dau bai: url/title/desc/kw, roi dong ---)' % (', '.join(thieu) or 'than bai'))
@@ -173,8 +178,8 @@ def cham_nho(slug):
 
 
 def sua(slug, txt):
-    kv = dict(re.findall(r'^(title|desc|kw):\s*(.+?)\s*$', txt, re.M))
-    txt = re.sub(r'^(title|desc|kw):.*\n?', '', txt, flags=re.M)
+    kv = dict(re.findall(r'^(title|desc|kw|img):\s*(.+?)\s*$', txt, re.M))
+    txt = re.sub(r'^(title|desc|kw|img):.*\n?', '', txt, flags=re.M)
     p = nguon(slug)
     if txt.strip():
         giu_goc(slug, p)
@@ -219,7 +224,7 @@ def xong(slugs):
     if not all([(cham_nho if nho else cham)(s) for s in slugs]):
         sys.exit('con LOI -> sua roi chay lai')
     sha = day('tin tuc: ' + ', '.join(slugs))
-    print('LIGHT (tab /Light1Product/ManageProduct?type=blog&categoryID=0&take=100&nameSort=createDateDESC), chay lai y nguyen den khi {xong:true}:')
+    print('LIGHT (tab /Light1Product/ManageProduct?type=blog&categoryID=0&take=100&nameSort=createDateDESC), moi bai 1 lenh, tra ve {xong:true} la xong (tu tao/dan/kiem/gan, anh dai dien neu co img:, bai moi tu vao sitemap):')
     for s in slugs:
         print("eval(await (await fetch('%s%s/tools/light-tools.js')).text()); await __baiDang('%s','%s')" % (REPO, sha, s, sha))
     print('MAC: cd "$HOME/mnt/viet bai tin tuc" && bash bai.sh luu %s %s' % (sha, ' '.join(slugs)))
@@ -241,6 +246,76 @@ def dang(slug, id_, viec, muc):
     print('SHEET index (them 1 dong): ' + json.dumps([hom, e['url'], viec, muc, ''], ensure_ascii=False))
 
 
+GH = "for(const f of ['light-tools','doi-chu','gop-bai'])(0,eval)(await (await fetch('%s%s/tools/'+f+'.js')).text()); "
+
+
+def gop(a):
+    ghi = '--ghi' in a
+    a = [x.strip('/').replace('https://fptwifishop.vn/', '') for x in a if x != '--ghi']
+    if len(a) < 2 or len(set(a)) != len(a) or not all(re.fullmatch(r'[A-Za-z0-9-]+', x) for x in a):
+        sys.exit('bai.py gop [--ghi] <bai giu> <bai cu> [bai cu...]  (slug, khong trung nhau)')
+    giu, cu = a[0], a[1:]
+    tim_ = re.compile(r'(?<=/)(%s)(?=["\'#?)\s/]|$)' % '|'.join(map(re.escape, sorted(cu, key=len, reverse=True))), re.M)
+    if not ghi:
+        sha = run('git', 'rev-parse', 'origin/main').stdout.strip()
+        print('LIGHT (tab ManageProduct?type=blog). 1) xem truoc, KHONG ghi:')
+        print(GH % (REPO, sha) + 'await __gop.thu(%s,%s)' % (json.dumps(giu), json.dumps(cu)))
+        print('2) dung y thi: await __gop.chay()   (tra ve {dang:...} thi await __gop.cho())')
+        print('3) xong:true -> python3 tools/bai.py gop --ghi ' + ' '.join(a))
+        ds_ = [f for f in run('git', 'grep', '-lE', '/(%s)(["\'#?)/ ]|$)' % '|'.join(cu)).stdout.split()
+               if not re.search(r'NHAT_KY|TOM_TAT|KE_HOACH|CONG_CU|can-index|tu-da-chot|^backup/|^tin-tuc/(nguon|bai|danh-sach|trang-con)|^data/trang.json', f)]
+        if ds_:
+            print('File khac trong repo con nhac bai cu, SUA TAY: ' + ', '.join(ds_))
+        return
+    doi = []
+    for d in ('nguon', 'bai'):
+        for f in sorted(os.listdir('tin-tuc/' + d)):
+            p = 'tin-tuc/%s/%s' % (d, f)
+            if not f.endswith('.html') or f[:-5] in cu:
+                continue
+            t = doc(p)
+            m = re.sub(r'((?:href\s*=\s*["\']|"(?:url|item|@id)"\s*:\s*")(?:https?://(?:www\.)?fptwifishop\.vn)?/)(%s)/?(?=["\'#?])' % '|'.join(map(re.escape, sorted(cu, key=len, reverse=True))), lambda k: k.group(1) + giu, t)
+            if m != t:
+                open(p, 'w', encoding='utf-8').write(m)
+                doi.append(p)
+    p = 'data/trang.json'
+    t = json.load(open(p, encoding='utf-8'))
+    con = [x for x in t if x['url'].strip('/') not in cu]
+    bo = len(t) - len(con)
+    if bo:
+        open(p, 'w', encoding='utf-8').write(json.dumps(con, ensure_ascii=False, indent=1) + '\n')
+    luu_ds([x for x in ds() if x['url'].strip('/') not in cu])
+    for x in cu:
+        for d in ('nguon', 'bai'):
+            if os.path.exists('tin-tuc/%s/%s.html' % (d, x)):
+                os.remove('tin-tuc/%s/%s.html' % (d, x))
+    p = 'tin-tuc/trang-con-box-f1.md'
+    t = doc(p)
+    m = ''.join(l for l in t.splitlines(True) if not (l.startswith('- /') and tim_.search(l)))
+    if m != t:
+        open(p, 'w', encoding='utf-8').write(m)
+    hom = (datetime.datetime.utcnow() + datetime.timedelta(hours=7))
+    nk = doc('tin-tuc/NHAT_KY.md')
+    dong = '- ✅ %s Gộp 301 bằng `__gop`: %s → /%s. Bản cũ (localStorage): `__gopBak_<slug>`, `__soBak_<id>`, `__smBak_<811|863>_%s_<id bài giữ>`.\n' % (
+        hom.strftime('%d/%m'), ', '.join('/' + x for x in cu), giu, hom.strftime('%Y-%m-%d'))
+    k = nk.find('\n# Mục đề tài')
+    nk = nk.rstrip('\n') + '\n' + dong if k < 0 else nk[:k].rstrip('\n') + '\n' + dong + nk[k:]
+    open('tin-tuc/NHAT_KY.md', 'w', encoding='utf-8').write(nk)
+    sha = day('gop 301 ve /%s: %s' % (giu, ', '.join(cu)))
+    print('doi link: %s | bo %d dong trang.json | NHAT_KY da ghi | %s' % (', '.join(doi) or 'khong co', bo, sha[:7]))
+
+
+def anh_mau(x=''):
+    p = re.split(r'^### ', doc('tin-tuc/ANH_MAU.md'), flags=re.M)[1:]
+    if not x:
+        for i, m in enumerate(p, 1):
+            h = re.search(r'Hợp với: ([^·\n]+)', m)
+            print('%d. %s%s' % (i, m.split('\n')[0], ' — ' + h.group(1).strip() if h else ''))
+        return
+    c = [p[int(x) - 1]] if x.isdigit() and 0 < int(x) <= len(p) else [m for m in p if x.lower() in m.split('\n')[0].lower()]
+    print('\n'.join('### ' + m.strip() for m in c[:2]) or 'khong co mau "%s"' % x)
+
+
 def anh(txt):
     khung, mau, l = '3:2', [], []
     for x in (y.strip() for y in txt.strip().split('\n')):
@@ -260,7 +335,7 @@ def anh(txt):
         m = re.search(r'^## \{%s\}.*\n(.+)$' % k, md, re.M)
         p = p.replace('{%s}' % k, m.group(1))
     if len(p) < 120:
-        sys.exit('prompt qua ngan, Light se tu bia. Mau: tin-tuc/ANH_LIGHT.md')
+        sys.exit('prompt qua ngan, Light se tu bia. Mau: bai.py anh-mau')
     if re.search(r'\d{2,3}[.,]\d{3}\s*đ|giảm\s*\d+\s*%', p, re.I):
         sys.exit('khong dua gia / khuyen mai vao anh (gia doi thi anh sai)')
     if not re.search(r'chỉ có đúng|không (có |thêm )?chữ', p, re.I):
@@ -299,6 +374,10 @@ def main(a):
         dang(tim(a[1]), *a[2:])
     elif c == 'anh' and n == 1:
         anh(sys.stdin.read())
+    elif c == 'anh-mau' and n in (1, 2):
+        anh_mau(*a[1:])
+    elif c == 'gop' and n >= 3:
+        gop(a[1:])
     elif c == 'nhap' and n in (2, 3):
         print(run('python3', 'tools/lay-bai.py', *a[1:]).stdout)
     else:
