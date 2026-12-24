@@ -71,6 +71,7 @@ Tách từ TOM_TAT.md ngày 24/12/2026, giữ nguyên văn. Việc mới xong: t
 - ✅ 24/12 Gộp 301 bằng `__gop`: /lap-dat-wifi-6-fpt-toc-do-vuot-troi-ket-noi-moi-nha, /wifi-6-la-gi-vi-sao-nen-nang-cap-ngay-de-tan-huong-toc-do-vuot-troi, /wifi-6-buoc-tien-moi-cho-ket-noi-toc-do-caobut-pha-toc-do-ket-noi-voi-cong-nghe-wifi-6 → /goi-fpt-wifi-6. Bản cũ (localStorage): `__gopBak_<slug>`, `__soBak_<id>`, `__smBak_<811|863>_2026-12-24_<id bài giữ>`.
 - ✅ 24/12 Gộp 301 bằng `__gop`: /combo-fpt-sky-internet-1gbps-truyen-hinh-4k-sieu-toc-do → /combo-internet-truyen-hinh-fpt-play-2025-giai-tri-toan-dien. Bản cũ (localStorage): `__gopBak_<slug>`, `__soBak_<id>`, `__smBak_<811|863>_2026-12-24_<id bài giữ>`.
 - ✅ 24/12 Gộp 301 bằng `__gop`: /combo-sky-f2-fpt, /combo-internet-truyen-hinh-fpt-sky-f1 → /goi-sky-fpt. Bản cũ (localStorage): `__gopBak_<slug>`, `__soBak_<id>`, `__smBak_<811|863>_2026-12-24_<id bài giữ>`.
+- ✅ 24/12 Gộp 301 bằng `__gop`: /combo-internet-truyen-hinh-fpt-meta-f1 → /meta-fpt. Bản cũ (localStorage): `__gopBak_<slug>`, `__soBak_<id>`, `__smBak_<811|863>_2026-12-24_<id bài giữ>`.
 
 # Mục đề tài, đề xuất, còn chờ Thao trong bản TOM_TAT cũ (chép ngày 24/12/2026; bản đang dùng ở TOM_TAT.md)
 
