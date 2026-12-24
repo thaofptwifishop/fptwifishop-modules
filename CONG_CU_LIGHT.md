@@ -191,7 +191,8 @@ Biết thêm gì về công cụ Light → sửa thẳng vào file này, không 
 ## Trang gói cước dạng landing (24/12) – đang làm /goi-sky-fpt
 - Mẫu bố cục fptisp.net/internet-wifi-fpt/goi-sky-fpt, màu theo trang mình. Trang tạm `/goi-sky-fpt-moi` id 97415 (noindex, CHƯA vào sitemap), đã có menu cop1155 + footer cop290.
 - Module: ✅ cop1180 bảng tính giá (data-id 1226791, vị trí 6), sinh bằng `python3 tools/build-goi-tinh-gia.py goi-sky-fpt sky "gói Sky FPT"` (gói khác đổi 3 tham số; giá + luật tính dùng chung /dang-ky-online). Đổi giá → chạy lại rồi dán (dong-bo-geo.sh CHƯA tự gọi). `__dang` báo live:false là báo giả.
-- Còn làm: đầu trang (vị trí 5) · so sánh F1–F3 + combo (7) · ai nên chọn, phí lắp (8) · hỏi đáp (9) · head (schema, mô tả, og:image).
-- Đổi địa chỉ (làm SAU CÙNG): bài tin id 249102 `/goi-sky-fpt` → địa chỉ mới → landing 97415 nhận `/goi-sky-fpt`, index,follow, thêm sitemap 811. Kiểm 301 đang trỏ về /goi-sky-fpt còn chạy. Sửa danh-sach.json, trang.json.
+- ✅ cop1181 đầu trang (data-id 1226802, vị trí 5), sinh bằng `python3 tools/build-goi-dau-trang.py`. Ảnh Light vẽ từ ảnh thật modem AX3000CV2 + Mesh AX3000C: `/Files/224/modem-fpt-mesh-tren-ke-tivi.jpg`; dự phòng `/Files/224/me-con-doc-sach-modem-wifi-fpt.jpg` (prompt cả 2 ở `tin-tuc/anh-cho.json`, commit 19ce6dd). ✅ Thao thử form: mail + Telegram về đủ.
+- Còn làm: so sánh F1–F3 + combo (7) · ai nên chọn, phí lắp (8) · hỏi đáp (9) · head (schema, mô tả, og:image).
+- Đổi địa chỉ (làm SAU CÙNG): bài tin id 249102 `/goi-sky-fpt` → `/chon-goi-sky-f1-f2-f3-theo-so-tang` (Thao duyệt 24/12; nội dung thu hẹp: chọn theo số tầng + vì sao đo không đủ 1 Gbps, bỏ phần giá/đăng ký) → landing 97415 nhận `/goi-sky-fpt`, index,follow, thêm sitemap 811. Kiểm 301 đang trỏ về /goi-sky-fpt còn chạy. Sửa danh-sach.json, trang.json.
 - Sao lưu danh sách gán: localStorage `__shareBak_<1203138|1192274>_24_12_goisky`.
-- Trả trước 3 tháng cho mọi gói cá nhân (Thao 24/12): /dang-ky-online đã dán; /bao-gia-internet-fpt CHƯA sửa (`payOf` trong `templates/bao-gia/bgo.js`).
+- Trả trước 3 tháng cho mọi gói cá nhân, kể cả Wi-Fi 7 (Thao 24/12): đã dán /dang-ky-online + /bao-gia-internet-fpt. Luật `payOf` ở 3 file dko.js, bgo.js, templates/goi/tinh-gia.js → sửa thì sửa cả 3.
