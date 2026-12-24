@@ -3,6 +3,7 @@
 #   bai.py y "<tu khoa>"            trung chu de + link noi bo goi y (truoc khi lap dan y)
 #   bai.py gsc <slug|"tu khoa">     buoc 00: dia chi Search Console + JS doc bang (khong luu so lieu vao repo)
 #   bai.py gsc-so <slug> < ket-qua  cum khach dang tim ma bai (nguon) con thieu trong tieu de/H2/H3
+#   bai.py soat <slug> < ghi-chu    TU SOAT truoc khi dang: tu khoa, goi thieu gia, cau mo ho, anh, diem hon bai top (mau ghi chu: dau file tools/soat.py)
 #   bai.py viet < bai.txt           dau bai url/title/desc/kw, dong ---, roi than bai chu gon -> nguon + build + cham (bai moi lan viet lai)
 #   bai.py xem <slug> [dan-y | 10-30 | "chu"]   doc bai danh so khoi
 #   bai.py sua <slug> < lenh.txt    @12= thay | @12x xoa | @12-15x | @12+ them sau | ~cu => moi | title: / desc: / kw: / img: ...   -> build + cham
@@ -228,10 +229,13 @@ def day(msg, chi=None):
 def xong(slugs):
     nho = '--nho' in slugs
     slugs = [tim(s) for s in slugs if s != '--nho']
-    thieu = [s for s in slugs if os.path.exists(gsc_path(s))]
-    if thieu:
-        sys.exit('CHUA SO Search Console, chua day gi len:\n' + '\n'.join(
-            '  %s: MCP gsc_bai(limit=200) -> bai.py gsc-so %s <<E + dan nguyen ket qua (bai moi: dan ca dong "không có cụm nào")' % (s, s) for s in thieu))
+    import soat as st
+    for s in slugs:
+        if os.path.exists(gsc_path(s)):
+            if not os.path.exists(st.f(s)):
+                sys.exit('%s: CHUA TU SOAT, chua day gi len -> bai.py soat %s <<E (mau ghi chu: dau file tools/soat.py)' % (s, s))
+            if not st.soat(s):
+                sys.exit(1)
     if not all([(cham_nho if nho else cham)(s) for s in slugs]):
         sys.exit('con LOI -> sua roi chay lai')
     sha = day('tin tuc: ' + ', '.join(slugs))
@@ -252,6 +256,8 @@ def dang(slug, id_, viec, muc):
     with open(p, 'a', encoding='utf-8', newline='') as f:
         csv.writer(f, lineterminator='\n').writerow([hom, e['url'], viec, muc, ''])
     day('dang: ' + slug)
+    if os.path.exists(gsc_path(slug)):
+        os.remove(gsc_path(slug))
     if os.path.exists(goc_path(slug)):
         os.remove(goc_path(slug))
     print('SHEET index (them 1 dong): ' + json.dumps([hom, e['url'], viec, muc, ''], ensure_ascii=False))
@@ -266,6 +272,10 @@ def gop(a):
     if len(a) < 2 or len(set(a)) != len(a) or not all(re.fullmatch(r'[A-Za-z0-9-]+', x) for x in a):
         sys.exit('bai.py gop [--ghi] <bai giu> <bai cu> [bai cu...]  (slug, khong trung nhau)')
     giu, cu = a[0], a[1:]
+    import soat as st
+    chua = [x for x in cu if x not in st.da_gop(tim(giu))]
+    if not ghi and chua:
+        sys.exit('CHUA GOP: xem gsc_bai(days=365, limit=200) cua tung bai cu, dua cum dang giu vao bai.py soat %s, kem dong:\n%s' % (giu, '\n'.join('gop: /' + x for x in chua)))
     tim_ = re.compile(r'(?<=/)(%s)(?=["\'#?)\s/]|$)' % '|'.join(map(re.escape, sorted(cu, key=len, reverse=True))), re.M)
     if not ghi:
         sha = run('git', 'rev-parse', 'origin/main').stdout.strip()
@@ -388,9 +398,10 @@ def main(a):
         sys.stdout.flush()
         x = a[1] if c == 'gsc' else tim(a[1])
         r = subprocess.run(['python3', 'tools/gsc.py', 'link' if c == 'gsc' else 'so', x]).returncode
-        if c == 'gsc-so' and not r and os.path.exists(gsc_path(x)):
-            os.remove(gsc_path(x))
         sys.exit(r)
+    elif c == 'soat' and n == 2:
+        import soat as st
+        sys.exit(0 if st.soat(tim(a[1]), '' if sys.stdin.isatty() else sys.stdin.read()) else 1)
     elif c == 'viet' and n == 1:
         viet(sys.stdin.read())
     elif c == 'xem' and n in (2, 3):
