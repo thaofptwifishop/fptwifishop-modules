@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# All modules + head schema of a package landing page: python3 tools/build-goi.py <sky|meta|...>
+# All modules + head schema of a package landing page: python3 tools/build-goi.py <sky|meta|fgame|...>
 #   text: templates/goi/<goi>.json   css/js: templates/goi/{dau-trang,so-sanh,ai-chon,hoi-dap}.*   calculator: build-goi-tinh-gia.py
 # Tokens: [[MIN:<MA>]] [[MAX:<MA>]] = lowest/highest price over every price group of the 34 provinces, [[PHI]] [[BOX]] [[TEL]].
 # Light styles every td/th (width 5rem, height 2rem, border, overflow auto) -> each cell class resets them.
@@ -59,15 +59,17 @@ wr('dau-trang', f'''<div class="gsky" role="main"><div class="gsky__container ws
 HEAD = ['Phiên bản', 'Thiết bị WiFi 6', 'Hợp với', 'Cách trả cước', 'Giá mỗi tháng']
 
 
-def bang(rows, dv):
+def bang(rows, dv, HEAD=HEAD):
     o = '<table class="gskc__table"><thead class="gskc__thead"><tr class="gskc__hrow">' + ''.join(
         f'<th class="gskc__th allowedit" scope="col">{h}</th>' for h in HEAD) + '<th class="gskc__th" scope="col"><span class="gskc__sr">Chọn gói</span></th></tr></thead>\n<tbody class="gskc__tbody">\n'
     cell = lambda k, v: f'<td class="gskc__td"><span class="gskc__label allowedit">{HEAD[k]}</span><span class="gskc__val allowedit">{v}</span></td>'
-    for i, (ma, ten, tb, nha, tra) in enumerate(rows):
+    for i, (ma, ten, tb, nha, tra, *url) in enumerate(rows):
         gia, nut = 'Gọi báo giá', f'<a class="gskc__btn ws1Link" href="tel:{HL["tel"]}" aria-label="Gọi hỏi giá gói {ten}">Gọi hỏi giá</a>'  # empty code = no price in data
         if ma:
             lo, hi = mm(ma); gia = f'{d(lo)} – {d(hi)}'
             nut = f'<a class="gskc__btn ws1Link" href="#tinh-gia" data-code="{dv}" data-value="{ma}" aria-label="Tính giá gói {ten}">Tính giá</a>'
+        if url:  # 6th item = package sold on another page: link there instead of picking it in the calculator
+            nut = f'<a class="gskc__btn ws1Link" href="{url[0]}" aria-label="Xem gói {ten}">Xem gói</a>'
         o += (f'<tr class="gskc__row{na(i)}"><th class="gskc__name" scope="row"><span class="gskc__ten allowedit">{ten}</span></th>'
               + cell(1, tb) + cell(2, nha) + cell(3, tra)
               + f'<td class="gskc__td"><span class="gskc__label allowedit">{HEAD[4]}</span><span class="gskc__gia allowedit">{gia}</span></td>'
@@ -78,13 +80,13 @@ def bang(rows, dv):
 h = '<div class="gskc"><div class="gskc__container ws1DefaultWidth">\n'
 for i, x in enumerate(K['so_sanh']):
     h += (f'<h2 class="gskc__title{" gskc__title--two" if i else ""} ws1Name">{x["h2"]}</h2>\n<p class="gskc__desc ws1Des">{t(x["mo_ta"])}</p>\n'
-          + (f'<p class="gskc__km allowedit">{KM_CHU}</p>\n' if x.get('km') else '') + bang(x['goi'], x['dv']) + f'\n<p class="gskc__note allowedit">{t(x["ghi_chu"])}</p>\n')
+          + (f'<p class="gskc__km allowedit">{KM_CHU}</p>\n' if x.get('km') else '') + bang(x['goi'], x['dv'], x.get('head', HEAD)) + f'\n<p class="gskc__note allowedit">{t(x["ghi_chu"])}</p>\n')
 wr('so-sanh', h + '</div></div>')
 
 # who should pick it + first payment
 Y = K['ai_chon']; V = K.get('gia_vi_du') or mm(K['vi_du'])[0]
 TRA = [('Trả sau', d(PHI), f'Chỉ đóng phí hoà mạng. Trả online giảm {d(ON)}. Cước tháng đầu đóng trước ngày 12 của tháng sau.')]
-TRA += [(f'Trả trước {m} tháng', d(PHI + V * m), f'{m} tháng cước {d(V * m)} + phí hoà mạng {d(PHI)}.' + (' Được dùng 13 tháng, chọn nhận thêm 1 camera nếu cần.' if m == 12 else '')) for m in (3, 6, 12)]
+TRA += [(f'Trả trước {m} tháng', d(PHI + V * m), f'{m} tháng cước {d(V * m)} + phí hoà mạng {d(PHI)}.' + ((' Được dùng 13 tháng.' if K.get('khong_camera') else ' Được dùng 13 tháng, chọn nhận thêm 1 camera nếu cần.') if m == 12 else '')) for m in (3, 6, 12)]
 H2 = ['Cách trả cước', 'Đóng khi lắp xong', 'Gồm']
 hop = ''.join(f'<li class="gskn__item{na(i)}"><span class="gskn__text allowedit">{x}</span></li>' for i, x in enumerate(Y['hop']))
 khac = ''.join(f'<li class="gskn__item{na(i)}"><span class="gskn__text allowedit">{a} </span><a class="gskn__link ws1Link" href="{u}">{x}</a><span class="gskn__text allowedit">, {b}</span></li>' for i, (a, u, x, b) in enumerate(Y['khac']))

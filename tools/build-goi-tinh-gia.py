@@ -34,6 +34,8 @@ ren = lambda t: re.sub(r'\bdko(?=__|-|\b)', 'tgoi', t)
 J = (rd('templates/goi/tinh-gia.js').replace('__CHUNG__', ren(B['share'])).replace('__DKO__', ren(''.join(fn(n) for n in FN)).rstrip('\n'))
      .replace('__PHUONG__', 'thaofptwifishop/fptwifishop-modules@%s/data/phuong/' % B['sha']).replace('__DATA__', js(D)))
 H = rd('templates/goi/tinh-gia.html').replace('{{TEN}}', ten)
+if not any(re.search(r' F[123]( |$)', g['ma']) for g in D['goi']):
+    H = H.replace(' Bản F1, F2, F3 không áp dụng trả sau.', '')
 used = set(re.findall(r'tgoi(?:__[a-z0-9-]+)?', H + J))
 used |= {'tgoi__row--good', 'tgoi__row--total'}
 css = []
