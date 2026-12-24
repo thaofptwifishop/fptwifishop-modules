@@ -25,9 +25,9 @@
  ],
  "so_sanh": [
   {
-   "h2": "Meta và Meta F1 khác nhau thế nào?",
+   "h2": "Meta, Meta F1 và Meta F2 khác nhau thế nào?",
    "dv": "net",
-   "mo_ta": "Hai bản cùng tốc độ 1 Gbps cả tải xuống và tải lên, kèm modem WiFi 6. Meta F1 có thêm 1 thiết bị Mesh cho tầng trên.",
+   "mo_ta": "Ba bản cùng tốc độ 1 Gbps cả tải xuống và tải lên, kèm modem WiFi 6. Khác nhau ở số thiết bị Mesh phát WiFi cho các tầng trên.",
    "goi": [
     [
      "META",
@@ -42,9 +42,16 @@
      "1 Modem + 1 Mesh",
      "Nhà 1 trệt 1 lầu",
      "Trả trước 3, 6, 12 tháng"
+    ],
+    [
+     "",
+     "Meta F2",
+     "1 Modem + 2 Mesh",
+     "Nhà 1 trệt 2 lầu",
+     "Trả trước 3, 6, 12 tháng"
     ]
    ],
-   "ghi_chu": "Giá tuỳ khu vực, đã gồm VAT. Meta F1 nơi nào cũng có, bản Meta chỉ có ở một số nơi. Nhà từ 3 tầng, bạn gọi [[TEL]] để được tư vấn số thiết bị."
+   "ghi_chu": "Giá tuỳ khu vực, đã gồm VAT. Meta F1 nơi nào cũng có, bản Meta chỉ có ở một số nơi. Nhà 3 tầng thì lắp Meta F2, giá tuỳ phường, bạn gọi [[TEL]] để được báo."
   },
   {
    "h2": "Combo Meta: Internet kèm truyền hình FPT Play",
@@ -91,7 +98,7 @@
     "cho nhiều nhân viên dùng chung."
    ]
   ],
-  "ghi_chu": "Meta F1 không có trả sau, trả trước từ 3 tháng. Modem và Mesh được FPT cho mượn trong thời gian dùng mạng. Giấy tờ chỉ cần CCCD của người đứng tên."
+  "ghi_chu": "Meta F1, F2 không có trả sau, trả trước từ 3 tháng. Modem và Mesh được FPT cho mượn trong thời gian dùng mạng. Giấy tờ chỉ cần CCCD của người đứng tên."
  },
  "ten_goi": {
   "META": "Meta",
@@ -106,6 +113,10 @@
   [
    "Gói Meta FPT giá bao nhiêu một tháng?",
    "Meta từ [[MIN:META]] đến [[MAX:META]]/tháng, Meta F1 từ [[MIN:META F1]] đến [[MAX:META F1]]/tháng tuỳ khu vực. Bạn chọn phường, xã ở bảng tính giá để xem đúng giá nhà mình."
+  ],
+  [
+   "Nhà 3 tầng lắp gói Meta nào?",
+   "Nhà 1 trệt 2 lầu nên lắp Meta F2, có 1 modem và 2 thiết bị Mesh, mỗi tầng 1 thiết bị. Giá Meta F2 tuỳ khu vực, bạn gọi 0933 000 870 để được báo đúng giá nhà mình."
   ],
   [
    "Gói Meta khác gói Sky thế nào?",

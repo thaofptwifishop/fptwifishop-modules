@@ -64,11 +64,14 @@ def bang(rows, dv):
         f'<th class="gskc__th allowedit" scope="col">{h}</th>' for h in HEAD) + '<th class="gskc__th" scope="col"><span class="gskc__sr">Chọn gói</span></th></tr></thead>\n<tbody class="gskc__tbody">\n'
     cell = lambda k, v: f'<td class="gskc__td"><span class="gskc__label allowedit">{HEAD[k]}</span><span class="gskc__val allowedit">{v}</span></td>'
     for i, (ma, ten, tb, nha, tra) in enumerate(rows):
-        lo, hi = mm(ma)
+        gia, nut = 'Gọi báo giá', f'<a class="gskc__btn ws1Link" href="tel:{HL["tel"]}" aria-label="Gọi hỏi giá gói {ten}">Gọi hỏi giá</a>'  # empty code = no price in data
+        if ma:
+            lo, hi = mm(ma); gia = f'{d(lo)} – {d(hi)}'
+            nut = f'<a class="gskc__btn ws1Link" href="#tinh-gia" data-code="{dv}" data-value="{ma}" aria-label="Tính giá gói {ten}">Tính giá</a>'
         o += (f'<tr class="gskc__row{na(i)}"><th class="gskc__name" scope="row"><span class="gskc__ten allowedit">{ten}</span></th>'
               + cell(1, tb) + cell(2, nha) + cell(3, tra)
-              + f'<td class="gskc__td"><span class="gskc__label allowedit">{HEAD[4]}</span><span class="gskc__gia allowedit">{d(lo)} – {d(hi)}</span></td>'
-              + f'<td class="gskc__act"><a class="gskc__btn ws1Link" href="#tinh-gia" data-code="{dv}" data-value="{ma}" aria-label="Tính giá gói {ten}">Tính giá</a></td></tr>\n')
+              + f'<td class="gskc__td"><span class="gskc__label allowedit">{HEAD[4]}</span><span class="gskc__gia allowedit">{gia}</span></td>'
+              + f'<td class="gskc__act">{nut}</td></tr>\n')
     return o + '</tbody></table>'
 
 
