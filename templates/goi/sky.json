@@ -1,0 +1,161 @@
+{
+ "slug": "goi-sky-fpt",
+ "ten": "Sky",
+ "tinh_gia": [
+  "sky",
+  "gói Sky FPT"
+ ],
+ "san": {
+  "SKY": 195000
+ },
+ "vi_du": "SKY",
+ "title": "Gói Sky FPT 1 Gbps: giá Sky, F1, F2, F3 và Combo",
+ "desc": "Gói Sky FPT từ [[MIN:SKY]]/tháng, tải xuống tới 1 Gbps, kèm modem WiFi 6. Tính giá theo phường, so sánh Sky, F1, F2, F3 và Combo Sky có FPT Play.",
+ "anh": [
+  "/Files/224/hai-modem-wifi-fpt-tren-ke-go.jpg",
+  "Hai modem WiFi 6 AX3000CV2 của gói Sky F1 đặt trên kệ tivi",
+  1536,
+  1024,
+  "Mỗi tầng 1 thiết bị WiFi 6: Sky có 1, Sky F1 có 2, F2 có 3, F3 có 4."
+ ],
+ "h1": "Gói Sky FPT: Internet 1 Gbps, kèm modem WiFi 6",
+ "mo_dau": "Gói Sky tải xuống tới 1 Gbps, tải lên 300 Mbps. Nhà có lầu chọn bản F1, F2, F3 để có thêm Mesh WiFi. Cần xem truyền hình thì chọn Combo Sky.",
+ "y_chinh": [
+  "Combo Sky kèm FPT Play V.VIP từ [[MIN:COMBO SKY V.VIP]]/tháng",
+  "Phí hoà mạng [[PHI]] đóng 1 lần, không đặt cọc",
+  "Trả trước 12 tháng được tặng 1 tháng cước"
+ ],
+ "so_sanh": [
+  {
+   "h2": "Sky, Sky F1, F2, F3 khác nhau thế nào?",
+   "dv": "net",
+   "mo_ta": "Cả 4 bản cùng tốc độ 1 Gbps tải xuống, 300 Mbps tải lên. Khác nhau ở số Mesh WiFi đi kèm, bạn chọn theo số tầng của nhà. Xem thêm cách <a class=\"gskc__tel ws1Link\" href=\"/chon-goi-sky-f1-f2-f3-theo-so-tang\">chọn gói Sky theo số tầng</a>.",
+   "goi": [
+    [
+     "SKY",
+     "Sky",
+     "1 Modem",
+     "Nhà trệt",
+     "Trả sau, trả trước 3, 6, 12 tháng"
+    ],
+    [
+     "SKY F1",
+     "Sky F1",
+     "1 Modem + 1 Mesh",
+     "Nhà 1 trệt 1 lầu",
+     "Trả trước 3, 6, 12 tháng"
+    ],
+    [
+     "SKY F2",
+     "Sky F2",
+     "1 Modem + 2 Mesh",
+     "Nhà 1 trệt 2 lầu",
+     "Trả trước 3, 6, 12 tháng"
+    ],
+    [
+     "SKY F3",
+     "Sky F3",
+     "1 Modem + 3 Mesh",
+     "Nhà 1 trệt 3 lầu trở lên",
+     "Trả trước 3, 6, 12 tháng"
+    ]
+   ],
+   "ghi_chu": "Giá tuỳ khu vực, đã gồm VAT. Bản F2, F3 chỉ có ở một số nơi, gọi [[TEL]] để kiểm tra nơi bạn ở. Đang dùng Sky mà muốn thêm Mesh thì chuyển lên F1 được."
+  },
+  {
+   "h2": "Combo Sky: Internet kèm truyền hình FPT Play",
+   "dv": "tv",
+   "km": 1,
+   "mo_ta": "Tốc độ Internet giống gói Sky, thêm truyền hình FPT Play gói V.VIP. Nhà hay xem bóng đá, phim trên tivi thì chọn combo.",
+   "goi": [
+    [
+     "COMBO SKY V.VIP",
+     "Combo Sky",
+     "1 Modem",
+     "Nhà trệt",
+     "Trả sau, trả trước 3, 6, 12 tháng"
+    ],
+    [
+     "COMBO SKY F1 V.VIP",
+     "Combo Sky F1",
+     "1 Modem + 1 Mesh",
+     "Nhà 1 trệt 1 lầu",
+     "Trả trước 3, 6, 12 tháng"
+    ]
+   ],
+   "ghi_chu": "Smart TV từ năm 2018 xem được bằng ứng dụng FPT Play. Tivi đời cũ gắn thêm FPT Play Box [[BOX]]. Combo Sky F2, F3 tuỳ khu vực, bạn gọi [[TEL]] để kiểm tra."
+  }
+ ],
+ "ai_chon": {
+  "h2": "Ai nên chọn gói Sky?",
+  "hop": [
+   "Gia đình có nhiều điện thoại, tivi, máy tính dùng cùng lúc.",
+   "Xem phim, học online, họp video hằng ngày.",
+   "Nhà có lầu: lấy bản F1, F2, F3 để mỗi tầng có 1 thiết bị.",
+   "Nhà dài, tường dày, biệt thự: nên lấy dư 1 thiết bị so với số tầng."
+  ],
+  "khac": [
+   [
+    "Hay livestream, gửi file nặng:",
+    "/meta-fpt",
+    "gói Meta",
+    "tải lên 1 Gbps."
+   ],
+   [
+    "Chơi game nhiều:",
+    "/f-game-fpt",
+    "gói F-Game",
+    "tối ưu đường truyền cho game."
+   ],
+   [
+    "Muốn dùng WiFi 7:",
+    "/wifi-7-fpt-speedx",
+    "gói SpeedX",
+    "kèm modem WiFi 7."
+   ]
+  ],
+  "ghi_chu": "Bản F1, F2, F3 không có trả sau, trả trước từ 3 tháng. Modem và Mesh được FPT cho mượn trong thời gian dùng mạng. Giấy tờ chỉ cần CCCD của người đứng tên."
+ },
+ "ten_goi": {
+  "SKY": "Sky",
+  "SKY F1": "Sky F1",
+  "SKY F2": "Sky F2",
+  "SKY F3": "Sky F3",
+  "COMBO SKY V.VIP": "Combo Sky - V.VIP",
+  "COMBO SKY F1 V.VIP": "Combo Sky F1 - V.VIP"
+ },
+ "hoi_dap": [
+  [
+   "Gói Sky FPT giá bao nhiêu một tháng?",
+   "Gói Sky từ [[MIN:SKY]] đến [[MAX:SKY]]/tháng tuỳ khu vực. Combo Sky có truyền hình từ [[MIN:COMBO SKY V.VIP]]/tháng. Bạn chọn phường, xã ở bảng tính giá để xem đúng giá nhà mình."
+  ],
+  [
+   "Vì sao giá gói Sky mỗi nơi một khác?",
+   "FPT tính giá theo khu vực, theo tỉnh cũ trước sáp nhập. Nội thành TP.HCM và Hà Nội có giá cao hơn các nơi khác."
+  ],
+  [
+   "Sky F1 có nhanh hơn Sky không?",
+   "Không. Cả hai cùng tải xuống tới 1 Gbps, tải lên 300 Mbps. Sky F1 có thêm 1 thiết bị Mesh nên WiFi phủ thêm được một tầng."
+  ],
+  [
+   "Thiết bị Mesh trong gói Sky F1, F2, F3 là loại nào?",
+   "Là modem WiFi 6 AX3000CV2 giống modem chính, hoặc dòng có 2 ăng-ten. Mỗi tầng 1 thiết bị. Nhà dài, tường dày hoặc biệt thự nên thêm 1 thiết bị."
+  ],
+  [
+   "Sky F1, F2, F3 có trả từng tháng được không?",
+   "Không. Các bản này trả trước 3, 6 hoặc 12 tháng. Muốn trả từng tháng, bạn chọn gói Sky hoặc Combo Sky."
+  ],
+  [
+   "Lắp gói Sky ở chung cư thì trả thế nào?",
+   "Đa số chung cư trả trước 6 tháng, một vài toà nhận trả từng tháng. Giá gói bằng nhà ngoài cùng khu vực. Vài toà có phụ thu riêng của ban quản lý."
+  ],
+  [
+   "Vì sao đo tốc độ không đủ 1 Gbps?",
+   "Thường do điện thoại đời cũ, bắt nhầm sóng 2.4GHz hoặc đứng xa modem. Bạn đứng gần modem, bắt sóng 5GHz rồi đo lại. Vẫn chậm thì gọi 1900 6600 để kỹ thuật viên kiểm tra đường truyền."
+  ],
+  [
+   "Đăng ký Combo Sky có được tặng FPT Play Box không?",
+   "Hiện không còn tặng. Smart TV từ năm 2018 cài ứng dụng FPT Play là xem được. Tivi đời cũ gắn thêm box [[BOX]]."
+  ]
+ ]
+}

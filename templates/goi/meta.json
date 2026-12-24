@@ -1,0 +1,132 @@
+{
+ "slug": "meta-fpt",
+ "ten": "Meta",
+ "tinh_gia": [
+  "meta",
+  "gói Meta FPT"
+ ],
+ "san": {},
+ "vi_du": "META",
+ "title": "Gói Meta FPT: giá Meta, Meta F1 và Combo, tải lên 1 Gbps",
+ "desc": "Gói Meta FPT là gói Internet tải xuống và tải lên cùng tới 1 Gbps, hợp livestream, gửi file nặng. Tính giá Meta, Meta F1, Combo Meta theo phường của bạn.",
+ "anh": [
+  "/Files/224/phu-nu-livestream-ban-ao-canh-modem.jpg",
+  "Livestream bán hàng bằng nhiều điện thoại với gói Meta FPT",
+  1536,
+  1024,
+  "Livestream nhiều máy cùng lúc cần đường tải lên nhanh."
+ ],
+ "h1": "Gói Meta FPT: tải xuống và tải lên cùng 1 Gbps",
+ "mo_dau": "Meta là tên gói cước Internet của FPT Telecom, không liên quan tới Facebook. Tải lên tới 1 Gbps nên hợp livestream, gửi file nặng, cửa hàng nhiều máy.",
+ "y_chinh": [
+  "Meta F1 có thêm Mesh cho nhà có lầu, từ [[MIN:META F1]]/tháng",
+  "Combo Meta kèm FPT Play V.VIP từ [[MIN:COMBO META V.VIP]]/tháng",
+  "Phí hoà mạng [[PHI]] đóng 1 lần, không đặt cọc"
+ ],
+ "so_sanh": [
+  {
+   "h2": "Meta và Meta F1 khác nhau thế nào?",
+   "dv": "net",
+   "mo_ta": "Hai bản cùng tốc độ 1 Gbps cả tải xuống và tải lên, kèm modem WiFi 6. Meta F1 có thêm 1 thiết bị Mesh cho tầng trên.",
+   "goi": [
+    [
+     "META",
+     "Meta",
+     "1 Modem",
+     "Nhà trệt",
+     "Trả sau, trả trước 3, 6, 12 tháng"
+    ],
+    [
+     "META F1",
+     "Meta F1",
+     "1 Modem + 1 Mesh",
+     "Nhà 1 trệt 1 lầu",
+     "Trả trước 3, 6, 12 tháng"
+    ]
+   ],
+   "ghi_chu": "Giá tuỳ khu vực, đã gồm VAT. Meta F1 nơi nào cũng có, bản Meta chỉ có ở một số nơi. Nhà từ 3 tầng, bạn gọi [[TEL]] để được tư vấn số thiết bị."
+  },
+  {
+   "h2": "Combo Meta: Internet kèm truyền hình FPT Play",
+   "dv": "tv",
+   "km": 1,
+   "mo_ta": "Tốc độ giống gói Meta, thêm truyền hình FPT Play gói V.VIP xem được Ngoại hạng Anh. Hợp nhà hàng, quán cà phê, cửa hàng có tivi.",
+   "goi": [
+    [
+     "COMBO META V.VIP",
+     "Combo Meta",
+     "1 Modem",
+     "Nhà hàng, quán cà phê",
+     "Trả sau, trả trước 3, 6, 12 tháng"
+    ]
+   ],
+   "ghi_chu": "Smart TV từ năm 2018 xem được bằng ứng dụng FPT Play. Tivi đời cũ gắn thêm FPT Play Box [[BOX]]."
+  }
+ ],
+ "ai_chon": {
+  "h2": "Ai nên chọn gói Meta?",
+  "hop": [
+   "Livestream bán hàng, nhất là khi live nhiều máy cùng lúc.",
+   "Streamer vừa chơi game vừa phát trực tiếp.",
+   "Làm video, thiết kế, hay gửi file nặng lên mạng.",
+   "Cửa hàng, hộ kinh doanh có nhiều máy dùng chung mạng."
+  ],
+  "khac": [
+   [
+    "Chỉ xem phim, lướt mạng, học online:",
+    "/goi-sky-fpt",
+    "gói Sky",
+    "cước nhẹ hơn."
+   ],
+   [
+    "Chơi game, ít tải lên:",
+    "/f-game-fpt",
+    "gói F-Game",
+    "tối ưu đường truyền cho game."
+   ],
+   [
+    "Công ty cần IP tĩnh:",
+    "/fpt-doanh-nghiep",
+    "gói doanh nghiệp",
+    "cho nhiều nhân viên dùng chung."
+   ]
+  ],
+  "ghi_chu": "Meta F1 không có trả sau, trả trước từ 3 tháng. Modem và Mesh được FPT cho mượn trong thời gian dùng mạng. Giấy tờ chỉ cần CCCD của người đứng tên."
+ },
+ "ten_goi": {
+  "META": "Meta",
+  "META F1": "Meta F1",
+  "COMBO META V.VIP": "Combo Meta - V.VIP"
+ },
+ "hoi_dap": [
+  [
+   "Gói Meta FPT là gì?",
+   "Meta là gói Internet cáp quang của FPT Telecom, tải xuống và tải lên cùng tới 1 Gbps. Tên gói không liên quan tới công ty Meta hay Facebook."
+  ],
+  [
+   "Gói Meta FPT giá bao nhiêu một tháng?",
+   "Meta từ [[MIN:META]] đến [[MAX:META]]/tháng, Meta F1 từ [[MIN:META F1]] đến [[MAX:META F1]]/tháng tuỳ khu vực. Bạn chọn phường, xã ở bảng tính giá để xem đúng giá nhà mình."
+  ],
+  [
+   "Gói Meta khác gói Sky thế nào?",
+   "Cả hai tải xuống tới 1 Gbps. Meta tải lên tới 1 Gbps, Sky tải lên 300 Mbps. Nhà chỉ xem phim, lướt mạng thì Sky là đủ."
+  ],
+  [
+   "Livestream thì nên dùng WiFi hay cắm dây?",
+   "Nên cắm dây mạng thẳng từ modem vào máy tính, đường truyền ổn định hơn WiFi. Live bằng điện thoại thì đứng gần modem và bắt sóng 5GHz."
+  ],
+  [
+   "Gói Meta có tải lên 1 Gbps thật không?",
+   "1 Gbps là tốc độ tối đa của gói. Đo qua WiFi thường thấp hơn. Bạn cắm dây vào máy tính có cổng 1 Gbps, tắt bớt thiết bị khác rồi đo lại."
+  ],
+  [
+   "Đang dùng Sky có đổi lên Meta được không?",
+   "Được, nâng gói không mất phí, bạn chỉ trả cước theo gói mới. Gọi 1900 6600 hoặc gửi yêu cầu trên ứng dụng Hi FPT để được kiểm tra hợp đồng."
+  ],
+  [
+   "Bán hàng online nên lắp Meta hay gói doanh nghiệp?",
+   "Bán tại nhà hoặc cửa hàng nhỏ thì Meta thường là đủ. Công ty cần IP tĩnh hoặc nhiều nhân viên dùng chung thì nên xem gói doanh nghiệp."
+  ]
+ ],
+ "gia_vi_du": 330000
+}
