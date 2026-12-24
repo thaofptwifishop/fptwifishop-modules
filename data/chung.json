@@ -58,6 +58,7 @@
   }
  ],
  "modem": "AX3000CV2",
+  "modem_lap_moi": "Thao 24/12/2026: khách lắp mới nhận AX3000CV2, AX3000HV2 hoặc AX3000GZ V2 tuỳ khu vực và tồn kho, không hứa trước mã máy",
  "chung_cu": "trả trước 6 tháng",
  "chung_cu_chi_tiet": "Thao 23/12/2026: đa phần chung cư trả trước 6 tháng, một vài tòa hỗ trợ đóng từng tháng (ít). Giá gói bằng nhà ngoài cùng khu vực; một vài tòa có phụ thu (có nơi 500.000đ) do TÒA NHÀ thu, không phải phí của FPT. Người thuê chỉ cần CCCD người đứng tên, không cần chủ nhà. Hết port: bộ phận hạ tầng FPT tự đầu tư thêm (hiếm gặp). Lịch lắp kém linh động: nhiều tòa phải chờ email ban quản lý xác nhận",
  "goi_sky": "Thao 24/12/2026: chọn theo số tầng: Sky nhà trệt, F1 1 trệt 1 lầu, F2 3 tầng, F3 4 tầng trở lên. Đang dùng Sky muốn thêm Mesh thì chuyển lên F1 được, trả trước như gói F. Khách không chê gói; mạng chậm thường do suy hao đường truyền, hoặc đo không đúng tốc độ vì điện thoại đời cũ, bắt nhầm sóng 2.4GHz",
@@ -75,7 +76,7 @@
    "hi_fpt_zalo": "Thao 24/12: mini app Hi FPT trên Zalo còn dùng được Thanh toán, Báo hỏng nhanh; mục Quản lý dịch vụ KHÔNG còn chạy (khởi động lại modem, chia sẻ WiFi, xem thiết bị, đổi mật khẩu WiFi) → hướng dẫn khách dùng app Hi FPT",
    "vung_tau": "Thao 24/12: xã Long Sơn phải kiểm tra từng địa chỉ; đặc khu Côn Đảo có hạ tầng nhưng chưa nhiều, cần kiểm tra trước; người nước ngoài đăng ký được bằng hộ chiếu; điểm Phú Mỹ là 38 Hùng Vương (fpt.vn); homestay thường không xem Ngoại hạng Anh mà gắn máy chiếu xem phim FPT Play hoặc Netflix, chọn gói tuỳ mô hình",
    "wifi7": "Thao 24/12/2026: khách lắp SpeedX1 vì đam mê công nghệ, nhà có thiết bị hỗ trợ WiFi 7, thích trải nghiệm sớm; ghi kết nối đến 100 thiết bị. fpt.vn 24/12: BE6500C (SpeedX1, SpeedX2) chỉ có 2.4GHz + 5GHz, không có 6GHz; BE12000Z, BE15000Z (SpeedX10) có 6GHz. Việt Nam cho phép WiFi dùng băng tần 5925–6425 MHz từ 15/05/2025 (Thông tư 01/2025/TT-BKHCN, mst.gov.vn)",
-   "giga": "Thao 22/12: gói Internet Giga lẻ NGỪNG BÁN, chỉ còn Combo Giga V.VIP; trang chung ghi Sky từ 195.000đ dù vài nơi 190.000đ",
+   "giga": "Thao 22/12: gói Internet Giga lẻ NGỪNG BÁN, chỉ còn Combo Giga V.VIP và Triple Giga (24/12); trang chung ghi Sky từ 195.000đ dù vài nơi 190.000đ",
    "triple": "Thao 24/12/2026: Triple Giga (có 1 camera) lắp xong chỉ đóng 300.000đ hoà mạng, camera không thu thêm",
    "diem_giao_dich": "Thao 23/12: đóng tiền chỉ cần mã khách hàng; không cầm CCCD thì dùng VNeID; khách hay ra quầy để hủy hợp đồng hoặc báo lỗi; hủy hợp đồng làm online được nếu đã đóng đủ cước; đổi modem kỹ thuật viên hỗ trợ tại nhà; điểm Bàu Bàng còn mở (BO_SUNG trong tools/phong-giao-dich.py)"
  },
