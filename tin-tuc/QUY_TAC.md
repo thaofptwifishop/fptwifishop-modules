@@ -32,7 +32,7 @@ Việc ít gặp (bài cũ chưa có trong repo, xem Search Console chi tiết, 
 6. **Đẩy + so bài nháp**: `bai.py xong <slug>` → in lệnh LIGHT, MAC. Trước khi dán, Mac `SHA=<sha> bash bai.sh so <slug> <url top>` (so bản nháp): còn mục đáng có thì `sua`, chạy lại. Dùng `luu` lưu bản cuối về Mac.
 7. Dán bài: chạy dòng in sẵn trong tab ManageProduct?type=blog, MỖI BÀI 1 LỆNH (~2–5 giây, trang không tải lại) → `{xong:true, id}`. `__baiDang` tự tạo mới/dán lại, gắn ảnh đại diện (dòng `img:`), sao lưu, kiểm, gán footer + cột phải; bài mới tự vào sitemap 811. Không chụp màn hình trừ khi báo lỗi. Xem trước không ghi: thêm `,{dry:true}`. Báo "ảnh chưa có trong repo" → bước 4, hoặc `{boAnh:true}` nếu Thao đồng ý bỏ ảnh cũ.
    Chỉ đổi link cũng dán bằng `__baiDang` (24/12: so cả link). Báo "http 5…" = Light quá tải, chờ ~4 phút chạy lại.
-8. `bai.py dang <slug> <id> "<việc>" <mới|sửa lớn|sửa nhỏ>` → trạng thái + can-index.csv. Gửi Thao link để bấm lập chỉ mục + dòng Google Sheet.
+8. `bai.py dang <slug> <id> "<việc>" <mới|sửa lớn|sửa nhỏ>` → trạng thái + can-index.csv. Claude TỰ ghi dòng vào Google Sheet index (id ở TOM_TAT, tab Untitled, ngày kiểu 2026-12-24; Thao 24/12), 1 bài sửa nhiều lần trong ngày chỉ 1 dòng. Gửi Thao link để bấm lập chỉ mục (có giới hạn mỗi ngày → nhiều bài thì xếp thứ tự ưu tiên).
 9. Link về: chọn 1–3 bài cùng chủ đề đang NHIỀU hiển thị nhất, xin Thao duyệt 1 câu link về bài mới.
 10. Ghi sổ: chi tiết 1 dòng `NHAT_KY.md`; tên bài vào "CHỜ so Search Console" của `TOM_TAT.md` (≤6 KB). Gộp bài → `QUY_TAC_THEM.md`.
 Hoàn tác trên Light: `await __baiUndo(slug)` (cùng tab). Lighthouse: `node tools/lighthouse.js <file>`.
