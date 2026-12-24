@@ -460,5 +460,23 @@
     "url": "/huong-dan-chon-goi-wifi-phu-hop-cho-quan-cafe",
     "status": "Đã đăng 24/12/2026 (id 151482). Viết lại: WiFi cho quán cafe, chọn gói theo số khách, bỏ gói Giga lẻ, thẻ giá, 2 ảnh mới",
     "img": "/Files/224/wifi-quan-cafe-khach-dung-laptop.jpg"
+  },
+  {
+    "file": "wifi-the-la-gi-vi-sao-nguoi-thue-tro-nen-lap-mang-rieng-tu-fpt.html",
+    "title": "WiFi thẻ là gì? Có nên lắp WiFi FPT cho phòng trọ riêng?",
+    "desc": "WiFi thẻ là gì, khác gì mạng riêng? Cách lắp WiFi FPT cho phòng trọ: gói theo số người ở, giấy tờ, hỏi chủ trọ, chi phí ban đầu và cách xử lý khi chuyển trọ.",
+    "keyword": "wifi fpt cho phòng trọ",
+    "url": "/wifi-the-la-gi-vi-sao-nguoi-thue-tro-nen-lap-mang-rieng-tu-fpt",
+    "status": "Claude viết, chưa đăng",
+    "img": "/Files/224/wifi-phong-tro-khach-nu-dung-dien-thoai.jpg"
+  },
+  {
+    "file": "huong-dan-an-ten-wifi-fpt.html",
+    "title": "Cách ẩn WiFi FPT trên modem và kết nối lại mạng đã ẩn",
+    "desc": "Cách ẩn WiFi FPT theo từng modem AX3000HV2, ZTE, G-97D2, G-93RG. Hướng dẫn kết nối lại trên iPhone, Android, Windows và cách hiện lại WiFi khi cần dùng.",
+    "keyword": "ẩn wifi fpt",
+    "url": "/huong-dan-an-ten-wifi-fpt",
+    "status": "Claude viết, chưa đăng",
+    "img": "/Files/224/cach-an-wifi-fpt.jpg"
   }
 ]
