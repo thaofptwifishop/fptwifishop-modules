@@ -3,7 +3,7 @@
 import datetime, glob, json, os, re
 R = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); os.chdir(R)
 C = json.load(open('data/chung.json')); S = 'https://fptwifishop.vn'; U = S + '/goi-sky-fpt'
-ANH = '/Files/224/modem-fpt-mesh-tren-ke-tivi.jpg'
+ANH = '/Files/224/hai-modem-wifi-fpt-tren-ke-go.jpg'
 TIT = 'Gói Sky FPT 1 Gbps: giá Sky, F1, F2, F3 và Combo'
 DES = 'Gói Sky FPT từ 195.000đ/tháng, tải xuống tới 1 Gbps, kèm modem WiFi 6. Tính giá theo phường, so sánh Sky, F1, F2, F3 và Combo Sky có FPT Play.'
 d = lambda v: format(v, ',').replace(',', '.') + 'đ'
@@ -16,6 +16,7 @@ FAQ = [
  ('Gói Sky FPT giá bao nhiêu một tháng?', f"Gói Sky từ {d(P['SKY'][0])} đến {d(P['SKY'][1])}/tháng tuỳ khu vực. Combo Sky có truyền hình từ {d(P['COMBO SKY V.VIP'][0])}/tháng. Bạn chọn phường, xã ở bảng tính giá để xem đúng giá nhà mình."),
  ('Vì sao giá gói Sky mỗi nơi một khác?', 'FPT tính giá theo khu vực, theo tỉnh cũ trước sáp nhập. Nội thành TP.HCM và Hà Nội có giá cao hơn các nơi khác.'),
  ('Sky F1 có nhanh hơn Sky không?', 'Không. Cả hai cùng tải xuống tới 1 Gbps, tải lên 300 Mbps. Sky F1 có thêm 1 thiết bị Mesh nên WiFi phủ thêm được một tầng.'),
+ ('Thiết bị Mesh trong gói Sky F1, F2, F3 là loại nào?', 'Là modem WiFi 6 AX3000CV2 giống modem chính, hoặc dòng có 2 ăng-ten. Mỗi tầng 1 thiết bị. Nhà dài, tường dày hoặc biệt thự nên thêm 1 thiết bị.'),
  ('Sky F1, F2, F3 có trả từng tháng được không?', 'Không. Các bản này trả trước 3, 6 hoặc 12 tháng. Muốn trả từng tháng, bạn chọn gói Sky hoặc Combo Sky.'),
  ('Lắp gói Sky ở chung cư thì trả thế nào?', 'Đa số chung cư trả trước 6 tháng, một vài toà nhận trả từng tháng. Giá gói bằng nhà ngoài cùng khu vực. Vài toà có phụ thu riêng của ban quản lý.'),
  ('Vì sao đo tốc độ không đủ 1 Gbps?', 'Thường do điện thoại đời cũ, bắt nhầm sóng 2.4GHz hoặc đứng xa modem. Bạn đứng gần modem, bắt sóng 5GHz rồi đo lại. Vẫn chậm thì gọi 1900 6600 để kỹ thuật viên kiểm tra đường truyền.'),

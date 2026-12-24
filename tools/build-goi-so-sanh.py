@@ -82,7 +82,7 @@ css = '''
 css = re.sub(r'^\.gskc', '.w1-freecustom-copN .gskc', css, flags=re.M)
 html = f'''<div class="gskc"><div class="gskc__container ws1DefaultWidth">
 <h2 class="gskc__title ws1Name">Sky, Sky F1, F2, F3 khác nhau thế nào?</h2>
-<p class="gskc__desc ws1Des">Cả 4 bản cùng tốc độ 1 Gbps tải xuống, 300 Mbps tải lên. Khác nhau ở số Mesh WiFi đi kèm, bạn chọn theo số tầng của nhà.</p>
+<p class="gskc__desc ws1Des">Cả 4 bản cùng tốc độ 1 Gbps tải xuống, 300 Mbps tải lên. Khác nhau ở số Mesh WiFi đi kèm, bạn chọn theo số tầng của nhà. Xem thêm cách <a class="gskc__tel ws1Link" href="/chon-goi-sky-f1-f2-f3-theo-so-tang">chọn gói Sky theo số tầng</a>.</p>
 {bang(NET, 'net')}
 <p class="gskc__note allowedit">Giá tuỳ khu vực, đã gồm VAT. Bản F2, F3 chỉ có ở một số nơi, gọi <a class="gskc__tel ws1Link" href="tel:{C['hotline']['tel']}">{C['hotline']['so']}</a> để kiểm tra nơi bạn ở. Đang dùng Sky mà muốn thêm Mesh thì chuyển lên F1 được.</p>
 <h2 class="gskc__title gskc__title--two ws1Name">Combo Sky: Internet kèm truyền hình FPT Play</h2>

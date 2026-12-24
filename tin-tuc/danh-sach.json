@@ -490,15 +490,6 @@
     "img": "/Files/224/goi-ngoai-hang-anh-fpt.jpg"
   },
   {
-    "file": "goi-sky-fpt.html",
-    "title": "Gói Sky FPT: Giá Cước, Sky F1, F2, F3 Khác Gì Nhau?",
-    "desc": "Gói Sky FPT tải xuống tới 1 Gbps, kèm modem WiFi 6. Xem giá cước Sky, Sky F1, F2, F3, cách chọn theo số tầng nhà, phí lắp đặt và so sánh với Combo Giga, Meta.",
-    "keyword": "gói Sky FPT",
-    "url": "/goi-sky-fpt",
-    "status": "Đã đăng 24/12/2026 (id 249102). viết lại: giá gói Sky, F1, F2, F3 khác gì nhau, gộp 301 bài so sánh F1/F2/F3, 2 ảnh mới",
-    "img": "/Files/224/goi-sky-fpt-gia-dinh.jpg"
-  },
-  {
     "file": "dang-ky-lap-mang-fpt-vung-tau-xem-ngoai-hang-anh-tron-goi-tu-269k.html",
     "title": "Xem Ngoại hạng Anh Vũng Tàu: gói, giá và cách đăng ký",
     "desc": "Xem Ngoại hạng Anh Vũng Tàu trên FPT Play: nhà chưa có mạng lắp combo Internet truyền hình, nhà có mạng mua gói V.VIP. Giá từng gói, phường lắp được, giấy tờ.",
@@ -524,5 +515,14 @@
     "url": "/lap-mang-fpt-vung-tau",
     "status": "Đã đăng 24/12/2026 (id 265253). viết lại, gộp trang tổng đài lắp mạng Vũng Tàu",
     "img": "/Files/224/lap-mang-fpt-vung-tau-ky-thuat-vien.jpg"
+  },
+  {
+    "file": "chon-goi-sky-f1-f2-f3-theo-so-tang.html",
+    "title": "Chọn gói Sky F1, F2, F3 theo số tầng nhà: bảng tra nhanh",
+    "desc": "Chọn gói Sky F1, F2, F3 theo số tầng: mỗi tầng 1 thiết bị WiFi. Nhà dài, tường dày nên thêm 1 thiết bị. Xem bảng chọn nhanh và cách đo lại khi chưa đủ 1 Gbps.",
+    "keyword": "chọn gói Sky F1",
+    "url": "/chon-goi-sky-f1-f2-f3-theo-so-tang",
+    "status": "Claude viết, chưa đăng",
+    "img": "/Files/224/goi-sky-fpt-gia-dinh.jpg"
   }
 ]

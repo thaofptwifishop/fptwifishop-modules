@@ -5,7 +5,7 @@ R = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); os.chdir(R)
 D = json.load(open('data/tinh-ho-chi-minh.json')); G = D['nhom'][D['mac_dinh']]['gia']
 C = json.load(open('data/chung.json'))
 d = lambda v: format(v, ',').replace(',', '.') + 'đ'
-IMG = ('/Files/224/modem-fpt-mesh-tren-ke-tivi.jpg', 'Modem WiFi 6 và thiết bị Mesh của gói Sky FPT đặt trên kệ tivi', 1536, 1024)
+IMG = ('/Files/224/hai-modem-wifi-fpt-tren-ke-go.jpg', 'Hai modem WiFi 6 AX3000CV2 của gói Sky F1 đặt trên kệ tivi', 1536, 1024)
 P = '.w1-freecustom-copN .gsky'
 css = '''
 {{width:100%;box-sizing:border-box;padding:4rem 0 4.4rem;background:#fff7f0;color:#1f2a44}}
@@ -53,7 +53,7 @@ html = f'''<div class="gsky" role="main"><div class="gsky__container ws1DefaultW
 <div class="gsky__cta"><a class="gsky__btn gsky-go ws1Link" href="#tinh-gia">Tính giá &amp; đăng ký</a><a class="gsky__btn gsky__btn--line ws1Link" href="tel:0933000870">Gọi 0933 000 870</a></div>
 </div>
 <div class="gsky__media"><figure class="gsky__pic ws1Img" data-name="img" style="background-image:url('{IMG[0]}')"><img class="gsky__img" src="{IMG[0]}" alt="{IMG[1]}" width="{IMG[2]}" height="{IMG[3]}" fetchpriority="high"></figure>
-<p class="gsky__cap allowedit">Modem WiFi 6 và thiết bị Mesh. Mesh có trong bản F1, F2, F3.</p></div>
+<p class="gsky__cap allowedit">Mỗi tầng 1 thiết bị WiFi 6: Sky có 1, Sky F1 có 2, F2 có 3, F3 có 4.</p></div>
 </div></div></div>'''
 js = '''(function () {
   if (window.gskyDau && window.gskyDau.destroy) { window.gskyDau.destroy(); }

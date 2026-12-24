@@ -5,7 +5,7 @@ R = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); os.chdir(R)
 C = json.load(open('data/chung.json')); PHI = C['phi_hoa_mang']; ON = C['gia_chung']['Giảm thanh toán online']; SKY = 195000
 d = lambda v: format(v, ',').replace(',', '.') + 'đ'
 HOP = ['Gia đình có nhiều điện thoại, tivi, máy tính dùng cùng lúc.', 'Xem phim, học online, họp video hằng ngày.',
-       'Nhà có lầu: lấy bản F1, F2, F3 để sóng tới từng tầng.', 'Nhà trệt nhưng dài, nhiều phòng kín: lấy F1 để phòng cuối vẫn có sóng.']
+       'Nhà có lầu: lấy bản F1, F2, F3 để mỗi tầng có 1 thiết bị.', 'Nhà dài, tường dày, biệt thự: nên lấy dư 1 thiết bị so với số tầng.']
 KHAC = [('Hay livestream, gửi file nặng:', '/meta-fpt', 'gói Meta', 'tải lên 1 Gbps.'), ('Chơi game nhiều:', '/f-game-fpt', 'gói F-Game', 'tối ưu đường truyền cho game.'),
         ('Muốn dùng WiFi 7:', '/wifi-7-fpt-speedx', 'gói SpeedX', 'kèm modem WiFi 7.')]
 TRA = [('Trả sau', d(PHI), f'Chỉ đóng phí hoà mạng. Trả online giảm {d(ON)}. Cước tháng đầu đóng trước ngày 12 của tháng sau.')]

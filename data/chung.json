@@ -60,6 +60,7 @@
  "chung_cu": "trả trước 6 tháng",
  "chung_cu_chi_tiet": "Thao 23/12/2026: đa phần chung cư trả trước 6 tháng, một vài tòa hỗ trợ đóng từng tháng (ít). Giá gói bằng nhà ngoài cùng khu vực; một vài tòa có phụ thu (có nơi 500.000đ) do TÒA NHÀ thu, không phải phí của FPT. Người thuê chỉ cần CCCD người đứng tên, không cần chủ nhà. Hết port: bộ phận hạ tầng FPT tự đầu tư thêm (hiếm gặp). Lịch lắp kém linh động: nhiều tòa phải chờ email ban quản lý xác nhận",
  "goi_sky": "Thao 24/12/2026: chọn theo số tầng: Sky nhà trệt, F1 1 trệt 1 lầu, F2 3 tầng, F3 4 tầng trở lên. Đang dùng Sky muốn thêm Mesh thì chuyển lên F1 được, trả trước như gói F. Khách không chê gói; mạng chậm thường do suy hao đường truyền, hoặc đo không đúng tốc độ vì điện thoại đời cũ, bắt nhầm sóng 2.4GHz",
+ "mesh_goi_f": "Thao 24/12/2026: mỗi tầng 1 thiết bị (2 tầng 2 thiết bị). Nhà dài, nhà kiên cố, biệt thự: tuỳ kinh phí, nên đăng ký thêm 1 thiết bị. Thiết bị Mesh trong gói giờ là AX3000CV2 giống hệt modem chính, hoặc dòng có 2 ăng-ten; không còn tả là bộ phát hình trụ AX3000C",
  "goi_f1_f2": "Thao 22/12/2026: gói F1, F2 trả trước từ 3 tháng (không bắt buộc 6 tháng); 23/12: trả trước 3 tháng áp dụng cho F1, F2 nếu phường đó có bán gói; trả sau KHÔNG áp dụng cho gói F1, F2, F3; 24/12: F3 cũng trả trước từ 3 tháng",
  "tra_truoc_ca_nhan": "Thao 24/12/2026: các gói cá nhân (kể cả Wi-Fi 7) đều có trả trước 3, 6, 12 tháng; gói F1, F2, F3 không có trả sau",
  "cccd": "địa chỉ cũ hay mới đều được",
