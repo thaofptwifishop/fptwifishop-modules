@@ -68,6 +68,7 @@ Tách từ TOM_TAT.md ngày 24/12/2026, giữ nguyên văn. Việc mới xong: t
 - ✅ 24/12 Gộp 301 bằng `__gop`: /goi-sky-f1-f2-f3-fpt-khac-gi-nhau → /goi-sky-fpt. Bản cũ (localStorage): `__gopBak_<slug>`, `__soBak_<id>`, `__smBak_<811|863>_2026-12-24_<id bài giữ>`.
 - ✅ 24/12 Gộp 301 bằng `__gop`: /lap-wifi-vung-tau-dang-ky-mang-fpt-nhanh-chong-uy-tin → /dang-ky-lap-mang-fpt-vung-tau-xem-ngoai-hang-anh-tron-goi-tu-269k. Bản cũ (localStorage): `__gopBak_<slug>`, `__soBak_<id>`, `__smBak_<811|863>_2026-12-24_<id bài giữ>`.
 - ✅ 24/12 Gộp 301 bằng `__gop`: /so-sanh-wifi-7-va-wifi-6-nen-lap-dat-loai-nao-cho-gia-dinh-doanh-nghiep, /fpt-wifi-7-speedx-co-nen-nang-cap, /wi-fi-7-buoc-nhay-vot-cho-ket-noi-tuong-lai, /wi-fi-7-buoc-tien-moi-cho-ket-noi-toc-do-sieu-nhanh → /so-sanh-wifi-7-va-wifi-6-fpt. Bản cũ (localStorage): `__gopBak_<slug>`, `__soBak_<id>`, `__smBak_<811|863>_2026-12-24_<id bài giữ>`.
+- ✅ 24/12 Gộp 301 bằng `__gop`: /lap-dat-wifi-6-fpt-toc-do-vuot-troi-ket-noi-moi-nha, /wifi-6-la-gi-vi-sao-nen-nang-cap-ngay-de-tan-huong-toc-do-vuot-troi, /wifi-6-buoc-tien-moi-cho-ket-noi-toc-do-caobut-pha-toc-do-ket-noi-voi-cong-nghe-wifi-6 → /goi-fpt-wifi-6. Bản cũ (localStorage): `__gopBak_<slug>`, `__soBak_<id>`, `__smBak_<811|863>_2026-12-24_<id bài giữ>`.
 
 # Mục đề tài, đề xuất, còn chờ Thao trong bản TOM_TAT cũ (chép ngày 24/12/2026; bản đang dùng ở TOM_TAT.md)
 
