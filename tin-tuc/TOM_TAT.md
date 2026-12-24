@@ -23,10 +23,10 @@ Gắn thư mục Mac: "viet bai tin tuc". Không đọc lại chat cũ, không �
 - 08/01 (mốc 18/12): cach-tra-cuu-ma-khach-hang-fpt (đang tụt từ trước khi sửa, xem kỹ)
 - 12/01 (mốc 21–22/12): sua-loi-mang-fpt-cham-…, nen-lap-mang-internet-nao-…, huong-dan-sua-loi-mang-fpt-…, doi-mat-khau-wifi-fpt, huong-dan-do-speedtest-…, Kiem-tra-mang-Fpt, camera-fpt-offline-…, huong-dan-xem-ngoai-hang-anh, xem-ngoai-hang-anh-tren-k-plus, xem-ngoai-hang-anh-tren-dien-thoai, tong-dai-fpt-thu-dau-mot-…, cach-tach-song-wifi-…, goi-cuoc-fpt-gia-re, cac-goi-mang-fpt
 - 13/01 (mốc 23/12): kiem-tra-ha-tang-fpt-chung-cu, 2 bài điểm giao dịch
-- 14/01 (mốc 24/12): bảo trì Hi FPT, đèn modem, Hi FPT là gì, đóng tiền mạng FPT, tra cứu hóa đơn FPT, xem Ngoại hạng Anh trên tivi, meta-fpt, hủy mạng FPT, tổng đài Dĩ An, WiFi quán cafe, WiFi thẻ/phòng trọ, ẩn WiFi FPT, app FPT Life, gói Ngoại hạng Anh FPT, goi-sky-fpt, xem Ngoại hạng Anh Vũng Tàu, Hi FPT trên Zalo, lắp mạng FPT Vũng Tàu
+- 14/01 (mốc 24/12): bảo trì Hi FPT, đèn modem, Hi FPT là gì, đóng tiền mạng FPT, tra cứu hóa đơn FPT, xem Ngoại hạng Anh trên tivi, meta-fpt, hủy mạng FPT, tổng đài Dĩ An, WiFi quán cafe, WiFi thẻ/phòng trọ, ẩn WiFi FPT, app FPT Life, gói Ngoại hạng Anh FPT, goi-sky-fpt (từ 24/12 là landing), chon-goi-sky-f1-f2-f3-theo-so-tang, xem Ngoại hạng Anh Vũng Tàu, Hi FPT trên Zalo, lắp mạng FPT Vũng Tàu
 
 ## Làm tiếp
-- ĐANG LÀM: trang gói Sky dạng landing (Thao 24/12) → `CONG_CU_LIGHT.md` mục "Trang gói cước dạng landing". Sau đó tới Giga: /giga-fpt đang 301 về /goi-cuoc-fpt-gia-re, nên khôi phục làm trang gói
+- Trang gói Sky dạng landing đã xong 24/12 (`CONG_CU_LIGHT.md` mục "Trang gói cước dạng landing"). Tiếp theo: Giga, /giga-fpt đang 301 về /goi-cuoc-fpt-gia-re, nên khôi phục làm trang gói
 - /lap-mang-fpt-cho-sinh-vien-2026-goi-re-tu-195kthang gần trùng bài WiFi thẻ/phòng trọ → xem số liệu rồi đề xuất giữ hay gộp
 - Sau 12/01: xét gộp /vi-sao-speedtest-sai-… vào bài đo speedtest
 - Dự bị viết lại: /wifi-manh-nhung-tiktoknetflix-van-lag-…
