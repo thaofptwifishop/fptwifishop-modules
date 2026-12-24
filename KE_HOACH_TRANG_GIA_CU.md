@@ -9,7 +9,7 @@ Giá tự đổi theo khu vực: /lap-mang-fpt (cop1098), 34 trang tỉnh. Các 
 | khuyen-mai-wifi | "ưu đãi tháng 6", Combo Thể thao 269/369k | 301 → khuyen-mai-lap-mang-fpt |
 | fpt-dong-nai | "Tháng 10-2025", Sky 205k (nay 195k), "miễn 100% phí lắp" | 301 → lap-mang-fpt-dong-nai |
 | lap-dat-internet-fpt | Giga 180k, Sky 190k, Sky F1 210k | 301 → lap-mang-fpt |
-| tong-dai-lap-mang-fpt-vung-tau | Sky 219k, Giga 209k | 301 → lap-mang-fpt-ho-chi-minh |
+| tong-dai-lap-mang-fpt-vung-tau | Sky 219k, Giga 209k | ✅ 24/12 đã 301 → lap-mang-fpt-vung-tau (Thao duyệt) |
 | lap-dat-camera-fpt | camera 600k (nay 500k), GigaEyes3/SkyEyes3 | 301 → fpt-camera |
 | ngoai-hang-anh | Combo thể thao 269–399k (nay Combo V.VIP 220/239/339k đã có NHA) | 301 → lap-dat-fpt-play |
 | wifi-7-fpt-speedx | giá đúng, tốc độ ghi sai (300 Mb/300 Gpbs), thiếu SpeedX1 | Làm lại bằng mẫu m5-wifi7 |
