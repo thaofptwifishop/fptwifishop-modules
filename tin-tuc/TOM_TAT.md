@@ -40,7 +40,6 @@ Gắn thư mục Mac: "viet bai tin tuc". Không đọc lại chat cũ, không �
 - WiFi 7: xem /wifi-7-la-gi-… và /dang-ky-fpt-wifi-7-… (đều chưa index 24/12) → viết lại hay gộp
 
 ## Còn chờ Thao
-0. /lap-dat-fpt-play ghi "trả cước từ 3 tháng: ưu đãi Camera + Cloud", trái chung.json (chỉ trả trước 12 tháng hoặc Triple) → sửa? Câu link về bài combo (từ bài Ngoại hạng Anh, danh sách kênh)?
 1. Xoá trong kho Light 3 ảnh hoá đơn lộ thông tin khách: tin-tuc/tai-hoa-don-dien-tu-fpt-buoc-1.jpg, -buoc-2.jpg, tai-hoa-don-dien-tu-fpt-email-buoc-2 (cả bản -nen). KHÔNG dùng lại. Ảnh vẽ hỏng 22/12: tên ở NHAT_KY
 2. Bài khuyến mãi cũ /khuyen-mai-fpt-thang-6-2026, /khuyen-mai-fpt-thang-7-2026, /fpt-internet-bac-tan-uyen-…-thang-6-2025 → gộp hay ẩn?
 3. /doi-ten-wifi-fpt trùng /cach-doi-ten-wifi-fpt-bang-dien-thoai-… → giữ hay gộp?
