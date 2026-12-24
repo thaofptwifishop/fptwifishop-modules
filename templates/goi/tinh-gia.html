@@ -1,0 +1,33 @@
+<div class="tgoi"><div class="tgoi__container ws1DefaultWidth">
+<h2 class="tgoi__title ws1Name">Tính giá {{TEN}} theo khu vực</h2>
+<p class="tgoi__desc ws1Des">Chọn phường, xã và cách trả để xem số tiền đóng khi lắp xong.</p>
+<div class="tgoi__main">
+<div class="tgoi__card">
+<p class="tgoi__label tgoi__label--first allowedit">Nơi lắp đặt</p>
+<div class="tgoi__pickers">
+<details class="tgoi__picker tgoi__picker--prov"><summary class="tgoi__head"><span class="tgoi__cur tgoi-cur-prov">Chọn tỉnh / thành</span><span class="tgoi__arrow"></span></summary><div class="tgoi__box"><input type="text" class="tgoi__search tgoi-search-prov" placeholder="Gõ tên tỉnh, cũ hoặc mới" autocomplete="off" aria-label="Tìm tỉnh / thành"><ul class="tgoi__wards tgoi-list-prov"></ul></div></details>
+<details class="tgoi__picker tgoi__picker--ward"><summary class="tgoi__head"><span class="tgoi__cur tgoi-cur-ward">Chọn phường / xã</span><span class="tgoi__arrow"></span></summary><div class="tgoi__box"><input type="text" class="tgoi__search tgoi-search-ward" placeholder="Gõ phường, xã hoặc quận, huyện cũ" autocomplete="off" aria-label="Tìm phường / xã"><ul class="tgoi__wards tgoi-list-ward"></ul></div></details>
+</div>
+<div class="tgoi__regions"></div>
+<p class="tgoi__hint"></p>
+<p class="tgoi__label allowedit">Dịch vụ</p><div class="tgoi__opts tgoi-svc-list"></div>
+<p class="tgoi__label allowedit">Phiên bản thiết bị WiFi</p><div class="tgoi__opts tgoi-ver-list"></div>
+<p class="tgoi__label allowedit">Hình thức thanh toán</p><div class="tgoi__opts tgoi-pay-list"></div>
+<p class="tgoi__sub tgoi-pay-note allowedit">Bản F1, F2, F3 trả trước từ 3 tháng, không áp dụng trả sau.</p>
+</div>
+<div class="tgoi__card tgoi__card--sum">
+<h3 class="tgoi__name"></h3><p class="tgoi__place"></p>
+<ul class="tgoi__rows"></ul>
+<a class="tgoi__detail-link" href="/dang-ky-online">Xem lịch đóng tiền và thiết bị đi kèm</a>
+<div class="tgoi__form ws1GeneralForm">
+<input type="text" class="tgoi__hidden tgoi-sum ws1GeneralFormInput" data-formname="goicuoc" value="{{TEN}}" tabindex="-1" autocomplete="off" aria-hidden="true">
+<input type="text" class="tgoi__hidden tgoi-area ws1GeneralFormInput" data-formname="tinhthanh" value="" tabindex="-1" autocomplete="off" aria-hidden="true">
+<div class="tgoi__field ws1adsitem ws1NoDelete"><input class="tgoi__input tgoi-name ws1GeneralFormInput" type="text" data-formname="hoten" placeholder="Họ và tên *" aria-label="Họ và tên" autocomplete="name" maxlength="60"><p class="tgoi__err allowedit">Vui lòng nhập họ và tên.</p></div>
+<div class="tgoi__field ws1adsitem"><input class="tgoi__input tgoi-phone ws1GeneralFormInput" type="tel" inputmode="tel" data-formname="dienthoai" placeholder="Số điện thoại *" aria-label="Số điện thoại" autocomplete="tel" maxlength="16"><p class="tgoi__err allowedit">Số điện thoại chưa đúng (10 số, bắt đầu bằng 0).</p></div>
+<div class="tgoi__sendbox"><a class="tgoi__send ws1GeneralFormSendBtn ws1Link" href="/thank-you">Đăng ký gói này</a></div>
+</div>
+<div class="tgoi__links"><a class="tgoi__link ws1Link" href="tel:0933000870">Gọi 0933 000 870</a><a class="tgoi__link tgoi__link--zalo ws1Link" href="https://zalo.me/0933000870" target="_blank" rel="nofollow noopener">Nhắn Zalo</a></div>
+<p class="tgoi__note allowedit">Giá đã gồm VAT, áp dụng theo khu vực tại thời điểm đăng ký. Nhân viên FPT gọi lại xác nhận trước khi lắp.</p>
+</div>
+</div>
+</div></div>
