@@ -69,7 +69,7 @@ css = '''
 .gskc__td{display:flex;width:100%;box-sizing:border-box;justify-content:space-between;padding:.5rem 0;font-size:1.5rem}
 .gskc__label{display:block;width:36%;color:#5b6475}
 .gskc__val{width:62%;text-align:right}
-.gskc__gia{width:62%;font-size:1.6rem;text-align:right}
+.gskc__gia{width:auto;font-size:1.6rem;text-align:right}
 .gskc__act{display:block;box-sizing:border-box;width:100%;padding:1rem 0 0}
 .gskc__btn{display:block;width:100%}
 }'''.strip()
