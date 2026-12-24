@@ -1,14 +1,23 @@
 [
  {
-  "mota": "Ảnh bìa bài viết khung ngang. Bên trái, chiếm khoảng 45% khung, trên nền trắng: dòng tiêu đề chữ xanh đậm, không nghiêng, rất to \"Gói Sky FPT\", bên dưới dòng nhỏ hơn màu cam \"Sky, F1, F2, F3 khác gì nhau?\". Bên phải: ảnh chụp thật trong phòng khách nhà Việt Nam sáng sủa. Khách hàng là một phụ nữ Việt Nam khoảng 30 tuổi, gương mặt xinh tươi tự nhiên, tóc đen dài ngang vai, áo sơ mi màu kem kín đáo. Khách ngồi trên sofa xem phim trên máy tính bảng, con trai khoảng 8 tuổi ngồi cạnh học trên laptop, cả hai không nhìn vào máy ảnh, màn hình không thấy nội dung. Phía sau là cầu thang gỗ lên lầu. Hậu cảnh hơi mờ. Mọi chữ cách mép ảnh ít nhất 10%. Chỉ có đúng 2 dòng chữ trên, không chữ nào khác, không logo, không giá, không vẽ modem.",
+  "mota": "Ảnh bìa bài viết khung ngang. Bên trái, chiếm một nửa khung, trên nền trắng: dòng tiêu đề chữ xanh đậm, không nghiêng, rất to \"Xem Ngoại hạng Anh Vũng Tàu\", bên dưới dòng nhỏ hơn màu cam \"Lắp combo hoặc mua gói V.VIP\". Bên phải: ảnh chụp thật nhìn từ sau vai một gia đình Việt Nam ngồi sofa trong phòng khách buổi tối, cùng xem tivi lớn treo tường; trên tivi là toàn cảnh sân cỏ xanh nhìn từ trên cao, các cầu thủ nhỏ xíu mặc áo trơn, không bảng tỉ số; cạnh tivi là cửa sổ lớn nhìn ra bờ biển lúc chạng vạng có hàng dừa. Mọi chữ cách mép ảnh ít nhất 10%. Chỉ có đúng 2 dòng chữ trên, không số điện thoại, không logo, không giá.",
   "exp": {
    "khung": "16:9"
   }
  },
  {
-  "mota": "Hình minh hoạ phẳng, màu tươi sáng, nền trắng. Mặt cắt 4 ngôi nhà đặt cạnh nhau từ trái sang phải, cao dần: nhà 1 tầng trệt, nhà 2 tầng, nhà 3 tầng, nhà 4 tầng. Trong mỗi tầng trệt có 1 hộp modem trắng nhỏ đứng thẳng. Nhà 1 tầng không có thiết bị nào khác. Nhà 2 tầng có thêm đúng 1 hộp trắng nhỏ ở tầng 2. Nhà 3 tầng có thêm đúng 2 hộp trắng nhỏ, mỗi tầng trên 1 hộp. Nhà 4 tầng có thêm đúng 3 hộp trắng nhỏ, mỗi tầng trên 1 hộp. Quanh mỗi hộp có vòng sóng WiFi màu cam nhạt. Trong nhà có đồ nội thất đơn giản, không có người. Dưới mỗi nhà ghi một nhãn chữ xanh đậm. Trong ảnh chỉ có đúng 4 dòng chữ: \"Sky\", \"Sky F1\", \"Sky F2\", \"Sky F3\". Không chữ nào khác, không logo, không giá.",
+  "mota": "Ảnh chụp thật, ánh sáng ban ngày tự nhiên. Phòng khách một căn nhà ở thành phố biển Việt Nam, cửa sổ lớn bên phải thấy biển xanh và hàng dừa phía xa. Khách hàng là một phụ nữ Việt Nam khoảng 30 tuổi, gương mặt xinh tươi tự nhiên, tóc đen dài ngang vai, áo sơ mi màu kem kín đáo. Cô ngồi trên sofa màu be cùng chồng khoảng 32 tuổi mặc áo thun trắng, chụp từ phía sau chếch bên, cả hai vui vẻ xem tivi lớn trên kệ gỗ. Trên tivi là toàn cảnh sân bóng cỏ xanh nhìn từ trên cao, các cầu thủ nhỏ xíu mặc áo trơn, không bảng tỉ số, không quảng cáo. Trên kệ gỗ cạnh tivi dựng đứng chiếc modem lấy đúng theo ảnh đính kèm, chỉ 1 chiếc, giữ nguyên hình dáng, màu trắng, hai ăng-ten, không vẽ thêm hay sửa chi tiết, không thấy dây cắm. Không thêm chữ nào ngoài chữ có sẵn trên modem, không logo khác, không người nổi tiếng.",
   "exp": {
-   "khung": "3:2"
+   "khung": "3:2",
+   "mau": [
+    "/Files/224/Modemaccesspoint/modem-fpt-ax3000gz-v3.webp"
+   ]
+  }
+ },
+ {
+  "mota": "Ảnh bìa bài viết khung ngang. Bên trái, chiếm một nửa khung, trên nền trắng: dòng tiêu đề chữ xanh đậm, không nghiêng, rất to \"Hi FPT trên Zalo\", bên dưới dòng nhỏ hơn màu cam \"Đóng cước, báo hỏng mạng\". Bên phải: ảnh chụp thật, Khách hàng là một phụ nữ Việt Nam khoảng 30 tuổi, gương mặt xinh tươi tự nhiên, tóc đen dài ngang vai, áo sơ mi màu kem kín đáo. Cô ngồi ở bàn bếp sáng sủa trong nhà, hai tay cầm điện thoại, mỉm cười nhìn xuống màn hình; mặt lưng điện thoại màu xám trơn quay về phía máy ảnh, không thấy màn hình; trên bàn có tách trà và chậu cây nhỏ. Mọi chữ cách mép ảnh ít nhất 10%. Chỉ có đúng 2 dòng chữ trên, không số điện thoại, không logo, không biểu tượng, không giá.",
+  "exp": {
+   "khung": "16:9"
   }
  }
 ]
