@@ -22,9 +22,10 @@ Gắn thư mục Mac: "viet bai tin tuc". Không đọc lại chat cũ, không �
 - 07/01/2027 (mốc 17/12): phi-lap-dat-mang-fpt, chi-phi-lap-dat-internet-wifi-la-bao-nhieu, lap-mang-fpt-binh-duong-co-mat-phi-gi-khong, wifi-fpt-bat-dang-nhap, goi-an-tam-fpt-camera, chuyen-dia-diem-mang-fpt. Tụt rõ → bổ sung ý thiếu hoặc khôi phục (NHAT_KY)
 - 12/01 (mốc 21–22/12): sua-loi-mang-fpt-cham-…, nen-lap-mang-internet-nao-…, huong-dan-sua-loi-mang-fpt-…, doi-mat-khau-wifi-fpt, huong-dan-do-speedtest-…, Kiem-tra-mang-Fpt, camera-fpt-offline-…, huong-dan-xem-ngoai-hang-anh, xem-ngoai-hang-anh-tren-k-plus, xem-ngoai-hang-anh-tren-dien-thoai, tong-dai-fpt-thu-dau-mot-…, cach-tach-song-wifi-…, goi-cuoc-fpt-gia-re, cac-goi-mang-fpt
 - 13/01 (mốc 23/12): kiem-tra-ha-tang-fpt-chung-cu, 2 bài điểm giao dịch
-- 14/01 (mốc 24/12): bảo trì Hi FPT, đèn modem, Hi FPT là gì, đóng tiền mạng FPT, tra cứu hóa đơn FPT, xem Ngoại hạng Anh trên tivi
+- 14/01 (mốc 24/12): bảo trì Hi FPT, đèn modem, Hi FPT là gì, đóng tiền mạng FPT, tra cứu hóa đơn FPT, xem Ngoại hạng Anh trên tivi, meta-fpt
 
 ## Làm tiếp
+- Thao 24/12 đã chọn, chờ duyệt dàn ý: /cach-huy-hop-dong-fpt-…, /tong-dai-fpt-di-an-…. Để sau 12/01: xét gộp /vi-sao-speedtest-sai-… vào bài đo speedtest
 - Dự bị viết lại: /wifi-manh-nhung-tiktoknetflix-van-lag-…, /cach-huy-hop-dong-fpt-…, /tong-dai-fpt-di-an-…, /wifi-the-la-gi-…, /lap-mang-fpt-cho-sinh-vien-phong-tro (lời khen "nhắn Zalo trực tiếp anh")
 - Bài hướng dẫn modem/AP (/huong-dan-su-dung-…): để SAU; khi sửa GIỮ TOÀN BỘ nội dung, các bước, ảnh (Thao 22/12)
 - Bài mới còn trống: modem G97RG6M, AC1000C, G97RG3
