@@ -96,7 +96,7 @@ def main(a):
     tm = ' '.join(minh[1]).lower()
     tr = Counter(t for k in ten for t in k if t.lower() not in tm and not t.isdigit())
     print('TEN, THUAT NGU >=%d TRANG CO, MINH KHONG: %s' % (can, ', '.join('%s (%d)' % x for x in tr.most_common(15) if x[1] >= can) or 'khong'))
-    print('CHU >=%d TRANG CO, MINH KHONG: %s' % (can, ', '.join('%s (%d)' % (g, diem[g][0]) for g in ra[:14]) or 'khong'))
+    print('CHU >=%d TRANG CO, MINH KHONG: %s' % (can, ', '.join('%s (%d)' % (g, diem[g][0]) for g in ra[:8]) or 'khong'))
     W = lambda t: set(w for w in tu(t) if len(w) > 1 or w.isdigit()) - BO
     co = [W(t) for t in minh[5]]
     chung = W(' '.join(minh[0][:1]))

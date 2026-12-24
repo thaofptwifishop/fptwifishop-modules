@@ -107,3 +107,4 @@ Tách từ TOM_TAT.md ngày 24/12/2026, giữ nguyên văn. Việc mới xong: t
 - 24/12 bài id 251319 đổi từ /f-game-fpt sang /ultra-fast-fpt-la-gi, viết lại chỉ nói Ultra Fast (nguồn fpt.vn), ảnh bìa Light mới; /f-game-fpt là landing 97420. Bản cũ: localStorage `__doiUrlBak_251319`.
 - 24/12 /giga-fpt thành landing 97422; 4 bài Giga cũ + bài 251323 đã 301 về đó (chi tiết: `CONG_CU_LIGHT.md` mục "Trang gói cước dạng landing").
 - 24/12 thêm 1 câu link về /goi-fpt-wifi-6 ở đầu 3 bài hướng dẫn AX3000CV2 (186443), AX3000HV2 (235210), AX3000AZ (317926). Bản cũ: localStorage `__soBak_<id>`.
+- 24/12 quy trình mới: `bai.py soat` (tự soát, chặn `xong`), `bai.sh so` (so với bài top), `gop` đòi xem Search Console 365 ngày của bài cũ; tách QUY_TAC_THEM.md.

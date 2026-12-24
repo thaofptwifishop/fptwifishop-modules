@@ -7,11 +7,11 @@ kết nối repo, đọc tin-tuc/QUY_TAC.md, chọn bài cũ viết lại hôm n
 Gắn thư mục Mac: "viet bai tin tuc". Không đọc lại chat cũ, không đọc CONG_CU_LIGHT.md, NHAT_KY.md.
 
 ## File
-- `QUY_TAC.md` quy trình + văn phong · `ANH_LIGHT.md` tạo ảnh (chỉ mở khi vẽ; mẫu: `bai.py anh-mau`) · `NHAT_KY.md` việc đã xong, tên bản sao lưu để hoàn tác
+- `QUY_TAC.md` quy trình + văn phong · `QUY_TAC_THEM.md` gộp bài, đổi giá, lỗi Light (mở khi cần) · `ANH_LIGHT.md` tạo ảnh (chỉ mở khi vẽ; mẫu: `bai.py anh-mau`) · `NHAT_KY.md` việc đã xong, tên bản sao lưu để hoàn tác
 - `danh-sach.json` tiêu đề, trạng thái từng bài · `can-index.csv` + Google Sheet index (id 12oCRWRv9R9LMg-X6suxZ9jYgbRbo_DFvrvf-qpl_d78): mỗi lần đăng/sửa thêm dòng ở cả 2, Thao ghi ngày đã index
 - `trang-con-box-f1.md` tra trước khi sửa bài; sửa xong xoá dòng
 - Sự thật Thao đã chốt: `data/chung.json` (`su_that_bai_viet`, `khach_dang_dung`, `xem_tren_tivi`…). Điểm giao dịch: `data/phong-giao-dich.json`, thẻ `{PHONG_GIAO_DICH:all}`
-- Đổi giá: `dong-bo-tat-ca.py` (QUY_TAC mục Giá). /goi-cuoc-fpt-gia-re sinh bằng `tools/build-gia-re.py`
+- Đổi giá: `dong-bo-tat-ca.py` (QUY_TAC_THEM mục Đổi giá). /goi-cuoc-fpt-gia-re sinh bằng `tools/build-gia-re.py`
 
 ## Mục tiêu
 - 10.000 nhấp/tháng từ Google tự nhiên, không backlink (Thao 18/12). Mỗi ngày 2–3 bài cũ, Claude đề xuất, Thao chọn, gửi dàn ý trước khi viết.

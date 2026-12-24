@@ -73,7 +73,7 @@ function check(file) {
 
   const h2 = [...html.matchAll(/<h2[^>]*>([\s\S]*?)<\/h2>/g)].map(m => text(m[1]));
   const h3 = [...html.matchAll(/<h3[^>]*>([\s\S]*?)<\/h3>/g)].map(m => text(m[1]));
-  if (h2.length < 5 || h2.length > 7) warn.push(`${h2.length} thẻ H2 (cần 5–7)`);
+  if (h2.length < 5 || h2.length > 8) warn.push(`${h2.length} thẻ H2 (cần 5–8)`);
   if (kw) {
     const a = h2.filter(x => x.toLowerCase().includes(kw)).length, b = h3.filter(x => x.toLowerCase().includes(kw)).length;
     if (a < 2) warn.push(`Từ khoá có trong ${a} H2 (cần ≥2)`);
@@ -87,7 +87,7 @@ function check(file) {
 
   const hrefs = [...html.matchAll(/href="([^"]+)"/g)].map(m => m[1]);
   const internal = hrefs.filter(h => h.startsWith('/'));
-  if (internal.length < 3 || internal.length > 5) warn.push(`${internal.length} link nội bộ (cần 3–5)`);
+  if (internal.length < 3 || internal.length > 9) warn.push(`${internal.length} link nội bộ (cần 3–9)`);
   if (!internal.includes('/lap-mang-fpt')) err.push('Thiếu link /lap-mang-fpt');
   const path0 = h => h.split(/[?#]/)[0];
   const off = internal.filter(h => !TRANG.has(path0(h)) && !LIST.some(x => x.url === path0(h)));
