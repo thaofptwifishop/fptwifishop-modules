@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 # Compare tables of a package landing page: python3 tools/build-goi-so-sanh.py  -> modules/goi-sky-fpt/so-sanh_copN.html
+# Light styles every td/th (width 5rem, height 2rem, border, overflow auto) -> each cell class resets them.
 # Price ranges = min-max over every price group of the 34 provinces (data/tinh-*.json).
 import glob, json, os, re
 R = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); os.chdir(R)
@@ -44,15 +45,15 @@ css = '''
 .gskc__title--two{margin-top:4rem}
 .gskc__desc{margin:0 0 1.8rem;max-width:84rem;color:#4b5563;font-size:1.6rem;line-height:1.6}
 .gskc__table{width:100%;border-collapse:collapse;border-top:.2rem solid #c2410c}
-.gskc__th{padding:1.2rem;background:#fff7f0;color:#1d1d1d;font-size:1.5rem;font-weight:700;line-height:1.4;text-align:left}
+.gskc__th{width:auto;height:auto;overflow:visible;border:0;padding:1.2rem;background:#fff7f0;color:#1d1d1d;font-size:1.5rem;font-weight:700;line-height:1.4;text-align:left}
 .gskc__sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0)}
 .gskc__row{border-bottom:.1rem solid #e5e7eb}
-.gskc__name{width:15%;padding:1.6rem 1.2rem;text-align:left;vertical-align:middle}
+.gskc__name{width:15%;height:auto;overflow:visible;border:0;padding:1.6rem 1.2rem;text-align:left;vertical-align:middle}
 .gskc__ten{color:#1d1d1d;font-size:1.8rem;font-weight:700;line-height:1.4}
-.gskc__td{padding:1.6rem 1.2rem;font-size:1.6rem;line-height:1.5;vertical-align:middle}
+.gskc__td{width:auto;height:auto;overflow:visible;border:0;padding:1.6rem 1.2rem;font-size:1.6rem;line-height:1.5;vertical-align:middle}
 .gskc__label{display:none}
 .gskc__gia{color:#c2410c;font-size:1.7rem;font-weight:700}
-.gskc__act{width:12rem;padding:1.2rem 0;text-align:right;vertical-align:middle}
+.gskc__act{width:12rem;height:auto;overflow:visible;border:0;padding:1.2rem 0;text-align:right;vertical-align:middle}
 .gskc__btn{display:inline-block;min-width:11rem;padding:1.1rem 1.4rem;border:.15rem solid #c2410c;border-radius:1rem;background:#fff;color:#c2410c;font-size:1.5rem;font-weight:700;line-height:1.3;text-align:center;text-decoration:none;box-sizing:border-box}
 .gskc__note{margin:1.4rem 0 0;color:#4b5563;font-size:1.5rem;line-height:1.6}
 @media only screen and (max-width:767px){
@@ -64,12 +65,12 @@ css = '''
 .gskc__thead{display:none}
 .gskc__tbody{display:block}
 .gskc__row{display:block;height:auto;margin:0 0 1.2rem;padding:1.4rem;border:.1rem solid #e5e7eb;border-radius:1.2rem}
-.gskc__name{display:block;height:auto;width:100%;padding:0 0 .6rem}
-.gskc__td{display:flex;height:auto;justify-content:space-between;padding:.5rem 0;font-size:1.5rem}
+.gskc__name{display:block;box-sizing:border-box;width:100%;padding:0 0 .6rem}
+.gskc__td{display:flex;width:100%;box-sizing:border-box;justify-content:space-between;padding:.5rem 0;font-size:1.5rem}
 .gskc__label{display:block;width:36%;color:#5b6475}
 .gskc__val{width:62%;text-align:right}
 .gskc__gia{width:62%;font-size:1.6rem;text-align:right}
-.gskc__act{display:block;height:auto;width:100%;padding:1rem 0 0}
+.gskc__act{display:block;box-sizing:border-box;width:100%;padding:1rem 0 0}
 .gskc__btn{display:block;width:100%}
 }'''.strip()
 css = re.sub(r'^\.gskc', '.w1-freecustom-copN .gskc', css, flags=re.M)
