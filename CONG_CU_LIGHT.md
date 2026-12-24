@@ -209,7 +209,7 @@ Biết thêm gì về công cụ Light → sửa thẳng vào file này, không 
 - ✅ 24/12 `/f-game-fpt` là landing id 97420 (index, sitemap 811): cop1190 đầu trang (1226820, vị trí 5), cop1191 tính giá (1226821, 6), cop1192 so sánh (1226822, 7), cop1193 ai nên chọn (1226823, 8), cop1194 hỏi đáp (1226824, 9), menu + footer chung. Ảnh `/Files/224/phu-nu-choi-game-modem-wifi.jpg`. Form CHƯA gửi thử.
 - F-Game F1, F2 (Thao 24/12: có, như Sky/Meta): chưa có giá → "Gọi báo giá". `so_sanh.goi` ô thứ 6 = link thì nút thành "Xem gói"; `head` đổi tiêu đề cột.
 - ✅ 24/12 bài tin 251319: /f-game-fpt → /ultra-fast-fpt-la-gi (viết lại). 301 /internet-wifi-cho-game-thu (landing 85397, gỡ 2 sitemap) → /f-game-fpt; sửa link ở cop1155, cop1168, cop1166. Bản cũ: localStorage `__doiUrlBak_251319`, `__modBak_cop1155_24_12_fgame`, `__shareBak_<1203138|1192274>_24_12_goifgame`; Mac `tam/*-truoc-24-12.html`.
-- [ ] F-Game trả trước 12 tháng CÓ tặng camera (Thao 24/12): `goi.json` đã thêm cam:1, CHƯA sinh + dán lại /dang-ky-online, /bao-gia-internet-fpt.
+- ✅ 24/12 F-Game trả trước 12 tháng CÓ tặng camera (Thao): đã sửa `goi.json` + /dang-ky-online (cop1175), /bao-gia-internet-fpt (cop1176).
 - BƯỚC KẾ: Giga.
 - ✅ 24/12 đổi địa chỉ: bài tin 249102 → /chon-goi-sky-f1-f2-f3-theo-so-tang; landing 97415 → /goi-sky-fpt. Đổi Url bài: `__dc.mot(id)` → sửa url + canonical trong bản sao → `__dc.bai={id:bản sao}; __dc.moi={id:{}}; __dc.ghi([id])`, rồi `__baiDang`. Bản cũ: localStorage `__doiUrlBak_249102`. 301 của /goi-sky-f1-f2-f3-fpt-khac-gi-nhau vẫn về /goi-sky-fpt.
 - Sao lưu danh sách gán: localStorage `__shareBak_<1203138|1192274>_24_12_goisky`. (trang Meta: `…_24_12_goimeta`)
