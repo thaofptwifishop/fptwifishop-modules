@@ -83,3 +83,4 @@ Tách từ TOM_TAT.md ngày 24/12/2026, giữ nguyên văn. Việc mới xong: t
 2. /hi-fpt thực ra là bài "theo dõi tiến trình hỗ trợ trên Hi FPT" → có cần trang Hi FPT riêng cho khách đang dùng không?
 3. Sitemap thiếu 4 bài mới (đăng nhập modem, đổi tên WiFi, reset modem, KM giảm 30%) → kiểm cài đặt sitemap trong Light.
 4. Skill seo-viet ghi phí hoà mạng 299.000đ (sai, đúng 300.000đ) → Thao tự sửa skill.
+- 24/12 Đưa 28 ảnh có trên web vào repo (14 bài): 14 ảnh chèn bằng them-anh.py; 2 ảnh chỉ lệch cách viết tên file (%20 ↔ dấu cách: tong-dai-…-1900, huong-dan-sua-loi) → viết như trên web; 12 ảnh theo 3 bài nhập mới vào nguon/ (cach-doi-ten-wifi, cach-dang-nhap-modem, reset-modem). Không đụng trang web.

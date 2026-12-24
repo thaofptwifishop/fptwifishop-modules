@@ -38,6 +38,6 @@ Gắn thư mục Mac: "viet bai tin tuc". Không đọc lại chat cũ, không �
 3. /doi-ten-wifi-fpt trùng /cach-doi-ten-wifi-fpt-bang-dien-thoai-… → giữ hay gộp?
 4. /hi-fpt là bài "theo dõi tiến trình hỗ trợ" → có cần gộp vào bài Hi FPT không?
 5. 48 bài cũ có giá gõ tay trong tiêu đề → chọn bài chuyển sang thẻ giá
-6. 28 ảnh có trên web, chưa có trong repo (14 bài, soi 24/12) → đợt đồng bộ giá sẽ báo lỗi, không dán các bài này: `__baiAnh` + `them-anh.py`. cach-doi-ten-wifi 3, cach-dang-nhap-modem 5, reset-modem 4, tong-dai-…-1900 3, nen-lap-mang 2, xem-truc-tiep-bong-da 2, huong-dan-sua-loi 2; 1 ảnh: tong-dai-camera, chi-phi-lap-dat, lap-mang-…-mat-phi, chuyen-dia-diem, sua-loi-…-cham, ma-kich-hoat, Kiem-tra-mang
+6. /chan-nguoi-la… chưa có nguồn trong repo (chỉ có HTML, 6 ảnh) → `bai.sh tai` + `bai.py nhap` khi cần sửa
 7. Skill seo-viet ghi phí hoà mạng 299.000đ (đúng 300.000đ) → Thao sửa skill
 8. Để sau: đếm bài nào ra khách từ tab KhachDeLai của bot

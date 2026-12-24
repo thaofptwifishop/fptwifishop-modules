@@ -10,15 +10,15 @@
   {
     "file": "cach-doi-ten-wifi-fpt-bang-dien-thoai-may-tinh-app-hi-fpt.html",
     "title": "Cách đổi tên WiFi FPT bằng điện thoại, máy tính, app Hi FPT",
-    "desc": "",
+    "desc": "Cách đổi tên WiFi FPT bằng điện thoại, máy tính và app Hi FPT: tìm ô SSID, địa chỉ quản trị theo model modem và kết nối lại thiết bị sau khi đổi.",
     "keyword": "đổi tên WiFi FPT",
     "url": "/cach-doi-ten-wifi-fpt-bang-dien-thoai-may-tinh-app-hi-fpt",
-    "status": "HTML xong 27/11; trang đang hiện bài thử cũ, cần thay nội dung."
+    "status": "Đã đăng 27/11."
   },
   {
     "file": "cach-dang-nhap-modem-fpt-dia-chi-tai-khoan-va-mat-khau.html",
     "title": "Cách đăng nhập modem FPT: địa chỉ, tài khoản và mật khẩu",
-    "desc": "",
+    "desc": "Cách đăng nhập modem FPT: địa chỉ 192.168.1.1, tài khoản admin, mật khẩu trên tem dưới modem.",
     "keyword": "đăng nhập modem FPT",
     "url": "/cach-dang-nhap-modem-fpt-dia-chi-tai-khoan-va-mat-khau",
     "status": "Đã đăng 25/11."
@@ -26,7 +26,7 @@
   {
     "file": "reset-modem-fpt-dung-cach-va-xu-ly-khi-reset-xong-mat-mang.html",
     "title": "Reset modem FPT đúng cách và xử lý khi reset xong mất mạng",
-    "desc": "",
+    "desc": "Reset modem FPT đúng cách bằng nút Reset hoặc trang quản trị, phân biệt với khởi động lại, và cách xử lý khi reset xong bị mất mạng, sai mật khẩu WiFi.",
     "keyword": "reset modem FPT",
     "url": "/reset-modem-fpt-dung-cach-va-xu-ly-khi-reset-xong-mat-mang",
     "status": "Đã đăng 25/11."
