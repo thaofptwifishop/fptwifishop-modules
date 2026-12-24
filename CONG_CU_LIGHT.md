@@ -194,7 +194,7 @@ Biết thêm gì về công cụ Light → sửa thẳng vào file này, không 
 - ✅ cop1181 đầu trang (data-id 1226802, vị trí 5), sinh bằng `python3 tools/build-goi-dau-trang.py`. Ảnh Light vẽ từ ảnh thật modem AX3000CV2 + Mesh AX3000C: `/Files/224/modem-fpt-mesh-tren-ke-tivi.jpg`; dự phòng `/Files/224/me-con-doc-sach-modem-wifi-fpt.jpg` (prompt cả 2 ở `tin-tuc/anh-cho.json`, commit 19ce6dd). ✅ Thao thử form: mail + Telegram về đủ.
 - ✅ cop1182 so sánh Sky/F1/F2/F3 + Combo (data-id 1226803, vị trí 7), sinh bằng `python3 tools/build-goi-so-sanh.py`; khoảng giá lấy thấp nhất – cao nhất mọi nhóm giá 34 tỉnh, đổi giá → chạy lại rồi dán. Nút "Tính giá" tự chọn gói ở cop1180. CSS chung của Light ép mọi td/th rộng 5rem + viền + overflow → bảng tự code phải đặt lại width, height, border, overflow.
 - Đặt vị trí module mới: `__add` xong gán data-position rồi POST ChangeModulePosition, giữ nguyên số của menu -11, footer 13 (dùng chung); đừng để `__move` đẩy số.
-- ✅ cop1183 ai nên chọn + lắp đóng bao nhiêu (vị trí 8), sinh bằng `python3 tools/build-goi-ai-chon.py` (ví dụ tính theo Sky 195.000đ).
+- ✅ cop1183 ai nên chọn + lắp đóng bao nhiêu (data-id 1226805, vị trí 8), sinh bằng `python3 tools/build-goi-ai-chon.py` (ví dụ tính theo Sky 195.000đ).
 - Combo Sky F2, F3: /bang-gia-fpt không có ở tỉnh nào (24/12), Thao nói tuỳ khu vực → chỉ ghi "gọi để kiểm tra", không ghi giá. Bài cũ /combo-sky-f2-fpt vẫn còn.
 - Dòng giảm 30% ở cop1182 (`.gskc__km`) tự ẩn sau `den` của FTEL30 (data/chung.json): CSS ẩn sẵn, JS chỉ hiện trong đợt, giờ VN. Đợt mới: sửa `KM_CHU` + chạy lại.
 - Còn làm: hỏi đáp (9) · head (schema, mô tả, og:image).
