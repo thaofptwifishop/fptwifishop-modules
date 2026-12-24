@@ -1,0 +1,17 @@
+[
+ {
+  "mota": "Ảnh chụp thật. Góc nhìn chính diện, ngang tầm mắt. Khách hàng là một phụ nữ Việt Nam khoảng 30 tuổi, gương mặt xinh tươi tự nhiên, tóc đen dài ngang vai, áo sơ mi màu kem kín đáo. ngồi ở bàn gỗ trong phòng khách sáng, đang dùng laptop, màn hình quay về phía người dùng nên không thấy nội dung. Trên kệ phía sau có 1 modem WiFi màu trắng. Ánh sáng ban ngày. Không chữ trong ảnh, không logo.",
+  "exp": {
+   "khung": "16:9"
+  }
+ },
+ {
+  "mota": "Ảnh chụp thật. Cận cảnh 1 chiếc modem trong ảnh đính kèm, góc mặt trước, giữ nguyên, không vẽ thêm hay sửa chi tiết, đặt trên kệ gỗ trong quán cafe. Hậu cảnh mờ, ánh sáng ấm, dây đi khuất ra sau máy. Không chữ trong ảnh, không logo khác.",
+  "exp": {
+   "khung": "3:2",
+   "mau": [
+    "/Files/224/Modemaccesspoint/modem-fpt-ax3000cv2.webp"
+   ]
+  }
+ }
+]
