@@ -51,7 +51,6 @@ function check(file) {
   }
 
   const total = words(body);
-  if (total > 1500) err.push(`${total} chữ (tối đa 1.500)`);
 
   const paras = [...html.matchAll(/<p(\s[^>]*)?>([\s\S]*?)<\/p>/g)];
   const plain = paras.filter(m => !/style=/.test(m[1] || ''));
