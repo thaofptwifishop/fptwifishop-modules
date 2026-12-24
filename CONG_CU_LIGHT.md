@@ -188,10 +188,10 @@ Biết thêm gì về công cụ Light → sửa thẳng vào file này, không 
 - ✅ 22/12 đã gắn link: menu cop1155 (mục Internet → "Tạo báo giá"), /fpt-doanh-nghiep cop226 (nút `.dnp-table__quotelink` dưới bảng so sánh, sửa thẳng trên Light; bản cũ: localStorage `__modBak_cop226_22_12`).
 - (22/12) Light báo 502 khi ghi bài (UpdateProduct) lúc máy chủ quá tải: bài giữ nguyên bản cũ, chờ ~4 phút ghi lại là được. Đừng quét cả sitemap song song với `__dc.tai()`.
 
-## Trang gói cước dạng landing (24/12) – đang làm /goi-sky-fpt
-- Mẫu bố cục fptisp.net/internet-wifi-fpt/goi-sky-fpt, màu theo trang mình. Trang tạm `/goi-sky-fpt-moi` id 97415 (noindex, CHƯA vào sitemap), đã có menu cop1155 + footer cop290.
+## Trang gói cước dạng landing (24/12) – ✅ /goi-sky-fpt đã lên
+- Mẫu bố cục fptisp.net/internet-wifi-fpt/goi-sky-fpt, màu theo trang mình. Trang `/goi-sky-fpt` id 97415 (index, sitemap 811; tên tạm cũ /goi-sky-fpt-moi), đã có menu cop1155 + footer cop290.
 - Module: ✅ cop1180 bảng tính giá (data-id 1226791, vị trí 6), sinh bằng `python3 tools/build-goi-tinh-gia.py goi-sky-fpt sky "gói Sky FPT"` (gói khác đổi 3 tham số; giá + luật tính dùng chung /dang-ky-online). Đổi giá → chạy lại rồi dán (dong-bo-geo.sh CHƯA tự gọi). `__dang` báo live:false là báo giả.
-- ✅ cop1181 đầu trang (data-id 1226802, vị trí 5), sinh bằng `python3 tools/build-goi-dau-trang.py`. Ảnh Light vẽ từ ảnh thật modem AX3000CV2 + Mesh AX3000C: `/Files/224/modem-fpt-mesh-tren-ke-tivi.jpg`; dự phòng `/Files/224/me-con-doc-sach-modem-wifi-fpt.jpg` (prompt cả 2 ở `tin-tuc/anh-cho.json`, commit 19ce6dd). ✅ Thao thử form: mail + Telegram về đủ.
+- ✅ cop1181 đầu trang (data-id 1226802, vị trí 5), sinh bằng `python3 tools/build-goi-dau-trang.py`. Ảnh: `/Files/224/hai-modem-wifi-fpt-tren-ke-go.jpg` (2 AX3000CV2 giống nhau, Thao 24/12; ảnh cũ có Mesh hình trụ là sai); dự phòng `/Files/224/me-con-doc-sach-modem-wifi-fpt.jpg` (prompt cả 2 ở `tin-tuc/anh-cho.json`, commit 19ce6dd). ✅ Thao thử form: mail + Telegram về đủ.
 - ✅ cop1182 so sánh Sky/F1/F2/F3 + Combo (data-id 1226803, vị trí 7), sinh bằng `python3 tools/build-goi-so-sanh.py`; khoảng giá lấy thấp nhất – cao nhất mọi nhóm giá 34 tỉnh, đổi giá → chạy lại rồi dán. Nút "Tính giá" tự chọn gói ở cop1180. CSS chung của Light ép mọi td/th rộng 5rem + viền + overflow → bảng tự code phải đặt lại width, height, border, overflow.
 - Đặt vị trí module mới: `__add` xong gán data-position rồi POST ChangeModulePosition, giữ nguyên số của menu -11, footer 13 (dùng chung); đừng để `__move` đẩy số.
 - ✅ cop1183 ai nên chọn + lắp đóng bao nhiêu (data-id 1226805, vị trí 8), sinh bằng `python3 tools/build-goi-ai-chon.py` (ví dụ tính theo Sky 195.000đ).
@@ -199,7 +199,7 @@ Biết thêm gì về công cụ Light → sửa thẳng vào file này, không 
 - Dòng giảm 30% ở cop1182 (`.gskc__km`) tự ẩn sau `den` của FTEL30 (data/chung.json): CSS ẩn sẵn, JS chỉ hiện trong đợt, giờ VN. Đợt mới: sửa `KM_CHU` + chạy lại.
 - ✅ cop1184 hỏi đáp (data-id 1226814, vị trí 9) + `head/goi-sky-fpt.html`, sinh bằng `python3 tools/build-goi-hoi-dap.py`. Đã điền Metatitle, MetaDes, Des, Img (`Files/224/...`, KHÔNG có / ở đầu, không thì og:image thành //Files). Schema đã ghi sẵn địa chỉ /goi-sky-fpt.
 - Lighthouse mobile 24/12 (trước khi sửa): 100 / 94 / 96 / 69. SEO 69 chỉ do noindex. Đã sửa tương phản nút gửi khi khoá + role="main". Light trả cho Lighthouse CSS riêng `stylebase1.css` (không có font Poppins, ảnh bị ép cao 30px), khách thật nhận `stylebase.css` và ảnh hiện đúng → bỏ qua lỗi "incorrect aspect ratio", điểm tốc độ cao hơn thực tế.
-- Còn làm: Thao xem trang → đổi địa chỉ (dưới), lúc đó sửa luôn ô Canonical thành goi-sky-fpt.
-- Đổi địa chỉ (làm SAU CÙNG): bài tin id 249102 `/goi-sky-fpt` → `/chon-goi-sky-f1-f2-f3-theo-so-tang` (Thao duyệt 24/12; nội dung thu hẹp: chọn theo số tầng + vì sao đo không đủ 1 Gbps, bỏ phần giá/đăng ký) → landing 97415 nhận `/goi-sky-fpt`, index,follow, thêm sitemap 811. Kiểm 301 đang trỏ về /goi-sky-fpt còn chạy. Sửa danh-sach.json, trang.json.
+- Gói tiếp theo (Giga, Meta...): đổi tham số trong 5 file `tools/build-goi-*.py` (hiện ghi cứng cho Sky, trừ tinh-gia).
+- ✅ 24/12 đổi địa chỉ: bài tin 249102 → /chon-goi-sky-f1-f2-f3-theo-so-tang; landing 97415 → /goi-sky-fpt. Đổi Url bài: `__dc.mot(id)` → sửa url + canonical trong bản sao → `__dc.bai={id:bản sao}; __dc.moi={id:{}}; __dc.ghi([id])`, rồi `__baiDang`. Bản cũ: localStorage `__doiUrlBak_249102`. 301 của /goi-sky-f1-f2-f3-fpt-khac-gi-nhau vẫn về /goi-sky-fpt.
 - Sao lưu danh sách gán: localStorage `__shareBak_<1203138|1192274>_24_12_goisky`.
 - Trả trước 3 tháng cho mọi gói cá nhân, kể cả Wi-Fi 7 (Thao 24/12): đã dán /dang-ky-online + /bao-gia-internet-fpt. Luật `payOf` ở 3 file dko.js, bgo.js, templates/goi/tinh-gia.js → sửa thì sửa cả 3.
