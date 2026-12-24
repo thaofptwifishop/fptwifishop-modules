@@ -372,7 +372,7 @@ def anh(txt):
     sha = day('anh cho ve: %d' % len(l), p)
     print('LIGHT (tab ManageProduct?type=blog), %d anh:' % len(l))
     print("eval(await (await fetch('%s%s/tools/light-tools.js')).text()); await __anhNhieu('%s')" % (REPO, sha, sha))
-    print('Roi: await __anhCho()   (lap den khi xong:true, KHONG tai lai trang) -> xem tung anh, soat dau -> bai.py sua: @n+ ![alt](src WxH)')
+    print('Roi: await __anhCho()   (lap den khi het:true, KHONG tai lai trang) -> xem tung anh, soat dau -> bai.py sua: @n+ ![alt](src WxH)')
     if len(l) > 1:
         print("Ve lai rieng anh 2: sua prompt, chay lai bai.py anh chi voi anh do")
 

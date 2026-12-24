@@ -25,7 +25,7 @@ Gắn thư mục Mac: "viet bai tin tuc". Không đọc lại chat cũ, không �
 - 14/01 (mốc 24/12): bảo trì Hi FPT, đèn modem, Hi FPT là gì, đóng tiền mạng FPT, tra cứu hóa đơn FPT, xem Ngoại hạng Anh trên tivi, meta-fpt, hủy mạng FPT, tổng đài Dĩ An, WiFi quán cafe, WiFi thẻ/phòng trọ, ẩn WiFi FPT
 
 ## Làm tiếp
-- Nâng cấp công cụ (đề xuất 24/12, chờ Thao duyệt): (1) chặn `xong` khi chưa chạy `gsc-so`; (2) `gsc-so` xét cả cụm hạng thấp; (3) `__baiDang` báo nhầm ảnh khi link đầy đủ/rút gọn; (4) vẽ nhiều ảnh 1 lệnh
+- Lần viết bài tới: `bai.py anh` nhiều ảnh mới chạy thử không vẽ (24/12) → theo dõi lần vẽ thật đầu tiên
 - /lap-mang-fpt-cho-sinh-vien-2026-goi-re-tu-195kthang gần trùng bài WiFi thẻ/phòng trọ → xem số liệu rồi đề xuất giữ hay gộp
 - Sau 12/01: xét gộp /vi-sao-speedtest-sai-… vào bài đo speedtest
 - Dự bị viết lại: /wifi-manh-nhung-tiktoknetflix-van-lag-…

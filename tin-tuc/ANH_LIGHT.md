@@ -2,8 +2,8 @@
 
 ## Các bước
 1. `python3 tools/bai.py anh-mau` (17 mẫu) → `anh-mau <số>` in mẫu gần nhất, đổi cảnh theo bài. Ảnh bìa: mẫu 2, 9, 14, 17. Không viết câu ngắn chung chung.
-2. `python3 tools/bai.py anh <<'E'` + prompt + `E`. Dòng đầu tuỳ chọn: `khung: 16:9` (mặc định 3:2; có 1:1, 2:3, 9:16, 3:1), `mau: /Files/224/...` (ảnh thiết bị thật, nhiều ảnh thì nhiều dòng). Gõ `{KTV}` / `{KD}` / `{KH}` ở chỗ tả kỹ thuật viên / nhân viên kinh doanh / khách.
-3. Chạy lệnh in ra ở tab ManageProduct?type=blog → `await __anhCho()` lặp tới `xong:true` (~25 giây). Không cần bài nháp.
+2. `python3 tools/bai.py anh <<'E'` + prompt + `E`. Dòng đầu tuỳ chọn: `khung: 16:9` (mặc định 3:2; có 1:1, 2:3, 9:16, 3:1), `mau: /Files/224/...` (ảnh thiết bị thật, nhiều ảnh thì nhiều dòng). Vẽ nhiều ảnh 1 lần (tối đa 6): ngăn các prompt bằng dòng `===`, mỗi ảnh có `khung:`/`mau:` riêng. Gõ `{KTV}` / `{KD}` / `{KH}` ở chỗ tả kỹ thuật viên / nhân viên kinh doanh / khách.
+3. Chạy lệnh in ra ở tab ManageProduct?type=blog → `await __anhCho()` lặp tới `het:true` (~25 giây/ảnh, vẽ lần lượt, KHÔNG tải lại trang). Ảnh `so:` nào có `err` thì vẽ lại riêng ảnh đó, ảnh khác vẫn dùng được. Không cần bài nháp.
 4. XEM ảnh, phóng to soát dấu từng chữ. Sai thì sửa prompt đúng chỗ sai rồi vẽ lại.
 5. Gắn vào bài: `bai.py sua` → bài chưa có ảnh ở đó: `@n+ ![alt](src WxH)`; thay ảnh cũ: xoá ảnh cũ `@41x` rồi `@40+` ảnh mới (không dùng `@n=` trên khối có ảnh). `__baiDang` báo "web co 1 anh chua co trong repo" và đúng là ảnh vừa bỏ → chạy với `{boAnh:true}`.
 6. Ảnh đại diện (Zalo, Facebook, danh sách tin): khung 16:9 → bài sắp dán thì `bai.py sua <slug>` với dòng `img: /Files/224/x.jpg`, `__baiDang` tự gắn cùng lúc dán. Chỉ đổi ảnh đại diện, không dán bài: nạp `tools/doi-chu.js` ở tab ManageProduct?type=blog → `await __dc.anh('<id>','/Files/224/x.jpg')` → `loi:{}` là xong.
