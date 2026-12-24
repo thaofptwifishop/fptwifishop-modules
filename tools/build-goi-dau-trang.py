@@ -40,7 +40,7 @@ css = '''
 import re
 css = P + css.replace('{{', '\0').replace('}}', '\1').replace('\n{}', '\n' + P)
 css = re.sub(r'\{(__[\w-]+)\}', lambda m: P + m.group(1), css).replace('\0', '{').replace('\1', '}')
-html = f'''<div class="gsky"><div class="gsky__container ws1DefaultWidth"><div class="gsky__main">
+html = f'''<div class="gsky" role="main"><div class="gsky__container ws1DefaultWidth"><div class="gsky__main">
 <div class="gsky__content">
 <h1 class="gsky__title ws1Name">Gói Sky FPT: Internet 1 Gbps, kèm modem WiFi 6</h1>
 <p class="gsky__desc ws1Des">Gói Sky tải xuống tới 1 Gbps, tải lên 300 Mbps. Nhà có lầu chọn bản F1, F2, F3 để có thêm Mesh WiFi. Cần xem truyền hình thì chọn Combo Sky.</p>
