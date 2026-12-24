@@ -120,3 +120,6 @@ if __name__ == '__main__':
     if len(sys.argv) < 3:
         sys.exit(open(__file__, encoding='utf-8').read().split('\nimport')[0])
     main(sys.argv[1:])
+    if '<html' not in open(sys.argv[1], encoding='utf-8').read()[:3000].lower():
+        import hashlib
+        print('MA BAN NHAP (ghi vao soat): so: ' + hashlib.md5(open(sys.argv[1], 'rb').read()).hexdigest()[:8])

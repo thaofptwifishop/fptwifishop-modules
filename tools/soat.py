@@ -6,7 +6,11 @@
 #   cum | ... | bo: ly do                                   looked at, left out on purpose
 #   hon: chu co that trong bai                              something the top pages do not have (>= 2 lines)
 #   anh: ly do                                              images are enough as they are
+#   that: 7,12-15 | nguon   (so khoi, hoac chu co trong cau)  every sentence on price, gift, term, checked against: <key of data/chung.json> | Thao dd/mm | bang-gia | /trang-cua-minh (edited sentence = check again)
+#   so: <ma>                                                 final draft compared with the top pages (code printed by bai.sh so); any later edit makes it stale
+# Notes holding only that:/so: lines are ADDED to the old notes, anything else replaces them.
 #   gop: /bai-cu                                            its gsc_bai(days=365) queries are listed above
+import hashlib
 import json
 import os
 import re
@@ -28,10 +32,10 @@ def f(slug):
 
 
 def doc_ghi(txt):
-    g = {'cum': [], 'hon': [], 'anh': [], 'gop': []}
+    g = {'cum': [], 'hon': [], 'anh': [], 'gop': [], 'that': [], 'so': []}
     for l in txt.split('\n'):
         l = l.strip()
-        m = re.match(r'(hon|anh|gop):\s*(.+)', l)
+        m = re.match(r'(hon|anh|gop|that|so):\s*(.+)', l)
         if m:
             g[m.group(1)].append(m.group(2).strip('/ ') if m.group(1) == 'gop' else m.group(2))
             continue
@@ -98,6 +102,75 @@ def noi_dung(g, src, B):
     return loi, nhac
 
 
+CAM = re.compile(r'\d[\d.]*\s?(?:đ\b|k\b|%)|tặng|miễn phí|giảm|trả (?:trước|sau)|đặt cọc|bắt buộc|hoà mạng|phụ thu|bồi thường|tạm ngưng|bảo hành|không (?:kèm|có|cần|đóng|cộng|áp dụng)|ngừng (?:bán|phát)|cùng lúc|từ năm|\d+ (?:tháng|kênh|thiết bị|ngày|giờ|phút)|chỉ (?:cần|có|đóng|bán)|cccd|hộ chiếu|giấy tờ', re.I)
+
+
+def tron(x):
+    return re.sub(r'\W+', ' ', re.sub(r'\*\*|\]\([^)]*\)', '', x)).lower().strip()
+
+
+def cau(b):
+    if re.fullmatch('h[1-6]', b['tag']):
+        return []
+    ds = [b['text']] if b['tag'] == 'tr' else re.split(r'(?<=[.!?])\s+(?=[A-ZĐÀ-Ỹ*\[{])', b['text'])
+    return [c for c in ds if CAM.search(re.sub(r'\{[^}]*\}', ' ', c))]
+
+
+def mo_so(txt, slug):
+    """'that: 7,12-15 | nguon' -> one line per sentence, so the note follows the words, not the block number"""
+    B = None
+    ra = []
+    for l in txt.split('\n'):
+        m = re.match(r'\s*that:\s*([\d,\s-]+)\|(.+)', l)
+        if not m:
+            ra.append(l)
+            continue
+        B = B or {b['n']: b for b in gon.blocks(open(os.path.join(R, 'tin-tuc/nguon', slug + '.html'), encoding='utf-8').read())}
+        for x in m.group(1).replace(' ', '').strip(',').split(','):
+            a, _, z = x.partition('-')
+            for n in range(int(a), int(z or a) + 1):
+                ra += ['that: %s | %s' % (re.sub(r'\s*\|\s*', ' ', c), m.group(2).strip()) for c in (cau(B[n]) if n in B else [])]
+    return '\n'.join(ra)
+
+
+def su_that(g, B):
+    """every sentence that promises something needs a source; matching on its words means an edited sentence must be checked again"""
+    key = set(json.load(open(os.path.join(R, 'data/chung.json'), encoding='utf-8')))
+    loi, nhac, du = [], [], 0
+    ds = []
+    for t in g['that']:
+        c, _, ng = t.rpartition('|')
+        ng = ng.strip()
+        if not c.strip() or not (ng.split('/')[0] in key or re.match(r'Thao \d{1,2}/\d{1,2}|bang-gia\b|/[\w-]+$', ng)):
+            loi.append('that: nguon la khoa trong data/chung.json, "Thao dd/mm", bang-gia hoac /trang-cua-minh: ' + t[:80])
+        elif len(tron(c).split()) < 4:
+            loi.append('that: ghi it nhat 4 chu cua cau: ' + t[:80])
+        else:
+            ds.append([tron(c), 0])
+    for b in B:
+        for c in cau(b):
+            p, co = tron(c), False
+            for d in ds:
+                if d[0] in p:
+                    d[1], co = 1, True
+            if co:
+                du += 1
+            else:
+                loi.append('[%d] chua kiem su that: %s' % (b['n'], c[:150]))
+    loi += ['that: khong con cau nay trong bai: ' + d[0][:70] for d in ds if not d[1]]
+    print('SU THAT: %d cau da co nguon, %d chua' % (du, sum('chua kiem' in x for x in loi)))
+    return loi, nhac
+
+
+def ma(slug):
+    return hashlib.md5(open(os.path.join(R, 'tin-tuc/bai', slug + '.html'), 'rb').read()).hexdigest()[:8]
+
+
+def da_so(slug):
+    """final draft already compared with the top pages?"""
+    return os.path.exists(f(slug)) and ma(slug) in doc_ghi(open(f(slug), encoding='utf-8').read())['so']
+
+
 def anh(g, src, B, img):
     loi, nhac = [], []
     n = len(re.findall(r'<img\b', src))
@@ -127,7 +200,13 @@ def anh(g, src, B, img):
 def soat(slug, txt=''):
     os.makedirs(D, exist_ok=True)
     if txt.strip():
-        doc_ghi(txt)
+        txt = mo_so(txt, slug)
+        moi = doc_ghi(txt)
+        if os.path.exists(f(slug)) and not any(moi[k] for k in ('cum', 'hon', 'anh', 'gop')):
+            cu = open(f(slug), encoding='utf-8').read()
+            if moi['so']:
+                cu = re.sub(r'(?m)^so:.*\n?', '', cu)
+            txt = cu.rstrip('\n') + '\n' + txt
         open(f(slug), 'w', encoding='utf-8').write(txt)
     elif not os.path.exists(f(slug)):
         sys.exit(open(__file__, encoding='utf-8').read().split('\nimport')[0])
@@ -135,7 +214,7 @@ def soat(slug, txt=''):
     e = next((x for x in json.load(open(os.path.join(R, 'tin-tuc/danh-sach.json'), encoding='utf-8')) if x['file'] == slug + '.html'), {})
     src = open(os.path.join(R, 'tin-tuc/nguon', slug + '.html'), encoding='utf-8').read()
     B = gon.blocks(src)
-    kq = [cum(g, e.get('title', ''), B), noi_dung(g, src, B), anh(g, src, B, e.get('img'))]
+    kq = [cum(g, e.get('title', ''), B), noi_dung(g, src, B), su_that(g, B), anh(g, src, B, e.get('img'))]
     loi, nhac = sum((k[0] for k in kq), []), sum((k[1] for k in kq), [])
     print('\n'.join(['  LOI  ' + x for x in loi] + ['  NHAC ' + x for x in nhac]) or '  Khong con gi thieu.')
     print('=> %s' % ('CHUA DAT, sua roi chay lai: bai.py soat ' + slug if loi else 'DAT'))

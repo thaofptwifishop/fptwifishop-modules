@@ -239,6 +239,13 @@ def xong(slugs):
     if not all([(cham_nho if nho else cham)(s) for s in slugs]):
         sys.exit('con LOI -> sua roi chay lai')
     sha = day('tin tuc: ' + ', '.join(slugs))
+    thieu = [] if nho else [s for s in slugs if os.path.exists(gsc_path(s)) and not st.da_so(s)]
+    if thieu:
+        print('DA DAY BAN NHAP, CHUA DUOC DAN: so ban cuoi voi bai top truoc.')
+        for s in thieu:
+            print('  MAC: cd "$HOME/mnt/viet bai tin tuc" && SHA=%s bash bai.sh so %s <3-4 url top>' % (sha, s))
+            print('  Con y dang co -> bai.py sua. Du roi -> echo "so: <MA in o dau ket qua>" | python3 tools/bai.py soat %s, chay lai bai.py xong %s' % (s, s))
+        sys.exit(1)
     print('LIGHT (tab /Light1Product/ManageProduct?type=blog&categoryID=0&take=100&nameSort=createDateDESC), moi bai 1 lenh, tra ve {xong:true} la xong (tu tao/dan/kiem/gan, anh dai dien neu co img:, bai moi tu vao sitemap):')
     for s in slugs:
         print("eval(await (await fetch('%s%s/tools/light-tools.js')).text()); await __baiDang('%s','%s')" % (REPO, sha, s, sha))

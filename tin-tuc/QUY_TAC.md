@@ -27,9 +27,14 @@ Việc ít gặp (bài cũ chưa có trong repo, xem Search Console chi tiết, 
    hon: chữ có thật trong bài mà trang top không có           (≥2 dòng)
    anh: lý do                                                 (đã đủ ảnh, tắt nhắc ảnh)
    gop: /bai-cu                                               (đã xem gsc_bai 365 ngày của bài sắp gộp)
+   that: 7,12-15 | nguồn                                      (số khối; nguồn = khoá data/chung.json, Thao dd/mm, bang-gia, /trang-của-mình)
    ```
    LOI phải sửa. NHAC: sửa, hoặc biết rõ vì sao để yên. Rồi tự đọc lại 1 lượt như khách: câu đầu trả lời chưa, có câu nào đọc xong vẫn phải gọi hỏi, có chỗ nào 2 đoạn nói ngược nhau?
-6. **Đẩy + so bài nháp**: `bai.py xong <slug>` → in lệnh LIGHT, MAC. Trước khi dán, Mac `SHA=<sha> bash bai.sh so <slug> <url top>` (so bản nháp): còn mục đáng có thì `sua`, chạy lại. Dùng `luu` lưu bản cuối về Mac.
+6. **KIỂM TRƯỚC KHI ĐĂNG** (Thao 24/12, bắt buộc, `xong` chặn):
+   - **Sự thật**: `soat` liệt kê mọi câu có giá, quà, điều kiện, số thiết bị… Mở đúng nguồn đọc lại từng câu rồi mới ghi `that:`. Không có nguồn → hỏi Thao, không đoán. Sửa câu nào thì câu đó phải kiểm lại. Quà và khuyến mãi: đủ mọi trường hợp chưa (Triple, trả trước 12 tháng, trả sau, gói F1)?
+   - **So bản cuối**: `bai.py xong <slug>` lần 1 đẩy bản nháp, in lệnh Mac `so` với SHA (kèm 3–4 url top). Còn mục đáng có thì `sua`. Đủ rồi: `echo "so: <mã in cuối kết quả>" | python3 tools/bai.py soat <slug>`, chạy lại `xong` → mới in lệnh LIGHT. Sửa bài sau đó thì mã hết hạn, phải so lại.
+   - **Từ khoá**: `gsc_tim` tra cả cụm rộng (bỏ bớt chữ), không chỉ cụm chính.
+   - Đăng xong xem trang thật 1 lượt ở khổ điện thoại (bảng, ảnh, thẻ giá). `luu` bản cuối về Mac.
 7. Dán bài: chạy dòng in sẵn trong tab /Light1Product/ManageProduct?type=blog, MỖI BÀI 1 LỆNH (~2–5 giây, trang không tải lại) → `{xong:true, id}`. `__baiDang` tự tạo mới/dán lại, gắn ảnh đại diện (dòng `img:`), sao lưu, kiểm, gán footer + cột phải; bài mới tự vào sitemap 811. Không chụp màn hình trừ khi báo lỗi. Xem trước không ghi: thêm `,{dry:true}`. Báo "ảnh chưa có trong repo" → bước 4, hoặc `{boAnh:true}` nếu Thao đồng ý bỏ ảnh cũ.
    Chỉ đổi link cũng dán bằng `__baiDang` (24/12: so cả link). Báo "http 5…" = Light quá tải, chờ ~4 phút chạy lại.
 8. `bai.py dang <slug> <id> "<việc>" <mới|sửa lớn|sửa nhỏ>` → trạng thái + can-index.csv. Claude TỰ ghi dòng vào Google Sheet index (id ở TOM_TAT, tab Untitled, ngày kiểu 24/12/2026, URL kiểu /slug; Thao 24/12), 1 bài sửa nhiều lần trong ngày chỉ 1 dòng. Gửi Thao link để bấm lập chỉ mục (có giới hạn mỗi ngày → nhiều bài thì xếp thứ tự ưu tiên).
