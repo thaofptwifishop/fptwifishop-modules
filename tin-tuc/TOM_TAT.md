@@ -49,4 +49,4 @@ Gắn thư mục Mac: "viet bai tin tuc". Không đọc lại chat cũ, không �
 7. Skill seo-viet ghi phí hoà mạng 299.000đ (đúng 300.000đ) → Thao sửa skill
 8. Để sau: đếm bài nào ra khách từ tab KhachDeLai của bot
 9. Cổng LAN AX3000CV2: Thao nói 1000 Mbps, trang sản phẩm ghi Fast Ethernet (100 Mbps) → chờ đo thật, bài /goi-fpt-wifi-6 tạm không ghi tốc độ
-10. /goi-fpt-wifi-6: Thao gửi sau ảnh chụp màn hình gửi yêu cầu đổi modem trên Hi FPT (che thông tin khách) → chèn mục Nâng cấp, đổi modem
+10. /goi-fpt-wifi-6: Thao gửi sau ảnh thật (tem mã modem hoặc màn hình liên quan, che thông tin khách) → chèn mục Nâng cấp, đổi modem
