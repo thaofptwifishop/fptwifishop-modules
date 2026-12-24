@@ -15,15 +15,15 @@ def gia(ma):
     return d(max(min(v), SAN.get(ma, 0))) + ' – ' + d(max(v))
 
 
-TT = 'Trả sau hoặc trả trước 3, 6, 12 tháng'
+TT = 'Trả sau, trả trước 3, 6, 12 tháng'
 F = 'Trả trước 3, 6, 12 tháng'
-NET = [('SKY', 'Sky', '1 Modem WiFi 6', 'Nhà trệt, không có lầu', TT),
-       ('SKY F1', 'Sky F1', '1 Modem + 1 Mesh WiFi 6', 'Nhà 1 trệt 1 lầu', F),
-       ('SKY F2', 'Sky F2', '1 Modem + 2 Mesh WiFi 6', 'Nhà 1 trệt 2 lầu', F),
-       ('SKY F3', 'Sky F3', '1 Modem + 3 Mesh WiFi 6', 'Nhà 1 trệt 3 lầu trở lên', F)]
-TV = [('COMBO SKY V.VIP', 'Combo Sky', '1 Modem WiFi 6', 'Nhà trệt, không có lầu', TT),
-      ('COMBO SKY F1 V.VIP', 'Combo Sky F1', '1 Modem + 1 Mesh WiFi 6', 'Nhà 1 trệt 1 lầu', F)]
-HEAD = ['Phiên bản', 'Thiết bị WiFi', 'Hợp với', 'Cách trả cước', 'Giá mỗi tháng']
+NET = [('SKY', 'Sky', '1 Modem', 'Nhà trệt', TT),
+       ('SKY F1', 'Sky F1', '1 Modem + 1 Mesh', 'Nhà 1 trệt 1 lầu', F),
+       ('SKY F2', 'Sky F2', '1 Modem + 2 Mesh', 'Nhà 1 trệt 2 lầu', F),
+       ('SKY F3', 'Sky F3', '1 Modem + 3 Mesh', 'Nhà 1 trệt 3 lầu trở lên', F)]
+TV = [('COMBO SKY V.VIP', 'Combo Sky', '1 Modem', 'Nhà trệt', TT),
+      ('COMBO SKY F1 V.VIP', 'Combo Sky F1', '1 Modem + 1 Mesh', 'Nhà 1 trệt 1 lầu', F)]
+HEAD = ['Phiên bản', 'Thiết bị WiFi 6', 'Hợp với', 'Cách trả cước', 'Giá mỗi tháng']
 
 
 def bang(rows, dv):
@@ -52,7 +52,7 @@ css = '''
 .gskc__ten{color:#1d1d1d;font-size:1.8rem;font-weight:700;line-height:1.4}
 .gskc__td{width:auto;height:auto;overflow:visible;border:0;padding:1.6rem 1.2rem;font-size:1.6rem;line-height:1.5;vertical-align:middle}
 .gskc__label{display:none}
-.gskc__gia{color:#c2410c;font-size:1.7rem;font-weight:700}
+.gskc__gia{color:#c2410c;font-size:1.7rem;font-weight:700;white-space:nowrap}
 .gskc__act{width:12rem;height:auto;overflow:visible;border:0;padding:1.2rem 0;text-align:right;vertical-align:middle}
 .gskc__btn{display:inline-block;min-width:11rem;padding:1.1rem 1.4rem;border:.15rem solid #c2410c;border-radius:1rem;background:#fff;color:#c2410c;font-size:1.5rem;font-weight:700;line-height:1.3;text-align:center;text-decoration:none;box-sizing:border-box}
 .gskc__note{margin:1.4rem 0 0;color:#4b5563;font-size:1.5rem;line-height:1.6}
