@@ -14,6 +14,7 @@ Bài là hướng dẫn, không phải trang bán hàng. Xưng "bạn". Bản g�
    Chỉ đổi link (chữ và ảnh giữ nguyên) → `__baiDang` tưởng đã khớp, phải dùng `await __baiDan(slug, SHA)`.
 6. `bai.py dang <slug> <id> "<việc>" <mới|sửa lớn|sửa nhỏ>` → trạng thái + can-index.csv; thêm dòng in ra vào Google Sheet index.
    Bài MỚI: thêm `blog-<id>` vào `sitemap.xml` (id 811, file duy nhất Google đọc; cách ghi: CONG_CU_LIGHT.md mục Sitemap). Bài cũ viết lại: ngày sửa trong sitemap tự đổi.
+6b. Ghi sổ: chi tiết (id, bài gộp, tên bản sao lưu) 1 dòng cuối `NHAT_KY.md`; tên bài vào mục "CHỜ so Search Console" của `TOM_TAT.md`; sự thật mới Thao chốt vào `data/chung.json`. TOM_TAT giữ ≤6 KB.
 7. ẢNH (Thao 23/12): đọc `tin-tuc/ANH_LIGHT.md` (các bước, quy tắc, prompt mẫu) → `bai.py anh` → `await __anhCho()` → soát chữ → gắn bài + ảnh đại diện luôn, không hỏi trước (Thao 23/12), xong báo → bước 4–5. Mỗi bài 1 ảnh đại diện có chữ + 1–2 ảnh trong bài (mặc định không chữ, ảnh hướng dẫn được có chữ). Vẽ xong ảnh rồi mới đăng bài, dán 1 lần. Bài nháp /nhap-tao-anh (id 449007) không cần nữa nhưng KHÔNG xoá khi Thao chưa bảo.
    - Thao tự tạo ảnh trên web: `await __baiAnh(slug, SHA)` → `python3 tools/them-anh.py <slug> '<JSON>'` → bước 4–5.
 Hoàn tác trên Light: mở Sửa → `__baiUndo(slug)`. Lighthouse: `node tools/lighthouse.js <file>`.
