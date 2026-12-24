@@ -41,7 +41,7 @@ __CHUNG__
     var l = k.nhom[st.g] || k.nhom[st.g.replace(/[A-Z]$/, '')];
     return l && l.indexOf(g.ma) >= 0 ? k : null;
   }
-  function payOf(ma) { return / F[12]( |$)/.test(ma) ? ['t3', 't6', 't12'] : (/ F3( |$)/.test(ma) ? ['t6', 't12'] : ['sau', 't6', 't12']); }
+  function payOf(ma) { return / F[123]( |$)/.test(ma) ? ['t3', 't6', 't12'] : (/BIZ|LUX/i.test(ma) ? ['sau', 't6', 't12'] : ['sau', 't3', 't6', 't12']); }
   function kmMonths(k, on) {
     var e = parse(k.den), l = [], d = new Date(on.getFullYear(), on.getMonth(), 1);
     while (d <= e && l.length < k.th) { l.push(d.getMonth() + 1); d = new Date(d.getFullYear(), d.getMonth() + 1, 1); }
