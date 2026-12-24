@@ -14,7 +14,7 @@ Mở chat mới: gắn đúng thư mục ở cột "Gắn", dán câu mở chat.
 | Trang tạo báo giá /bao-gia-internet-fpt | repo `CONG_CU_LIGHT.md` mục "Trang /bao-gia-internet-fpt" | repo | kết nối repo, làm tiếp /bao-gia-internet-fpt |
 | Sửa lỗi SEO toàn site | repo `CONG_CU_LIGHT.md` mục "Sửa lỗi SEO" | repo | kết nối repo, khám SEO bằng tools/seo/tat-ca.js |
 | Tạo ảnh bằng Light (bài, trang) | repo `tin-tuc/ANH_LIGHT.md` | repo | kết nối repo, đọc tin-tuc/ANH_LIGHT.md, tạo ảnh cho <bài/trang> |
-| Trang gói cước (còn Giga) | repo `CONG_CU_LIGHT.md` mục "Trang gói cước dạng landing" | repo + "viet bai tin tuc" | kết nối repo, đọc CONG_CU_LIGHT.md mục "Trang gói cước dạng landing", làm tiếp trang gói Giga |
+| Trang gói cước (đủ Sky, Meta, F-Game, Giga) | repo `CONG_CU_LIGHT.md` mục "Trang gói cước dạng landing" | repo + "viet bai tin tuc" | kết nối repo, đọc CONG_CU_LIGHT.md mục "Trang gói cước dạng landing", sửa trang gói <Sky/Meta/F-Game/Giga> |
 | Tin tức | repo `tin-tuc/TOM_TAT.md` | repo + "viet bai tin tuc" | khối COPY trong file |
 
 ## ⏰ VIỆC CHỜ – Claude NHẮC Thao khi mở chat mới (ghi 23/12/2026)

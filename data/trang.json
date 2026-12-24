@@ -847,28 +847,6 @@
   "sua_tay": []
  },
  {
-  "url": "/combo-internet-truyen-hinh-fpt-giga",
-  "title": "Combo GIGA FPT: Internet 300Mbps + Truyền Hình FPT Play | Giá Mới Nhất 2026",
-  "loai": "tin-tuc",
-  "tinh": null,
-  "tu_khoa_chinh": "Combo GIGA FPT",
-  "ads": false,
-  "sitemap": true,
-  "robots": "index,follow",
-  "sua_tay": []
- },
- {
-  "url": "/combo-internet-truyen-hinh-fpt-giga-f1",
-  "title": "Combo Giga F1 FPT: Internet 300Mbps + 02 Thiết Bị Wifi & Box TV 4K",
-  "loai": "tin-tuc",
-  "tinh": null,
-  "tu_khoa_chinh": "Combo Giga F1 FPT",
-  "ads": false,
-  "sitemap": true,
-  "robots": "index,follow",
-  "sua_tay": []
- },
- {
   "url": "/combo-internet-truyen-hinh-fpt-meta-f1",
   "title": "Combo Meta F1 FPT: Internet 1Gbps & FPT Play - Miễn Phí 2 Modem Wi-Fi 6",
   "loai": "tin-tuc",
@@ -1161,17 +1139,6 @@
   "sua_tay": []
  },
  {
-  "url": "/fpt-nang-cap-goi-giga-gap-doi-toc-do-gia-khong-doi",
-  "title": "FPT nâng cấp gói Giga– Gấp đôi tốc độ, giá không đổi!",
-  "loai": "tin-tuc",
-  "tinh": null,
-  "tu_khoa_chinh": "FPT nâng cấp gói Giga– Gấp đôi tốc độ, giá không đổi!",
-  "ads": false,
-  "sitemap": true,
-  "robots": "index,follow",
-  "sua_tay": []
- },
- {
   "url": "/fpt-play-so-huu-ban-quyen-giai-fifa-club-world-cup-2025",
   "title": "FPT Play sở hữu bản quyền giải FIFA Club World Cup 2025™",
   "loai": "tin-tuc",
@@ -1300,17 +1267,6 @@
   "loai": "tin-tuc",
   "tinh": null,
   "tu_khoa_chinh": "Gói FPT WiFi 6",
-  "ads": false,
-  "sitemap": true,
-  "robots": "index,follow",
-  "sua_tay": []
- },
- {
-  "url": "/goi-giga-fpt-co-du-manh-cho-gia-dinh-hien-dai-danh-gia-chi-tiet-toc-do-300mbps",
-  "title": "Gói GIGA FPT Có Đủ Mạnh Cho Gia Đình Hiện Đại? Đánh Giá Chi Tiết Tốc Độ 300Mbps",
-  "loai": "tin-tuc",
-  "tinh": null,
-  "tu_khoa_chinh": "Gói GIGA FPT Có Đủ Mạnh Cho Gia Đình Hiện Đại",
   "ads": false,
   "sitemap": true,
   "robots": "index,follow",
@@ -4042,6 +3998,17 @@
   "loai": "landing",
   "tinh": null,
   "tu_khoa_chinh": "gói F-Game FPT",
+  "ads": false,
+  "sitemap": true,
+  "robots": "index,follow",
+  "sua_tay": []
+ },
+ {
+  "url": "/giga-fpt",
+  "title": "Gói Giga FPT 300 Mbps: giá Combo Giga và Triple Giga",
+  "loai": "landing",
+  "tinh": null,
+  "tu_khoa_chinh": "gói Giga FPT",
   "ads": false,
   "sitemap": true,
   "robots": "index,follow",

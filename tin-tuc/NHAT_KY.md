@@ -103,3 +103,4 @@ Tách từ TOM_TAT.md ngày 24/12/2026, giữ nguyên văn. Việc mới xong: t
 - 24/12 bài id 249102 đổi từ /goi-sky-fpt sang /chon-goi-sky-f1-f2-f3-theo-so-tang, viết gọn (bỏ giá, so sánh, phí lắp); /goi-sky-fpt là landing 97415. Bản cũ: localStorage `__doiUrlBak_249102`, Mac goi-sky-fpt.html.
 - 24/12 bài id 251320 đổi từ /meta-fpt sang /mang-fpt-cho-livestream, viết gọn (bỏ giá, thủ tục), ảnh bìa Light mới; /meta-fpt là landing 97419. Bản cũ: localStorage `__doiUrlBak_251320`, Mac meta-fpt.html.
 - 24/12 bài id 251319 đổi từ /f-game-fpt sang /ultra-fast-fpt-la-gi, viết lại chỉ nói Ultra Fast (nguồn fpt.vn), ảnh bìa Light mới; /f-game-fpt là landing 97420. Bản cũ: localStorage `__doiUrlBak_251319`.
+- 24/12 /giga-fpt thành landing 97422; 4 bài Giga cũ + bài 251323 đã 301 về đó (chi tiết: `CONG_CU_LIGHT.md` mục "Trang gói cước dạng landing").
