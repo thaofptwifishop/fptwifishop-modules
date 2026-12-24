@@ -7,7 +7,7 @@
   var TEN = { sau: 'Trả sau', t3: 'Trả trước 3 tháng', t6: 'Trả trước 6 tháng', t12: 'Trả trước 12 tháng' };
 __CHUNG__
 __DKO__
-  function payOf(ma) { return / F[123]( |$)/.test(ma) ? ['t3', 't6', 't12'] : ['sau', 't6', 't12']; }
+  function payOf(ma) { return / F[123]( |$)/.test(ma) ? ['t3', 't6', 't12'] : (/BIZ|LUX|SPEEDX/i.test(ma) ? ['sau', 't6', 't12'] : ['sau', 't3', 't6', 't12']); }
   function more(st) {
     var p = prov(st), o = [['tinh', p[0]], ['vung', st.ws || st.r < 1 && p[4] < 1 ? '' : st.r], ['phuong', st.ws], ['goi', slug(st.ma)], ['tra', st.pay]];
     return '/dang-ky-online?' + o.filter(function (x) { return x[1] !== ''; }).map(function (x) { return x[0] + '=' + encodeURIComponent(x[1]); }).join('&');

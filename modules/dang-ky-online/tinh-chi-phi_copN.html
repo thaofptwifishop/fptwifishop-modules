@@ -244,7 +244,7 @@
 <div class="dko-svc"><p class="dko__label allowedit">Dịch vụ</p><div class="dko__opts dko-svc-list"></div></div>
 <p class="dko__label allowedit">Phiên bản thiết bị WiFi</p><div class="dko__opts dko-ver-list"></div>
 <p class="dko__label allowedit">Hình thức thanh toán</p><div class="dko__opts dko-pay-list"></div>
-<p class="dko__sub allowedit">Gói F1, F2 trả trước từ 3 tháng, gói F3 từ 6 tháng, không áp dụng trả sau. Chung cư thường cần trả trước 6 tháng.</p>
+<p class="dko__sub allowedit">Gói cá nhân trả trước được 3, 6 hoặc 12 tháng. Gói F1, F2, F3 không áp dụng trả sau. Chung cư thường cần trả trước 6 tháng.</p>
 <div class="dko-km dko__off--js"><p class="dko__label allowedit">Khuyến mãi</p><div class="dko__opts dko-km-list"></div></div>
 <div class="dko-cam dko__off--js"><p class="dko__label allowedit">Quà tặng khi trả trước 12 tháng</p><div class="dko__opts dko-cam-list"></div></div>
 </div>
@@ -356,7 +356,7 @@
     return vs.every(function (v) { return v === vs[0]; }) ? vs[0] : -1;
   }
   function sold(st, d, s) { return D.goi.filter(function (g) { return g.d === d && (!s || g.s === s) && price(st, g) !== null; }); }
-  function payOf(ma) { return / F[12]( |$)/.test(ma) ? ['t3', 't6', 't12'] : (/ F3( |$)/.test(ma) ? ['t6', 't12'] : ['sau', 't6', 't12']); }
+  function payOf(ma) { return / F[123]( |$)/.test(ma) ? ['t3', 't6', 't12'] : (/BIZ|LUX|SPEEDX/i.test(ma) ? ['sau', 't6', 't12'] : ['sau', 't3', 't6', 't12']); }
   function camOf(st, g) { return st.pay === 't12' && !!g.cam; }
   function promo(st, g) {
     var t = today(), k = D.km;

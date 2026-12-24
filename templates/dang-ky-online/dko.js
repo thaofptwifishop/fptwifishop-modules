@@ -30,7 +30,7 @@ __CHUNG__
     return vs.every(function (v) { return v === vs[0]; }) ? vs[0] : -1;
   }
   function sold(st, d, s) { return D.goi.filter(function (g) { return g.d === d && (!s || g.s === s) && price(st, g) !== null; }); }
-  function payOf(ma) { return / F[12]( |$)/.test(ma) ? ['t3', 't6', 't12'] : (/ F3( |$)/.test(ma) ? ['t6', 't12'] : ['sau', 't6', 't12']); }
+  function payOf(ma) { return / F[123]( |$)/.test(ma) ? ['t3', 't6', 't12'] : (/BIZ|LUX|SPEEDX/i.test(ma) ? ['sau', 't6', 't12'] : ['sau', 't3', 't6', 't12']); }
   function camOf(st, g) { return st.pay === 't12' && !!g.cam; }
   function promo(st, g) {
     var t = today(), k = D.km;
