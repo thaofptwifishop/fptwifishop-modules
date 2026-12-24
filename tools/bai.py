@@ -273,7 +273,10 @@ def gop(a):
         sys.exit('bai.py gop [--ghi] <bai giu> <bai cu> [bai cu...]  (slug, khong trung nhau)')
     giu, cu = a[0], a[1:]
     import soat as st
-    chua = [x for x in cu if x not in st.da_gop(tim(giu))]
+    dich = not os.path.exists('tin-tuc/nguon/%s.html' % tim(giu))  # trang dich (landing): khong co nguon de soat
+    chua = [] if dich else [x for x in cu if x not in st.da_gop(tim(giu))]
+    if dich and not ghi:
+        print('BAI GIU LA TRANG DICH: tu xem gsc_bai(days=365) cua bai cu da co cho tren trang dich chua')
     if not ghi and chua:
         sys.exit('CHUA GOP: xem gsc_bai(days=365, limit=200) cua tung bai cu, dua cum dang giu vao bai.py soat %s, kem dong:\n%s' % (giu, '\n'.join('gop: /' + x for x in chua)))
     tim_ = re.compile(r'(?<=/)(%s)(?=["\'#?)\s/]|$)' % '|'.join(map(re.escape, sorted(cu, key=len, reverse=True))), re.M)
