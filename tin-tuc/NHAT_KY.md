@@ -85,3 +85,4 @@ Tách từ TOM_TAT.md ngày 24/12/2026, giữ nguyên văn. Việc mới xong: t
 4. Skill seo-viet ghi phí hoà mạng 299.000đ (sai, đúng 300.000đ) → Thao tự sửa skill.
 - 24/12 Đưa 28 ảnh có trên web vào repo (14 bài): 14 ảnh chèn bằng them-anh.py; 2 ảnh chỉ lệch cách viết tên file (%20 ↔ dấu cách: tong-dai-…-1900, huong-dan-sua-loi) → viết như trên web; 12 ảnh theo 3 bài nhập mới vào nguon/ (cach-doi-ten-wifi, cach-dang-nhap-modem, reset-modem). Không đụng trang web.
 - 24/12 /meta-fpt (id 251320) viết lại: bỏ câu không nguồn (ưu tiên đường truyền, upload gấp 7–10 lần), 2 ảnh mới; bản cũ: `__baiUndo('meta-fpt')`. /tong-dai-camera-fpt (id 442727) dán lại, cập nhật giá camera.
+- 24/12 /cach-huy-hop-dong-fpt-… (id 432018) viết lại, bỏ số tiền bồi thường (Thao đồng ý bỏ khỏi trang), giữ ảnh Hi FPT; /tong-dai-fpt-di-an-… (id 240791) viết lại, thêm điểm giao dịch 24B Lý Thường Kiệt. Hoàn tác: `__baiUndo(slug)`.
