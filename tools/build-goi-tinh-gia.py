@@ -16,7 +16,8 @@ if sys.argv[4:] == ['tri']:
     dv['tri'] = 'Internet + truyền hình + 1 camera'
 ix = [i for i, g in enumerate(A['goi']) if g['d'] == line and g['s'] in dv]
 assert ix, line
-wifi = lambda g: ' + '.join(re.sub(r' Wi-Fi 6$', '', A['tb'][t][0]) for t in g['tb'] if t.startswith('M')) + ' WiFi 6'
+GEN = '7' if line == 'wifi7' else '6'
+wifi = lambda g: ' + '.join(re.sub(r' Wi-Fi [67]$', '', A['tb'][t][0]) for t in g['tb'] if t.startswith(('M', 'AP'))) + ' WiFi ' + GEN
 D = {'src': 'Trang ' + ten, 'dong': [d for d in A['dong'] if d['id'] == line], 'dv': dv, 'phi': A['phi'], 'online': A['online'],
      'goi': [dict(ma=g['ma'], d=g['d'], s=g['s'], v=g['v'], h=g['h'], w=wifi(g), ten=g['ten']) for g in (A['goi'][i] for i in ix)],
      'km': {**A['km'], 'nhom': {n: [m for m in l if m in {A['goi'][i]['ma'] for i in ix}] for n, l in A['km']['nhom'].items()}},

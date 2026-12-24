@@ -2,7 +2,7 @@
 # /wifi-7-fpt-speedx: python3 tools/build-wifi7.py -> modules/wifi-7-fpt-speedx/{m1-dau-trang,m2-bang-gia,m3-noi-dung}_copN.html + head/wifi-7-fpt-speedx.html
 # Look: hero + content = /goi-cuoc-fpt-gia-re, price cards = templates/tinh/build_wifi7.py. SpeedX1 prices = data/tinh-ho-chi-minh.json N9, SpeedX2/X10 = templates/bao-gia/them.json.
 # PRO packages are left out on purpose: they only added a free FPT Play Box, which FPT stopped giving (Thao 22/12/2026).
-import json, os, re, sys
+import glob, json, os, re, subprocess, sys
 R = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); os.chdir(R)
 S = 'https://fptwifishop.vn'; U = S + '/wifi-7-fpt-speedx'; OUT = 'modules/wifi-7-fpt-speedx'
 os.makedirs(OUT, exist_ok=True)
@@ -18,7 +18,13 @@ g = lambda k: d(P[k])
 PHI = C['phi_hoa_mang_wifi7']; ONL = GC['Giảm thanh toán online']; BOX = GC['FPT Play Box']
 TIT = 'WiFi 7 FPT 2026: giá gói SpeedX, modem và cách đăng ký'
 DES = 'Giá WiFi 7 FPT từ %s/tháng: gói SpeedX1, SpeedX2, SpeedX10 tốc độ 1 - 10 Gbps, kèm modem WiFi 7. Xem thiết bị, phí hoà mạng và cách chọn gói.' % g('SpeedX1')
-ANH = '/Files/224/tin-tuc/post-3-wifi7.jpg'
+ANH = '/Files/224/phu-nu-lam-viec-modem-wifi.jpg'; ANH2 = '/Files/224/hai-thiet-bi-wifi-fpt-ke-go.jpg'
+G34 = [n['gia'] for f in glob.glob('data/tinh-*.json') for n in json.loads(rd(f))['nhom'].values()]
+
+
+def rg(k):
+    v = [x[k] for x in G34 if x.get(k)]
+    return d(min(v)) if min(v) == max(v) else d(min(v)) + ' – ' + d(max(v))
 
 
 def sub1(s, pat, new):
@@ -37,8 +43,10 @@ for a, b in (('Gói nào cũng có modem WiFi 6', 'Gói nào cũng có modem WiF
              ('Có thể kết nối trong ngày, tùy khu vực', 'Kiểm tra hạ tầng XGS-PON theo địa chỉ trước khi ký')):
     assert t.count(a) == 1, a; t = t.replace(a, b)
 t = t.replace('/Files/224/modem-wifi-6-fpt-phong-khach-gia-dinh.jpg', ANH)
-t = sub1(t, r'alt="[^"]*" width="1536" height="1024"', 'alt="Modem WiFi 7 FPT phủ sóng phòng khách và phòng ngủ" width="1200" height="1200"')
-t = t.replace('aspect-ratio:3/2', 'aspect-ratio:1/1').replace('.cop0-gcrb__media{width:42%}', '.cop0-gcrb__media{width:38%}')
+t = sub1(t, r'alt="[^"]*" width="1536" height="1024"', 'alt="Khách hàng dùng laptop cạnh modem WiFi 7 FPT BE6500C" width="1536" height="1024"')
+m = re.search(r'<a class="cop0-gcrb__zalo[^>]*>.*?</a>', t, re.S); assert m
+t = t.replace(m[0], '<a class="cop0-gcrb__zalo gsky-go ws1Link" href="#tinh-gia">Tính giá SpeedX1</a>')
+t = t.rstrip('\n') + '\n<script>\n' + rd('templates/goi/dau-trang.js') + '</script>\n'
 wr(OUT + '/m1-dau-trang_copN.html', t)
 
 # m2 price cards
@@ -87,10 +95,11 @@ def bang(head, rows, gia=-1):
 
 
 FAQ = [
- ('WiFi 7 FPT giá bao nhiêu một tháng?', 'Tại TP.HCM, gói SpeedX1 giá %s/tháng, SpeedX1 F1 giá %s/tháng. SpeedX2 giá %s/tháng, SpeedX10 giá %s/tháng. Phí hoà mạng gói WiFi 7 là %s, đóng một lần.' % (g('SpeedX1'), g('SpeedX1 F1'), g('SpeedX2'), g('SpeedX10'), d(PHI))),
+ ('WiFi 7 FPT giá bao nhiêu một tháng?', 'Gói SpeedX1 giá %s/tháng, SpeedX1 F1 giá %s/tháng ở mọi tỉnh có bán. Tại TP.HCM, SpeedX2 giá %s/tháng, SpeedX10 giá %s/tháng. Phí hoà mạng gói WiFi 7 là %s, đóng một lần.' % (g('SpeedX1'), g('SpeedX1 F1'), g('SpeedX2'), g('SpeedX10'), d(PHI))),
  ('Điện thoại không hỗ trợ WiFi 7 có dùng được không?', 'Dùng được bình thường. Modem WiFi 7 vẫn phát sóng cho điện thoại, laptop chuẩn cũ. Chỉ thiết bị hỗ trợ WiFi 7 mới dùng được các tính năng mới.'),
  ('Gói SpeedX10 có đạt 10 Gbps trên điện thoại không?', 'Không. 10 Gbps là tốc độ đường truyền của gói. Tốc độ đo được còn tùy cổng mạng, chuẩn WiFi của thiết bị và khoảng cách tới modem.'),
  ('Gói WiFi 7 FPT có được tặng FPT Play Box không?', 'Hiện không còn tặng FPT Play Box. Lắp mới thêm box %s. Tivi thông minh cài được ứng dụng FPT Play thì không cần box.' % d(BOX)),
+ ('Nên lắp SpeedX1 hay Meta?', 'Hai gói cùng tốc độ 1 Gbps tải xuống và tải lên. Có máy hỗ trợ WiFi 7 hoặc nhà nhiều thiết bị thì chọn SpeedX1. Thiết bị vẫn là WiFi 6 trở xuống thì Meta đủ dùng, phí hoà mạng cũng thấp hơn (%s so với %s).' % (d(C['phi_hoa_mang']), d(PHI))),
  ('Tỉnh nào lắp được WiFi 7 FPT?', 'Gói WiFi 7 cần hạ tầng XGS-PON tại địa chỉ lắp đặt nên chưa có ở mọi nơi. Gọi hoặc nhắn Zalo 0933 000 870, gửi địa chỉ để kiểm tra trước.'),
  ('Đang dùng mạng FPT muốn đổi sang WiFi 7 thì làm sao?', 'Khách đang dùng mạng FPT liên hệ tổng đài 1900 6600 hoặc ứng dụng Hi FPT để kiểm tra và đổi gói.'),
 ]
@@ -105,19 +114,34 @@ body = ''.join([
   [b('Combo SpeedX1 F1 V.VIP'), '1 / 1 Gbps', g('COMBO SPEEDX1 F1 V.VIP'), '1 modem + 1 Access Point WiFi 7, FPT Play V.VIP', 'Nhà nhiều tầng, có tivi'],
   [b('SpeedX2'), '2 / 2 Gbps', g('SpeedX2'), 'Modem + Access Point BE6500C', 'Khoảng 50 thiết bị'],
   [b('SpeedX10'), '10 / 10 Gbps', g('SpeedX10'), 'Modem BE12000Z + Access Point BE15000Z', 'Khoảng 90 thiết bị']], 2),
- note('Giá tại TP.HCM, có thể khác theo khu vực và chính sách FPT từng thời điểm.'),
+ note('Giá SpeedX2, SpeedX10 tại TP.HCM. SpeedX1, SpeedX1 F1 đồng giá các tỉnh. Combo SpeedX1 hiện chỉ có ở Hà Nội và TP.HCM, chưa có ở Bình Dương, Vũng Tàu cũ.'),
+ h2('SpeedX1 hay gói Meta, Sky?'),
+ p('SpeedX1 và Meta cùng tốc độ 1 Gbps hai chiều. Khác nhau ở modem: SpeedX1 dùng WiFi 7, Meta và Sky dùng WiFi 6.'),
+ bang(['Tiêu chí', 'Sky', 'Meta', 'SpeedX1'], [
+  [b('Giá mỗi tháng'), rg('SKY'), rg('META'), rg('SpeedX1')],
+  [b('Phí hoà mạng'), d(C['phi_hoa_mang']), d(C['phi_hoa_mang']), d(PHI)],
+  [b('Tải xuống / Tải lên'), '1 Gbps / 300 Mbps', '1 / 1 Gbps', '1 / 1 Gbps'],
+  [b('Modem'), 'WiFi 6', 'WiFi 6', 'WiFi 7'],
+  [b('Bản thêm thiết bị cho lầu'), 'Sky F1 ' + rg('SKY F1'), 'Meta F1 ' + rg('META F1'), 'SpeedX1 F1 ' + rg('SpeedX1 F1')],
+  [b('Hợp với'), 'Xem phim, học online', 'Livestream, gửi file nặng', 'Có máy hỗ trợ WiFi 7, nhà nhiều thiết bị']]),
+ ds([b('Chọn SpeedX1') + ' khi bạn có điện thoại, laptop đời mới hỗ trợ WiFi 7 hoặc nhà nhiều thiết bị dùng cùng lúc.',
+     b('Chọn ') + a('/meta-fpt', 'gói Meta') + ' khi cần tải lên nhanh mà thiết bị vẫn là WiFi 6 trở xuống.',
+     b('Chọn ') + a('/goi-sky-fpt', 'gói Sky') + ' khi chủ yếu xem phim, lướt web và muốn cước nhẹ.']),
+ note('Giá tuỳ khu vực, đã gồm VAT. Gói Meta lẻ không bán ở mọi nơi.'),
  h2('Lắp WiFi 7 FPT lần đầu trả bao nhiêu tiền?'),
  p('Chọn trả sau, khi lắp bạn chỉ đóng phí hoà mạng, cước tháng đầu tính theo số ngày dùng.'),
  ds([b('Phí hoà mạng:') + ' %s, thanh toán online giảm %s.' % (d(PHI), d(ONL)),
      b('Trả trước 12 tháng:') + ' tặng thêm 1 tháng cước.',
      b('Công lắp:') + ' miễn phí, không đặt cọc.',
      b('Ngày đóng cước:') + ' trước ngày 12 hằng tháng.']),
- p('Muốn tính đúng số tiền cho gói đã chọn, bạn dùng ' + a('/dang-ky-online?tinh=ho-chi-minh&amp;goi=speedx1', 'công cụ tính chi phí lắp mạng') + '.'),
+ p('Muốn biết đúng số tiền ở phường của bạn, xem bảng tính giá SpeedX1 phía trên.'),
  h2('Modem WiFi 7 FPT đi kèm từng gói'),
  p('FPT cho mượn thiết bị trong thời gian dùng mạng, bạn không phải mua modem.'),
  ds([b('BE6500C:') + ' dùng cho SpeedX1 và SpeedX2.',
      b('BE12000Z:') + ' modem của gói SpeedX10.',
      b('BE15000Z:') + ' Access Point của gói SpeedX10, đặt ở tầng hoặc phòng xa modem.']),
+ '<figure class="cop0-gcr__fig ws1Img" data-name="img" style="background-image:url(\'%s\')"><img class="cop0-gcr__img" src="%s" alt="Modem và Access Point WiFi 7 FPT BE6500C của gói SpeedX1 F1" width="1536" height="1024" loading="lazy"></figure>' % (ANH2, ANH2),
+ note('Gói SpeedX1 F1 có 1 modem và 1 Access Point WiFi 7 BE6500C.'),
  h2('WiFi 7 khác gì WiFi 6?'),
  p('WiFi 7 (IEEE 802.11be) truyền nhiều dữ liệu hơn và chịu tải tốt hơn khi nhà có nhiều thiết bị cùng dùng.'),
  bang(['Tiêu chí của chuẩn', 'WiFi 6', 'WiFi 7'], [
@@ -134,15 +158,17 @@ body = ''.join([
  ['<div class="cop0-gcr__faq-item ws1adsitem" data-itemposition="%d"><h3 class="cop0-gcr__faq-q">%s</h3><p class="cop0-gcr__faq-a">%s</p></div>' % (i, q, x) for i, (q, x) in enumerate(FAQ, 1)] +
  ['<div class="cop0-gcr__cta"><p class="cop0-gcr__cta-title">Kiểm tra nhà bạn lắp được WiFi 7 chưa</p><p class="cop0-gcr__cta-text">Gửi địa chỉ qua Hotline/Zalo 0933 000 870, nhân viên FPT Telecom kiểm tra hạ tầng và báo giá.</p><div class="cop0-gcr__cta-actions"><a class="cop0-gcr__btn ws1Link" href="tel:0933000870">Gọi 0933 000 870</a><a class="cop0-gcr__zalo ws1Link" href="https://zalo.me/0933000870" target="_blank" rel="noopener">Nhắn Zalo</a></div></div>'])
 css3 = re.search(r'<style>.*?</style>', rd('modules/goi-cuoc-fpt-gia-re/noi-dung_copN.html'), re.S).group(0)
+css3 = css3.replace('</style>', X + '.cop0-gcr__fig{width:100%;max-width:72rem;margin:2rem auto 1rem;border-radius:1.6rem;overflow:hidden;background-size:cover;background-position:center;aspect-ratio:3/2}' + X + '.cop0-gcr__img{display:block;width:100%;height:100%;object-fit:cover}</style>')
 wr(OUT + '/m3-noi-dung_copN.html', '<input type="hidden" class="display-none preventedit" data-ws1light1class="w1-freecustom-copN">' + css3 + '<div class="cop0-gcr">' + body + '</div>\n')
 
 ORG = {'@type': 'Organization', 'name': 'FPT WiFi Shop', 'url': S}
 NAME = {c['ma']: c['ten'] for c in W['the']}
 ld = {'@context': 'https://schema.org', '@graph': [
- {'@type': 'WebPage', '@id': U + '#webpage', 'url': U, 'name': TIT, 'description': DES, 'inLanguage': 'vi-VN', 'primaryImageOfPage': S + ANH, 'dateModified': '2026-12-22', 'publisher': ORG},
+ {'@type': 'WebPage', '@id': U + '#webpage', 'url': U, 'name': TIT, 'description': DES, 'inLanguage': 'vi-VN', 'primaryImageOfPage': S + ANH, 'dateModified': '2026-12-24', 'publisher': ORG},
  {'@type': 'Service', '@id': U + '#service', 'name': 'Internet WiFi 7 FPT SpeedX', 'serviceType': 'Internet cáp quang XGS-PON', 'areaServed': {'@type': 'Country', 'name': 'Việt Nam'}, 'provider': dict(ORG, telephone='+84933000870'),
   'offers': [{'@type': 'Offer', 'name': NAME[k], 'price': str(v), 'priceCurrency': 'VND', 'url': U} for k, v in P.items()]},
  {'@type': 'BreadcrumbList', 'itemListElement': [{'@type': 'ListItem', 'position': i, 'name': n, 'item': u} for i, (n, u) in enumerate([('Trang chủ', S), ('WiFi 7 FPT', U)], 1)]},
  {'@type': 'FAQPage', '@id': U + '#faq', 'mainEntity': [{'@type': 'Question', 'name': q, 'acceptedAnswer': {'@type': 'Answer', 'text': x}} for q, x in FAQ]}]}
 wr('head/wifi-7-fpt-speedx.html', '<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False) + '</script>\n')
 print(len(TIT), TIT); print(len(DES), DES)
+subprocess.run([sys.executable, 'tools/build-goi-tinh-gia.py', 'wifi-7-fpt-speedx', 'wifi7', 'gói SpeedX1'], check=True)
