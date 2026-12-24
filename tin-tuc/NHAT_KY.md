@@ -63,6 +63,7 @@ Tách từ TOM_TAT.md ngày 24/12/2026, giữ nguyên văn. Việc mới xong: t
 - Không thêm `baseSalary` vào JobPosting bài tuyển CTV: chỉ có hoa hồng, không có lương cơ bản; cảnh báo Search Console 23/12 là không nghiêm trọng.
 - Đề tài còn trống: modem G97RG6M, AC1000C, G97RG3 (chưa có bài).
 - ✅ 24/12 5 cải tiến công cụ: `bai.py gop` + `tools/gop-bai.js` (gộp bài 1 lệnh), `bai.sh top` + `tools/dan-y.py` (dàn ý bài top), `__baiDang` dán + kiểm 1 lần, MCP `gsc_chon_bai` (bảng chọn bài, code ở Mac `mcp-gsc/server.py`), tách `ANH_MAU.md` khỏi `ANH_LIGHT.md` + `bai.py anh-mau`.
+- ✅ 24/12 Gộp 301 bằng `__gop`: /lap-wifi-lap-mang-fpt-cho-quan-cafe-binh-duong → /huong-dan-chon-goi-wifi-phu-hop-cho-quan-cafe. Bản cũ (localStorage): `__gopBak_<slug>`, `__soBak_<id>`, `__smBak_<811|863>_2026-12-24_<id bài giữ>`.
 
 # Mục đề tài, đề xuất, còn chờ Thao trong bản TOM_TAT cũ (chép ngày 24/12/2026; bản đang dùng ở TOM_TAT.md)
 
