@@ -10,7 +10,7 @@ from html.parser import HTMLParser
 VOID = set('area base br col embed hr img input link meta param source track wbr'.split())
 BO = set('script style noscript svg nav footer header aside form template iframe button select'.split())
 RAC = re.compile(r'(^|[\s_-])(menu|sidebar|footer|breadcrumb|related|lienquan|lien-quan|comment|binh-luan|toc|muc-luc|share|popup|modal|banner|widget)([\s_-]|$)', re.I)
-HET = re.compile(r'^(bài viết (liên quan|cùng|mới|nổi bật)|tin (liên quan|mới|cùng)|có thể bạn|xem thêm|đọc thêm|bình luận|sản phẩm (liên quan|nổi bật)|tags?\b|từ khóa|chia sẻ|hỏi đáp & đánh giá)', re.I)
+HET = re.compile(r'^(bài viết (liên quan|cùng|mới|nổi bật)|tin (tức )?(liên quan|mới|cùng)|có thể bạn|xem thêm|đọc thêm|bình luận|sản phẩm (liên quan|nổi bật)|tags?\b|từ khóa|chia sẻ|hỏi đáp & đánh giá)', re.I)
 
 
 class N:
@@ -21,13 +21,14 @@ class N:
 
 
 class P(HTMLParser):
-    def __init__(s):
+    def __init__(s, bo, rac):
         super().__init__(convert_charrefs=True)
+        s.bo, s.rac = bo, rac
         s.g = s.x = N('root', None, False)
 
     def handle_starttag(s, t, a):
         a = dict(a)
-        n = N(t, s.x, t in BO or (t not in ('body', 'html', 'main', 'article') and bool(RAC.search('%s %s' % (a.get('class') or '', a.get('id') or '')))))
+        n = N(t, s.x, t in s.bo or (s.rac and t not in ('body', 'html', 'main', 'article') and bool(RAC.search('%s %s' % (a.get('class') or '', a.get('id') or '')))))
         s.x.c.append(n)
         if t not in VOID:
             s.x = n
@@ -94,16 +95,23 @@ def main(f, ten):
     def g(p):
         m = re.search(p, s, re.I | re.S)
         return gon(html.unescape(re.sub(r'<[^>]+>', '', m.group(1)))) if m else ''
-    p = P()
-    p.feed(s)
+    # strict first; pages that wrap the article in a <form>/"popup" element need the looser passes
     ra = []
-    duyet(than(p.g), ra)
+    for bo, rac in ((BO, True), (BO, False), (BO - {'form', 'header', 'aside'}, False)):
+        p = P(bo, rac)
+        p.feed(s)
+        t = []
+        duyet(than(p.g), t)
+        if sum(k in ('h2', 'h3') for k, _ in t) > sum(k in ('h2', 'h3') for k, _ in ra) or not ra:
+            ra = t
+        if sum(k in ('h2', 'h3') for k, _ in ra) >= 3:
+            break
     muc, anh, bang, tong = [], 0, 0, 0
     for k, v in ra:
         if k in ('h2', 'h3', 'h4'):
             if HET.match(v):
                 break
-            if v and k != 'h4':
+            if v and k != 'h4' and dem(v) <= 30 and not re.match(r'(đăng (nhập|ký ngay)|hướng dẫn)$', v, re.I):
                 muc.append([k, v, 0])
         elif k == 'img':
             anh += 1
