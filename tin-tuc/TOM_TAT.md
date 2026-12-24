@@ -23,10 +23,9 @@ Gắn thư mục Mac: "viet bai tin tuc". Không đọc lại chat cũ, không �
 - 08/01 (mốc 18/12): cach-tra-cuu-ma-khach-hang-fpt (đang tụt từ trước khi sửa, xem kỹ)
 - 12/01 (mốc 21–22/12): sua-loi-mang-fpt-cham-…, nen-lap-mang-internet-nao-…, huong-dan-sua-loi-mang-fpt-…, doi-mat-khau-wifi-fpt, huong-dan-do-speedtest-…, Kiem-tra-mang-Fpt, camera-fpt-offline-…, huong-dan-xem-ngoai-hang-anh, xem-ngoai-hang-anh-tren-k-plus, xem-ngoai-hang-anh-tren-dien-thoai, tong-dai-fpt-thu-dau-mot-…, cach-tach-song-wifi-…, goi-cuoc-fpt-gia-re, cac-goi-mang-fpt
 - 13/01 (mốc 23/12): kiem-tra-ha-tang-fpt-chung-cu, 2 bài điểm giao dịch
-- 14/01 (mốc 24/12): goi-fpt-wifi-6 (gộp 3 bài), so-sanh-wifi-7-va-wifi-6-fpt (trước đó chưa index), bảo trì Hi FPT, đèn modem, Hi FPT là gì, đóng tiền mạng FPT, tra cứu hóa đơn FPT, xem Ngoại hạng Anh trên tivi, meta-fpt, hủy mạng FPT, tổng đài Dĩ An, WiFi quán cafe, WiFi thẻ/phòng trọ, ẩn WiFi FPT, app FPT Life, gói Ngoại hạng Anh FPT, goi-sky-fpt (từ 24/12 là landing), chon-goi-sky-f1-f2-f3-theo-so-tang, xem Ngoại hạng Anh Vũng Tàu, Hi FPT trên Zalo, lắp mạng FPT Vũng Tàu
+- 14/01 (mốc 24/12): goi-fpt-wifi-6 (gộp 3 bài), so-sanh-wifi-7-va-wifi-6-fpt (trước đó chưa index), bảo trì Hi FPT, đèn modem, Hi FPT là gì, đóng tiền mạng FPT, tra cứu hóa đơn FPT, xem Ngoại hạng Anh trên tivi, meta-fpt, hủy mạng FPT, tổng đài Dĩ An, WiFi quán cafe, WiFi thẻ/phòng trọ, ẩn WiFi FPT, app FPT Life, gói Ngoại hạng Anh FPT, goi-sky-fpt (từ 24/12 là landing), chon-goi-sky-f1-f2-f3-theo-so-tang, xem Ngoại hạng Anh Vũng Tàu, Hi FPT trên Zalo, lắp mạng FPT Vũng Tàu, combo-internet-truyen-hinh-fpt-play-2025-…
 
 ## Làm tiếp
-- Bài combo /combo-internet-truyen-hinh-fpt-play-2025-…: đã viết lại + 2 ảnh, SHA 8a969f4, CHƯA dán (chờ Thao duyệt bỏ 8 ảnh cũ: `__baiDang(...,{boAnh:true})`). Dán xong gộp 301: combo-fpt-sky-… → bài này; combo-sky-f2-fpt → /goi-sky-fpt; combo-…-meta-f1 → /meta-fpt; combo-…-sky-f1 → hỏi Thao đích
 - Trang gói Sky dạng landing đã xong 24/12 (`CONG_CU_LIGHT.md` mục "Trang gói cước dạng landing"). Đủ 4 gói Sky, Meta, F-Game, Giga (/giga-fpt).
 - /lap-mang-fpt-cho-sinh-vien-2026-goi-re-tu-195kthang gần trùng bài WiFi thẻ/phòng trọ → xem số liệu rồi đề xuất giữ hay gộp
 - Sau 12/01: xét gộp /vi-sao-speedtest-sai-… vào bài đo speedtest
@@ -41,6 +40,7 @@ Gắn thư mục Mac: "viet bai tin tuc". Không đọc lại chat cũ, không �
 - WiFi 7: xem /wifi-7-la-gi-… và /dang-ky-fpt-wifi-7-… (đều chưa index 24/12) → viết lại hay gộp
 
 ## Còn chờ Thao
+0. /lap-dat-fpt-play ghi "trả cước từ 3 tháng: ưu đãi Camera + Cloud", trái chung.json (chỉ trả trước 12 tháng hoặc Triple) → sửa? Câu link về bài combo (từ bài Ngoại hạng Anh, danh sách kênh)?
 1. Xoá trong kho Light 3 ảnh hoá đơn lộ thông tin khách: tin-tuc/tai-hoa-don-dien-tu-fpt-buoc-1.jpg, -buoc-2.jpg, tai-hoa-don-dien-tu-fpt-email-buoc-2 (cả bản -nen). KHÔNG dùng lại. Ảnh vẽ hỏng 22/12: tên ở NHAT_KY
 2. Bài khuyến mãi cũ /khuyen-mai-fpt-thang-6-2026, /khuyen-mai-fpt-thang-7-2026, /fpt-internet-bac-tan-uyen-…-thang-6-2025 → gộp hay ẩn?
 3. /doi-ten-wifi-fpt trùng /cach-doi-ten-wifi-fpt-bang-dien-thoai-… → giữ hay gộp?

@@ -2,8 +2,7 @@
 Thao 22/12: KHÔNG sửa riêng một đợt; viết lại hoặc sửa bài nào thì sửa luôn bài đó, xong xoá dòng.
 Đúng: combo không tặng FPT Play Box (lắp mới 550.000đ, khách đang dùng 660.000đ); F1, F2 trả trước từ 3 tháng.
 
-## Còn ghi tặng FPT Play Box (13)
-- /combo-internet-truyen-hinh-fpt-play-2025-giai-tri-toan-dien
+## Còn ghi tặng FPT Play Box (12)
 - /dang-ky-lap-mang-fpt-binh-duong-tang-wifi-6-fpt-play-box-lap-trong-24h
 - /fpt-internet-bac-tan-uyen-binh-duong-uu-dai-thang-6-2025
 - /fpt-internet-cho-cu-dan-phu-dong-sky-garden-tang-modem-wifi-6-box-truyen-hinh-fpt-4k
