@@ -8,7 +8,7 @@ HOP = ['Gia đình có nhiều điện thoại, tivi, máy tính dùng cùng lú
        'Nhà có lầu: lấy bản F1, F2, F3 để sóng tới từng tầng.', 'Nhà trệt nhưng dài, nhiều phòng kín: lấy F1 để phòng cuối vẫn có sóng.']
 KHAC = [('Hay livestream, gửi file nặng:', '/meta-fpt', 'gói Meta', 'tải lên 1 Gbps.'), ('Chơi game nhiều:', '/f-game-fpt', 'gói F-Game', 'tối ưu đường truyền cho game.'),
         ('Muốn dùng WiFi 7:', '/wifi-7-fpt-speedx', 'gói SpeedX', 'kèm modem WiFi 7.')]
-TRA = [('Trả sau', d(PHI), f'Chỉ đóng phí hoà mạng, trả online giảm {d(ON)}. Cước tháng đầu đóng trước ngày 12 của tháng sau.')]
+TRA = [('Trả sau', d(PHI), f'Chỉ đóng phí hoà mạng. Trả online giảm {d(ON)}. Cước tháng đầu đóng trước ngày 12 của tháng sau.')]
 TRA += [(f'Trả trước {m} tháng', d(PHI + SKY * m), f'{m} tháng cước {d(SKY * m)} + phí hoà mạng {d(PHI)}.' + (' Được dùng 13 tháng, chọn nhận thêm 1 camera nếu cần.' if m == 12 else '')) for m in (3, 6, 12)]
 HEAD = ['Cách trả cước', 'Đóng khi lắp xong', 'Gồm']
 na = lambda i: ' ws1adsitem' + ('' if i else ' ws1NoDelete')
