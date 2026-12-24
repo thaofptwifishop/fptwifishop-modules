@@ -36,6 +36,7 @@ Gắn thư mục Mac: "viet bai tin tuc". Không đọc lại chat cũ, không �
 - FTEL30 hết 31/01/2027 → check-bai/check-chung tự cảnh báo bài còn nhắc
 - Không thêm `baseSalary` vào JobPosting bài CTV (không có lương cơ bản)
 
+- /so-sanh-wifi-7-va-wifi-6-fpt: Thao sẽ gửi ảnh đo tốc độ SpeedX1 thật → chèn dưới mục modem hoặc FAQ "nhanh hơn bao nhiêu"
 - WiFi 7: xem /wifi-7-la-gi-… và /dang-ky-fpt-wifi-7-… (đều chưa index 24/12) → viết lại hay gộp
 
 ## Còn chờ Thao
