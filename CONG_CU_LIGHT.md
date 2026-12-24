@@ -198,6 +198,7 @@ Biết thêm gì về công cụ Light → sửa thẳng vào file này, không 
 - Combo Sky F2, F3: /bang-gia-fpt không có ở tỉnh nào (24/12), Thao nói tuỳ khu vực → chỉ ghi "gọi để kiểm tra", không ghi giá. Bài cũ /combo-sky-f2-fpt vẫn còn.
 - Dòng giảm 30% ở cop1182 (`.gskc__km`) tự ẩn sau `den` của FTEL30 (data/chung.json): CSS ẩn sẵn, JS chỉ hiện trong đợt, giờ VN. Đợt mới: sửa `KM_CHU` + chạy lại.
 - ✅ cop1184 hỏi đáp (data-id 1226814, vị trí 9) + `head/goi-sky-fpt.html`, sinh bằng `python3 tools/build-goi-hoi-dap.py`. Đã điền Metatitle, MetaDes, Des, Img (`Files/224/...`, KHÔNG có / ở đầu, không thì og:image thành //Files). Schema đã ghi sẵn địa chỉ /goi-sky-fpt.
+- Lighthouse mobile 24/12 (trước khi sửa): 100 / 94 / 96 / 69. SEO 69 chỉ do noindex. Đã sửa tương phản nút gửi khi khoá + role="main". Light trả cho Lighthouse CSS riêng `stylebase1.css` (không có font Poppins, ảnh bị ép cao 30px), khách thật nhận `stylebase.css` và ảnh hiện đúng → bỏ qua lỗi "incorrect aspect ratio", điểm tốc độ cao hơn thực tế.
 - Còn làm: Thao xem trang → đổi địa chỉ (dưới), lúc đó sửa luôn ô Canonical thành goi-sky-fpt.
 - Đổi địa chỉ (làm SAU CÙNG): bài tin id 249102 `/goi-sky-fpt` → `/chon-goi-sky-f1-f2-f3-theo-so-tang` (Thao duyệt 24/12; nội dung thu hẹp: chọn theo số tầng + vì sao đo không đủ 1 Gbps, bỏ phần giá/đăng ký) → landing 97415 nhận `/goi-sky-fpt`, index,follow, thêm sitemap 811. Kiểm 301 đang trỏ về /goi-sky-fpt còn chạy. Sửa danh-sach.json, trang.json.
 - Sao lưu danh sách gán: localStorage `__shareBak_<1203138|1192274>_24_12_goisky`.
