@@ -113,3 +113,4 @@ Tách từ TOM_TAT.md ngày 24/12/2026, giữ nguyên văn. Việc mới xong: t
 - 24/12 thêm 1 câu link về /goi-fpt-wifi-6 ở đầu 3 bài hướng dẫn AX3000CV2 (186443), AX3000HV2 (235210), AX3000AZ (317926). Bản cũ: localStorage `__soBak_<id>`.
 - 24/12 quy trình mới: `bai.py soat` (tự soát, chặn `xong`), `bai.sh so` (so với bài top), `gop` đòi xem Search Console 365 ngày của bài cũ; tách QUY_TAC_THEM.md.
 - 25/12 Bài mới /modem-fpt-g97rg6m (id 456851): "fpt g97rg6m" 1.300 lượt/tháng 3 tháng gần nhất. 4 ảnh cắt từ tài liệu fpt.vn (đã che mật khẩu, seri), 1 ảnh bìa Light. Đã thêm link về từ /cach-dang-nhap-modem-fpt-… và /cach-tach-song-wifi-… (Thao duyệt 25/12).
+- 25/12 Bài mới /mo-port-modem-fpt (id 456852), giữ nguyên bài AX3000HV2 (đang lo cụm có mã máy). 5 ảnh màn hình thật (AX3000CV2 cắt từ tài liệu fpt.vn, đã che MAC; AC1000Z cắt bỏ khung trình duyệt), 1 ảnh bìa Light. Sự thật: `mo_port` trong data/chung.json.
