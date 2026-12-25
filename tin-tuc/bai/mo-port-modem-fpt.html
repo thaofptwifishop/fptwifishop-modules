@@ -1,0 +1,189 @@
+<style>.fpt-article{font-family:Arial,Helvetica,sans-serif;font-size:16px;line-height:1.7;color:#222;max-width:860px;margin:0 auto;padding:0 12px;box-sizing:border-box}.fpt-article *,.fpt-article *::before,.fpt-article *::after{box-sizing:border-box}.fpt-article h2{font-size:1.2em;color:#1F5C99;border-left:5px solid #1F5C99;padding-left:12px;margin-top:2em}.fpt-article h3{font-size:1.05em;color:#333;margin-top:1.4em;font-weight:700}.fpt-article p{margin:.7em 0}.fpt-article strong{color:#1F5C99}.fpt-article ul{padding-left:1.4em}.fpt-article li{margin:.5em 0}.fpt-article .answer-box{background:#1F5C99;color:#fff;border-radius:8px;padding:18px 20px;margin:1.4em 0;line-height:1.9}.fpt-article .answer-box strong{color:#FFD700}.fpt-article .tip-box{background:#F0FFF4;border:1px solid #68D391;border-radius:8px;padding:14px 16px;margin:1.2em 0}.fpt-article .tip-box strong{color:#276749}.fpt-article .warn-box{background:#FFF4E5;border-left:5px solid #F59E0B;border-radius:0 8px 8px 0;padding:14px 16px;margin:1.2em 0}.fpt-article .step-box{background:#fff;border:1px solid #dce8f4;border-radius:8px;padding:14px 16px 14px 54px;margin:10px 0;position:relative}.fpt-article .step-num{position:absolute;left:12px;top:14px;width:30px;height:30px;background:#1F5C99;color:#fff;border-radius:50%;text-align:center;line-height:30px;font-weight:700;font-size:.9em}.fpt-article .step-sub{font-size:.92em;color:#555}.fpt-article code{background:#f0f4f8;padding:2px 6px;border-radius:4px;font-size:.9em}.fpt-article table{width:100%;border-collapse:collapse;margin:1em 0;font-size:.95em}.fpt-article th{background:#1F5C99;color:#fff;padding:10px;text-align:left}.fpt-article td{border:1px solid #dce8f4;padding:10px;vertical-align:top}.fpt-article .faq-h2~h3{border:1px solid #dce8f4;border-bottom:0;border-radius:8px 8px 0 0;background:#fafcff;color:#1F5C99;padding:12px 16px;margin:14px 0 0}.fpt-article .faq-h2~h3+p{border:1px solid #dce8f4;border-top:0;border-radius:0 0 8px 8px;background:#fafcff;padding:0 16px 12px;margin:0}.fpt-article .cta-mid{background:#f0fdf4;border:1px solid #86efac;border-radius:8px;padding:16px 20px;margin:20px 0}.fpt-article .cta-mid a{display:inline-block;color:#fff;font-weight:600;font-size:14px;padding:10px 18px;border-radius:6px;text-decoration:none;margin:6px 8px 0 0}.fpt-article .cta-box{background:#FFF9E6;border:2px solid #FF6600;border-radius:8px;padding:16px;margin:1.8em 0;text-align:center}.fpt-article .cta-box a{display:block;width:100%;background:#FF6600;color:#fff;text-decoration:none;padding:13px 20px;border-radius:6px;font-weight:700;font-size:1.05em;margin-top:10px}@media(max-width:640px){.fpt-article h2{font-size:1.08em}.fpt-article .cta-box a{padding:14px}}</style>
+<div class="fpt-article">
+<p>Muốn mở port modem FPT, bạn vào mục <strong>Port Forwarding hoặc NAT</strong> trong trang quản trị. Nhập IP thiết bị và số port là xong. Mỗi dòng máy có đường vào khác nhau, xem bảng dưới.</p>
+
+<h2>Mở port modem FPT vào mục nào? Bảng tra theo dòng máy</h2>
+<p>Tên dòng máy in trên tem dán ở modem.</p>
+<table>
+<thead><tr><th>Dòng máy</th><th>Địa chỉ đăng nhập</th><th>Đường vào mục mở port</th></tr></thead>
+<tbody>
+<tr><td>AX3000C, AX3000CV2</td><td>192.168.100.1</td><td>Home → Network → Port Forwarding</td></tr>
+<tr><td>AX3000HV2</td><td>192.168.1.1</td><td>Network → NAT → Virtual Server</td></tr>
+<tr><td>AC1000HI (AX3000HI)</td><td>192.168.1.1</td><td>Network → NAT → Virtual Server</td></tr>
+<tr><td>AX1800GZ, AX3000GZ</td><td>192.168.1.1</td><td>Internet → Security → Port Forwarding</td></tr>
+<tr><td>AC1000Z</td><td>192.168.1.1</td><td>Internet → Security → Port Forwarding</td></tr>
+</tbody>
+</table>
+<p>Tài khoản và mật khẩu quản trị cũng nằm trên tem. Chưa vào được thì xem <a href="/cach-dang-nhap-modem-fpt-dia-chi-tai-khoan-va-mat-khau">cách đăng nhập modem FPT</a>.</p>
+
+<h2>Kiểm tra IP WAN trước khi NAT port</h2>
+<p>Mở port chỉ có tác dụng khi modem nhận IP public. Kiểm tra bước này trước để khỏi làm xong rồi mới biết không dùng được.</p>
+<div class="step-box">
+<div class="step-num">1</div>
+<strong>Xem IP WAN trên modem</strong><br><span class="step-sub">Đăng nhập trang quản trị, mở mục trạng thái WAN hoặc Internet, ghi lại địa chỉ IP.</span>
+</div>
+<div class="step-box">
+<div class="step-num">2</div>
+<strong>Xem IP ngoài Internet</strong><br><span class="step-sub">Dùng WiFi nhà, tìm trên Google cụm "IP của tôi" rồi mở một trang kiểm tra IP.</span>
+</div>
+<div class="step-box">
+<div class="step-num">3</div>
+<strong>So 2 địa chỉ</strong><br><span class="step-sub">Đối chiếu với bảng dưới đây.</span>
+</div>
+<table>
+<thead><tr><th>IP WAN trên modem</th><th>Nghĩa là gì</th><th>Cần làm gì</th></tr></thead>
+<tbody>
+<tr><td>Trùng với IP ngoài Internet</td><td>Modem có IP public</td><td>Mở port bình thường</td></tr>
+<tr><td>Từ 100.64 đến 100.127</td><td>IP dùng chung của nhà mạng (CGNAT)</td><td>Tắt modem, bật lại rồi xem lại IP. Vẫn như cũ thì gọi 1900 6600</td></tr>
+<tr><td>Bắt đầu bằng 192.168 hoặc 10</td><td>Thường do máy nằm sau một modem khác</td><td>Mở port trên cả 2 máy, hoặc chuyển máy phụ sang chế độ chỉ phát WiFi</td></tr>
+</tbody>
+</table>
+
+<h2>Cố định IP cho camera, đầu ghi, máy tính</h2>
+<p>Khi mất điện hoặc khởi động lại, thiết bị có thể nhận IP mới, làm port trỏ sai chỗ. Vì vậy bạn cần giữ cố định IP của thiết bị.</p>
+<ul>
+<li><strong>Modem AX3000HV2:</strong> vào Network → LAN, tìm phần Add DHCP Reservation. Nhập IP muốn giữ và địa chỉ MAC của thiết bị, rồi bấm Save.</li>
+<li><strong>Dòng máy khác:</strong> đặt IP tĩnh ngay trong phần cài đặt mạng của camera, đầu ghi hoặc máy tính.</li>
+</ul>
+<p style="text-align:center;"><img fetchpriority="high" src="/Files/224/tin-tuc/mac.jpg" alt="Cố định IP cho thiết bị trong mục Add DHCP Reservation trên modem FPT AX3000HV2" width="1072" height="1030" style="max-width:100%;height:auto;"></p>
+<p>Địa chỉ MAC thường in trên tem của thiết bị. Chọn một IP mà chưa thiết bị nào trong nhà dùng.</p>
+
+<h2>Cách mở port modem FPT theo từng dòng máy</h2>
+<p>Bạn cần chuẩn bị 3 thứ: IP của thiết bị, số port và giao thức TCP hoặc UDP. Số port xem trong phần cài đặt của camera, đầu ghi hoặc phần mềm.</p>
+<h3>Mở port modem FPT AX3000CV2</h3>
+<div class="step-box">
+<div class="step-num">1</div>
+<strong>Mở Port Forwarding</strong><br><span class="step-sub">Vào 192.168.100.1, chọn Home → Network → Port Forwarding.</span>
+</div>
+<div class="step-box">
+<div class="step-num">2</div>
+<strong>Bấm Add</strong><br><span class="step-sub">Một dòng trống hiện ra để bạn nhập.</span>
+</div>
+<div class="step-box">
+<div class="step-num">3</div>
+<strong>Điền thông tin</strong><br><span class="step-sub">Name là tên dễ nhớ. Protocol chọn TCP+UDP nếu chưa rõ. External port và Internal port là số port. Device/IP chọn thiết bị cần mở.</span>
+</div>
+<div class="step-box">
+<div class="step-num">4</div>
+<strong>Bấm Apply</strong><br><span class="step-sub">Nút gạt Enable phải đang bật.</span>
+</div>
+
+<p><img src="/Files/224/mo-port-modem-fpt-ax3000cv2.jpg" alt="Các bước mở port modem FPT AX3000CV2 trong mục Port Forwarding" width="1200" height="875" loading="lazy" style="max-width:100%;height:auto;"></p>
+<p>Xem thêm <a href="/huong-dan-su-dung-wireless-router-ax3000cv2">hướng dẫn sử dụng AX3000CV2</a>.</p>
+<h3>Cách NAT port, mở port modem FPT AX3000HV2 và AC1000HI</h3>
+<div class="step-box">
+<div class="step-num">1</div>
+<strong>Mở mục NAT</strong><br><span class="step-sub">Vào 192.168.1.1, chọn Network → NAT.</span>
+</div>
+<div class="step-box">
+<div class="step-num">2</div>
+<strong>Chọn Virtual Server</strong><br><span class="step-sub">Ô này nằm ở dòng IPv4 NAT Type.</span>
+</div>
+<div class="step-box">
+<div class="step-num">3</div>
+<strong>Nhập port ngoài</strong><br><span class="step-sub">Ô Start External Port và End External Port nhập cùng một số, ví dụ 8888.</span>
+</div>
+<div class="step-box">
+<div class="step-num">4</div>
+<strong>Nhập thiết bị và port trong</strong><br><span class="step-sub">Local IP Address là IP thiết bị. Start và End Internal Port là port của thiết bị, ví dụ 80.</span>
+</div>
+<div class="step-box">
+<div class="step-num">5</div>
+<strong>Bấm Add</strong><br><span class="step-sub">Dòng mới hiện trong bảng Virtual Server List là đã lưu.</span>
+</div>
+<p style="text-align:center;"><img src="/Files/224/tin-tuc/nat.jpg" alt="NAT port modem FPT AX3000HV2 bằng Virtual Server, port ngoài 8888 trỏ vào port 80" width="1060" height="644" loading="lazy" style="max-width:100%;height:auto;"></p>
+<p>Các cài đặt khác xem ở bài <a href="/huong-dan-su-dung-wireless-router-ax3000hv2">AX3000HV2</a> và <a href="/huong-dan-su-dung-ont-ac1000hi">AC1000HI</a>.</p>
+<h3>Port Forwarding trên AX1800GZ, AX3000GZ</h3>
+<div class="step-box">
+<div class="step-num">1</div>
+<strong>Mở Port Forwarding</strong><br><span class="step-sub">Vào 192.168.1.1, chọn Internet → Security, bấm mũi tên bên phải để thấy thẻ Port Forwarding.</span>
+</div>
+<div class="step-box">
+<div class="step-num">2</div>
+<strong>Bấm Create New Item</strong><br><span class="step-sub">Chọn On để bật.</span>
+</div>
+<div class="step-box">
+<div class="step-num">3</div>
+<strong>Điền thông tin</strong><br><span class="step-sub">LAN Host là IP thiết bị. WAN Port là port ngoài. LAN Host Port là port của thiết bị.</span>
+</div>
+<div class="step-box">
+<div class="step-num">4</div>
+<strong>Bấm Apply</strong><br><span class="step-sub">WAN Host IP Address để nguyên 0.0.0.0 nếu muốn vào được từ mọi nơi.</span>
+</div>
+<p style="text-align:center;"><img src="/Files/224/tin-tuc/ax1800gz-cau-hinh-port-forwarding.jpg" alt="Tạo Port Forwarding trên modem FPT AX1800GZ, AX3000GZ trong mục Security" width="803" height="637" loading="lazy" style="max-width:100%;height:auto;"></p>
+<h3>Port Forwarding trên AC1000Z</h3>
+<p>AC1000Z vào cùng đường Internet → Security → Port Forwarding và điền giống AX1800GZ. Riêng ô WAN Connection, bạn chọn kết nối Internet đang dùng.</p>
+<p style="text-align:center;"><img src="/Files/224/mo-port-modem-fpt-ac1000z.jpg" alt="Mở port camera trên modem FPT AC1000Z, port 8080" width="984" height="528" loading="lazy" style="max-width:100%;height:auto;"></p>
+<p>Ô WAN Host IP Address chỉ điền khi bạn muốn giới hạn đúng một địa chỉ ngoài được truy cập.</p>
+<p>Cài đặt khác của máy xem ở bài <a href="/huong-dan-su-dung-ont-ac1000z">hướng dẫn AC1000Z</a>.</p>
+<h3>Mở port modem FPT AC1000F, G97RG6M, G97RG3</h3>
+<p>Đây là các máy đời cũ. Bạn gọi 1900 6600 để đổi miễn phí sang <a href="/goi-fpt-wifi-6">modem WiFi 6</a>, không cần ký lại hợp đồng. Đổi xong thì mở port theo hướng dẫn của máy mới.</p>
+<p style="background:#EAF4FF;border-left:4px solid #0A5DAA;padding:10px 14px;border-radius:6px;"><strong>Mẹo:</strong> Port ngoài không cần giống port trong. Đặt port ngoài là một số lạ như 8888 sẽ ít bị công cụ dò quét chú ý hơn.</p>
+<p>Bạn không quen thao tác thì gọi 1900 6600, tổng đài có hỗ trợ khách mở port.</p>
+
+<h2>Kiểm tra port đã mở chưa</h2>
+<p>Bạn phải thử từ mạng ngoài, không thử bằng WiFi nhà. Nhiều modem không cho thử IP public từ trong nhà, rất dễ tưởng nhầm là lỗi.</p>
+<div class="step-box">
+<div class="step-num">1</div>
+<strong>Bật thiết bị cần truy cập</strong><br><span class="step-sub">Camera, đầu ghi hoặc phần mềm phải đang chạy.</span>
+</div>
+<div class="step-box">
+<div class="step-num">2</div>
+<strong>Tắt WiFi trên điện thoại</strong><br><span class="step-sub">Chuyển sang 4G hoặc 5G.</span>
+</div>
+<div class="step-box">
+<div class="step-num">3</div>
+<strong>Truy cập thử</strong><br><span class="step-sub">Gõ IP public kèm số port, ví dụ dạng IP:8888, hoặc dùng trang kiểm tra port.</span>
+</div>
+<p>Trang kiểm tra báo Open là port đã mở. Báo Closed hoặc Timeout thì dò theo bảng dưới.</p>
+
+<h2>Không mở được port modem FPT thì xử lý thế nào</h2>
+<table>
+<thead><tr><th>Hiện tượng</th><th>Nguyên nhân hay gặp</th><th>Cách xử lý</th></tr></thead>
+<tbody>
+<tr><td>Port 80, 443, 25 luôn đóng</td><td>FPT mặc định chặn sẵn</td><td>Dùng port ngoài khác như 8080, hoặc gọi 1900 6600</td></tr>
+<tr><td>Hôm trước vào được, nay không</td><td>IP thiết bị trong nhà đã đổi</td><td>Cố định IP rồi sửa lại dòng mở port</td></tr>
+<tr><td>Mất kết nối sau khi khởi động modem</td><td>IP public đã đổi</td><td>Xem IP mới, hoặc cài DDNS</td></tr>
+<tr><td>Đúng IP, đúng port vẫn đóng</td><td>Sai TCP/UDP hoặc tường lửa máy tính chặn</td><td>Chọn cả TCP và UDP, cho phép phần mềm qua tường lửa</td></tr>
+<tr><td>Làm đúng hết vẫn không vào</td><td>Đang dùng IP dùng chung (CGNAT)</td><td>Tắt, bật lại modem rồi xem lại IP WAN. Chưa được thì gọi 1900 6600</td></tr>
+</tbody>
+</table>
+<h3>IP nhà tự đổi: dùng DDNS</h3>
+<p>Tắt modem rồi bật lại, nhà bạn sẽ nhận IP public khác. DDNS cho bạn một tên miền cố định, tự trỏ về IP mới.</p>
+<ul>
+<li><strong>AX3000CV2:</strong> Home → Network → Dynamic DNS.</li>
+<li><strong>AX3000HV2:</strong> Access → DDNS.</li>
+<li><strong>AX1800GZ, AX3000GZ, AC1000Z:</strong> Internet → DDNS.</li>
+</ul>
+<p>Bạn đăng ký tài khoản ở một nhà cung cấp có trong danh sách của modem. Sau đó nhập tài khoản và tên miền vào mục này.</p>
+<p style="background:#FFF4E5;border-left:4px solid #F26F21;padding:10px 14px;border-radius:6px;"><strong>Lưu ý:</strong> DDNS không giúp được nếu nhà bạn đang dùng IP dùng chung (CGNAT).</p>
+<h3>Khi nào cần IP tĩnh</h3>
+<p>IP tĩnh không đổi, hợp với công ty chạy máy chủ, tổng đài hoặc nhiều camera. FPT chỉ bán IP tĩnh cho <a href="/fpt-doanh-nghiep">gói doanh nghiệp</a>.</p>
+<p>Cần tư vấn gói có IP tĩnh, gọi hoặc nhắn Zalo <a href="tel:0933000870">0933 000 870</a>.</p>
+
+<h2>Mở port sao cho an toàn</h2>
+<p>Port đã mở thì người lạ trên Internet cũng gõ vào được.</p>
+<ul>
+<li><strong>Đổi mật khẩu mặc định</strong> của modem, camera và đầu ghi trước khi mở port.</li>
+<li><strong>Chỉ mở đúng port cần dùng.</strong> Không dùng nữa thì xoá dòng đó.</li>
+<li><strong>Không bật DMZ để dùng lâu dài.</strong> DMZ đưa gần như mọi port của một thiết bị ra Internet.</li>
+<li><strong>Cập nhật phần mềm</strong> cho camera, đầu ghi và máy tính.</li>
+</ul>
+
+<h2 class="faq-h2">Câu hỏi thường gặp</h2>
+<h3>Mở port modem FPT có mất phí không?</h3>
+<p>Tự mở port trong trang quản trị modem không mất phí. Bạn chỉ tốn thêm khi cần IP tĩnh, vì dịch vụ này đi kèm gói doanh nghiệp.</p>
+<h3>Xem camera từ xa có cần mở port không?</h3>
+<p>Không cần nếu camera xem được qua app của hãng. Camera FPT xem bằng app FPT Life nên không phải mở port. Bạn chỉ cần mở khi đầu ghi hoặc camera phải truy cập trực tiếp bằng IP.</p>
+<h3>Mở port có làm mạng chậm không?</h3>
+<p>Không. Mở port chỉ dẫn kết nối từ ngoài vào đúng thiết bị. Mạng chỉ nặng hơn khi có người đang xem camera hoặc tải dữ liệu qua port đó.</p>
+<h3>Nhà có 2 bộ phát WiFi thì mở port ở máy nào?</h3>
+<p>Mở ở modem chính, máy đang nhận IP WAN từ FPT. Nếu máy thứ hai cũng chia mạng riêng, bạn mở port trên cả 2 máy hoặc chuyển máy phụ sang chế độ chỉ phát WiFi.</p>
+<h3>Reset modem có mất port đã mở không?</h3>
+<p>Có. Reset đưa modem về cài đặt gốc nên các dòng mở port bị xoá. Tắt nguồn rồi bật lại thì không mất, nhưng IP public sẽ đổi.</p>
+
+<h2>Kết luận</h2>
+<p>Mở port modem FPT gồm 4 việc: xem IP WAN, cố định IP thiết bị, thêm dòng Port Forwarding, thử lại bằng 4G. Cần hỗ trợ cài đặt modem, gọi 1900 6600.</p>
+<p>Nhà hoặc cửa hàng chưa có mạng, cần <a href="/lap-mang-fpt">lắp mạng FPT</a>, gọi hoặc nhắn Zalo <a href="tel:0933000870">0933 000 870</a>.</p>
+</div>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Mở port modem FPT có mất phí không?", "acceptedAnswer": {"@type": "Answer", "text": "Tự mở port trong trang quản trị modem không mất phí. Bạn chỉ tốn thêm khi cần IP tĩnh, vì dịch vụ này đi kèm gói doanh nghiệp."}}, {"@type": "Question", "name": "Xem camera từ xa có cần mở port không?", "acceptedAnswer": {"@type": "Answer", "text": "Không cần nếu camera xem được qua app của hãng. Camera FPT xem bằng app FPT Life nên không phải mở port. Bạn chỉ cần mở khi đầu ghi hoặc camera phải truy cập trực tiếp bằng IP."}}, {"@type": "Question", "name": "Mở port có làm mạng chậm không?", "acceptedAnswer": {"@type": "Answer", "text": "Không. Mở port chỉ dẫn kết nối từ ngoài vào đúng thiết bị. Mạng chỉ nặng hơn khi có người đang xem camera hoặc tải dữ liệu qua port đó."}}, {"@type": "Question", "name": "Nhà có 2 bộ phát WiFi thì mở port ở máy nào?", "acceptedAnswer": {"@type": "Answer", "text": "Mở ở modem chính, máy đang nhận IP WAN từ FPT. Nếu máy thứ hai cũng chia mạng riêng, bạn mở port trên cả 2 máy hoặc chuyển máy phụ sang chế độ chỉ phát WiFi."}}, {"@type": "Question", "name": "Reset modem có mất port đã mở không?", "acceptedAnswer": {"@type": "Answer", "text": "Có. Reset đưa modem về cài đặt gốc nên các dòng mở port bị xoá. Tắt nguồn rồi bật lại thì không mất, nhưng IP public sẽ đổi."}}]}</script>

@@ -569,5 +569,14 @@
     "url": "/modem-fpt-g97rg6m",
     "status": "Đã đăng 25/12/2026 (id 456851). Bài mới: modem FPT G97RG6M",
     "img": "/Files/224/anh-bia-modem-fpt-g97rg6m-doi-mat-khau.jpg"
+  },
+  {
+    "file": "mo-port-modem-fpt.html",
+    "title": "Mở port modem FPT: cách NAT port theo từng dòng máy",
+    "desc": "Hướng dẫn mở port modem FPT AX3000CV2, AX3000HV2, AX3000GZ, AC1000Z có ảnh từng màn hình, cách kiểm tra IP WAN, thử port bằng 4G và xử lý khi không vào được.",
+    "keyword": "mở port modem fpt",
+    "url": "/mo-port-modem-fpt",
+    "status": "Claude viết, chưa đăng",
+    "img": "/Files/224/huong-dan-mo-port-modem-fpt.jpg"
   }
 ]
