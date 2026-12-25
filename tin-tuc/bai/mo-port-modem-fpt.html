@@ -15,6 +15,13 @@
 </tbody>
 </table>
 <p>Tài khoản và mật khẩu quản trị cũng nằm trên tem. Chưa vào được thì xem <a href="/cach-dang-nhap-modem-fpt-dia-chi-tai-khoan-va-mat-khau">cách đăng nhập modem FPT</a>.</p>
+<h3>Trường hợp nào cần mở port</h3>
+<p>Bạn chỉ cần mở port khi muốn truy cập một thiết bị trong nhà từ bên ngoài.</p>
+<ul>
+<li><strong>Đầu ghi, camera:</strong> xem trực tiếp bằng địa chỉ IP.</li>
+<li><strong>Ổ cứng mạng NAS, máy tính:</strong> lấy dữ liệu, làm việc từ xa.</li>
+<li><strong>Máy chủ game, phần mềm:</strong> cho người ở ngoài kết nối vào.</li>
+</ul>
 
 <h2>Kiểm tra IP WAN trước khi NAT port</h2>
 <p>Mở port chỉ có tác dụng khi modem nhận IP public. Kiểm tra bước này trước để khỏi làm xong rồi mới biết không dùng được.</p>
@@ -41,6 +48,7 @@
 
 <h2>Cố định IP cho camera, đầu ghi, máy tính</h2>
 <p>Khi mất điện hoặc khởi động lại, thiết bị có thể nhận IP mới, làm port trỏ sai chỗ. Vì vậy bạn cần giữ cố định IP của thiết bị.</p>
+<p>Để xem IP đang dùng, máy tính Windows mở cmd, gõ ipconfig, đọc dòng IPv4 Address. Camera, đầu ghi xem trong phần cài đặt mạng.</p>
 <ul>
 <li><strong>Modem AX3000HV2:</strong> vào Network → LAN, tìm phần Add DHCP Reservation. Nhập IP muốn giữ và địa chỉ MAC của thiết bị, rồi bấm Save.</li>
 <li><strong>Dòng máy khác:</strong> đặt IP tĩnh ngay trong phần cài đặt mạng của camera, đầu ghi hoặc máy tính.</li>
@@ -165,6 +173,7 @@
 <p>Port đã mở thì người lạ trên Internet cũng gõ vào được.</p>
 <ul>
 <li><strong>Đổi mật khẩu mặc định</strong> của modem, camera và đầu ghi trước khi mở port.</li>
+<li><strong>Ưu tiên VPN</strong> nếu thiết bị hỗ trợ, nhất là khi điều khiển máy tính từ xa.</li>
 <li><strong>Chỉ mở đúng port cần dùng.</strong> Không dùng nữa thì xoá dòng đó.</li>
 <li><strong>Không bật DMZ để dùng lâu dài.</strong> DMZ đưa gần như mọi port của một thiết bị ra Internet.</li>
 <li><strong>Cập nhật phần mềm</strong> cho camera, đầu ghi và máy tính.</li>
