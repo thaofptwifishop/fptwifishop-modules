@@ -56,7 +56,7 @@ def data():
     m = {gid: wi[v[0]] for gid, v in load('data/geo-phuong-hcm.json')['ma'].items() if v[0] in wi}
     pages = {x['tinh'] for x in load('data/trang.json') if x.get('loai') == 'tinh'}
     p = []
-    for f in glob.glob(os.path.join(R, 'data', 'tinh-*.json')):
+    for f in sorted(glob.glob(os.path.join(R, 'data', 'tinh-*.json'))):
         d = json.load(open(f, encoding='utf-8'))
         s = d['slug']
         if s == hcm['slug']:

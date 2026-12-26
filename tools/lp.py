@@ -226,7 +226,8 @@ def xong(slug):
     luu_so(d)
     sha = day(['ladypage', 'modules/' + slug, 'head', SO, 'data/chung.json', 'data/trang.json'], ('ladypage moi: ' if moi else 'ladypage: ') + slug)
     if moi:
-        print('LIGHT (tab EditViewLight?url=thu-repo) TAO TRANG, de noindex:\n  %sawait __lp.tao(%s,%s)\n  roi lap: await __lp.cho()  toi khi xong:true -> python3 tools/lp.py ghi %s \'<json tra ve>\'' % (NAP % (REPO, sha), json.dumps(slug), json.dumps(sha), slug))
+        x = (json.dumps(slug), json.dumps(sha))
+        print('LIGHT (tab EditViewLight?url=thu-repo) TAO TRANG, de noindex:\n  %sawait __lp.thu(%s,%s)   <- thu, khong ghi gi; dat:true moi lam tiep\n  await __lp.tao(%s,%s)\n  roi lap: await __lp.cho()  toi khi xong:true -> python3 tools/lp.py ghi %s \'<json tra ve>\'' % (NAP % (REPO, sha), *x, *x, slug))
         return
     if them or len(co) != len(fs):
         print('THEM/BOT KHOI: %s -> LIGHT:\n  %sawait __lp.tao(%s,%s)   (trang da co: chi them khoi thieu, sap lai thu tu, dan khoi doi)' % (', '.join(them) or 'bot khoi', NAP % (REPO, sha), json.dumps(slug), json.dumps(sha)))

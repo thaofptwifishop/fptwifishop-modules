@@ -205,7 +205,13 @@ def thu_ladypage(m):
     m.khong_anh.add('anh.jpg')
     r = tao('trang-thu')
     dung('chua co anh dai dien: dung, khong ghi gi', 'chua co anh' in r.get('err', '') and not m.ghi, (r, m.ghi))
+    m.moi('goi-sky-fpt', [('cop1180', '<div class="x">x</div>')])
+    thu = lambda slug: chay(m, '/EditViewLight?url=thu-repo', "return await __lp.thu('%s','%s')" % (slug, SHA), them=['lp'])
+    r = thu('trang-thu')
+    dung('chay thu: bao thieu anh, khong ghi gi', not r.get('dat') and 'chua co anh' in ' '.join(r.get('loi', [])) and not m.ghi, (r, m.ghi))
     m.khong_anh.clear()
+    r = thu('trang-thu')
+    dung('chay thu: dat, khong ghi gi', r.get('dat') and r.get('dia_chi') == 'con trong' and not m.ghi and 'trang-thu' not in m.trang, (r, m.ghi))
     m.chuyen['trang-thu'] = 'thu-repo'
     r = tao('trang-thu')
     dung('dia chi dang 301: dung, khong ghi gi', '301' in r.get('err', '') and not m.ghi, (r, m.ghi))

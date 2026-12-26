@@ -15,7 +15,7 @@ for c in [x for s in json.loads(rd('templates/tinh/cards.json'))['sec'] for x in
     info.setdefault(c['ma'], c)
 for g in C['goi']:
     g['ten'] = info[g['ma']]['ten']; g['img'] = (info[g['ma']].get('img') or [''])[0]
-TINH = [json.loads(rd(f)) for f in glob.glob('data/tinh-*.json')]
+TINH = [json.loads(rd(f)) for f in sorted(glob.glob('data/tinh-*.json'))]
 assert len(TINH) == 34
 kd = lambda t: ''.join(c for c in unicodedata.normalize('NFD', t.replace('Đ', 'D').replace('đ', 'd')) if unicodedata.category(c) != 'Mn').lower()
 TINH.sort(key=lambda d: (FIRST.index(d['slug']) if d['slug'] in FIRST else 9, kd(d['ten'])))

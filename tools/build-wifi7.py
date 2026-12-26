@@ -22,7 +22,7 @@ PHI = C['phi_hoa_mang_wifi7']; ONL = GC['Giảm thanh toán online']; BOX = GC['
 TIT = 'WiFi 7 FPT 2026: giá gói SpeedX, modem và cách đăng ký'
 DES = 'Giá WiFi 7 FPT từ %s/tháng: gói SpeedX1, SpeedX2, SpeedX10 tốc độ 1 - 10 Gbps, kèm modem WiFi 7. Xem thiết bị, phí hoà mạng và cách chọn gói.' % g('SpeedX1')
 ANH = '/Files/224/phu-nu-lam-viec-modem-wifi.jpg'; ANH2 = '/Files/224/hai-thiet-bi-wifi-fpt-ke-go.jpg'
-G34 = [n['gia'] for f in glob.glob('data/tinh-*.json') for n in json.loads(rd(f))['nhom'].values()]
+G34 = [n['gia'] for f in sorted(glob.glob('data/tinh-*.json')) for n in json.loads(rd(f))['nhom'].values()]
 
 
 def rg(k):

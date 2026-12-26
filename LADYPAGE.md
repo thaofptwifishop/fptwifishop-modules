@@ -12,7 +12,7 @@ Claude chỉ gõ CHỮ. Code, giá, schema, form, bảng tính tiền do công c
 3. **Viết**: `python3 tools/lp.py viet <<'E'` … `E` (sai chỗ nào báo đúng dòng đó, không ghi gì). Sửa: sửa thẳng `ladypage/<slug>.txt` → `lp.py dung <slug>`. LOI phải hết; NHAC: sửa, hoặc biết rõ vì sao để yên.
 4. **Xem**: `python3 tools/lp.py xem <slug>` → 2 hình (điện thoại, máy tính) + kiểm ở 5 khổ màn hình (tràn ngang, chữ cắt, nút nhỏ, chữ nhạt, neo chết, khuyến mãi hết hạn còn hiện). Tự đọc lại như khách rồi gửi Thao hình duyệt.
 5. **Lên web**: `python3 tools/lp.py xong <slug>` → in 1 lệnh LIGHT:
-   - Trang mới: `__lp.tao` (~2 phút, tự tạo trang noindex, gán menu + footer, thêm khối, sắp thứ tự, dán, kiểm) → `lp.py ghi <slug> '<json>'`. Lỗi giữa chừng: sửa rồi chạy lại y lệnh, việc đã làm không làm lại.
+   - Trang mới: `__lp.thu` (thử, không ghi gì) đạt rồi mới `__lp.tao` (~2 phút, tự tạo trang noindex, gán menu + footer, thêm khối, sắp thứ tự, dán, kiểm) → `lp.py ghi <slug> '<json>'`. Lỗi giữa chừng: sửa rồi chạy lại y lệnh, việc đã làm không làm lại.
    - Trang có rồi: chỉ dán đúng khối đã đổi. Xong: `lp.py ghi <slug> ok`.
 6. Thao xem trang + gửi thử form → `lp.py mo <slug>` (index + sitemap) → gửi Thao link lập chỉ mục, thêm dòng Google Sheet index, xin duyệt 1–3 link từ bài/trang nhiều hiển thị về trang mới, thêm vào menu nếu cần (`templates/menu/TOM_TAT.md`).
 

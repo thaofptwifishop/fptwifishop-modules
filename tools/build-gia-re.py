@@ -5,7 +5,7 @@ import glob, json, re
 S = 'https://fptwifishop.vn'
 C = json.load(open('data/chung.json'))
 G = {}
-for f in glob.glob('data/tinh-*.json'):
+for f in sorted(glob.glob('data/tinh-*.json')):
     for n in json.load(open(f))['nhom'].values():
         if n['gia'].get('SKY') and n['gia']['SKY'] < C['gia_san']['SKY']: continue
         for k, v in n['gia'].items():

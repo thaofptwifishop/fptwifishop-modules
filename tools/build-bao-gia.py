@@ -40,7 +40,7 @@ for g in X['goi']:
 order = [d['id'] for d in C['dong']]
 GOI.sort(key=lambda g: order.index(g['d']))
 for g in GOI: g['tb'] = [X['tb'][t] for t in g['tb']]
-TINH = [json.loads(rd(f)) for f in glob.glob('data/tinh-*.json')]
+TINH = [json.loads(rd(f)) for f in sorted(glob.glob('data/tinh-*.json'))]
 assert len(TINH) == 34
 kd = lambda t: ''.join(c for c in unicodedata.normalize('NFD', t.replace('Đ', 'D').replace('đ', 'd')) if unicodedata.category(c) != 'Mn').lower()
 TINH.sort(key=lambda d: (FIRST.index(d['slug']) if d['slug'] in FIRST else 9, kd(d['ten'])))

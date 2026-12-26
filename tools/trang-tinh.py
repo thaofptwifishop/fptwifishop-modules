@@ -70,9 +70,9 @@ def root_class(code):
 
 def repo_files(slug):
     idx = {}
-    order = (glob.glob(os.path.join(R, 'modules', 'lap-mang-fpt-' + slug, '*_copN.html'))
-             + glob.glob(os.path.join(R, 'templates', 'tinh', '*_copN.html'))
-             + glob.glob(os.path.join(R, 'modules', 'lap-mang-fpt-ho-chi-minh', '*_copN.html')))
+    order = (sorted(glob.glob(os.path.join(R, 'modules', 'lap-mang-fpt-' + slug, '*_copN.html')))
+             + sorted(glob.glob(os.path.join(R, 'templates', 'tinh', '*_copN.html')))
+             + sorted(glob.glob(os.path.join(R, 'modules', 'lap-mang-fpt-ho-chi-minh', '*_copN.html'))))
     for f in order:
         rc = root_class(open(f, encoding='utf-8').read())
         if rc and rc not in idx:
@@ -82,7 +82,7 @@ def repo_files(slug):
 
 def other_names(slug):
     names = set()
-    for f in glob.glob(os.path.join(R, 'data', 'tinh-*.json')):
+    for f in sorted(glob.glob(os.path.join(R, 'data', 'tinh-*.json'))):
         d = json.load(open(f, encoding='utf-8'))
         if d.get('slug') == slug:
             continue
