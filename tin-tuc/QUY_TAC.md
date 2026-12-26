@@ -6,12 +6,13 @@ Bài là hướng dẫn, không phải trang bán hàng. Xưng "bạn". Bản g�
 Mục tiêu: bài hữu ích hơn trang đang top, không phải dài hơn. Không ai hứa được thứ hạng; đo bằng `gsc_so_sanh` sau 3 tuần (`bai.py hen` báo bài nào tới hạn).
 Việc ít gặp (bài cũ chưa có trong repo, xem Search Console chi tiết, gộp, đổi giá, lỗi Light) → `QUY_TAC_THEM.md`, chỉ mở đúng mục cần.
 
-1. **Gom dữ liệu 1 lượt** (gọi song song):
+1. **Gom dữ liệu: 2 lượt** (Thao 26/12: gộp lệnh để đỡ token, KHÔNG bớt bước kiểm).
+   Lượt 1, gọi song song:
    - `python3 tools/bai.py y "<từ khoá>"` → trùng chủ đề ≥75% thì báo Thao trước; in luôn link nên đặt và sự thật Thao đã chốt (viết theo, đừng hỏi lại).
-   - `gsc_tim("<từ khoá>", days=365)` + `theo="page"`; bài cũ thêm `gsc_bai(slug, days=365, limit=200)`, `gsc_index`. LUÔN 365 ngày (24/12: xem 90 ngày bỏ sót cụm 247 hiển thị). Trang khác của mình vị trí ≤20 → sửa trang đó, không viết mới.
-   - `kw_luong` 1 lần: từ khoá chính + cách gọi khác + "nâng cấp/đổi/giá/lắp đặt" + mã máy.
+   - MCP `gsc_gom(tu_khoa, bai=<slug bài cũ>, cum_them=[…])` → cụm khách gõ 365 ngày, trang của mình + index, cụm của bài cũ, lượng tìm, ý tưởng. `cum_them` (tối đa 9): cách gọi khác + "nâng cấp/đổi/giá/lắp đặt" + mã máy. Đọc dòng CẢNH BÁO trước: trang khác của mình vị trí ≤20 → sửa trang đó, không viết mới; cụm chính không ai tìm → đề xuất đổi hướng. Phần báo LỖI thì tra lại bằng lệnh lẻ, không coi là 0.
+     Chưa có `gsc_gom` (Thao chưa chạy `cai-dat.sh`) → `gsc_tim` theo query + page, `gsc_bai`, `gsc_index`, `kw_luong`; LUÔN days=365 (24/12: xem 90 ngày bỏ sót cụm 247 hiển thị).
    - Firecrawl `firecrawl_search` từ khoá chính: location Vietnam, sources web, limit 6, `domainTools:false, highlights:false, enrichment:false` (chỉ lấy địa chỉ).
-   - Mac: `bash bai.sh so <slug mình> <3–4 url top, có fpt.vn>` → chủ đề, thuật ngữ mình thiếu + điểm riêng của mình. Bài mới chưa có trang: `bash bai.sh top <url>…`. Bỏ web lậu, Facebook, Shopee, hãng khác. Chỉ học ý, KHÔNG chép câu, bố cục, ảnh.
+   Lượt 2, Mac: `bash bai.sh so <slug mình> <3–4 url top, có fpt.vn>` → chủ đề, thuật ngữ mình thiếu + điểm riêng của mình. Bài mới chưa có trang: `bash bai.sh top <url>…`. Bỏ web lậu, Facebook, Shopee, hãng khác. Chỉ học ý, KHÔNG chép câu, bố cục, ảnh. Cần số liệu gốc (báo cáo, chính sách) thì mở đúng trang nguồn để đối chiếu.
 2. **Gửi Thao 1 tin**: dàn ý, cụm nhắm/bỏ, điểm sẽ hơn bài top, ảnh dự kiến, và TẤT CẢ câu hỏi sự thật (có mất phí không, bao nhiêu, có phải ký lại không, máy nào…). Hỏi đủ 1 lần, đừng để câu mơ hồ rồi hỏi sau. Thao trả lời mới viết; sự thật mới ghi ngay `data/chung.json`.
 3. **Viết**: `python3 tools/bai.py viet <<'E'` … `E` (bài mới và bài cũ viết lại, giữ nguyên `url`). Sửa: `bai.py sua <slug>`, chỉ gõ khối cần đổi.
 4. **Ảnh**: tự hỏi 4 câu, câu nào "có" mới làm:
@@ -20,29 +21,30 @@ Việc ít gặp (bài cũ chưa có trong repo, xem Search Console chi tiết, 
    - Khó hình dung bằng chữ (sóng theo tầng, so sánh)? → sơ đồ hoặc bảng HTML.
    - Bỏ ảnh đi khách có thiệt gì không? Không → thôi, trừ 1 ảnh đại diện.
    Vẽ bằng Light: đọc `ANH_LIGHT.md`, làm luôn không hỏi (Thao 23/12). Ảnh xong rồi mới đăng, dán 1 lần.
-5. **TỰ SOÁT** (Thao 24/12, `xong` chặn nếu chưa đạt): `bai.py soat <slug> <<'E'` + ghi chú. Sửa xong chạy lại `bai.py soat <slug> </dev/null` (nhớ ghi chú cũ, không gõ lại).
+5. **TỰ SOÁT** (Thao 24/12, chặn nếu chưa đạt): `bai.py chot <slug> <<'E'` + TẤT CẢ ghi chú 1 lần. ĐẠT thì tự đẩy bản nháp, in sẵn lệnh Mac `so`. Sửa xong chạy lại `bai.py chot <slug> </dev/null`; ghi thêm loại nào chỉ thay loại đó, không mất loại khác. Chỉ muốn xem lỗi, chưa đẩy: `bai.py soat`.
    ```
    cụm | lượt tìm/tháng | hiển thị 12 tháng | vị trí          (10–20 cụm đáng giá nhất, "-" = không rõ)
    cụm | … | … | … | bo: lý do                                (đã có trang khác lo, không hợp bài)
    hon: chữ có thật trong bài mà trang top không có           (≥2 dòng)
    anh: lý do                                                 (đã đủ ảnh, tắt nhắc ảnh)
    gop: /bai-cu                                               (đã xem gsc_bai 365 ngày của bài sắp gộp)
+   top: <url> <url> <url>                                     (trang top để so bản cuối, như bước 1)
    that: 7,12-15 | nguồn                                      (số khối; nguồn = khoá data/chung.json, Thao dd/mm, bang-gia, /trang-của-mình)
    ```
    LOI phải sửa. NHAC: sửa, hoặc biết rõ vì sao để yên. Rồi tự đọc lại 1 lượt như khách: câu đầu trả lời chưa, có câu nào đọc xong vẫn phải gọi hỏi, có chỗ nào 2 đoạn nói ngược nhau?
 6. **KIỂM TRƯỚC KHI ĐĂNG** (Thao 24/12, bắt buộc, `xong` chặn):
    - **Sự thật**: `soat` liệt kê mọi câu có giá, quà, điều kiện, số thiết bị… Mở đúng nguồn đọc lại từng câu rồi mới ghi `that:`. Không có nguồn → hỏi Thao, không đoán. Sửa câu nào thì câu đó phải kiểm lại. Quà và khuyến mãi: đủ mọi trường hợp chưa (Triple, trả trước 12 tháng, trả sau, gói F1)?
-   - **So bản cuối**: `bai.py xong <slug>` lần 1 đẩy bản nháp, in lệnh Mac `so` với SHA (kèm 3–4 url top). Còn mục đáng có thì `sua`. Đủ rồi: `echo "so: <mã in cuối kết quả>" | python3 tools/bai.py soat <slug>`, chạy lại `xong` → mới in lệnh LIGHT. Sửa bài sau đó thì mã hết hạn, phải so lại.
-   - **Từ khoá**: `gsc_tim` tra cả cụm rộng (bỏ bớt chữ), không chỉ cụm chính.
-   - Đăng xong xem trang thật 1 lượt ở khổ điện thoại (bảng, ảnh, thẻ giá). `luu` bản cuối về Mac.
+   - **So bản cuối**: chạy lệnh Mac `so` mà `chot` in ra (tự lưu bài về Mac). Còn mục đáng có thì `sua` rồi `chot` lại. Đủ rồi: `bai.py chot <slug> <mã ở cuối kết quả>` → kiểm lại hết, in lệnh LIGHT. Sửa bài sau đó thì mã hết hạn, phải so lại.
+   - **Từ khoá**: xét cả cụm rộng (mục "Chỉ chung 1 chữ chính" của `gsc_gom`, hoặc `gsc_tim` bỏ bớt chữ), không chỉ cụm chính.
+   - Đăng xong xem trang thật 1 lượt ở khổ điện thoại (bảng, ảnh, thẻ giá).
 7. Dán bài: chạy dòng in sẵn trong tab /Light1Product/ManageProduct?type=blog, MỖI BÀI 1 LỆNH (~2–5 giây, trang không tải lại) → `{xong:true, id}`. `__baiDang` tự tạo mới/dán lại, gắn ảnh đại diện (dòng `img:`), sao lưu, kiểm, gán footer + cột phải; bài mới tự vào sitemap 811. Không chụp màn hình trừ khi báo lỗi. Xem trước không ghi: thêm `,{dry:true}`. Báo "ảnh chưa có trong repo" → bước 4, hoặc `{boAnh:true}` nếu Thao đồng ý bỏ ảnh cũ.
    Chỉ đổi link cũng dán bằng `__baiDang` (24/12: so cả link). Báo "http 5…" = Light quá tải, chờ ~4 phút chạy lại.
-8. `bai.py dang <slug> <id> "<việc>" <mới|sửa lớn|sửa nhỏ>` → trạng thái + can-index.csv. Claude TỰ ghi dòng vào Google Sheet index (id ở TOM_TAT, tab Untitled, ngày kiểu 24/12/2026, URL kiểu /slug; Thao 24/12), 1 bài sửa nhiều lần trong ngày chỉ 1 dòng. Gửi Thao link để bấm lập chỉ mục (có giới hạn mỗi ngày → nhiều bài thì xếp thứ tự ưu tiên).
+8. `bai.py dang <slug> <id> "<việc>" <mới|sửa lớn|sửa nhỏ> "<1 dòng nhật ký>"` → trạng thái + can-index.csv + NHAT_KY.md. Claude TỰ ghi dòng vào Google Sheet index (id ở TOM_TAT, tab Untitled, ngày kiểu 24/12/2026, URL kiểu /slug; Thao 24/12), 1 bài sửa nhiều lần trong ngày chỉ 1 dòng. Gửi Thao link để bấm lập chỉ mục (có giới hạn mỗi ngày → nhiều bài thì xếp thứ tự ưu tiên).
 9. Link về: chọn 1–3 bài cùng chủ đề đang NHIỀU hiển thị nhất, xin Thao duyệt 1 câu link về bài mới.
-10. Ghi sổ: chi tiết 1 dòng `NHAT_KY.md`; ngày so Search Console máy tự nhớ (`bai.py hen`). Gộp bài → `QUY_TAC_THEM.md`.
+10. Nhật ký đã ghi ở bước 8; bỏ bài khỏi TOM_TAT mục Làm tiếp; ngày so Search Console máy tự nhớ (`bai.py hen`). Gộp bài → `QUY_TAC_THEM.md`.
 Hoàn tác trên Light: `await __baiUndo(slug)` (cùng tab). Lighthouse: `node tools/lighthouse.js <file>`.
 
-Tiết kiệm token: gọi song song; không in lại cả bài (`xem <slug> "chữ"`); không chụp màn hình trừ khi đổi bố cục; không đọc trang top bằng scrape trừ khi `so` báo không đọc được; 1 chat = 1 bài.
+Tiết kiệm token: gọi song song; không in lại cả bài (`xem <slug> "chữ"`); không chụp màn hình trừ khi đổi bố cục; không đọc trang top bằng scrape trừ khi `so` báo không đọc được; 1 chat = 1 bài; không scrape diễn đàn (Voz, Tinh tế); không `grep -r` trong thư mục Mac (file iCloud in hàng trăm dòng lỗi).
 
 ### Chữ gọn (1 dòng = 1 khối)
 ```
