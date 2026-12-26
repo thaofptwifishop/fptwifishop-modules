@@ -26,7 +26,7 @@ function lech(html) {
     const m = t.match(new RegExp(g.dau_hieu, 'iu'));
     if (m) out.push(`Giải ${g.ten} mùa ${g.mua} đã hết (${g.den}): "${m[0].trim()}" → cập nhật mùa mới trong data/chung.json giai_fpt_play rồi sửa bài`);
   }
-  if (/C1|Champions League/i.test(t) && !/(C1|Champions League)[^.]{0,40}không|không[^.]{0,40}(C1|Champions League)/i.test(t))
+  if (/\bC1\b|Champions League/i.test(t) && !/(\bC1\b|Champions League)[^.]{0,40}không|không[^.]{0,40}(\bC1\b|Champions League)/i.test(t))
     out.push('Nhắc Cúp C1: mùa 2026/27 không chiếu trên FPT Play (data/chung.json giai_khong_tren_fpt_play)');
   return [...new Set(out)];
 }

@@ -18,6 +18,7 @@
  "khuyen_mai": {
   "tra_truoc_12t": "Thao 08/12/2026: trả trước 12 tháng tặng 1 tháng cước + 01 Camera AI (trong nhà Play 4 hoặc ngoài trời IQ4S, khách chọn) + Cloud 12 tháng; cước giữ nguyên theo gói; không cộng dồn FTEL30. 23/12: camera là TUỲ CHỌN (nhiều khách không cần), gồm cả gói F1, F2, F3; /dang-ky-online mặc định không hiện",
   "tra_sau": "Hoặc giảm 50K khi thanh toán trả sau",
+  "goi_an_tam": "Thao 26/12/2026: gói An Tâm chỉ gồm Internet + camera, KHÔNG có truyền hình; 230.000đ là giá gói Triple (Internet + truyền hình + camera). Đang hiện trên web: Bình Dương cũ 205.000đ (1 camera), 245.000đ (từ 2 camera), nơi khác gọi báo giá",
   "camera_tra_sau": "Thao 08/12/2026: trả trước 12 tháng tặng camera; trả sau tặng camera tuỳ khu vực, cước tháng +10.000đ (gia_chung Camera trả sau), chỉ Combo Giga V.VIP và Combo Sky V.VIP"
  },
  "dot_khuyen_mai": [
@@ -26,6 +27,7 @@
    "ten": "Mừng FPT 30 năm: giảm 30% cước 3 tháng đầu (Combo) hoặc tặng 30K FGold",
    "tu": "2026-12-01",
    "den": "2027-01-31",
+   "goi_duoc_giam": "Thao 26/12/2026: chỉ Combo Internet – FPT Play (Combo Giga, Sky, Sky F1, Meta). Combo Camera, Triple Camera, Internet riêng KHÔNG giảm",
    "thang_duoc_giam": "Thao 23/12/2026: chỉ giảm cước các tháng 11, 12, 1. Đăng ký tháng 11 giảm đủ 3 tháng; tháng 12 giảm 2 tháng (12, 1); tháng 1 giảm 1 tháng (1). Trả trước 3, 6 tháng cũng được giảm; 12 tháng không (đã có quà)",
    "dau_hieu": "giảm\\s*30\\s*%|30\\s*%\\s*cước|FTEL\\s*30|FPT\\s*30\\s*năm|30K\\s*FGold",
    "noi_dung": [
@@ -93,6 +95,11 @@
   "goi_lai": "Thao 24/12/2026: khách tạo yêu cầu trên Hi FPT xong thì kỹ thuật viên gọi lại cho khách"
  },
  "sai": [
+  {
+   "ten": "Gói được giảm 30%",
+   "mau": "Combo Internet[^.<]{0,14}FPT Play[^.<]{0,8}(?:,|và)\\s*Combo Camera|3 gói Combo[^.<]{0,60}Triple",
+   "dung": "Chỉ Combo Internet – FPT Play được giảm 30%; Combo Camera, Triple không giảm — Thao 26/12/2026"
+  },
   {
    "ten": "Phí hoà mạng",
    "mau": "ph[íi]\\s+ho[àa]\\s*m[ạa]ng[^.<\\n\\d]{0,30}?(\\d{1,3}(?:[.,]\\d{3})+|\\d{2,3}\\s?[kK])",
