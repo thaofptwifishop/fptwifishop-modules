@@ -9,15 +9,15 @@
    "khoi": [
     {"file": "modules/cam-on-ctv/cam-on_copN.html", "cop": "cop1163", "id": "1204789", "vi_tri": 1}
    ]},
-  "chinh-sach-bao-mat": {"id": "97550", "robots": "noindex,follow", "sinh": "templates/chinh-sach/build.py (chu: chinh-sach/chinh-sach-bao-mat.txt)", "ngay": "2026-12-26", "con": ["Thao xem trang + gửi thử form", "mở index: lp.py mo chinh-sach-bao-mat"],
+  "chinh-sach-bao-mat": {"id": "97550", "robots": "noindex,follow", "sinh": "templates/chinh-sach/build.py (chu: chinh-sach/chinh-sach-bao-mat.txt)", "ngay": "2026-12-26",
    "khoi": [
     {"file": "modules/chinh-sach-bao-mat/noi-dung_copN.html", "cop": "cop1203", "id": "1227241", "vi_tri": 5}
    ]},
-  "chinh-sach-lap-dat-bao-hanh": {"id": "97549", "robots": "noindex,follow", "sinh": "templates/chinh-sach/build.py (chu: chinh-sach/chinh-sach-lap-dat-bao-hanh.txt)", "ngay": "2026-12-26", "con": ["Thao xem trang + gửi thử form", "mở index: lp.py mo chinh-sach-lap-dat-bao-hanh"],
+  "chinh-sach-lap-dat-bao-hanh": {"id": "97549", "robots": "noindex,follow", "sinh": "templates/chinh-sach/build.py (chu: chinh-sach/chinh-sach-lap-dat-bao-hanh.txt)", "ngay": "2026-12-26",
    "khoi": [
     {"file": "modules/chinh-sach-lap-dat-bao-hanh/noi-dung_copN.html", "cop": "cop1202", "id": "1227240", "vi_tri": 5}
    ]},
-  "chinh-sach-thanh-toan": {"id": "97548", "robots": "noindex,follow", "sinh": "templates/chinh-sach/build.py (chu: chinh-sach/chinh-sach-thanh-toan.txt)", "ngay": "2026-12-26", "con": ["Thao xem trang + gửi thử form", "mở index: lp.py mo chinh-sach-thanh-toan"],
+  "chinh-sach-thanh-toan": {"id": "97548", "robots": "noindex,follow", "sinh": "templates/chinh-sach/build.py (chu: chinh-sach/chinh-sach-thanh-toan.txt)", "ngay": "2026-12-26",
    "khoi": [
     {"file": "modules/chinh-sach-thanh-toan/noi-dung_copN.html", "cop": "cop1201", "id": "1227239", "vi_tri": 5}
    ]},
@@ -112,7 +112,7 @@
    "khoi": [
     {"file": "modules/thank-you/cam-on_copN.html", "cop": "cop1162", "id": "1204787", "vi_tri": 4}
    ]},
-  "tim-kiem": {"id": "97551", "robots": "noindex,follow", "sinh": "templates/tim-kiem/build.py (du lieu: data/tim-kiem.json)", "ngay": "2026-12-26", "con": ["Thao xem trang + gửi thử form", "mở index: lp.py mo tim-kiem"],
+  "tim-kiem": {"id": "97551", "robots": "noindex,follow", "sinh": "templates/tim-kiem/build.py (du lieu: data/tim-kiem.json)", "ngay": "2026-12-26",
    "khoi": [
     {"file": "modules/tim-kiem/tim-kiem_copN.html", "cop": "cop1204", "id": "1227242", "vi_tri": 5}
    ]},

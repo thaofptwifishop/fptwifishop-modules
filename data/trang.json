@@ -4791,5 +4791,69 @@
   "sitemap": true,
   "robots": "index,follow",
   "sua_tay": []
+ },
+ {
+  "url": "/chinh-sach-bao-mat",
+  "title": "Chính sách bảo mật thông tin cá nhân | fptwifishop.vn",
+  "loai": "landing",
+  "tinh": null,
+  "ads": false,
+  "sitemap": false,
+  "robots": "index,follow",
+  "sua_tay": [
+   "title",
+   "loai",
+   "tinh",
+   "tu_khoa_chinh"
+  ],
+  "tu_khoa_chinh": "chính sách bảo mật"
+ },
+ {
+  "url": "/chinh-sach-thanh-toan",
+  "title": "Thanh toán cước mạng FPT: phí lắp, hạn đóng, hoá đơn",
+  "loai": "landing",
+  "tinh": null,
+  "ads": false,
+  "sitemap": false,
+  "robots": "index,follow",
+  "sua_tay": [
+   "title",
+   "loai",
+   "tinh",
+   "tu_khoa_chinh"
+  ],
+  "tu_khoa_chinh": "chính sách thanh toán"
+ },
+ {
+  "url": "/chinh-sach-lap-dat-bao-hanh",
+  "title": "Chính sách lắp đặt, bảo trì, bảo hành thiết bị FPT",
+  "loai": "landing",
+  "tinh": null,
+  "ads": false,
+  "sitemap": false,
+  "robots": "index,follow",
+  "sua_tay": [
+   "title",
+   "loai",
+   "tinh",
+   "tu_khoa_chinh"
+  ],
+  "tu_khoa_chinh": "lắp đặt và bảo hành"
+ },
+ {
+  "url": "/tim-kiem",
+  "title": "Tìm kiếm trên fptwifishop.vn: gói cước, tỉnh thành, bài viết",
+  "loai": "landing",
+  "tinh": null,
+  "ads": false,
+  "sitemap": false,
+  "robots": "noindex,follow",
+  "sua_tay": [
+   "title",
+   "loai",
+   "tinh",
+   "tu_khoa_chinh"
+  ],
+  "tu_khoa_chinh": "tìm kiếm"
  }
 ]
