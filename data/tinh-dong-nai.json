@@ -62,6 +62,9 @@
     "Xã An Phước",
     "Xã Bàu Hàm",
     "Xã Cẩm Mỹ",
+    "Xã Nhơn Trạch",
+    "Xã Trảng Bom",
+    "Xã Trị An",
     "Xã Đak Lua",
     "Xã Dầu Giây",
     "Xã Định Quán",
@@ -194,12 +197,9 @@
     "Xã Đại Phước",
     "Xã Hưng Thịnh",
     "Xã Long Phước",
-    "Xã Nhơn Trạch",
     "Xã Phú Lý",
     "Xã Phước An",
-    "Xã Phước Thái",
-    "Xã Trảng Bom",
-    "Xã Trị An"
+    "Xã Phước Thái"
    ]
   }
  },
@@ -260,6 +260,30 @@
     "Thị trấn Long Giao",
     "Xã Xuân Mỹ",
     "Xã Bảo Bình"
+   ]
+  },
+  "Xã Nhơn Trạch": {
+   "Huyện Nhơn Trạch": [
+    "Xã Phước Thiền",
+    "Xã Long Tân",
+    "Thị trấn Hiệp Phước",
+    "Xã Phú Hội",
+    "Xã Phú Thạnh"
+   ]
+  },
+  "Xã Trảng Bom": {
+   "Huyện Trảng Bom": [
+    "Thị trấn Trảng Bom",
+    "Xã Sông Trầu",
+    "Xã Quảng Tiến",
+    "Xã Giang Điền"
+   ]
+  },
+  "Xã Trị An": {
+   "Huyện Vĩnh Cửu": [
+    "Thị trấn Vĩnh An",
+    "Xã Trị An",
+    "Xã Mã Đà"
    ]
   },
   "Xã Đak Lua": {
@@ -840,15 +864,6 @@
     "Xã Long Phước"
    ]
   },
-  "Xã Nhơn Trạch": {
-   "Huyện Nhơn Trạch": [
-    "Xã Phước Thiền",
-    "Xã Long Tân",
-    "Thị trấn Hiệp Phước",
-    "Xã Phú Hội",
-    "Xã Phú Thạnh"
-   ]
-  },
   "Xã Phú Lý": {
    "Huyện Vĩnh Cửu": [
     "Xã Phú Lý"
@@ -867,21 +882,6 @@
     "Xã Tân Hiệp",
     "Xã Phước Thái"
    ]
-  },
-  "Xã Trảng Bom": {
-   "Huyện Trảng Bom": [
-    "Thị trấn Trảng Bom",
-    "Xã Sông Trầu",
-    "Xã Quảng Tiến",
-    "Xã Giang Điền"
-   ]
-  },
-  "Xã Trị An": {
-   "Huyện Vĩnh Cửu": [
-    "Thị trấn Vĩnh An",
-    "Xã Trị An",
-    "Xã Mã Đà"
-   ]
   }
  },
  "nguon_ten_cu": "vietnamadminunits (sapnhap.bando.com.vn + danhmuchanhchinh.gso.gov.vn), NQ 1685/NQ-UBTVQH15",
@@ -893,5 +893,5 @@
   "lap": "trong_ngay",
   "vung_chu": "Đồng Nai và Bình Phước cũ"
  },
- "dong_bo_gia": "/bang-gia-fpt 10/12/2026 11:52"
+ "dong_bo_gia": "/bang-gia-fpt 26/12/2026 10:08"
 }

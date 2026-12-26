@@ -103,6 +103,7 @@
     return v;
   }
   function resolve(el, st) {
+    if (st.ext) { return { v: st.ext.g[el.getAttribute('data-code')] || null, wait: false }; }
     if (st.group) { return { v: priceOf(el, st.group), wait: false }; }
     var codes = st.reg >= 0 ? st.regions[st.reg].codes : [];
     var vals = codes.map(function (c) { return priceOf(el, c); }).filter(function (x) { return !!x; });
@@ -110,7 +111,7 @@
     var same = vals.every(function (x) { return x === vals[0]; });
     return same ? { v: vals[0], wait: false } : { v: null, wait: true };
   }
-  function place(st) { return st.ward ? st.prov + ' - ' + st.ward : (st.reg >= 0 ? st.prov + ' - khu vực ' + st.regions[st.reg].name : st.prov); }
+  function place(st) { return st.ext ? st.ext.place : st.ward ? st.prov + ' - ' + st.ward : (st.reg >= 0 ? st.prov + ' - khu vực ' + st.regions[st.reg].name : st.prov); }
   function render(root, st) {
     var wait = false;
     root.querySelectorAll('.wf7__card').forEach(function (card) {
@@ -125,6 +126,7 @@
       if (un) { un.classList.toggle('wf7__unit--js-hide', !r.v); }
     });
     var nm = root.querySelector('.wf7__loc-name');
+    if (nm && !st.ext && document.querySelector('.lmfgeo') && !document.querySelector('.lmt')) { nm.textContent = root.getAttribute('data-hint') || ''; return; }
     if (nm) { nm.textContent = place(st) + (wait ? ' (' + (root.getAttribute('data-hint') || 'chọn phường / xã để xem giá').toLowerCase() + ')' : ''); }
   }
   function setRegion(root, st, i) {
@@ -145,7 +147,8 @@
     return true;
   }
   function askWard(st) {
-    var src = document.querySelector('.lmt');
+    var src = document.querySelector('.lmt'), geo = document.querySelector('.lmfgeo');
+    if (!src && geo) { geo.classList.add('lmfgeo--open'); geo.scrollIntoView({ block: 'center', behavior: 'smooth' }); return; }
     if (!src) { return; }
     var name = st.reg >= 0 ? st.regions[st.reg].name : '';
     src.querySelectorAll('.lmt__region').forEach(function (r) { if (name && r.getAttribute('data-value') === name && !r.classList.contains('lmt__region--js-on')) { r.click(); } });
@@ -217,7 +220,7 @@
       root.addEventListener('focusout', onBlur);
       document.addEventListener('keydown', onKey);
       document.addEventListener('click', onDoc);
-      S.set(root, { onClick: onClick, onInput: onInput, onBlur: onBlur, onKey: onKey, onDoc: onDoc });
+      S.set(root, { onClick: onClick, onInput: onInput, onBlur: onBlur, onKey: onKey, onDoc: onDoc, st: st });
       closePopup(root);
       var q = '';
       try { q = new URLSearchParams(location.search).get('phuong') || ''; } catch (err) { q = ''; }
@@ -240,8 +243,16 @@
       S.delete(root);
     });
   }
+  function dat(g, where) {
+    document.querySelectorAll('.wf7').forEach(function (root) {
+      var h = S.get(root);
+      if (!h || isEdit(root)) { return; }
+      h.st.ext = { g: g || {}, place: where || h.st.prov };
+      render(root, h.st);
+    });
+  }
   if (window.wifi7Tinh && window.wifi7Tinh.destroy) { window.wifi7Tinh.destroy(); }
-  window.wifi7Tinh = { init: init, destroy: destroy };
+  window.wifi7Tinh = { init: init, destroy: destroy, dat: dat };
   if (document.readyState === 'loading') { document.addEventListener('DOMContentLoaded', init); } else { init(); }
 })();
 </script>
