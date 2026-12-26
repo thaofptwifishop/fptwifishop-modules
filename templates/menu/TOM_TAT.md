@@ -19,3 +19,4 @@
 - CHỜ THAO: 36 bài viết hiện tên Thao (42 trang có trong schema); 46 bài tin tức còn địa chỉ Chánh Nghĩa (2 bài danh sách điểm giao dịch có thể giữ).
 - Trang còn giá cũ + phương án: `KE_HOACH_TRANG_GIA_CU.md`.
 - ✅ 22/12 Thêm mục Internet → "Gói giá rẻ nhất" (/goi-cuoc-fpt-gia-re). Kiểm 410 trang trong sitemap: 406 có mục mới, 4 trang vốn không có menu này (ngoai-hang-anh, wifi-7-fpt-speedx, tong-dai-lap-mang-fpt-vung-tau, fcitizen). Bản cũ: localStorage `__modBak_cop1155_22_12`; danh sách gán: `__shareBak_1203138_22_12_giare`.
+- ✅ 26/12 Menu kèm `het-han.js` + `data/het-han.json`: hết `den` của đợt khuyến mãi thì tự ẩn banner, đổi chữ. Dò 383 trang: 381 có, trừ /ngoai-hang-anh, /fcitizen (không có chữ FTEL30). Thử giả ngày 01/02/2027 trên 8 trang thật: sạch. Danh sách gán 481 mục (482 cũ có 1 mục trùng). Bản cũ: localStorage `__modBak_cop1155_26_12`, `__shareBak_1203138_26_12`.
