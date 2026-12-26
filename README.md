@@ -20,7 +20,7 @@ Module Light cho fptwifishop.vn. Làm việc gì, đọc file nào: `BAT_DAU.md`
 
 ## Đổi giá
 1 lệnh cho mọi trang + bài: `bang-gia/QUY_TRINH_GIA.md` mục đầu (`bash bai.sh gia` → `python3 tools/dong-bo-tat-ca.py …`). Chỉ sửa data, khuyến mãi (không từ /bang-gia-fpt): `python3 tools/dong-bo-trang.py` (`--thu` = xem trước).
-- Quét giá fpt.vn: Mac `quet-gia/` (`tools/quet-gia.js`, `quet-triple.js`, `quet-ftel30.js`, `quet-km.js`), cách dùng `bang-gia/QUY_TRINH_GIA.md`
+- Quét giá fpt.vn: Mac `quet-gia/` (`tools/quet-gia.js`, `quet-triple.js`; soi nhanh vài phường: `bash bai.sh soi`, `quet-ftel30.js`, `quet-km.js`), cách dùng `bang-gia/QUY_TRINH_GIA.md`
 
 ## Ladypage
 `LADYPAGE.md`. Chữ ở `ladypage/<slug>.txt` → `python3 tools/lp.py` (viet, xem, xong, ghi, mo) → `modules/<slug>/` + `head/<slug>.html`. Khối: `tools/lp_khoi.py` + `templates/goi/`. Xem thử + kiểm giao diện 5 khổ màn hình cho mọi trang trong repo: `python3 tools/xem-thu.py <slug>`.

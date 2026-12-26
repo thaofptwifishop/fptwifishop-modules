@@ -7,6 +7,7 @@
 #   bash bai.sh luu <sha> <slug> [slug...]                   luu HTML bai da lam tu GitHub ve thu muc nay
 #   bash bai.sh tai <slug>                                   tai trang vao tam/<slug>.html (de bai.py nhap)
 #   bash bai.sh gia                                          tai bang gia goc + bao gia nao lech (tam/bgf.html, lfp.html, lmf.html)
+#   bash bai.sh soi "<tinh>" ["phuong, xa"] ["MA GOI, ..."] soi nhanh gia fpt.vn + link AM so voi /bang-gia-fpt, vai dong, khong can trinh duyet
 #   bash bai.sh lech [bai | slug...]                         trang, bai nao tren web cu hon repo / bi sua tay, in lenh dan (bai = chi bai tin)
 cd "$(dirname "$0")" || exit 1
 S=https://fptwifishop.vn
@@ -54,7 +55,10 @@ gia)
   mkdir -p tam
   for x in bang-gia-fpt:bgf lap-dat-fpt-play:lfp lap-mang-fpt:lmf; do curl -sf -m 60 "$S/${x%:*}?t=$RANDOM" -o "tam/${x#*:}.html" || { echo "khong mo duoc $S/${x%:*}"; exit 1; }; done
   P=$PWD/tam; kho; (cd "$T/r" && python3 -B tools/dong-bo-tat-ca.py --xem --nguon "$P/bgf.html" --play "$P/lfp.html" --lmf "$P/lmf.html"); rm -rf "$T" ;;
+soi)
+  T=$(mktemp -d); for f in soi-gia.js quet-gia.js quet-triple.js quet-gia-bo-qua.json; do lay "tools/$f" "$T/$f"; done
+  node "$T/soi-gia.js" "$@"; rm -rf "$T" ;;
 lech)
   kho; (cd "$T/r" && python3 -B tools/web-lech.py "$@"); rm -rf "$T" ;;
-*) sed -n '2,10p' "$F" ;;
+*) sed -n '2,11p' "$F" ;;
 esac

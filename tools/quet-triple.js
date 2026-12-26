@@ -20,7 +20,7 @@ const argv = process.argv.slice(2);
 const opt = k => { const i = argv.indexOf(k); return i >= 0 ? argv[i + 1] : null };
 const CHAM = +(opt('--cham') || 300), SONG = Math.max(1, Math.min(4, +(opt('--song') || 2)));
 const OUT = path.resolve('ket-qua-gia');
-fs.mkdirSync(OUT, { recursive: true });
+if (require.main === module) fs.mkdirSync(OUT, { recursive: true });
 const sl = ms => new Promise(r => setTimeout(r, ms));
 const bo = s => s.normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/đ/g, 'd').replace(/Đ/g, 'D');
 const slug = s => bo(s).toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
@@ -182,7 +182,7 @@ function baoCao(dsSlug, B) {
   return txt;
 }
 
-(async () => {
+if (require.main === module) (async () => {
   const P = (await post('/v2/location/get-location', {})).data;
   const ten = argv.filter((a, i) => a[0] !== '-' && !['--nguon', '--cham', '--song'].includes(argv[i - 1]));
   let ds = [];
@@ -198,3 +198,4 @@ function baoCao(dsSlug, B) {
   console.log('\n' + baoCao(ds, B));
   console.log('Da luu: ' + path.join(OUT, 'BAO-CAO-TRIPLE.txt'));
 })().catch(e => { console.error('LOI: ' + (e.message || e)); process.exit(1) });
+module.exports = { GOI, TEAM, post };
