@@ -3,7 +3,7 @@
 - Sửa mục/link/giao diện:
   1. Sửa `MENU` trong `templates/menu/build.py` (hoặc menu.css / menu.html / menu.js) → `python3 templates/menu/build.py` → commit + push.
   2. Mở `EditViewLight?url=` (trang chủ), nạp light-tools theo SHA → `__sel('cop1155')` → `__ghPut('cop1155','modules/menu/menu_copN.html',SHA)`.
-  3. Các trang khác còn bộ nhớ đệm → gửi lại đúng danh sách gán hiện có (đọc `.mn1StringProductID` ở `/Light1Ads/AddShareModule?adsID=1203138&categoryID=0` → POST `/Light1Ads/UpdateModuleShared`). Kiểm số mục không giảm trước khi gửi.
+  3. Dò mọi trang trong sitemap xem `data-ban` của cop1155 đã là bản mới chưa (~20 giây, 4 luồng). 26/12 lần 2: dán xong mọi trang tự có bản mới, KHÔNG cần gửi lại danh sách gán. Chỉ khi còn trang giữ bản cũ mới gửi lại đúng danh sách hiện có (đọc `.mn1StringProductID` ở `/Light1Ads/AddShareModule?adsID=1203138&categoryID=0` → POST `/Light1Ads/UpdateModuleShared`), kiểm số mục không giảm trước khi gửi.
 - Tỉnh trong mục Khu vực lấy từ `modules/trang-chu/chon-tinh_copN.html`.
 - "Tự động chia sẻ khi thêm trang mới" = BẬT (giống menu cũ). Chưa thử với trang nhân bản → nhân bản xong kiểm trang có đúng 1 menu.
 - Điện thoại: ngăn kéo để display:none đến khi mở (không tải font icon sớm); nút gọi là SVG. Trong trình sửa không đánh dấu mục đang xem (Light lưu luôn class).
@@ -20,3 +20,4 @@
 - Trang còn giá cũ + phương án: `KE_HOACH_TRANG_GIA_CU.md`.
 - ✅ 22/12 Thêm mục Internet → "Gói giá rẻ nhất" (/goi-cuoc-fpt-gia-re). Kiểm 410 trang trong sitemap: 406 có mục mới, 4 trang vốn không có menu này (ngoai-hang-anh, wifi-7-fpt-speedx, tong-dai-lap-mang-fpt-vung-tau, fcitizen). Bản cũ: localStorage `__modBak_cop1155_22_12`; danh sách gán: `__shareBak_1203138_22_12_giare`.
 - ✅ 26/12 Menu kèm `het-han.js` + `data/het-han.json`: hết `den` của đợt khuyến mãi thì tự ẩn banner, đổi chữ. Dò 383 trang: 381 có, trừ /ngoai-hang-anh, /fcitizen (không có chữ FTEL30). Thử giả ngày 01/02/2027 trên 8 trang thật: sạch. Danh sách gán 481 mục (482 cũ có 1 mục trùng). Bản cũ: localStorage `__modBak_cop1155_26_12`, `__shareBak_1203138_26_12`.
+- ✅ 26/12 Thêm mục "Gói cước" (bấm vào mở /cac-goi-mang-fpt) sau mục Internet: Gói Sky, Gói Giga, Gói Meta, Gói WiFi 7. Thanh trên giờ có 8 mục: ở 992px chỉ còn dư ~17px mỗi bên → thêm mục cấp 1 nữa thì phải bỏ bớt hoặc gom mục khác; tên dài kiểu "Xem theo gói" bị tràn. F-Game vẫn ở Internet → "Internet game thủ". Dò 383 trang: 381 có bản mới, trừ /ngoai-hang-anh, /fcitizen. Bản cũ: localStorage `__modBak_cop1155_26_12_goi`.
