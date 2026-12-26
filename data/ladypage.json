@@ -13,9 +13,9 @@
    "khoi": [
 
    ]},
-  "chinh-sach-lap-dat-bao-hanh": {"id": "", "robots": "chua tao", "sinh": "templates/chinh-sach/build.py (chu: chinh-sach/chinh-sach-lap-dat-bao-hanh.txt)", "tao": {"url": "chinh-sach-lap-dat-bao-hanh", "ten": "Lắp đặt và bảo hành", "title": "Chính sách lắp đặt, bảo trì, bảo hành thiết bị FPT", "desc": "Các bước lắp mạng FPT tại nhà, thời gian lắp, modem hỏng đổi miễn phí, camera đổi mới trong 24 tháng, phí chuyển địa điểm và cách báo hỏng.", "img": "Files/224/modem-ke-go-ky-may-tinh-bang.jpg", "head": "head/chinh-sach-lap-dat-bao-hanh.html", "khoi": ["modules/chinh-sach-lap-dat-bao-hanh/noi-dung_copN.html"]},
+  "chinh-sach-lap-dat-bao-hanh": {"id": "97549", "robots": "noindex,follow", "sinh": "templates/chinh-sach/build.py (chu: chinh-sach/chinh-sach-lap-dat-bao-hanh.txt)", "ngay": "2026-12-26", "con": ["Thao xem trang + gửi thử form", "mở index: lp.py mo chinh-sach-lap-dat-bao-hanh"],
    "khoi": [
-
+    {"file": "modules/chinh-sach-lap-dat-bao-hanh/noi-dung_copN.html", "cop": "cop1202", "id": "1227240", "vi_tri": 5}
    ]},
   "chinh-sach-thanh-toan": {"id": "97548", "robots": "noindex,follow", "sinh": "templates/chinh-sach/build.py (chu: chinh-sach/chinh-sach-thanh-toan.txt)", "ngay": "2026-12-26", "con": ["Thao xem trang + gửi thử form", "mở index: lp.py mo chinh-sach-thanh-toan"],
    "khoi": [
