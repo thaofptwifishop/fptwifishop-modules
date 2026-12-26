@@ -2,7 +2,6 @@
 # Build /lien-he: python3 tools/build-lien-he.py -> modules/lien-he/lien-he_copN.html + head/lien-he.html
 import json
 import os
-import re
 
 R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 URL = 'https://fptwifishop.vn/lien-he'

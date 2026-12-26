@@ -19,7 +19,7 @@ Phiếu 3 câu → `tao-data.py` (data từ /bang-gia-fpt + CSV tỉnh cũ) → 
 
 ## Quy tắc chốt (chính – đủ hơn ở CHI_TIET.md)
 - Schema head + FAQ: Thao duyệt sẵn → sinh xong dán luôn.
-- Giá ghi thẳng vào trang, KHÔNG tải sống từ /bang-gia-fpt; đổi giá → "đồng bộ giá <tỉnh>" (`dong-bo-gia.py` → `--ghi` → build → dán) → LUÔN chạy tiếp `bash tools/dong-bo-geo.sh` + dán cop1098 /lap-mang-fpt nếu script báo (Claude tự làm, Thao không phải nhớ). Gói không bán thì ẩn; thiếu giá → "Gọi báo giá".
+- Giá ghi thẳng vào trang, KHÔNG tải sống từ /bang-gia-fpt; đổi giá → "đồng bộ giá" 1 lệnh cho mọi trang (`bang-gia/QUY_TRINH_GIA.md` mục đầu; Claude tự làm, Thao không phải nhớ). Gói không bán thì ẩn; thiếu giá → "Gọi báo giá".
 - Phí hoà mạng 300.000đ (Wi-Fi 7: 750.000đ); hotline 0933 000 870 = "Hotline tư vấn", KHÔNG "tổng đài"; sự thật chung ở `data/chung.json`.
 - Trang tỉnh chưa chạy Ads → chữ theo SEO. Không đưa link Font Awesome vào module. Làm 1 module/lần khi sửa giao diện; không tự quyết giao diện mới.
 - Footer 34 trang tỉnh = module dùng chung cop290 (trang chủ, adsID 1192274): sửa 1 nơi ở trang chủ. /lap-mang-fpt dùng cop107 riêng → sửa thêm ở đó. Nhân bản trang KHÔNG mang footer chung → gán thêm: `__fcGan(slug,id)` nếu còn footer cũ, hoặc AddShareModule. Module riêng trước footer phải có vị trí < 13. KHÔNG bấm xoá cop290 ở trang tỉnh.
@@ -33,6 +33,6 @@ Phiếu 3 câu → `tao-data.py` (data từ /bang-gia-fpt + CSV tỉnh cũ) → 
 6. Khối "Khu vực khác" (link chéo trang tỉnh): chờ mẫu giao diện; dữ liệu sẵn `python3 tools/trang.py khu-vuc <tinh>`.
 8. Gửi thử 1 form Zalo/Gọi/Bé AI sau khi chọn phường xem mail có dòng tinhthanh.
 9. ✅ 15/12 Vũng Tàu tách N58 Sky 205k. Còn để sau: Thêm thẻ Combo Meta F1 V.VIP, Combo Giga F1 (Giga/Giga F1 lẻ đã ngưng bán – Thao 13/12, không thêm), Sky F1/F2/F3 An Tâm 7 (chưa có thẻ trên trang tỉnh).
-11. Đồng bộ giá: Sky An Tâm 7 các tỉnh giữ "Gọi báo giá" (Thao 11/12) – đừng dán m2-an-tam tỉnh khác.
+11. Đồng bộ giá: Sky An Tâm 7 các tỉnh giữ "Gọi báo giá" (Thao 11/12) – máy tự bỏ qua (`data/dong-bo-giu.json`).
 10. Quảng Ninh: dong-bo-gia báo 3 xã đổi nhóm (N56 Giga: Bình Liêu, Hoành Mô, Lục Hồn) – data trang tỉnh chưa theo.
 12. (Thao: để sau, 15/12) Gom banner chung: cop566 Cà Mau (adsID 1194369) đã gán An Giang; còn 32 tỉnh → gán + sao lưu + xoá banner cũ từng trang. Sau đó mới tới 9 module giống hệt còn lại (Bé AI, popup làm sau cùng). Chi tiết: NHAT_KY 15/12. Trong lúc chờ: đổi banner phải sửa cop566 + 32 trang riêng.

@@ -4,9 +4,13 @@ Thao gửi giá / ảnh / cấu hình (chat / ảnh / Excel / câu ngắn) → C
 Chỉ đổi đúng ô được gọi – phần Thao sửa tay giữ nguyên.
 
 ## ⚠️ SAU MỖI LẦN `__bgfSave()` (Claude TỰ làm, không chờ Thao nhắc)
-Giá trên /bang-gia-fpt đổi → 3 nơi phải theo: trang tỉnh, bài tin tức, VÀ /lap-mang-fpt (giá theo vị trí khách Ads mọi tỉnh).
-→ chạy "đồng bộ giá" (`tools/dong-bo-tat-ca.py`, đã gồm bước 3) hoặc tối thiểu `bash tools/dong-bo-geo.sh` → dán cop1098 theo lệnh `__dang` script in ra.
-Kết thúc buổi đổi giá: báo Thao đủ 3 mục "trang tỉnh / tin tức / /lap-mang-fpt" đã dán hay "không đổi".
+Giá trên /bang-gia-fpt đổi → mọi trang có giá phải theo: 34 trang tỉnh, /lap-mang-fpt (trang chạy Ads), bảng giá chung, 4 trang gói, Wi-Fi 7, /dang-ky-online, /bao-gia-internet-fpt, khuyến mãi, trang chủ, bài tin tức. 1 lệnh lo hết:
+1. Mac: `bash bai.sh gia` (6 giây) → tải `tam/bgf.html`, `lfp.html`, `lmf.html`, in tỉnh nào lệch. "KHÔNG LỆCH" → dừng.
+2. Đưa 3 file vào phiên làm việc → `python3 tools/dong-bo-tat-ca.py --nguon bgf.html --play lfp.html --lmf lmf.html` (~15 giây, repo phải sạch): ghi data, sinh lại mọi trang + bài, đẩy 1 lần, in lệnh dán. Trang chỉ đổi code thì báo riêng, không phải dán.
+3. Tab `EditViewLight?url=thu-repo`: chạy `__dangNhieu(…)` in sẵn, lặp `__dangCho()` tới khi `xong:true`; có `__headNhieu` thì chạy tiếp. Tab ManageProduct?type=blog: `__baiDanNhieu(…)`.
+4. Mac: `bash bai.sh lech` → còn dòng CU là chưa dán, LA là ai đó sửa tay trên web (đọc trước khi đè).
+Ô giá Thao muốn giữ khác bảng giá: `data/dong-bo-giu.json` (`tinh`), khối khoan dán (`khoi`), bài không dán (`bai`).
+Kết thúc: báo Thao trang nào đã dán, nơi nào "không đổi", nhắc kiểm giá trên mẫu quảng cáo.
 
 ## Nạp công cụ (mỗi lần mở trình sửa)
 c=await (await fetch('https://raw.githubusercontent.com/thaofptwifishop/fptwifishop-modules/<SHA>/tools/light-tools.js')).text(); localStorage.setItem('__lt',c); eval(c)

@@ -1,13 +1,13 @@
 #!/usr/bin/env python3
 # /goi-cuoc-fpt-gia-re: python3 tools/build-gia-re.py -> modules/goi-cuoc-fpt-gia-re/{dau-trang (cop76),noi-dung (cop75)}_copN.html
 # "tu ..." = lowest price over every province file, so rerun after each price sync. CSS comes from the backup copies.
-import glob, html, json, re
+import glob, json, re
 S = 'https://fptwifishop.vn'
 C = json.load(open('data/chung.json'))
 G = {}
 for f in glob.glob('data/tinh-*.json'):
     for n in json.load(open(f))['nhom'].values():
-        if n['gia'].get('SKY') and n['gia']['SKY'] < 195000: continue  # Thao 22/12/2026: vai noi 190.000d nhung trang chung ghi tu 195.000d
+        if n['gia'].get('SKY') and n['gia']['SKY'] < C['gia_san']['SKY']: continue
         for k, v in n['gia'].items():
             if v:
                 G[k] = min(v, G.get(k, v))

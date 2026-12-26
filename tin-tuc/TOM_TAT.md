@@ -1,4 +1,4 @@
-# TIN TỨC fptwifishop.vn – tóm tắt (cập nhật 25/12/2026)
+# TIN TỨC fptwifishop.vn – tóm tắt (cập nhật 26/12/2026)
 
 ---- COPY VÀO CHAT MỚI ----
 kết nối repo, đọc tin-tuc/QUY_TAC.md, chọn bài cũ viết lại hôm nay
@@ -11,23 +11,18 @@ Gắn thư mục Mac: "viet bai tin tuc". Không đọc lại chat cũ, không �
 - `danh-sach.json` tiêu đề, trạng thái từng bài · `can-index.csv` + Google Sheet index (id 12oCRWRv9R9LMg-X6suxZ9jYgbRbo_DFvrvf-qpl_d78): mỗi lần đăng/sửa thêm dòng ở cả 2, Thao ghi ngày đã index
 - `trang-con-box-f1.md` tra trước khi sửa bài; sửa xong xoá dòng
 - Sự thật Thao đã chốt: `data/chung.json` (`su_that_bai_viet`, `khach_dang_dung`, `xem_tren_tivi`…). Điểm giao dịch: `data/phong-giao-dich.json`, thẻ `{PHONG_GIAO_DICH:all}`
-- Đổi giá: `dong-bo-tat-ca.py` (QUY_TAC_THEM mục Đổi giá). /goi-cuoc-fpt-gia-re sinh bằng `tools/build-gia-re.py`
+- Đổi giá: `dong-bo-tat-ca.py` (QUY_TAC_THEM mục Đổi giá). /goi-cuoc-fpt-gia-re sinh bằng `tools/build-gia-re.py`. Trang landing (trang gói, trang theo chủ đề): `LADYPAGE.md`
 
 ## Mục tiêu
 - 10.000 nhấp/tháng từ Google tự nhiên, không backlink (Thao 18/12). Mỗi ngày 2–3 bài cũ, Claude đề xuất, Thao chọn, gửi dàn ý trước khi viết.
 - Chọn bài: `bash bai.sh cu 1` → `gsc_chon_bai` (1 bảng theo hiển thị); thêm `gsc_co_hoi`, `gsc_tut` khi cần. Bài 0 hiển thị → xét gộp 301.
 - Đề tài mới: cụm từ bot 247 Thao gửi hằng ngày, truy vấn khách cũ bị phủ định ở Ads.
 
-## Đã viết lại, CHỜ so Search Console trước/sau (`gsc_so_sanh`), đừng sửa lại trước ngày này
-- 07/01/2027 (mốc 17/12): phi-lap-dat-mang-fpt, chi-phi-lap-dat-internet-wifi-la-bao-nhieu, lap-mang-fpt-binh-duong-co-mat-phi-gi-khong, wifi-fpt-bat-dang-nhap, goi-an-tam-fpt-camera, chuyen-dia-diem-mang-fpt. Tụt rõ → bổ sung ý thiếu hoặc khôi phục (NHAT_KY)
-- 08/01 (mốc 18/12): cach-tra-cuu-ma-khach-hang-fpt (đang tụt từ trước khi sửa, xem kỹ)
-- 12/01 (mốc 21–22/12): sua-loi-mang-fpt-cham-…, nen-lap-mang-internet-nao-…, huong-dan-sua-loi-mang-fpt-…, doi-mat-khau-wifi-fpt, huong-dan-do-speedtest-…, Kiem-tra-mang-Fpt, camera-fpt-offline-…, huong-dan-xem-ngoai-hang-anh, xem-ngoai-hang-anh-tren-k-plus, xem-ngoai-hang-anh-tren-dien-thoai, tong-dai-fpt-thu-dau-mot-…, cach-tach-song-wifi-…, goi-cuoc-fpt-gia-re, cac-goi-mang-fpt
-- 13/01 (mốc 23/12): kiem-tra-ha-tang-fpt-chung-cu, 2 bài điểm giao dịch
-- 14/01 (mốc 24/12): goi-fpt-wifi-6 (gộp 3 bài), so-sanh-wifi-7-va-wifi-6-fpt (trước đó chưa index), bảo trì Hi FPT, đèn modem, Hi FPT là gì, đóng tiền mạng FPT, tra cứu hóa đơn FPT, xem Ngoại hạng Anh trên tivi, meta-fpt, hủy mạng FPT, tổng đài Dĩ An, WiFi quán cafe, WiFi thẻ/phòng trọ, ẩn WiFi FPT, app FPT Life, gói Ngoại hạng Anh FPT, goi-sky-fpt (từ 24/12 là landing), chon-goi-sky-f1-f2-f3-theo-so-tang, xem Ngoại hạng Anh Vũng Tàu, Hi FPT trên Zalo, lắp mạng FPT Vũng Tàu, combo-internet-truyen-hinh-fpt-play-2025-…
-- 15/01 (mốc 25/12): modem-fpt-g97rg6m (bài mới, id 456851), mo-port-modem-fpt (bài mới, id 456852)
+## Đã viết lại, CHỜ so Search Console trước/sau
+`python3 tools/bai.py hen` → ngày nào so bài nào (tự tính 21 ngày từ `can-index.csv`), tới hạn thì in sẵn lệnh `gsc_so_sanh`. Chưa tới hạn đừng sửa lại (`bai.py y` cũng báo). Tụt rõ → bổ sung ý thiếu hoặc khôi phục (NHAT_KY).
+- cach-tra-cuu-ma-khach-hang-fpt (08/01): đang tụt từ trước khi sửa, xem kỹ. so-sanh-wifi-7-va-wifi-6-fpt (14/01): trước khi sửa chưa index.
 
 ## Làm tiếp
-- Trang gói Sky dạng landing đã xong 24/12 (`CONG_CU_LIGHT.md` mục "Trang gói cước dạng landing"). Đủ 4 gói Sky, Meta, F-Game, Giga (/giga-fpt).
 - /lap-mang-fpt-cho-sinh-vien-2026-goi-re-tu-195kthang gần trùng bài WiFi thẻ/phòng trọ → xem số liệu rồi đề xuất giữ hay gộp
 - Sau 12/01: xét gộp /vi-sao-speedtest-sai-… vào bài đo speedtest
 - Dự bị viết lại: /wifi-manh-nhung-tiktoknetflix-van-lag-…

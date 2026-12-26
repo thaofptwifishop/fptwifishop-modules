@@ -34,14 +34,14 @@ Giá tự đổi theo khu vực: /lap-mang-fpt (cop1098), 34 trang tỉnh. Các 
    - Sau 31/01/2027: đầu trang + giá giảm tự đổi; sửa tay hỏi đáp (m4), title, mô tả.
    - Còn thiếu: ảnh đầu trang, og:image, nút nổi gọi/Zalo. CHỜ THAO gửi thử form.
 3. ✅ 15/12 Bảng giá chung = 1 module dùng chung cop59 (adsID 1091341, gốc ở /internet-wifi-ca-nhan, vị trí 4), gán cho internet-wifi-cho-game-thu, dang-ky-lap-mang-fpt, goi-cuoc-fpt-gia-re. Chọn 34 tỉnh + phường/xã, có FTEL30; mỗi trang mở sẵn nhóm gói riêng (`VIEW` trong build.py).
-   - Mã: `templates/gia-chung/` → `modules/gia-chung/bang-gia_copN.html`; danh sách phường tải từ `data/phuong/<tinh>.json` (ghim `data/phuong.sha`). Đổi giá: `tools/dong-bo-geo.sh` tự chạy `tools/gia-chung.sh` → dán 1 lần cop59 ở /internet-wifi-ca-nhan, 4 trang cùng đổi.
+   - Mã: `templates/gia-chung/` → `modules/gia-chung/bang-gia_copN.html`; danh sách phường tải từ `data/phuong/<tinh>.json` (ghim `data/phuong.sha`). Đổi giá: `tools/dong-bo-tat-ca.py` tự sinh → dán 1 lần cop59 ở /internet-wifi-ca-nhan, 4 trang cùng đổi.
    - ⚠️ ĐỪNG XOÁ cop59 ở /internet-wifi-ca-nhan (bản gốc).
    - Gợi ý gói, hỏi đáp, đầu trang game thủ, mô tả: đổi sang "từ …" (mức thấp nhất 34 tỉnh). F-Game F1 bỏ (không tỉnh nào bán) → thay bằng Meta F1. goi-cuoc-fpt-gia-re: 10/2026 → 12/2026, bài vẫn ghi giá Bình Dương (khớp N12).
    - Bảng cũ cop67 (game thủ), cop20 (dang-ky) đã xoá 15/12 (Thao duyệt). Sao lưu 4 trang: Mac `viet bai tin tuc/tam/bang-gia-chung-cu-15-12/`.
    - ✅ 15/12 Dán lại m1-bang-gia đủ 34 trang tỉnh: FTEL30 hiện cả vùng tỉnh cũ (N19B…), tìm được phường có số ("Hà Giang 1"). Sao lưu: Mac `tam/trang-tinh-cu-15-12/`.
    - ✅ 15/12 /lap-mang-fpt cop1098 dán lại: khách Ads ngoài TP.HCM có giá FTEL30. Sky Vũng Tàu theo /bang-gia-fpt: nhóm N58 (9 phường) 205k, còn lại 195k – đã dán trang TP.HCM (m1–m6, m3 SEO, head), cop59, cop1098. Sao lưu: Mac `tam/vung-tau-cu-15-12/`.
-   - ⚠️ TP.HCM: ĐỪNG chạy cả `tinh.py ho-chi-minh` rồi dán: build ra khác bản đang chạy ở m2 (Sky An Tâm 205→230k) và m5 (Combo SpeedX1 369/399k → Gọi báo giá), CHỜ THAO chọn. Sky F2 305k ở N58/N59 có trên /bang-gia-fpt nhưng chưa hiện trên trang tỉnh: Thao tự xử lý sau (15/12), đừng hỏi lại.
+   - ⚠️ TP.HCM: m2 (Sky An Tâm 205→230k) và m5 (Combo SpeedX1 369/399k → Gọi báo giá) CHỜ THAO chọn; từ 26/12 máy tự giữ, không in lệnh dán 2 khối này (`data/dong-bo-giu.json`). Sky F2 305k ở N58/N59 có trên /bang-gia-fpt nhưng chưa hiện trên trang tỉnh: Thao tự xử lý sau (15/12), đừng hỏi lại.
    - CHỜ THAO: gửi thử 1 form ở bảng giá mới.
 4. KẾ TIẾP – chuyển hướng 7 trang nhóm 1 + gỡ sitemap (xem số liệu Google từng trang trước).
-5. ✅ 22/12 wifi-7-fpt-speedx làm lại (CONG_CU_LIGHT.md mục cùng tên); ✅ 21/12 gioi-thieu.
+5. ✅ 22/12 wifi-7-fpt-speedx làm lại (TRANG_RIENG.md mục cùng tên); ✅ 21/12 gioi-thieu.
 - fcitizen: Thao xác nhận giá đúng 15/12, không sửa.

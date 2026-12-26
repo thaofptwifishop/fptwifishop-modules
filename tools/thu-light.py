@@ -35,6 +35,7 @@ class May:
 
     def __init__(s):
         s.trang, s.gan, s.sm, s.ghi, s.hong, s.dem, s.chuyen = {}, {MENU: '', FOOT: ''}, {811: ',', 863: ','}, [], {}, 500, {}
+        s.file, s.khong_anh = {}, set()
         for i in range(60):
             s.sm[811] += 'blog-%d,' % i
             s.sm[863] += 'blog-%d,' % i
@@ -76,6 +77,8 @@ document.querySelector('.mn1LabelCreateNew').onclick=function(){mo(null)};
         ok = lambda b, t='text/html; charset=utf-8', c=200: route.fulfill(status=c, content_type=t, body=b, headers={'access-control-allow-origin': '*'})
         if u.netloc == 'raw.githubusercontent.com':
             f = p.split('/', 4)[4]
+            if f in s.file:
+                return ok(s.file[f], 'text/plain; charset=utf-8')
             return ok(rd(f), 'text/plain; charset=utf-8') if os.path.exists(os.path.join(R, f)) else ok('404', c=404)
         if u.netloc != 'fptwifishop.vn':
             return route.abort()
@@ -134,17 +137,21 @@ document.querySelector('.mn1LabelCreateNew').onclick=function(){mo(null)};
                 s.moi(k, **v)
             return ok('1')
         if p.startswith('/Files/'):
-            return ok('x', 'image/jpeg')
+            return ok('x', 'image/jpeg', 404 if p.split('/')[-1] in s.khong_anh else 200)
         k = p.strip('/')
+        if k in s.chuyen:
+            return route.fulfill(status=301, headers={'location': G + '/' + s.chuyen[k], 'access-control-allow-origin': '*'})
         return ok(s.html(k)) if k in s.trang else ok('404', c=404)
 
 
-def chay(may, url, js, tham=None):
-    """open one admin tab, load light-tools, run js (async function body) and return its value"""
+def chay(may, url, js, tham=None, them=()):
+    """open one admin tab, load light-tools (+ them), run js (async function body) and return its value"""
     pg = CTX.new_page()
     pg.on('pageerror', lambda e: print('  [pageerror]', str(e)[:160]))
     pg.goto(G + url)
     pg.evaluate("async()=>{window.__nghi=300;(0,eval)(await (await fetch('https://raw.githubusercontent.com/x/y/%s/tools/light-tools.js')).text())}" % SHA)
+    for x in them:
+        pg.evaluate("async()=>{(0,eval)(await (await fetch('https://raw.githubusercontent.com/x/y/%s/tools/%s.js')).text())}" % (SHA, x))
     r = pg.evaluate('async(T)=>{%s}' % js, tham)
     pg.close()
     return r
@@ -176,10 +183,55 @@ def thu_dan(m):
     h = m.html('lap-mang-fpt-ca-mau')
     dung('gia moi da len trang, khoi ve bang JS khong bi bao sai', '185.000' not in h and 'copN' not in h and '195000' in m.html('dang-ky-online'))
     r = chay(m, '/EditViewLight?url=lap-mang-fpt-ca-mau', "document.querySelector('.ws1LightMainFrame').contentWindow;await new Promise(z=>setTimeout(z,600));return await __dang(T,'%s')" % SHA, [f1, f2])
-    dung('dang 1 trang van chay nhu cu', r[-1].get('allLive'), r)
+    dung('dang 1 trang, dan lai y het khoi cu van nhan ra', r[-1].get('allLive') is True, r)
+    r = chay(m, '/EditViewLight?url=dang-ky-online', "await new Promise(z=>setTimeout(z,600));return await __dang([['%s','cop13']],'%s')" % (f3, SHA))
+    dung('dan lai y het khoi ve bang JS', r[-1].get('allLive') is True and 'data-ban="' in m.html('dang-ky-online'), r)
     r = chay(m, '/EditViewLight?url=thu-repo', "return await __headNhieu(T,'%s')" % SHA, [['lap-mang-fpt-ca-mau', 'head/lap-mang-fpt-ca-mau.html']])
     dung('headNhieu ghi schema moi', r.get('xong') and rd('head/lap-mang-fpt-ca-mau.html') == m.trang['lap-mang-fpt-ca-mau']['head'], r)
     m.trang['dang-ky-online']['head'] = '<script>1</script>'
+
+
+LPC = "let r;do{r=await __lp.cho()}while(r.tiep);return r;"
+
+
+def thu_ladypage(m):
+    goc = json.loads(rd('data/ladypage.json'))['trang']['goi-sky-fpt']
+    fs = [k['file'] for k in goc['khoi']]
+    ke = lambda n=5, slug='trang-thu': {'url': slug, 'ten': 'Trang thử', 'title': 'Trang thử tạo bằng công cụ', 'desc': 'Mô tả "trang" thử & kiểm', 'img': 'Files/224/anh.jpg', 'head': 'head/goi-sky-fpt.html', 'khoi': fs[:n]}
+    dat = lambda **k: m.file.__setitem__('data/ladypage.json', json.dumps({'trang': k}))
+    tao = lambda slug: chay(m, '/EditViewLight?url=thu-repo', "const g=await __lp.tao('%s','%s');if(g.err)return g;%s" % (slug, SHA, LPC), them=['lp'])
+    m.moi('thu-repo', [('cop1', '<div class="x">x</div>')])
+    dat(**{'trang-thu': {'id': '', 'khoi': [], 'tao': ke(4)}})
+    m.khong_anh.add('anh.jpg')
+    r = tao('trang-thu')
+    dung('chua co anh dai dien: dung, khong ghi gi', 'chua co anh' in r.get('err', '') and not m.ghi, (r, m.ghi))
+    m.khong_anh.clear()
+    m.chuyen['trang-thu'] = 'thu-repo'
+    r = tao('trang-thu')
+    dung('dia chi dang 301: dung, khong ghi gi', '301' in r.get('err', '') and not m.ghi, (r, m.ghi))
+    m.chuyen.clear()
+    m.moi('bai-cu', title='Bài cũ')
+    dat(**{'bai-cu': {'id': '', 'khoi': [], 'tao': ke(4, 'bai-cu')}})
+    r = tao('bai-cu')
+    dung('dia chi cua trang khac: dung, khong ghi gi', 'da co trang' in r.get('err', '') and not m.ghi, (r, m.ghi))
+    dat(**{'trang-thu': {'id': '', 'khoi': [], 'tao': ke(4)}})
+    gan0, m.hong['trang-thu'] = dict(m.gan), []
+    r = tao('trang-thu')
+    t = m.trang.get('trang-thu') or {}
+    dung('tao trang moi', r.get('xong') and t and [k['file'] for k in r['khoi']] == fs[:4] and r['id'] == t['id'], r)
+    if not r.get('xong'):
+        return
+    dung('trang moi: noindex, title, mo ta, schema, menu, footer', (t['robots'], t['title'], t['des'], t['head']) == ('noindex,follow', 'Trang thử tạo bằng công cụ', 'Mô tả "trang" thử & kiểm', rd('head/goi-sky-fpt.html')) and all(',landing-%s,' % t['id'] in m.gan[k] and m.gan[k].startswith(gan0[k]) for k in m.gan))
+    thu = sorted(t['mods'], key=lambda x: x[3])
+    dung('trang moi: dung thu tu, du code', [x[1] for x in thu] == [k['cop'] for k in r['khoi']] and all('gsk' in x[2] or 'tgoi' in x[2] for x in thu) and [x[3] for x in thu] == [5, 6, 7, 8], [x[1:2] + x[3:] for x in thu])
+    dat(**{'trang-thu': {'id': r['id'], 'khoi': r['khoi'], 'tao': ke(5)}})
+    n = len(m.trang)
+    r2 = tao('trang-thu')
+    dung('them 1 khoi vao trang da co: khong tao trang moi, giu khoi cu', r2.get('xong') and len(m.trang) == n and len(r2['khoi']) == 5 and [k['cop'] for k in r2['khoi']][:4] == [k['cop'] for k in r['khoi']], r2)
+    dat(**{'trang-thu': {'id': r['id'], 'khoi': r2.get('khoi', [])}})
+    sm = m.sm[811]
+    r3 = chay(m, '/EditViewLight?url=thu-repo', "return await __lp.mo('trang-thu','%s')" % SHA, them=['lp'])
+    dung('mo index + sitemap', r3.get('xong') and m.trang['trang-thu']['robots'] == 'index,follow' and m.sm[811] == sm + 'landing-%s,' % r['id'], r3)
 
 
 def main():

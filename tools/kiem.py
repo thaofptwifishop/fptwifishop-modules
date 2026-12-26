@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 # Check the whole repo before a push (GitHub Actions runs it too): python3 tools/kiem.py [nhanh]
-#   syntax of every tool, JSON files, lint of modules/head, tests of the compact article syntax, every article builds,
+#   syntax of every tool, JSON files, lint of modules/head, tests of the compact article syntax, every article and ladypage builds,
+#   same payment rule everywhere, guides name only files that exist,
 #   every page rebuilt in a throwaway copy = the files in modules/ and head/ (skipped with "nhanh").
 # Prints only what is wrong. Nothing in the repo is changed.
 import ast
@@ -83,13 +84,60 @@ def bai():
     return ra
 
 
+def ladypage():
+    """every ladypage/<slug>.txt still reads and builds; registry and files agree"""
+    L = importlib.import_module('lp_khoi')
+    so = json.load(open('data/ladypage.json', encoding='utf-8'))['trang']
+    ra = []
+    for p in sorted(glob.glob('ladypage/*.txt')):
+        s = os.path.basename(p)[:-4]
+        try:
+            T = L.Trang(open(p, encoding='utf-8').read(), ghi=False)
+            T.dung()
+        except (ValueError, KeyError) as e:
+            ra.append('%s: %s' % (p, e))
+            continue
+        if T.slug != s:
+            ra.append('%s: url /%s khac ten file' % (p, T.slug))
+        if s not in so:
+            ra.append('%s: chua co trong data/ladypage.json (lp.py xong)' % p)
+    return ra + ['data/ladypage.json /%s: khong con file %s' % (s, k['file']) for s, t in so.items() for k in t['khoi'] if not os.path.exists(k['file'])]
+
+
+def tai_lieu():
+    """guides that name a tool or data file which is gone"""
+    ra = []
+    for f in ['README.md', 'BAT_DAU.md', 'CLAUDE.md', 'LADYPAGE.md', 'CONG_CU_LIGHT.md', 'bang-gia/QUY_TRINH_GIA.md', 'tin-tuc/ANH_LIGHT.md'] + glob.glob('tin-tuc/QUY_TAC*.md') + glob.glob('*/TOM_TAT.md') + glob.glob('templates/*/TOM_TAT.md') + glob.glob('templates/tinh/HOI_TINH.md'):
+        if os.path.exists(f):
+            for x in sorted(set(re.findall(r'(?<![\w/])(?:tools|templates|data|head|modules|ladypage|bang-gia|tin-tuc)/[\w./-]+\.(?:json|py|js|sha|sh|md|html|css|txt|csv)(?![\w*])', open(f, encoding='utf-8').read()))):
+                if not os.path.exists(x):
+                    ra.append('%s nhac %s: file khong con' % (f, x))
+    return ra
+
+
+def luat_tra():
+    """ways to pay per package: the rule stands in 3 scripts and in lp_khoi.luat -> must say the same"""
+    L = importlib.import_module('lp_khoi')
+    ma = [g['ma'] for g in L.GOI]
+    ra, dung = [], [L.Trang.luat(m)[1] for m in ma]
+    for f in ('templates/dang-ky-online/dko.js', 'templates/bao-gia/bgo.js', 'templates/goi/tinh-gia.js'):
+        m = re.search(r'function payOf\(\w+\) \{.*\}', open(f, encoding='utf-8').read())
+        if not m:
+            ra.append(f + ': khong tim thay ham payOf')
+            continue
+        c, o = run('node', '-e', m.group(0) + ';console.log(JSON.stringify(%s.map(payOf)))' % json.dumps(ma))
+        co = [[int(x[1:]) if x != 'sau' else 0 for x in l] for l in json.loads(o)] if not c else o
+        ra += ['%s: %s tra %s, lp_khoi.luat ghi %s' % (f, m_, a, b) for m_, a, b in zip(ma, co, dung) if a != b]
+    return ra
+
+
 def sinh_lai():
     """run every page builder in a copy and compare modules/ + head/"""
     from ngay import loai
     TR = importlib.import_module('dong-bo-trang')
     T = tempfile.mkdtemp()
     try:
-        run('bash', '-c', 'cp -r data head modules templates tools tin-tuc backup anh %s/ 2>/dev/null; cd %s && git init -q' % (T, T))
+        run('bash', '-c', 'cp -r data head modules templates tools tin-tuc ladypage backup anh %s/ 2>/dev/null; cd %s && git init -q' % (T, T))
         ra = []
         tinh = [p[len('data/tinh-'):-5] for p in sorted(glob.glob('data/tinh-*.json'))]
         with cf.ThreadPoolExecutor(4) as ex:
@@ -122,6 +170,9 @@ def main():
     bao('bai tin tuc', bai())
     c, o = run('node', 'tools/check-chung.js', 'modules')
     bao('su that chung (modules)', [l for l in o.split('\n') if re.match(r'\s*(LỖI|LOI|LECH)', l)])
+    bao('ladypage', ladypage())
+    bao('luat tra truoc/tra sau', luat_tra())
+    bao('tai lieu', tai_lieu())
     if 'nhanh' not in sys.argv:
         bao('sinh lai moi trang', sinh_lai())
     print('=> ' + ('DAT' if not LOI else '%d LOI' % len(LOI)))

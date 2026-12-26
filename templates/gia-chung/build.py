@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # Shared price table (all 34 provinces, province + ward picker, FTEL30) for pages without their own province.
-#   python3 templates/gia-chung/build.py --phuong  -> data/phuong/<tinh>.json (tools/gia-chung.sh commits + pins data/phuong.sha)
+#   python3 templates/gia-chung/build.py --phuong  -> data/phuong/<tinh>.json (tools/dong-bo-trang.py commits + pins data/phuong.sha)
 #   python3 templates/gia-chung/build.py           -> modules/gia-chung/bang-gia_copN.html
 # Cards, CSS, form = templates/tinh (cards.json, lmt.css, lmt.js, build.py); prices = data/tinh-*.json.
 import glob, json, os, re, sys, unicodedata

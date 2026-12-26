@@ -2,7 +2,7 @@
 # After ANY change of price / ward group / promotion in data/: rebuild every page that reads it, 1 commit, 1 push, 1 paste command.
 #   python3 tools/dong-bo-trang.py          (dong-bo-tat-ca.py calls it by itself)
 #   python3 tools/dong-bo-trang.py --thu    only report, put every file back
-# Pages: shared price table, /dang-ky-online, /bao-gia-internet-fpt, /lap-mang-fpt, 4 package pages, Wi-Fi 7, /goi-cuoc-fpt-gia-re, promo page, home promo block.
+# Pages: shared price table, /dang-ky-online, /bao-gia-internet-fpt, /lap-mang-fpt, every ladypage/<slug>.txt, Wi-Fi 7, /goi-cuoc-fpt-gia-re, promo page, home promo block.
 # Only pages whose TEXT or PRICE changed are listed for pasting; a change of script/CSS alone is reported apart (paste it with the next real change).
 import collections
 import hashlib
@@ -28,7 +28,7 @@ LAM = [
     ['templates/tinh/build_wifi7.py', HCM, '--lmf'],
     ['templates/tinh/build_antam.py', HCM, '--cfg', 'triple-lmf.json'],
     ['tools/build-lmf-geo.py'],
-    ['tools/build-goi.py', 'sky'], ['tools/build-goi.py', 'meta'], ['tools/build-goi.py', 'fgame'], ['tools/build-goi.py', 'giga'],
+    ['tools/lp.py', 'sinh'],
     ['tools/build-gia-re.py'],
     ['tools/build-wifi7.py'],
     ['templates/khuyen-mai/build.py'],
@@ -61,6 +61,7 @@ def doi():
 def gom(ra):
     """{file: loai} -> [[slug, [file | [file, cop]]]] to paste, [[slug, file]] heads, [files] script only"""
     dan, dau, code, km = collections.OrderedDict(), [], [], []
+    cop = {k['file']: k['cop'] for t in json.load(open('data/ladypage.json', encoding='utf-8'))['trang'].values() for k in t['khoi']}
     for f, k in sorted(ra.items()):
         p = f.split('/')
         if f in GIU['khoi']:
@@ -74,7 +75,7 @@ def gom(ra):
             km.append(f)
         else:
             m = re.match(r'(cop\d+)_copN\.html$', p[-1])
-            dan.setdefault(TRANG.get(p[1], p[1]), []).append([f, m.group(1)] if m else f)
+            dan.setdefault(TRANG.get(p[1], p[1]), []).append([f, m.group(1)] if m else [f, cop[f]] if f in cop else f)
     return [[s, x] for s, x in dan.items()], dau, code, km
 
 

@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 # Viet / sua bai tin tuc it token. Cu phap chu gon: dau file tools/gon.py + muc "Chu gon" trong tin-tuc/QUY_TAC.md.
 #   bai.py y "<tu khoa>"            trung chu de + link noi bo goi y + su that Thao da chot ve chu de do (truoc khi lap dan y)
-#   bai.py hen                      bai nao den han so Search Console truoc/sau (21 ngay sau khi dang/sua lon)
+#   bai.py hen [het]                bai nao den han so Search Console truoc/sau (21 ngay sau khi dang/sua lon); het = in ten ca bai chua toi han
 #   bai.py gsc <slug|"tu khoa">     buoc 00: dia chi Search Console + JS doc bang (khong luu so lieu vao repo)
 #   bai.py gsc-so <slug> < ket-qua  cum khach dang tim ma bai (nguon) con thieu trong tieu de/H2/H3
 #   bai.py soat <slug> < ghi-chu    TU SOAT truoc khi dang: tu khoa, goi thieu gia, cau mo ho, anh, diem hon bai top (mau ghi chu: dau file tools/soat.py)
@@ -127,7 +127,7 @@ def viet(txt):
         sys.exit('slug chi gom chu khong dau, so, -')
     slug = tim(url)
     try:
-        body = gon.compile_(than)
+        body = gon.danh_so(gon.compile_(than))
     except ValueError as e:
         sys.exit('KHONG GHI GI, sua cac dong sau (dong 1 = dong dau than bai):\n  ' + str(e).replace('\n', '\n  '))
     style = re.match(r'<style>.*?</style>', doc('tin-tuc/khung.html'), re.S).group(0)
@@ -414,7 +414,7 @@ def lich():
     return ra
 
 
-def hen():
+def hen(het=False):
     hom = datetime.datetime.now(ngay.VN).date()
     con = {e['url'] for e in json.load(open('data/trang.json', encoding='utf-8'))} | {x['url'] for x in ds()}
     moc = {}
@@ -424,7 +424,7 @@ def hen():
     for n in sorted(moc):
         den = n + datetime.timedelta(days=HEN)
         if den > hom:
-            print('%s: con %d ngay — %s' % (den.strftime('%d/%m'), (den - hom).days, ', '.join(sorted(moc[n]))))
+            print('%s: con %d ngay — %s' % (den.strftime('%d/%m'), (den - hom).days, ', '.join(sorted(moc[n])) if het or (den - hom).days <= 7 else '%d bai (hen het = in ten)' % len(moc[n])))
         elif (hom - den).days <= 30:
             print('DEN HAN  gsc_so_sanh(urls=%s, ngay_moc="%s")' % (json.dumps(sorted(moc[n])), n.isoformat()))
 
@@ -468,8 +468,8 @@ def main(a):
     c, n = (a[0] if a else ''), len(a)
     if c == 'y' and n == 2:
         y(a[1])
-    elif c == 'hen' and n == 1:
-        hen()
+    elif c == 'hen' and n <= 2:
+        hen(n == 2)
     elif c in ('gsc', 'gsc-so') and n == 2:
         sys.stdout.flush()
         x = a[1] if c == 'gsc' else tim(a[1])

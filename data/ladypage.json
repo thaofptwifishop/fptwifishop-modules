@@ -1,0 +1,117 @@
+{
+ "_doc": "Trang landing trên Light: id trang, khối (file trong repo, cop, data-id, vị trí). lp.py ghi tự cập nhật. Trang tỉnh không ghi ở đây (trang-tinh.py tự dò). \"con\" = việc còn lại, \"cho_dan\" = file đã sửa trong repo, chưa dán.",
+ "trang": {
+  "bao-gia-internet-fpt": {"id": "96678", "robots": "index,follow", "sinh": "tools/build-bao-gia.py",
+   "khoi": [
+    {"file": "modules/bao-gia-internet-fpt/tao-bao-gia_copN.html", "cop": "cop1176", "id": "1220167", "vi_tri": 1}
+   ]},
+  "cam-on-ctv": {"id": "95902", "robots": "noindex,follow", "sinh": "tools/build-cam-on.py",
+   "khoi": [
+    {"file": "modules/cam-on-ctv/cam-on_copN.html", "cop": "cop1163", "id": "1204789", "vi_tri": 1}
+   ]},
+  "cong-tac-vien": {"id": "84200", "robots": "index,follow", "sinh": "tools/build-ctv-head.py (chi head)",
+   "khoi": [
+    {"file": "modules/cong-tac-vien/form_copN.html", "cop": "cop10", "id": "1076594", "vi_tri": 7}
+   ]},
+  "dang-ky-online": {"id": "96569", "robots": "noindex,follow", "sinh": "tools/build-dang-ky-online.py",
+   "khoi": [
+    {"file": "modules/dang-ky-online/tinh-chi-phi_copN.html", "cop": "cop1175", "id": "1215230", "vi_tri": 1}
+   ]},
+  "f-game-fpt": {"id": "97420", "robots": "index,follow", "ngay": "2026-12-24", "tieu_de": ["Gói F-Game FPT: giá theo khu vực, Internet cho game thủ", "Gói F-Game FPT tải xuống tới 1 Gbps, có sẵn Ultra Fast hỗ trợ hơn 50 game, giá từ 225.000đ/tháng. So với Sky, Meta và tính giá theo phường của bạn."],
+   "khoi": [
+    {"file": "modules/f-game-fpt/dau-trang_copN.html", "cop": "cop1190", "id": "1226820", "vi_tri": 5},
+    {"file": "modules/f-game-fpt/tinh-gia_copN.html", "cop": "cop1191", "id": "1226821", "vi_tri": 6},
+    {"file": "modules/f-game-fpt/so-sanh_copN.html", "cop": "cop1192", "id": "1226822", "vi_tri": 7},
+    {"file": "modules/f-game-fpt/ai-chon_copN.html", "cop": "cop1193", "id": "1226823", "vi_tri": 8},
+    {"file": "modules/f-game-fpt/hoi-dap_copN.html", "cop": "cop1194", "id": "1226824", "vi_tri": 9}
+   ]},
+  "giga-fpt": {"id": "97422", "robots": "index,follow", "ngay": "2026-12-24", "tieu_de": ["Gói Giga FPT 300 Mbps: giá Combo Giga và Triple Giga", "Gói Giga FPT hiện bán dạng Combo 220.000đ/tháng: Internet 300 Mbps kèm FPT Play V.VIP. So với gói Sky, xem bản có camera và tính giá theo phường."],
+   "khoi": [
+    {"file": "modules/giga-fpt/dau-trang_copN.html", "cop": "cop1195", "id": "1226829", "vi_tri": 5},
+    {"file": "modules/giga-fpt/tinh-gia_copN.html", "cop": "cop1196", "id": "1226830", "vi_tri": 6},
+    {"file": "modules/giga-fpt/so-sanh_copN.html", "cop": "cop1197", "id": "1226831", "vi_tri": 7},
+    {"file": "modules/giga-fpt/ai-chon_copN.html", "cop": "cop1198", "id": "1226832", "vi_tri": 8},
+    {"file": "modules/giga-fpt/hoi-dap_copN.html", "cop": "cop1199", "id": "1226833", "vi_tri": 9}
+   ]},
+  "gioi-thieu": {"id": "27444", "robots": "index,follow", "sinh": "tools/build-gioi-thieu.py",
+   "khoi": [
+    {"file": "modules/gioi-thieu/gioi-thieu_copN.html", "cop": "cop1174", "id": "1215093", "vi_tri": 12}
+   ]},
+  "goi-cuoc-fpt-gia-re": {"id": "86081", "robots": "index,follow", "sinh": "tools/build-gia-re.py",
+   "khoi": [
+    {"file": "modules/goi-cuoc-fpt-gia-re/dau-trang_copN.html", "cop": "cop76", "id": "1101236", "vi_tri": 0},
+    {"file": "modules/gia-chung/bang-gia_copN.html", "cop": "cop59", "id": "1091341", "vi_tri": 4},
+    {"file": "modules/goi-cuoc-fpt-gia-re/noi-dung_copN.html", "cop": "cop75", "id": "1101228", "vi_tri": 5}
+   ]},
+  "goi-sky-fpt": {"id": "97415", "robots": "index,follow", "ngay": "2026-12-24", "tieu_de": ["Gói Sky FPT 1 Gbps: giá Sky, F1, F2, F3 và Combo", "Gói Sky FPT từ 195.000đ/tháng, tải xuống tới 1 Gbps, kèm modem WiFi 6. Tính giá theo phường, so sánh Sky, F1, F2, F3 và Combo Sky có FPT Play."],
+   "khoi": [
+    {"file": "modules/goi-sky-fpt/dau-trang_copN.html", "cop": "cop1181", "id": "1226802", "vi_tri": 5},
+    {"file": "modules/goi-sky-fpt/tinh-gia_copN.html", "cop": "cop1180", "id": "1226791", "vi_tri": 6},
+    {"file": "modules/goi-sky-fpt/so-sanh_copN.html", "cop": "cop1182", "id": "1226803", "vi_tri": 7},
+    {"file": "modules/goi-sky-fpt/ai-chon_copN.html", "cop": "cop1183", "id": "1226805", "vi_tri": 8},
+    {"file": "modules/goi-sky-fpt/hoi-dap_copN.html", "cop": "cop1184", "id": "1226814", "vi_tri": 9}
+   ]},
+  "internet-wifi-ca-nhan": {"id": "85385", "robots": "index,follow", "sinh": "templates/gia-chung/build.py (bang gia chung cop59)",
+   "khoi": [
+    {"file": "modules/gia-chung/bang-gia_copN.html", "cop": "cop59", "id": "1091341", "vi_tri": 4}
+   ]},
+  "khuyen-mai-lap-mang-fpt": {"id": "27446", "robots": "index,follow", "sinh": "templates/khuyen-mai/build.py",
+   "khoi": [
+    {"file": "modules/khuyen-mai-lap-mang-fpt/m1-hero_copN.html", "cop": "cop1156", "id": "1203200", "vi_tri": -5},
+    {"file": "modules/khuyen-mai-lap-mang-fpt/m2-combo_copN.html", "cop": "cop1157", "id": "1203201", "vi_tri": -4},
+    {"file": "modules/khuyen-mai-lap-mang-fpt/m3-chon-tinh_copN.html", "cop": "cop1158", "id": "1203202", "vi_tri": -3},
+    {"file": "modules/khuyen-mai-lap-mang-fpt/m4-faq_copN.html", "cop": "cop1159", "id": "1203203", "vi_tri": -2},
+    {"file": "modules/khuyen-mai-lap-mang-fpt/m5-form_copN.html", "cop": "cop1160", "id": "1203204", "vi_tri": -1}
+   ]},
+  "lap-mang-fpt": {"id": "31916", "robots": "index,follow", "sinh": "tools/build-lmf-geo.py + build_wifi7 --lmf + build_antam triple-lmf (TRANG ADS)",
+   "khoi": [
+    {"file": "modules/lap-mang-fpt/gia-theo-phuong_copN.html", "cop": "cop1098", "id": "1201805", "vi_tri": 4},
+    {"file": "modules/lap-mang-fpt/nut-nhanh_copN.html", "cop": "cop222", "id": "1190899", "vi_tri": 5},
+    {"file": "modules/lap-mang-fpt/triple_copN.html", "cop": "cop1134", "id": "1202240", "vi_tri": 8},
+    {"file": "modules/lap-mang-fpt/wifi7_copN.html", "cop": "cop1161", "id": "1204732", "vi_tri": 10}
+   ]},
+  "lien-he": {"id": "27442", "robots": "index,follow", "sinh": "tools/build-lien-he.py",
+   "khoi": [
+    {"file": "modules/lien-he/lien-he_copN.html", "cop": "cop1164", "id": "1204793", "vi_tri": 9}
+   ]},
+  "meta-fpt": {"id": "97419", "robots": "index,follow", "ngay": "2026-12-24", "con": ["Thao gửi thử form"], "tieu_de": ["Gói Meta FPT: giá Meta, Meta F1 và Combo, tải lên 1 Gbps", "Gói Meta FPT là gói Internet tải xuống và tải lên cùng tới 1 Gbps, hợp livestream, gửi file nặng. Tính giá Meta, Meta F1, Combo Meta theo phường của bạn."],
+   "khoi": [
+    {"file": "modules/meta-fpt/dau-trang_copN.html", "cop": "cop1185", "id": "1226815", "vi_tri": 5},
+    {"file": "modules/meta-fpt/tinh-gia_copN.html", "cop": "cop1186", "id": "1226816", "vi_tri": 6},
+    {"file": "modules/meta-fpt/so-sanh_copN.html", "cop": "cop1187", "id": "1226817", "vi_tri": 7},
+    {"file": "modules/meta-fpt/ai-chon_copN.html", "cop": "cop1188", "id": "1226818", "vi_tri": 8},
+    {"file": "modules/meta-fpt/hoi-dap_copN.html", "cop": "cop1189", "id": "1226819", "vi_tri": 9}
+   ]},
+  "modem-fpt-ax3000cv2": {"id": "94348", "robots": "index,follow", "sinh": "node tools/gen.js data/modem-fpt-ax3000cv2.json",
+   "khoi": [
+    {"file": "modules/modem-fpt-ax3000cv2/m1-hero_copN.html", "cop": "cop400", "id": "1192579", "vi_tri": 1},
+    {"file": "modules/modem-fpt-ax3000cv2/m2-thong-so_copN.html", "cop": "cop401", "id": "1192580", "vi_tri": 2},
+    {"file": "modules/modem-fpt-ax3000cv2/m3-tinh-nang_copN.html", "cop": "cop402", "id": "1192581", "vi_tri": 3},
+    {"file": "modules/modem-fpt-ax3000cv2/m4-lien-quan_copN.html", "cop": "cop410", "id": "1192591", "vi_tri": 4}
+   ]},
+  "modem-fpt-ax3000hv2": {"id": "94349", "robots": "index,follow", "sinh": "node tools/gen.js data/modem-fpt-ax3000hv2.json",
+   "khoi": [
+    {"file": "modules/modem-fpt-ax3000hv2/m1-hero_copN.html", "cop": "cop411", "id": "1192594", "vi_tri": 1},
+    {"file": "modules/modem-fpt-ax3000hv2/m2-thong-so_copN.html", "cop": "cop412", "id": "1192595", "vi_tri": 2},
+    {"file": "modules/modem-fpt-ax3000hv2/m3-tinh-nang_copN.html", "cop": "cop413", "id": "1192596", "vi_tri": 3},
+    {"file": "modules/modem-fpt-ax3000hv2/m4-lien-quan_copN.html", "cop": "cop414", "id": "1192597", "vi_tri": 4}
+   ]},
+  "thank-you": {"id": "27443", "robots": "noindex,follow", "sinh": "tools/build-cam-on.py",
+   "khoi": [
+    {"file": "modules/thank-you/cam-on_copN.html", "cop": "cop1162", "id": "1204787", "vi_tri": 4}
+   ]},
+  "tin-tuc": {"id": "27441", "robots": "index,follow", "sinh": "tools/build-tin-tuc-*.py",
+   "khoi": [
+    {"file": "modules/tin-tuc/dau-trang_copN.html", "cop": "cop1165", "id": "1204816", "vi_tri": 2},
+    {"file": "modules/tin-tuc/loc-chuyen-muc_copN.html", "cop": "cop1167", "id": "1204818", "vi_tri": 3},
+    {"file": "modules/tin-tuc/cot-phai_copN.html", "cop": "cop1166", "id": "1204817", "vi_tri": 8}
+   ]},
+  "wifi-7-fpt-speedx": {"id": "44651", "robots": "index,follow", "sinh": "tools/build-wifi7.py",
+   "khoi": [
+    {"file": "modules/wifi-7-fpt-speedx/m1-dau-trang_copN.html", "cop": "cop1177", "id": "1220222", "vi_tri": 5},
+    {"file": "modules/wifi-7-fpt-speedx/m2-bang-gia_copN.html", "cop": "cop1178", "id": "1220223", "vi_tri": 6},
+    {"file": "modules/wifi-7-fpt-speedx/tinh-gia_copN.html", "cop": "cop1200", "id": "1226834", "vi_tri": 7},
+    {"file": "modules/wifi-7-fpt-speedx/m3-noi-dung_copN.html", "cop": "cop1179", "id": "1220224", "vi_tri": 8}
+   ]}
+ }
+}

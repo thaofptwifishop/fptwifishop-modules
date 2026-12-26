@@ -7,7 +7,7 @@
   var go = function (e) {
     var b = e.target.closest && e.target.closest('.gskc__btn'), t = document.querySelector('.tgoi');
     if (!b || !t || !b.getAttribute('data-value') || /EditViewLight/i.test(location.href) || b.closest('.divWs1LightMainFrame')) { return; }
-    e.preventDefault();
+    e.preventDefault();/*DONG*/
     pick(t, 'dv', b.getAttribute('data-code'));
     pick(t, 'goi', b.getAttribute('data-value'));
     window.scrollTo({ top: t.getBoundingClientRect().top + window.pageYOffset - 70, behavior: 'smooth' });

@@ -3,11 +3,11 @@
 Bài là hướng dẫn, không phải trang bán hàng. Xưng "bạn". Bản gốc kỹ năng: Mac `viet bai tin tuc/ky-nang-chuan-bai-fptwifishop-v2.txt`.
 
 ## Quy trình (Claude làm hết, kể cả tạo bài trên Light) — bản 24/12, dùng CHỮ GỌN, không gõ/đọc HTML
-Mục tiêu: bài hữu ích hơn trang đang top, không phải dài hơn. Không ai hứa được thứ hạng; đo bằng `gsc_so_sanh` sau ~3 tuần.
+Mục tiêu: bài hữu ích hơn trang đang top, không phải dài hơn. Không ai hứa được thứ hạng; đo bằng `gsc_so_sanh` sau 3 tuần (`bai.py hen` báo bài nào tới hạn).
 Việc ít gặp (bài cũ chưa có trong repo, xem Search Console chi tiết, gộp, đổi giá, lỗi Light) → `QUY_TAC_THEM.md`, chỉ mở đúng mục cần.
 
 1. **Gom dữ liệu 1 lượt** (gọi song song):
-   - `python3 tools/bai.py y "<từ khoá>"` → trùng chủ đề ≥80% thì báo Thao trước.
+   - `python3 tools/bai.py y "<từ khoá>"` → trùng chủ đề ≥75% thì báo Thao trước; in luôn link nên đặt và sự thật Thao đã chốt (viết theo, đừng hỏi lại).
    - `gsc_tim("<từ khoá>", days=365)` + `theo="page"`; bài cũ thêm `gsc_bai(slug, days=365, limit=200)`, `gsc_index`. LUÔN 365 ngày (24/12: xem 90 ngày bỏ sót cụm 247 hiển thị). Trang khác của mình vị trí ≤20 → sửa trang đó, không viết mới.
    - `kw_luong` 1 lần: từ khoá chính + cách gọi khác + "nâng cấp/đổi/giá/lắp đặt" + mã máy.
    - Firecrawl `firecrawl_search` từ khoá chính: location Vietnam, sources web, limit 6, `domainTools:false, highlights:false, enrichment:false` (chỉ lấy địa chỉ).
@@ -39,7 +39,7 @@ Việc ít gặp (bài cũ chưa có trong repo, xem Search Console chi tiết, 
    Chỉ đổi link cũng dán bằng `__baiDang` (24/12: so cả link). Báo "http 5…" = Light quá tải, chờ ~4 phút chạy lại.
 8. `bai.py dang <slug> <id> "<việc>" <mới|sửa lớn|sửa nhỏ>` → trạng thái + can-index.csv. Claude TỰ ghi dòng vào Google Sheet index (id ở TOM_TAT, tab Untitled, ngày kiểu 24/12/2026, URL kiểu /slug; Thao 24/12), 1 bài sửa nhiều lần trong ngày chỉ 1 dòng. Gửi Thao link để bấm lập chỉ mục (có giới hạn mỗi ngày → nhiều bài thì xếp thứ tự ưu tiên).
 9. Link về: chọn 1–3 bài cùng chủ đề đang NHIỀU hiển thị nhất, xin Thao duyệt 1 câu link về bài mới.
-10. Ghi sổ: chi tiết 1 dòng `NHAT_KY.md`; tên bài vào "CHỜ so Search Console" của `TOM_TAT.md` (≤6 KB). Gộp bài → `QUY_TAC_THEM.md`.
+10. Ghi sổ: chi tiết 1 dòng `NHAT_KY.md`; ngày so Search Console máy tự nhớ (`bai.py hen`). Gộp bài → `QUY_TAC_THEM.md`.
 Hoàn tác trên Light: `await __baiUndo(slug)` (cùng tab). Lighthouse: `node tools/lighthouse.js <file>`.
 
 Tiết kiệm token: gọi song song; không in lại cả bài (`xem <slug> "chữ"`); không chụp màn hình trừ khi đổi bố cục; không đọc trang top bằng scrape trừ khi `so` báo không đọc được; 1 chat = 1 bài.
@@ -54,8 +54,9 @@ img: /Files/224/x.jpg   (tuỳ chọn: ảnh đại diện)
 ---
 Đoạn văn. **đậm**, [chữ](/link), § = 0933 000 870 có link gọi
 ## H2          ### H3          ## FAQ = Câu hỏi thường gặp
-- gạch đầu dòng                1. Bước :: mô tả
-| Cột | Cột |  (dòng đầu = tiêu đề bảng)
+- gạch đầu dòng                1. Bước :: mô tả   (mỗi bước 1 khối; thêm, xoá bước thì số tự đánh lại)
+| Cột | Cột |  (dòng đầu = tiêu đề bảng; trong ô: <br> xuống dòng, \| = dấu |)
+`192.168.1.1` = địa chỉ, lệnh, chữ gõ y nguyên
 ! hộp Lưu ý    ? hộp Mẹo       >> hộp trả lời nhanh
 [ẢNH 1]        ![alt](/Files/224/x.jpg 1200x630)
 {THE_GOI:…}    {BANG_GIA:…}    {GIA:…}   <html> giữ nguyên
@@ -66,7 +67,7 @@ Lệnh sửa (số khối lấy từ `bai.py xem <slug> [dan-y|10-30|"chữ"]` h
 ~câu cũ => câu mới     (đổi mọi chỗ, cả schema; để "" sau => là xoá chữ)
 title: …  desc: …  kw: …  img: …
 ```
-Gõ sai thì không sửa gì cả. Số khối đổi sau mỗi lần thêm/xoá → gom hết vào 1 lần `sua`. "fpt", "wifi" tự thành FPT, WiFi.
+Gõ sai ký hiệu thì báo đúng dòng, không ghi gì. Số khối đổi sau mỗi lần thêm/xoá → gom hết vào 1 lần `sua`. "fpt", "wifi" tự thành FPT, WiFi.
 
 ## Văn phong
 - Thao 09/12: quy tắc dưới đây không cứng cho mọi bài. Bài nào thấy quy tắc làm bài kém đi (vd top 0 cần đoạn trả lời 2 câu dưới H2) → hỏi Thao, anh duyệt thì làm khác.
@@ -78,7 +79,7 @@ Gõ sai thì không sửa gì cả. Số khối đổi sau mỗi lần thêm/xo�
 - Cấm: "Trong bài viết này", "Hãy cùng tìm hiểu", "Trước khi…" đầu câu, "một cách nhanh chóng/hiệu quả", "đóng vai trò quan trọng", "Nhìn chung", "Tóm lại".
 
 ## SEO
-- Tiêu đề 50–60 ký tự, từ khoá đầu. Mô tả 150–160 ký tự, có từ khoá.
+- Tiêu đề 50–60 ký tự, từ khoá đầu. Mô tả 140–160 ký tự, có từ khoá.
 - Từ khoá ở câu đầu, ≥2 H2, ≥1 H3, alt 1 ảnh. Viết đúng FPT, WiFi, Hi FPT, FPT Play.
 - 3–9 link nội bộ, bắt buộc /lap-mang-fpt; chọn bằng `trang.py lien-ket`. Đăng xong: đề xuất 1–2 bài cũ cùng chủ đề thêm 1 câu link VỀ bài mới (Thao duyệt câu trước khi dán). Trang có thật mà thiếu: `trang.py them <url> <loai> "<tiêu đề>"`.
 

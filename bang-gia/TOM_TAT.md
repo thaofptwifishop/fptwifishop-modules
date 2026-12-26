@@ -9,7 +9,7 @@ Gắn thư mục Mac: "viet bai tin tuc" (báo cáo quét ở `quet-gia/ket-qua-
 ## VIỆC KẾ TIẾP
 - Đợt quét 13/12 đã xử lý xong (xem KE_HOACH 13/12 15:40). Báo cáo làm lại: giá thường + Triple 34/34 khớp.
 - Lần sau: Thao chạy `quet-gia.js` / `quet-triple.js` trên Mac → Claude đọc BAO-CAO*.txt.
-- build-bai muốn đổi An Tâm HCM 205→230k ở 2 bài (lap-mang-fpt-tang-camera, tong-dai-camera-fpt): Thao 13/12 bỏ qua, không dán. m2-an-tam lệch repo chỉ code JS không chạy trên trang tỉnh → không cần dán riêng.
+- build-bai muốn đổi An Tâm HCM 205→230k ở 2 bài (lap-mang-fpt-tang-camera, tong-dai-camera-fpt): Thao 13/12 bỏ qua, không dán (máy tự giữ: `data/dong-bo-giu.json` mục `bai`). m2-an-tam lệch repo chỉ code JS không chạy trên trang tỉnh → không cần dán riêng.
 - Còn (cũ): ảnh + tính năng 5 thẻ An Tâm 7 chờ Thao gửi ảnh → __bgf('card',...). Cà Mau 62 xã + Trà Vinh 3 xã API giá lạ (10/12) = giữ giá cũ.
 
 ## FTEL30 (14/12)
@@ -20,8 +20,8 @@ Gắn thư mục Mac: "viet bai tin tuc" (báo cáo quét ở `quet-gia/ket-qua-
 ## TRIPLE tặng cam (11/12)
 - Khối "Combo Internet + Truyền hình + Camera (Triple)" trên /bang-gia-fpt: 4 thẻ TRIPLE GIGA / SKY / GIGA F1 / META AN TAM 7. ĐỦ 34 tỉnh (11/12 23:50, Thao duyệt trước). Mức: 230/249/250/349 (đa số Bắc + ĐNB), 230/249/260/349 (miền Tây, Biên Hòa N63), 230/249/240/349 + 220/239/230/339 (miền Trung/Tây Nguyên), HN nội thành 255/289/-/389, Đồng Nai 220/249/250/349. Nhóm mới chỉ cho Triple: N60–N69 (ô internet trống = kế thừa nhóm tỉnh; N62 chép N28, N66 Công Hải chép N24). Data: data/gia-fptvn-triple-33-tinh-11-12.json. Sao lưu __bgf_bk_20261211c.
 - Quét: tools/api-triple-fptvn.js (__tr), SaleTeamId 31 = giá link AM thaodd3-16 – cách dùng ở QUY_TRINH_GIA.md mục "QUÉT GÓI TRIPLE". Data: data/gia-fptvn-triple-<tinh>-<dd-mm>.json. Tỉnh mới có nhóm riêng → điền đủ, gói không bán "-".
-- Trang tỉnh: module Triple (m6-triple, sau khối An Tâm) có ở cả 34 trang (12/12) + /lap-mang-fpt cop1134 (sau khối internet cop74, giá đổi theo cop1098). Đổi giá Triple → `python3 tools/triple-tinh.py --nguon bgf.html` → tinh.py → dán m6 (tỉnh có tách nhóm: dán thêm m1/m2/m4) → dong-bo-geo.sh.
-- Sky An Tâm 7: trang tỉnh/tin tức//lap-mang-fpt giữ "Gọi báo giá" (Thao 11/12) → dong-bo-tat-ca sẽ kéo giá An Tâm sang 31 tỉnh: KHÔNG dán phần đó.
+- Trang tỉnh: module Triple (m6-triple, sau khối An Tâm) có ở cả 34 trang (12/12) + /lap-mang-fpt cop1134 (sau khối internet cop74, giá đổi theo cop1098). Đổi giá Triple → như mọi giá khác: `dong-bo-tat-ca.py` (QUY_TRINH_GIA.md mục đầu).
+- Sky An Tâm 7: trang tỉnh/tin tức//lap-mang-fpt giữ "Gọi báo giá" (Thao 11/12) → dong-bo-tat-ca tự bỏ qua (`data/dong-bo-giu.json` mục `tinh`).
 
 ## File
 - `QUY_TRINH_GIA.md` – lệnh __bgf (xem/sửa/lưu), __ghSwap, quét fpt.vn (__qg)

@@ -5,7 +5,7 @@ GỘP BÀI (Thao duyệt bài nào gộp về bài nào): `python3 tools/bai.py 
    `gop` chặn tới khi ghi chú `soat` của bài giữ có dòng `gop: /bai-cu` (đã đưa cụm 365 ngày của bài cũ vào).
 
 ## Đổi giá
-- Đổi giá: Mac curl `/bang-gia-fpt` → `tam/bgf.html` và `/lap-dat-fpt-play` → `tam/lfp.html`, `/lap-mang-fpt` → `tam/lmf.html`, stage → `python3 tools/dong-bo-tat-ca.py --nguon bgf.html --play lfp.html --lmf lmf.html` → commit + push → `await __baiDanNhieu([slug...], SHA)` (lệnh in sẵn danh sách; trang tải lại giữa các bài, chạy lại `__baiDanNhieu()` đến khi `xong`).
+- Cả trang lẫn bài: 1 lệnh, xem `bang-gia/QUY_TRINH_GIA.md` mục đầu. Bài dán bằng `await __baiDanNhieu([slug...], SHA)` in sẵn (trang tải lại giữa các bài, chạy lại `__baiDanNhieu()` đến khi `xong`). Bài Thao bảo giữ giá cũ: `data/dong-bo-giu.json` mục `bai`.
 
 ## Xem Search Console (chỉ xem; "Yêu cầu lập chỉ mục" Thao bấm tay)
 - Lệnh: `gsc_chon_bai` (chọn bài viết lại), `gsc_bai`, `gsc_nhieu_bai` (tổng nhiều bài 1 lần), `gsc_tim`, `gsc_so_sanh(urls, ngày sửa)`, `gsc_co_hoi` (cụm vị trí 5–20), `gsc_index` (≤20 bài). Số liệu trễ 3 ngày.

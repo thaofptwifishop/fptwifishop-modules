@@ -26,7 +26,7 @@ G34 = [n['gia'] for f in glob.glob('data/tinh-*.json') for n in json.loads(rd(f)
 
 
 def rg(k):
-    v = [x[k] for x in G34 if x.get(k)]
+    v = [max(x[k], C['gia_san'].get(k, 0)) for x in G34 if x.get(k)]
     return d(min(v)) if min(v) == max(v) else d(min(v)) + ' – ' + d(max(v))
 
 

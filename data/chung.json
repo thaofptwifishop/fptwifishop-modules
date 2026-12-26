@@ -137,6 +137,7 @@
  "huy_hop_dong": "Thao 24/12/2026: hủy trong 24 tháng có bồi thường, bài viết KHÔNG ghi số tiền, dẫn gọi 1900 6600; hết 24 tháng hợp đồng tự gia hạn nhưng không ràng buộc thời gian hủy nữa; gọi 1900 6600 bấm phím 2 hoặc 0 đều được; tạm ngưng: thời gian, phí hỏi 1900 6600",
  "chuyen_trong_nha": "đổi vị trí modem trong cùng nhà không mất phí (Thao 17/12/2026)",
  "chuyen_dia_diem": "Thao 17/12/2026: phí 220.000đ – 260.000đ tuỳ khu vực, khách tự mang modem sang nhà mới, xong trong 24–48 giờ, không có chính sách miễn phí; có thể giảm theo thời gian khách đã dùng FPT, liên hệ để biết chính xác",
+ "gia_san": {"_ghi_chu": "Thao 22/12/2026: vài nơi 190.000đ nhưng trang chung (không theo tỉnh) ghi từ 195.000đ", "SKY": 195000},
  "gia_chung": {
   "Chuyển địa điểm từ": 220000,
   "Chuyển địa điểm đến": 260000,

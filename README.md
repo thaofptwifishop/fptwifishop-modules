@@ -1,39 +1,40 @@
 # fptwifishop-modules
-Module Light cho fptwifishop.vn
+Module Light cho fptwifishop.vn. Làm việc gì, đọc file nào: `BAT_DAU.md`. File này chỉ là bản đồ repo.
 
-- `modules/<slug>/` – module (copN), dán bằng `__ghPut`
-- `head/<slug>.html` – schema/head, dán bằng `__headFile`
-- `tools/light-tools.js` – công cụ chạy trên trình duyệt
+## Kiểm và đẩy
+- `python3 tools/kiem.py [nhanh]` – kiểm cả repo trước khi đẩy: cú pháp, JSON, lint, chữ gọn, mọi bài, ladypage, luật trả trước/sau, sinh lại mọi trang rồi so (`nhanh` = bỏ bước cuối). GitHub Actions tự chạy mỗi lần đẩy
+- `node tools/lint.js [file]` – lỗi code module · `node tools/check-chung.js <file|thư mục>` – chữ lệch với `data/chung.json`
+- `python3 tools/web-lech.py` (Mac: `bash bai.sh lech`) – trang đang chạy so với repo: OK / CU (chưa dán, in lệnh) / LA (sửa tay trên web, đọc trước khi đè) / GIU (chờ Thao)
+- `python3 tools/thu-light.py` – chạy thử light-tools.js, lp.js, seo/trang.js trên máy chủ Light giả
+
+## Dán lên web (tab EditViewLight?url=thu-repo, không bấm chuột)
+- `tools/light-tools.js`: `__dangNhieu([[slug,[[file,cop]…]]…],SHA)` + `__dangCho()` nhiều trang 1 lệnh · `__headNhieu([[slug,file]…],SHA)` schema head · `__dang([...],SHA)` 1 trang · `__ghSwap` chỉ thay style + script (/bang-gia-fpt) · bài tin: `__baiDang`, `__baiDanNhieu`
+- `tools/lp.js` tạo trang landing mới · `tools/seo/trang.js` đổi title, mô tả, robots nhiều trang
+- `modules/<slug>/` code module (viết `copN`, máy tự đổi khi dán) · `head/<slug>.html` schema
 - `tools/lay-module.py <slug> copXXX <file>` – lấy code 1 module từ trang thật vào repo
-- `tools/lint.js` – kiểm lỗi trước khi dán: `node tools/lint.js` (GitHub Actions tự chạy mỗi lần push)
-- `tools/quet-gia-fptvn.js` – quét giá fpt.vn theo từng phường/xã (chạy trên trang fpt.vn/internet/ca-nhan trong trình duyệt của Claude): `__qg.start('Đồng Nai')` → `__qg.run({wards:__qg.mau()})` (mẫu 2 phường + 2 xã; quét cả tỉnh `__qg.run()` chỉ cho TP.HCM cũ / Hà Nội) → `__qg.status()` / `__qg.loi()` / `__qg.groups()` / `__qg.json()`. Đọc 2 trang: /internet/ca-nhan (đa số gói) + /dang-ky-wifi (Sky F3, Combo Sky F1). Mã gói trả về giống `__bgf`. Kết quả lưu `data/gia-fptvn-<tinh>-<ngay>.json`
-- `tools/gen.js` – sinh trang từ dữ liệu: `node tools/gen.js data/<slug>.json` → `modules/<slug>/` + `head/<slug>.html`
-  - mẫu: `templates/<loại>/` (m*.html có `{{BODY}}`, `shared.json` = danh mục thiết bị, nút nhanh, FAQ chung)
-  - sửa CSS/khung → sửa mẫu, sinh lại mọi trang cùng loại; sửa nội dung 1 trang → sửa `data/<slug>.json`
 
-- Trang tỉnh mới: `python3 tools/tao-data.py <tinh> --nguon bgf.html --lap ...` dựng data (nhóm giá + vùng tỉnh cũ, CSV `data/convert_legacy_2025_simple.csv`) + bản nháp SEO (`tools/seo/nhap-seo.py`); light-tools `__headTinh` dán head + metatitle/mô tả
-- Trang tỉnh: 1 lệnh sinh cả trang `python3 tools/tinh.py <tinh> [--nguon bgf.html] [--ten-cu csv]` (bài SEO `tools/seo/seo-tinh.py` đọc `seo` trong data; vì sao chọn/quy trình `templates/tinh/build_khung.py`); phiếu hỏi + quy trình `templates/tinh/HOI_TINH.md`; kiểm trang thật (chạy trên Mac): `python3 tools/trang-tinh.py <tinh>`; dán không bấm chuột: `__dang([...], SHA)` trong light-tools
-- Trang tỉnh `/lap-mang-fpt-<tinh>`: `python3 templates/tinh/build.py data/tinh-<tinh>.json` → `modules/lap-mang-fpt-<tinh>/m1-bang-gia_copN.html` (bảng giá chọn phường + popup form ws1GeneralForm mẫu đã chốt; thẻ gói ở `templates/tinh/cards.json`)
-  - Gói Sky An Tâm 7 tặng camera: `python3 templates/tinh/build_antam.py data/tinh-<tinh>.json` → `m2-an-tam_copN.html` (nội dung `templates/tinh/antam.json`, giá theo nhóm trong data, theo phường ở module bảng giá)
-  - Hero H1 + schema head: `python3 templates/tinh/build_hero.py data/tinh-<tinh>.json` → `m0-hero_copN.html` + `head/lap-mang-fpt-<tinh>.html` (cần `mo_ta`, `khu_vuc_schema` trong data; FAQPage đọc từ bài SEO `m3-seo_copN.html`)
-  - Gói Wi-Fi 7 (mẫu fpt.vn/internet-wifi-7-xgspon): `python3 templates/tinh/build_wifi7.py data/tinh-<tinh>.json` → `m5-wifi7_copN.html` (nội dung `templates/tinh/wifi7.json`; giá theo nhóm trong data, chạy `dong-bo-gia.py --ghi` trước; chỉ gắn ở tỉnh đã kiểm fpt.vn có bán)
-  - Quy trình 3 bước: `templates/tinh/quy-trinh_copN.html` (dùng chung, dán thẳng)
-  - Hàng "Thiết bị & camera" trước footer: `templates/tinh/thiet-bi_copN.html` (dùng chung, dán thẳng)
-  - Form "Để lại số": `python3 templates/tinh/build_dls.py data/tinh-<tinh>.json` → `m4-de-lai-so_copN.html` (mẫu `templates/tinh/dls.*`; danh sách phường đọc từ module bảng giá trên cùng trang)
-  - Đồng bộ giá từ /bang-gia-fpt: `python3 tools/dong-bo-gia.py data/tinh-<tinh>.json` (chỉ báo lệch) → thêm `--ghi` để cập nhật data (+ cards.json cho gói giá chung) → `build.py` → dán module bảng giá
-  - Tìm phường theo tên cũ: `python3 tools/ten-cu.py <convert_legacy_2025_simple.csv> data/tinh-<tinh>.json "<Tỉnh mới>"` ghi `ten_cu` vào data (chạy trước build.py)
+## Dữ liệu chung (sửa ở đây, đừng sửa trong trang)
+- `data/chung.json` sự thật đã chốt (phí hoà mạng, hotline, khuyến mãi, modem, giá sàn…) + mẫu chữ sai · `data/tinh-<tinh>.json` giá từng tỉnh · `data/dong-bo-giu.json` quyết định giữ giá / khoan dán của Thao · `data/km-ftel30.json` nhóm được giảm 30%
+- `data/trang.json` mọi trang của site ← `bash tools/lay-trang.sh > trang-quet.tsv` (Mac) → `python3 tools/trang.py tao trang-quet.tsv`; trùng chủ đề: `python3 tools/trang.py kiem "<từ khoá>"` · `data/ladypage.json` id, khối, robots trang landing
+- `tools/ngay.py` – `dateModified` chỉ đổi khi chữ hoặc giá đổi; phân biệt đổi chữ/giá với đổi code
 
-- Giá theo vị trí trên /lap-mang-fpt (cop1098): mã Google Ads `cq_loc` TP.HCM nằm sẵn trong module (`data/geo-phuong-hcm.json`); mã tỉnh khác trang tải `data/geo-vn.json` (jsDelivr, ghim SHA). Sau khi đổi giá/phường bất kỳ tỉnh: `python3 tools/build-geo-vn.py` → commit → `python3 tools/build-lmf-geo.py` → commit + push → `__dang([['modules/lap-mang-fpt/gia-theo-phuong_copN.html','cop1098']], SHA)`
+## Đổi giá
+1 lệnh cho mọi trang + bài: `bang-gia/QUY_TRINH_GIA.md` mục đầu (`bash bai.sh gia` → `python3 tools/dong-bo-tat-ca.py …`). Chỉ sửa data, khuyến mãi (không từ /bang-gia-fpt): `python3 tools/dong-bo-trang.py` (`--thu` = xem trước).
+- Quét giá fpt.vn: Mac `quet-gia/` (`tools/quet-gia.js`, `quet-triple.js`, `quet-ftel30.js`, `quet-km.js`), cách dùng `bang-gia/QUY_TRINH_GIA.md`
 
-- Bảng giá chung 34 tỉnh (trang không thuộc tỉnh nào): `bash tools/gia-chung.sh` → `modules/gia-chung/bang-gia_copN.html`, dán cop59 ở /internet-wifi-ca-nhan
+## Ladypage
+`LADYPAGE.md`. Chữ ở `ladypage/<slug>.txt` → `python3 tools/lp.py` (viet, xem, xong, ghi, mo) → `modules/<slug>/` + `head/<slug>.html`. Khối: `tools/lp_khoi.py` + `templates/goi/`. Xem thử + kiểm giao diện 5 khổ màn hình cho mọi trang trong repo: `python3 tools/xem-thu.py <slug>`.
 
-## Dùng chung
-- `data/chung.json` – sự thật đã chốt (phí hoà mạng, hotline, khuyến mãi, modem…) + mẫu chữ sai; `node tools/check-chung.js <file|thư mục>` báo chữ lệch (check-bai.js, tinh.py tự gọi)
+## Trang tỉnh /lap-mang-fpt-<tinh>
+`templates/tinh/TOM_TAT.md`. 1 lệnh sinh cả trang: `python3 tools/tinh.py <tinh> [--nguon bgf.html] [--ten-cu csv]`; kiểm trang thật (Mac): `python3 tools/trang-tinh.py <tinh>`; tỉnh mới: `python3 tools/tao-data.py <tinh> --nguon bgf.html --lap …` (phiếu hỏi `HOI_TINH.md`).
+- m0-hero + head `build_hero.py` (cần `mo_ta`, `khu_vuc_schema`; FAQPage đọc từ `m3-seo`) · m1-bang-gia `build.py` (thẻ gói `cards.json`) · m2-an-tam `build_antam.py` (`antam.json`) · m3-seo `tools/seo/seo-tinh.py` (`seo` trong data) · m4-de-lai-so `build_dls.py` (`dls.*`, phường đọc từ m1) · m5-wifi7 `build_wifi7.py` (`wifi7.json`, chỉ gắn tỉnh fpt.vn có bán) · m6-triple `build_antam.py --cfg triple.json` · dùng chung, dán thẳng: `quy-trinh_copN.html`, `thiet-bi_copN.html`
+- Tìm phường theo tên cũ: `python3 tools/ten-cu.py <convert_legacy_2025_simple.csv> data/tinh-<tinh>.json "<Tỉnh mới>"` ghi `ten_cu` (chạy trước build.py)
+- Giá theo vị trí ở /lap-mang-fpt (cop1098): mã Google Ads `cq_loc` TP.HCM nằm sẵn trong module (`data/geo-phuong-hcm.json`), tỉnh khác tải `data/geo-vn.json` (jsDelivr, ghim SHA ở `data/geo-vn.sha`)
+- Bảng giá chung 34 tỉnh: `templates/gia-chung/build.py` → cop59 ở /internet-wifi-ca-nhan (4 trang dùng chung)
+
+## Trang sản phẩm
+`node tools/gen.js data/<slug>.json` → `modules/<slug>/` + `head/<slug>.html`; mẫu `templates/<loại>/` (m*.html có `{{BODY}}`, `shared.json` = danh mục thiết bị, nút nhanh, FAQ chung). Sửa khung → sửa mẫu, sinh lại; sửa nội dung → sửa `data/<slug>.json`.
 
 ## Tin tức
-- Bài có giá: nguồn `tin-tuc/nguon/<slug>.html` với `{GIA:<MÃ>@<tinh>[/<phuong>]}`, `{BANG_GIA:<tinh>:<nhom>[:<phuong>]}` → `python3 tools/build-bai.py [slug]` → `tin-tuc/bai/<slug>.html`
-- Danh sách mọi trang: `data/trang.json` ← `bash tools/lay-trang.sh > trang-quet.tsv` (chạy trên Mac) → `python3 tools/trang.py tao trang-quet.tsv`; kiểm trùng chủ đề: `python3 tools/trang.py kiem "<từ khoá>"`.
-- Đồng bộ giá (mọi tỉnh + mọi bài): `python3 tools/dong-bo-tat-ca.py --nguon bgf.html --play lfp.html --lmf lmf.html` → in danh sách trang/bài cần dán lại
-- `tin-tuc/QUY_TAC.md` – quy tắc viết bài; `tin-tuc/danh-sach.json` – tiêu đề, mô tả, URL từng bài; `tin-tuc/bai/<slug>.html` – nội dung dán vào Light
-- `node tools/check-bai.js [file]` – chấm bài (không tham số: chấm hết)
-- `node tools/lighthouse.js <báo cáo 1> [báo cáo 2]` – tóm tắt báo cáo Lighthouse, so lỗi giữa 2 lần
+`tin-tuc/QUY_TAC.md`, làm bằng `python3 tools/bai.py` (chữ gọn). Nguồn `tin-tuc/nguon/<slug>.html` (thẻ giá `{GIA:…}`, `{THE_GOI:…}`, `{BANG_GIA:…}`) → `python3 tools/build-bai.py [slug]` → `tin-tuc/bai/<slug>.html`; tiêu đề, mô tả `tin-tuc/danh-sach.json`.
+- `node tools/check-bai.js [file]` chấm bài · `node tools/lighthouse.js <báo cáo 1> [báo cáo 2]` tóm tắt báo cáo Lighthouse

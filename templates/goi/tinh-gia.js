@@ -21,7 +21,7 @@ __DKO__
     show(q(root, '.tgoi__regions'), p[3].length > 1);
     hint.textContent = !st.g ? 'Khu vực này có nhiều mức giá. Bạn chọn phường / xã để xem đúng giá.' : 'Đây là giá phổ biến của khu vực. Bạn chọn phường / xã để xem đúng giá.';
     show(hint, !st.ward && (codesOf(st).length > 1 || !st.g));
-    html(q(root, '.tgoi-svc-list'), opts(['net', 'tv', 'tri'].filter(function (s) { return D.dv[s] && sold(st, st.d, s).length; }).map(function (s) { return [s, D.dv[s]]; }), 'tgoi__opt', 'dv', st.s));
+/*DONG_VE*/    html(q(root, '.tgoi-svc-list'), opts(['net', 'tv', 'tri'].filter(function (s) { return D.dv[s] && sold(st, st.d, s).length; }).map(function (s) { return [s, D.dv[s]]; }), 'tgoi__opt', 'dv', st.s));
     html(q(root, '.tgoi-ver-list'), opts(sold(st, st.d, st.s).map(function (x) {
       return [x.ma, '<span class="tgoi__ver-name">' + esc(x.v) + '</span><span class="tgoi__ver-fit">' + esc(x.w) + '</span><span class="tgoi__ver-fit">' + esc(x.h) + '</span><span class="tgoi__ver-price">' + label(price(st, x)) + '</span>'];
     }), 'tgoi__ver', 'goi', st.ma));
@@ -49,9 +49,9 @@ __DKO__
     var click = function (e) {
       var t = e.target, b = t.closest('button'), w = t.closest('.tgoi__ward');
       if (b && root.contains(b)) {
-        var k = ['vung', 'dv', 'goi', 'tra'].filter(function (n) { return b.hasAttribute('data-' + n); })[0], v = k && b.getAttribute('data-' + k), c = b.className.split(' ')[0];
+        var k = [/*DONG_K*/'vung', 'dv', 'goi', 'tra'].filter(function (n) { return b.hasAttribute('data-' + n); })[0], v = k && b.getAttribute('data-' + k), c = b.className.split(' ')[0];
         if (!k) { return; }
-        if (k === 'vung') { setRegion(st, +v); } else if (k === 'dv') { st.s = v; } else if (k === 'goi') { st.ma = v; } else { st.pay = v; }
+        if (k === 'vung') { setRegion(st, +v); }/*DONG_BAM*/ else if (k === 'dv') { st.s = v; } else if (k === 'goi') { st.ma = v; } else { st.pay = v; }
         render(root, st);
         root.querySelectorAll('.' + c).forEach(function (x) { if (x.getAttribute('data-' + k) === v) { x.focus({ preventScroll: true }); } });
         return;

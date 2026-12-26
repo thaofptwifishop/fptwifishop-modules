@@ -1,0 +1,10 @@
+/* the base rules of Light that change how a block looks (stylebase.css, 26/12/2026); preview only, never pasted */
+*{margin:0;padding:0;box-sizing:inherit}
+html{font-size:62.5%}
+h1,h2,h3,h4,h5,h6,p,img{font-size:unset}
+body{box-sizing:border-box;font-family:Poppins,sans-serif;background:#fff}
+body img{max-width:100%}
+body a{color:currentColor;text-decoration:none;font-weight:inherit}
+.display-none{display:none!important}
+td,th{border:1px solid #ddd;text-align:left;padding:.5rem;width:5rem;height:2rem;overflow:auto}
+.w1-freecustom{position:relative;display:block;width:100%;background:#fff;margin-bottom:.1rem;font-size:137.5%}
