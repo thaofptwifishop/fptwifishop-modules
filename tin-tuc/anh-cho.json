@@ -1,8 +1,17 @@
 [
  {
-  "mota": "Ảnh bìa bài viết khung ngang. Bên trái, chiếm một nửa khung, trên nền trắng: dòng tiêu đề chữ xanh đậm, không nghiêng, rất to \"Modem AX3000CV2\", bên dưới dòng nhỏ hơn màu cam \"Cài đặt, Mesh WiFi, đổi mật khẩu\". Bên phải: ảnh chụp thật phòng khách nhà Việt Nam sáng sủa, đúng 1 chiếc modem trong ảnh đính kèm, góc mặt trước, đặt đứng trên kệ gỗ màu nâu sáng, chiếm khoảng 60% chiều cao khung, rõ nét, giữ nguyên hình dáng, tỉ lệ, mặt lưới thoáng khí và logo trên máy, không vẽ thêm hay sửa chi tiết nào. Hậu cảnh mờ: sofa xám, cửa sổ ánh sáng ban ngày. Dây nguồn đi khuất ra sau máy. Mọi chữ cách mép ảnh ít nhất 10%. Chỉ có đúng 2 dòng chữ trên cộng chữ có sẵn trên máy, không số điện thoại, không giá, không biểu tượng sóng WiFi.",
+  "mota": "Ảnh chụp thật, ánh sáng ban ngày tự nhiên, màu ấm nhẹ, độ nét cao. Phòng khách nhà Việt Nam hiện đại, sáng sủa, gọn gàng, nhìn hơi chếch. Khách hàng là một phụ nữ Việt Nam khoảng 30 tuổi, gương mặt xinh tươi tự nhiên, tóc đen dài ngang vai, áo sơ mi màu kem kín đáo. Chị ngồi trên sofa màu be ở nửa bên phải khung hình, tay cầm điện thoại, mỉm cười nhìn vào điện thoại. Ngồi sát bên trái chị là bé trai khoảng 7 tuổi mặc áo thun màu xanh dương nhạt đang xem máy tính bảng, máy tính bảng quay lưng về phía máy ảnh. Phía trước, trên bàn gỗ thấp ở 1/3 bên trái khung hình, dựng đứng đúng 1 chiếc modem WiFi lấy theo ảnh đính kèm, chỉ 1 chiếc, góc mặt trước, giữ nguyên hình dáng, màu trắng, mặt lưới và chữ có sẵn trên máy, không vẽ thêm hay sửa chi tiết, không ăng-ten, cao khoảng 45% chiều cao khung hình, rõ nét. Không thấy dây và cổng cắm. Hậu cảnh mờ nhẹ: tivi treo tường đang chiếu cảnh sân cỏ bóng đá nhìn từ xa, kệ gỗ, cây xanh. Người và modem nằm trọn trong khung, cách mép ảnh ít nhất 6%. Không ai nhìn vào máy ảnh. Không thêm chữ nào ngoài chữ có sẵn trên modem, không số điện thoại, không biểu tượng sóng WiFi, không logo khác.",
   "exp": {
-   "khung": "16:9",
+   "khung": "3:2",
+   "mau": [
+    "/Files/224/Modemaccesspoint/modem-fpt-ax3000cv2.webp"
+   ]
+  }
+ },
+ {
+  "mota": "Banner ngang cho trang web truyền hình, ảnh chụp thật ghép trên nền màu cam tươi chuyển dần sang cam đậm, sạch sẽ, hiện đại, sáng. Nửa bên phải khung hình: hai phụ nữ Việt Nam khoảng 25 tuổi ngồi trên sofa màu be, cười vui, một người cầm điều khiển tivi, một người ôm tô bắp rang, cả hai nhìn về phía bên trái khung hình như đang xem tivi. Sát bên phải họ dựng đứng đúng 1 chiếc modem WiFi lấy theo ảnh đính kèm, chỉ 1 chiếc, góc mặt trước, giữ nguyên hình dáng, màu trắng, mặt lưới và chữ có sẵn trên máy, không vẽ thêm hay sửa chi tiết, không ăng-ten, không dây. Nửa bên trái khung hình là nền cam trơn, trên đó chỉ có đúng 3 dòng chữ màu trắng, phông không chân nét đậm, căn trái thẳng hàng: dòng 1 cỡ rất lớn \"COMBO INTERNET\", dòng 2 cỡ rất lớn \"VÀ TRUYỀN HÌNH\", dòng 3 cỡ nhỏ hơn, nét vừa \"Modem WiFi 6, xem FPT Play trên tivi và điện thoại\". Chữ, đầu người và modem nằm ở vùng giữa theo chiều dọc, cách mép trên và mép dưới ít nhất 14% chiều cao, không bị cắt. Không thêm chữ nào khác ngoài chữ có sẵn trên modem, không giá, không số điện thoại, không logo khác, không nhân vật hoạt hình.",
+  "exp": {
+   "khung": "3:1",
    "mau": [
     "/Files/224/Modemaccesspoint/modem-fpt-ax3000cv2.webp"
    ]
