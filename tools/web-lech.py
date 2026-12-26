@@ -6,8 +6,10 @@
 #   OK = newest version | CU = an older version, text or price changed since -> in the paste command | code = older, only script/CSS changed
 #   GIU = older, but Thao has not decided yet (data/dong-bo-giu.json)
 #   LA = no version in the repo matches -> somebody edited it on the web: read it before pasting
+import collections
 import concurrent.futures as cf
 import glob
+import hashlib
 import importlib
 import os
 import re
@@ -57,24 +59,37 @@ def chu(code):
     return [nen(TT.H.unescape(x)) for x in re.split(r'<[^>]+>', t) if x.strip()]
 
 
+def thieu(c, live):
+    """how many text pieces of version c are not on the page; 0 only when all of them stand there in the same order"""
+    a, it = chu(c), iter(live)
+    if all(x in it for x in a):
+        return 0
+    return sum((collections.Counter(a) - collections.Counter(live)).values()) or 1
+
+
 def so(code, f):
-    """live block code (copN) against file f -> (index of version, note) ; index -1 = none"""
-    n, co = TT.norm(code), nen(code)
+    """live block code (copN) against file f -> (index of version, note); -1 = no version, the web has text of its own; -2 = no version, but the new one has everything the web has"""
+    n, co, live = TT.norm(code), nen(code), chu(code)
+    m = re.search(r'data-ban="([0-9a-f]{8})"', code)  # stamp written by light-tools when it pasted the block (first 8 of the git blob)
     gan = []
     for i, (h, d, s, c) in enumerate(ban(f)):
         if TT.norm(c) == n:
             return i, ''
-        if all(x in co for x in ma(c)):
-            live = chu(code)
-            gan.append((sum(1 for x in set(chu(c)) if x not in live), i))
+        dau = m and hashlib.sha1(b'blob %d\0' % len(c.encode()) + c.encode()).hexdigest()[:8] == m[1]
+        if dau or all(x in co for x in ma(c)):
+            k = thieu(c, live)
+            if dau and JS_VE.search(f):
+                return i, ''
+            gan.append((k, i))
     if gan:
         k, i = min(gan)
-        a, b = set(chu(code)), chu(ban(f)[i][3])
-        if JS_VE.search(f) and k < 6:
+        if not k or JS_VE.search(f) and k < 6:
             return i, ''
-        if not k:
-            return i, ''
-        return -1, 'gan nhat ban %s, %d cho chu khac: %s' % (ban(f)[i][1] or 'moi', k, ' | '.join(x[:40] for x in dict.fromkeys(b) if x not in a)[:140])
+        moi, web = collections.Counter(chu(ban(f)[0][3])), collections.Counter(live)
+        in_ = lambda x: ' | '.join(y[:40] for y in x)[:140]
+        if not web - moi:  # nothing on the web that the new version lacks: safe to paste
+            return -2, 'web thieu so voi ban moi: ' + in_(moi - web)
+        return -1, 'gan nhat ban %s; web co ma repo khong: %s; repo co ma web khong: %s' % (ban(f)[i][1] or 'moi', in_(web - moi), in_(moi - web))
     return -1, TT.first_diff(n, TT.norm(ban(f)[0][3]))
 
 
@@ -100,7 +115,9 @@ def mot(slug, t):
         kq = [(so(code, f), f) for f in fs]
         (i, note), f = min(kq, key=lambda x: (x[0][0] < 0, x[0][0]))
         thay.add(f)
-        if i == 0:
+        if i == -2:
+            ra.append(('GIU' if f in DB.GIU['khoi'] else 'CU', f, cop, DB.GIU['khoi'].get(f, note)))
+        elif i == 0:
             ra.append(('OK', f, cop, note))
         elif i > 0:
             h, d, s, c = ban(f)[i]
@@ -151,10 +168,16 @@ def main():
             dem[k] = dem.get(k, 0) + 1
             if k in ('CU', 'LA', 'THIEU', 'GIU') or (k == 'code' and len(ds) < 4):
                 print('/%-28s %-5s %s%s  %s' % (s, k, f, ' ' + cop if cop else '', note))
-        p = [[f, cop] for k, f, cop, n in kq if k == 'CU' and cop]
-        if p:
-            dan.append([s, p])
+        dan.append([s, [[f, cop] for k, f, cop, n in kq if k == 'CU' and cop]])
         dau += [[s, f] for k, f, cop, n in kq if k == 'CU' and not cop]
+    # a shared module stands on several pages with the same cop: paste it once, on its own page
+    chu_nha = {}
+    for s, p in dan:
+        for f, cop in p:
+            if (f, cop) not in chu_nha or s == SLUG.get(f.split('/')[1]):
+                chu_nha[f, cop] = s
+    dan = [[s, [x for x in p if chu_nha[tuple(x)] == s]] for s, p in dan]
+    dan = [[s, p] for s, p in dan if p]
     print('%d trang: %s' % (len(ds), ', '.join('%s %d' % x for x in sorted(dem.items()))))
     if dan or dau:
         sha = DB.git('rev-parse', 'HEAD').stdout.strip()
