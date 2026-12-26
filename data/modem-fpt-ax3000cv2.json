@@ -16,7 +16,7 @@
     ["Chuẩn Wi-Fi", "Hỗ trợ chuẩn WiFi 6 – AX3000 (tốc độ có thể lên tới 3000 Mbps)"],
     ["Ăng-ten", "Hai ăng-ten ẩn có độ khuếch đại 5 dBi, cung cấp tín hiệu đẳng hướng ổn định và vùng phủ sóng tốt hơn"],
     ["Cổng WAN", "1 cổng WAN Gigabit Ethernet, chuẩn RJ45"],
-    ["Cổng LAN", "3 cổng LAN FE (Fast Ethernet), chuẩn RJ45"],
+    ["Cổng LAN", "3 cổng LAN Gigabit Ethernet (tối đa 1 Gbps), chuẩn RJ45"],
     ["Băng tần", "Băng tần kép tốc độ cao 2.4 GHz và 5 GHz, tổng băng thông khả dụng lên đến 3000 Mbps"],
     ["Bộ nhớ (RAM)", "1 Gb"],
     ["Bộ xử lý (CPU)", "2 nhân 880 MHz"],
@@ -28,7 +28,7 @@
       "items": [
         "Hỗ trợ chuẩn WiFi 6 – AX3000 (tốc độ có thể lên tới 3000 Mbps)",
         "Hai ăng-ten ẩn có độ khuếch đại 5 dBi, cung cấp tín hiệu đẳng hướng ổn định và vùng phủ sóng tốt hơn",
-        "1 cổng WAN (Gigabit Ethernet) + 3 cổng FE (Fast Ethernet), chuẩn cổng RJ45",
+        "1 cổng WAN và 3 cổng LAN Gigabit Ethernet, chuẩn cổng RJ45",
         "Tích hợp băng tần kép tốc độ cao 2.4 GHz và 5 GHz cho tổng băng thông khả dụng lên đến 3000 Mbps"
       ],
       "img": "modem-fpt-ax3000cv2-thiet-ke.webp", "alt": "Thiết kế Modem WiFi 6 FPT AX3000CV2", "w": 1000, "h": 623

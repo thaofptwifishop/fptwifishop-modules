@@ -44,6 +44,6 @@ Gắn thư mục Mac: "viet bai tin tuc". Không đọc lại chat cũ, không �
 6. /chan-nguoi-la… chưa có nguồn trong repo (chỉ có HTML, 6 ảnh) → `bai.sh tai` + `bai.py nhap` khi cần sửa
 7. Skill seo-viet bản cũ trái quy tắc repo (phí 299.000đ, xuất .docx, gõ giá tay, 6–8 lần hotline) → 26/12 đã gửi bản rút gọn trỏ về repo, chờ Thao bấm lưu
 8. Để sau: đếm bài nào ra khách từ tab KhachDeLai của bot
-9. Cổng LAN AX3000CV2: Thao nói 1000 Mbps, trang sản phẩm ghi Fast Ethernet (100 Mbps) → chờ đo thật, bài /goi-fpt-wifi-6 tạm không ghi tốc độ
+9. Ảnh màn hình Remote Web của AX3000CV2 (Home → System → Management → Remote Web, che thông tin) → chèn vào mục "SSH và Remote Web"
 10. /goi-fpt-wifi-6: Thao gửi sau ảnh thật (tem mã modem hoặc màn hình liên quan, che thông tin khách) → chèn mục Nâng cấp, đổi modem
 11. Bài mở port: duyệt câu link về từ AX3000HV2 và bài đăng nhập modem; thêm câu cảnh báo đổi mật khẩu vào /huong-dan-su-dung-ax1800gz-3000gz?
