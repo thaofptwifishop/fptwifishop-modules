@@ -49,6 +49,13 @@ def viet():
     tu_choi('bang 1 dong', lambda: gon.compile_('| A | B |'), 'it nhat 1 dong')
 
 
+def thay():
+    h = '<p>Bảng</p>\n{THE_GOI:hue:SKY}\n<p>Xem</p>'
+    dung('thay the gia: giu xuong dong', gon.patch(h, '@2= {THE_GOI:hue:META}')[0], h.replace('SKY', 'META'))
+    dung('xoa chu: khong du dau cach', gon.patch('<p>Giá 1 (cũ). Xong (cũ) rồi (cũ)</p>', '~ (cũ) => ""')[0], '<p>Giá 1. Xong rồi</p>')
+    dung('xoa chu dau cau', gon.patch('<p>Nhé bạn</p>', '~Nhé => ""')[0], '<p> bạn</p>')
+
+
 def buoc():
     h = gon.compile_('## M\n1. A :: a\n2. B :: b\n3. C :: c\n## N\n1. D :: d\n2. E')
     dung('buoc la 1 khoi', xem(h), '1 ## M\n2 1. A :: a\n3 2. B :: b\n4 3. C :: c\n5 ## N\n6 1. D :: d\n7 2. E')
@@ -93,6 +100,7 @@ def bai_that():
 
 viet()
 buoc()
+thay()
 N = bai_that()
 print('gon: %s (%d khoi bai that)' % ('OK' if not LOI else '%d LOI' % len(LOI), N))
 for x in LOI:

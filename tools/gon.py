@@ -438,7 +438,9 @@ def patch(s, txt):
                 raise ValueError('khoi %d-%d la danh sach/bang: thay bang dong "- " / "|", hoac xoa (x) roi them (+)' % (a, z))
             for n in range(a + 1, z + 1):
                 ed.append((B[n]['a'], B[n]['b'], ''))
-            ed.append((B[a]['a'], B[a]['b'], compile_(body, same)))
+            x, y = B[a]['a'], B[a]['b']
+            c = s[x:y]  # a price tag standing alone: its span holds the line breaks around it, keep them
+            ed.append((x + len(c) - len(c.lstrip()), y - len(c) + len(c.rstrip()), compile_(body, same)))
         log.append('sua %s: %s' % (a if a == z else '%d-%d' % (a, z), B[a]['text'][:60]))
     ed.sort(key=lambda e: (e[0], e[1]))
     for p, q in zip(ed, ed[1:]):
@@ -495,6 +497,8 @@ def thay(s, old, new):
         nonlocal n
         n += 1
         return html.escape(nw, quote=False)
+    if not nw:  # words taken out: no double space, no space before . , ; : ! ? )
+        pat = r'(?:[ \t]+%s(?=[ \t]|[.,;:!?)]|$)|%s)' % (pat, pat)
     parts = re.split(r'(<style\b.*?</style>|<script\b(?![^>]*ld\+json).*?</script>|<[^>]+>)', s, flags=re.S)
     for i in range(0, len(parts), 2):
         parts[i] = re.sub(pat, rep, parts[i])

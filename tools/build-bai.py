@@ -152,24 +152,26 @@ def the_wifi7(arg):
     g, w, ws = noi(D, p[1] if len(p) == 2 else '')
     G = D['nhom'][g]['gia']
     bg = set(c['ma'] for c in W7['the']) if D.get('wifi7_bao_gia') else set(D.get('goi_bao_gia', []))
-    return _the(W7, G, bg, D['slug'] + ' Wi-Fi 7')
+    return _the(W7, G, bg, D, g)
 
 
 
-def _the(W, G, bg, ten, card=None):
-    card = card or CARD
+def _the(W, G, bg, D, g):
+    """a package that is not sold in this area must not vanish silently: the sentence above the cards would be wrong"""
+    thieu = [c['ma'] for c in W['the'] if c['ma'] not in bg and not (c.get('gia') or G.get(c['ma']))]
+    if thieu:
+        du = [n for n, v in D['nhom'].items() if all(v['gia'].get(m) for m in thieu)]
+        raise ValueError('khong ban o %s nhom %s: %s -> ghi them nhom/phuong co ban (%s), hoac chon dung goi can hien: {THE_GOI:%s:MA,MA}, roi sua cau chu quanh the' % (
+            D['slug'], g, ', '.join(thieu), ', '.join(du) or 'khong nhom nao', D['slug']))
+    card = CARD
     out = []
     for c in W['the']:
         if c['ma'] in bg:
             gia = '<span style="font-size:20px;font-weight:700;color:#c8420c;">Gọi báo giá</span>'
-        elif G.get(c['ma']):
-            gia = '<span style="font-size:24px;font-weight:700;color:#0062d6;">%s</span><span style="margin-left:4px;font-size:13px;color:#191e67;">/tháng</span>' % money(G[c['ma']])
         else:
-            continue
+            gia = '<span style="font-size:24px;font-weight:700;color:#0062d6;">%s</span><span style="margin-left:4px;font-size:13px;color:#191e67;">/tháng</span>' % money(c.get('gia') or G[c['ma']])
         li = ''.join('<li style="margin:0 0 6px;font-size:14px;line-height:1.5;color:#232a85;"><span style="color:#1f9d55;margin-right:8px;">✓</span>%s</li>' % E(f) for f in c['dt'])
         out.append(card % (c['img'][0], E(c['img'][1]), c['img'][2], c['img'][3], E(c['ten']), gia, c['down'], c['up'], li))
-    if not out:
-        raise ValueError('%s: khong goi nao ban' % ten)
     return '<!--wf7--><div class="bai-wf7" style="display:flex;flex-wrap:wrap;gap:20px;justify-content:center;margin:20px 0;">%s</div><!--/wf7-->' % ''.join(out)
 
 
@@ -182,7 +184,7 @@ def the_antam(arg):
     G = D['nhom'][g]['gia']
     dn, up = [x.strip() for x in AT['speed'].split('/')]
     W = {'the': [dict(c, down=dn, up=up, dt=[c['dt']] + AT['feats'][1:]) for c in AT['the']]}
-    return _the(W, G, set(D.get('goi_bao_gia', [])), D['slug'] + ' Sky An Tam 7')
+    return _the(W, G, set(D.get('goi_bao_gia', [])), D, g)
 
 GHI_CHU_KV = ('<p style="flex:1 1 100%;margin:0;font-size:14px;color:#555;text-align:center;">Giá trên áp dụng cho khu vực tỉnh. '
              'Nội thành TP.HCM và Hà Nội, gọi/Zalo <a href="tel:0933000870">0933 000 870</a> để nhân viên báo giá.</p>')
@@ -196,7 +198,7 @@ def the_goi(arg):
     g, w, ws = noi(D, p[2] if len(p) == 3 else '')
     G = D['nhom'][g]['gia']
     mas = [m.strip() for m in p[1].split(',')]
-    by = {c['ma']: c for sec in CARDS['sec'] for c in sec['the']}
+    by = {c['ma']: c for c in W7['the'] + [c for sec in CARDS['sec'] for c in sec['the']]}
     txt = lambda f: f if isinstance(f, str) else (f[0] if isinstance(f[0], str) else ''.join(x[0] for x in f))
     the = []
     for m in mas:
@@ -206,7 +208,7 @@ def the_goi(arg):
         fs = [txt(x) for f in c['dt'] for x in (CARDS['km'] if f == 'KM' else [f])]
         dt = [('Trả trước 12 tháng: tặng Camera IQ4S hoặc Play 4 + Cloud 12 tháng' if 'Camera' in f or 'IQ4S' in f else f) for f in fs]
         the.append(dict(c, dt=dt))
-    out = _the({'the': the}, G, set(D.get('goi_bao_gia', [])), D['slug'] + ' goi')
+    out = _the({'the': the}, G, set(D.get('goi_bao_gia', [])), D, g)
     return out[:-len('</div><!--/wf7-->')] + GHI_CHU_KV + '</div><!--/wf7-->'
 
 def faq_schema(h):
