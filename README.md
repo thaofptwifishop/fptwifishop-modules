@@ -9,6 +9,7 @@ Module Light cho fptwifishop.vn. Làm việc gì, đọc file nào: `BAT_DAU.md`
 
 ## Dán lên web (tab EditViewLight?url=thu-repo, không bấm chuột)
 - `tools/light-tools.js`: `__dangNhieu([[slug,[[file,cop]…]]…],SHA)` + `__dangCho()` nhiều trang 1 lệnh · `__headNhieu([[slug,file]…],SHA)` schema head · `__dang([...],SHA)` 1 trang · `__ghSwap` chỉ thay style + script (/bang-gia-fpt) · bài tin: `__baiDang`, `__baiDanNhieu`
+- `tools/va.js` sửa vài chữ, vài dòng CSS trong khối chỉ có trên Light (`__va`) · `__r301([[cũ,mới]…])` chuyển hướng (light-tools.js)
 - `tools/lp.js` tạo trang landing mới · `tools/seo/trang.js` đổi title, mô tả, robots nhiều trang
 - `modules/<slug>/` code module (viết `copN`, máy tự đổi khi dán) · `head/<slug>.html` schema
 - `tools/lay-module.py <slug> copXXX <file>` – lấy code 1 module từ trang thật vào repo

@@ -115,6 +115,12 @@ document.querySelector('.mn1LabelCreateNew').onclick=function(){mo(null)};
         if p == '/Light1Ads/UpdateModuleShared':
             s.gan[form('adsID')] = form('moduleSharedID')
             return ok('1')
+        if p == '/Light1Redirect/ManageRedirect':
+            return ok('<input class="mn1OriginSource"><input class="mn1OriginTo"><button class="mn1RedirectBtn">OK</button><script>document.querySelector(".mn1RedirectBtn").onclick=function(){var v=function(c){return document.querySelector(c).value};if(confirm("Bạn chắc chắn thêm chuyển hướng không?"))fetch("/__301",{method:"POST",body:JSON.stringify([v(".mn1OriginSource"),v(".mn1OriginTo")])}).then(function(){location.reload()})}</script>')
+        if p == '/__301':
+            x = json.loads(body)
+            s.chuyen[x[0]] = x[1]
+            return ok('1')
         if p == '/Light1Sitemap/AddPageToSitemap':
             return ok('<input class="mn1StringPageID" value="%s">' % s.sm[int(a['sitemapID'])])
         if p == '/Light1Sitemap/SavePageToSiteMapJS':
@@ -204,6 +210,14 @@ def thu_va(m):
     r = va([['trang-a', [['cop21', [['khong co chu nay', 'x']]]]], ['trang-a', [['cop22', [['mới', 'x']]]]]])
     dung('va: khong thay chu hoac nhieu cho thi dung, khong ghi gi', not r.get('xong') and len(m.ghi) == g0 and m.html('trang-a') == h, (r, m.ghi[g0:]))
 
+
+
+def thu_301(m):
+    m.moi('thu-repo', [('cop1', '<div class="x">x</div>')])
+    m.moi('trang-moi', [('cop2', '<div class="x">x</div>')])
+    m.moi('trang-cu', [('cop3', '<div class="x">x</div>')])
+    r = chay(m, '/EditViewLight?url=thu-repo', 'return await __r301(T);', [['/trang-cu', '/trang-moi'], ['het-han', 'trang-moi'], ['trang-x', 'khong-co'], ['trang-y', 'trang-cu']])
+    dung('301: chuyen 2 trang, trang dich hong hoac dang chuyen thi khong ghi', len(r['ok']) == 2 and len(r['loi']) == 2 and m.chuyen.get('trang-cu') == 'trang-moi' and m.chuyen.get('het-han') == 'trang-moi' and 'trang-x' not in m.chuyen and 'trang-y' not in m.chuyen, (r, m.chuyen))
 
 LPC = "let r;do{r=await __lp.cho()}while(r.tiep);return r;"
 
