@@ -25,7 +25,6 @@ Mở chat mới: gắn đúng thư mục ở cột "Gắn", dán câu mở chat.
 - [ ] Google Ads: kiểm mẫu quảng cáo + tài sản khuyến mãi còn "3 tháng đầu" không (chưa mở xem)
 - ✅ 26/12 tự ẩn sau 31/01/2027 ở mọi trang: chữ thay vào nằm ở `data/het-han.json`, chạy trong menu cop1155 (banner 30K FGold /lap-mang-fpt + 34 tỉnh, /khuyen-mai-lap-mang-fpt, 4 bài, thẻ ở /tin-tuc). Gia hạn: đổi `den` trong `data/chung.json` → sinh lại, dán lại menu + bảng giá.
 - [ ] Khoảng 01/02/2027 (không gấp): sửa hẳn title + mô tả trong Light của /khuyen-mai-lap-mang-fpt, /khuyen-mai-fpt-giam-30-…, /goi-cuoc-fpt-uu-dai-… (bản gốc còn chữ cũ, link gửi Zalo/Facebook đọc bản gốc); Thao sẽ gửi banner mới gần tới ngày (26/12) → cuối tháng 1 nhắc, thay ở /lap-mang-fpt (máy tính 1920x717, điện thoại 750x471) + 34 tỉnh (1920x717)
-- [ ] /lap-wifi-fpt-binh-duong-toc-do-cao-gia-uu-dai: ✅ 26/12 bỏ "giảm 30% cước 6 tháng đầu"; bài còn giá cũ, ưu đãi + cam kết không có nguồn, lời khen khách, chê nhà mạng khác → chờ Thao chọn viết lại hay gộp 301
 - [ ] Trả sau không áp dụng F1, F2, F3 (Thao 23/12): 2 trang tính đã đúng; các trang khác còn cho trả sau → rà, sửa
 - [ ] Chưa đổi "App xem truyền hình FPT Play gói V.VIP" (box bán thêm 550k): /goi-cuoc-fpt-gia-re, Bé AI, bài SEO; ảnh thẻ Combo còn in "Internet - Truyền hình"
 - [ ] Để sau: trang con các camera khác (Dome, Bullet...) còn ghi "phí lắp đặt theo khu vực" trong form → hỏi Thao chính sách từng dòng rồi sửa
