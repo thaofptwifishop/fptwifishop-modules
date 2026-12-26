@@ -9,9 +9,11 @@
 #   bai.py xem <slug> [dan-y | 10-30 | "chu"]   doc bai danh so khoi
 #   bai.py sua <slug> < lenh.txt    @12= thay | @12x xoa | @12-15x | @12+ them sau | ~cu => moi | title: / desc: / kw: / img: ...   -> build + cham
 #   bai.py cham <slug>              build + cham, loi kem so khoi
+#   bai.py chot <slug> < ghi-chu    soat + cham + day ban nhap + in lenh Mac so voi bai top (ghi chu nhu soat, them dong 'top: <url> <url> <url>'); bo trong = dung ghi chu cu
+#   bai.py chot <slug> <ma>         ma do 'bai.sh so' in ra -> kiem lai het, in lenh Light
 #   bai.py xong <slug> [slug...]    (bai vua 'viet' phai chay gsc-so truoc) build + cham + commit + push, in 1 dong lenh Light + 1 dong lenh Mac
 #   bai.py xong --nho <slug> [...]  sua nho bai cu chua dat chuan: chi chan LOI MOI (so voi ban goc luc nhap / commit truoc)
-#   bai.py dang <slug> <id> "<viec>" <mới|sửa lớn|sửa nhỏ>   sau khi len web: trang thai + can-index.csv + push
+#   bai.py dang <slug> <id> "<viec>" <mới|sửa lớn|sửa nhỏ> ["<dong nhat ky>"]   sau khi len web: trang thai + can-index.csv + NHAT_KY + push
 #   bai.py dang-nhieu "<viec>" <muc> <slug>=<id> [<slug>=<id> ...]   nhieu bai cung 1 viec, 1 lan day
 #   bai.py anh < prompt.txt        nhieu anh: ngan bang dong ===; moi doan = 1 prompt; dong dau tuy chon 'khung: 16:9', 'mau: /Files/224/x.webp'; {KTV} {KD} {KH} = ky thuat vien, kinh doanh, khach nu -> in lenh Light (tin-tuc/ANH_LIGHT.md)
 #   bai.py anh-mau [so|chu]        danh sach prompt mau, hoac in dung 1 mau (tin-tuc/ANH_MAU.md)
@@ -232,12 +234,13 @@ def day(msg, chi=None):
     sys.exit('push loi: ' + p.stderr)
 
 
-def xong(slugs):
+def xong(slugs, du=False):
+    """du: every gate applies, also to an article that is already online"""
     nho = '--nho' in slugs
     slugs = [tim(s) for s in slugs if s != '--nho']
     import soat as st
     for s in slugs:
-        if bai_moi(s):
+        if du or bai_moi(s):
             if not os.path.exists(st.f(s)):
                 sys.exit('%s: CHUA TU SOAT, chua day gi len -> bai.py soat %s <<E (mau ghi chu: dau file tools/soat.py)' % (s, s))
             if not st.soat(s):
@@ -245,20 +248,23 @@ def xong(slugs):
     if not all([(cham_nho if nho else cham)(s) for s in slugs]):
         sys.exit('con LOI -> sua roi chay lai')
     sha = day('tin tuc: ' + ', '.join(slugs))
-    thieu = [] if nho else [s for s in slugs if bai_moi(s) and not st.da_so(s)]
+    thieu = [] if nho else [s for s in slugs if (du or bai_moi(s)) and not st.da_so(s)]
     if thieu:
         print('DA DAY BAN NHAP, CHUA DUOC DAN: so ban cuoi voi bai top truoc.')
         for s in thieu:
-            print('  MAC: cd "$HOME/mnt/viet bai tin tuc" && SHA=%s bash bai.sh so %s <3-4 url top>' % (sha, s))
-            print('  Con y dang co -> bai.py sua. Du roi -> echo "so: <MA in o dau ket qua>" | python3 tools/bai.py soat %s, chay lai bai.py xong %s' % (s, s))
+            top = ' '.join("'%s'" % u for u in st.top(s)) or '<3-4 url top>'
+            print('  MAC: cd "$HOME/mnt/viet bai tin tuc" && SHA=%s bash bai.sh so %s %s' % (sha, s, top))
+            print('  Con y dang co -> bai.py sua, roi bai.py chot %s </dev/null. Du roi -> python3 tools/bai.py chot %s <MA o cuoi ket qua>' % (s, s))
         sys.exit(1)
     print('LIGHT (tab /Light1Product/ManageProduct?type=blog&categoryID=0&take=100&nameSort=createDateDESC), moi bai 1 lenh, tra ve {xong:true} la xong (tu tao/dan/kiem/gan, anh dai dien neu co img:, bai moi tu vao sitemap):')
     for s in slugs:
         print("eval(await (await fetch('%s%s/tools/light-tools.js')).text()); await __baiDang('%s','%s')" % (REPO, sha, s, sha))
-    print('MAC: cd "$HOME/mnt/viet bai tin tuc" && bash bai.sh luu %s %s' % (sha, ' '.join(slugs)))
+    luu = [s for s in slugs if nho or not st.da_so(s)]  # 'bai.sh so' already saved the compared draft on the Mac
+    if luu:
+        print('MAC: cd "$HOME/mnt/viet bai tin tuc" && bash bai.sh luu %s %s' % (sha, ' '.join(luu)))
 
 
-def dang(bai, viec, muc):
+def dang(bai, viec, muc, so_tay=''):
     """bai = [(slug, id on Light)]; several articles with the same small change = 1 commit"""
     if muc not in ('mới', 'sửa lớn', 'sửa nhỏ'):
         sys.exit('muc: mới | sửa lớn | sửa nhỏ')
@@ -274,6 +280,9 @@ def dang(bai, viec, muc):
         open(p, 'a', encoding='utf-8').write('\n')
     with open(p, 'a', encoding='utf-8', newline='') as f:
         csv.writer(f, lineterminator='\n').writerows(dong)
+    if so_tay:
+        n = doc('tin-tuc/NHAT_KY.md').rstrip('\n')
+        open('tin-tuc/NHAT_KY.md', 'w', encoding='utf-8').write('%s\n- %s %s\n' % (n, hom[:5], so_tay.strip()))
     day('dang: ' + (bai[0][0] if len(bai) == 1 else '%d bai, %s' % (len(bai), viec)))
     for slug, _ in bai:
         if os.path.exists(goc_path(slug)):
@@ -493,8 +502,19 @@ def main(a):
         sys.exit(0 if cham(tim(a[1])) else 1)
     elif c == 'xong' and n >= 2:
         xong(a[1:])
-    elif c == 'dang' and n == 5:
-        dang([(tim(a[1]), a[2])], a[3], a[4])
+    elif c == 'chot' and n in (2, 3):
+        import soat as st
+        s = tim(a[1])
+        if n == 3 and not re.fullmatch('[0-9a-f]{8}', a[2]):
+            sys.exit('ma la 8 ky tu "bai.sh so" in o dong cuoi')
+        txt = 'so: ' + a[2] if n == 3 else '' if sys.stdin.isatty() else sys.stdin.read()
+        if not os.path.exists(st.f(s)) and not txt.strip():
+            sys.exit('chua co ghi chu -> bai.py chot %s <<E (mau: dau file tools/soat.py)' % s)
+        if txt.strip():
+            st.ghi(s, txt)
+        xong([s], True)
+    elif c == 'dang' and n in (5, 6):
+        dang([(tim(a[1]), a[2])], a[3], a[4], *a[5:])
     elif c == 'dang-nhieu' and n >= 4 and all('=' in x for x in a[3:]):
         dang([(tim(x.split('=')[0]), x.split('=')[1]) for x in a[3:]], a[1], a[2])
     elif c == 'anh' and n == 1:

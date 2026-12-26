@@ -8,7 +8,8 @@
 #   anh: ly do                                              images are enough as they are
 #   that: 7,12-15 | nguon   (so khoi, hoac chu co trong cau)  every sentence on price, gift, term, checked against: <key of data/chung.json> | Thao dd/mm | bang-gia | /trang-cua-minh (edited sentence = check again)
 #   so: <ma>                                                 final draft compared with the top pages (code printed by bai.sh so); any later edit makes it stale
-# Notes holding only that:/so: lines are ADDED to the old notes, anything else replaces them.
+#   top: <url> <url> <url>                                  top pages to compare with, printed back in the Mac command
+# New notes only replace old notes of the same kind (cum, hon, anh, so, top); that: and gop: are added. Nothing else is lost.
 #   gop: /bai-cu                                            its gsc_bai(days=365) queries are listed above
 import collections
 import glob
@@ -34,10 +35,10 @@ def f(slug):
 
 
 def doc_ghi(txt):
-    g = {'cum': [], 'hon': [], 'anh': [], 'gop': [], 'that': [], 'so': []}
+    g = {k: [] for k in ('cum', 'hon', 'anh', 'gop', 'that', 'so', 'top')}
     for l in txt.split('\n'):
         l = l.strip()
-        m = re.match(r'(hon|anh|gop|that|so):\s*(.+)', l)
+        m = re.match(r'(hon|anh|gop|that|so|top):\s*(.+)', l)
         if m:
             g[m.group(1)].append(m.group(2).strip('/ ') if m.group(1) == 'gop' else m.group(2))
             continue
@@ -222,18 +223,38 @@ def anh(g, src, B, img):
     return loi, nhac
 
 
-def soat(slug, txt=''):
+LOAI = re.compile(r'(hon|anh|gop|that|so|top):')
+
+
+def tron_ghi(cu, moi, slug):
+    """old notes + new notes: a kind given again replaces the old lines of that kind, that:/gop: add up"""
+    loai = lambda l: (LOAI.match(l) or [0, 'cum'])[1]
+    dong = lambda x: [l.strip() for l in x.split('\n') if l.strip() and not l.strip().startswith('#')]
+    moi = dong(moi)
+    thay = {loai(l) for l in moi} - {'that', 'gop'}
+    phang = tron(' '.join(b['text'] for b in gon.blocks(open(os.path.join(R, 'tin-tuc/nguon', slug + '.html'), encoding='utf-8').read())))
+    # a source noted for a sentence that is no longer in the article is dropped; the new sentence still needs its own
+    con = [l for l in dong(cu) if loai(l) not in thay and not (loai(l) == 'that' and tron(l[5:].rpartition('|')[0]) not in phang)]
+    return '\n'.join(dict.fromkeys(con + moi)) + '\n'
+
+
+def top(slug):
+    return ' '.join(doc_ghi(open(f(slug), encoding='utf-8').read())['top']).split() if os.path.exists(f(slug)) else []
+
+
+def ghi(slug, txt):
     os.makedirs(D, exist_ok=True)
     if txt.strip():
         txt = mo_so(txt, slug)
-        moi = doc_ghi(txt)
-        if os.path.exists(f(slug)) and not any(moi[k] for k in ('cum', 'hon', 'anh', 'gop')):
-            cu = open(f(slug), encoding='utf-8').read()
-            if moi['so']:
-                cu = re.sub(r'(?m)^so:.*\n?', '', cu)
-            txt = cu.rstrip('\n') + '\n' + txt
+        doc_ghi(txt)
+        if os.path.exists(f(slug)):
+            txt = tron_ghi(open(f(slug), encoding='utf-8').read(), txt, slug)
         open(f(slug), 'w', encoding='utf-8').write(txt)
-    elif not os.path.exists(f(slug)):
+
+
+def soat(slug, txt=''):
+    ghi(slug, txt)
+    if not os.path.exists(f(slug)):
         sys.exit(open(__file__, encoding='utf-8').read().split('\nimport')[0])
     g = doc_ghi(open(f(slug), encoding='utf-8').read())
     e = next((x for x in json.load(open(os.path.join(R, 'tin-tuc/danh-sach.json'), encoding='utf-8')) if x['file'] == slug + '.html'), {})

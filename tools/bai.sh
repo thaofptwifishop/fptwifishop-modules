@@ -35,14 +35,16 @@ top)
     if [ -s "$T/$i.html" ]; then python3 -I -B "$T/dan-y.py" "$T/$i.html" "${u%%\?*}"; else echo "=== $u: khong mo duoc -> firecrawl_scrape"; fi
   done; rm -rf "$T" ;;
 so)
-  T=$(mktemp -d); lay tools/dan-y.py "$T/dan-y.py"; lay tools/so-top.py "$T/so-top.py"; s=${1#/}; shift; i=0; A=()
+  K=; T=$(mktemp -d); lay tools/dan-y.py "$T/dan-y.py"; lay tools/so-top.py "$T/so-top.py"; s=${1#/}; shift; i=0; A=()
   if [ -n "$SHA" ]; then
     curl -sf -m 60 "$G/$SHA/tin-tuc/bai/$s.html" -o "$T/minh.html" || { K=$T; kho; cat "$T/r/modules/$s/"*_copN.html > "$K/minh.html" 2>/dev/null || { echo "khong co bai hay ladypage $s o $SHA"; exit 1; }; rm -rf "$T"; T=$K; }
   else curl -sfL -m 30 "$S/$s" -o "$T/minh.html" || { echo "khong mo duoc $S/$s"; exit 1; }; fi
   for u in "$@"; do i=$((i+1)); tai1 "$u" "$T/$i.html" & done; wait
   i=0; for u in "$@"; do i=$((i+1)); n=${u#*://}; n=${n%%/*}
     if [ -s "$T/$i.html" ]; then A+=("$n=$T/$i.html"); else echo "$u: khong mo duoc -> firecrawl_scrape"; fi
-  done; python3 -B "$T/so-top.py" "$T/minh.html" "${A[@]}"; rm -rf "$T" ;;
+  done; python3 -B "$T/so-top.py" "$T/minh.html" "${A[@]}"
+  # the compared draft is the one that gets published: keep it on the Mac now (saves the "luu" step)
+  if [ -n "$SHA" ] && [ -z "$K" ]; then cp "$T/minh.html" "$s.html.moi" && mv -f "$s.html.moi" "$s.html" && echo "da luu $s.html vao thu muc nay" || echo "CHUA LUU $s.html"; fi; rm -rf "$T" ;;
 luu)
   SHA=$1; shift; n=0
   # through a temp name: macOS refuses to write into an old file that iCloud has moved off the disk ("Resource deadlock avoided")
