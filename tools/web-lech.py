@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
-# Live landing pages against the repo: which blocks are behind (paste), which were edited by hand on the web (do NOT overwrite).
-#   Mac:   bash bai.sh lech [slug ...]        (no slug = every page that has files in modules/ or head/)
-#   Repo:  python3 tools/web-lech.py [slug ...] [--html <folder with <slug>.html>]
+# Live pages and articles against the repo: what is behind (paste), what was edited by hand on the web (do NOT overwrite).
+#   Mac:   bash bai.sh lech [slug ...]        (no slug = every page that has files in modules/ or head/, and every article)
+#          bash bai.sh lech bai               only the articles
+#   Repo:  python3 tools/web-lech.py [bai | slug ...] [--html <folder with <slug>.html>]
 # Every live block is matched to its file, then to the older versions of that file in git:
 #   OK = newest version | CU = an older version, text or price changed since -> in the paste command | code = older, only script/CSS changed
 #   GIU = older, but Thao has not decided yet (data/dong-bo-giu.json)
@@ -11,6 +12,7 @@ import concurrent.futures as cf
 import glob
 import hashlib
 import importlib
+import json
 import os
 import re
 import subprocess
@@ -143,11 +145,79 @@ def mot(slug, t):
     return ra
 
 
+def chu_bai(h):
+    """article -> what a reader or Google gets, in order: text, links, pictures, schema (CSS left out)"""
+    ra = []
+    for x in re.split(r'(<script\b.*?</script>|<[^>]+>)', re.sub(r'<style\b.*?</style>', '', h, flags=re.S), flags=re.S):
+        if x.startswith('<script'):
+            ra.append('schema ' + nen(re.sub(r'<[^>]+>', '', x)))
+        elif x.startswith('<'):
+            ra += ['%s=%s' % (k, TT.H.unescape(v)) for k, v in re.findall(r'\b(href|src|alt)="([^"]*)"', x)]
+        elif x.strip():
+            ra.append(nen(TT.H.unescape(x)))
+    return ra
+
+
+def mot_bai(f, t):
+    """one article -> (kind, note)"""
+    m = re.search(r'<div class="[^"]*ws1ProductDetailContent[^"]*"[^>]*data-productid="\d+"[^>]*>', t)
+    if not m:
+        return 'LA', 'khong thay khung bai viet (dia chi dang chuyen huong hay la trang khac?)'
+    sau, s, het = 1, m.end(), len(t)
+    for x in re.finditer(r'<(/?)div\b', t[s:]):
+        sau += -1 if x.group(1) else 1
+        if not sau:
+            het = s + x.start()
+            break
+    web = chu_bai(t[s:het])
+    in_ = lambda x: ' | '.join(y[:40] for y in x)[:100]
+    moi = chu_bai(ban(f)[0][3])
+    if web == moi:
+        return 'OK', ''
+    sai = 'repo co: %s; web co: %s' % (in_(collections.Counter(moi) - collections.Counter(web)) or '-', in_(collections.Counter(web) - collections.Counter(moi)) or '-')
+    tung = set(moi)  # everything any version ever said: text on the web that is not in here was typed there by hand
+    for h, d, m_, c in ban(f)[1:]:
+        cu = chu_bai(c)
+        if web == cu:
+            return 'CU', 'web = ban %s; %s' % (d, sai)
+        tung.update(cu)
+    la = [x for x in web if x not in tung]
+    return ('LA', 'chi web co: %s; %s' % (in_(la), sai)) if la else ('CU', sai)
+
+
+def tin(ds, web):
+    """report the articles, then the paste command"""
+    dem, dan = {}, []
+    for x in ds:
+        s = x['url'].strip('/')
+        if web[s].startswith('LOI '):
+            print('/%s: khong mo duoc (%s)' % (s, web[s][4:]))
+            continue
+        k, note = mot_bai('tin-tuc/bai/' + x['file'], web[s])
+        if k != 'OK' and x['file'][:-5] in DB.GIU['bai']:
+            k, note = 'GIU', DB.GIU['bai'][x['file'][:-5]]
+        dem[k] = dem.get(k, 0) + 1
+        if k != 'OK':
+            print('/%s  %s  %s' % (s[:60], k, note))
+        if k == 'CU':
+            dan.append(x['file'][:-5])
+    print('%d bai tin: %s' % (len(ds), ', '.join('%s %d' % x for x in sorted(dem.items()))))
+    if dan:
+        print("BAI TIN %d bai (tab ManageProduct?type=blog, nap light-tools nhu tren): await __baiDanNhieu(%s,'%s')" % (len(dan), json.dumps(dan), DB.git('rev-parse', 'HEAD').stdout.strip()))
+
+
 def main():
     a = sys.argv[1:]
     thu = a[a.index('--html') + 1] if '--html' in a else None
     ds = [x.strip('/') for x in a if not x.startswith('--') and x != thu]
-    if not ds:
+    bai = [x for x in json.load(open('tin-tuc/danh-sach.json', encoding='utf-8')) if x['url'].strip('/') and not x.get('nhap') and os.path.exists('tin-tuc/bai/' + x['file'])]
+    chi_bai = ds == ['bai']
+    if ds and not chi_bai:
+        bai = [x for x in bai if x['url'].strip('/') in ds]
+        ds = [d for d in ds if d not in {x['url'].strip('/') for x in bai}]
+    elif chi_bai:
+        ds = []
+    else:
         ds = sorted({SLUG.get(d, d) for d in os.listdir('modules') if os.path.isdir('modules/' + d)} | {f[5:-5] for f in glob.glob('head/*.html')})
         ds = [d for d in ds if d not in BO and (not thu or os.path.exists('%s/%s.html' % (thu, d)))]
 
@@ -157,7 +227,8 @@ def main():
         except (OSError, urllib.error.URLError) as e:
             return 'LOI ' + str(e)[:80]
     with cf.ThreadPoolExecutor(6) as ex:
-        web = dict(zip(ds, ex.map(tai, ds)))
+        cac = list(dict.fromkeys(ds + [x['url'].strip('/') for x in bai]))
+        web = dict(zip(cac, ex.map(tai, cac)))
     dem, dan, dau = {}, [], []
     for s in ds:
         if web[s].startswith('LOI '):
@@ -178,12 +249,17 @@ def main():
                 chu_nha[f, cop] = s
     dan = [[s, [x for x in p if chu_nha[tuple(x)] == s]] for s, p in dan]
     dan = [[s, p] for s, p in dan if p]
-    print('%d trang: %s' % (len(ds), ', '.join('%s %d' % x for x in sorted(dem.items()))))
+    if ds:
+        print('%d trang: %s' % (len(ds), ', '.join('%s %d' % x for x in sorted(dem.items()))))
     if dan or dau:
         sha = DB.git('rev-parse', 'HEAD').stdout.strip()
         if DB.git('status', '--porcelain', '--', 'modules', 'head').stdout.strip():
             print('(repo con file chua day len -> commit + push truoc khi dan)')
         DB.lenh(dan, dau, sha)
+    if bai:
+        if thu:
+            bai = [x for x in bai if not web[x['url'].strip('/')].startswith('LOI ')]
+        tin(bai, web)
     return 0
 
 

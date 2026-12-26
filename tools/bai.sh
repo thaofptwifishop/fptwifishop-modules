@@ -7,7 +7,7 @@
 #   bash bai.sh luu <sha> <slug> [slug...]                   luu HTML bai da lam tu GitHub ve thu muc nay
 #   bash bai.sh tai <slug>                                   tai trang vao tam/<slug>.html (de bai.py nhap)
 #   bash bai.sh gia                                          tai bang gia goc + bao gia nao lech (tam/bgf.html, lfp.html, lmf.html)
-#   bash bai.sh lech [slug...]                               trang landing nao tren web cu hon repo / bi sua tay, in lenh dan
+#   bash bai.sh lech [bai | slug...]                         trang, bai nao tren web cu hon repo / bi sua tay, in lenh dan (bai = chi bai tin)
 cd "$(dirname "$0")" || exit 1
 S=https://fptwifishop.vn
 G=https://raw.githubusercontent.com/thaofptwifishop/fptwifishop-modules
