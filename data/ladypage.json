@@ -17,9 +17,9 @@
    "khoi": [
 
    ]},
-  "chinh-sach-thanh-toan": {"id": "", "robots": "chua tao", "sinh": "templates/chinh-sach/build.py (chu: chinh-sach/chinh-sach-thanh-toan.txt)", "tao": {"url": "chinh-sach-thanh-toan", "ten": "Chính sách thanh toán", "title": "Thanh toán cước mạng FPT: phí lắp, hạn đóng, hoá đơn", "desc": "Lắp mạng FPT đóng những khoản nào, hạn đóng cước hằng tháng, đóng qua Hi FPT hay mã QR, trễ hạn thì sao và lấy hoá đơn điện tử ở đâu.", "img": "Files/224/dong-tien-mang-fpt-chon-phuong-thuc.jpg", "head": "head/chinh-sach-thanh-toan.html", "khoi": ["modules/chinh-sach-thanh-toan/noi-dung_copN.html"]},
+  "chinh-sach-thanh-toan": {"id": "97548", "robots": "noindex,follow", "sinh": "templates/chinh-sach/build.py (chu: chinh-sach/chinh-sach-thanh-toan.txt)", "ngay": "2026-12-26", "con": ["Thao xem trang + gửi thử form", "mở index: lp.py mo chinh-sach-thanh-toan"],
    "khoi": [
-
+    {"file": "modules/chinh-sach-thanh-toan/noi-dung_copN.html", "cop": "cop1201", "id": "1227239", "vi_tri": 5}
    ]},
   "cong-tac-vien": {"id": "84200", "robots": "index,follow", "sinh": "tools/build-ctv-head.py (chi head)",
    "khoi": [
