@@ -35,6 +35,9 @@ CHINH = {
     '/gioi-thieu': ('h', '', 'Fptwifishop.vn là kênh tư vấn, đăng ký dịch vụ FPT Telecom.', 've chung toi fptwifishop'),
     '/cong-tac-vien': ('h', 'Đăng ký cộng tác viên FPT', 'Giới thiệu khách lắp mạng, nhận hoa hồng theo hợp đồng.', 'ctv hoa hong ban hang affiliate doi tac'),
     '/tin-tuc': ('h', 'Tin tức và hướng dẫn', 'Khuyến mãi, hướng dẫn dùng modem, xử lý lỗi WiFi, truyền hình FPT Play.', 'bai viet meo'),
+    '/chinh-sach-bao-mat': ('h', 'Chính sách bảo mật', 'Website nhận thông tin gì, dùng vào việc gì và quyền của bạn.', 'quy dinh du lieu ca nhan cookie dieu khoan'),
+    '/chinh-sach-thanh-toan': ('h', 'Chính sách thanh toán', 'Các khoản đóng khi lắp, hạn đóng cước, cách đóng tiền, hoá đơn.', 'quy dinh dong cuoc dong tien phi hoa mang tra truoc tra sau hoan tien dieu khoan'),
+    '/chinh-sach-lap-dat-bao-hanh': ('h', 'Chính sách lắp đặt và bảo hành', 'Các bước lắp, đổi modem hỏng, bảo hành camera, chuyển địa điểm.', 'quy dinh bao tri doi modem quy trinh lap dieu khoan'),
     '/fcitizen': ('g', '', 'Ưu đãi riêng cho cán bộ nhân viên Tập đoàn FPT.', 'nhan vien fpt cbnv uu dai 30%'),
 }
 AN = {'/', '/chinh-sach-bao-mat-website-fptwifishopvn', '/bang-gia-fpt', '/ngoai-hang-anh', '/dang-ky-lap-mang-fpt', '/tim-kiem', '/meo-thu-thuat', '/wifi'}
@@ -105,8 +108,6 @@ def dung(tsv=''):
         elif e['loai'] == 'tinh':
             n, k = 'k', tinh_tu(e['tinh'])
             t, d = 'Lắp mạng FPT ' + (doc('data/tinh-%s.json' % e['tinh']).get('ten_ngan') or doc('data/tinh-%s.json' % e['tinh'])['ten']), tinh_mo(e['tinh'])
-        elif u.startswith('/chinh-sach'):
-            n, k = 'h', 'quy dinh dieu khoan'
         elif e['loai'] == 'san-pham' or re.match(r'/(camera-fpt-[a-z0-9-]{3,9}$|dau-ghi|modem-fpt-ax)', u):
             n = 's'
         elif e['loai'] == 'landing':

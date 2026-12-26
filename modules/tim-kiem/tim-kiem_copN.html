@@ -88,7 +88,7 @@
       n += soft ? p / 5 : p;
     });
     if (miss && (miss > 1 || hard.length < 3)) { return 0; }
-    if (r.t.indexOf(' ' + q + ' ') >= 0) { n += 14; } else if (r.k.indexOf(' ' + q + ' ') >= 0) { n += 12; } else {
+    if (r.t.indexOf(' ' + q + ' ') >= 0) { n += 14 + Math.max(0, 3 - r.t.indexOf(' ' + q + ' ') / 10); } else if (r.k.indexOf(' ' + q + ' ') >= 0) { n += 12; } else {
       for (i = 0; i + 1 < ws.length; i += 1) { if (r.t.indexOf(' ' + ws[i] + ' ' + ws[i + 1] + ' ') >= 0) { n += 4; } else if (r.k.indexOf(' ' + ws[i] + ' ' + ws[i + 1] + ' ') >= 0) { n += 3; } }
     }
     if (r.group !== 'b') { n += 3; }
