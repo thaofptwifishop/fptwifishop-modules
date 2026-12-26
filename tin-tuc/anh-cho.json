@@ -1,11 +1,17 @@
 [
  {
-  "mota": "Ảnh bìa bài viết khung ngang. Bên trái, chiếm một nửa khung, trên nền trắng: dòng tiêu đề chữ xanh đậm, không nghiêng, rất to \"Mở port modem FPT\", bên dưới dòng nhỏ hơn màu cam \"Hướng dẫn theo từng dòng máy\". Bên phải: ảnh chụp thật đúng 1 chiếc modem màu trắng lấy y nguyên góc mặt trước trong ảnh đính kèm, thân đứng, không ăng-ten, giữ nguyên, không vẽ thêm hay sửa chi tiết. Modem đặt trên bàn gỗ sáng trong phòng làm việc nhà Việt Nam, dây đi khuất ra sau máy. Phía sau mờ là khách ngồi dùng laptop, mặt lưng laptop quay về phía máy ảnh, không thấy màn hình. Khách hàng là một phụ nữ Việt Nam khoảng 30 tuổi, gương mặt xinh tươi tự nhiên, tóc đen dài ngang vai, áo sơ mi màu kem kín đáo. Ánh sáng tự nhiên. Mọi chữ cách mép ảnh ít nhất 10%. Ngoài logo có sẵn trên modem, chỉ có đúng 2 dòng chữ trên, không số điện thoại, không giá.",
+  "mota": "Ảnh bìa bài viết khung ngang. Bên trái, chiếm một nửa khung, trên nền trắng: dòng tiêu đề chữ xanh đậm, không nghiêng, rất to \"Mạng FPT hôm nay bị lỗi?\", bên dưới dòng nhỏ hơn màu cam \"Do khu vực hay do nhà bạn\". Bên phải: ảnh chụp thật trong phòng khách nhà Việt Nam ban ngày. Khách đứng cạnh kệ tivi gỗ, một tay cầm điện thoại áp tai đang gọi, mắt nhìn về chiếc modem trên kệ, vẻ mặt hơi băn khoăn. Đúng 1 chiếc modem trong ảnh đính kèm, giữ nguyên hình dáng, màu trắng, hai ăng-ten và chữ trên mặt máy, không vẽ thêm hay sửa chi tiết, dây đi khuất ra sau máy. Khách hàng là một phụ nữ Việt Nam khoảng 30 tuổi, gương mặt xinh tươi tự nhiên, tóc đen dài ngang vai, áo sơ mi màu kem kín đáo. Ánh sáng tự nhiên. Mọi chữ cách mép ảnh ít nhất 10%. Ngoài logo có sẵn trên modem, chỉ có đúng 2 dòng chữ trên, không số điện thoại, không giá.",
   "exp": {
    "khung": "16:9",
    "mau": [
-    "/Files/224/Modemaccesspoint/modem-fpt-ax3000cv2.webp"
+    "/Files/224/Modemaccesspoint/modem-fpt-ax3000gz-v3.webp"
    ]
+  }
+ },
+ {
+  "mota": "Hình minh hoạ phẳng, nét gọn, nền xanh rất nhạt, chia đôi trái phải bằng một đường kẻ dọc trắng. Mỗi nửa vẽ một dãy đúng 3 ngôi nhà phố Việt Nam giống nhau, đứng cạnh nhau, trên mái mỗi nhà có đúng 1 biểu tượng sóng WiFi. Nửa trái: cả 3 biểu tượng WiFi đều màu đỏ và có dấu gạch chéo. Nửa phải: biểu tượng WiFi của nhà ở giữa màu đỏ có dấu gạch chéo, biểu tượng của 2 nhà hai bên màu xanh lá, không gạch chéo. Phía trên mỗi nửa có một dòng chữ xanh đậm to, rõ. Trong ảnh chỉ có đúng 2 dòng chữ: nửa trái \"Sự cố khu vực\", nửa phải \"Lỗi riêng nhà bạn\". Không thêm chữ nào khác, không logo, không người, không giá.",
+  "exp": {
+   "khung": "3:2"
   }
  }
 ]
