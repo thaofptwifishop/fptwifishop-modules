@@ -73,6 +73,7 @@ Tách từ TOM_TAT.md ngày 24/12/2026, giữ nguyên văn. Việc mới xong: t
 - ✅ 24/12 Gộp 301 bằng `__gop`: /combo-sky-f2-fpt, /combo-internet-truyen-hinh-fpt-sky-f1 → /goi-sky-fpt. Bản cũ (localStorage): `__gopBak_<slug>`, `__soBak_<id>`, `__smBak_<811|863>_2026-12-24_<id bài giữ>`.
 - ✅ 24/12 Gộp 301 bằng `__gop`: /combo-internet-truyen-hinh-fpt-meta-f1 → /meta-fpt. Bản cũ (localStorage): `__gopBak_<slug>`, `__soBak_<id>`, `__smBak_<811|863>_2026-12-24_<id bài giữ>`.
 - ✅ 24/12 Viết lại /combo-internet-truyen-hinh-fpt-play-2025-… (id 152437; bỏ 8 ảnh cũ, 2 ảnh Light mới; SHA 8a969f4; hoàn tác `__baiUndo`). `gop` nay nhận trang đích làm bài giữ. /lap-dat-fpt-play cop205: tặng camera khi trả trước 12 tháng hoặc gói Triple (Thao 24/12).
+- ✅ 26/12 Gộp 301 bằng `__gop`: /lap-wifi-fpt-binh-duong-toc-do-cao-gia-uu-dai → /lap-mang-fpt. Bản cũ (localStorage): `__gopBak_<slug>`, `__soBak_<id>`, `__smBak_<811|863>_2026-12-26_<id bài giữ>`.
 
 # Mục đề tài, đề xuất, còn chờ Thao trong bản TOM_TAT cũ (chép ngày 24/12/2026; bản đang dùng ở TOM_TAT.md)
 
