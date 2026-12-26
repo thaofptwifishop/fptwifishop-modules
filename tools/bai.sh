@@ -13,7 +13,7 @@ S=https://fptwifishop.vn
 G=https://raw.githubusercontent.com/thaofptwifishop/fptwifishop-modules
 # always the newest version of this file (skipped inside the repo)
 F=$(basename "$0")
-if [ -z "$BAI_MOI" ] && [ ! -d ../.git ]; then M=$(mktemp); if curl -sf -m 15 "$G/main/tools/bai.sh" -o "$M" && [ -s "$M" ] && ! cmp -s "$M" "$F"; then cat "$M" > "$F"; rm -f "$M"; BAI_MOI=1 exec bash "$F" "$@"; fi; rm -f "$M"; fi
+if [ -z "$BAI_MOI" ] && [ ! -d ../.git ]; then M=$(mktemp); if curl -sf -m 15 "$G/main/tools/bai.sh" -o "$M" && [ -s "$M" ] && ! cmp -s "$M" "$F"; then cp "$M" "$F.moi" && mv -f "$F.moi" "$F"; rm -f "$M"; BAI_MOI=1 exec bash "$F" "$@"; fi; rm -f "$M"; fi
 lay() { curl -sf -m 60 "$G/${SHA:-main}/$1" -o "$2" || { echo "khong tai duoc $1"; exit 1; }; }
 tai1() { curl -sfL -m 30 --compressed -A 'Mozilla/5.0' "$1" -o "$2" || rm -f "$2"; }
 kho() { T=$(mktemp -d); git clone -q ${SHA:+-n} https://github.com/thaofptwifishop/fptwifishop-modules "$T/r" || { echo "khong tai duoc repo"; exit 1; }; [ -z "$SHA" ] || git -C "$T/r" checkout -q "$SHA"; }
@@ -43,8 +43,11 @@ so)
     if [ -s "$T/$i.html" ]; then A+=("$n=$T/$i.html"); else echo "$u: khong mo duoc -> firecrawl_scrape"; fi
   done; python3 -B "$T/so-top.py" "$T/minh.html" "${A[@]}"; rm -rf "$T" ;;
 luu)
-  SHA=$1; shift
-  for s in "$@"; do lay "tin-tuc/bai/$s.html" "$s.html"; echo "da luu $s.html"; done ;;
+  SHA=$1; shift; n=0
+  # through a temp name: macOS refuses to write into an old file that iCloud has moved off the disk ("Resource deadlock avoided")
+  for s in "$@"; do
+    if curl -sf -m 60 "$G/$SHA/tin-tuc/bai/$s.html" -o "$s.html.moi" && [ -s "$s.html.moi" ] && mv -f "$s.html.moi" "$s.html"; then n=$((n+1)); else echo "CHUA LUU $s.html"; fi
+  done; echo "da luu $n/$# bai" ;;
 tai)
   mkdir -p tam; curl -sf -m 30 "$S/${1#/}" -o "tam/${1#/}.html" && echo "tam/${1#/}.html" || echo "khong mo duoc" ;;
 gia)
