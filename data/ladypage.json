@@ -13,7 +13,7 @@
    "khoi": [
     {"file": "modules/chinh-sach-bao-mat/noi-dung_copN.html", "cop": "cop1203", "id": "1227241", "vi_tri": 5}
    ]},
-  "chinh-sach-lap-dat-bao-hanh": {"id": "97549", "robots": "noindex,follow", "sinh": "templates/chinh-sach/build.py (chu: chinh-sach/chinh-sach-lap-dat-bao-hanh.txt)", "ngay": "2026-12-26",
+  "chinh-sach-lap-dat-bao-hanh": {"id": "97549", "robots": "index,follow", "sinh": "templates/chinh-sach/build.py (chu: chinh-sach/chinh-sach-lap-dat-bao-hanh.txt)", "ngay": "2026-12-26", "con": ["xin lập chỉ mục"],
    "khoi": [
     {"file": "modules/chinh-sach-lap-dat-bao-hanh/noi-dung_copN.html", "cop": "cop1202", "id": "1227240", "vi_tri": 5}
    ]},
