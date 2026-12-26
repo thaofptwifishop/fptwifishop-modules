@@ -9,7 +9,7 @@
    "khoi": [
     {"file": "modules/cam-on-ctv/cam-on_copN.html", "cop": "cop1163", "id": "1204789", "vi_tri": 1}
    ]},
-  "chinh-sach-bao-mat": {"id": "97550", "robots": "noindex,follow", "sinh": "templates/chinh-sach/build.py (chu: chinh-sach/chinh-sach-bao-mat.txt)", "ngay": "2026-12-26",
+  "chinh-sach-bao-mat": {"id": "97550", "robots": "index,follow", "sinh": "templates/chinh-sach/build.py (chu: chinh-sach/chinh-sach-bao-mat.txt)", "ngay": "2026-12-26", "con": ["xin lập chỉ mục"],
    "khoi": [
     {"file": "modules/chinh-sach-bao-mat/noi-dung_copN.html", "cop": "cop1203", "id": "1227241", "vi_tri": 5}
    ]},
