@@ -9,7 +9,7 @@ Gắn thư mục Mac: "viet bai tin tuc" (báo cáo quét ở `quet-gia/ket-qua-
 ## VIỆC KẾ TIẾP
 - Đợt quét 13/12 đã xử lý xong (xem KE_HOACH 13/12 15:40). Báo cáo làm lại: giá thường + Triple 34/34 khớp.
 - Lần sau: Thao chạy `quet-gia.js` / `quet-triple.js` trên Mac → Claude đọc BAO-CAO*.txt.
-- build-bai muốn đổi An Tâm HCM 205→230k ở 2 bài (lap-mang-fpt-tang-camera, tong-dai-camera-fpt): Thao 13/12 bỏ qua, không dán (máy tự giữ: `data/dong-bo-giu.json` mục `bai`). m2-an-tam lệch repo chỉ code JS không chạy trên trang tỉnh → không cần dán riêng.
+- An Tâm (Thao 26/12): chỉ Internet + camera, 230.000đ là gói Triple → web giữ 205.000đ (Bình Dương cũ), nơi khác gọi báo giá; máy không kéo ô An Tâm từ /bang-gia-fpt nữa (`data/dong-bo-giu.json` mục `tinh`). m2-an-tam lệch repo chỉ code JS không chạy trên trang tỉnh → không cần dán riêng.
 - Còn (cũ): ảnh + tính năng 5 thẻ An Tâm 7 chờ Thao gửi ảnh → __bgf('card',...). Cà Mau 62 xã + Trà Vinh 3 xã API giá lạ (10/12) = giữ giá cũ.
 
 ## FTEL30 (14/12)
