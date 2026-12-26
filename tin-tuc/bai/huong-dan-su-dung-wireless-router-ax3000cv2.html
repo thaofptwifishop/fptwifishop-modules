@@ -217,7 +217,7 @@
 <thead><tr><th>Ô trên màn hình</th><th>Ý nghĩa</th></tr></thead>
 <tbody>
 <tr><td>Router LAN IPv4 Address</td><td>Địa chỉ IP của máy, cũng là địa chỉ đăng nhập</td></tr>
-<tr><td>Subnet mask</td><td>Mặt nạ mạng, thường là 255.255.255.0</td></tr>
+<tr><td>Subnet mask</td><td>Mặt nạ mạng, mặc định 255.255.255.0</td></tr>
 <tr><td>DHCP start / end address</td><td>IP đầu và cuối cấp cho thiết bị trong nhà</td></tr>
 <tr><td>Leasetime</td><td>Thời gian giữ mỗi địa chỉ IP</td></tr>
 <tr><td>Define custom servers</td><td>Bật (Enable) để tự nhập DNS, Disable là không dùng</td></tr>
@@ -255,7 +255,7 @@
 </div>
 <p>Phân vân có nên reset không, bạn xem thêm bài <a href="/reset-modem-fpt-dung-cach-va-xu-ly-khi-reset-xong-mat-mang">reset modem FPT</a>.</p>
 <h3>Firmware AX3000CV2 có cần tự tải không?</h3>
-<p>Không cần. FPT cập nhật firmware tự động, cập nhật xong máy khởi động lại trong 1–2 phút. Bạn đừng rút điện lúc này.</p>
+<p>Bạn không phải tự tải firmware, FPT cập nhật tự động. Cập nhật xong, máy khởi động lại trong 1–2 phút, bạn đừng rút điện lúc này.</p>
 
 <h2>Vị trí đặt máy và lưu ý an toàn</h2>
 <p>Đặt máy cách sàn 1–1,5m, cách tường 30cm. Tránh lò vi sóng, tivi và tủ lạnh.</p>
@@ -281,11 +281,11 @@
 <h3>Mesh qua dây LAN hay qua WiFi tốt hơn?</h3>
 <p>Dây LAN tốt hơn, vì Mesh không dây không ổn định bằng Mesh có dây. Chỉ nên dùng Mesh không dây khi nhà không đi dây được. Bạn đặt máy phụ ở chỗ còn bắt sóng khoẻ.</p>
 <h3>AX3000CV2 có ẩn tên WiFi được không?</h3>
-<p>Không. Máy chưa có mục ẩn tên WiFi. Bạn nên đặt mật khẩu mạnh. Dùng modem khác thì xem <a href="/huong-dan-an-ten-wifi-fpt">cách ẩn WiFi FPT</a> .</p>
+<p>Không. Máy chưa có mục ẩn tên WiFi, bạn nên đặt mật khẩu mạnh để chặn người lạ. Dùng modem khác thì xem bài <a href="/huong-dan-an-ten-wifi-fpt">cách ẩn WiFi FPT</a>.</p>
 <h3>Mua AX3000CV2 cũ có được bảo hành không?</h3>
 <p>FPT bảo hành hàng chính hãng mới. Mua máy cũ hoặc máy không rõ nguồn gốc, bạn nên hỏi kỹ người bán về bảo hành trước.</p>
 
 <h2>Kết luận</h2>
 <p>Với AX3000CV2, bạn đăng nhập ở 192.168.100.1 và nên Mesh bằng dây LAN. Mạng lỗi hoặc mới reset thì gọi 1900 6600. Nhà chưa có mạng, xem <a href="/lap-mang-fpt">lắp mạng FPT</a> hoặc gọi, nhắn Zalo <a href="tel:0933000870">0933 000 870</a>.</p>
 </div>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Access Point AX3000CV2 có phải là modem không?", "acceptedAnswer": {"@type": "Answer", "text": "Máy làm được cả hai. Đặt chế độ PPPoE thì AX3000CV2 là router chính của nhà. Đặt Bridge và vai trò Agent thì máy là Access Point, phát thêm sóng cho modem chính."}}, {"@type": "Question", "name": "AX3000CV2 Mesh được với modem nào?", "acceptedAnswer": {"@type": "Answer", "text": "Theo tài liệu của FPT, AX3000CV2 Mesh được với AX3000CV2, AX3000C và AX1800C. Khi ghép với AX1800C, máy AX1800C làm Controller, còn AX3000CV2 làm Agent."}}, {"@type": "Question", "name": "Mesh qua dây LAN hay qua WiFi tốt hơn?", "acceptedAnswer": {"@type": "Answer", "text": "Dây LAN tốt hơn, vì Mesh không dây không ổn định bằng Mesh có dây. Chỉ nên dùng Mesh không dây khi nhà không đi dây được. Bạn đặt máy phụ ở chỗ còn bắt sóng khoẻ."}}, {"@type": "Question", "name": "AX3000CV2 có ẩn tên WiFi được không?", "acceptedAnswer": {"@type": "Answer", "text": "Không. Máy chưa có mục ẩn tên WiFi. Bạn nên đặt mật khẩu mạnh. Dùng modem khác thì xem cách ẩn WiFi FPT ."}}, {"@type": "Question", "name": "Mua AX3000CV2 cũ có được bảo hành không?", "acceptedAnswer": {"@type": "Answer", "text": "FPT bảo hành hàng chính hãng mới. Mua máy cũ hoặc máy không rõ nguồn gốc, bạn nên hỏi kỹ người bán về bảo hành trước."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Access Point AX3000CV2 có phải là modem không?", "acceptedAnswer": {"@type": "Answer", "text": "Máy làm được cả hai. Đặt chế độ PPPoE thì AX3000CV2 là router chính của nhà. Đặt Bridge và vai trò Agent thì máy là Access Point, phát thêm sóng cho modem chính."}}, {"@type": "Question", "name": "AX3000CV2 Mesh được với modem nào?", "acceptedAnswer": {"@type": "Answer", "text": "Theo tài liệu của FPT, AX3000CV2 Mesh được với AX3000CV2, AX3000C và AX1800C. Khi ghép với AX1800C, máy AX1800C làm Controller, còn AX3000CV2 làm Agent."}}, {"@type": "Question", "name": "Mesh qua dây LAN hay qua WiFi tốt hơn?", "acceptedAnswer": {"@type": "Answer", "text": "Dây LAN tốt hơn, vì Mesh không dây không ổn định bằng Mesh có dây. Chỉ nên dùng Mesh không dây khi nhà không đi dây được. Bạn đặt máy phụ ở chỗ còn bắt sóng khoẻ."}}, {"@type": "Question", "name": "AX3000CV2 có ẩn tên WiFi được không?", "acceptedAnswer": {"@type": "Answer", "text": "Không. Máy chưa có mục ẩn tên WiFi, bạn nên đặt mật khẩu mạnh để chặn người lạ. Dùng modem khác thì xem bài cách ẩn WiFi FPT ."}}, {"@type": "Question", "name": "Mua AX3000CV2 cũ có được bảo hành không?", "acceptedAnswer": {"@type": "Answer", "text": "FPT bảo hành hàng chính hãng mới. Mua máy cũ hoặc máy không rõ nguồn gốc, bạn nên hỏi kỹ người bán về bảo hành trước."}}]}</script>
