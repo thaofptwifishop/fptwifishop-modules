@@ -11,6 +11,9 @@
 cd "$(dirname "$0")" || exit 1
 S=https://fptwifishop.vn
 G=https://raw.githubusercontent.com/thaofptwifishop/fptwifishop-modules
+# always the newest version of this file (skipped inside the repo)
+F=$(basename "$0")
+if [ -z "$BAI_MOI" ] && [ ! -d ../.git ]; then M=$(mktemp); if curl -sf -m 15 "$G/main/tools/bai.sh" -o "$M" && [ -s "$M" ] && ! cmp -s "$M" "$F"; then cat "$M" > "$F"; rm -f "$M"; BAI_MOI=1 exec bash "$F" "$@"; fi; rm -f "$M"; fi
 lay() { curl -sf -m 60 "$G/${SHA:-main}/$1" -o "$2" || { echo "khong tai duoc $1"; exit 1; }; }
 tai1() { curl -sfL -m 30 --compressed -A 'Mozilla/5.0' "$1" -o "$2" || rm -f "$2"; }
 kho() { T=$(mktemp -d); git clone -q ${SHA:+-n} https://github.com/thaofptwifishop/fptwifishop-modules "$T/r" || { echo "khong tai duoc repo"; exit 1; }; [ -z "$SHA" ] || git -C "$T/r" checkout -q "$SHA"; }
@@ -50,5 +53,5 @@ gia)
   P=$PWD/tam; kho; (cd "$T/r" && python3 -B tools/dong-bo-tat-ca.py --xem --nguon "$P/bgf.html" --play "$P/lfp.html" --lmf "$P/lmf.html"); rm -rf "$T" ;;
 lech)
   kho; (cd "$T/r" && python3 -B tools/web-lech.py "$@"); rm -rf "$T" ;;
-*) sed -n '2,10p' "$(basename "$0")" ;;
+*) sed -n '2,10p' "$F" ;;
 esac
