@@ -9,9 +9,9 @@
    "khoi": [
     {"file": "modules/cam-on-ctv/cam-on_copN.html", "cop": "cop1163", "id": "1204789", "vi_tri": 1}
    ]},
-  "chinh-sach-bao-mat": {"id": "", "robots": "chua tao", "sinh": "templates/chinh-sach/build.py (chu: chinh-sach/chinh-sach-bao-mat.txt)", "tao": {"url": "chinh-sach-bao-mat", "ten": "Chính sách bảo mật", "title": "Chính sách bảo mật thông tin cá nhân | fptwifishop.vn", "desc": "Fptwifishop.vn nhận thông tin gì của bạn, dùng cookie và quảng cáo Google ra sao, chuyển cho ai, giữ bao lâu và cách yêu cầu xem, sửa, xoá dữ liệu.", "img": "Files/224/bao-mat-mang-wifi-nhieu-thiet-bi.jpg", "head": "head/chinh-sach-bao-mat.html", "khoi": ["modules/chinh-sach-bao-mat/noi-dung_copN.html"]},
+  "chinh-sach-bao-mat": {"id": "97550", "robots": "noindex,follow", "sinh": "templates/chinh-sach/build.py (chu: chinh-sach/chinh-sach-bao-mat.txt)", "ngay": "2026-12-26", "con": ["Thao xem trang + gửi thử form", "mở index: lp.py mo chinh-sach-bao-mat"],
    "khoi": [
-
+    {"file": "modules/chinh-sach-bao-mat/noi-dung_copN.html", "cop": "cop1203", "id": "1227241", "vi_tri": 5}
    ]},
   "chinh-sach-lap-dat-bao-hanh": {"id": "97549", "robots": "noindex,follow", "sinh": "templates/chinh-sach/build.py (chu: chinh-sach/chinh-sach-lap-dat-bao-hanh.txt)", "ngay": "2026-12-26", "con": ["Thao xem trang + gửi thử form", "mở index: lp.py mo chinh-sach-lap-dat-bao-hanh"],
    "khoi": [
