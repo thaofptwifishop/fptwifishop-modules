@@ -17,7 +17,7 @@
    "khoi": [
     {"file": "modules/chinh-sach-lap-dat-bao-hanh/noi-dung_copN.html", "cop": "cop1202", "id": "1227240", "vi_tri": 5}
    ]},
-  "chinh-sach-thanh-toan": {"id": "97548", "robots": "noindex,follow", "sinh": "templates/chinh-sach/build.py (chu: chinh-sach/chinh-sach-thanh-toan.txt)", "ngay": "2026-12-26",
+  "chinh-sach-thanh-toan": {"id": "97548", "robots": "index,follow", "sinh": "templates/chinh-sach/build.py (chu: chinh-sach/chinh-sach-thanh-toan.txt)", "ngay": "2026-12-26", "con": ["xin lập chỉ mục"],
    "khoi": [
     {"file": "modules/chinh-sach-thanh-toan/noi-dung_copN.html", "cop": "cop1201", "id": "1227239", "vi_tri": 5}
    ]},
