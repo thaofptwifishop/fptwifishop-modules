@@ -121,3 +121,4 @@ Tách từ TOM_TAT.md ngày 24/12/2026, giữ nguyên văn. Việc mới xong: t
 - 26/12 /mang-fpt-co-hay-bi-cham-khong (id 316845) viết lại, đổi hướng sang "mạng FPT có tốt không": bảng nPerf 2026, ảnh đo thật gói Sky, bỏ tên cá nhân, Bình Dương, số không nguồn; bỏ 2 ảnh cũ; bản cũ: `__baiUndo('mang-fpt-co-hay-bi-cham-khong')`
 - 26/12 Viết lại /huong-dan-su-dung-wireless-router-ax3000cv2 (id 186443), giữ mọi bước + 12 ảnh, che tên PPPoE và mật khẩu WiFi trong 2 ảnh (file mới ax3000cv2-cau-hinh-pppoe.jpg, ax3000cv2-specific-ssid.jpg), bỏ ảnh SSH đặt nhầm ở Remote Web (chờ ảnh thật); hoàn tác: __baiUndo
 - 26/12 Mac mcp-gsc/server.py: gsc_gom phân biệt dấu + số từng cụm khớp gsc_tim, gsc_chon_bai bỏ bài sửa lớn chưa đủ 21 ngày (chờ Thao chạy cai-dat.sh). Cổng LAN AX3000CV2 chốt 1 Gbps, sửa /modem-fpt-ax3000cv2.
+- 26/12 /modem-fpt-ax3000cv2: Mesh ghi theo tài liệu FPT (AX3000C, AX3000CV2, AX1800C), bỏ AX1500C, AC1200C; dán cop402 + head.
