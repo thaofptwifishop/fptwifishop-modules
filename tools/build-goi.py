@@ -4,8 +4,9 @@
 # Tokens: [[MIN:<MA>]] [[MAX:<MA>]] = lowest/highest price over every price group of the 34 provinces, [[PHI]] [[BOX]] [[TEL]].
 # Light styles every td/th (width 5rem, height 2rem, border, overflow auto) -> each cell class resets them.
 # Promo line (.gskc__km): hidden by CSS, JS shows it only from tu to den (GMT+7), so it disappears by itself after den.
-import datetime, glob, json, os, re, subprocess, sys
-R = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); os.chdir(R)
+import glob, json, os, re, subprocess, sys
+R = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); os.chdir(R); sys.path.insert(0, os.path.join(R, 'tools')); sys.dont_write_bytecode = True
+import ngay
 rd = lambda p: open(p, encoding='utf-8').read()
 K = json.loads(rd('templates/goi/%s.json' % sys.argv[1])); C = json.loads(rd('data/chung.json'))
 G = [n['gia'] for f in sorted(glob.glob('data/tinh-*.json')) for n in json.loads(rd(f))['nhom'].values()]
@@ -13,6 +14,7 @@ S = 'https://fptwifishop.vn'; U = S + '/' + K['slug']; HL = C['hotline']; PHI = 
 KM = next(k for k in C['dot_khuyen_mai'] if k['ma'] == 'FTEL30')
 KM_CHU = '<strong>Giảm 30% cước tháng 12/2026 và tháng 1/2027</strong> cho khách đăng ký mới gói Combo đến hết ' + '/'.join(KM['den'].split('-')[::-1]) + '. Đăng ký tháng 1 được giảm cước tháng 1.'
 d = lambda v: format(v, ',').replace(',', '.') + 'đ'
+N = ngay.Trang(f'head/{K["slug"]}.html')
 tel = f'<a class="gskc__tel ws1Link" href="tel:{HL["tel"]}">{HL["so"]}</a>'
 na = lambda i: ' ws1adsitem' + ('' if i else ' ws1NoDelete')
 
@@ -35,9 +37,8 @@ def wr(m, html):
     out = f'<input type="hidden" class="display-none preventedit" data-ws1light1class="w1-freecustom-copN">\n<style>\n{css}\n</style>\n{html}\n'
     if os.path.exists(f'templates/goi/{m}.js'):
         out += '<script>\n' + rd(f'templates/goi/{m}.js').replace('__TU__', KM['tu']).replace('__DEN__', KM['den']) + '</script>\n'
-    os.makedirs('modules/' + K['slug'], exist_ok=True)
     f = f'modules/{K["slug"]}/{m}_copN.html'
-    open(f, 'w', encoding='utf-8').write(out); print(f, len(out.encode()))
+    N.ghi(f, out); print(f, len(out.encode()))
 
 
 # hero
@@ -119,10 +120,12 @@ wr('hoi-dap', f'''<div class="gskh"><div class="gskh__container ws1DefaultWidth"
 # head (BreadcrumbList is left out: Light prints its own on every page)
 DES = t(K['desc']); ORG = {'@type': 'Organization', 'name': 'FPT WiFi Shop', 'url': S}
 ld = {'@context': 'https://schema.org', '@graph': [
- {'@type': 'WebPage', '@id': U + '#webpage', 'url': U, 'name': K['title'], 'description': DES, 'inLanguage': 'vi-VN', 'primaryImageOfPage': S + A[0], 'dateModified': datetime.date.today().isoformat(), 'publisher': ORG},
+ {'@type': 'WebPage', '@id': U + '#webpage', 'url': U, 'name': K['title'], 'description': DES, 'inLanguage': 'vi-VN', 'primaryImageOfPage': S + A[0], 'dateModified': 'NGAY', 'publisher': ORG},
  {'@type': 'Service', '@id': U + '#service', 'name': f'Gói {K["ten"]} FPT', 'serviceType': 'Internet cáp quang', 'areaServed': {'@type': 'Country', 'name': 'Việt Nam'}, 'provider': dict(ORG, telephone='+84933000870'),
   'offers': [{'@type': 'AggregateOffer', 'name': 'Gói ' + n, 'lowPrice': str(mm(k)[0]), 'highPrice': str(mm(k)[1]), 'priceCurrency': 'VND', 'url': U} for k, n in K['ten_goi'].items()]},
  {'@type': 'FAQPage', '@id': U + '#faq', 'mainEntity': [{'@type': 'Question', 'name': q, 'acceptedAnswer': {'@type': 'Answer', 'text': a}} for q, a in FAQ]}]}
-open(f'head/{K["slug"]}.html', 'w', encoding='utf-8').write('<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False) + '</script>\n')
-print(len(K['title']), K['title']); print(len(DES), DES)
+TG = f'modules/{K["slug"]}/tinh-gia_copN.html'; cu = ngay.doc(TG)
 subprocess.run([sys.executable, 'tools/build-goi-tinh-gia.py', K['slug'], *K['tinh_gia']], check=True)
+N.xem(TG, cu, ngay.doc(TG))
+N.ghi_head('<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False) + '</script>\n')
+print(len(K['title']), K['title']); print(len(DES), DES)

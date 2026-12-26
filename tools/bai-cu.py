@@ -42,7 +42,7 @@ def soi(u):
     if 'data-productname="sub"' not in h:
         return u, -1, ['khong thay than bai'], ''
     m, a = gon.meta(h), gon.article(h)
-    t = re.sub(r'\[([^\]]*)\]\([^)]*\)', r'\1', gon.view(a)).replace('**', '')
+    t = re.sub(r'\[([^\]]*)\]\([^)]*\)', r'\1', gon.view(a)).replace('**', '').replace('<br>', ' ')
     n, d, ly = len(t.split()), 0, []
 
     def them(k, s):

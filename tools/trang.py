@@ -11,6 +11,7 @@ import collections
 import glob
 import html
 import json
+import math
 import os
 import re
 import sys
@@ -153,32 +154,60 @@ def tao(tsv):
     print('co tinh: %d, khong ro tinh: %d' % (sum(1 for e in data if e.get('tinh')), sum(1 for e in data if not e.get('tinh'))))
 
 
-def load():
+def goc():
     return json.load(open(OUT, encoding='utf-8'))
 
 
-STOP = {'fpt', 'mang', 'lap', 'wifi', 'internet', 'va', 'cho', 'tai', 'cua', 'nhanh', 'moi', 'nhat', 'gia', 'tu', 'khi', 'co', 'la', 'cach',
-        'huong', 'dan', 'the', 'nao', 'goi', 'cuoc', 'dang', 'ky', 'telecom', 'chi', 'tiet'}
+def load():
+    """page list with the newest title/keyword of our own articles, also those written after the last scan"""
+    d = goc()
+    co = {e['url']: e for e in d}
+    for x in json.load(open(os.path.join(R, 'tin-tuc', 'danh-sach.json'), encoding='utf-8')):
+        if not x['url']:
+            continue
+        e = co.get(x['url'])
+        if not e:
+            e = co[x['url']] = {'url': x['url'], 'loai': 'tin-tuc', 'tinh': None, 'ads': False, 'sitemap': False, 'robots': '', 'sua_tay': []}
+            d.append(e)
+        e['title'], e['tu_khoa_chinh'] = x['title'] or e.get('title', ''), x['keyword'] or e.get('tu_khoa_chinh', '')
+    return d
 
 
-def words(s):
-    return [w for w in fold(re.sub(r'\b20\d\d\b', '', s)).split() if w not in STOP and not w.isdigit()]
+NAM = re.compile(r'\b(20\d\d|tháng \d+|\d+/20\d\d)\b')
+CHUNG = set(('fpt mạng lắp wifi internet và cho tại của nhanh mới nhất giá từ khi có là cách hướng dẫn thế nào gói cước đăng ký telecom chi tiết '
+             'bao nhiêu gì đặt trên bằng ở mua').split())
+DONG_TU = set('tải xem dùng sử dụng kiểm tra nào lại nhà tốt làm sao mở'.split())  # light when looking for links: the topic is the noun
+DAU = re.compile('[ăâđêôơưáàảãạấầẩẫậắằẳẵặéèẻẽẹếềểễệíìỉĩịóòỏõọốồổỗộớờởỡợúùủũụứừửữựýỳỷỹỵ]')
+
+
+def diem(q, E, nhe=frozenset()):
+    """[(0..1, page)]: how much of the topic q a page covers. Rare words count most, generic ones a quarter, words side by side add.
+    Typed without accents = compared without accents. Two words side by side in the address count too (single ones do not: "an" is ẩn, ăn, an)."""
+    co_dau = bool(DAU.search(q.lower()))
+    tach = lambda s: [w if co_dau else fold(w) for w in norm(NAM.sub(' ', s.lower())).split()]
+    D = [tach(e['title']) + ['|'] + tach(e.get('tu_khoa_chinh', '')) for e in E]
+    df = collections.Counter(w for d in D for w in set(d))
+    bo = CHUNG | nhe if co_dau else {fold(w) for w in CHUNG | nhe}
+    qw = [w for w in tach(q) if w]
+    if not qw:
+        sys.exit('thieu tu khoa')
+    he = 1 if all(w in bo for w in qw) else .25
+    w = lambda x: max(.15, math.log(len(D) / (df[x] or .5))) * (he if x in bo else 1)
+    s, b = set(qw), set(zip(qw, qw[1:]))
+    wb = lambda p: (w(p[0]) + w(p[1])) / 2
+    tong = sum(map(w, s)) + sum(map(wb, b))
+    ra = []
+    for e, d in zip(E, D):
+        u = e['url'].lower().strip('/').split('-')
+        up = set(zip(u, u[1:]))
+        cu = {p for p in b if (fold(p[0]), fold(p[1])) in up}
+        cb = b & set(zip(d, d[1:])) | cu
+        ra.append(((sum(w(x) for x in s & set(d) | {x for p in cu for x in p}) + sum(map(wb, cb))) / tong, e))
+    return ra
 
 
 def kiem(q):
-    qw = words(q)
-    if not qw:
-        sys.exit('tu khoa qua chung, ghi cu the hon')
-    qb = {' '.join(p) for p in zip(qw, qw[1:])}
-    res = []
-    for e in load():
-        txt = e['url'].replace('-', ' ') + ' | ' + e['title'] + ' | ' + e.get('tu_khoa_chinh', '')
-        ew = words(txt)
-        eb = {' '.join(p) for p in zip(ew, ew[1:])}
-        sc = (len(set(qw) & set(ew)) + 2 * len(qb & eb)) / (len(set(qw)) + 2 * len(qb))
-        if sc >= 0.5:
-            res.append((sc, e))
-    res.sort(key=lambda x: (-x[0], x[1]['url']))
+    res = sorted(((sc, e) for sc, e in diem(q, load()) if sc >= .5 and e['loai'] != 'khac'), key=lambda x: (-x[0], x[1]['url']))
     for sc, e in res[:20]:
         print('%3d%%  %-8s %-60s %s' % (sc * 100, e['loai'], e['url'], e['title'][:70]))
     if not res:
@@ -209,25 +238,15 @@ def link_ok(e):
 
 
 def lien_ket(q, bo=None):
-    qw = set(words(q))
-    if not qw:
-        sys.exit('tu khoa qua chung, ghi cu the hon')
-    res = []
-    for e in load():
-        if not link_ok(e) or e['url'] in (bo, '/lap-mang-fpt'):
-            continue
-        ew = set(words(e['url'].replace('-', ' ') + ' ' + e['title'] + ' ' + e.get('tu_khoa_chinh', '')))
-        n = len(qw & ew)
-        if n:
-            res.append((n / len(qw), e))
-    res.sort(key=lambda x: (-x[0], x[1]['loai'] != 'tin-tuc', x[1]['url']))
+    res = [(sc, e) for sc, e in diem(q, load(), DONG_TU) if sc >= .2 and link_ok(e) and e['url'] not in (bo, '/lap-mang-fpt')]
+    res.sort(key=lambda x: (-round(x[0], 1), x[1]['loai'] != 'tin-tuc', -x[0], x[1]['url']))
     print('bat buoc  /lap-mang-fpt')
     for sc, e in res[:10]:
         print('%3d%%  %-8s %-60s %s' % (sc * 100, e['loai'], e['url'], e['title'][:60]))
 
 
 def them(url, loai, title):
-    data = load()
+    data = goc()
     if any(e['url'] == url for e in data):
         sys.exit('da co ' + url)
     data.append({'url': url, 'title': title, 'loai': loai, 'tinh': None, 'tu_khoa_chinh': tu_khoa(title), 'ads': False, 'sitemap': False,

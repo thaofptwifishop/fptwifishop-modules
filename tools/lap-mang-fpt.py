@@ -95,6 +95,7 @@ def main():
     cfg = json.load(open(os.path.join(R, 'data', 'lap-mang-fpt.json'), encoding='utf-8'))
     ten_goi = {norm(k): v for k, v in cfg['ten_goi'].items()}
     khong = [norm(x) for x in cfg['khong_nguon']]
+    giu = json.load(open(os.path.join(R, 'data', 'dong-bo-giu.json'), encoding='utf-8'))['khoi']
     G = gia_nguon(cfg)
     page = open(src, encoding='utf-8').read()
     cops = sorted(set(re.findall(r'w1-freecustom-(cop\d+)[ "]', page)), key=lambda c: int(c[3:]))
@@ -107,6 +108,10 @@ def main():
         code = open(tmp, encoding='utf-8').read()
         new, lech, lo = check(code, ten_goi, G, khong)
         lo_all.update(lo)
+        g = giu.get('modules/lap-mang-fpt/%s_copN.html' % cop)
+        if g and lech:
+            print('GIU     %s: %s' % (cop, g))
+            continue
         for name, cu, moi in lech:
             tong += 1
             print('%-7s %-40s %s -> %s' % (cop, name, fmt(cu), fmt(moi)))

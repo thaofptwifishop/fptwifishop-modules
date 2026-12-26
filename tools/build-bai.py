@@ -295,6 +295,7 @@ def build(src):
 
 
 def main(args):
+    giu = {} if args else json.load(open(os.path.join(R, 'data', 'dong-bo-giu.json'), encoding='utf-8'))['bai']
     files = [os.path.join(NGUON, a if a.endswith('.html') else a + '.html') for a in args] or sorted(glob.glob(os.path.join(NGUON, '*.html')))
     bad = 0
     for f in files:
@@ -306,7 +307,9 @@ def main(args):
             continue
         dst = os.path.join(BAI, name)
         old = open(dst, encoding='utf-8').read() if os.path.exists(dst) else None
-        if old != out:
+        if old != out and name[:-5] in giu:
+            print('GIU  tin-tuc/bai/%s (%s)' % (name, giu[name[:-5]]))
+        elif old != out:
             open(dst, 'w', encoding='utf-8').write(out)
             print('DOI  tin-tuc/bai/%s (tinh: %s) -> can dan lai len Light' % (name, ', '.join(ts) or '-'))
         else:

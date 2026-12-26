@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Usage: node tools/lint.js [paths...]   (default: modules/ head/ global/)
+// Usage: node tools/lint.js [paths...] [--loi]   (default: modules/ head/ global/; --loi: errors only)
 // Exit 1 on errors. Warnings do not fail.
 const fs = require('fs');
 const path = require('path');
@@ -54,7 +54,8 @@ function balance(src, tag) {
 
 function lintModule(file, src, folderIds, E, W) {
   const rel = path.relative(ROOT, file);
-  if (!/copN/.test(src)) E.push(rel + ': no copN (needed by __ghPut)');
+  const manh = /_cop\d+\.html$/.test(rel);  // fragment glued into one fixed module (__kmPut), not a whole module
+  if (!manh && !/copN/.test(src)) E.push(rel + ': no copN (needed by __ghPut)');
   const hard = src.replace(/href="\/?#[^"]*"/g, '').match(/w1-freecustom-cop\d+/g);
   if (hard) E.push(rel + ': hardcoded ' + [...new Set(hard)].join(', ') + ' (use copN)');
 
@@ -117,7 +118,7 @@ function lintHead(file, src, E, W) {
   }
 }
 
-const args = process.argv.slice(2);
+const args = process.argv.slice(2).filter(a => !a.startsWith('--'));
 const targets = (args.length ? args : ['modules', 'head', 'global']).map(a => path.resolve(ROOT, a));
 const files = targets.reduce((acc, t) => walk(t, acc), []).filter(f => /\.html$/.test(f));
 const E = [], W = [];
@@ -132,7 +133,8 @@ files.forEach(f => {
     return lintModule(f, src, folderIdCache[dir], E, W);
   }
 });
-W.forEach(w => console.log('WARN  ' + w));
-E.forEach(e => console.log('ERROR ' + e));
+const gop = a => [...a.reduce((m, x) => m.set(x, (m.get(x) || 0) + 1), new Map())].map(([x, n]) => x + (n > 1 ? '  (x' + n + ')' : ''));
+if (!process.argv.includes('--loi')) gop(W).forEach(w => console.log('WARN  ' + w));
+gop(E).forEach(e => console.log('ERROR ' + e));
 console.log(files.length + ' files, ' + E.length + ' errors, ' + W.length + ' warnings');
 process.exit(E.length ? 1 : 0);

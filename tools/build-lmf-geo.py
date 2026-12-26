@@ -2,13 +2,13 @@
 # Build the /lap-mang-fpt "price by location" module from repo data.
 #   python3 tools/build-lmf-geo.py  -> modules/lap-mang-fpt/gia-theo-phuong_copN.html
 # Reads: data/geo-phuong-hcm.json, data/tinh-*.json, data/lap-mang-fpt.json, data/trang.json
-# Codes outside TP.HCM: page lazy-loads data/geo-vn.json (tools/build-geo-vn.py) pinned to the last commit that changed it -
-# commit geo-vn.json first, then run this.
+# Codes outside TP.HCM: page lazy-loads data/geo-vn.json (tools/build-geo-vn.py) at the commit written in data/geo-vn.sha
+# ("<sha> <md5>", kept by tools/dong-bo-trang.py; never read from git log: Claude works in a shallow clone).
 import glob
+import hashlib
 import json
 import os
 import re
-import subprocess
 import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -287,9 +287,9 @@ def updated():
 
 def main():
     d = json.dumps(data(), ensure_ascii=False, separators=(',', ':'))
-    sha = subprocess.check_output(['git', '-C', R, 'log', '-1', '--format=%H', '--', 'data/geo-vn.json']).decode().strip()
-    if not sha:
-        raise SystemExit('commit data/geo-vn.json first')
+    sha, md5 = open(os.path.join(R, 'data', 'geo-vn.sha')).read().split()
+    if hashlib.md5(open(os.path.join(R, 'data', 'geo-vn.json'), 'rb').read()).hexdigest() != md5:
+        raise SystemExit('data/geo-vn.json da doi ma data/geo-vn.sha chua theo -> chay python3 tools/dong-bo-trang.py')
     out = HTML.replace('__DATA__', d).replace('__GEO__', 'thaofptwifishop/fptwifishop-modules@%s/data/geo-vn.json' % sha)
     for k, v in updated().items():
         out = out.replace(k, v)

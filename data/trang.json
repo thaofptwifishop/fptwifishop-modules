@@ -3903,5 +3903,21 @@
   "sitemap": true,
   "robots": "index,follow",
   "sua_tay": []
+ },
+ {
+  "url": "/bao-gia-internet-fpt",
+  "title": "Báo Giá Internet FPT – Tạo Online, Tải File Excel, PDF",
+  "loai": "landing",
+  "tinh": null,
+  "tu_khoa_chinh": "Báo giá Internet FPT",
+  "ads": false,
+  "sitemap": false,
+  "robots": "index,follow",
+  "sua_tay": [
+   "title",
+   "loai",
+   "tinh",
+   "tu_khoa_chinh"
+  ]
  }
 ]

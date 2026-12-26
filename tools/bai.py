@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 # Viet / sua bai tin tuc it token. Cu phap chu gon: dau file tools/gon.py + muc "Chu gon" trong tin-tuc/QUY_TAC.md.
-#   bai.py y "<tu khoa>"            trung chu de + link noi bo goi y (truoc khi lap dan y)
+#   bai.py y "<tu khoa>"            trung chu de + link noi bo goi y + su that Thao da chot ve chu de do (truoc khi lap dan y)
+#   bai.py hen                      bai nao den han so Search Console truoc/sau (21 ngay sau khi dang/sua lon)
 #   bai.py gsc <slug|"tu khoa">     buoc 00: dia chi Search Console + JS doc bang (khong luu so lieu vao repo)
 #   bai.py gsc-so <slug> < ket-qua  cum khach dang tim ma bai (nguon) con thieu trong tieu de/H2/H3
 #   bai.py soat <slug> < ghi-chu    TU SOAT truoc khi dang: tu khoa, goi thieu gia, cau mo ho, anh, diem hon bai top (mau ghi chu: dau file tools/soat.py)
@@ -28,10 +29,12 @@ sys.dont_write_bytecode = True
 R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(R, 'tools'))
 import gon  # noqa: E402
+import ngay  # noqa: E402
 os.chdir(R)
 DS = 'tin-tuc/danh-sach.json'
 REPO = 'https://raw.githubusercontent.com/thaofptwifishop/fptwifishop-modules/'
-TAIL = '\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>'
+TAIL = '\n\nCo-Authored-By: Claude <noreply@anthropic.com>'
+HEN = 21  # days before a rewritten article is compared or touched again
 
 
 def run(*a):
@@ -83,8 +86,7 @@ def cham(slug):
             print(b.stdout + b.stderr)
             return False
     c = run('node', 'tools/check-bai.js', 'tin-tuc/bai/%s.html' % slug)
-    plain = lambda t: re.sub(r'\s+', ' ', re.sub(r'\*\*|\[([^\]]*)\]\([^)]*\)', r'\1', t).replace('§', '0933 000 870')).strip()
-    bs = [(b['n'], plain(b['text'])) for b in gon.blocks(doc(nguon(slug)))]
+    bs = [(b['n'], gon.phang(b)) for b in gon.blocks(doc(nguon(slug)))]
     L = (c.stdout + c.stderr).strip().split('\n')
     anh = [l for l in L if 'Ảnh thiếu width/height' in l]
     if len(anh) > 2:
@@ -96,8 +98,9 @@ def cham(slug):
     return not c.returncode
 
 
-def gsc_path(slug):
-    return os.path.join(R, '.git', 'cho-gsc-so', slug)
+def bai_moi(slug):
+    """written with 'viet' and not published yet -> the checks before publishing are compulsory (kept in danh-sach.json, so a new chat knows too)"""
+    return bool(next((x.get('nhap') for x in ds() if x['file'] == slug + '.html'), None))
 
 
 def dat_meta(slug, kv):
@@ -123,14 +126,16 @@ def viet(txt):
     if not re.fullmatch(r'[A-Za-z0-9-]+', url):
         sys.exit('slug chi gom chu khong dau, so, -')
     slug = tim(url)
+    try:
+        body = gon.compile_(than)
+    except ValueError as e:
+        sys.exit('KHONG GHI GI, sua cac dong sau (dong 1 = dong dau than bai):\n  ' + str(e).replace('\n', '\n  '))
     style = re.match(r'<style>.*?</style>', doc('tin-tuc/khung.html'), re.S).group(0)
     p = 'tin-tuc/nguon/%s.html' % slug
     print(('viet lai ' if os.path.exists(p) else 'tao ') + p)
-    html = '%s\n<div class="fpt-article">\n%s\n</div>\n' % (style, gon.compile_(than))
+    html = '%s\n<div class="fpt-article">\n%s\n</div>\n' % (style, body)
     open(p, 'w', encoding='utf-8').write(re.sub(r'\n{3,}', '\n\n', html))
-    dat_meta(slug, kv)
-    os.makedirs(os.path.dirname(gsc_path(slug)), exist_ok=True)
-    open(gsc_path(slug), 'w').close()
+    dat_meta(slug, dict(kv, nhap='viết %s, chưa đăng' % ngay.hom_nay()))
     cham(slug)
 
 
@@ -231,7 +236,7 @@ def xong(slugs):
     slugs = [tim(s) for s in slugs if s != '--nho']
     import soat as st
     for s in slugs:
-        if os.path.exists(gsc_path(s)):
+        if bai_moi(s):
             if not os.path.exists(st.f(s)):
                 sys.exit('%s: CHUA TU SOAT, chua day gi len -> bai.py soat %s <<E (mau ghi chu: dau file tools/soat.py)' % (s, s))
             if not st.soat(s):
@@ -239,7 +244,7 @@ def xong(slugs):
     if not all([(cham_nho if nho else cham)(s) for s in slugs]):
         sys.exit('con LOI -> sua roi chay lai')
     sha = day('tin tuc: ' + ', '.join(slugs))
-    thieu = [] if nho else [s for s in slugs if os.path.exists(gsc_path(s)) and not st.da_so(s)]
+    thieu = [] if nho else [s for s in slugs if bai_moi(s) and not st.da_so(s)]
     if thieu:
         print('DA DAY BAN NHAP, CHUA DUOC DAN: so ban cuoi voi bai top truoc.')
         for s in thieu:
@@ -253,9 +258,12 @@ def xong(slugs):
 
 
 def dang(slug, id_, viec, muc):
-    d, hom = ds(), (datetime.datetime.utcnow() + datetime.timedelta(hours=7)).strftime('%d/%m/%Y')
+    if muc not in ('mới', 'sửa lớn', 'sửa nhỏ'):
+        sys.exit('muc: mới | sửa lớn | sửa nhỏ')
+    d, hom = ds(), datetime.datetime.now(ngay.VN).strftime('%d/%m/%Y')
     e = next((x for x in d if x['file'] == slug + '.html'), None) or sys.exit('khong co ' + slug)
     e['status'] = 'Đã đăng %s (id %s). %s' % (hom, id_, viec)
+    e.pop('nhap', None)
     luu_ds(d)
     p = 'tin-tuc/can-index.csv'
     if not doc(p).endswith('\n'):
@@ -263,8 +271,6 @@ def dang(slug, id_, viec, muc):
     with open(p, 'a', encoding='utf-8', newline='') as f:
         csv.writer(f, lineterminator='\n').writerow([hom, e['url'], viec, muc, ''])
     day('dang: ' + slug)
-    if os.path.exists(gsc_path(slug)):
-        os.remove(gsc_path(slug))
     if os.path.exists(goc_path(slug)):
         os.remove(goc_path(slug))
     print('SHEET index (them 1 dong): ' + json.dumps([hom, e['url'], viec, muc, ''], ensure_ascii=False))
@@ -325,7 +331,7 @@ def gop(a):
     m = ''.join(l for l in t.splitlines(True) if not (l.startswith('- /') and tim_.search(l)))
     if m != t:
         open(p, 'w', encoding='utf-8').write(m)
-    hom = (datetime.datetime.utcnow() + datetime.timedelta(hours=7))
+    hom = datetime.datetime.now(ngay.VN)
     nk = doc('tin-tuc/NHAT_KY.md')
     dong = '- ✅ %s Gộp 301 bằng `__gop`: %s → /%s. Bản cũ (localStorage): `__gopBak_<slug>`, `__soBak_<id>`, `__smBak_<811|863>_%s_<id bài giữ>`.\n' % (
         hom.strftime('%d/%m'), ', '.join('/' + x for x in cu), giu, hom.strftime('%Y-%m-%d'))
@@ -397,13 +403,73 @@ def anh(txt):
         print("Ve lai rieng anh 2: sua prompt, chay lai bai.py anh chi voi anh do")
 
 
+def lich():
+    """{url: (date of the last new/big edit, what)} from can-index.csv"""
+    ra = {}
+    for x in csv.DictReader(open('tin-tuc/can-index.csv', encoding='utf-8')):
+        if x['muc'] in ('mới', 'sửa lớn'):
+            n = datetime.datetime.strptime(x['ngay'], '%d/%m/%Y').date()
+            if x['url'] not in ra or n >= ra[x['url']][0]:
+                ra[x['url']] = (n, x['viec'])
+    return ra
+
+
+def hen():
+    hom = datetime.datetime.now(ngay.VN).date()
+    con = {e['url'] for e in json.load(open('data/trang.json', encoding='utf-8'))} | {x['url'] for x in ds()}
+    moc = {}
+    for u, (n, _) in lich().items():
+        if u in con:
+            moc.setdefault(n, []).append(u.strip('/'))
+    for n in sorted(moc):
+        den = n + datetime.timedelta(days=HEN)
+        if den > hom:
+            print('%s: con %d ngay — %s' % (den.strftime('%d/%m'), (den - hom).days, ', '.join(sorted(moc[n]))))
+        elif (hom - den).days <= 30:
+            print('DEN HAN  gsc_so_sanh(urls=%s, ngay_moc="%s")' % (json.dumps(sorted(moc[n])), n.isoformat()))
+
+
+def su_that(q):
+    """facts of data/chung.json about this topic, so nobody asks Thao again or writes against them"""
+    import trang as T
+    w = [x for x in T.norm(q).split() if x not in T.CHUNG and x not in T.DONG_TU and len(x) > 1]
+    cap = [' '.join(p) for p in zip(w, w[1:])]
+    ra = []
+    for k, v in json.load(open('data/chung.json', encoding='utf-8')).items():
+        if k.startswith('_') or k in ('sai', 'soi_bo_qua'):
+            continue
+        for k2, x in (v.items() if isinstance(v, dict) else enumerate(v) if isinstance(v, list) else [('', v)]):
+            chu = x if isinstance(x, str) else json.dumps(x, ensure_ascii=False)
+            t, kh = T.norm(chu), ' %s ' % T.fold('%s %s' % (k, k2))
+            n = sum(3 * (' %s ' % T.fold(y) in kh) + (' %s ' % y in t) for y in w) + 2 * sum(' %s ' % y in t for y in cap)
+            if n > 1 and not str(k2).startswith('_'):
+                ra.append((n, k + ('.%s' % k2 if isinstance(v, dict) else ''), chu))
+    ra.sort(key=lambda x: -x[0])
+    return ['%s: %s' % (k, re.sub(r'^Thao \d+/\d+(/\d+)?: ', '', t)[:330]) for n, k, t in ra[:7] if n * 3 >= ra[0][0]]
+
+
+def y(q):
+    k = [l for l in run('python3', 'tools/trang.py', 'kiem', q).stdout.split('\n') if l.strip()]
+    hom, L = datetime.datetime.now(ngay.VN).date(), lich()
+    cu = doc('tin-tuc/trang-con-box-f1.md')
+    print('TRUNG CHU DE (>=75% thi bao Thao truoc):')
+    for l in k[:6]:
+        u = next((x for x in l.split() if x.startswith('/')), '')
+        n = L.get(u)
+        g = ' [sua lon %s, dung dong toi %s]' % (n[0].strftime('%d/%m'), (n[0] + datetime.timedelta(days=HEN)).strftime('%d/%m')) if n and (hom - n[0]).days < HEN else ''
+        print(l + g + (' [con thong tin cu ve box/F1, xem trang-con-box-f1.md]' if u and '- %s\n' % u in cu else ''))
+    l = [x for x in run('python3', 'tools/trang.py', 'lien-ket', q).stdout.split('\n') if x.strip() and not any(x.split()[2:3] == z.split()[2:3] for z in k[:1])]
+    print('LINK GOI Y:\n' + '\n'.join(l[:8]))
+    f = su_that(q)
+    print('SU THAT DA CHOT (data/chung.json, viet theo, dung hoi lai):\n' + ('\n'.join('- ' + x for x in f) or '- chua co gi ve chu de nay -> hoi Thao'))
+
+
 def main(a):
     c, n = (a[0] if a else ''), len(a)
     if c == 'y' and n == 2:
-        k = [l for l in run('python3', 'tools/trang.py', 'kiem', a[1]).stdout.split('\n') if l.strip()]
-        print('TRUNG CHU DE:\n' + '\n'.join(k[:6]))
-        l = [x for x in run('python3', 'tools/trang.py', 'lien-ket', a[1]).stdout.split('\n') if x.strip() and x not in k]
-        print('LINK GOI Y:\n' + '\n'.join(l[:8]))
+        y(a[1])
+    elif c == 'hen' and n == 1:
+        hen()
     elif c in ('gsc', 'gsc-so') and n == 2:
         sys.stdout.flush()
         x = a[1] if c == 'gsc' else tim(a[1])

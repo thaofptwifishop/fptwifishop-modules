@@ -1,0 +1,20 @@
+{
+ "_doc": "Quyết định của Thao mà công cụ đồng bộ giá phải theo. Đổi ý: xoá mục đó rồi chạy lại đồng bộ. tinh = mã gói không kéo giá từ /bang-gia-fpt; khoi, bai = chưa được dán lên web.",
+ "tinh": [
+  {"ma": ["SKY AN TAM 7", "SKY AN TAM 7 2CAM"], "tru": ["ho-chi-minh"], "ly_do": "Thao 11/12/2026: trang tỉnh giữ \"Gọi báo giá\" cho Sky An Tâm 7"},
+  {"ma": ["SKY F2"], "chi": ["ho-chi-minh"], "nhom": ["N58", "N59"], "ly_do": "Thao 15/12/2026: tự xử lý sau, đừng hỏi lại"}
+ ],
+ "the_khong_co": {
+  "ma": ["GIGA", "GIGA F1", "COMBO META F1 V.VIP", "SKY F1 AN TAM 7", "SKY F2 AN TAM 7", "SKY F3 AN TAM 7"],
+  "ly_do": "Giga lẻ ngừng bán (Thao 13/12/2026); Combo Meta F1, Sky F1/F2/F3 An Tâm 7: để sau, chưa có thẻ trên trang tỉnh"
+ },
+ "khoi": {
+  "modules/lap-mang-fpt-ho-chi-minh/m2-an-tam_copN.html": "chờ Thao chọn: Sky An Tâm 7 (1 cam) trên web 205.000đ, bảng giá 230.000đ",
+  "modules/lap-mang-fpt-ho-chi-minh/m5-wifi7_copN.html": "chờ Thao chọn: Combo SpeedX1 369.000đ/399.000đ → Gọi báo giá ở Bình Dương, Vũng Tàu cũ",
+  "modules/lap-mang-fpt/cop35_copN.html": "chờ Thao chọn: Sky An Tâm 7 (1 cam) trên web 205.000đ, bảng giá 230.000đ"
+ },
+ "bai": {
+  "lap-mang-fpt-tang-camera": "Thao 13/12/2026: không dán Sky An Tâm 7 205.000đ → 230.000đ",
+  "tong-dai-camera-fpt": "Thao 13/12/2026: không dán Sky An Tâm 7 205.000đ → 230.000đ"
+ }
+}

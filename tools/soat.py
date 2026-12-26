@@ -10,6 +10,8 @@
 #   so: <ma>                                                 final draft compared with the top pages (code printed by bai.sh so); any later edit makes it stale
 # Notes holding only that:/so: lines are ADDED to the old notes, anything else replaces them.
 #   gop: /bai-cu                                            its gsc_bai(days=365) queries are listed above
+import collections
+import glob
 import hashlib
 import json
 import os
@@ -94,7 +96,7 @@ def noi_dung(g, src, B):
         m = MO_HO.search(b['text'])
         if m:
             nhac.append('[%d] mo ho "%s": hoi Thao cho ro, hoac bo cau' % (b['n'], m.group(0)))
-    phang = re.sub(r'\W+', ' ', re.sub(r'\*\*|\]\([^)]*\)', '', text)).lower()
+    phang = tron(text)
     sai = [h for h in g['hon'] if re.sub(r'\W+', ' ', h).lower().strip() not in phang]
     if len(g['hon']) < 2:
         loi.append('chua chi ra >= 2 diem hon bai top (dong "hon: <chu co that trong bai>")')
@@ -106,14 +108,37 @@ CAM = re.compile(r'\d[\d.]*\s?(?:đ\b|k\b|%)|tặng|miễn phí|giảm|trả (?:
 
 
 def tron(x):
-    return re.sub(r'\W+', ' ', re.sub(r'\*\*|\]\([^)]*\)', '', x)).lower().strip()
+    return re.sub(r'\W+', ' ', re.sub(r'\*\*|\]\([^)]*\)', '', x).replace('<br>', ' ')).lower().strip()
 
 
 def cau(b):
     if re.fullmatch('h[1-6]', b['tag']):
         return []
-    ds = [b['text']] if b['tag'] == 'tr' else re.split(r'(?<=[.!?])\s+(?=[A-ZĐÀ-Ỹ*\[{])', b['text'])
+    ds = [b['text']] if b['tag'] == 'tr' else re.split(r'(?<=[.!?])\s+(?=[A-ZĐÀ-Ỹ*\[{])|<br>| :: ', b['text'])
     return [c for c in ds if CAM.search(re.sub(r'\{[^}]*\}', ' ', c))]
+
+
+def trung_doan(slug, B, nguong=.6):
+    """paragraphs almost word for word in another article of ours: [(block, other slug, share, text)]"""
+    def g(b):
+        w = tron(re.sub(r'\{[^}]*\}', ' ', b['text'])).split()
+        return {' '.join(w[i:i + 6]) for i in range(len(w) - 5)} if len(w) >= 18 and not re.fullmatch('h[1-6]|tr', b['tag']) else set()
+    kho = collections.defaultdict(set)
+    for p in glob.glob(os.path.join(R, 'tin-tuc/nguon/*.html')):
+        t = os.path.basename(p)[:-5]
+        if t != slug:
+            for b in gon.blocks(open(p, encoding='utf-8').read()):
+                for x in g(b):
+                    kho[x].add(t)
+    ra = []
+    for b in B:
+        k = g(b)
+        c = collections.Counter(t for x in k for t in kho.get(x, ()))
+        if c:
+            t, n = c.most_common(1)[0]
+            if n / len(k) >= nguong:
+                ra.append((b['n'], t, n / len(k), b['text']))
+    return ra
 
 
 def mo_so(txt, slug):
@@ -215,6 +240,7 @@ def soat(slug, txt=''):
     src = open(os.path.join(R, 'tin-tuc/nguon', slug + '.html'), encoding='utf-8').read()
     B = gon.blocks(src)
     kq = [cum(g, e.get('title', ''), B), noi_dung(g, src, B), su_that(g, B), anh(g, src, B, e.get('img'))]
+    kq.append(([], ['[%d] giong %d%% mot doan cua bai /%s, viet lai theo y rieng: %s' % (n, k * 100, t, c[:70]) for n, t, k, c in trung_doan(slug, B)[:8]]))
     loi, nhac = sum((k[0] for k in kq), []), sum((k[1] for k in kq), [])
     print('\n'.join(['  LOI  ' + x for x in loi] + ['  NHAC ' + x for x in nhac]) or '  Khong con gi thieu.')
     print('=> %s' % ('CHUA DAT, sua roi chay lai: bai.py soat ' + slug if loi else 'DAT'))

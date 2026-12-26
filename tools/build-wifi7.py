@@ -6,8 +6,11 @@ import glob, json, os, re, subprocess, sys
 R = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); os.chdir(R)
 S = 'https://fptwifishop.vn'; U = S + '/wifi-7-fpt-speedx'; OUT = 'modules/wifi-7-fpt-speedx'
 os.makedirs(OUT, exist_ok=True)
+sys.path.insert(0, os.path.join(R, 'tools')); sys.dont_write_bytecode = True
+import ngay
 rd = lambda p: open(p, encoding='utf-8').read()
-wr = lambda p, s: (open(p, 'w', encoding='utf-8').write(s), print(p, len(s.encode())))
+N = ngay.Trang('head/wifi-7-fpt-speedx.html')
+wr = lambda p, s: (N.ghi(p, s), print(p, len(s.encode())))
 C = json.loads(rd('data/chung.json')); GC = C['gia_chung']
 HCM = json.loads(rd('data/tinh-ho-chi-minh.json')); NH = 'N9'
 P = {k: HCM['nhom'][NH]['gia'][k] for k in ('SpeedX1', 'SpeedX1 F1', 'COMBO SPEEDX1 V.VIP', 'COMBO SPEEDX1 F1 V.VIP')}
@@ -164,11 +167,13 @@ wr(OUT + '/m3-noi-dung_copN.html', '<input type="hidden" class="display-none pre
 ORG = {'@type': 'Organization', 'name': 'FPT WiFi Shop', 'url': S}
 NAME = {c['ma']: c['ten'] for c in W['the']}
 ld = {'@context': 'https://schema.org', '@graph': [
- {'@type': 'WebPage', '@id': U + '#webpage', 'url': U, 'name': TIT, 'description': DES, 'inLanguage': 'vi-VN', 'primaryImageOfPage': S + ANH, 'dateModified': '2026-12-24', 'publisher': ORG},
+ {'@type': 'WebPage', '@id': U + '#webpage', 'url': U, 'name': TIT, 'description': DES, 'inLanguage': 'vi-VN', 'primaryImageOfPage': S + ANH, 'dateModified': 'NGAY', 'publisher': ORG},
  {'@type': 'Service', '@id': U + '#service', 'name': 'Internet WiFi 7 FPT SpeedX', 'serviceType': 'Internet cáp quang XGS-PON', 'areaServed': {'@type': 'Country', 'name': 'Việt Nam'}, 'provider': dict(ORG, telephone='+84933000870'),
   'offers': [{'@type': 'Offer', 'name': NAME[k], 'price': str(v), 'priceCurrency': 'VND', 'url': U} for k, v in P.items()]},
  {'@type': 'BreadcrumbList', 'itemListElement': [{'@type': 'ListItem', 'position': i, 'name': n, 'item': u} for i, (n, u) in enumerate([('Trang chủ', S), ('WiFi 7 FPT', U)], 1)]},
  {'@type': 'FAQPage', '@id': U + '#faq', 'mainEntity': [{'@type': 'Question', 'name': q, 'acceptedAnswer': {'@type': 'Answer', 'text': x}} for q, x in FAQ]}]}
-wr('head/wifi-7-fpt-speedx.html', '<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False) + '</script>\n')
-print(len(TIT), TIT); print(len(DES), DES)
+TG = OUT + '/tinh-gia_copN.html'; cu = ngay.doc(TG)
 subprocess.run([sys.executable, 'tools/build-goi-tinh-gia.py', 'wifi-7-fpt-speedx', 'wifi7', 'gói SpeedX1'], check=True)
+N.xem(TG, cu, ngay.doc(TG))
+N.ghi_head('<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False) + '</script>\n')
+print(len(TIT), TIT); print(len(DES), DES)
