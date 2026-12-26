@@ -112,9 +112,9 @@
    "khoi": [
     {"file": "modules/thank-you/cam-on_copN.html", "cop": "cop1162", "id": "1204787", "vi_tri": 4}
    ]},
-  "tim-kiem": {"id": "", "robots": "chua tao", "sinh": "templates/tim-kiem/build.py (du lieu: data/tim-kiem.json)", "tao": {"url": "tim-kiem", "ten": "Tìm kiếm", "title": "Tìm kiếm trên fptwifishop.vn: gói cước, tỉnh thành, bài viết", "desc": "Tìm gói cước Internet FPT, giá theo tỉnh thành, camera, modem và bài hướng dẫn trên fptwifishop.vn. Gõ có dấu hay không dấu đều được.", "img": "Files/224/lap-mang-fpt-telecom.jpg", "head": "head/tim-kiem.html", "khoi": ["modules/tim-kiem/tim-kiem_copN.html"]},
+  "tim-kiem": {"id": "97551", "robots": "noindex,follow", "sinh": "templates/tim-kiem/build.py (du lieu: data/tim-kiem.json)", "ngay": "2026-12-26", "con": ["Thao xem trang + gửi thử form", "mở index: lp.py mo tim-kiem"],
    "khoi": [
-
+    {"file": "modules/tim-kiem/tim-kiem_copN.html", "cop": "cop1204", "id": "1227242", "vi_tri": 5}
    ]},
   "tin-tuc": {"id": "27441", "robots": "index,follow", "sinh": "tools/build-tin-tuc-*.py",
    "khoi": [
