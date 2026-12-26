@@ -41,6 +41,8 @@ Trạng thái: ✅ đã thử · 👁 mới đọc giao diện, chưa chạy · 
 - Nút "Xóa Module này" gửi POST `/Home/SetDeleteModule` {ID, type:"undefined"} (✅ 15/12).
 - 👁 Ô "Tự động chia sẻ Module này khi thêm trang mới": có thể gắn vào MỌI loại trang mới → thử trước khi bật.
 
+- ⚠️ 26/12: Light gộp code module về 1 dòng khi lưu → KHÔNG để ghi chú `//` trong `<script>` (nuốt hết phần sau, `__ghPut` vẫn báo live:true).
+
 ## Trang quản trị
 | Trang | Ghi chú |
 |---|---|

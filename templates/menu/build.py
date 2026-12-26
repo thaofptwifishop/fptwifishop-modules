@@ -62,5 +62,6 @@ for x in json.loads((R / 'data/chung.json').read_text(encoding='utf-8'))['dot_kh
 body = (T / 'menu.html').read_text(encoding='utf-8').replace('{{ITEMS}}', items)
 out = '<input type="hidden" class="display-none preventedit" data-ws1light1class="w1-freecustom-copN"><style>%s</style>%s%s<script>%s</script>\n' % (
     (T / 'menu.css').read_text(encoding='utf-8').strip(), body.strip(), het, (T / 'menu.js').read_text(encoding='utf-8').strip())
+assert not re.search(r'^\s*//', out, re.M), 'Light joins lines: a // comment would switch off the rest of the script'
 (R / 'modules/menu/menu_copN.html').write_text(out, encoding='utf-8')
 print(len(out), {c: len(tinh(c)) for c, _ in MIEN})

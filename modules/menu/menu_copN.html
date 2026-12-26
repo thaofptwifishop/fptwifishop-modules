@@ -149,7 +149,6 @@
     swap(b || document.querySelector('.light-main') || document.body);
     schema(from);
   }
-  // before the scripts that read the headings of the article
   var mo = new MutationObserver(function () {
     var b = document.querySelector(BODY), s = b && b.closest('section');
     if (s && s.nextElementSibling) { mo.disconnect(); run(); }
