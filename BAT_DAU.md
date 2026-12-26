@@ -24,8 +24,8 @@ Mở chat mới: gắn đúng thư mục ở cột "Gắn", dán câu mở chat.
 **FTEL30**: chỉ giảm cước tháng 11, 12, 1 (luật ở `data/chung.json` → `thang_duoc_giam`), hết 31/01/2027. ✅ 23/12 đã sửa hết trên web, dò 491 trang không còn "3 tháng đầu". Câu Thao duyệt: "Giảm 30% cước tháng 12/2026 và tháng 1/2027 cho khách đăng ký mới gói Combo. Đăng ký tháng 1 được giảm cước tháng 1."
 - [ ] Google Ads: kiểm mẫu quảng cáo + tài sản khuyến mãi còn "3 tháng đầu" không (chưa mở xem)
 - ✅ 26/12 tự ẩn sau 31/01/2027 ở mọi trang: chữ thay vào nằm ở `data/het-han.json`, chạy trong menu cop1155 (banner 30K FGold /lap-mang-fpt + 34 tỉnh, /khuyen-mai-lap-mang-fpt, 4 bài, thẻ ở /tin-tuc). Gia hạn: đổi `den` trong `data/chung.json` → sinh lại, dán lại menu + bảng giá.
-- [ ] Khoảng 01/02/2027 (không gấp): sửa hẳn title + mô tả trong Light của /khuyen-mai-lap-mang-fpt, /khuyen-mai-fpt-giam-30-…, /goi-cuoc-fpt-uu-dai-… (bản gốc còn chữ cũ, link gửi Zalo/Facebook đọc bản gốc); hỏi Thao banner mới thay banner 30K FGold
-- [ ] /lap-wifi-fpt-binh-duong-toc-do-cao-gia-uu-dai còn ghi "giảm 30% cước 6 tháng đầu cho khách hàng chuyển đổi" (không thuộc FTEL30) → hỏi Thao bỏ hay giữ
+- [ ] Khoảng 01/02/2027 (không gấp): sửa hẳn title + mô tả trong Light của /khuyen-mai-lap-mang-fpt, /khuyen-mai-fpt-giam-30-…, /goi-cuoc-fpt-uu-dai-… (bản gốc còn chữ cũ, link gửi Zalo/Facebook đọc bản gốc); Thao sẽ gửi banner mới gần tới ngày (26/12) → cuối tháng 1 nhắc, thay ở /lap-mang-fpt (máy tính 1920x717, điện thoại 750x471) + 34 tỉnh (1920x717)
+- [ ] /lap-wifi-fpt-binh-duong-toc-do-cao-gia-uu-dai: ✅ 26/12 bỏ "giảm 30% cước 6 tháng đầu"; bài còn giá cũ, ưu đãi + cam kết không có nguồn, lời khen khách, chê nhà mạng khác → chờ Thao chọn viết lại hay gộp 301
 - [ ] Trả sau không áp dụng F1, F2, F3 (Thao 23/12): 2 trang tính đã đúng; các trang khác còn cho trả sau → rà, sửa
 - [ ] Chưa đổi "App xem truyền hình FPT Play gói V.VIP" (box bán thêm 550k): /goi-cuoc-fpt-gia-re, Bé AI, bài SEO; ảnh thẻ Combo còn in "Internet - Truyền hình"
 - [ ] Để sau: trang con các camera khác (Dome, Bullet...) còn ghi "phí lắp đặt theo khu vực" trong form → hỏi Thao chính sách từng dòng rồi sửa
