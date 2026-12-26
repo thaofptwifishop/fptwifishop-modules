@@ -154,7 +154,7 @@ def chu_bai(h):
         elif x.startswith('<'):
             ra += ['%s=%s' % (k, TT.H.unescape(v)) for k, v in re.findall(r'\b(href|src|alt)="([^"]*)"', x)]
         elif x.strip():
-            ra.append(nen(TT.H.unescape(x)))
+            ra.append(nen(TT.H.unescape(x)).rstrip('.'))
     return ra
 
 

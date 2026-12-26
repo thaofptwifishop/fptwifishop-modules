@@ -42,7 +42,7 @@ Gắn thư mục Mac: "viet bai tin tuc". Không đọc lại chat cũ, không �
 4. /hi-fpt là bài "theo dõi tiến trình hỗ trợ" → có cần gộp vào bài Hi FPT không?
 5. 48 bài cũ có giá gõ tay trong tiêu đề → chọn bài chuyển sang thẻ giá
 6. /chan-nguoi-la… chưa có nguồn trong repo (chỉ có HTML, 6 ảnh) → `bai.sh tai` + `bai.py nhap` khi cần sửa
-7. Skill seo-viet ghi phí hoà mạng 299.000đ (đúng 300.000đ) → Thao sửa skill
+7. Skill seo-viet bản cũ trái quy tắc repo (phí 299.000đ, xuất .docx, gõ giá tay, 6–8 lần hotline) → 26/12 đã gửi bản rút gọn trỏ về repo, chờ Thao bấm lưu
 8. Để sau: đếm bài nào ra khách từ tab KhachDeLai của bot
 9. Cổng LAN AX3000CV2: Thao nói 1000 Mbps, trang sản phẩm ghi Fast Ethernet (100 Mbps) → chờ đo thật, bài /goi-fpt-wifi-6 tạm không ghi tốc độ
 10. /goi-fpt-wifi-6: Thao gửi sau ảnh thật (tem mã modem hoặc màn hình liên quan, che thông tin khách) → chèn mục Nâng cấp, đổi modem

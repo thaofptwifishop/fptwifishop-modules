@@ -18,6 +18,9 @@ GỘP BÀI (Thao duyệt bài nào gộp về bài nào): `python3 tools/bai.py 
 - Repo công khai: không chép số liệu Search Console lên đây, chỉ báo trong chat.
 - Sau ~3 tuần: `gsc_so_sanh`.
 
+## Bài nào sửa trong repo mà chưa dán lên web
+Mac: `bash bai.sh lech bai` (~10 giây): CU = web còn bản cũ (in sẵn lệnh dán), LA = có câu ai đó gõ tay trên web, in câu đó ra → đưa vào repo bằng `bai.py sua` trước rồi mới dán.
+
 ## Bài cũ chưa có trong repo (chạy trên Mac, thư mục "viet bai tin tuc")
 - Chọn bài: `bash bai.sh cu 1` (chấm lại, ~20 giây) → MCP `gsc_chon_bai` = 1 bảng: hiển thị, vị trí, cụm lớn nhất, điểm lỗi + danh sách 0 hiển thị để xét gộp. Chưa có `gsc_chon_bai` (Thao chưa chạy `cai-dat.sh`) → `bash bai.sh cu 15` + `gsc_nhieu_bai`.
 - Đọc: `bash bai.sh xem <slug> dan-y` trước, rồi chỉ đọc đoạn cần (`20-45` hoặc `"chữ cần tìm"`).

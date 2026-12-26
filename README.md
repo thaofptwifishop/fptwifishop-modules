@@ -4,7 +4,7 @@ Module Light cho fptwifishop.vn. Làm việc gì, đọc file nào: `BAT_DAU.md`
 ## Kiểm và đẩy
 - `python3 tools/kiem.py [nhanh]` – kiểm cả repo trước khi đẩy: cú pháp, JSON, lint, chữ gọn, mọi bài, ladypage, luật trả trước/sau, sinh lại mọi trang rồi so (`nhanh` = bỏ bước cuối). GitHub Actions tự chạy mỗi lần đẩy
 - `node tools/lint.js [file]` – lỗi code module · `node tools/check-chung.js <file|thư mục>` – chữ lệch với `data/chung.json`
-- `python3 tools/web-lech.py` (Mac: `bash bai.sh lech`) – trang đang chạy so với repo: OK / CU (chưa dán, in lệnh) / LA (sửa tay trên web, đọc trước khi đè) / GIU (chờ Thao)
+- `python3 tools/web-lech.py` (Mac: `bash bai.sh lech`) – trang và bài đang chạy so với repo: OK / CU (chưa dán, in lệnh) / LA (sửa tay trên web, đọc trước khi đè) / GIU (chờ Thao)
 - `python3 tools/thu-light.py` – chạy thử light-tools.js, lp.js, seo/trang.js trên máy chủ Light giả
 
 ## Dán lên web (tab EditViewLight?url=thu-repo, không bấm chuột)

@@ -9,7 +9,7 @@ Mở chat mới: gắn đúng thư mục ở cột "Gắn", dán câu mở chat.
 | **Viết / sửa tin tức** | repo `tin-tuc/QUY_TAC.md`; việc chờ ở `tin-tuc/TOM_TAT.md` | repo + "viet bai tin tuc" | kết nối repo, đọc tin-tuc/QUY_TAC.md, viết bài: <từ khoá> |
 | **Làm / sửa ladypage** (gồm 4 trang gói Sky, Meta, F-Game, Giga) | repo `LADYPAGE.md` | repo + "viet bai tin tuc" | kết nối repo, đọc LADYPAGE.md, làm ladypage: <chủ đề> |
 | **Đổi giá xong, đưa ra mọi trang** | repo `bang-gia/QUY_TRINH_GIA.md` mục đầu | repo + "viet bai tin tuc" | kết nối repo, đồng bộ giá |
-| Web có khớp repo không, còn trang nào chưa dán | Mac: `bash bai.sh lech` (~20 giây) | repo + "viet bai tin tuc" | kết nối repo, chạy bai.sh lech |
+| Web có khớp repo không, còn trang, bài nào chưa dán | Mac: `bash bai.sh lech` (~30 giây) | repo + "viet bai tin tuc" | kết nối repo, chạy bai.sh lech |
 | Bảng giá /bang-gia-fpt | repo `bang-gia/TOM_TAT.md` | repo + "viet bai tin tuc" | khối COPY trong file |
 | Giá tỉnh /lap-mang-fpt-<tinh> | repo `templates/tinh/TOM_TAT.md` | repo + "viet bai tin tuc" | khối COPY trong file |
 | Menu đầu trang | repo `templates/menu/TOM_TAT.md` | repo | kết nối repo, làm tiếp menu đầu trang |
