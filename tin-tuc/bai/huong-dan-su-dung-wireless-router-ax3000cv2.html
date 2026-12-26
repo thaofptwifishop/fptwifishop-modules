@@ -24,7 +24,7 @@
 <thead><tr><th>Kiểu sáng</th><th>Đèn trắng</th><th>Đèn đỏ</th></tr></thead>
 <tbody>
 <tr><td>Sáng đứng</td><td>WiFi bình thường</td><td>Cả hai sóng WiFi đang tắt</td></tr>
-<tr><td>Nháy chậm (4 giây sáng, 1 giây tắt)</td><td>Không có kết nối Mesh</td><td>Sóng 2.4GHz đang tắt</td></tr>
+<tr><td>Nháy chậm (4 giây sáng, 1 giây tắt)</td><td>Không có kết nối Mesh, hoặc cổng WAN chưa có mạng</td><td>Sóng 2.4GHz đang tắt</td></tr>
 <tr><td>Nháy nhanh (2 giây sáng, 1 giây tắt)</td><td>Đang ghép Mesh</td><td>Sóng 5GHz đang tắt</td></tr>
 <tr><td>Nhấp nháy</td><td>Tín hiệu Mesh yếu</td><td>Máy đang khởi động</td></tr>
 </tbody>
@@ -67,8 +67,8 @@
 <li>Kiểm tra đường nối: trên máy tính, gõ lệnh <code>ping 192.168.100.1</code>. Có trả lời là máy đã thông.</li>
 </ul>
 
-<h2>Cách Mesh WiFi FPT AX3000CV2</h2>
-<p>AX3000CV2 Mesh được qua dây LAN hoặc qua WiFi. Nên ưu tiên dây LAN, vì Mesh không dây không ổn định bằng.</p>
+<h2>Hướng dẫn Mesh AX3000CV2 với thiết bị WiFi FPT</h2>
+<p>Cách Mesh WiFi FPT AX3000CV2 có 2 kiểu: qua dây LAN hoặc không dây. Nên ưu tiên dây LAN, vì Mesh không dây không ổn định bằng.</p>
 <p style="text-align:center;"><img src="/Files/224/tin-tuc/screenshot-2025-06-21-at-10.52.57-am.png" alt="Sơ đồ Mesh WiFi FPT AX3000CV2 với AX3000C qua dây LAN và qua WiFi" width="1140" height="1134" loading="lazy" style="max-width:100%;height:auto;"></p>
 <table>
 <thead><tr><th>Máy chính (Controller)</th><th>Máy phụ (Agent)</th></tr></thead>
@@ -98,7 +98,7 @@
 <div class="step-num">5</div>
 <strong>Kiểm tra trên web</strong><br><span class="step-sub">Vào Home → Status → EasyMesh Topo, thấy đủ 2 máy là được.</span>
 </div>
-<h3>Mesh AX3000CV2 không dây</h3>
+<h3>Mesh không dây bằng nút Mesh trên modem WiFi FPT</h3>
 <p>Có 2 cách, chọn một:</p>
 <ul>
 <li><strong>Ghép bằng dây trước:</strong> làm xong Mesh qua dây LAN thì rút dây. Máy tự chuyển sang Mesh qua WiFi trong khoảng 2–3 phút.</li>
@@ -130,7 +130,7 @@
 <h2>Cài đặt modem FPT AX3000CV2 làm router chính</h2>
 <p>Kỹ thuật viên FPT đã cài sẵn phần này khi lắp mạng. Bạn chỉ cần làm lại sau khi reset, nếu có tài khoản PPPoE.</p>
 <h3>Cấu hình PPPoE</h3>
-<p style="text-align:center;"><img src="/Files/224/ax3000cv2-cau-hinh-pppoe.png" alt="Cấu hình PPPoE trên modem FPT AX3000CV2 trong mục WAN" width="1718" height="1054" loading="lazy" style="max-width:100%;height:auto;"></p>
+<p style="text-align:center;"><img src="/Files/224/ax3000cv2-cau-hinh-pppoe.jpg" alt="Cấu hình PPPoE trên modem FPT AX3000CV2 trong mục WAN" width="1718" height="1054" loading="lazy" style="max-width:100%;height:auto;"></p>
 <div class="step-box">
 <div class="step-num">1</div>
 <strong>Vào Home → Network → WAN</strong><br><span class="step-sub">Trang này quản lý đường Internet vào máy.</span>
@@ -178,7 +178,7 @@
 <p>Chọn thẻ <strong>Guest SSID</strong>, bật SSID Enabled, đặt tên và mật khẩu rồi bấm Apply. Muốn chỉ phát một sóng thì bật Use separate SSID trước.</p>
 <h3>Tạo WiFi riêng cho camera, máy hút bụi (Specific SSID)</h3>
 <p>Thiết bị thông minh thường chỉ bắt sóng 2.4GHz. Bạn cho chúng dùng một tên WiFi riêng, còn WiFi chính vẫn gộp 2 sóng.</p>
-<p style="text-align:center;"><img src="/Files/224/ax3000cv2-specific-ssid.png" alt="Tạo WiFi riêng cho thiết bị thông minh bằng Specific SSID trên AX3000CV2" width="1080" height="812" loading="lazy" style="max-width:100%;height:auto;"></p>
+<p style="text-align:center;"><img src="/Files/224/ax3000cv2-specific-ssid.jpg" alt="Tạo WiFi riêng cho thiết bị thông minh bằng Specific SSID trên AX3000CV2" width="1080" height="812" loading="lazy" style="max-width:100%;height:auto;"></p>
 <ul>
 <li>Chọn thẻ <strong>Specific SSID</strong>, bật SSID Enabled.</li>
 <li>Encryption chọn WPA2-Personal để thiết bị đời cũ kết nối được.</li>
@@ -274,8 +274,8 @@
 <p>Đang dùng mạng FPT, muốn thêm AX3000CV2 để Mesh? Máy bán lẻ giá 880.000đ. Mua qua FPT Telecom, kỹ thuật viên giao và cài đặt tại nhà. Gọi hoặc nhắn Zalo <a href="tel:0933000870">0933 000 870</a>.</p>
 
 <h2 class="faq-h2">Câu hỏi thường gặp</h2>
-<h3>AX3000CV2 là modem hay Access Point?</h3>
-<p>Cả hai. Đặt chế độ PPPoE thì AX3000CV2 là router chính của nhà. Đặt Bridge và vai trò Agent thì máy là Access Point, phát thêm sóng cho modem chính.</p>
+<h3>Access Point AX3000CV2 có phải là modem không?</h3>
+<p>Máy làm được cả hai. Đặt chế độ PPPoE thì AX3000CV2 là router chính của nhà. Đặt Bridge và vai trò Agent thì máy là Access Point, phát thêm sóng cho modem chính.</p>
 <h3>AX3000CV2 Mesh được với modem nào?</h3>
 <p>Theo tài liệu của FPT, AX3000CV2 Mesh được với AX3000CV2, AX3000C và AX1800C. Khi ghép với AX1800C, máy AX1800C làm Controller, còn AX3000CV2 làm Agent.</p>
 <h3>Mesh qua dây LAN hay qua WiFi tốt hơn?</h3>
@@ -288,4 +288,4 @@
 <h2>Kết luận</h2>
 <p>Với AX3000CV2, bạn đăng nhập ở 192.168.100.1 và nên Mesh bằng dây LAN. Mạng lỗi hoặc mới reset thì gọi 1900 6600. Nhà chưa có mạng, xem <a href="/lap-mang-fpt">lắp mạng FPT</a> hoặc gọi, nhắn Zalo <a href="tel:0933000870">0933 000 870</a>.</p>
 </div>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "AX3000CV2 là modem hay Access Point?", "acceptedAnswer": {"@type": "Answer", "text": "Cả hai. Đặt chế độ PPPoE thì AX3000CV2 là router chính của nhà. Đặt Bridge và vai trò Agent thì máy là Access Point, phát thêm sóng cho modem chính."}}, {"@type": "Question", "name": "AX3000CV2 Mesh được với modem nào?", "acceptedAnswer": {"@type": "Answer", "text": "Theo tài liệu của FPT, AX3000CV2 Mesh được với AX3000CV2, AX3000C và AX1800C. Khi ghép với AX1800C, máy AX1800C làm Controller, còn AX3000CV2 làm Agent."}}, {"@type": "Question", "name": "Mesh qua dây LAN hay qua WiFi tốt hơn?", "acceptedAnswer": {"@type": "Answer", "text": "Dây LAN tốt hơn, vì Mesh không dây không ổn định bằng Mesh có dây. Chỉ nên dùng Mesh không dây khi nhà không đi dây được. Bạn đặt máy phụ ở chỗ còn bắt sóng khoẻ."}}, {"@type": "Question", "name": "AX3000CV2 có ẩn tên WiFi được không?", "acceptedAnswer": {"@type": "Answer", "text": "Không. Máy chưa có mục ẩn tên WiFi. Bạn nên đặt mật khẩu mạnh. Dùng modem khác thì xem cách ẩn WiFi FPT ."}}, {"@type": "Question", "name": "Mua AX3000CV2 cũ có được bảo hành không?", "acceptedAnswer": {"@type": "Answer", "text": "FPT bảo hành hàng chính hãng mới. Mua máy cũ hoặc máy không rõ nguồn gốc, bạn nên hỏi kỹ người bán về bảo hành trước."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Access Point AX3000CV2 có phải là modem không?", "acceptedAnswer": {"@type": "Answer", "text": "Máy làm được cả hai. Đặt chế độ PPPoE thì AX3000CV2 là router chính của nhà. Đặt Bridge và vai trò Agent thì máy là Access Point, phát thêm sóng cho modem chính."}}, {"@type": "Question", "name": "AX3000CV2 Mesh được với modem nào?", "acceptedAnswer": {"@type": "Answer", "text": "Theo tài liệu của FPT, AX3000CV2 Mesh được với AX3000CV2, AX3000C và AX1800C. Khi ghép với AX1800C, máy AX1800C làm Controller, còn AX3000CV2 làm Agent."}}, {"@type": "Question", "name": "Mesh qua dây LAN hay qua WiFi tốt hơn?", "acceptedAnswer": {"@type": "Answer", "text": "Dây LAN tốt hơn, vì Mesh không dây không ổn định bằng Mesh có dây. Chỉ nên dùng Mesh không dây khi nhà không đi dây được. Bạn đặt máy phụ ở chỗ còn bắt sóng khoẻ."}}, {"@type": "Question", "name": "AX3000CV2 có ẩn tên WiFi được không?", "acceptedAnswer": {"@type": "Answer", "text": "Không. Máy chưa có mục ẩn tên WiFi. Bạn nên đặt mật khẩu mạnh. Dùng modem khác thì xem cách ẩn WiFi FPT ."}}, {"@type": "Question", "name": "Mua AX3000CV2 cũ có được bảo hành không?", "acceptedAnswer": {"@type": "Answer", "text": "FPT bảo hành hàng chính hãng mới. Mua máy cũ hoặc máy không rõ nguồn gốc, bạn nên hỏi kỹ người bán về bảo hành trước."}}]}</script>
