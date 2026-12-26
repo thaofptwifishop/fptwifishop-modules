@@ -1,0 +1,34 @@
+.w1-freecustom-copN .ft-cop9{width:100%;padding:4.8rem 0 2.4rem;background:#1f2a44;color:#d5dbe8;box-sizing:border-box}
+.w1-freecustom-copN .ft-cop9__inner{max-width:120rem;margin:0 auto;padding-left:1.6rem;padding-right:1.6rem;box-sizing:border-box}
+.w1-freecustom-copN .ft-cop9__top{display:flex;flex-wrap:wrap;justify-content:space-between}
+.w1-freecustom-copN .ft-cop9__about{width:44%;box-sizing:border-box}
+.w1-freecustom-copN .ft-cop9__logo{display:inline-flex;padding:.8rem 1.2rem;border-radius:1.2rem;background:#ffffff}
+.w1-freecustom-copN .ft-cop9__img{display:block;width:12.2rem;height:auto;opacity:1}
+.w1-freecustom-copN .ft-cop9__name{margin:1.4rem 0 .8rem;font-size:1.7rem;line-height:1.4;font-weight:700;color:#ffffff}
+.w1-freecustom-copN .ft-cop9__desc{margin:0 0 .8rem;font-size:1.45rem;line-height:1.7;color:#d5dbe8}
+.w1-freecustom-copN .ft-cop9__sub{margin:0;font-size:1.35rem;line-height:1.6;color:#aeb8cc}
+.w1-freecustom-copN .ft-cop9__contact{width:51%}
+.w1-freecustom-copN .ft-cop9__heading{margin:0 0 1.4rem;font-size:1.35rem;line-height:1.4;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#ffb27d}
+.w1-freecustom-copN .ft-cop9__list{display:flex;flex-wrap:wrap;justify-content:space-between}
+.w1-freecustom-copN .ft-cop9__item{display:flex;align-items:center;width:calc(50% - .6rem);margin-bottom:1.2rem;padding:1.2rem 1.4rem;border-radius:1.2rem;background:rgba(255,255,255,.06);border:.1rem solid rgba(255,255,255,.1);color:#ffffff;text-decoration:none;box-sizing:border-box}
+.w1-freecustom-copN .ft-cop9__icon{display:flex;align-items:center;justify-content:center;flex:none;width:3.6rem;height:3.6rem;margin-right:1.2rem;border-radius:50%;background:rgba(255,136,64,.18);color:#ffb27d}
+.w1-freecustom-copN .ft-cop9__isvg{display:block;width:1.7rem;height:1.7rem;fill:currentColor}
+.w1-freecustom-copN .ft-cop9__itext{display:flex;flex-direction:column;min-width:0}
+.w1-freecustom-copN .ft-cop9__label{font-size:1.25rem;line-height:1.4;color:#aeb8cc}
+.w1-freecustom-copN .ft-cop9__value{font-size:1.5rem;line-height:1.4;font-weight:700;color:#ffffff;overflow-wrap:anywhere}
+.w1-freecustom-copN .ft-cop9__cols{display:flex;flex-wrap:wrap;justify-content:space-between;margin-top:2rem;padding-top:3.2rem;border-top:.1rem solid rgba(255,255,255,.12)}
+.w1-freecustom-copN .ft-cop9__col{width:23%;margin-bottom:2.8rem}
+.w1-freecustom-copN .ft-cop9__links{margin:0;padding:0;list-style:none}
+.w1-freecustom-copN .ft-cop9__li{display:block;margin:0;padding:0}
+.w1-freecustom-copN .ft-cop9__link{display:inline-block;padding:.6rem 0;font-size:1.45rem;line-height:1.5;color:#e6eaf2;text-decoration:none}
+.w1-freecustom-copN .ft-cop9__link:hover{color:#ffb27d;text-decoration:underline}
+.w1-freecustom-copN .ft-cop9__offs{display:flex;flex-wrap:wrap;justify-content:space-between}
+.w1-freecustom-copN .ft-cop9__off{display:flex;align-items:flex-start;width:32%;margin-bottom:1.2rem;padding:1.4rem;border-radius:1.2rem;background:rgba(255,255,255,.06);border:.1rem solid rgba(255,255,255,.1);box-sizing:border-box}
+.w1-freecustom-copN .ft-cop9__off .ft-cop9__value{margin-top:.2rem;font-size:1.4rem;font-weight:400;line-height:1.55}
+.w1-freecustom-copN .ft-cop9__note{margin-top:1.2rem;padding:1.4rem 1.6rem;border-radius:1.2rem;background:rgba(255,136,64,.1);border:.1rem solid rgba(255,136,64,.35);font-size:1.35rem;line-height:1.6;color:#e6eaf2}
+.w1-freecustom-copN .ft-cop9__strong{font-weight:700;color:#ffffff}
+.w1-freecustom-copN .ft-cop9__bottom{margin-top:2.4rem;padding-top:1.8rem;border-top:.1rem solid rgba(255,255,255,.12)}
+.w1-freecustom-copN .ft-cop9__copy{margin:0 0 .4rem;font-size:1.3rem;line-height:1.6;color:#aeb8cc}
+.w1-freecustom-copN .ft-cop9__olink{color:#ffffff;font-weight:700;text-decoration:underline}
+@media only screen and (max-width:1024px){.w1-freecustom-copN .ft-cop9{padding-bottom:9.6rem}.w1-freecustom-copN .ft-cop9__off{width:100%}.w1-freecustom-copN .ft-cop9__about,.w1-freecustom-copN .ft-cop9__contact{width:100%}.w1-freecustom-copN .ft-cop9__contact{margin-top:2.8rem}}
+@media only screen and (max-width:767px){.w1-freecustom-copN .ft-cop9{padding-top:3.6rem}.w1-freecustom-copN .ft-cop9__item{width:100%;margin-bottom:1rem}.w1-freecustom-copN .ft-cop9__col{width:48%;margin-bottom:2rem}.w1-freecustom-copN .ft-cop9__cols{margin-top:1.4rem;padding-top:2.4rem}.w1-freecustom-copN .ft-cop9__link{padding:.75rem 0}}

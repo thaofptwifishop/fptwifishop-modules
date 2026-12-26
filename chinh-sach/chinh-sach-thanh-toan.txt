@@ -1,0 +1,35 @@
+ten: Chính sách thanh toán
+title: Thanh toán cước mạng FPT: phí lắp, hạn đóng, hoá đơn
+desc: Lắp mạng FPT đóng những khoản nào, hạn đóng cước hằng tháng, đóng qua Hi FPT hay mã QR, trễ hạn thì sao và lấy hoá đơn điện tử ở đâu.
+img: Files/224/dong-tien-mang-fpt-chon-phuong-thuc.jpg
+---
+# Chính sách thanh toán
+Website này không thu tiền. Bạn đóng cho FPT Telecom sau khi lắp xong, không cần đặt cọc.
+## Các khoản đóng khi lắp mới
+| Khoản | Mức đóng | Ghi chú |
+| Phí hoà mạng | {PHI} | Đóng 1 lần, không hoàn lại |
+| Phí hoà mạng gói doanh nghiệp | {PHI_DN} | Đóng 1 lần, không hoàn lại |
+| Phí hoà mạng gói Wi-Fi 7 | {PHI_WIFI7} | Đóng 1 lần, không hoàn lại |
+| Công lắp đặt | Miễn phí | Kèm 10 mét dây LAN đầu, mua thêm {DAY_LAN}/mét |
+| Modem WiFi | FPT cho mượn | Dùng trong suốt thời gian lắp mạng |
+Chọn trả sau và thanh toán online thì được giảm {ONLINE}. Cước từng gói xem ở [bảng giá theo khu vực](/lap-mang-fpt), hoặc [tính chi phí](/dang-ky-online) theo phường, xã của bạn.
+## Hạn đóng cước
+- **Trả sau:** cước tháng đầu tính từ ngày dùng được đến hết tháng. Cước tháng nào đóng trước ngày 12 của tháng kế tiếp.
+- **Trả trước 3, 6, 12 tháng:** đóng cùng phí hoà mạng khi lắp xong. Trả trước 12 tháng được tặng thêm 1 tháng cước.
+- Gói F1, F2, F3 không có trả sau. Phần lớn chung cư trả trước 6 tháng.
+## Cách đóng tiền
+- Ứng dụng Hi FPT trên điện thoại.
+- Quét mã QR có đơn vị nhận là FPT Telecom (Công ty Cổ phần Viễn thông FPT).
+- Quầy giao dịch FPT hoặc điểm thu hộ. Viettel Post không thu cước FPT.
+! Không chuyển tiền vào số tài khoản cá nhân của bất kỳ ai. Thấy yêu cầu lạ, bạn gọi 1900 6600 để kiểm tra trước.
+## Đóng trễ hạn thì sao
+Trễ hạn không bị phạt tiền. Mạng bị khoá khoảng 10–15 ngày sau hạn đóng, đóng đủ cước thì mạng tự mở lại.
+## Hoá đơn điện tử
+- Hoá đơn có sau 1 ngày kể từ lúc đóng tiền.
+- Xem và tải lại trên Hi FPT: [cách tải hoá đơn FPT](/tai-hoa-don-dien-tu-fpt-bang-hi-fpt).
+- Sai tên công ty, mã số thuế: gọi 1900 6600 hoặc ra quầy giao dịch FPT.
+## Hoàn tiền và hủy hợp đồng
+- Phí hoà mạng không hoàn lại.
+- Hợp đồng cam kết 24 tháng. Hủy trước hạn có bồi thường, gọi 1900 6600 để biết số tiền theo hợp đồng của bạn.
+- Hết 24 tháng, hợp đồng tự gia hạn và không ràng buộc thời gian hủy nữa.
+- Các bước làm: [thủ tục hủy mạng FPT](/cach-huy-hop-dong-fpt-thanh-ly-tam-ngung-mang-2026).

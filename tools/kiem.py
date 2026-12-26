@@ -151,14 +151,14 @@ def sinh_lai():
     TR = importlib.import_module('dong-bo-trang')
     T = tempfile.mkdtemp()
     try:
-        run('bash', '-c', 'cp -r data head modules templates tools tin-tuc ladypage backup anh %s/ 2>/dev/null; cd %s && git init -q' % (T, T))
+        run('bash', '-c', 'cp -r data head modules templates tools tin-tuc ladypage chinh-sach backup anh %s/ 2>/dev/null; cd %s && git init -q' % (T, T))
         ra = []
         tinh = [p[len('data/tinh-'):-5] for p in sorted(glob.glob('data/tinh-*.json'))]
         with cf.ThreadPoolExecutor(4) as ex:
             for s, (c, o) in zip(tinh, ex.map(lambda s: run('python3', 'tools/tinh.py', s, cwd=T), tinh)):
                 if c:
                     ra.append('tinh.py %s: %s' % (s, o.strip().split('\n')[-1]))
-        for c in [['templates/gia-chung/build.py', '--phuong'], ['tools/build-geo-vn.py'], ['templates/menu/build.py']] + TR.LAM:
+        for c in [['templates/gia-chung/build.py', '--phuong'], ['tools/build-geo-vn.py'], ['templates/menu/build.py'], ['templates/chan-trang/build.py'], ['templates/chinh-sach/build.py'], ['templates/tim-kiem/build.py']] + TR.LAM:
             k, o = run('python3', *c, cwd=T)
             if k:
                 ra.append('%s: %s' % (' '.join(c), o.strip().split('\n')[-1]))

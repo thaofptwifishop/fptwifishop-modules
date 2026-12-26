@@ -17,8 +17,9 @@
 .w16-bloglist.w16-bloglist-cop0 .w16-bloglist__text{display:none}
 .w16-bloglist.w16-bloglist-cop0 .w16-bloglist__items{position:relative;flex-direction:row;flex-wrap:nowrap;align-items:flex-start;justify-content:flex-start;margin:0;padding:2.4rem 0;border-bottom:.1rem solid rgb(227,230,238);border-radius:0;box-shadow:none;overflow:visible}
 .w16-bloglist.w16-bloglist-cop0 .w16-bloglist__items__link{display:block;width:27rem;min-width:27rem;margin-right:2.4rem}
-.w16-bloglist.w16-bloglist-cop0 .w16-bloglist__items__imgbox{width:100%;height:auto;position:relative;aspect-ratio:3/2;margin:0;border-radius:1.2rem;background-color:rgb(243,245,251);overflow:hidden}
-.w16-bloglist.w16-bloglist-cop0 .w16-bloglist__items__imgbox__img{display:block;width:100%;height:100%;object-fit:cover}
+.w16-bloglist.w16-bloglist-cop0 .w16-bloglist__items__imgbox{display:flex;align-items:center;width:100%;height:auto;min-height:14rem;position:relative;margin:0;border-radius:1.2rem;background-color:rgb(243,245,251);overflow:hidden}
+.w16-bloglist.w16-bloglist-cop0 .w16-bloglist__items__imgbox:not(:has(img[src*="/Files/"])){aspect-ratio:3/2}
+.w16-bloglist.w16-bloglist-cop0 .w16-bloglist__items__imgbox__img{display:block;width:100%;height:auto;max-height:18rem;object-fit:cover}
 .w16-bloglist.w16-bloglist-cop0 .w16-bloglist__items__imgbox:not(:has(img[src*="/Files/"]))::after{content:"";position:absolute;top:0;left:0;width:100%;height:100%;background:rgb(255,246,239) url("/Files/224/Logo/01.png") center/52% auto no-repeat}
 .w16-bloglist.w16-bloglist-cop0 .w16-bloglist__items__content{width:auto;min-width:0;padding:.4rem 0 0}
 .w16-bloglist.w16-bloglist-cop0 .w16-bloglist__items__content__number{display:none}
@@ -26,10 +27,11 @@
 .w16-bloglist.w16-bloglist-cop0 .w16-bloglist__items__content__name::after{content:"";position:absolute;top:0;left:0;width:100%;height:100%}
 .w16-bloglist.w16-bloglist-cop0 .w16-bloglist__items__content__name:hover{color:rgb(194,65,12)}
 .w16-bloglist.w16-bloglist-cop0 .w16-bloglist__items__content__des{display:-webkit-box;margin:.8rem 0 0;color:rgb(75,85,99);font-size:1.5rem;line-height:1.65;-webkit-box-orient:vertical;-webkit-line-clamp:3;overflow:hidden}
-.w16-bloglist.w16-bloglist-cop0:has(.w16-bloglist__paging__items:first-child.active) .w16-bloglist__text + .w16-bloglist__items{align-items:center;margin:0 0 1.6rem;padding:0;border:.1rem solid rgb(227,230,238);border-radius:1.6rem;box-shadow:0 .6rem 1.8rem rgba(30,50,120,.08);overflow:hidden}
+.w16-bloglist.w16-bloglist-cop0:has(.w16-bloglist__paging__items:first-child.active) .w16-bloglist__text + .w16-bloglist__items{align-items:center;margin:0 0 1.6rem;padding:1.6rem;border:.1rem solid rgb(227,230,238);border-radius:1.6rem;box-shadow:0 .6rem 1.8rem rgba(30,50,120,.08);overflow:hidden}
 .w16-bloglist.w16-bloglist-cop0:has(.w16-bloglist__paging__items:first-child.active) .w16-bloglist__text + .w16-bloglist__items .w16-bloglist__items__link{width:54%;min-width:54%;margin:0}
-.w16-bloglist.w16-bloglist-cop0:has(.w16-bloglist__paging__items:first-child.active) .w16-bloglist__text + .w16-bloglist__items .w16-bloglist__items__imgbox{border-radius:0}
-.w16-bloglist.w16-bloglist-cop0:has(.w16-bloglist__paging__items:first-child.active) .w16-bloglist__text + .w16-bloglist__items .w16-bloglist__items__content{padding:2.4rem 3.2rem}
+.w16-bloglist.w16-bloglist-cop0:has(.w16-bloglist__paging__items:first-child.active) .w16-bloglist__text + .w16-bloglist__items .w16-bloglist__items__imgbox{border-radius:1.2rem}
+.w16-bloglist.w16-bloglist-cop0:has(.w16-bloglist__paging__items:first-child.active) .w16-bloglist__text + .w16-bloglist__items .w16-bloglist__items__imgbox__img{max-height:32rem}
+.w16-bloglist.w16-bloglist-cop0:has(.w16-bloglist__paging__items:first-child.active) .w16-bloglist__text + .w16-bloglist__items .w16-bloglist__items__content{padding:.8rem .8rem .8rem 2.4rem}
 .w16-bloglist.w16-bloglist-cop0:has(.w16-bloglist__paging__items:first-child.active) .w16-bloglist__text + .w16-bloglist__items .w16-bloglist__items__content__number{display:block;margin:0 0 1.2rem;font-size:0;line-height:1}
 .w16-bloglist.w16-bloglist-cop0:has(.w16-bloglist__paging__items:first-child.active) .w16-bloglist__text + .w16-bloglist__items .w16-bloglist__items__content__number::before{content:"Mới nhất";display:inline-block;width:auto;height:auto;margin:0;padding:.7rem 1.4rem;border-radius:2rem;background:rgb(194,65,12);color:rgb(255,255,255);font-size:1.3rem;font-weight:700;line-height:1.3}
 .w16-bloglist.w16-bloglist-cop0:has(.w16-bloglist__paging__items:first-child.active) .w16-bloglist__text + .w16-bloglist__items .w16-bloglist__items__content__number::after{content:none}
@@ -46,13 +48,14 @@
 .w16-bloglist.w16-bloglist-cop0{padding:2rem 0 3.2rem}
 .w16-bloglist.w16-bloglist-cop0 .w16-bloglist__items{padding:1.6rem 0}
 .w16-bloglist.w16-bloglist-cop0 .w16-bloglist__items__link{width:12rem;min-width:12rem;margin-right:1.4rem}
-.w16-bloglist.w16-bloglist-cop0 .w16-bloglist__items__imgbox{border-radius:.8rem}
+.w16-bloglist.w16-bloglist-cop0 .w16-bloglist__items__imgbox{min-height:6.2rem;border-radius:.8rem}
+.w16-bloglist.w16-bloglist-cop0 .w16-bloglist__items__imgbox__img{max-height:8rem}
 .w16-bloglist.w16-bloglist-cop0 .w16-bloglist__items__content{padding:0}
 .w16-bloglist.w16-bloglist-cop0 .w16-bloglist__items__content__name{font-size:1.55rem;line-height:1.45}
 .w16-bloglist.w16-bloglist-cop0 .w16-bloglist__items__content__des{display:none}
 .w16-bloglist.w16-bloglist-cop0:has(.w16-bloglist__paging__items:first-child.active) .w16-bloglist__text + .w16-bloglist__items{flex-wrap:wrap;margin-bottom:.8rem}
 .w16-bloglist.w16-bloglist-cop0:has(.w16-bloglist__paging__items:first-child.active) .w16-bloglist__text + .w16-bloglist__items .w16-bloglist__items__link{width:100%;min-width:100%}
-.w16-bloglist.w16-bloglist-cop0:has(.w16-bloglist__paging__items:first-child.active) .w16-bloglist__text + .w16-bloglist__items .w16-bloglist__items__content{width:100%;padding:1.6rem}
+.w16-bloglist.w16-bloglist-cop0:has(.w16-bloglist__paging__items:first-child.active) .w16-bloglist__text + .w16-bloglist__items .w16-bloglist__items__content{width:100%;padding:1.4rem .2rem .2rem}
 .w16-bloglist.w16-bloglist-cop0:has(.w16-bloglist__paging__items:first-child.active) .w16-bloglist__text + .w16-bloglist__items .w16-bloglist__items__content__name{font-size:2rem}
 .w16-bloglist.w16-bloglist-cop0:has(.w16-bloglist__paging__items:first-child.active) .w16-bloglist__text + .w16-bloglist__items .w16-bloglist__items__content__des{display:-webkit-box;margin-top:.8rem;font-size:1.5rem;-webkit-line-clamp:3}
 }

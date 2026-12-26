@@ -24,4 +24,4 @@
 .w1-freecustom-copN .form-cop7__ward--none{cursor:default}
 .w1-freecustom-copN .form-cop7__ward--none:hover{background:none}
 .w1-freecustom-copN .form-cop7__ward-link{color:#e2621b;font-weight:700;text-decoration:underline}
-@media only screen and (max-width:800px){.w1-freecustom-copN .form-cop7__fx{border-radius:1.6rem}.w1-freecustom-copN .form-cop7__drop{min-width:0}}
+@media only screen and (max-width:800px){.w1-freecustom-copN .form-cop7__fx{border-radius:1.6rem}.w1-freecustom-copN .form-cop7__sendbox{width:100%}.w1-freecustom-copN .form-cop7__drop{min-width:0}}

@@ -9,6 +9,18 @@
    "khoi": [
     {"file": "modules/cam-on-ctv/cam-on_copN.html", "cop": "cop1163", "id": "1204789", "vi_tri": 1}
    ]},
+  "chinh-sach-bao-mat": {"id": "", "robots": "chua tao", "sinh": "templates/chinh-sach/build.py (chu: chinh-sach/chinh-sach-bao-mat.txt)", "tao": {"url": "chinh-sach-bao-mat", "ten": "Chính sách bảo mật", "title": "Chính sách bảo mật thông tin cá nhân | fptwifishop.vn", "desc": "Fptwifishop.vn nhận thông tin gì của bạn, dùng cookie và quảng cáo Google ra sao, chuyển cho ai, giữ bao lâu và cách yêu cầu xem, sửa, xoá dữ liệu.", "img": "Files/224/bao-mat-mang-wifi-nhieu-thiet-bi.jpg", "head": "head/chinh-sach-bao-mat.html", "khoi": ["modules/chinh-sach-bao-mat/noi-dung_copN.html"]},
+   "khoi": [
+
+   ]},
+  "chinh-sach-lap-dat-bao-hanh": {"id": "", "robots": "chua tao", "sinh": "templates/chinh-sach/build.py (chu: chinh-sach/chinh-sach-lap-dat-bao-hanh.txt)", "tao": {"url": "chinh-sach-lap-dat-bao-hanh", "ten": "Lắp đặt và bảo hành", "title": "Chính sách lắp đặt, bảo trì, bảo hành thiết bị FPT", "desc": "Các bước lắp mạng FPT tại nhà, thời gian lắp, modem hỏng đổi miễn phí, camera đổi mới trong 24 tháng, phí chuyển địa điểm và cách báo hỏng.", "img": "Files/224/modem-ke-go-ky-may-tinh-bang.jpg", "head": "head/chinh-sach-lap-dat-bao-hanh.html", "khoi": ["modules/chinh-sach-lap-dat-bao-hanh/noi-dung_copN.html"]},
+   "khoi": [
+
+   ]},
+  "chinh-sach-thanh-toan": {"id": "", "robots": "chua tao", "sinh": "templates/chinh-sach/build.py (chu: chinh-sach/chinh-sach-thanh-toan.txt)", "tao": {"url": "chinh-sach-thanh-toan", "ten": "Chính sách thanh toán", "title": "Thanh toán cước mạng FPT: phí lắp, hạn đóng, hoá đơn", "desc": "Lắp mạng FPT đóng những khoản nào, hạn đóng cước hằng tháng, đóng qua Hi FPT hay mã QR, trễ hạn thì sao và lấy hoá đơn điện tử ở đâu.", "img": "Files/224/dong-tien-mang-fpt-chon-phuong-thuc.jpg", "head": "head/chinh-sach-thanh-toan.html", "khoi": ["modules/chinh-sach-thanh-toan/noi-dung_copN.html"]},
+   "khoi": [
+
+   ]},
   "cong-tac-vien": {"id": "84200", "robots": "index,follow", "sinh": "tools/build-ctv-head.py (chi head)",
    "khoi": [
     {"file": "modules/cong-tac-vien/form_copN.html", "cop": "cop10", "id": "1076594", "vi_tri": 7}
@@ -99,6 +111,10 @@
   "thank-you": {"id": "27443", "robots": "noindex,follow", "sinh": "tools/build-cam-on.py",
    "khoi": [
     {"file": "modules/thank-you/cam-on_copN.html", "cop": "cop1162", "id": "1204787", "vi_tri": 4}
+   ]},
+  "tim-kiem": {"id": "", "robots": "chua tao", "sinh": "templates/tim-kiem/build.py (du lieu: data/tim-kiem.json)", "tao": {"url": "tim-kiem", "ten": "Tìm kiếm", "title": "Tìm kiếm trên fptwifishop.vn: gói cước, tỉnh thành, bài viết", "desc": "Tìm gói cước Internet FPT, giá theo tỉnh thành, camera, modem và bài hướng dẫn trên fptwifishop.vn. Gõ có dấu hay không dấu đều được.", "img": "Files/224/lap-mang-fpt-telecom.jpg", "head": "head/tim-kiem.html", "khoi": ["modules/tim-kiem/tim-kiem_copN.html"]},
+   "khoi": [
+
    ]},
   "tin-tuc": {"id": "27441", "robots": "index,follow", "sinh": "tools/build-tin-tuc-*.py",
    "khoi": [

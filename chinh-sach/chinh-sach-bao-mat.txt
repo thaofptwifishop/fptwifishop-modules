@@ -1,0 +1,57 @@
+ten: Chính sách bảo mật
+title: Chính sách bảo mật thông tin cá nhân | fptwifishop.vn
+desc: Fptwifishop.vn nhận thông tin gì của bạn, dùng cookie và quảng cáo Google ra sao, chuyển cho ai, giữ bao lâu và cách yêu cầu xem, sửa, xoá dữ liệu.
+img: Files/224/bao-mat-mang-wifi-nhieu-thiet-bi.jpg
+---
+# Chính sách bảo mật thông tin cá nhân
+Fptwifishop.vn là kênh tư vấn và tiếp nhận đăng ký dịch vụ Internet, truyền hình, camera của FPT Telecom. Trang này cho bạn biết website nhận thông tin gì, dùng vào việc gì và bạn có quyền gì.
+## Thông tin được thu thập
+### Thông tin bạn tự gửi
+- Họ tên, số điện thoại, địa chỉ lắp đặt, gói cước và nội dung cần tư vấn khi bạn điền form, gọi điện hoặc nhắn Zalo.
+- Số căn cước công dân của người đứng tên, chỉ khi bạn đồng ý làm hợp đồng. Website không có ô nhập số căn cước.
+- Trang [tạo báo giá](/bao-gia-internet-fpt) chỉ lưu thông tin công ty trên trình duyệt của bạn, không gửi về website.
+### Thông tin tự động ghi lại
+- Địa chỉ IP, loại thiết bị, trình duyệt, trang đã xem, thời gian xem và nguồn truy cập, ví dụ từ tìm kiếm Google hay từ quảng cáo.
+Website không thanh toán trực tuyến, không hỏi số thẻ, số tài khoản ngân hàng hay mật khẩu của bạn.
+## Thông tin được dùng vào việc gì
+- Kiểm tra hạ tầng, báo giá, làm hợp đồng và hẹn lịch lắp.
+- Liên hệ lại và hỗ trợ trong thời gian bạn dùng dịch vụ.
+- Báo khuyến mãi hoặc thay đổi về dịch vụ. Bạn yêu cầu ngừng nhận lúc nào cũng được.
+- Thống kê lượt xem, sửa lỗi và cải thiện website.
+- Đo hiệu quả quảng cáo, phát hiện lượt truy cập bất thường.
+## Cookie và công cụ đo lường
+Cookie là tệp nhỏ trình duyệt lưu lại để nhận ra những lần ghé sau. Website đang dùng các công cụ dưới đây.
+| Công cụ | Dùng để |
+| Google Analytics, Google Tag Manager | Đếm lượt xem, biết trang nào được quan tâm |
+| Google Ads | Đo lượt đăng ký và cuộc gọi đến từ quảng cáo, hiện lại quảng cáo cho người đã ghé website |
+| Hotjar, Histats | Xem khách cuộn và bấm ở đâu để sửa bố cục trang |
+| Facebook | Chia sẻ trang lên Facebook |
+Bạn có thể xoá hoặc chặn cookie trong phần cài đặt của trình duyệt. Khi chặn, vài tính năng ghi nhớ lựa chọn trên trang có thể không chạy.
+## Quảng cáo dựa trên lần ghé trước
+Website có chạy quảng cáo trên Google. Các bên thứ ba, trong đó có Google, hiện quảng cáo của fptwifishop.vn trên nhiều trang Internet khác. Họ dùng cookie hoặc mã nhận dạng thiết bị để chọn quảng cáo theo những lần bạn đã ghé website.
+Không muốn thấy kiểu quảng cáo này, bạn tắt ở một trong hai nơi:
+- [Cài đặt quảng cáo của Google](https://adssettings.google.com)
+- [Trang từ chối quảng cáo của NAI](https://optout.networkadvertising.org) (tiếng Anh)
+## Thông tin được chuyển cho ai
+Fptwifishop.vn không bán, không cho thuê thông tin của bạn. Thông tin chỉ được chuyển cho:
+- FPT Telecom, để làm hợp đồng, lắp đặt và chăm sóc khách hàng.
+- Bên cung cấp các công cụ đo lường ở trên, trong phạm vi công cụ đó tự ghi lại.
+- Google, khi dùng danh sách khách hàng để chọn người xem quảng cáo. Số điện thoại, email được mã hoá trước khi gửi và chỉ dùng để đối chiếu.
+- Cơ quan nhà nước, khi có yêu cầu đúng quy định pháp luật.
+## Lưu giữ và bảo vệ thông tin
+- Thông tin được giữ trong thời gian tư vấn và sử dụng dịch vụ, lâu hơn nếu pháp luật yêu cầu.
+- Website dùng kết nối mã hoá https. Thông tin bạn gửi không hiện công khai trên website.
+- Không có cách truyền dữ liệu nào an toàn tuyệt đối. Khi có sự cố ảnh hưởng tới bạn, bạn sẽ được báo theo quy định pháp luật.
+## Quyền của bạn
+Theo Luật Bảo vệ dữ liệu cá nhân số 91/2025/QH15, có hiệu lực từ ngày 01/01/2026, bạn có quyền:
+- Được biết thông tin của mình đang được xử lý ra sao.
+- Đồng ý hoặc không đồng ý, và rút lại sự đồng ý đã cho.
+- Xem, sửa, yêu cầu cung cấp hoặc xoá thông tin của mình.
+- Yêu cầu hạn chế hoặc phản đối việc xử lý thông tin.
+- Khiếu nại, tố cáo, khởi kiện và yêu cầu bồi thường theo quy định.
+## Gửi yêu cầu xem, sửa, xoá thông tin
+- Thông tin gửi qua website: gọi hoặc nhắn Zalo §, email [Thaodd3@fpt.com](mailto:Thaodd3@fpt.com).
+- Thông tin trên hợp đồng FPT: gọi 1900 6600, email [hotrokhachhang@fpt.com](mailto:hotrokhachhang@fpt.com).
+Bạn cho biết số điện thoại đã đăng ký và việc cần làm (xem, sửa hay xoá) để được xử lý đúng.
+## Khi chính sách thay đổi
+Nội dung mới được đăng tại trang này kèm ngày cập nhật.

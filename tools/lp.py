@@ -181,6 +181,10 @@ def xem(slug, a=()):
 
 
 def day(files, msg):
+    if 'data/trang.json' in files:
+        import tim_kiem
+        tim_kiem.ghi()
+        files = [*files, 'data/tim-kiem.json']
     run('git', 'add', '-A', '--', *files)
     if run('git', 'diff', '--cached', '--quiet').returncode:
         run('git', 'commit', '-qm', msg + TAIL)

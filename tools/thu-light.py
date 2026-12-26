@@ -191,6 +191,20 @@ def thu_dan(m):
     m.trang['dang-ky-online']['head'] = '<script>1</script>'
 
 
+def thu_va(m):
+    k = lambda c, x: '<input type="hidden" class="display-none preventedit" data-ws1light1class="w1-freecustom-%s"><style>.w1-freecustom-%s .a{color:red}</style><div class="a"><p class="b">%s</p></div>' % (c, c, x)
+    m.moi('thu-repo', [('cop1', '<div class="x">x</div>')])
+    m.moi('trang-a', [('cop21', k('cop21', 'Hup BE6500C giá cũ')), ('cop22', k('cop22', 'cũ, cũ'))])
+    va = lambda T: chay(m, '/EditViewLight?url=thu-repo', "const g=await __va(T,'%s');if(g.err)return g;let r;do{r=await __vaCho()}while(r.tiep);return r;" % SHA, T, ['va'])
+    m.hong['trang-a'] = ['cop22']
+    r = va([['trang-a', [['cop21', [['Hup ', ''], ['color:red', 'position:relative;color:red']]], ['cop22', [['cũ', 'mới', 1]]]]]])
+    h = m.html('trang-a')
+    dung('va: sua 2 khoi, khoi khong an duoc lam lai', r.get('xong') and not r.get('chuY') and 'Hup' not in h and 'position:relative;color:red' in h and 'mới, mới' in h, r)
+    g0 = len(m.ghi)
+    r = va([['trang-a', [['cop21', [['khong co chu nay', 'x']]]]], ['trang-a', [['cop22', [['mới', 'x']]]]]])
+    dung('va: khong thay chu hoac nhieu cho thi dung, khong ghi gi', not r.get('xong') and len(m.ghi) == g0 and m.html('trang-a') == h, (r, m.ghi[g0:]))
+
+
 LPC = "let r;do{r=await __lp.cho()}while(r.tiep);return r;"
 
 

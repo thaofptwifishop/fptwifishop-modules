@@ -219,7 +219,10 @@ def sua(slug, txt):
 
 
 def day(msg, chi=None):
-    f = [chi] if chi else ['tin-tuc', 'data/trang.json', 'data/chung.json', 'data/tu-da-chot.json']
+    f = [chi] if chi else ['tin-tuc', 'data/trang.json', 'data/chung.json', 'data/tu-da-chot.json', 'data/tim-kiem.json']
+    if not chi:
+        import tim_kiem
+        tim_kiem.ghi()
     run('git', 'add', *f)
     if run('git', 'diff', '--cached', '--quiet', '--', *f).returncode:
         run('git', 'commit', '-qm', msg + TAIL, *(['--', chi] if chi else []))

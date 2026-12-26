@@ -65,8 +65,10 @@ for x in json.loads((R / 'data/chung.json').read_text(encoding='utf-8'))['dot_kh
         het += '<script>' + (T / 'het-han.js').read_text(encoding='utf-8').strip().replace("'{{HET_HAN}}'", k) + '</script>'
 
 body = (T / 'menu.html').read_text(encoding='utf-8').replace('{{ITEMS}}', items)
-out = '<input type="hidden" class="display-none preventedit" data-ws1light1class="w1-freecustom-copN"><style>%s</style>%s%s<script>%s</script>\n' % (
-    (T / 'menu.css').read_text(encoding='utf-8').strip(), body.strip(), het, (T / 'menu.js').read_text(encoding='utf-8').strip())
+# menu.js: menu + search box (-> /tim-kiem); thanh.js: call/Zalo bar at the bottom on phones, only on pages that have no bar of their own
+js = ''.join('<script>%s</script>' % (T / f).read_text(encoding='utf-8').strip() for f in ('menu.js', 'thanh.js'))
+out = '<input type="hidden" class="display-none preventedit" data-ws1light1class="w1-freecustom-copN"><style>%s</style>%s%s%s\n' % (
+    (T / 'menu.css').read_text(encoding='utf-8').strip(), body.strip(), het, js)
 assert not re.search(r'^\s*//', out, re.M), 'Light joins lines: a // comment would switch off the rest of the script'
 (R / 'modules/menu/menu_copN.html').write_text(out, encoding='utf-8')
 print(len(out), {c: len(tinh(c)) for c, _ in MIEN})

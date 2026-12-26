@@ -29,12 +29,18 @@
     });
     if (hit) { hit.classList.add('mnt__item--js-on'); }
   }
+  function find(root) {
+    var i = root.querySelector('.mnt__input'), q = i ? i.value.replace(/\s+/g, ' ').trim() : '';
+    if (!q) { if (i) { i.focus(); } return; }
+    location.href = '/tim-kiem?q=' + encodeURIComponent(q);
+  }
   function init() {
     document.querySelectorAll('.mnt').forEach(function (root) {
       if (S.has(root)) { return; }
       setOpen(root, false);
       mark(root);
       var onClick = function (e) {
+        if (e.target.closest('.mnt__sbtn')) { find(root); return; }
         if (e.target.closest('.mnt__burger')) { setOpen(root, true); return; }
         if (e.target.closest('.mnt__close') || e.target.closest('.mnt__overlay')) { setOpen(root, false); return; }
         var link = e.target.closest('.mnt__link');
@@ -46,7 +52,10 @@
           }
         }
       };
-      var onKey = function (e) { if (e.key === 'Escape') { setOpen(root, false); } };
+      var onKey = function (e) {
+        if (e.key === 'Escape') { setOpen(root, false); }
+        if (e.key === 'Enter' && !e.isComposing && e.target.closest && e.target.closest('.mnt__input') && root.contains(e.target)) { e.preventDefault(); find(root); }
+      };
       root.addEventListener('click', onClick);
       document.addEventListener('keydown', onKey);
       S.set(root, { c: onClick, k: onKey });

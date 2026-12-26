@@ -1,0 +1,35 @@
+ten: Lắp đặt và bảo hành
+title: Chính sách lắp đặt, bảo trì, bảo hành thiết bị FPT
+desc: Các bước lắp mạng FPT tại nhà, thời gian lắp, modem hỏng đổi miễn phí, camera đổi mới trong 24 tháng, phí chuyển địa điểm và cách báo hỏng.
+img: Files/224/modem-ke-go-ky-may-tinh-bang.jpg
+---
+# Chính sách lắp đặt và bảo hành
+Công lắp miễn phí, kỹ thuật viên FPT đến làm tại nhà. Modem đi kèm gói cước bị lỗi thì được đổi miễn phí trong suốt thời gian dùng mạng.
+## Các bước lắp mới
+1. Bạn gửi địa chỉ và số điện thoại. Nhân viên kiểm tra hạ tầng rồi báo giá.
+2. Làm hợp đồng bằng CCCD của người đứng tên, địa chỉ cũ hay mới đều được. Doanh nghiệp cần giấy phép kinh doanh và CCCD của người đại diện.
+3. Kỹ thuật viên hẹn giờ, đến kéo cáp, cài modem và kiểm tra mạng cùng bạn.
+4. Bạn ký biên bản điện tử rồi [đóng phí](/chinh-sach-thanh-toan).
+## Thời gian lắp
+- Một số khu vực lắp được trong ngày. Nơi khác nhân viên báo thời gian cụ thể khi gọi xác nhận địa chỉ.
+- Nhiều chung cư phải chờ ban quản lý xác nhận nên lịch lắp lâu hơn.
+## Modem, Mesh WiFi đi kèm gói cước
+- Thiết bị là của FPT cho mượn, không bán. Bị lỗi được đổi miễn phí.
+- Đang dùng modem WiFi 4, WiFi 5 thì được đổi sang modem WiFi 6 miễn phí, gọi 1900 6600.
+- Ngừng dùng mạng thì trả thiết bị tại văn phòng giao dịch FPT, hoặc nhân viên đến nhà thu.
+## Bảo hành thiết bị mua riêng
+| Thiết bị | Bảo hành | Điều kiện |
+| Camera FPT | 1 đổi 1 trong 24 tháng | Lỗi phần cứng, còn duy trì Gói An Tâm |
+| Modem, Mesh WiFi mua lẻ | 1 năm | Hàng chính hãng mua qua FPT Telecom |
+Giá thiết bị xem ở trang [camera FPT](/fpt-camera) và [modem, Mesh WiFi](/modem-access-point-fpt).
+## Bảo trì và báo hỏng
+- Bảo trì tại nhà không thu phí.
+- Gọi 1900 6600 bấm phím 2, hoặc tạo yêu cầu trên ứng dụng Hi FPT. Kỹ thuật viên sẽ gọi lại cho bạn.
+- Theo dõi yêu cầu đã gửi: [cách xem tiến trình hỗ trợ trên Hi FPT](/hi-fpt).
+## Đổi vị trí, chuyển địa điểm, nâng gói
+| Việc cần làm | Phí | Ghi chú |
+| Đổi chỗ đặt modem trong cùng nhà | Miễn phí | Gọi 1900 6600 |
+| Chuyển sang địa chỉ khác cùng tỉnh | {CHUYEN_TU} – {CHUYEN_DEN} | Tuỳ khu vực, xong trong 24–48 giờ |
+| Chuyển sang tỉnh khác | {PHI} | Làm hợp đồng mới, không phải bồi thường hợp đồng cũ |
+| Nâng gói cước | Miễn phí | Không đóng lại phí hoà mạng, trả cước theo gói mới |
+FPT tính theo tỉnh cũ trước sáp nhập, ví dụ Bình Dương sang TP.HCM là khác tỉnh. Xem thêm [thủ tục chuyển địa điểm](/chuyen-dia-diem-mang-fpt).

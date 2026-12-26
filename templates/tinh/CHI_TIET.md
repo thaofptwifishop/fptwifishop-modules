@@ -26,7 +26,7 @@ Chuyển nguyên văn từ TOM_TAT.md ngày 08/12/2026.
 - Thẻ gói/ảnh/khuyến mãi: `templates/tinh/cards.json` · CSS `lmt.css` · JS `lmt.js` (window.lmtPrice) · giá + phường theo nhóm: `data/tinh-ho-chi-minh.json` (N9 ngoại thành, N13 nội thành, N15 Thạnh An, N12 Bình Dương cũ, N14 Vũng Tàu cũ).
 - Font Awesome: `<head>` của Light đã nạp sẵn /Styles/fontawesome/all.min.css (cùng file với link mitmmarketing, đã so md5). Trang TP.HCM không còn link FA nào trong module (04/12, icon vẫn hiện). Module tỉnh mới KHÔNG đưa link FA vào.
 - Trang tỉnh chưa chạy Ads → chữ theo hướng SEO (Thao 04/12). Không dùng "Tổng đài" cho số 0933 000 870 (đó không phải tổng đài FPT) → ghi "hotline"/"Gọi 0933 000 870"; hero nhãn "Đăng ký Internet FPT • <Tỉnh>", nút "GỌI 0933 000 870" (mẫu hero.html đã đổi); footer + popup Gọi ghi "Hotline tư vấn" (Thao chọn 04/12). Còn "TỔNG ĐÀI 24/7" ở menu cop16 dùng chung – không đụng.
-- Footer cop458: `templates/tinh/footer_copN.html` (dùng chung, địa chỉ văn phòng giống mọi tỉnh).
+- Footer cop458: `modules/chan-trang/chan-trang_copN.html` (dùng chung, địa chỉ văn phòng giống mọi tỉnh).
 - Module An Tâm có tên tỉnh: lấy `ten_ngan` trong data (vd "Hồ Chí Minh"), thiếu thì dùng `ten`.
 - Dán (05/12): dùng `__dang([...], SHA)` — tự tìm module theo class, chọn bằng JS, lưu 1 lần, kiểm live (đã thử trên Đồng Nai). Cách cũ: chọn module xong gọi `__ghPut` NGAY (đừng `__get` trước). `__ghPut` giờ tự so trang thật (`o.live`); `live:false` = lần dán không ăn (gặp 04/12 ở lần dán thứ 3 cùng phiên) → tải lại trình sửa, chọn lại module, dán lại.
 - Lấy code module từ trang thật vào repo (không qua chat): `python3 tools/lay-module.py <slug> copXXX <file_copN.html>` (bỏ class --js-*, style="" do trình sửa lưu).

@@ -33,7 +33,7 @@ def trang(files, slug, chung=False):
     sec = lambda f, i, k='': '<section class="w1-freecustom w1-freecustom-cop%d%s" data-id="%d" data-position="%d"><div class="ws1FreeCustomGroup">%s</div></section>' % (9000 + i, k, 9000 + i, i, rd(f).replace('copN', 'cop%d' % (9000 + i)))
     s = [sec(f, i + 1) for i, f in enumerate(files)]
     if chung:
-        s = [sec(os.path.join(R, 'modules/menu/menu_copN.html'), 90, ' xt-chung')] + s + [sec(os.path.join(R, 'templates/tinh/footer_copN.html'), 91, ' xt-chung')]
+        s = [sec(os.path.join(R, 'modules/menu/menu_copN.html'), 90, ' xt-chung')] + s + [sec(os.path.join(R, 'modules/chan-trang/chan-trang_copN.html'), 91, ' xt-chung')]
     h = os.path.join(R, 'head', slug + '.html')
     return ('<!DOCTYPE html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>%s</title><style>%s</style>%s</head>'
             '<body style="font-family: Poppins"><div id="lightmain"><div class="light-main main" data-pageid="landing-0">%s</div></div></body></html>') % (slug, rd(os.path.join(R, 'templates/xem-thu/light.css')), rd(h) if os.path.exists(h) else '', ''.join(s))

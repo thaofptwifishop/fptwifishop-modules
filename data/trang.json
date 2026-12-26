@@ -6,7 +6,18 @@
   "tinh": "an-giang",
   "tu_khoa_chinh": "lắp mạng FPT An Giang",
   "ads": false,
-  "sitemap": false,
+  "sitemap": true,
+  "robots": "index,follow",
+  "sua_tay": []
+ },
+ {
+  "url": "/lap-mang-fpt-bac-ninh",
+  "title": "Lắp Mạng FPT Bắc Ninh – Giá Theo Phường, Đăng Ký Nhanh",
+  "loai": "tinh",
+  "tinh": "bac-ninh",
+  "tu_khoa_chinh": "lắp mạng FPT Bắc Ninh",
+  "ads": false,
+  "sitemap": true,
   "robots": "index,follow",
   "sua_tay": []
  },
@@ -17,7 +28,7 @@
   "tinh": "ca-mau",
   "tu_khoa_chinh": "lắp mạng FPT Cà Mau",
   "ads": false,
-  "sitemap": false,
+  "sitemap": true,
   "robots": "index,follow",
   "sua_tay": []
  },
@@ -28,7 +39,18 @@
   "tinh": "can-tho",
   "tu_khoa_chinh": "lắp mạng FPT Cần Thơ",
   "ads": false,
-  "sitemap": false,
+  "sitemap": true,
+  "robots": "index,follow",
+  "sua_tay": []
+ },
+ {
+  "url": "/lap-mang-fpt-cao-bang",
+  "title": "Lắp Mạng FPT Cao Bằng – Giá Theo Phường, Đăng Ký Nhanh",
+  "loai": "tinh",
+  "tinh": "cao-bang",
+  "tu_khoa_chinh": "lắp mạng FPT Cao Bằng",
+  "ads": false,
+  "sitemap": true,
   "robots": "index,follow",
   "sua_tay": []
  },
@@ -39,7 +61,29 @@
   "tinh": "da-nang",
   "tu_khoa_chinh": "lắp mạng FPT Đà Nẵng",
   "ads": false,
-  "sitemap": false,
+  "sitemap": true,
+  "robots": "index,follow",
+  "sua_tay": []
+ },
+ {
+  "url": "/lap-mang-fpt-dak-lak",
+  "title": "Lắp Mạng FPT Đắk Lắk – Giá Theo Phường, Đăng Ký Nhanh",
+  "loai": "tinh",
+  "tinh": "dak-lak",
+  "tu_khoa_chinh": "lắp mạng FPT Đắk Lắk",
+  "ads": false,
+  "sitemap": true,
+  "robots": "index,follow",
+  "sua_tay": []
+ },
+ {
+  "url": "/lap-mang-fpt-dien-bien",
+  "title": "Lắp Mạng FPT Điện Biên – Giá Theo Phường, Đăng Ký Nhanh",
+  "loai": "tinh",
+  "tinh": "dien-bien",
+  "tu_khoa_chinh": "lắp mạng FPT Điện Biên",
+  "ads": false,
+  "sitemap": true,
   "robots": "index,follow",
   "sua_tay": []
  },
@@ -50,7 +94,7 @@
   "tinh": "dong-nai",
   "tu_khoa_chinh": "lắp mạng FPT Đồng Nai",
   "ads": false,
-  "sitemap": false,
+  "sitemap": true,
   "robots": "index,follow",
   "sua_tay": []
  },
@@ -61,7 +105,51 @@
   "tinh": "dong-thap",
   "tu_khoa_chinh": "lắp mạng FPT Đồng Tháp",
   "ads": false,
-  "sitemap": false,
+  "sitemap": true,
+  "robots": "index,follow",
+  "sua_tay": []
+ },
+ {
+  "url": "/lap-mang-fpt-gia-lai",
+  "title": "Lắp Mạng FPT Gia Lai – Giá Theo Phường, Đăng Ký Nhanh",
+  "loai": "tinh",
+  "tinh": "gia-lai",
+  "tu_khoa_chinh": "lắp mạng FPT Gia Lai",
+  "ads": false,
+  "sitemap": true,
+  "robots": "index,follow",
+  "sua_tay": []
+ },
+ {
+  "url": "/lap-mang-fpt-ha-noi",
+  "title": "Lắp Mạng FPT Hà Nội – Giá Theo Phường, Đăng Ký Nhanh",
+  "loai": "tinh",
+  "tinh": "ha-noi",
+  "tu_khoa_chinh": "lắp mạng FPT Hà Nội",
+  "ads": false,
+  "sitemap": true,
+  "robots": "index,follow",
+  "sua_tay": []
+ },
+ {
+  "url": "/lap-mang-fpt-ha-tinh",
+  "title": "Lắp Mạng FPT Hà Tĩnh – Giá Theo Phường, Đăng Ký Nhanh",
+  "loai": "tinh",
+  "tinh": "ha-tinh",
+  "tu_khoa_chinh": "lắp mạng FPT Hà Tĩnh",
+  "ads": false,
+  "sitemap": true,
+  "robots": "index,follow",
+  "sua_tay": []
+ },
+ {
+  "url": "/lap-mang-fpt-hai-phong",
+  "title": "Lắp Mạng FPT Hải Phòng – Giá Theo Phường, Đăng Ký Nhanh",
+  "loai": "tinh",
+  "tinh": "hai-phong",
+  "tu_khoa_chinh": "lắp mạng FPT Hải Phòng",
+  "ads": false,
+  "sitemap": true,
   "robots": "index,follow",
   "sua_tay": []
  },
@@ -72,7 +160,7 @@
   "tinh": "ho-chi-minh",
   "tu_khoa_chinh": "lắp mạng FPT Hồ Chí Minh",
   "ads": false,
-  "sitemap": false,
+  "sitemap": true,
   "robots": "index,follow",
   "sua_tay": []
  },
@@ -83,7 +171,18 @@
   "tinh": "hue",
   "tu_khoa_chinh": "lắp mạng FPT Huế",
   "ads": false,
-  "sitemap": false,
+  "sitemap": true,
+  "robots": "index,follow",
+  "sua_tay": []
+ },
+ {
+  "url": "/lap-mang-fpt-hung-yen",
+  "title": "Lắp Mạng FPT Hưng Yên – Giá Theo Phường, Đăng Ký Nhanh",
+  "loai": "tinh",
+  "tinh": "hung-yen",
+  "tu_khoa_chinh": "lắp mạng FPT Hưng Yên",
+  "ads": false,
+  "sitemap": true,
   "robots": "index,follow",
   "sua_tay": []
  },
@@ -94,7 +193,18 @@
   "tinh": "khanh-hoa",
   "tu_khoa_chinh": "lắp mạng FPT Khánh Hòa",
   "ads": false,
-  "sitemap": false,
+  "sitemap": true,
+  "robots": "index,follow",
+  "sua_tay": []
+ },
+ {
+  "url": "/lap-mang-fpt-lai-chau",
+  "title": "Lắp Mạng FPT Lai Châu – Giá Theo Phường, Đăng Ký Nhanh",
+  "loai": "tinh",
+  "tinh": "lai-chau",
+  "tu_khoa_chinh": "lắp mạng FPT Lai Châu",
+  "ads": false,
+  "sitemap": true,
   "robots": "index,follow",
   "sua_tay": []
  },
@@ -105,7 +215,62 @@
   "tinh": "lam-dong",
   "tu_khoa_chinh": "lắp mạng FPT Lâm Đồng",
   "ads": false,
-  "sitemap": false,
+  "sitemap": true,
+  "robots": "index,follow",
+  "sua_tay": []
+ },
+ {
+  "url": "/lap-mang-fpt-lang-son",
+  "title": "Lắp Mạng FPT Lạng Sơn – Giá Theo Phường, Đăng Ký Nhanh",
+  "loai": "tinh",
+  "tinh": "lang-son",
+  "tu_khoa_chinh": "lắp mạng FPT Lạng Sơn",
+  "ads": false,
+  "sitemap": true,
+  "robots": "index,follow",
+  "sua_tay": []
+ },
+ {
+  "url": "/lap-mang-fpt-lao-cai",
+  "title": "Lắp Mạng FPT Lào Cai – Giá Theo Phường, Đăng Ký Nhanh",
+  "loai": "tinh",
+  "tinh": "lao-cai",
+  "tu_khoa_chinh": "lắp mạng FPT Lào Cai",
+  "ads": false,
+  "sitemap": true,
+  "robots": "index,follow",
+  "sua_tay": []
+ },
+ {
+  "url": "/lap-mang-fpt-nghe-an",
+  "title": "Lắp Mạng FPT Nghệ An – Giá Theo Phường, Đăng Ký Nhanh",
+  "loai": "tinh",
+  "tinh": "nghe-an",
+  "tu_khoa_chinh": "lắp mạng FPT Nghệ An",
+  "ads": false,
+  "sitemap": true,
+  "robots": "index,follow",
+  "sua_tay": []
+ },
+ {
+  "url": "/lap-mang-fpt-ninh-binh",
+  "title": "Lắp Mạng FPT Ninh Bình – Giá Theo Phường, Đăng Ký Nhanh",
+  "loai": "tinh",
+  "tinh": "ninh-binh",
+  "tu_khoa_chinh": "lắp mạng FPT Ninh Bình",
+  "ads": false,
+  "sitemap": true,
+  "robots": "index,follow",
+  "sua_tay": []
+ },
+ {
+  "url": "/lap-mang-fpt-phu-tho",
+  "title": "Lắp Mạng FPT Phú Thọ – Giá Theo Phường, Đăng Ký Nhanh",
+  "loai": "tinh",
+  "tinh": "phu-tho",
+  "tu_khoa_chinh": "lắp mạng FPT Phú Thọ",
+  "ads": false,
+  "sitemap": true,
   "robots": "index,follow",
   "sua_tay": []
  },
@@ -116,7 +281,18 @@
   "tinh": "quang-ngai",
   "tu_khoa_chinh": "lắp mạng FPT Quảng Ngãi",
   "ads": false,
-  "sitemap": false,
+  "sitemap": true,
+  "robots": "index,follow",
+  "sua_tay": []
+ },
+ {
+  "url": "/lap-mang-fpt-quang-ninh",
+  "title": "Lắp Mạng FPT Quảng Ninh – Giá Theo Phường, Đăng Ký Nhanh",
+  "loai": "tinh",
+  "tinh": "quang-ninh",
+  "tu_khoa_chinh": "lắp mạng FPT Quảng Ninh",
+  "ads": false,
+  "sitemap": true,
   "robots": "index,follow",
   "sua_tay": []
  },
@@ -127,7 +303,18 @@
   "tinh": "quang-tri",
   "tu_khoa_chinh": "lắp mạng FPT Quảng Trị",
   "ads": false,
-  "sitemap": false,
+  "sitemap": true,
+  "robots": "index,follow",
+  "sua_tay": []
+ },
+ {
+  "url": "/lap-mang-fpt-son-la",
+  "title": "Lắp Mạng FPT Sơn La – Giá Theo Phường, Đăng Ký Nhanh",
+  "loai": "tinh",
+  "tinh": "son-la",
+  "tu_khoa_chinh": "lắp mạng FPT Sơn La",
+  "ads": false,
+  "sitemap": true,
   "robots": "index,follow",
   "sua_tay": []
  },
@@ -138,7 +325,40 @@
   "tinh": "tay-ninh",
   "tu_khoa_chinh": "lắp mạng FPT Tây Ninh",
   "ads": false,
-  "sitemap": false,
+  "sitemap": true,
+  "robots": "index,follow",
+  "sua_tay": []
+ },
+ {
+  "url": "/lap-mang-fpt-thai-nguyen",
+  "title": "Lắp Mạng FPT Thái Nguyên – Giá Theo Phường, Đăng Ký Nhanh",
+  "loai": "tinh",
+  "tinh": "thai-nguyen",
+  "tu_khoa_chinh": "lắp mạng FPT Thái Nguyên",
+  "ads": false,
+  "sitemap": true,
+  "robots": "index,follow",
+  "sua_tay": []
+ },
+ {
+  "url": "/lap-mang-fpt-thanh-hoa",
+  "title": "Lắp Mạng FPT Thanh Hóa – Giá Theo Phường, Đăng Ký Nhanh",
+  "loai": "tinh",
+  "tinh": "thanh-hoa",
+  "tu_khoa_chinh": "lắp mạng FPT Thanh Hóa",
+  "ads": false,
+  "sitemap": true,
+  "robots": "index,follow",
+  "sua_tay": []
+ },
+ {
+  "url": "/lap-mang-fpt-tuyen-quang",
+  "title": "Lắp Mạng FPT Tuyên Quang – Giá Theo Phường, Đăng Ký Nhanh",
+  "loai": "tinh",
+  "tinh": "tuyen-quang",
+  "tu_khoa_chinh": "lắp mạng FPT Tuyên Quang",
+  "ads": false,
+  "sitemap": true,
   "robots": "index,follow",
   "sua_tay": []
  },
@@ -149,7 +369,7 @@
   "tinh": "vinh-long",
   "tu_khoa_chinh": "lắp mạng FPT Vĩnh Long",
   "ads": false,
-  "sitemap": false,
+  "sitemap": true,
   "robots": "index,follow",
   "sua_tay": []
  },
@@ -160,8 +380,8 @@
   "tinh": null,
   "tu_khoa_chinh": "05-5-25 trang chủ",
   "ads": false,
-  "sitemap": true,
-  "robots": "index,follow",
+  "sitemap": false,
+  "robots": "noindex,follow",
   "sua_tay": []
  },
  {
@@ -171,8 +391,19 @@
   "tinh": null,
   "tu_khoa_chinh": "Backup 2",
   "ads": false,
-  "sitemap": true,
-  "robots": "index,follow",
+  "sitemap": false,
+  "robots": "noindex,follow",
+  "sua_tay": []
+ },
+ {
+  "url": "/cam-on-ctv",
+  "title": "Cảm ơn cộng tác viên",
+  "loai": "khac",
+  "tinh": null,
+  "tu_khoa_chinh": "Cảm ơn cộng tác viên",
+  "ads": false,
+  "sitemap": false,
+  "robots": "noindex,follow",
   "sua_tay": []
  },
  {
@@ -184,6 +415,7 @@
   "ads": false,
   "sitemap": true,
   "robots": "",
+  "quet": "chua quet / khong thay lan quet cuoi",
   "sua_tay": []
  },
  {
@@ -193,9 +425,25 @@
   "tinh": "ho-chi-minh",
   "tu_khoa_chinh": "coppy bang gia binh duong",
   "ads": false,
-  "sitemap": true,
-  "robots": "index,follow",
+  "sitemap": false,
+  "robots": "noindex,follow",
   "sua_tay": []
+ },
+ {
+  "url": "/dang-ky-online",
+  "title": "Đăng Ký Lắp Mạng FPT Online – Tính Chi Phí Theo Phường",
+  "loai": "khac",
+  "tinh": null,
+  "tu_khoa_chinh": "Tính chi phí lắp mạng FPT online",
+  "ads": false,
+  "sitemap": false,
+  "robots": "noindex,follow",
+  "sua_tay": [
+   "title",
+   "loai",
+   "tinh",
+   "tu_khoa_chinh"
+  ]
  },
  {
   "url": "/demo-module",
@@ -204,8 +452,8 @@
   "tinh": null,
   "tu_khoa_chinh": "demo module",
   "ads": false,
-  "sitemap": true,
-  "robots": "index,follow",
+  "sitemap": false,
+  "robots": "noindex,follow",
   "sua_tay": []
  },
  {
@@ -215,8 +463,8 @@
   "tinh": null,
   "tu_khoa_chinh": "Thank you",
   "ads": false,
-  "sitemap": true,
-  "robots": "index,follow",
+  "sitemap": false,
+  "robots": "noindex,follow",
   "sua_tay": []
  },
  {
@@ -226,7 +474,7 @@
   "tinh": null,
   "tu_khoa_chinh": "Lắp Mạng FPT",
   "ads": false,
-  "sitemap": false,
+  "sitemap": true,
   "robots": "index,follow",
   "sua_tay": []
  },
@@ -242,11 +490,39 @@
   "sua_tay": []
  },
  {
+  "url": "/bao-gia-internet-fpt",
+  "title": "Báo Giá Internet FPT – Tạo Online, Tải File Excel, PDF",
+  "loai": "landing",
+  "tinh": null,
+  "tu_khoa_chinh": "Báo giá Internet FPT",
+  "ads": false,
+  "sitemap": true,
+  "robots": "index,follow",
+  "sua_tay": [
+   "title",
+   "loai",
+   "tinh",
+   "tu_khoa_chinh"
+  ]
+ },
+ {
   "url": "/ca-nhan",
   "title": "Cá nhân",
   "loai": "landing",
   "tinh": null,
   "tu_khoa_chinh": "Cá nhân",
+  "ads": false,
+  "sitemap": true,
+  "robots": "index,follow",
+  "quet": "chua quet / khong thay lan quet cuoi",
+  "sua_tay": []
+ },
+ {
+  "url": "/camera-fpt-se3s",
+  "title": "Camera FPT SE 3S ngoài trời 3MP, sẵn bộ nhớ 32GB, Wi-Fi 6",
+  "loai": "landing",
+  "tinh": null,
+  "tu_khoa_chinh": "Camera FPT SE 3S ngoài trời 3MP, sẵn bộ nhớ 32GB, Wi-Fi 6",
   "ads": false,
   "sitemap": true,
   "robots": "index,follow",
@@ -257,7 +533,7 @@
   "title": "Tuyển Cộng Tác Viên FPT Telecom – Đăng Ký Affiliate Online",
   "loai": "landing",
   "tinh": null,
-  "tu_khoa_chinh": "Cộng tác viên",
+  "tu_khoa_chinh": "Tuyển Cộng Tác Viên FPT Telecom",
   "ads": false,
   "sitemap": true,
   "robots": "index,follow",
@@ -275,11 +551,88 @@
   "sua_tay": []
  },
  {
+  "url": "/dang-ky-lap-mang-fpt-can-tho",
+  "title": "Đăng Ký Lắp Mạng FPT Cần Thơ – Từ 195K | Lắp Gấp Trong Ngày",
+  "loai": "landing",
+  "tinh": "can-tho",
+  "tu_khoa_chinh": "Đăng Ký Lắp Mạng FPT Cần Thơ",
+  "ads": false,
+  "sitemap": true,
+  "robots": "index,follow",
+  "sua_tay": []
+ },
+ {
+  "url": "/dang-ky-lap-mang-fpt-dong-thap",
+  "title": "Đăng Ký Lắp Mạng FPT Đồng Tháp – Từ 195K | Lắp Gấp Trong Ngày",
+  "loai": "landing",
+  "tinh": "dong-thap",
+  "tu_khoa_chinh": "Đăng Ký Lắp Mạng FPT Đồng Tháp",
+  "ads": false,
+  "sitemap": true,
+  "robots": "index,follow",
+  "sua_tay": []
+ },
+ {
+  "url": "/dang-ky-lap-mang-fpt-kien-giang",
+  "title": "Đăng Ký Lắp Mạng FPT Kiên Giang – Từ 195K | Lắp Gấp Trong Ngày<br>",
+  "loai": "landing",
+  "tinh": "an-giang",
+  "tu_khoa_chinh": "Đăng Ký Lắp Mạng FPT Kiên Giang",
+  "ads": false,
+  "sitemap": true,
+  "robots": "index,follow",
+  "sua_tay": []
+ },
+ {
+  "url": "/dang-ky-lap-mang-fpt-soc-trang",
+  "title": "Đăng Ký Lắp Mạng FPT Sóc Trăng – Từ 195K | Lắp Gấp Trong Ngày",
+  "loai": "landing",
+  "tinh": "can-tho",
+  "tu_khoa_chinh": "Đăng Ký Lắp Mạng FPT Sóc Trăng",
+  "ads": false,
+  "sitemap": true,
+  "robots": "index,follow",
+  "sua_tay": []
+ },
+ {
+  "url": "/dang-ky-lap-mang-fpt-tien-giang",
+  "title": "Đăng Ký Lắp Mạng FPT Tiền Giang – Từ 195K | Lắp Gấp Trong Ngày",
+  "loai": "landing",
+  "tinh": "dong-thap",
+  "tu_khoa_chinh": "Đăng Ký Lắp Mạng FPT Tiền Giang",
+  "ads": false,
+  "sitemap": true,
+  "robots": "index,follow",
+  "sua_tay": []
+ },
+ {
   "url": "/dang-ky-wifi-fpt",
   "title": "Đăng ký wifi fpt",
   "loai": "landing",
   "tinh": null,
   "tu_khoa_chinh": "Đăng ký wifi fpt",
+  "ads": false,
+  "sitemap": false,
+  "robots": "noindex,follow",
+  "sua_tay": []
+ },
+ {
+  "url": "/dau-ghi-fpt-hybrid-nvr",
+  "title": "Đầu ghi FPT Hybrid NVR: 2 ổ cứng tới 14TB, lưu Cloud, xem 4K 32 kênh",
+  "loai": "landing",
+  "tinh": null,
+  "tu_khoa_chinh": "Đầu ghi FPT Hybrid NVR",
+  "ads": false,
+  "sitemap": true,
+  "robots": "index,follow",
+  "sua_tay": []
+ },
+ {
+  "url": "/f-game-fpt",
+  "title": "Gói F-Game FPT: giá theo khu vực, Internet cho game thủ",
+  "loai": "landing",
+  "tinh": null,
+  "tu_khoa_chinh": "Gói F-Game FPT",
   "ads": false,
   "sitemap": true,
   "robots": "index,follow",
@@ -303,7 +656,7 @@
   "tinh": null,
   "tu_khoa_chinh": "Lắp Camera FPT",
   "ads": false,
-  "sitemap": false,
+  "sitemap": true,
   "robots": "index,follow",
   "sua_tay": []
  },
@@ -327,14 +680,37 @@
   "ads": false,
   "sitemap": true,
   "robots": "index,follow",
+  "quet": "chua quet / khong thay lan quet cuoi",
+  "sua_tay": []
+ },
+ {
+  "url": "/giga-fpt",
+  "title": "Gói Giga FPT 300 Mbps: giá Combo Giga và Triple Giga",
+  "loai": "landing",
+  "tinh": null,
+  "tu_khoa_chinh": "Gói Giga FPT 300 Mbps",
+  "ads": false,
+  "sitemap": true,
+  "robots": "index,follow",
   "sua_tay": []
  },
  {
   "url": "/gioi-thieu",
-  "title": "Giới thiệu",
+  "title": "Giới thiệu fptwifishop.vn – Kênh đăng ký dịch vụ FPT Telecom",
   "loai": "landing",
   "tinh": null,
-  "tu_khoa_chinh": "Giới thiệu",
+  "tu_khoa_chinh": "Giới thiệu fptwifishop.vn",
+  "ads": false,
+  "sitemap": true,
+  "robots": "index,follow",
+  "sua_tay": []
+ },
+ {
+  "url": "/goi-sky-fpt",
+  "title": "Gói Sky FPT 1 Gbps: giá Sky, F1, F2, F3 và Combo",
+  "loai": "landing",
+  "tinh": null,
+  "tu_khoa_chinh": "Gói Sky FPT 1 Gbps",
   "ads": false,
   "sitemap": true,
   "robots": "index,follow",
@@ -347,8 +723,8 @@
   "tinh": null,
   "tu_khoa_chinh": "Internet gia dinh",
   "ads": false,
-  "sitemap": true,
-  "robots": "index,follow",
+  "sitemap": false,
+  "robots": "noindex,follow",
   "sua_tay": []
  },
  {
@@ -358,8 +734,8 @@
   "tinh": null,
   "tu_khoa_chinh": "internet gia dinh tang mesh",
   "ads": false,
-  "sitemap": true,
-  "robots": "index,follow",
+  "sitemap": false,
+  "robots": "noindex,follow",
   "sua_tay": []
  },
  {
@@ -371,6 +747,7 @@
   "ads": false,
   "sitemap": true,
   "robots": "index,follow",
+  "quet": "chua quet / khong thay lan quet cuoi",
   "sua_tay": []
  },
  {
@@ -386,10 +763,10 @@
  },
  {
   "url": "/khuyen-mai-lap-mang-fpt",
-  "title": "KHUYẾN MÃI LẮP MẠNG FPT",
+  "title": "Khuyến Mãi Lắp Mạng FPT – Giảm 30% Cước Đến 31/01/2027",
   "loai": "landing",
   "tinh": null,
-  "tu_khoa_chinh": "KHUYẾN MÃI LẮP MẠNG FPT",
+  "tu_khoa_chinh": "Khuyến Mãi Lắp Mạng FPT",
   "ads": false,
   "sitemap": true,
   "robots": "index,follow",
@@ -424,8 +801,8 @@
   "tinh": "ho-chi-minh",
   "tu_khoa_chinh": "lap wifi binh duong",
   "ads": false,
-  "sitemap": true,
-  "robots": "index,follow",
+  "sitemap": false,
+  "robots": "noindex,follow",
   "sua_tay": []
  },
  {
@@ -433,7 +810,18 @@
   "title": "Liên Hệ FPT Telecom – Hotline Lắp Mạng 0933 000 870",
   "loai": "landing",
   "tinh": null,
-  "tu_khoa_chinh": "Liên hệ",
+  "tu_khoa_chinh": "Liên Hệ FPT Telecom",
+  "ads": false,
+  "sitemap": true,
+  "robots": "index,follow",
+  "sua_tay": []
+ },
+ {
+  "url": "/meta-fpt",
+  "title": "Gói Meta FPT: giá Meta, Meta F1 và Combo, tải lên 1 Gbps",
+  "loai": "landing",
+  "tinh": null,
+  "tu_khoa_chinh": "Gói Meta FPT",
   "ads": false,
   "sitemap": true,
   "robots": "index,follow",
@@ -457,7 +845,7 @@
   "tinh": null,
   "tu_khoa_chinh": "Modem và Access Point FPT chính hãng",
   "ads": false,
-  "sitemap": false,
+  "sitemap": true,
   "robots": "index,follow",
   "sua_tay": []
  },
@@ -466,11 +854,109 @@
   "title": "Xem Ngoại Hạng Anh Trên FPT Play – Cách Đăng Ký",
   "loai": "landing",
   "tinh": null,
-  "tu_khoa_chinh": "Ngoại Hạng anh",
+  "tu_khoa_chinh": "Xem Ngoại Hạng Anh Trên FPT Play",
   "ads": false,
   "sitemap": true,
   "robots": "index,follow",
   "sua_tay": []
+ },
+ {
+  "url": "/wifi-7-fpt-speedx",
+  "title": "WiFi 7 FPT 2026: giá gói SpeedX, modem và cách đăng ký",
+  "loai": "landing",
+  "tinh": null,
+  "tu_khoa_chinh": "WiFi 7 FPT",
+  "ads": false,
+  "sitemap": true,
+  "robots": "index,follow",
+  "sua_tay": []
+ },
+ {
+  "url": "/camera-fpt-bullet5",
+  "title": "Camera FPT AI Bullet 5 ngoài trời 5MP, đèn rọi, đàm thoại 2 chiều, PoE",
+  "loai": "san-pham",
+  "tinh": null,
+  "tu_khoa_chinh": "Camera FPT AI Bullet 5 ngoài trời 5MP, đèn rọi, đàm thoại 2 chiều, PoE",
+  "ads": false,
+  "sitemap": true,
+  "robots": "index,follow",
+  "sua_tay": []
+ },
+ {
+  "url": "/camera-fpt-bullet5i",
+  "title": "Camera FPT AI Bullet 5I 5MP ngoài trời, AI người và xe, cảnh báo kép",
+  "loai": "san-pham",
+  "tinh": null,
+  "tu_khoa_chinh": "Camera FPT AI Bullet 5I 5MP ngoài trời, AI người và xe, cảnh báo kép",
+  "ads": false,
+  "sitemap": true,
+  "robots": "index,follow",
+  "sua_tay": []
+ },
+ {
+  "url": "/camera-fpt-dome4w",
+  "title": "Camera FPT Dome 4W 4MP trong nhà, ngoài trời, AI phát hiện người, PoE",
+  "loai": "san-pham",
+  "tinh": null,
+  "tu_khoa_chinh": "Camera FPT Dome 4W 4MP trong nhà, ngoài trời, AI phát hiện người, PoE",
+  "ads": false,
+  "sitemap": true,
+  "robots": "index,follow",
+  "sua_tay": []
+ },
+ {
+  "url": "/camera-fpt-dome5i",
+  "title": "Camera FPT AI Dome 5I 5MP trong nhà, AI phát hiện người, IK10",
+  "loai": "san-pham",
+  "tinh": null,
+  "tu_khoa_chinh": "Camera FPT AI Dome 5I 5MP trong nhà, AI phát hiện người, IK10",
+  "ads": false,
+  "sitemap": true,
+  "robots": "index,follow",
+  "sua_tay": []
+ },
+ {
+  "url": "/camera-fpt-iq3s",
+  "title": "Camera FPT IQ3S ngoài trời 3MP, đàm thoại 2 chiều – Giá 700k",
+  "loai": "san-pham",
+  "tinh": null,
+  "tu_khoa_chinh": "Camera FPT IQ3S ngoài trời 3MP, đàm thoại 2 chiều",
+  "ads": false,
+  "sitemap": true,
+  "robots": "index,follow",
+  "sua_tay": []
+ },
+ {
+  "url": "/camera-fpt-iq4s",
+  "title": "Camera FPT IQ4S ngoài trời 3MP, đèn rọi, còi hú – Giá 500k",
+  "loai": "san-pham",
+  "tinh": null,
+  "tu_khoa_chinh": "Camera FPT IQ4S ngoài trời",
+  "ads": false,
+  "sitemap": true,
+  "robots": "index,follow",
+  "sua_tay": [
+   "title",
+   "loai",
+   "tinh",
+   "tu_khoa_chinh"
+  ]
+ },
+ {
+  "url": "/camera-fpt-play-4",
+  "title": "Camera FPT Play 4 – Đàm Thoại 1 Chạm, AI Phát Hiện Người",
+  "loai": "san-pham",
+  "tinh": null,
+  "tu_khoa_chinh": "Camera FPT Play 4",
+  "ads": false,
+  "sitemap": true,
+  "robots": "index,follow",
+  "sua_tay": [
+   "title",
+   "loai",
+   "tinh",
+   "tu_khoa_chinh"
+  ]
  },
  {
   "url": "/camera-iq2s-fpt",
@@ -481,6 +967,7 @@
   "ads": false,
   "sitemap": true,
   "robots": "index,follow",
+  "quet": "chua quet / khong thay lan quet cuoi",
   "sua_tay": []
  },
  {
@@ -492,6 +979,7 @@
   "ads": false,
   "sitemap": true,
   "robots": "index,follow",
+  "quet": "chua quet / khong thay lan quet cuoi",
   "sua_tay": []
  },
  {
@@ -503,6 +991,7 @@
   "ads": false,
   "sitemap": true,
   "robots": "index,follow",
+  "quet": "chua quet / khong thay lan quet cuoi",
   "sua_tay": []
  },
  {
@@ -514,6 +1003,7 @@
   "ads": false,
   "sitemap": true,
   "robots": "index,follow",
+  "quet": "chua quet / khong thay lan quet cuoi",
   "sua_tay": []
  },
  {
@@ -525,6 +1015,7 @@
   "ads": false,
   "sitemap": true,
   "robots": "index,follow",
+  "quet": "chua quet / khong thay lan quet cuoi",
   "sua_tay": []
  },
  {
@@ -536,6 +1027,7 @@
   "ads": false,
   "sitemap": true,
   "robots": "index,follow",
+  "quet": "chua quet / khong thay lan quet cuoi",
   "sua_tay": []
  },
  {
@@ -545,7 +1037,7 @@
   "tinh": null,
   "tu_khoa_chinh": "Modem WiFi 6 FPT AX3000CV2",
   "ads": false,
-  "sitemap": false,
+  "sitemap": true,
   "robots": "index,follow",
   "sua_tay": []
  },
@@ -556,7 +1048,7 @@
   "tinh": null,
   "tu_khoa_chinh": "Modem WiFi 6 FPT AX3000HV2",
   "ads": false,
-  "sitemap": false,
+  "sitemap": true,
   "robots": "index,follow",
   "sua_tay": []
  },
@@ -567,16 +1059,27 @@
   "tinh": null,
   "tu_khoa_chinh": "wifi",
   "ads": false,
+  "sitemap": false,
+  "robots": "noindex,follow",
+  "sua_tay": []
+ },
+ {
+  "url": "/11-cach-tang-toc-do-wifi-cho-laptop-windows-1011-hieu-qua",
+  "title": "11 cách tăng tốc độ WiFi cho laptop Windows 10/11 hiệu quả",
+  "loai": "tin-tuc",
+  "tinh": null,
+  "tu_khoa_chinh": "11 cách tăng tốc độ WiFi cho laptop Windows 10/11 hiệu quả",
+  "ads": false,
   "sitemap": true,
   "robots": "index,follow",
   "sua_tay": []
  },
  {
-  "url": "/wifi-7-fpt-speedx",
-  "title": "WiFi 7 FPT SpeedX: Gói Cước, Thiết Bị Và Cách Đăng Ký",
-  "loai": "san-pham",
+  "url": "/1gb-bang-bao-nhieu-mb-cach-quy-doi-gb-sang-mb-chinh-xac",
+  "title": "1GB bằng bao nhiêu MB? Cách quy đổi GB sang MB chính xác",
+  "loai": "tin-tuc",
   "tinh": null,
-  "tu_khoa_chinh": "WiFi 7 FPT SpeedX",
+  "tu_khoa_chinh": "1GB bằng bao nhiêu MB",
   "ads": false,
   "sitemap": true,
   "robots": "index,follow",
@@ -638,11 +1141,22 @@
   "sua_tay": []
  },
  {
-  "url": "/cac-goi-mang-fpt",
-  "title": "Các Gói Mạng FPT 2026 | Sky, Meta, F-Game, Combo — Giá Từ 195k",
+  "url": "/cac-chuan-wifi-pho-bien-hien-nay-so-sanh-wifi-4-5-6-6e-va-7",
+  "title": "Các chuẩn WiFi phổ biến hiện nay: So sánh WiFi 4, 5, 6, 6E và 7",
   "loai": "tin-tuc",
   "tinh": null,
-  "tu_khoa_chinh": "Các Gói Mạng FPT",
+  "tu_khoa_chinh": "Các chuẩn WiFi phổ biến hiện nay",
+  "ads": false,
+  "sitemap": true,
+  "robots": "index,follow",
+  "sua_tay": []
+ },
+ {
+  "url": "/cac-goi-mang-fpt",
+  "title": "Các gói mạng FPT 2026: giá Sky, Meta, F-Game và Combo",
+  "loai": "tin-tuc",
+  "tinh": null,
+  "tu_khoa_chinh": "các gói mạng FPT",
   "ads": false,
   "sitemap": true,
   "robots": "index,follow",
@@ -654,6 +1168,66 @@
   "loai": "tin-tuc",
   "tinh": null,
   "tu_khoa_chinh": "Gói Mạng FPT Doanh Nghiệp",
+  "ads": false,
+  "sitemap": true,
+  "robots": "index,follow",
+  "sua_tay": []
+ },
+ {
+  "url": "/cach-bam-day-mang-lan-chuan-a-b-don-gian-dung-ky-thuat",
+  "title": "Cách bấm dây mạng LAN chuẩn A, B đơn giản, đúng kỹ thuật",
+  "loai": "tin-tuc",
+  "tinh": null,
+  "tu_khoa_chinh": "Cách bấm dây mạng LAN chuẩn A, B đơn giản, đúng kỹ thuật",
+  "ads": false,
+  "sitemap": true,
+  "robots": "index,follow",
+  "sua_tay": []
+ },
+ {
+  "url": "/cach-bat-tu-dong-ket-noi-wi-fi-tren-dien-thoai-va-may-tinh",
+  "title": "Cách bật tự động kết nối Wi-Fi trên điện thoại và máy tính",
+  "loai": "tin-tuc",
+  "tinh": null,
+  "tu_khoa_chinh": "Cách bật tự động kết nối Wi-Fi trên điện thoại và máy tính",
+  "ads": false,
+  "sitemap": true,
+  "robots": "index,follow",
+  "sua_tay": []
+ },
+ {
+  "url": "/cach-cai-dat-kich-song-wifi-xiaomi-tp-link-mercury-de-lam",
+  "title": "Cách cài đặt kích sóng Wifi Xiaomi, TP-Link, Mercury dễ làm",
+  "loai": "tin-tuc",
+  "tinh": null,
+  "tu_khoa_chinh": "Cách cài đặt kích sóng Wifi Xiaomi, TP-Link, Mercury dễ làm",
+  "ads": false,
+  "sitemap": true,
+  "robots": "index,follow",
+  "sua_tay": []
+ },
+ {
+  "url": "/cach-chan-nguoi-la-dung-wifi-fpt-gioi-han-thiet-bi-truy-cap",
+  "title": "Cách chặn người lạ dùng WiFi FPT, giới hạn thiết bị truy cập",
+  "loai": "tin-tuc",
+  "tinh": null,
+  "tu_khoa_chinh": "Cách chặn người lạ dùng WiFi FPT, giới hạn thiết bị truy cập",
+  "ads": false,
+  "sitemap": true,
+  "robots": "index,follow",
+  "sua_tay": [
+   "title",
+   "loai",
+   "tinh",
+   "tu_khoa_chinh"
+  ]
+ },
+ {
+  "url": "/cach-chan-tiktok-tren-dien-thoai-may-tinh-va-wifi",
+  "title": "Cách chặn TikTok trên điện thoại, máy tính và WiFi",
+  "loai": "tin-tuc",
+  "tinh": null,
+  "tu_khoa_chinh": "Cách chặn TikTok trên điện thoại, máy tính và WiFi",
   "ads": false,
   "sitemap": true,
   "robots": "index,follow",
@@ -677,7 +1251,18 @@
   "tinh": null,
   "tu_khoa_chinh": "đăng nhập modem FPT",
   "ads": false,
-  "sitemap": false,
+  "sitemap": true,
+  "robots": "index,follow",
+  "sua_tay": []
+ },
+ {
+  "url": "/cach-doi-ten-wifi",
+  "title": "Cách đổi tên WiFi FPT bằng điện thoại, máy tính, app Hi FPT",
+  "loai": "tin-tuc",
+  "tinh": null,
+  "tu_khoa_chinh": "Cách đổi tên WiFi FPT bằng điện thoại, máy tính, app Hi FPT",
+  "ads": false,
+  "sitemap": true,
   "robots": "index,follow",
   "sua_tay": []
  },
@@ -688,16 +1273,43 @@
   "tinh": null,
   "tu_khoa_chinh": "đổi tên WiFi FPT",
   "ads": false,
-  "sitemap": false,
+  "sitemap": true,
   "robots": "index,follow",
   "sua_tay": []
  },
  {
   "url": "/cach-dung-mini-app-hi-fpt-tren-zalo-2025",
-  "title": "Cách Dùng Mini App Hi FPT Trên Zalo 2026 — Chi Tiết",
+  "title": "Hi FPT trên Zalo: cách mở, đóng cước và báo hỏng mạng",
   "loai": "tin-tuc",
   "tinh": null,
-  "tu_khoa_chinh": "Cách Dùng Mini App Hi FPT Trên Zalo",
+  "tu_khoa_chinh": "Hi FPT trên Zalo",
+  "ads": false,
+  "sitemap": true,
+  "robots": "index,follow",
+  "sua_tay": []
+ },
+ {
+  "url": "/cach-huy-hop-dong-fpt-thanh-ly-tam-ngung-mang-2026",
+  "title": "Hủy mạng FPT: thủ tục, chi phí và cách tạm ngưng 2026",
+  "loai": "tin-tuc",
+  "tinh": null,
+  "tu_khoa_chinh": "Cách Hủy Hợp Đồng FPT, Thanh Lý & Tạm Ngưng Mạng",
+  "ads": false,
+  "sitemap": true,
+  "robots": "index,follow",
+  "sua_tay": [
+   "title",
+   "loai",
+   "tinh",
+   "tu_khoa_chinh"
+  ]
+ },
+ {
+  "url": "/cach-ket-noi-may-in-qua-wifi-voi-laptop-va-dien-thoai-don-gian",
+  "title": "Cách kết nối máy in qua WiFi với laptop và điện thoại đơn giản",
+  "loai": "tin-tuc",
+  "tinh": null,
+  "tu_khoa_chinh": "Cách kết nối máy in qua WiFi với laptop và điện thoại đơn giản",
   "ads": false,
   "sitemap": true,
   "robots": "index,follow",
@@ -713,6 +1325,22 @@
   "sitemap": true,
   "robots": "index,follow",
   "sua_tay": []
+ },
+ {
+  "url": "/cach-khieu-nai-mang-fpt",
+  "title": "Cách Khiếu Nại Mạng FPT 2026: 5 Kênh & Thời Gian Xử Lý",
+  "loai": "tin-tuc",
+  "tinh": null,
+  "tu_khoa_chinh": "Cách Khiếu Nại Mạng FPT",
+  "ads": false,
+  "sitemap": true,
+  "robots": "index,follow",
+  "sua_tay": [
+   "title",
+   "loai",
+   "tinh",
+   "tu_khoa_chinh"
+  ]
  },
  {
   "url": "/cach-kiem-tra-goi-cuoc-fpt",
@@ -737,6 +1365,39 @@
   "sua_tay": []
  },
  {
+  "url": "/cach-phat-wifi-cho-o-to-de-dang-khong-phai-ai-cung-biet",
+  "title": "Cách phát WiFi cho ô tô dễ dàng không phải ai cũng biết",
+  "loai": "tin-tuc",
+  "tinh": null,
+  "tu_khoa_chinh": "Cách phát WiFi cho ô tô dễ dàng không phải ai cũng biết",
+  "ads": false,
+  "sitemap": true,
+  "robots": "index,follow",
+  "sua_tay": []
+ },
+ {
+  "url": "/cach-phat-wifi-tu-may-tinh-windows-10-11-don-gian-nhat",
+  "title": "Cách phát WiFi từ máy tính Windows 10, 11 đơn giản nhất",
+  "loai": "tin-tuc",
+  "tinh": null,
+  "tu_khoa_chinh": "Cách phát WiFi từ máy tính Windows 10, 11 đơn giản nhất",
+  "ads": false,
+  "sitemap": true,
+  "robots": "index,follow",
+  "sua_tay": []
+ },
+ {
+  "url": "/cach-quen-mang-wifi-tren-iphone-nhanh-chong-don-gian",
+  "title": "Cách quên mạng WiFi trên iPhone nhanh chóng, đơn giản",
+  "loai": "tin-tuc",
+  "tinh": null,
+  "tu_khoa_chinh": "Cách quên mạng WiFi trên iPhone nhanh chóng, đơn giản",
+  "ads": false,
+  "sitemap": true,
+  "robots": "index,follow",
+  "sua_tay": []
+ },
+ {
   "url": "/cach-tach-song-wifi-24ghz-va-5ghz-mang-fpt-2026",
   "title": "Cách tách băng tần WiFi FPT 2.4GHz và 5GHz theo từng modem",
   "loai": "tin-tuc",
@@ -749,10 +1410,32 @@
  },
  {
   "url": "/cach-tra-cuu-ma-khach-hang-fpt",
-  "title": "Cách Tra Cứu Mã Khách Hàng FPT – 4 Cách Nhanh Nhất",
+  "title": "Tra Cứu Mã Khách Hàng FPT Qua Số Điện Thoại – 4 Cách",
   "loai": "tin-tuc",
   "tinh": null,
-  "tu_khoa_chinh": "Cách Tra Cứu Mã Khách Hàng FPT",
+  "tu_khoa_chinh": "tra cứu mã khách hàng FPT",
+  "ads": false,
+  "sitemap": true,
+  "robots": "index,follow",
+  "sua_tay": []
+ },
+ {
+  "url": "/cach-xem-dia-chi-ip-tren-dien-thoai-android-va-iphone-cuc-de",
+  "title": "Cách xem địa chỉ IP trên điện thoại Android và iPhone cực dễ",
+  "loai": "tin-tuc",
+  "tinh": null,
+  "tu_khoa_chinh": "Cách xem địa chỉ IP trên điện thoại Android và iPhone cực dễ",
+  "ads": false,
+  "sitemap": true,
+  "robots": "index,follow",
+  "sua_tay": []
+ },
+ {
+  "url": "/camera-fpt-co-bao-mat-hay-khong-co-de-bi-hack-khong-cac-truong-hop-camera-fpt-da-bi-hack",
+  "title": "Camera FPT có bảo mật hay không, có dễ bị hack không, các trường hợp camera fpt đã bị hack",
+  "loai": "tin-tuc",
+  "tinh": null,
+  "tu_khoa_chinh": "Camera FPT có bảo mật hay không, có dễ bị hack không, các trường hợp camera fpt đã bị hack",
   "ads": false,
   "sitemap": true,
   "robots": "index,follow",
@@ -760,10 +1443,10 @@
  },
  {
   "url": "/camera-fpt-offline-cach-xu-ly-nhanh-tai-binh-duong",
-  "title": "Camera FPT Offline? Cách Xử Lý Nhanh Tại Bình Dương",
+  "title": "Camera FPT bị ngoại tuyến: cách sửa và reset camera FPT",
   "loai": "tin-tuc",
   "tinh": "ho-chi-minh",
-  "tu_khoa_chinh": "Camera FPT Offline",
+  "tu_khoa_chinh": "camera FPT bị ngoại tuyến",
   "ads": false,
   "sitemap": true,
   "robots": "index,follow",
@@ -778,6 +1461,7 @@
   "ads": false,
   "sitemap": true,
   "robots": "index,follow",
+  "quet": "chua quet / khong thay lan quet cuoi",
   "sua_tay": []
  },
  {
@@ -789,6 +1473,7 @@
   "ads": false,
   "sitemap": true,
   "robots": "index,follow",
+  "quet": "chua quet / khong thay lan quet cuoi",
   "sua_tay": []
  },
  {
@@ -796,7 +1481,7 @@
   "title": "Lắp WiFi bao nhiêu tiền? Chi phí lắp đặt WiFi tại nhà 2026",
   "loai": "tin-tuc",
   "tinh": null,
-  "tu_khoa_chinh": "Chi phí lắp đặt Internet WiFi là bao nhiêu",
+  "tu_khoa_chinh": "lắp WiFi bao nhiêu tiền",
   "ads": false,
   "sitemap": true,
   "robots": "index,follow",
@@ -808,6 +1493,17 @@
   "loai": "tin-tuc",
   "tinh": null,
   "tu_khoa_chinh": "Chính Sách Bảo Mật",
+  "ads": false,
+  "sitemap": true,
+  "robots": "index,follow",
+  "sua_tay": []
+ },
+ {
+  "url": "/chon-goi-sky-f1-f2-f3-theo-so-tang",
+  "title": "Chọn gói Sky F1, F2, F3 theo số tầng nhà: bảng tra nhanh",
+  "loai": "tin-tuc",
+  "tinh": null,
+  "tu_khoa_chinh": "chọn gói Sky F1",
   "ads": false,
   "sitemap": true,
   "robots": "index,follow",
@@ -826,10 +1522,45 @@
  },
  {
   "url": "/chuyen-dia-diem-mang-fpt",
-  "title": "Cách Chuyển Địa Điểm Mạng FPT – Phí, Thủ Tục & 4 Bước",
+  "title": "Chuyển địa điểm mạng FPT: phí bao nhiêu, thủ tục thế nào?",
   "loai": "tin-tuc",
   "tinh": null,
-  "tu_khoa_chinh": "Cách Chuyển Địa Điểm Mạng FPT",
+  "tu_khoa_chinh": "chuyển địa điểm mạng FPT",
+  "ads": false,
+  "sitemap": true,
+  "robots": "index,follow",
+  "sua_tay": []
+ },
+ {
+  "url": "/chuyen-nhuong-hop-dong-fpt-thu-tuc-nhanh-gon-dung-quy-dinh",
+  "title": "Chuyển nhượng hợp đồng FPT: thủ tục và giấy tờ cần chuẩn bị",
+  "loai": "tin-tuc",
+  "tinh": "ha-noi",
+  "noi": "Hợp Đồng",
+  "phuong": "Xã Quảng Bị",
+  "tu_khoa_chinh": "Chuyển nhượng hợp đồng FPT",
+  "ads": false,
+  "sitemap": true,
+  "robots": "index,follow",
+  "sua_tay": []
+ },
+ {
+  "url": "/co-nen-dat-cuc-phat-wifi-trong-phong-ngu-giai-dap-chi-tiet",
+  "title": "Có nên đặt cục phát WiFi trong phòng ngủ? Giải đáp chi tiết",
+  "loai": "tin-tuc",
+  "tinh": null,
+  "tu_khoa_chinh": "Có nên đặt cục phát WiFi trong phòng ngủ",
+  "ads": false,
+  "sitemap": true,
+  "robots": "index,follow",
+  "sua_tay": []
+ },
+ {
+  "url": "/co-nen-tat-wifi-dien-thoai-khi-ngu-loi-ich-luu-y-can-biet",
+  "title": "Có nên tắt WiFi điện thoại khi ngủ? Lợi ích, lưu ý cần biết",
+  "loai": "tin-tuc",
+  "tinh": null,
+  "tu_khoa_chinh": "Có nên tắt WiFi điện thoại khi ngủ",
   "ads": false,
   "sitemap": true,
   "robots": "index,follow",
@@ -837,10 +1568,10 @@
  },
  {
   "url": "/combo-internet-truyen-hinh-fpt-play-2025-giai-tri-toan-dien",
-  "title": "Combo Internet Truyền hình FPT Play 2025: Giải trí toàn diện",
+  "title": "Combo Internet Truyền Hình FPT: Giá, Gói Nào Hợp Nhà Bạn",
   "loai": "tin-tuc",
   "tinh": null,
-  "tu_khoa_chinh": "Combo Internet Truyền hình FPT Play",
+  "tu_khoa_chinh": "combo internet truyền hình fpt",
   "ads": false,
   "sitemap": true,
   "robots": "index,follow",
@@ -947,12 +1678,23 @@
  },
  {
   "url": "/dang-ky-lap-mang-fpt-vung-tau-xem-ngoai-hang-anh-tron-goi-tu-269k",
-  "title": "Đăng Ký Lắp Mạng FPT Vũng Tàu & Xem Ngoại Hạng Anh: Trọn Gói Từ 269k",
+  "title": "Xem Ngoại hạng Anh Vũng Tàu: gói, giá và cách đăng ký",
   "loai": "tin-tuc",
   "tinh": "ho-chi-minh",
   "noi": "Vũng Tàu",
   "phuong": "Phường Vũng Tàu",
-  "tu_khoa_chinh": "Đăng Ký Lắp Mạng FPT Vũng Tàu & Xem Ngoại Hạng Anh",
+  "tu_khoa_chinh": "xem Ngoại hạng Anh Vũng Tàu",
+  "ads": false,
+  "sitemap": true,
+  "robots": "index,follow",
+  "sua_tay": []
+ },
+ {
+  "url": "/dang-nhap-fpt-play-tren-tv",
+  "title": "Đăng nhập FPT Play trên TV: nhập mã fptplay.vn/tv, quét QR",
+  "loai": "tin-tuc",
+  "tinh": null,
+  "tu_khoa_chinh": "đăng nhập FPT Play trên TV",
   "ads": false,
   "sitemap": true,
   "robots": "index,follow",
@@ -960,10 +1702,10 @@
  },
  {
   "url": "/danh-sach-diem-giao-dich-fpt-telecom-toan-quoc-moi-nhat-2025",
-  "title": "Danh Sách Điểm Giao Dịch FPT Telecom Toàn Quốc Mới Nhất 2025",
+  "title": "Điểm giao dịch FPT Telecom gần nhất: địa chỉ, giờ làm việc",
   "loai": "tin-tuc",
   "tinh": null,
-  "tu_khoa_chinh": "Danh Sách Điểm Giao Dịch FPT Telecom Toàn Quốc Mới Nhất",
+  "tu_khoa_chinh": "điểm giao dịch FPT",
   "ads": false,
   "sitemap": true,
   "robots": "index,follow",
@@ -971,10 +1713,10 @@
  },
  {
   "url": "/danh-sach-diem-giao-dich-tai-binh-duong",
-  "title": "FPT Bình Dương – 6 Điểm Giao Dịch, Địa Chỉ & Giờ Làm Việc",
+  "title": "Điểm Giao Dịch FPT Bình Dương: 8 Địa Chỉ, Giờ Làm Việc",
   "loai": "tin-tuc",
   "tinh": "ho-chi-minh",
-  "tu_khoa_chinh": "FPT Bình Dương",
+  "tu_khoa_chinh": "điểm giao dịch FPT Bình Dương",
   "ads": false,
   "sitemap": true,
   "robots": "index,follow",
@@ -982,10 +1724,10 @@
  },
  {
   "url": "/danh-sach-kenh-truyen-hinh-fpt-play",
-  "title": "Danh Sách Kênh Truyền Hình FPT Play 2026 | Cập Nhật Mới Nhất",
+  "title": "Danh sách kênh FPT Play mới nhất 2026: đủ 112 kênh",
   "loai": "tin-tuc",
   "tinh": null,
-  "tu_khoa_chinh": "Danh Sách Kênh Truyền Hình FPT Play",
+  "tu_khoa_chinh": "danh sách kênh FPT Play",
   "ads": false,
   "sitemap": true,
   "robots": "index,follow",
@@ -993,10 +1735,10 @@
  },
  {
   "url": "/den-modem-fpt-bao-loi-y-nghia-tung-mau",
-  "title": "Đèn Modem FPT Báo Lỗi – Ý Nghĩa Từng Màu & Cách Xử Lý",
+  "title": "Đèn modem FPT báo đỏ là lỗi gì? Ý nghĩa đèn LOS, PON",
   "loai": "tin-tuc",
   "tinh": null,
-  "tu_khoa_chinh": "Đèn Modem FPT Báo Lỗi",
+  "tu_khoa_chinh": "đèn modem FPT",
   "ads": false,
   "sitemap": true,
   "robots": "index,follow",
@@ -1025,6 +1767,17 @@
   "sua_tay": []
  },
  {
+  "url": "/esim-co-phat-wifi-duoc-khong-cach-chia-se-mang-don-gian",
+  "title": "eSIM có phát WiFi được không? Cách chia sẻ mạng đơn giản",
+  "loai": "tin-tuc",
+  "tinh": null,
+  "tu_khoa_chinh": "eSIM có phát WiFi được không",
+  "ads": false,
+  "sitemap": true,
+  "robots": "index,follow",
+  "sua_tay": []
+ },
+ {
   "url": "/fifa-club-world-cup-2025-to-chuc-o-dau-lich-thi-dau-moi-nhat",
   "title": "FIFA Club World Cup 2025: Tổ Chức Ở Đâu? Lịch Thi Đấu Mới Nhất",
   "loai": "tin-tuc",
@@ -1037,7 +1790,7 @@
  },
  {
   "url": "/fpt-internet-bac-tan-uyen-binh-duong-uu-dai-thang-6-2025",
-  "title": "FPT Internet Bắc Tân Uyên- Bình Dương  Ưu Đãi Tháng 6-2025",
+  "title": "FPT Internet Bắc Tân Uyên- Bình Dương Ưu Đãi Tháng 6-2025",
   "loai": "tin-tuc",
   "tinh": "ho-chi-minh",
   "noi": "Bắc Tân Uyên",
@@ -1054,7 +1807,7 @@
   "loai": "tin-tuc",
   "tinh": null,
   "noi": "Phú Đông",
-  "ghi_chu": "nhieu tinh: dong-nai, dong-thap",
+  "ghi_chu": "nhieu tinh: dak-lak, dong-nai, dong-thap, ha-noi",
   "tu_khoa_chinh": "FPT Internet Cho Cư Dân Phú Đông Sky Garden",
   "ads": false,
   "sitemap": true,
@@ -1100,6 +1853,17 @@
   "loai": "tin-tuc",
   "tinh": null,
   "tu_khoa_chinh": "FPT Play sở hữu bản quyền giải FIFA Club World Cup ™",
+  "ads": false,
+  "sitemap": true,
+  "robots": "index,follow",
+  "sua_tay": []
+ },
+ {
+  "url": "/fpt-ra-mat-goi-cuoc-speedx-wi-fi-7",
+  "title": "FPT SpeedX: Gói cước Wi-Fi 7, giá và cách chọn gói phù hợp",
+  "loai": "tin-tuc",
+  "tinh": null,
+  "tu_khoa_chinh": "FPT SpeedX",
   "ads": false,
   "sitemap": true,
   "robots": "index,follow",
@@ -1153,7 +1917,7 @@
  },
  {
   "url": "/goi-an-tam-fpt-camera",
-  "title": "Gói An Tâm FPT Camera 2026: Bảng Giá Từ 35.000đ/Tháng",
+  "title": "Gói An Tâm FPT Camera: giá An Tâm 7, 15, 30 và gói Max",
   "loai": "tin-tuc",
   "tinh": null,
   "tu_khoa_chinh": "Gói An Tâm FPT Camera",
@@ -1189,7 +1953,7 @@
   "title": "Gói cước mạng FPT rẻ nhất 2026: giá WiFi từng khu vực",
   "loai": "tin-tuc",
   "tinh": null,
-  "tu_khoa_chinh": "gói cước mạng fpt rẻ nhất",
+  "tu_khoa_chinh": "Gói cước mạng FPT rẻ nhất",
   "ads": false,
   "sitemap": true,
   "robots": "index,follow",
@@ -1197,10 +1961,10 @@
  },
  {
   "url": "/goi-cuoc-fpt-uu-dai-lap-wifi-nhanh-gia-re",
-  "title": "Gói Cước FPT Ưu Đãi 2025 | Lắp Wifi Nhanh, Giá Rẻ",
+  "title": "Gói cước FPT ưu đãi 2026: khuyến mãi đang áp dụng mới nhất",
   "loai": "tin-tuc",
   "tinh": null,
-  "tu_khoa_chinh": "Gói Cước FPT Ưu Đãi",
+  "tu_khoa_chinh": "gói cước FPT ưu đãi",
   "ads": false,
   "sitemap": true,
   "robots": "index,follow",
@@ -1208,10 +1972,10 @@
  },
  {
   "url": "/goi-fpt-wifi-6",
-  "title": "Gói FPT WiFi 6: Bảng Giá, Modem Tặng Kèm & Cách Chọn Đúng",
+  "title": "WiFi 6 FPT: bảng giá gói cước, modem đi kèm và cách chọn",
   "loai": "tin-tuc",
   "tinh": null,
-  "tu_khoa_chinh": "Gói FPT WiFi 6",
+  "tu_khoa_chinh": "WiFi 6 FPT",
   "ads": false,
   "sitemap": true,
   "robots": "index,follow",
@@ -1240,28 +2004,6 @@
   "sua_tay": []
  },
  {
-  "url": "/goi-sky-fpt",
-  "title": "Gói Sky FPT 1 Gbps: giá Sky, F1, F2, F3 và Combo",
-  "loai": "landing",
-  "tinh": null,
-  "tu_khoa_chinh": "gói Sky FPT",
-  "ads": false,
-  "sitemap": true,
-  "robots": "index,follow",
-  "sua_tay": []
- },
- {
-  "url": "/chon-goi-sky-f1-f2-f3-theo-so-tang",
-  "title": "Chọn gói Sky F1, F2, F3 theo số tầng nhà: bảng tra nhanh",
-  "loai": "tin-tuc",
-  "tinh": null,
-  "tu_khoa_chinh": "chọn gói Sky F1",
-  "ads": false,
-  "sitemap": true,
-  "robots": "index,follow",
-  "sua_tay": []
- },
- {
   "url": "/goi-super-biz800-fpt-giai-phap-internet-doanh-nghiep-cao-cap-nhat-2025",
   "title": "GÓI SUPER BIZ800 FPT – GIẢI PHÁP INTERNET DOANH NGHIỆP CAO CẤP NHẤT 2025",
   "loai": "tin-tuc",
@@ -1273,6 +2015,60 @@
   "sua_tay": []
  },
  {
+  "url": "/goi-vvip-fpt-play",
+  "title": "Gói V.VIP FPT Play: giá V.VIP 1, V.VIP 2 và combo Internet",
+  "loai": "tin-tuc",
+  "tinh": null,
+  "tu_khoa_chinh": "Gói V.VIP FPT Play",
+  "ads": false,
+  "sitemap": true,
+  "robots": "index,follow",
+  "sua_tay": [
+   "title",
+   "loai",
+   "tinh",
+   "tu_khoa_chinh"
+  ]
+ },
+ {
+  "url": "/hack-wifi-fpt-co-kho-khong-cach-kiem-tra-bao-mat-va-bao-ve-mang-wifi",
+  "title": "Hack WiFi FPT Có Khó Không? Cách Kiểm Tra Bảo Mật Và Bảo Vệ Mạng WiFi",
+  "loai": "tin-tuc",
+  "tinh": null,
+  "tu_khoa_chinh": "Hack WiFi FPT Có Khó Không",
+  "ads": false,
+  "sitemap": true,
+  "robots": "index,follow",
+  "sua_tay": []
+ },
+ {
+  "url": "/hang-xom-dung-internet-fpt-giong-nha-minh-nhung-cuoc-thap-hon-phai-lam-sao",
+  "title": "Hàng xóm dùng Internet FPT giống nhà mình nhưng cước thấp hơn, phải làm sao?",
+  "loai": "tin-tuc",
+  "tinh": null,
+  "tu_khoa_chinh": "Hàng xóm dùng Internet FPT giống nhà mình nhưng cước thấp hơn, phải làm sao",
+  "ads": false,
+  "sitemap": true,
+  "robots": "index,follow",
+  "sua_tay": []
+ },
+ {
+  "url": "/hi-fpt",
+  "title": "Cách theo dõi tiến trình hỗ trợ trên Hi FPT dễ dàng",
+  "loai": "tin-tuc",
+  "tinh": null,
+  "tu_khoa_chinh": "Cách theo dõi tiến trình hỗ trợ trên Hi FPT dễ dàng",
+  "ads": false,
+  "sitemap": true,
+  "robots": "index,follow",
+  "sua_tay": [
+   "title",
+   "loai",
+   "tinh",
+   "tu_khoa_chinh"
+  ]
+ },
+ {
   "url": "/hotline-fpt-internet",
   "title": "Hotline FPT Internet 1900 6600 – Số Lắp Mạng & Báo Hỏng",
   "loai": "tin-tuc",
@@ -1281,6 +2077,7 @@
   "ads": false,
   "sitemap": true,
   "robots": "index,follow",
+  "quet": "chua quet / khong thay lan quet cuoi",
   "sua_tay": []
  },
  {
@@ -1296,10 +2093,21 @@
  },
  {
   "url": "/huong-dan-an-ten-wifi-fpt",
-  "title": "Cách Ẩn Tên Wifi FPT — Hướng Dẫn Chi Tiết Từ A–Z",
+  "title": "Cách ẩn WiFi FPT trên modem và kết nối lại mạng đã ẩn",
   "loai": "tin-tuc",
   "tinh": null,
-  "tu_khoa_chinh": "Cách Ẩn Tên Wifi FPT",
+  "tu_khoa_chinh": "ẩn wifi fpt",
+  "ads": false,
+  "sitemap": true,
+  "robots": "index,follow",
+  "sua_tay": []
+ },
+ {
+  "url": "/huong-dan-cach-chia-se-wifi-tren-samsung-don-gian-nhanh-chong",
+  "title": "Hướng dẫn cách chia sẻ WiFi trên Samsung đơn giản, nhanh chóng",
+  "loai": "tin-tuc",
+  "tinh": null,
+  "tu_khoa_chinh": "Hướng dẫn cách chia sẻ WiFi trên Samsung đơn giản, nhanh chóng",
   "ads": false,
   "sitemap": true,
   "robots": "index,follow",
@@ -1329,10 +2137,21 @@
  },
  {
   "url": "/huong-dan-chon-goi-wifi-phu-hop-cho-quan-cafe",
-  "title": "Hướng dẫn chọn gói WiFi phù hợp cho quán cafe",
+  "title": "WiFi cho quán cafe: chọn gói FPT theo số khách, diện tích",
   "loai": "tin-tuc",
   "tinh": null,
-  "tu_khoa_chinh": "Hướng dẫn chọn gói WiFi phù hợp cho quán cafe",
+  "tu_khoa_chinh": "wifi cho quán cafe",
+  "ads": false,
+  "sitemap": true,
+  "robots": "index,follow",
+  "sua_tay": []
+ },
+ {
+  "url": "/huong-dan-dang-ky-fpt-play",
+  "title": "Hướng dẫn đăng ký FPT Play: tạo tài khoản, mua gói, combo",
+  "loai": "tin-tuc",
+  "tinh": null,
+  "tu_khoa_chinh": "hướng dẫn đăng ký FPT Play",
   "ads": false,
   "sitemap": true,
   "robots": "index,follow",
@@ -1340,10 +2159,10 @@
  },
  {
   "url": "/huong-dan-dang-ky-lap-mang-fpt-tai-nha-don-gian-va-nhanh-chong",
-  "title": "Hướng dẫn đăng ký lắp mạng FPT tại nhà đơn giản và nhanh chóng",
+  "title": "Đăng ký lắp mạng FPT tại nhà: Thủ tục, giá TPHCM, Bình Dương",
   "loai": "tin-tuc",
-  "tinh": null,
-  "tu_khoa_chinh": "Hướng dẫn đăng ký lắp mạng FPT tại nhà đơn giản và nhanh chóng",
+  "tinh": "ho-chi-minh",
+  "tu_khoa_chinh": "đăng ký lắp mạng FPT",
   "ads": false,
   "sitemap": true,
   "robots": "index,follow",
@@ -1373,10 +2192,10 @@
  },
  {
   "url": "/huong-dan-su-dhuong-dan-su-dung-app-fpt-life",
-  "title": "Hướng Dẫn Sử Dụng App FPT Life Chi Tiết Từ A-Z  | FPT Wifi Shop",
+  "title": "App FPT Life: Tải, Đăng Nhập, Cài Camera FPT Trên Điện Thoại",
   "loai": "tin-tuc",
   "tinh": null,
-  "tu_khoa_chinh": "Hướng Dẫn Sử Dụng App FPT Life Chi Tiết Từ A-Z",
+  "tu_khoa_chinh": "app FPT Life",
   "ads": false,
   "sitemap": true,
   "robots": "index,follow",
@@ -1450,10 +2269,10 @@
  },
  {
   "url": "/huong-dan-su-dung-hi-fpt-moi-nhat",
-  "title": "Hướng dẫn sử dụng Hi FPT mới nhất",
+  "title": "Hi FPT là gì? Cách tải, đăng nhập và sử dụng Hi FPT",
   "loai": "tin-tuc",
   "tinh": null,
-  "tu_khoa_chinh": "Hướng dẫn sử dụng Hi FPT mới nhất",
+  "tu_khoa_chinh": "Hi FPT",
   "ads": false,
   "sitemap": true,
   "robots": "index,follow",
@@ -1505,10 +2324,10 @@
  },
  {
   "url": "/huong-dan-su-dung-wireless-router-ax3000cv2",
-  "title": "Hướng dẫn sử dụng Wireless Router AX3000CV2",
+  "title": "AX3000CV2: Cách cài đặt, Mesh WiFi, đổi mật khẩu modem FPT",
   "loai": "tin-tuc",
   "tinh": null,
-  "tu_khoa_chinh": "Hướng dẫn sử dụng Wireless Router AX3000CV2",
+  "tu_khoa_chinh": "AX3000CV2",
   "ads": false,
   "sitemap": true,
   "robots": "index,follow",
@@ -1538,10 +2357,10 @@
  },
  {
   "url": "/huong-dan-tao-yeu-cau-bao-tri-mang-fpt-qua-ung-dung-hi-fpt",
-  "title": "Hướng dẫn tạo yêu cầu bảo trì mạng FPT qua ứng dụng Hi FPT",
+  "title": "Bảo trì mạng FPT: 3 cách báo hỏng qua Hi FPT, 1900 6600",
   "loai": "tin-tuc",
   "tinh": null,
-  "tu_khoa_chinh": "Hướng dẫn tạo yêu cầu bảo trì mạng FPT qua ứng dụng Hi FPT",
+  "tu_khoa_chinh": "bảo trì mạng FPT",
   "ads": false,
   "sitemap": true,
   "robots": "index,follow",
@@ -1560,10 +2379,10 @@
  },
  {
   "url": "/huong-dan-xem-ngoai-hang-anh",
-  "title": "Xem Ngoại Hạng Anh 2026 ở đâu | Bản quyền chính thức FPT Play",
+  "title": "Xem Ngoại hạng Anh ở đâu 2026/27? Kênh, giá gói, cách xem",
   "loai": "tin-tuc",
   "tinh": null,
-  "tu_khoa_chinh": "Xem Ngoại Hạng Anh ở đâu",
+  "tu_khoa_chinh": "xem Ngoại hạng Anh ở đâu",
   "ads": false,
   "sitemap": true,
   "robots": "index,follow",
@@ -1625,13 +2444,24 @@
   "sua_tay": []
  },
  {
+  "url": "/khach-hang-fpt-lau-nam-doi-modem-wifi-6-nang-goi-nhan-uu-dai-giam-cuoc",
+  "title": "Khách Hàng FPT Lâu Năm: Đổi Modem WiFi 6, Nâng Gói, Nhận Ưu Đãi Giảm Cước",
+  "loai": "tin-tuc",
+  "tinh": null,
+  "tu_khoa_chinh": "Khách Hàng FPT Lâu Năm",
+  "ads": false,
+  "sitemap": true,
+  "robots": "index,follow",
+  "sua_tay": []
+ },
+ {
   "url": "/khuyen-mai-fpt-giam-30-cuoc-3-thang-dau-den-31012027",
-  "title": "Khuyến mãi FPT giảm 30% cước 3 tháng đầu đến 31/01/2027",
+  "title": "Khuyến mãi FPT giảm 30% cước Combo đến hết 31/01/2027",
   "loai": "tin-tuc",
   "tinh": null,
   "tu_khoa_chinh": "khuyến mãi FPT",
   "ads": false,
-  "sitemap": false,
+  "sitemap": true,
   "robots": "index,follow",
   "sua_tay": []
  },
@@ -1659,10 +2489,10 @@
  },
  {
   "url": "/kiem-tra-ha-tang-fpt-chung-cu",
-  "title": "Cách Kiểm Tra Chung Cư Có Hạ Tầng FPT Hay Chưa",
+  "title": "Lắp mạng FPT chung cư: cách kiểm tra tòa nhà có hạ tầng",
   "loai": "tin-tuc",
   "tinh": null,
-  "tu_khoa_chinh": "Cách Kiểm Tra Chung Cư Có Hạ Tầng FPT Hay Chưa",
+  "tu_khoa_chinh": "lắp mạng FPT chung cư",
   "ads": false,
   "sitemap": true,
   "robots": "index,follow",
@@ -1852,7 +2682,7 @@
   "loai": "tin-tuc",
   "tinh": null,
   "noi": "Phú Mỹ",
-  "ghi_chu": "nhieu tinh: ca-mau, ho-chi-minh",
+  "ghi_chu": "nhieu tinh: ca-mau, ho-chi-minh, phu-tho",
   "tu_khoa_chinh": "Lắp Mạng FPT Phú Mỹ & Xem Ngoại Hạng Anh",
   "ads": false,
   "sitemap": true,
@@ -1865,7 +2695,7 @@
   "loai": "tin-tuc",
   "tinh": null,
   "noi": "Tân Phú",
-  "ghi_chu": "nhieu tinh: dong-nai, dong-thap, ho-chi-minh, tay-ninh, vinh-long",
+  "ghi_chu": "nhieu tinh: dong-nai, dong-thap, ho-chi-minh, nghe-an, tay-ninh, vinh-long",
   "tu_khoa_chinh": "Lắp Combo Ngoại Hạng Anh Tân Phú",
   "ads": false,
   "sitemap": true,
@@ -1952,9 +2782,9 @@
   "url": "/lap-combo-ngoai-hang-anh-xuan-loc-xem-epl-ban-quyen-tren-fpt-play",
   "title": "Lắp Combo Ngoại Hạng Anh Xuân Lộc – Xem EPL bản quyền trên FPT Play",
   "loai": "tin-tuc",
-  "tinh": "dong-nai",
+  "tinh": null,
   "noi": "Xuân Lộc",
-  "phuong": "Xã Xuân Lộc",
+  "ghi_chu": "nhieu tinh: dak-lak, dong-nai, ha-tinh",
   "tu_khoa_chinh": "Lắp Combo Ngoại Hạng Anh Xuân Lộc",
   "ads": false,
   "sitemap": true,
@@ -2080,7 +2910,7 @@
   "title": "Phí hoà mạng là gì? Vì sao lắp mạng phải đóng 300k",
   "loai": "tin-tuc",
   "tinh": "ho-chi-minh",
-  "tu_khoa_chinh": "Lắp Mạng FPT Bình Dương Có Mất Phí Gì Không",
+  "tu_khoa_chinh": "phí hoà mạng là gì",
   "ads": false,
   "sitemap": true,
   "robots": "index,follow",
@@ -2147,6 +2977,22 @@
   "sua_tay": []
  },
  {
+  "url": "/lap-mang-fpt-can-giay-to-gi",
+  "title": "Lắp mạng FPT cần giấy tờ gì? Chỉ cần CCCD người đứng tên",
+  "loai": "tin-tuc",
+  "tinh": null,
+  "tu_khoa_chinh": "Lắp mạng FPT cần giấy tờ gì",
+  "ads": false,
+  "sitemap": true,
+  "robots": "index,follow",
+  "sua_tay": [
+   "title",
+   "loai",
+   "tinh",
+   "tu_khoa_chinh"
+  ]
+ },
+ {
   "url": "/lap-mang-fpt-chanh-hiep",
   "title": "Lắp Mạng FPT Chánh Hiệp Thủ Dầu Một 2026 | 195k",
   "loai": "tin-tuc",
@@ -2178,6 +3024,17 @@
   "loai": "tin-tuc",
   "tinh": "ho-chi-minh",
   "tu_khoa_chinh": "Lắp Mạng FPT Cho POS & Cửa Hàng Bình Dương",
+  "ads": false,
+  "sitemap": true,
+  "robots": "index,follow",
+  "sua_tay": []
+ },
+ {
+  "url": "/lap-mang-fpt-cho-gia-dinh-dang-ky-goi-cuoc-toc-do-cao-gia-tot",
+  "title": "Lắp Mạng FPT Cho Gia Đình – Đăng Ký Gói Cước Tốc Độ Cao, Giá Tốt",
+  "loai": "tin-tuc",
+  "tinh": null,
+  "tu_khoa_chinh": "Lắp Mạng FPT Cho Gia Đình",
   "ads": false,
   "sitemap": true,
   "robots": "index,follow",
@@ -2259,8 +3116,19 @@
   "loai": "tin-tuc",
   "tinh": null,
   "noi": "Thuận An",
-  "ghi_chu": "nhieu tinh: ho-chi-minh, hue, lam-dong",
+  "ghi_chu": "nhieu tinh: ha-noi, ho-chi-minh, hue, lam-dong",
   "tu_khoa_chinh": "Lắp Mạng FPT Chung Cư Thuận An",
+  "ads": false,
+  "sitemap": true,
+  "robots": "index,follow",
+  "sua_tay": []
+ },
+ {
+  "url": "/lap-mang-fpt-dang-ky-nhanh-uu-dai-hap-dan-toc-do-vuot-troi",
+  "title": "Lắp Mạng FPT, Đăng Ký Nhanh – Ưu Đãi Hấp Dẫn, Tốc Độ Vượt Trội",
+  "loai": "tin-tuc",
+  "tinh": null,
+  "tu_khoa_chinh": "Lắp Mạng FPT, Đăng Ký Nhanh",
   "ads": false,
   "sitemap": true,
   "robots": "index,follow",
@@ -2499,7 +3367,7 @@
   "loai": "tin-tuc",
   "tinh": null,
   "noi": "Thuận An",
-  "ghi_chu": "nhieu tinh: ho-chi-minh, hue, lam-dong",
+  "ghi_chu": "nhieu tinh: ha-noi, ho-chi-minh, hue, lam-dong",
   "tu_khoa_chinh": "Lắp Mạng FPT Nhà Trọ Thuận An",
   "ads": false,
   "sitemap": true,
@@ -2634,9 +3502,9 @@
   "url": "/lap-mang-fpt-tan-khanh",
   "title": "Lắp Mạng FPT Tân Khánh 2026 | Giá Từ 195k, Lắp 24h",
   "loai": "tin-tuc",
-  "tinh": "ho-chi-minh",
+  "tinh": null,
   "noi": "Tân Khánh",
-  "phuong": "Phường Tân Khánh",
+  "ghi_chu": "nhieu tinh: ho-chi-minh, thai-nguyen",
   "tu_khoa_chinh": "Lắp Mạng FPT Tân Khánh",
   "ads": false,
   "sitemap": true,
@@ -2677,6 +3545,17 @@
   "noi": "Tân Uyên",
   "phuong": "Phường Tân Uyên",
   "tu_khoa_chinh": "Lắp Mạng FPT Tân Uyên Bình Dương",
+  "ads": false,
+  "sitemap": true,
+  "robots": "index,follow",
+  "sua_tay": []
+ },
+ {
+  "url": "/lap-mang-fpt-tang-camera",
+  "title": "Lắp mạng FPT tặng camera: giá gói Sky An Tâm 7 Bình Dương",
+  "loai": "tin-tuc",
+  "tinh": "ho-chi-minh",
+  "tu_khoa_chinh": "lắp mạng FPT tặng camera",
   "ads": false,
   "sitemap": true,
   "robots": "index,follow",
@@ -2727,7 +3606,7 @@
   "loai": "tin-tuc",
   "tinh": null,
   "noi": "Thuận An",
-  "ghi_chu": "nhieu tinh: ho-chi-minh, hue, lam-dong",
+  "ghi_chu": "nhieu tinh: ha-noi, ho-chi-minh, hue, lam-dong",
   "tu_khoa_chinh": "Lắp Mạng FPT Thuận An",
   "ads": false,
   "sitemap": true,
@@ -2742,6 +3621,17 @@
   "noi": "Thuận Giao",
   "phuong": "Phường Thuận Giao",
   "tu_khoa_chinh": "Lắp Mạng FPT Thuận Giao",
+  "ads": false,
+  "sitemap": true,
+  "robots": "index,follow",
+  "sua_tay": []
+ },
+ {
+  "url": "/lap-mang-fpt-toc-do-cao-gia-tot-hom-nay",
+  "title": "Lắp Mạng FPT Tốc Độ Cao, Giá Tốt Hôm Nay",
+  "loai": "tin-tuc",
+  "tinh": null,
+  "tu_khoa_chinh": "Lắp Mạng FPT Tốc Độ Cao, Giá Tốt Hôm Nay",
   "ads": false,
   "sitemap": true,
   "robots": "index,follow",
@@ -2799,12 +3689,12 @@
  },
  {
   "url": "/lap-mang-fpt-vung-tau",
-  "title": "Lắp Mạng FPT Vũng Tàu – Từ 195.000đ/Tháng | WiFi 6, Lắp 24h",
+  "title": "Lắp mạng FPT Vũng Tàu, Bà Rịa, Phú Mỹ: giá và thủ tục",
   "loai": "tin-tuc",
   "tinh": "ho-chi-minh",
   "noi": "Vũng Tàu",
   "phuong": "Phường Vũng Tàu",
-  "tu_khoa_chinh": "Lắp Mạng FPT Vũng Tàu",
+  "tu_khoa_chinh": "lắp mạng FPT Vũng Tàu",
   "ads": false,
   "sitemap": true,
   "robots": "index,follow",
@@ -2838,9 +3728,9 @@
   "url": "/lap-mang-internet-fpt-tai-tan-uyen-wifi-6-toc-do-cao-kem-modem",
   "title": "Lắp mạng internet FPT tại Tân Uyên - Wifi 6 tốc độ cao, kèm Modem",
   "loai": "tin-tuc",
-  "tinh": "ho-chi-minh",
+  "tinh": null,
   "noi": "Tân Uyên",
-  "phuong": "Phường Tân Uyên",
+  "ghi_chu": "nhieu tinh: ho-chi-minh, lai-chau",
   "tu_khoa_chinh": "Lắp mạng internet FPT tại Tân Uyên",
   "ads": false,
   "sitemap": true,
@@ -2866,7 +3756,7 @@
   "loai": "tin-tuc",
   "tinh": null,
   "noi": "Thuận An",
-  "ghi_chu": "nhieu tinh: ho-chi-minh, hue, lam-dong",
+  "ghi_chu": "nhieu tinh: ha-noi, ho-chi-minh, hue, lam-dong",
   "tu_khoa_chinh": "Lắp Mạng Internet FPT Tại Thuận An",
   "ads": false,
   "sitemap": true,
@@ -2909,6 +3799,17 @@
   "sua_tay": []
  },
  {
+  "url": "/loi-cuc-phat-wifi-khong-co-mang-nguyen-nhan-cach-sua-nhanh",
+  "title": "Lỗi cục phát Wifi không có mạng: Nguyên nhân, cách sửa nhanh",
+  "loai": "tin-tuc",
+  "tinh": null,
+  "tu_khoa_chinh": "Lỗi cục phát Wifi không có mạng",
+  "ads": false,
+  "sitemap": true,
+  "robots": "index,follow",
+  "sua_tay": []
+ },
+ {
   "url": "/loi-fpt-play-cach-xu-ly-nhanh-tai-binh-duong",
   "title": "Lỗi FPT Play? Cách Xử Lý Nhanh Tại Bình Dương",
   "loai": "tin-tuc",
@@ -2931,44 +3832,33 @@
   "sua_tay": []
  },
  {
+  "url": "/ma-kich-hoat-fpt-play",
+  "title": "Mã kích hoạt FPT Play: cách nhập và mã dùng thử VIP 7 ngày",
+  "loai": "tin-tuc",
+  "tinh": null,
+  "tu_khoa_chinh": "mã kích hoạt fpt play",
+  "ads": false,
+  "sitemap": true,
+  "robots": "index,follow",
+  "sua_tay": []
+ },
+ {
+  "url": "/mang-di-dong-khong-kha-dung-la-sao-nguyen-nhan-va-cach-sua",
+  "title": "Mạng di động không khả dụng là sao? Nguyên nhân và cách sửa",
+  "loai": "tin-tuc",
+  "tinh": null,
+  "tu_khoa_chinh": "Mạng di động không khả dụng là sao",
+  "ads": false,
+  "sitemap": true,
+  "robots": "index,follow",
+  "sua_tay": []
+ },
+ {
   "url": "/mang-fpt-cham-phai-lam-sao",
   "title": "Mạng FPT Chậm Phải Làm Sao? 7 Cách Khắc Phục Tại Bình Dương",
   "loai": "tin-tuc",
   "tinh": "ho-chi-minh",
   "tu_khoa_chinh": "Mạng FPT Chậm Phải Làm Sao",
-  "ads": false,
-  "sitemap": true,
-  "robots": "index,follow",
-  "sua_tay": []
- },
- {
-  "url": "/mang-fpt-co-hay-bi-cham-khong",
-  "title": "Mạng FPT Có Hay Bị Chậm Không? Đánh Giá Thực Tế Tại Bình Dương",
-  "loai": "tin-tuc",
-  "tinh": "ho-chi-minh",
-  "tu_khoa_chinh": "Mạng FPT Có Hay Bị Chậm Không",
-  "ads": false,
-  "sitemap": true,
-  "robots": "index,follow",
-  "sua_tay": []
- },
- {
-  "url": "/mang-fpt-tang-gia",
-  "title": "mạng fpt tăng giá",
-  "loai": "tin-tuc",
-  "tinh": null,
-  "tu_khoa_chinh": "mạng fpt tăng giá",
-  "ads": false,
-  "sitemap": true,
-  "robots": "index,follow",
-  "sua_tay": []
- },
- {
-  "url": "/mang-yeu-vao-ban-dem-cach-xu-ly-goi-y-goi-cuoc-manh-hon",
-  "title": "Mạng Yếu Vào Ban Đêm? Cách Xử Lý & Gợi Ý Gói Cước Mạnh Hơn",
-  "loai": "tin-tuc",
-  "tinh": null,
-  "tu_khoa_chinh": "Mạng Yếu Vào Ban Đêm",
   "ads": false,
   "sitemap": true,
   "robots": "index,follow",
@@ -2986,11 +3876,77 @@
   "sua_tay": []
  },
  {
-  "url": "/meta-fpt",
-  "title": "Gói Meta FPT: giá Meta, Meta F1 và Combo, tải lên 1 Gbps",
-  "loai": "landing",
+  "url": "/mang-fpt-co-hay-bi-cham-khong",
+  "title": "Mạng FPT có tốt không, có hay bị chậm không? Đánh giá thật",
+  "loai": "tin-tuc",
   "tinh": null,
-  "tu_khoa_chinh": "gói Meta FPT",
+  "tu_khoa_chinh": "mạng fpt có tốt không",
+  "ads": false,
+  "sitemap": true,
+  "robots": "index,follow",
+  "sua_tay": []
+ },
+ {
+  "url": "/mang-fpt-hom-nay-bi-loi",
+  "title": "Mạng FPT hôm nay bị lỗi? Cách biết do khu vực hay do nhà",
+  "loai": "tin-tuc",
+  "tinh": null,
+  "tu_khoa_chinh": "mạng FPT hôm nay",
+  "ads": false,
+  "sitemap": true,
+  "robots": "index,follow",
+  "sua_tay": []
+ },
+ {
+  "url": "/mang-fpt-tang-gia",
+  "title": "Mạng FPT Tăng Giá? Giải Đáp Cho Khách Đang Dùng Và Lắp Mới",
+  "loai": "tin-tuc",
+  "tinh": null,
+  "tu_khoa_chinh": "Mạng FPT Tăng Giá",
+  "ads": false,
+  "sitemap": true,
+  "robots": "index,follow",
+  "sua_tay": []
+ },
+ {
+  "url": "/mang-yeu-vao-ban-dem-cach-xu-ly-goi-y-goi-cuoc-manh-hon",
+  "title": "Mạng Yếu Vào Ban Đêm? Cách Xử Lý & Gợi Ý Gói Cước Mạnh Hơn",
+  "loai": "tin-tuc",
+  "tinh": null,
+  "tu_khoa_chinh": "Mạng Yếu Vào Ban Đêm",
+  "ads": false,
+  "sitemap": true,
+  "robots": "index,follow",
+  "sua_tay": []
+ },
+ {
+  "url": "/meo-thu-thuat",
+  "title": "Mẹo Thủ Thuật WiFi, Internet Và Thiết Bị Mạng Tại Nhà",
+  "loai": "tin-tuc",
+  "tinh": null,
+  "tu_khoa_chinh": "Mẹo Thủ Thuật WiFi, Internet Và Thiết Bị Mạng Tại Nhà",
+  "ads": false,
+  "sitemap": true,
+  "robots": "index,follow",
+  "sua_tay": []
+ },
+ {
+  "url": "/mo-port-modem-fpt",
+  "title": "Mở port modem FPT: cách NAT port theo từng dòng máy",
+  "loai": "tin-tuc",
+  "tinh": null,
+  "tu_khoa_chinh": "mở port modem fpt",
+  "ads": false,
+  "sitemap": true,
+  "robots": "index,follow",
+  "sua_tay": []
+ },
+ {
+  "url": "/modem-fpt-g97rg6m",
+  "title": "Modem FPT G97RG6M: cách đăng nhập, đổi mật khẩu WiFi",
+  "loai": "tin-tuc",
+  "tinh": null,
+  "tu_khoa_chinh": "modem FPT G97RG6M",
   "ads": false,
   "sitemap": true,
   "robots": "index,follow",
@@ -2998,10 +3954,10 @@
  },
  {
   "url": "/nen-lap-mang-internet-nao-nam-2025-so-sanh-nha-mang-fpt-viettel-vnpt",
-  "title": "Nên lắp mạng internet nào năm 2025: So sánh nhà mạng FPT, Viettel, VNPT",
+  "title": "Nên lắp mạng nào tốt nhất? 5 tiêu chí chọn nhà mạng Internet",
   "loai": "tin-tuc",
   "tinh": null,
-  "tu_khoa_chinh": "Nên lắp mạng internet nào năm",
+  "tu_khoa_chinh": "nên lắp mạng nào",
   "ads": false,
   "sitemap": true,
   "robots": "index,follow",
@@ -3009,10 +3965,10 @@
  },
  {
   "url": "/ngoai-hang-anh-tren-fpt-play-2026-gia-cuoc-cach-dang-ky-chinh-thuc",
-  "title": "Ngoại Hạng Anh trên FPT Play 2026: Giá Cước & Cách Đăng Ký Chính Thức",
+  "title": "Gói Ngoại Hạng Anh FPT: Giá Và Cách Đăng Ký 2026/27",
   "loai": "tin-tuc",
   "tinh": null,
-  "tu_khoa_chinh": "Ngoại Hạng Anh trên FPT Play",
+  "tu_khoa_chinh": "gói Ngoại hạng Anh FPT",
   "ads": false,
   "sitemap": true,
   "robots": "index,follow",
@@ -3045,7 +4001,7 @@
   "title": "Phí lắp đặt mạng FPT bao nhiêu? Chi phí lần đầu phải đóng",
   "loai": "tin-tuc",
   "tinh": null,
-  "tu_khoa_chinh": "Phí Lắp Đặt Mạng FPT",
+  "tu_khoa_chinh": "phí lắp đặt mạng FPT",
   "ads": false,
   "sitemap": true,
   "robots": "index,follow",
@@ -3063,13 +4019,40 @@
   "sua_tay": []
  },
  {
+  "url": "/quen-mat-khau-wi-fi-phai-lam-sao-6-cach-xem-lai-nhanh",
+  "title": "Quên mật khẩu Wi-Fi phải làm sao? 6 cách xem lại nhanh",
+  "loai": "tin-tuc",
+  "tinh": null,
+  "tu_khoa_chinh": "Quên mật khẩu Wi-Fi phải làm sao",
+  "ads": false,
+  "sitemap": true,
+  "robots": "index,follow",
+  "sua_tay": [
+   "title",
+   "loai",
+   "tinh",
+   "tu_khoa_chinh"
+  ]
+ },
+ {
+  "url": "/quy-dinh-lap-camera-noi-cong-cong-nhung-dieu-can-biet",
+  "title": "Quy định lắp camera nơi công cộng: Những điều cần biết",
+  "loai": "tin-tuc",
+  "tinh": null,
+  "tu_khoa_chinh": "Quy định lắp camera nơi công cộng",
+  "ads": false,
+  "sitemap": true,
+  "robots": "index,follow",
+  "sua_tay": []
+ },
+ {
   "url": "/reset-modem-fpt-dung-cach-va-xu-ly-khi-reset-xong-mat-mang",
   "title": "Reset modem FPT đúng cách và xử lý khi reset xong mất mạng",
   "loai": "tin-tuc",
   "tinh": null,
   "tu_khoa_chinh": "reset modem FPT",
   "ads": false,
-  "sitemap": false,
+  "sitemap": true,
   "robots": "index,follow",
   "sua_tay": []
  },
@@ -3165,10 +4148,10 @@
  },
  {
   "url": "/so-sanh-wifi-7-va-wifi-6-fpt",
-  "title": "So sánh Wi-Fi 7 và Wi-Fi 6 FPT – Tốc độ, ổn định và trải nghiệm vượt trội",
+  "title": "So sánh WiFi 7 và WiFi 6 FPT: khác gì, nên lắp gói nào?",
   "loai": "tin-tuc",
   "tinh": null,
-  "tu_khoa_chinh": "So sánh Wi-Fi 7 và Wi-Fi 6 FPT",
+  "tu_khoa_chinh": "so sánh WiFi 7 và WiFi 6 FPT",
   "ads": false,
   "sitemap": true,
   "robots": "index,follow",
@@ -3187,10 +4170,21 @@
  },
  {
   "url": "/sua-loi-mang-fpt-cham-chap-chon-lag-huong-dan-chi-tiet-hieu-qua",
-  "title": "Cách Sửa Mạng FPT Chậm, Lag, Chập Chờn ✅ Hướng Dẫn Chi Tiết 2025",
+  "title": "Mạng FPT chập chờn, chậm, lag: Nguyên nhân và cách sửa",
   "loai": "tin-tuc",
   "tinh": null,
-  "tu_khoa_chinh": "Cách Sửa Mạng FPT Chậm, Lag, Chập Chờn ✅ Hướng Dẫn Chi Tiết",
+  "tu_khoa_chinh": "mạng fpt chập chờn",
+  "ads": false,
+  "sitemap": true,
+  "robots": "index,follow",
+  "sua_tay": []
+ },
+ {
+  "url": "/tai-fpt-play",
+  "title": "Tải FPT Play về tivi, điện thoại, máy tính miễn phí",
+  "loai": "tin-tuc",
+  "tinh": null,
+  "tu_khoa_chinh": "tải FPT Play",
   "ads": false,
   "sitemap": true,
   "robots": "index,follow",
@@ -3220,10 +4214,21 @@
  },
  {
   "url": "/tin-tuc",
-  "title": "Tin tức",
+  "title": "Tin Tức FPT: Khuyến Mãi, Hướng Dẫn, Kinh Nghiệm Dùng Internet",
   "loai": "tin-tuc",
   "tinh": null,
-  "tu_khoa_chinh": "Tin tức",
+  "tu_khoa_chinh": "Tin Tức FPT",
+  "ads": false,
+  "sitemap": true,
+  "robots": "index,follow",
+  "sua_tay": []
+ },
+ {
+  "url": "/tong-dai-camera-fpt",
+  "title": "Tổng đài camera FPT 1900 6600: báo lỗi, bảo hành, tư vấn lắp",
+  "loai": "tin-tuc",
+  "tinh": null,
+  "tu_khoa_chinh": "tổng đài camera FPT",
   "ads": false,
   "sitemap": true,
   "robots": "index,follow",
@@ -3270,12 +4275,23 @@
  },
  {
   "url": "/tong-dai-fpt-di-an-binh-duong-247-ho-tro-nhanh",
-  "title": "Tổng Đài FPT Dĩ An Bình Dương 24/7 | Hỗ Trợ Nhanh",
+  "title": "Tổng đài FPT Dĩ An 1900 6600: báo hỏng, lắp mạng mới",
   "loai": "tin-tuc",
   "tinh": "ho-chi-minh",
   "noi": "Dĩ An",
   "phuong": "Phường Dĩ An",
-  "tu_khoa_chinh": "Tổng Đài FPT Dĩ An Bình Dương 24/7",
+  "tu_khoa_chinh": "tổng đài FPT Dĩ An",
+  "ads": false,
+  "sitemap": true,
+  "robots": "index,follow",
+  "sua_tay": []
+ },
+ {
+  "url": "/tong-dai-fpt-lam-viec-may-gio",
+  "title": "Tổng đài FPT làm việc đến mấy giờ? Giờ hỗ trợ từng kênh",
+  "loai": "tin-tuc",
+  "tinh": null,
+  "tu_khoa_chinh": "tổng đài fpt làm việc đến mấy giờ",
   "ads": false,
   "sitemap": true,
   "robots": "index,follow",
@@ -3290,6 +4306,7 @@
   "ads": false,
   "sitemap": true,
   "robots": "index,follow",
+  "quet": "chua quet / khong thay lan quet cuoi",
   "sua_tay": []
  },
  {
@@ -3307,10 +4324,10 @@
  },
  {
   "url": "/tong-dai-fpt-so-dien-thoai-ho-tro-1900-nhanh-nhat",
-  "title": "Tổng Đài FPT: Số Điện Thoại Hỗ Trợ 19006600 Nhanh Nhất",
+  "title": "Tổng đài FPT 1900 6600: Số hỗ trợ khách cũ và lắp mạng mới",
   "loai": "tin-tuc",
   "tinh": null,
-  "tu_khoa_chinh": "Tổng Đài FPT",
+  "tu_khoa_chinh": "tổng đài fpt",
   "ads": false,
   "sitemap": true,
   "robots": "index,follow",
@@ -3334,8 +4351,6 @@
   "title": "Tổng đài FPT Bình Dương 1900 6600: báo hỏng, lắp mạng mới",
   "loai": "tin-tuc",
   "tinh": "ho-chi-minh",
-  "noi": "Thủ Dầu Một",
-  "phuong": "Phường Thủ Dầu Một",
   "tu_khoa_chinh": "tổng đài fpt bình dương",
   "ads": false,
   "sitemap": true,
@@ -3378,6 +4393,17 @@
   "sua_tay": []
  },
  {
+  "url": "/tong-hop-cach-ket-noi-wifi-cho-tivi-don-gian-de-thuc-hien",
+  "title": "Tổng hợp cách kết nối WiFi cho tivi đơn giản, dễ thực hiện",
+  "loai": "tin-tuc",
+  "tinh": null,
+  "tu_khoa_chinh": "Tổng hợp cách kết nối WiFi cho tivi đơn giản, dễ thực hiện",
+  "ads": false,
+  "sitemap": true,
+  "robots": "index,follow",
+  "sua_tay": []
+ },
+ {
   "url": "/truyen-hinh-fpt-trai-nghiem-giai-tri-hien-dai",
   "title": "Truyền hình FPT – Trải nghiệm giải trí hiện đại",
   "loai": "tin-tuc",
@@ -3414,9 +4440,9 @@
   "url": "/tuyen-dung-fpt-telecom-tan-uyen-binh-duong",
   "title": "Việc Làm FPT Telecom Tân Uyên - Tuyển Dụng Nhân Sự Mới Nhất 2026",
   "loai": "tin-tuc",
-  "tinh": "ho-chi-minh",
+  "tinh": null,
   "noi": "Tân Uyên",
-  "phuong": "Phường Tân Uyên",
+  "ghi_chu": "nhieu tinh: ho-chi-minh, lai-chau",
   "tu_khoa_chinh": "Việc Làm FPT Telecom Tân Uyên",
   "ads": false,
   "sitemap": true,
@@ -3431,6 +4457,17 @@
   "noi": "Thủ Dầu Một",
   "phuong": "Phường Thủ Dầu Một",
   "tu_khoa_chinh": "Việc Làm FPT Thủ Dầu Một",
+  "ads": false,
+  "sitemap": true,
+  "robots": "index,follow",
+  "sua_tay": []
+ },
+ {
+  "url": "/ultra-fast-fpt-la-gi",
+  "title": "Ultra Fast FPT là gì? Giá, cách kích hoạt và game hỗ trợ",
+  "loai": "tin-tuc",
+  "tinh": null,
+  "tu_khoa_chinh": "Ultra Fast FPT",
   "ads": false,
   "sitemap": true,
   "robots": "index,follow",
@@ -3465,8 +4502,8 @@
   "tinh": null,
   "tu_khoa_chinh": "vòng xoay",
   "ads": false,
-  "sitemap": true,
-  "robots": "index,follow",
+  "sitemap": false,
+  "robots": "noindex,follow",
   "sua_tay": []
  },
  {
@@ -3476,8 +4513,8 @@
   "tinh": null,
   "tu_khoa_chinh": "vong xoay moi",
   "ads": false,
-  "sitemap": true,
-  "robots": "index,follow",
+  "sitemap": false,
+  "robots": "noindex,follow",
   "sua_tay": []
  },
  {
@@ -3497,6 +4534,39 @@
   "loai": "tin-tuc",
   "tinh": null,
   "tu_khoa_chinh": "Wi-Fi 6E là gì, hoạt động như thế nào",
+  "ads": false,
+  "sitemap": true,
+  "robots": "index,follow",
+  "sua_tay": []
+ },
+ {
+  "url": "/wi-fi-8-la-gi-tat-tan-tat-thong-tin-ban-can-biet-ve-wi-fi-8",
+  "title": "Wi-Fi 8 là gì? Tất tần tật thông tin bạn cần biết về Wi-Fi 8",
+  "loai": "tin-tuc",
+  "tinh": null,
+  "tu_khoa_chinh": "Wi-Fi 8 là gì",
+  "ads": false,
+  "sitemap": true,
+  "robots": "index,follow",
+  "sua_tay": []
+ },
+ {
+  "url": "/wifi-1-bang-tan-la-gi-so-sanh-wifi-1-2-va-3-bang-tan",
+  "title": "WiFi 1 băng tần là gì? So sánh WiFi 1, 2 và 3 băng tần",
+  "loai": "tin-tuc",
+  "tinh": null,
+  "tu_khoa_chinh": "WiFi 1 băng tần là gì",
+  "ads": false,
+  "sitemap": true,
+  "robots": "index,follow",
+  "sua_tay": []
+ },
+ {
+  "url": "/wifi-5-vach-nhung-vao-mang-cham-vi-sao-va-cach-khac-phuc-hieu-qua",
+  "title": "WiFi 5 vạch nhưng vào mạng chậm: vì sao và cách khắc phục hiệu quả",
+  "loai": "tin-tuc",
+  "tinh": null,
+  "tu_khoa_chinh": "WiFi 5 vạch nhưng vào mạng chậm",
   "ads": false,
   "sitemap": true,
   "robots": "index,follow",
@@ -3526,10 +4596,10 @@
  },
  {
   "url": "/wifi-fpt-bat-dang-nhap",
-  "title": "Wifi FPT Bắt Đăng Nhập: Nguyên Nhân Và Cách Khắc Phục",
+  "title": "WiFi FPT bắt đăng nhập, yêu cầu xác thực: cách xử lý",
   "loai": "tin-tuc",
   "tinh": null,
-  "tu_khoa_chinh": "Wifi FPT Bắt Đăng Nhập",
+  "tu_khoa_chinh": "WiFi FPT bắt đăng nhập",
   "ads": false,
   "sitemap": true,
   "robots": "index,follow",
@@ -3537,10 +4607,10 @@
  },
  {
   "url": "/wifi-fpt-gia-bao-nhieu",
-  "title": "WiFi FPT Giá Bao Nhiêu? Cước Từ 195k, Phí Hòa Mạng 300k/2026",
+  "title": "Mạng FPT bao nhiêu tiền 1 tháng? Bảng giá cước mới nhất 2026",
   "loai": "tin-tuc",
   "tinh": null,
-  "tu_khoa_chinh": "WiFi FPT Giá Bao Nhiêu",
+  "tu_khoa_chinh": "mạng FPT bao nhiêu tiền 1 tháng",
   "ads": false,
   "sitemap": true,
   "robots": "index,follow",
@@ -3581,10 +4651,10 @@
  },
  {
   "url": "/wifi-the-la-gi-vi-sao-nguoi-thue-tro-nen-lap-mang-rieng-tu-fpt",
-  "title": "Wifi Thẻ Là Gì? Vì Sao Người Thuê Trọ Nên Lắp Mạng FPT",
+  "title": "WiFi thẻ là gì? Có nên lắp WiFi FPT cho phòng trọ riêng?",
   "loai": "tin-tuc",
   "tinh": null,
-  "tu_khoa_chinh": "Wifi Thẻ Là Gì",
+  "tu_khoa_chinh": "wifi fpt cho phòng trọ",
   "ads": false,
   "sitemap": true,
   "robots": "index,follow",
@@ -3647,10 +4717,10 @@
  },
  {
   "url": "/xem-ngoai-hang-anh-tren-dien-thoai",
-  "title": "Cách Xem Ngoại Hạng Anh Trên Điện Thoại iPhone, Android (2026)",
+  "title": "Xem Ngoại hạng Anh trên điện thoại: app, gói, đăng ký",
   "loai": "tin-tuc",
   "tinh": null,
-  "tu_khoa_chinh": "Cách Xem Ngoại Hạng Anh Trên Điện Thoại iPhone, Android",
+  "tu_khoa_chinh": "xem Ngoại hạng Anh trên điện thoại",
   "ads": false,
   "sitemap": true,
   "robots": "index,follow",
@@ -3658,10 +4728,10 @@
  },
  {
   "url": "/xem-ngoai-hang-anh-tren-k-plus",
-  "title": "Xem Ngoại Hạng Anh Trên K+ Có Được Không Năm 2026",
+  "title": "FPT Play K+ còn xem được không? Cách xem bóng đá thay thế",
   "loai": "tin-tuc",
   "tinh": null,
-  "tu_khoa_chinh": "Xem Ngoại Hạng Anh Trên K+ Có Được Không Năm",
+  "tu_khoa_chinh": "FPT Play K+",
   "ads": false,
   "sitemap": true,
   "robots": "index,follow",
@@ -3690,6 +4760,28 @@
   "sua_tay": []
  },
  {
+  "url": "/xem-truc-tiep-bong-da-tren-fpt-play",
+  "title": "FPT Play trực tiếp bóng đá: giải nào, gói nào, cách xem",
+  "loai": "tin-tuc",
+  "tinh": null,
+  "tu_khoa_chinh": "FPT Play trực tiếp bóng đá",
+  "ads": false,
+  "sitemap": true,
+  "robots": "index,follow",
+  "sua_tay": []
+ },
+ {
+  "url": "/xem-vtvcab-tren-fpt",
+  "title": "Xem VTVcab trên FPT được không? Kênh FPT Play và cách xem",
+  "loai": "tin-tuc",
+  "tinh": null,
+  "tu_khoa_chinh": "xem VTVcab trên FPT",
+  "ads": false,
+  "sitemap": true,
+  "robots": "index,follow",
+  "sua_tay": []
+ },
+ {
   "url": "/xem-world-cup-2026-fpt-play",
   "title": "FPT Play Tiếp Sóng World Cup 2026 Cùng VTV | Xem Trọn 104 Trận",
   "loai": "tin-tuc",
@@ -3699,214 +4791,5 @@
   "sitemap": true,
   "robots": "index,follow",
   "sua_tay": []
- },
- {
-  "url": "/hi-fpt",
-  "title": "Cách theo dõi tiến trình hỗ trợ trên Hi FPT dễ dàng",
-  "loai": "tin-tuc",
-  "tinh": null,
-  "tu_khoa_chinh": "Cách theo dõi tiến trình hỗ trợ trên Hi FPT dễ dàng",
-  "ads": false,
-  "sitemap": false,
-  "robots": "index,follow",
-  "sua_tay": [
-   "title",
-   "loai",
-   "tinh",
-   "tu_khoa_chinh"
-  ]
- },
- {
-  "url": "/cach-khieu-nai-mang-fpt",
-  "title": "Cách Khiếu Nại Mạng FPT 2026: 5 Kênh & Thời Gian Xử Lý",
-  "loai": "tin-tuc",
-  "tinh": null,
-  "tu_khoa_chinh": "Cách Khiếu Nại Mạng FPT",
-  "ads": false,
-  "sitemap": false,
-  "robots": "index,follow",
-  "sua_tay": [
-   "title",
-   "loai",
-   "tinh",
-   "tu_khoa_chinh"
-  ]
- },
- {
-  "url": "/quen-mat-khau-wi-fi-phai-lam-sao-6-cach-xem-lai-nhanh",
-  "title": "Quên mật khẩu Wi-Fi phải làm sao? 6 cách xem lại nhanh",
-  "loai": "tin-tuc",
-  "tinh": null,
-  "tu_khoa_chinh": "Quên mật khẩu Wi-Fi phải làm sao",
-  "ads": false,
-  "sitemap": false,
-  "robots": "index,follow",
-  "sua_tay": [
-   "title",
-   "loai",
-   "tinh",
-   "tu_khoa_chinh"
-  ]
- },
- {
-  "url": "/cach-chan-nguoi-la-dung-wifi-fpt-gioi-han-thiet-bi-truy-cap",
-  "title": "Cách chặn người lạ dùng WiFi FPT, giới hạn thiết bị truy cập",
-  "loai": "tin-tuc",
-  "tinh": null,
-  "tu_khoa_chinh": "Cách chặn người lạ dùng WiFi FPT, giới hạn thiết bị truy cập",
-  "ads": false,
-  "sitemap": false,
-  "robots": "index,follow",
-  "sua_tay": [
-   "title",
-   "loai",
-   "tinh",
-   "tu_khoa_chinh"
-  ]
- },
- {
-  "url": "/camera-fpt-iq4s",
-  "title": "Camera FPT IQ4S ngoài trời",
-  "loai": "san-pham",
-  "tinh": null,
-  "tu_khoa_chinh": "Camera FPT IQ4S ngoài trời",
-  "ads": false,
-  "sitemap": false,
-  "robots": "index,follow",
-  "sua_tay": [
-   "title",
-   "loai",
-   "tinh",
-   "tu_khoa_chinh"
-  ]
- },
- {
-  "url": "/camera-fpt-play-4",
-  "title": "Camera FPT Play 4",
-  "loai": "san-pham",
-  "tinh": null,
-  "tu_khoa_chinh": "Camera FPT Play 4",
-  "ads": false,
-  "sitemap": false,
-  "robots": "index,follow",
-  "sua_tay": [
-   "title",
-   "loai",
-   "tinh",
-   "tu_khoa_chinh"
-  ]
- },
- {
-  "url": "/goi-vvip-fpt-play",
-  "title": "Gói V.VIP FPT Play: giá V.VIP 1, V.VIP 2 và combo Internet",
-  "loai": "tin-tuc",
-  "tinh": null,
-  "tu_khoa_chinh": "Gói V.VIP FPT Play",
-  "ads": false,
-  "sitemap": false,
-  "robots": "index,follow",
-  "sua_tay": [
-   "title",
-   "loai",
-   "tinh",
-   "tu_khoa_chinh"
-  ]
- },
- {
-  "url": "/lap-mang-fpt-can-giay-to-gi",
-  "title": "Lắp mạng FPT cần giấy tờ gì? Chỉ cần CCCD người đứng tên",
-  "loai": "tin-tuc",
-  "tinh": null,
-  "tu_khoa_chinh": "Lắp mạng FPT cần giấy tờ gì",
-  "ads": false,
-  "sitemap": false,
-  "robots": "index,follow",
-  "sua_tay": [
-   "title",
-   "loai",
-   "tinh",
-   "tu_khoa_chinh"
-  ]
- },
- {
-  "url": "/cach-huy-hop-dong-fpt-thanh-ly-tam-ngung-mang-2026",
-  "title": "Cách Hủy Hợp Đồng FPT, Thanh Lý & Tạm Ngưng Mạng 2026",
-  "loai": "tin-tuc",
-  "tinh": null,
-  "tu_khoa_chinh": "Cách Hủy Hợp Đồng FPT, Thanh Lý & Tạm Ngưng Mạng",
-  "ads": false,
-  "sitemap": false,
-  "robots": "index,follow",
-  "sua_tay": [
-   "title",
-   "loai",
-   "tinh",
-   "tu_khoa_chinh"
-  ]
- },
- {
-  "url": "/dang-ky-online",
-  "title": "Tính chi phí lắp mạng FPT online",
-  "loai": "khac",
-  "tinh": null,
-  "tu_khoa_chinh": "Tính chi phí lắp mạng FPT online",
-  "ads": false,
-  "sitemap": false,
-  "robots": "index,follow",
-  "sua_tay": [
-   "title",
-   "loai",
-   "tinh",
-   "tu_khoa_chinh"
-  ]
- },
- {
-  "url": "/f-game-fpt",
-  "title": "Gói F-Game FPT: giá theo khu vực, Internet cho game thủ",
-  "loai": "landing",
-  "tinh": null,
-  "tu_khoa_chinh": "gói F-Game FPT",
-  "ads": false,
-  "sitemap": true,
-  "robots": "index,follow",
-  "sua_tay": []
- },
- {
-  "url": "/giga-fpt",
-  "title": "Gói Giga FPT 300 Mbps: giá Combo Giga và Triple Giga",
-  "loai": "landing",
-  "tinh": null,
-  "tu_khoa_chinh": "gói Giga FPT",
-  "ads": false,
-  "sitemap": true,
-  "robots": "index,follow",
-  "sua_tay": []
- },
- {
-  "url": "/ultra-fast-fpt-la-gi",
-  "title": "Ultra Fast FPT là gì? Giá, cách kích hoạt và game hỗ trợ",
-  "loai": "tin-tuc",
-  "tinh": null,
-  "tu_khoa_chinh": "Ultra Fast FPT",
-  "ads": false,
-  "sitemap": true,
-  "robots": "index,follow",
-  "sua_tay": []
- },
- {
-  "url": "/bao-gia-internet-fpt",
-  "title": "Báo Giá Internet FPT – Tạo Online, Tải File Excel, PDF",
-  "loai": "landing",
-  "tinh": null,
-  "tu_khoa_chinh": "Báo giá Internet FPT",
-  "ads": false,
-  "sitemap": false,
-  "robots": "index,follow",
-  "sua_tay": [
-   "title",
-   "loai",
-   "tinh",
-   "tu_khoa_chinh"
-  ]
  }
 ]
