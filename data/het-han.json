@@ -1,0 +1,52 @@
+{
+ "_ghi_chu": "Chữ thay vào sau ngày hết khuyến mãi (den trong data/chung.json). Chạy trong menu cop1155, có ở mọi trang: templates/menu/het-han.js. tim = chữ đầu của khối cũ, the = HTML mới, rỗng = xoá khối. Sửa bài có câu trong đây thì sửa cả ở đây (tools/kiem.py báo nếu lệch).",
+ "FTEL30": {
+  "anh": "30k-fgold",
+  "an_the": "khuyen-mai-fpt-giam-30-cuoc-3-thang-dau-den-31012027",
+  "trang": {
+   "khuyen-mai-lap-mang-fpt": {
+    "title": "Khuyến Mãi Lắp Mạng FPT – Tặng Camera AI, Cloud 12 Tháng",
+    "desc": "Khuyến mãi lắp mạng FPT: trả trước 12 tháng tặng 1 tháng cước, Camera AI và Cloud 12 tháng. Modem WiFi 6, miễn phí công lắp, không đặt cọc. Gọi 0933 000 870.",
+    "doi": [
+     ["Khuyến mãi lắp mạng FPT giảm 30% áp dụng", ""],
+     ["Gói nào được giảm 30% cước?", ""],
+     ["Có được vừa giảm 30% vừa tặng camera", ""]
+    ]
+   },
+   "khuyen-mai-fpt-giam-30-cuoc-3-thang-dau-den-31012027": {
+    "title": "Khuyến mãi FPT giảm 30% cước Combo (đã kết thúc)",
+    "desc": "Khuyến mãi FPT giảm 30% cước gói Combo đã kết thúc ngày 31/01/2027. Xem ưu đãi đang áp dụng: trả trước 12 tháng tặng 1 tháng cước, Camera AI và Cloud 12 tháng.",
+    "than": "<p style=\"background:#FFF4E5;border-left:4px solid #F26F21;padding:10px 14px;border-radius:6px;\"><strong>Chương trình đã kết thúc:</strong> khuyến mãi giảm 30% cước gói Combo hết hạn ngày 31/01/2027. Từ tháng 2/2027, cước trở về giá gốc của gói.</p><h2>Ưu đãi FPT đang áp dụng</h2><ul><li><strong>Trả trước 12 tháng:</strong> tặng 1 tháng cước, 01 Camera AI và Cloud 12 tháng.</li><li><strong>Mọi gói Internet:</strong> có modem WiFi 6, miễn phí công lắp, không đặt cọc.</li></ul><p>Xem giá từng gói tại trang <a href=\"/khuyen-mai-lap-mang-fpt\">khuyến mãi lắp mạng FPT</a>, hoặc gọi, nhắn Zalo <a href=\"tel:0933000870\"><strong>0933 000 870</strong></a>.</p>"
+   },
+   "goi-cuoc-fpt-uu-dai-lap-wifi-nhanh-gia-re": {
+    "desc": "Gói cước FPT ưu đãi: trả trước 12 tháng tặng camera AI và 1 tháng cước. Mọi gói có modem WiFi 6, miễn phí công lắp, không đặt cọc, lắp WiFi nhanh.",
+    "doi": [
+     ["Gói cước FPT ưu đãi gì trong năm", "<strong>Gói cước FPT ưu đãi gì?</strong><br>Trả trước 12 tháng được <strong>tặng 1 tháng cước, Camera AI và Cloud 12 tháng</strong>.<br>Mọi gói đều có modem WiFi 6, công lắp miễn phí, không đặt cọc."],
+     ["Hai ưu đãi chính không cộng dồn", "Ưu đãi chính là trả trước 12 tháng, kèm quyền lợi chung của mọi gói."],
+     ["Giảm 30% cước tháng 12/2026", ""],
+     ["Gói Combo FPT ưu đãi giảm 30%", "Gói Combo Internet và truyền hình FPT Play"],
+     ["Ưu đãi dành cho khách đăng ký mới gói Combo", "Trả trước 12 tháng gói Combo được tặng 1 tháng cước và 01 Camera AI."],
+     ["Mức giảm:", ""],
+     ["Gói áp dụng:", ""],
+     ["Chi tiết:", ""],
+     ["Chọn giảm 30% gói Combo", "Chọn gói phù hợp, trả sau theo tháng hoặc trả trước 12 tháng."],
+     ["Gói cước FPT ưu đãi giảm 30% và trả trước", ""],
+     ["Không. Hai ưu đãi không cộng dồn", ""],
+     ["Đăng ký riêng gói Internet có được giảm 30%", ""],
+     ["Không. Giảm 30% chỉ áp dụng", ""],
+     ["Gói cước FPT ưu đãi năm 2026 có 2 lựa chọn", "Trả trước 12 tháng được tặng camera và 1 tháng cước. Xem <a href=\"/lap-mang-fpt\">giá lắp mạng FPT</a> theo khu vực hoặc gọi/Zalo <a href=\"tel:0933000870\">0933 000 870</a> để được tư vấn."]
+    ]
+   },
+   "wifi-fpt-gia-bao-nhieu": {
+    "doi": [
+     ["Lưu ý: Cước tháng vẫn giữ theo gói đã đăng ký", "<strong>Lưu ý:</strong> Cước tháng vẫn giữ theo gói đã đăng ký."],
+     ["Trả trước 12 tháng có được giảm 30%", ""],
+     ["Không. Ưu đãi trả trước 12 tháng không cộng dồn", ""]
+    ]
+   },
+   "combo-internet-truyen-hinh-fpt-play-2025-giai-tri-toan-dien": {
+    "doi": [["Đến hết 31/01/2027, Combo Giga, Sky, Meta", ""]]
+   }
+  }
+ }
+}

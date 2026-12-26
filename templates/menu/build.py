@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Menu dau trang: python3 templates/menu/build.py -> modules/menu/menu_copN.html (tinh lay tu modules/trang-chu/chon-tinh_copN.html)"""
-import re, html, pathlib
+import re, html, json, pathlib
 R = pathlib.Path(__file__).resolve().parents[2]
 T = R / 'templates/menu'
 src = (R / 'modules/trang-chu/chon-tinh_copN.html').read_text(encoding='utf-8')
@@ -51,8 +51,16 @@ for i, (n, u, ic, ch) in enumerate(MENU):
     cls = ('mnt__item mnt__item--has' if ch else 'mnt__item') + (' mnt__item--wide' if ch == 'TINH' else '')
     items += '<li class="%s ws1adsitem%s"><a class="mnt__link ws1Link" href="%s"><span class="mnt__icon"><i class="mnt__fa far %s"></i></span><span class="mnt__name"><span class="mnt__text ws1Name allowedit">%s</span>%s</span></a>%s</li>' % (cls, nd(i), u, ic, E(n), caret, drop(ch) if ch else '')
 
+# texts that replace an ended promotion on every page (data/het-han.json, last day in data/chung.json)
+H = json.loads((R / 'data/het-han.json').read_text(encoding='utf-8'))
+het = ''
+for x in json.loads((R / 'data/chung.json').read_text(encoding='utf-8'))['dot_khuyen_mai']:
+    if x['ma'] in H:
+        k = json.dumps(dict(H[x['ma']], den=x['den']), ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/')
+        het += '<script>' + (T / 'het-han.js').read_text(encoding='utf-8').strip().replace("'{{HET_HAN}}'", k) + '</script>'
+
 body = (T / 'menu.html').read_text(encoding='utf-8').replace('{{ITEMS}}', items)
-out = '<input type="hidden" class="display-none preventedit" data-ws1light1class="w1-freecustom-copN"><style>%s</style>%s<script>%s</script>\n' % (
-    (T / 'menu.css').read_text(encoding='utf-8').strip(), body.strip(), (T / 'menu.js').read_text(encoding='utf-8').strip())
+out = '<input type="hidden" class="display-none preventedit" data-ws1light1class="w1-freecustom-copN"><style>%s</style>%s%s<script>%s</script>\n' % (
+    (T / 'menu.css').read_text(encoding='utf-8').strip(), body.strip(), het, (T / 'menu.js').read_text(encoding='utf-8').strip())
 (R / 'modules/menu/menu_copN.html').write_text(out, encoding='utf-8')
 print(len(out), {c: len(tinh(c)) for c, _ in MIEN})

@@ -84,6 +84,20 @@ def bai():
     return ra
 
 
+def het_han():
+    """data/het-han.json: every old text it looks for still starts a block of the page (else it would stay after the promotion)"""
+    import html
+    phang = lambda t: re.sub(r'\s+', ' ', html.unescape(re.sub(r'</?(?:strong|b|em|a|span|i)\b[^>]*>', '', t))).strip()
+    ra = []
+    for ma, x in json.load(open('data/het-han.json', encoding='utf-8')).items():
+        for slug, t in (x['trang'] if isinstance(x, dict) else {}).items():
+            f = ['tin-tuc/bai/%s.html' % slug] + glob.glob('modules/%s/*_copN.html' % slug)
+            t_ = ''.join(open(p, encoding='utf-8').read() for p in f if os.path.exists(p))
+            khoi = [k.strip() for k in re.split(r'<[^>]+>', phang(re.sub(r'<(script|style)\b.*?</\1>', '', t_, flags=re.S)))]
+            ra += ['%s /%s: khong con khoi "%s" -> sua data/het-han.json, chay templates/menu/build.py' % (ma, slug, tim) for tim, _ in t.get('doi', []) if not any(k.startswith(tim) for k in khoi)]
+    return ra
+
+
 def ladypage():
     """every ladypage/<slug>.txt still reads and builds; registry and files agree"""
     L = importlib.import_module('lp_khoi')
@@ -144,7 +158,7 @@ def sinh_lai():
             for s, (c, o) in zip(tinh, ex.map(lambda s: run('python3', 'tools/tinh.py', s, cwd=T), tinh)):
                 if c:
                     ra.append('tinh.py %s: %s' % (s, o.strip().split('\n')[-1]))
-        for c in [['templates/gia-chung/build.py', '--phuong'], ['tools/build-geo-vn.py']] + TR.LAM:
+        for c in [['templates/gia-chung/build.py', '--phuong'], ['tools/build-geo-vn.py'], ['templates/menu/build.py']] + TR.LAM:
             k, o = run('python3', *c, cwd=T)
             if k:
                 ra.append('%s: %s' % (' '.join(c), o.strip().split('\n')[-1]))
@@ -171,6 +185,7 @@ def main():
     c, o = run('node', 'tools/check-chung.js', 'modules')
     bao('su that chung (modules)', [l for l in o.split('\n') if re.match(r'\s*(LỖI|LOI|LECH)', l)])
     bao('ladypage', ladypage())
+    bao('het khuyen mai', het_han())
     bao('luat tra truoc/tra sau', luat_tra())
     bao('tai lieu', tai_lieu())
     if 'nhanh' not in sys.argv:
