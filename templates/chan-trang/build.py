@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Chan trang dung chung (cop290, adsID 1192274, goc o trang chu): python3 templates/chan-trang/build.py -> modules/chan-trang/chan-trang_copN.html
-Sua cot link: LINKS ben duoi; van phong: VP; giao dien: chan-trang.css. Dan o trang chu la moi trang cung doi."""
+Sua cot link: LINKS ben duoi; van phong: VP; giao dien: chan-trang.css. Dan het NOI (lenh in ra khi chay): cop290 = 365 trang, cop14 = 7 trang cu, con lai moi trang 1 footer rieng."""
 import html, json, pathlib
 R = pathlib.Path(__file__).resolve().parents[2]
 T = R / 'templates/chan-trang'
@@ -74,3 +74,7 @@ out = '<input type="hidden" class="display-none preventedit" data-ws1light1class
 (R / 'modules/chan-trang').mkdir(exist_ok=True)
 (R / 'modules/chan-trang/chan-trang_copN.html').write_text(out, encoding='utf-8')
 print(len(out), 'ky tu,', sum(len(d) for _, d in LINKS), 'link')
+NOI = {'': 290, 'cong-tac-vien': 14, 'lap-mang-fpt': 107, 'fpt-doanh-nghiep': 229, 'fcitizen': 100, 'fpt-camera': 245, 'lap-dat-fpt-play': 214, 'modem-access-point-fpt': 394,
+       'modem-fpt-ax3000cv2': 405, 'modem-fpt-ax3000hv2': 417, 'camera-fpt-iq3s': 305, 'camera-fpt-iq4s': 276, 'camera-fpt-dome5i': 331, 'camera-fpt-se3s': 318, 'camera-fpt-bullet5': 357,
+       'dau-ghi-fpt-hybrid-nvr': 383, 'camera-fpt-bullet5i': 344, 'camera-fpt-dome4w': 370, 'camera-fpt-play-4': 261}
+print('DAN (tab EditViewLight?url=thu-repo, nap light-tools): await __dangNhieu(%s,SHA)' % json.dumps([[s, [['modules/chan-trang/chan-trang_copN.html', 'cop%d' % c]]] for s, c in NOI.items()], separators=(',', ':')))

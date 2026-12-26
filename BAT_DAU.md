@@ -13,6 +13,7 @@ Mở chat mới: gắn đúng thư mục ở cột "Gắn", dán câu mở chat.
 | Bảng giá /bang-gia-fpt | repo `bang-gia/TOM_TAT.md` | repo + "viet bai tin tuc" | khối COPY trong file |
 | Giá tỉnh /lap-mang-fpt-<tinh> | repo `templates/tinh/TOM_TAT.md` | repo + "viet bai tin tuc" | khối COPY trong file |
 | Menu đầu trang | repo `templates/menu/TOM_TAT.md` | repo | kết nối repo, làm tiếp menu đầu trang |
+| Phông chữ, chân trang, thanh gọi/Zalo, trang tìm kiếm, trang chính sách | repo `GIAO_DIEN_CHUNG.md` | repo | kết nối repo, đọc GIAO_DIEN_CHUNG.md, sửa <phần> |
 | Trang còn giá cũ | repo `KE_HOACH_TRANG_GIA_CU.md` | repo + "viet bai tin tuc" | kết nối repo, đọc KE_HOACH_TRANG_GIA_CU.md |
 | Trang tính chi phí /dang-ky-online | repo `TRANG_RIENG.md` mục cùng tên | repo | kết nối repo, làm tiếp /dang-ky-online |
 | Trang tạo báo giá /bao-gia-internet-fpt | repo `TRANG_RIENG.md` mục cùng tên | repo | kết nối repo, làm tiếp /bao-gia-internet-fpt |
