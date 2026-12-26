@@ -23,6 +23,11 @@ MENU = [
         ('Tính chi phí online', '/dang-ky-online', 'fa-calculator'),
         ('Tạo báo giá', '/bao-gia-internet-fpt', 'fa-file-invoice-dollar'),
         ('Modem & Mesh WiFi', '/modem-access-point-fpt', 'fa-router')]),
+    ('Gói cước', '/cac-goi-mang-fpt', 'fa-layer-group', [
+        ('Gói Sky', '/goi-sky-fpt', 'fa-cloud'),
+        ('Gói Giga', '/giga-fpt', 'fa-tachometer-alt'),
+        ('Gói Meta', '/meta-fpt', 'fa-rocket'),
+        ('Gói WiFi 7', '/wifi-7-fpt-speedx', 'fa-bolt')]),
     ('Truyền hình', '/lap-dat-fpt-play', 'fa-tv', None),
     ('Camera', '/fpt-camera', 'fa-cctv', None),
     ('Khu vực', '/#w1-freecustom-cop1099', 'fa-map-marker-alt', 'TINH'),
