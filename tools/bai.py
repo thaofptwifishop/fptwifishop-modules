@@ -12,6 +12,7 @@
 #   bai.py xong <slug> [slug...]    (bai vua 'viet' phai chay gsc-so truoc) build + cham + commit + push, in 1 dong lenh Light + 1 dong lenh Mac
 #   bai.py xong --nho <slug> [...]  sua nho bai cu chua dat chuan: chi chan LOI MOI (so voi ban goc luc nhap / commit truoc)
 #   bai.py dang <slug> <id> "<viec>" <mới|sửa lớn|sửa nhỏ>   sau khi len web: trang thai + can-index.csv + push
+#   bai.py dang-nhieu "<viec>" <muc> <slug>=<id> [<slug>=<id> ...]   nhieu bai cung 1 viec, 1 lan day
 #   bai.py anh < prompt.txt        nhieu anh: ngan bang dong ===; moi doan = 1 prompt; dong dau tuy chon 'khung: 16:9', 'mau: /Files/224/x.webp'; {KTV} {KD} {KH} = ky thuat vien, kinh doanh, khach nu -> in lenh Light (tin-tuc/ANH_LIGHT.md)
 #   bai.py anh-mau [so|chu]        danh sach prompt mau, hoac in dung 1 mau (tin-tuc/ANH_MAU.md)
 #   bai.py gop <bai giu> <bai cu> [...]          in lenh Light: xem truoc -> gop (301, sitemap, danh muc, link, bai lien quan) + noi trong repo con nhac bai cu
@@ -257,23 +258,27 @@ def xong(slugs):
     print('MAC: cd "$HOME/mnt/viet bai tin tuc" && bash bai.sh luu %s %s' % (sha, ' '.join(slugs)))
 
 
-def dang(slug, id_, viec, muc):
+def dang(bai, viec, muc):
+    """bai = [(slug, id on Light)]; several articles with the same small change = 1 commit"""
     if muc not in ('mới', 'sửa lớn', 'sửa nhỏ'):
         sys.exit('muc: mới | sửa lớn | sửa nhỏ')
-    d, hom = ds(), datetime.datetime.now(ngay.VN).strftime('%d/%m/%Y')
-    e = next((x for x in d if x['file'] == slug + '.html'), None) or sys.exit('khong co ' + slug)
-    e['status'] = 'Đã đăng %s (id %s). %s' % (hom, id_, viec)
-    e.pop('nhap', None)
+    d, hom, dong = ds(), datetime.datetime.now(ngay.VN).strftime('%d/%m/%Y'), []
+    for slug, id_ in bai:
+        e = next((x for x in d if x['file'] == slug + '.html'), None) or sys.exit('khong co ' + slug)
+        e['status'] = 'Đã đăng %s (id %s). %s' % (hom, id_, viec)
+        e.pop('nhap', None)
+        dong.append([hom, e['url'], viec, muc, ''])
     luu_ds(d)
     p = 'tin-tuc/can-index.csv'
     if not doc(p).endswith('\n'):
         open(p, 'a', encoding='utf-8').write('\n')
     with open(p, 'a', encoding='utf-8', newline='') as f:
-        csv.writer(f, lineterminator='\n').writerow([hom, e['url'], viec, muc, ''])
-    day('dang: ' + slug)
-    if os.path.exists(goc_path(slug)):
-        os.remove(goc_path(slug))
-    print('SHEET index (them 1 dong): ' + json.dumps([hom, e['url'], viec, muc, ''], ensure_ascii=False))
+        csv.writer(f, lineterminator='\n').writerows(dong)
+    day('dang: ' + (bai[0][0] if len(bai) == 1 else '%d bai, %s' % (len(bai), viec)))
+    for slug, _ in bai:
+        if os.path.exists(goc_path(slug)):
+            os.remove(goc_path(slug))
+    print('SHEET index (them %d dong): ' % len(dong) + json.dumps(dong, ensure_ascii=False))
 
 
 GH = "for(const f of ['light-tools','doi-chu','gop-bai'])(0,eval)(await (await fetch('%s%s/tools/'+f+'.js')).text()); "
@@ -489,7 +494,9 @@ def main(a):
     elif c == 'xong' and n >= 2:
         xong(a[1:])
     elif c == 'dang' and n == 5:
-        dang(tim(a[1]), *a[2:])
+        dang([(tim(a[1]), a[2])], a[3], a[4])
+    elif c == 'dang-nhieu' and n >= 4 and all('=' in x for x in a[3:]):
+        dang([(tim(x.split('=')[0]), x.split('=')[1]) for x in a[3:]], a[1], a[2])
     elif c == 'anh' and n == 1:
         anh(sys.stdin.read())
     elif c == 'anh-mau' and n in (1, 2):
