@@ -9,7 +9,7 @@ const cat = s => (s || '').split(',').map(x => x.trim()).filter(Boolean);
 const num = v => typeof v === 'string' && v[0] === '~' ? +v.slice(1) : v;
 const tim = (L, t) => L.find(x => G.nw(x.text) === G.nw(t)) || L.find(x => G.nk(x.text) === G.nk(t));
 const trong = v => v == null || v === '-';
-const TRI = Object.fromEntries(T.GOI.map(([s, m]) => [m, s]));
+const TRI = Object.fromEntries(T.GOI.map(([s, m]) => [m, s])), CO_API = new Set(Object.values(G.MAP).concat('SKY F3'));
 
 (async () => {
   const [tinh, ph, goi] = process.argv.slice(2);
@@ -39,7 +39,12 @@ const TRI = Object.fromEntries(T.GOI.map(([s, m]) => [m, s]));
   for (const w of ds) {
     const l = (await G.post('/v1.1/packages/list', { location: { province_id: p.id, ward_id: w.id }, page_size: 100, page: 1 })).data || [], a = G.gia(l), g = nhom(w);
     const bang = m => G.bang(B.C, m, g, mac)[0];
-    const lech = m => { const b = bang(m), v = num(a[m]); return !TRI[m] && v !== b && !(trong(v) && trong(b)) && !BQ.some(x => G.bqKhop(x, sg, m, b, v, w.text, 'thuong')) };
+    // same rules as the full scan: national price with nothing in the API is not a mismatch
+    const lech = m => {
+      const [b, nguon] = G.bang(B.C, m, g, mac), v = num(a[m]);
+      if (TRI[m] || !CO_API.has(m) || v === b || (trong(v) && trong(b)) || (v == null && (nguon === 'all' || m === 'SKY F3'))) return false;
+      return !BQ.some(x => G.bqKhop(x, sg, m, b, v, w.text, 'thuong'));
+    };
     for (const m of ma.length ? ma : Object.keys(B.C).filter(lech)) {
       const b = bang(m), c = await am(w, TRI[m] || (l.find(x => G.MAP[x.id] === m) || {}).slug), v = c !== undefined ? c : num(a[m]);
       const kq = m + ': bang ' + G.k(b) + ' | fpt.vn ' + G.k(a[m]) + ' | AM ' + G.k(c) + (v === b || (trong(v) && trong(b)) ? '' : ' <- LECH');
