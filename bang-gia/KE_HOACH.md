@@ -82,3 +82,4 @@
 - 13/12 15:31 Thao chốt: không dán riêng m2-an-tam 12 tỉnh (code lmfgeo không chạy trên trang tỉnh); bỏ qua 2 bài HCM An Tâm 205→230k.
 - 13/12 15:50 Sửa quet-gia.js + quet-triple.js: ghim giá API cho quy tắc bỏ qua (N57 32 gói, Đồng Nai SKY F3 ~304,5k), thêm `loai`, báo số dòng bỏ qua theo quy tắc + quy tắc không trúng. Test --bao-cao 34/34 như cũ; giả lập đổi giá N57 → báo ⚠ đúng. Đã chép Mac.
 - 14/12 17:50 FTEL30 live: /lap-mang-fpt cop1098 (41eeba2), 34 trang tỉnh m1-bang-gia (74cba35, allLive), trang chủ cop284 __kmPut (c397a45). Thao duyệt bảng 60 nhóm.
+- 26/12 11:05 /bang-gia-fpt: Thao duyệt đổi 1 ô SKY AN TAM 7 @ N12 (Bình Dương cũ) 230.000 → 205.000. Sao lưu __bgf_bk_20261226a. Kiểm web: 1.593 ô giá, chỉ ô này đổi, Triple giữ nguyên; `bai.sh gia` KHÔNG LỆCH. ⚠ fpt.vn cùng ngày ghi gói này 230.000đ (8 phường/xã Bình Dương cũ qua API; trang gói khi chọn Phường Thủ Dầu Một cũng 230.000đ), từ 2 camera 245.000đ → đã hỏi Thao, chờ chốt (BAT_DAU mục VIỆC CHỜ).

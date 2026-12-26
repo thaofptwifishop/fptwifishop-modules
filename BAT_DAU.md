@@ -28,7 +28,7 @@ Mở chat mới: gắn đúng thư mục ở cột "Gắn", dán câu mở chat.
 - [ ] Chưa đổi "App xem truyền hình FPT Play gói V.VIP" (box bán thêm 550k): /goi-cuoc-fpt-gia-re, Bé AI, bài SEO; ảnh thẻ Combo còn in "Internet - Truyền hình"
 - [ ] Để sau: trang con các camera khác (Dome, Bullet...) còn ghi "phí lắp đặt theo khu vực" trong form → hỏi Thao chính sách từng dòng rồi sửa
 - [ ] Để sau: camera cho khách doanh nghiệp
-- [ ] Ô "Sky An Tâm 7" trên /bang-gia-fpt đang ghi 230.000đ (Bình Dương), Thao 26/12 nói 230.000đ là gói Triple, An Tâm giữ 205.000đ như trên web → hỏi Thao có sửa ô đó không
+- [ ] **Chờ Thao chốt giá Sky An Tâm 7 (1 camera, không truyền hình) ở Bình Dương: 205.000đ hay 230.000đ.** Web + /bang-gia-fpt đang 205.000đ theo Thao (04/12, 26/12); fpt.vn 26/12 ghi 230.000đ. Chốt 205 → thêm dòng bỏ qua vào `tools/quet-gia-bo-qua.json` (12 xã Bình Dương cũ, `api` 230000) + chép sang Mac. Chốt 230 → ô N12 trên /bang-gia-fpt, `data/tinh-ho-chi-minh.json` N12 (giữ nguyên `data/dong-bo-giu.json`), sinh + dán lại /lap-mang-fpt, trang TP.HCM, 2 bài (tặng camera, tổng đài camera), `data/chung.json` mục goi_an_tam
 - Lưu ý: Combo Sky F1 thêm tay vào `data/km-ftel30.json` (60 nhóm) → quét lại thì phải thêm lại. Bản cũ trên Light: `__bgf_bk_20261223a`, `__modBak_bang-gia-fpt_cop422_23_12`, `__metaBak_khuyen-mai_23_12`, camera `__modBak_<slug>_<cop>_23_12`.
 
 ## Quy tắc chung
