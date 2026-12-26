@@ -27,7 +27,6 @@ Gắn thư mục Mac: "viet bai tin tuc". Không đọc lại chat cũ, không �
 - Sau 12/01: xét gộp /vi-sao-speedtest-sai-… vào bài đo speedtest
 - Dự bị viết lại: /wifi-manh-nhung-tiktoknetflix-van-lag-…
 - Bài hướng dẫn modem/AP (/huong-dan-su-dung-…): để SAU; khi sửa GIỮ TOÀN BỘ nội dung, các bước, ảnh (Thao 22/12)
-- /mang-fpt-co-hay-bi-cham-khong: chưa index, số liệu không rõ nguồn, còn tên cá nhân → đề xuất viết lại cho khách xem chất lượng trước khi đăng ký (chờ Thao)
 - Bài mới còn trống: modem G97RG3 (590), DNS FPT (170–320), AC1000C
 - Từ truy vấn Ads 23/12 (chưa kiểm trùng): chặn kết nối WiFi FPT · DNS FPT miền Nam · thiết lập WiFi FPT · app quản lý internet FPT · nâng cấp WiFi FPT
 - FTEL30 hết 31/01/2027 → check-bai/check-chung tự cảnh báo bài còn nhắc
