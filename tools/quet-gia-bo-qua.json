@@ -3,5 +3,6 @@
   {"tinh": "*", "goi": ["SKY AN TAM 7", "SKY AN TAM 7 2CAM", "SKY F1 AN TAM 7", "SKY F2 AN TAM 7", "SKY F3 AN TAM 7"], "bang_trong": true, "ghi_chu": "Sky An Tam 7 o tinh bang de trong: giu Goi bao gia (Thao 11/12, 13/12); API gia le/la", "loai": "thuong"},
   {"tinh": "dong-nai", "goi": "SKY F3", "ghi_chu": "SKY F3 ~ suy tu An Tam 7 API la (Thao 13/12); ghim ~304,5k 13/12", "api": 304500, "loai": "thuong"},
   {"tinh": "*", "goi": ["GIGA", "GIGA F1"], "bang_trong": true, "ghi_chu": "Giga le da ngung ban: API con gia nhung khong ban duoc (Thao 13/12)", "loai": "thuong"},
-  {"tinh": "da-nang", "goi": "*", "phuong": ["Đặc khu Hoàng Sa"], "ghi_chu": "Hoang Sa: bo qua (Thao 13/12)", "loai": "thuong"}
+  {"tinh": "da-nang", "goi": "*", "phuong": ["Đặc khu Hoàng Sa"], "ghi_chu": "Hoang Sa: bo qua (Thao 13/12)", "loai": "thuong"},
+  {"tinh": "ho-chi-minh", "goi": ["SKY AN TAM 7"], "phuong": ["Xã Bắc Tân Uyên", "Xã Thường Tân", "Xã Phú Giáo", "Xã Trừ Văn Thố", "Xã Bàu Bàng", "Xã Minh Thạnh", "Xã Long Hòa", "Xã Dầu Tiếng", "Xã Thanh An", "Xã An Long", "Xã Phước Thành", "Xã Phước Hòa"], "api": 230000, "ghi_chu": "An Tam 7 1 camera o Binh Duong cu giu 205k (Thao chot 26/12), fpt.vn 230k", "loai": "thuong"}
 ]
