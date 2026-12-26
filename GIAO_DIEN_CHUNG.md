@@ -14,7 +14,7 @@
 - GIỮ các nút nội bộ ở /dang-ky-online: Thao dùng.
 - Nút bấm và form (màu, cỡ, bo góc mỗi nơi một kiểu): sửa riêng, để sau.
 - Bỏ "10.000+ khách hàng" ở mọi nơi.
-- WiFi 7 không còn tặng Box: đã bỏ SpeedX2 PRO ở /fpt-doanh-nghiep (cop225, cop226, cop228, schema). /bang-gia-fpt (bảng gốc) còn SpeedX2 PRO, SpeedX10 PRO ghi tặng Box → chờ Thao.
+- WiFi 7 không còn tặng Box: đã bỏ SpeedX2 PRO ở /fpt-doanh-nghiep (cop225–cop228 gồm form chọn gói, schema). /bang-gia-fpt (bảng gốc) còn SpeedX2 PRO, SpeedX10 PRO ghi tặng Box → chờ Thao.
 - /ngoai-hang-anh là trang cũ → 301 về /lap-dat-fpt-play.
 - Ảnh nhà khách ở /dang-ky-lap-mang-fpt: che địa chỉ → thay bằng `/Files/224/ky-thuat-vien-fpt-lap-dat-tai-nha.jpg`.
 
@@ -23,7 +23,12 @@
 - /lap-dat-fpt-play: banner "Ra mắt 01/4" → `/Files/224/banner-combo-internet-truyen-hinh-modem-wifi.jpg`. Đổi ảnh khối mẫu Light không cần bấm: POST `/Home/EditAdsModelByID` {ID: data-id của ảnh, data: "Files/224/x.jpg", dataName: "img"} rồi `/Light1Ads/HandleClearCacheByUrls` {savingIDs: "adsID-<ID>", pageUrl}. Ảnh thứ 2 còn ghi "FPT An Tâm từ 195K" → chờ Thao.
 - 34 tỉnh + /lap-mang-fpt: nút Nhận tư vấn đủ chữ trên điện thoại, thẻ WiFi 7 hiện hết quyền lợi, khoảng cách tên khu vực.
 - /tin-tuc: ảnh bìa hiện trọn, không cắt chữ.
+- Dán xong 56 trang (34 tỉnh, 19 chân trang…), dò lại 384 trang trong sitemap: đủ menu, chân trang, phông mới, 0 lỗi (trừ /fcitizen dùng menu riêng).
 - 301 thêm 22 dòng: link chết trong bài cũ, /search + /all → /tim-kiem, trang bảo mật cũ → /chinh-sach-bao-mat.
+
+## Chờ Thao trả lời (26/12)
+- Xoá hẳn 4 ảnh gốc còn thông tin cá nhân trong kho Light? Ảnh thứ 2 ở /lap-dat-fpt-play ("FPT An Tâm từ 195K")? SpeedX2 PRO, SpeedX10 PRO ở /bang-gia-fpt?
+- Câu dưới form "không chia sẻ cho bên thứ ba" lệch với trang bảo mật (có nêu FPT Telecom, Google) → sửa cùng đợt nút + form.
 
 ## Còn lại
 - Nút + form (đợt sau). Trang so sánh gói, đánh giá khách thật, trang 404 riêng (Light phải mở), cỡ chữ điện thoại (Light thu nhỏ mọi trang còn 88%, trừ trang chủ).
