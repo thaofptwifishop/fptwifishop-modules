@@ -11,7 +11,7 @@ Thao trả lời ngắn cạnh số câu. Tỉnh nào khác mặc định thì g
 - Wi-Fi 7: giữ module, "Gọi báo giá". Sky An Tâm 7: "Gọi báo giá" (Thao chốt lại 10/12 dù /bang-gia-fpt đã có giá theo nhóm → dong-bo-gia báo lệch An Tâm thì bỏ qua, không --ghi).
 - Hạ tầng: phường/xã có trong bảng giá FPT = đã có hạ tầng, vẫn liên hệ khảo sát.
 - Chung cư: trả trước 6 tháng. CCCD địa chỉ cũ hay mới đều được.
-- Phí hoà mạng 300.000đ (Wi-Fi 7: 750.000đ); 0933 000 870 = "Hotline tư vấn"; khuyến mãi trả trước 12T tặng IQ4S hoặc Play 4 + Cloud, trả sau giảm 50K; modem AX3000CV2; chữ theo hướng SEO; schema + FAQ sinh xong dán luôn.
+- Phí hoà mạng 300.000đ (Wi-Fi 7: 750.000đ); 0933 000 870 = "Hotline tư vấn"; khuyến mãi trả trước 12T tặng IQ4S hoặc Play 4 + Cloud, trả sau giảm 50K (trừ F1, F2, F3); modem AX3000CV2; chữ theo hướng SEO; schema + FAQ sinh xong dán luôn.
 - Metatitle + mô tả: Claude điền vào form Sửa nếu ô đang trống (`metatitle`, `mo_ta` trong data). Thao chỉ up og:image (JPG 1200×630, ô Img).
 
 ## Quy trình 1 tỉnh (sau khi có phiếu)

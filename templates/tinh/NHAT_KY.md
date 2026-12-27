@@ -60,3 +60,4 @@
 
 - 22/12: popup Gọi/Zalo ở 51 trang không nhận số hotline 0933 000 870 (báo "Đây là số hotline FPT, bạn nhập số của mình nhé", khoá nút gửi). Bản gốc: `modules/lap-mang-fpt-ho-chi-minh/popup-goi_copN.html`, `popup-zalo_copN.html`.
 - 26/12 dán 11 trang (16 khối) + schema Cần Thơ, Vĩnh Long (Thao duyệt): 3 xã Đồng Nai N63→N6, Thạnh An Triple Giga F1 260.000đ, TP.HCM Combo SpeedX1 ở Bình Dương + Vũng Tàu cũ "Gọi báo giá", /lap-mang-fpt An Tâm Bình Dương 205.000đ (trước tự nhảy 230.000đ khi chọn phường), nơi khác "Gọi báo giá". Bản cũ: Mac `tam/kiem-26-12/web/`.
+- 27/12 bỏ dòng "Hoặc giảm 50K khi thanh toán trả sau" ở thẻ F1, F2, F3 (Sky, Meta): 34 trang tỉnh, bảng giá chung cop59, /lap-mang-fpt cop74, trang chủ cop283, 5 trang /dang-ky-lap-mang-fpt-<tỉnh cũ> (`backup/va-27-12-2026-tra-sau.json`). Luật nằm ở `build.py` (`km_the`) và `tools/build-bai.py`.
