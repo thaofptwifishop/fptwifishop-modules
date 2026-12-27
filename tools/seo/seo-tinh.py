@@ -129,7 +129,7 @@ body = ''.join([
     h3('Chi phí lắp mạng FPT ở {TINH} gồm những khoản nào?'),
     p('Lúc đăng ký chỉ có một khoản: <strong>phí hoà mạng 300.000đ</strong>. Công lắp đặt không tính phí, không đặt cọc. Modem WiFi 6 AX3000CV2 được trang bị kèm các gói internet gia đình; các gói F1, F2 có thêm thiết bị WiFi Mesh để phủ sóng nhà nhiều tầng.'),
     p('Cước hằng tháng là cước trả sau: tháng đầu chỉ tính theo số ngày thực tế đã dùng, từ tháng sau đóng tròn tháng theo gói đã chọn.'),
-    '<p class="smseo__text">Ưu đãi đang áp dụng: trả trước 12 tháng được tặng camera <a class="smseo__tlink ws1Link" href="/camera-fpt-iq4s">IQ4S</a> hoặc <a class="smseo__tlink ws1Link" href="/camera-fpt-play-4">Play 4</a> kèm Cloud 12 tháng, hoặc giảm 50K khi thanh toán trả sau. Ưu đãi theo chương trình từng thời điểm, gọi %s để xác nhận.</p>' % TEL,
+    '<p class="smseo__text">Ưu đãi đang áp dụng: trả trước 12 tháng được tặng camera <a class="smseo__tlink ws1Link" href="/camera-fpt-iq4s">IQ4S</a> hoặc <a class="smseo__tlink ws1Link" href="/camera-fpt-play-4">Play 4</a> kèm Cloud 12 tháng, hoặc giảm 50K khi thanh toán trả sau (trừ gói F1, F2, F3). Ưu đãi theo chương trình từng thời điểm, gọi %s để xác nhận.</p>' % TEL,
     h3('Lắp mạng FPT ở {TINH} bao lâu thì có mạng?'),
     p(S.get('thoi_gian', THOI_GIAN[LAP])),
     h3('Đăng ký mạng FPT ở {TINH} cần giấy tờ gì, gồm mấy bước?'),

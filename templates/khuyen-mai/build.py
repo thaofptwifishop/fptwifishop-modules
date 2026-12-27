@@ -26,7 +26,7 @@ on = '<p class="cop41-hero__deal ws1Des">Giảm 30% cước đến hết ' + DEN
     'Hoặc chọn ' + hl('tặng Camera AI + Cloud 12 tháng') + ' khi trả trước 12 tháng'])
 off = ul('cop41-hero-off', [
     hl('Tặng Camera AI + Cloud 12 tháng') + ' khi trả trước 12 tháng',
-    'Hoặc giảm ' + hl('50.000đ') + ' khi trả sau',
+    'Hoặc giảm ' + hl('50.000đ') + ' khi trả sau (trừ gói F1, F2, F3)',
     'Miễn phí modem WiFi&nbsp;6, không đặt cọc'])
 h = re.sub(r'<ul class="cop41-hero__list">.*?</ul>', lambda m: on + off, h, flags=re.S)
 h = one(h, '{{TAG}}', 'Ưu đãi đăng ký mới'); h = one(h, '{{H1}}', 'Khuyến Mãi Lắp Mạng FPT'); h = one(h, 'fas fa-wifi', 'fas fa-gift')
@@ -64,7 +64,7 @@ Q = [
  ('Khuyến mãi lắp mạng FPT giảm 30% áp dụng trong bao lâu?', 'Giảm 30%% cước tháng 12/2026 và tháng 1/2027 cho khách đăng ký mới gói Combo từ 01/12/2026 đến %s. Đăng ký tháng 1 được giảm cước tháng 1. Sau đó cước trở về giá gốc của gói.' % DENVN),
  ('Gói nào được giảm 30% cước?', 'Các gói Combo Giga V.VIP, Combo Sky V.VIP, Combo Sky F1 V.VIP và Combo Meta V.VIP. Nội thành Hà Nội và TP.HCM có giá và gói áp dụng riêng, quý khách gọi 0933 000 870 để kiểm tra theo địa chỉ.'),
  ('Có được vừa giảm 30% vừa tặng camera không?', 'Không. Quý khách chọn một trong hai: giảm 30% cước đến hết ' + DENVN + ', hoặc nhận Camera AI và Cloud 12 tháng khi trả trước 12 tháng.'),
- ('Chỉ lắp Internet, không lấy truyền hình thì có ưu đãi gì?', 'Trả trước 12 tháng được tặng 1 tháng cước và 01 Camera AI kèm Cloud 12 tháng. Nếu trả sau hằng tháng, quý khách được giảm 50.000đ.'),
+ ('Chỉ lắp Internet, không lấy truyền hình thì có ưu đãi gì?', 'Trả trước 12 tháng được tặng 1 tháng cước và 01 Camera AI kèm Cloud 12 tháng. Nếu trả sau hằng tháng, quý khách được giảm 50.000đ (gói F1, F2, F3 không có trả sau).'),
  ('Đăng ký mới cần đóng những khoản nào?', 'Phí hoà mạng 300.000đ. Miễn phí công lắp, modem WiFi 6 đi kèm gói, không đặt cọc.'),
  ('Tôi đang dùng mạng FPT thì có được ưu đãi không?', 'Khách đang dùng dịch vụ FPT vui lòng gọi tổng đài FPT 1900 6600 hoặc xem trên ứng dụng Hi FPT để biết ưu đãi dành cho thuê bao hiện tại.'),
 ]
