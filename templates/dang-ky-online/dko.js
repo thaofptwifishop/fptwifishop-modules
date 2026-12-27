@@ -364,7 +364,13 @@ __CHUNG__
           if (small) { el.classList.remove('dko__off--js'); el.style.zoom = ''; return; }
           var c = el.querySelectorAll('.dko__col'), g = el.querySelectorAll('.dko__gift');
           el.classList.add(own ? 'dko__sheet--js-own' : 'dko__sheet--js-shot');
-          if (!own) { return; }
+          if (!own) {
+            g.forEach(function (x, i) {
+              if (x.querySelector('.dko__gift-pic')) { x.classList.add('dko__gift--js-pic'); }
+              if (x.querySelector('.dko__perks') || (i === g.length - 2 && i % 2 === 0)) { x.classList.add('dko__gift--js-wide'); }
+            });
+            return;
+          }
           if (c.length === 4) { [0, 1].forEach(function (i) { while (c[i + 2].firstChild) { c[i].appendChild(c[i + 2].firstChild); } }); }
           g.forEach(function (x) { x.style.width = 'calc(' + (100 / g.length).toFixed(3) + '% - 1.2rem)'; });
           var ul = el.querySelector('.dko__facts'), l2 = ul.cloneNode(false), low = function (x) { return x.lastElementChild.getBoundingClientRect().bottom; };

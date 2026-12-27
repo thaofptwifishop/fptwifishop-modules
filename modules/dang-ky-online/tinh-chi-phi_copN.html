@@ -83,7 +83,6 @@
 .w1-freecustom-copN .dko__msg{margin:0 0 1rem;color:#15803d;font-size:1.5rem;font-weight:700;line-height:1.5;text-align:center}
 .w1-freecustom-copN .dko__shot{display:block;width:100%;max-width:60rem;height:auto;margin:1rem auto 0;border:.1rem solid #e3e6ee;opacity:1}
 .w1-freecustom-copN .dko__sheet{padding:2.4rem;border-radius:1.6rem;background:#fff;box-shadow:0 .6rem 1.8rem rgba(30,50,120,.08);box-sizing:border-box}
-.w1-freecustom-copN .dko__sheet--js-shot{width:76rem;border-radius:0;box-shadow:none}
 .w1-freecustom-copN .dko__hero{display:flex;align-items:center}
 .w1-freecustom-copN .dko__hero-pic{width:20rem;min-width:20rem;margin:0 2rem 0 0;border-radius:1rem;overflow:hidden}
 .w1-freecustom-copN .dko__hero-img{display:block;width:100%;height:auto;opacity:1}
@@ -226,6 +225,35 @@
 .w1-freecustom-copN .dko__qr{width:9.6rem;min-width:9.6rem;margin-right:1.2rem}
 }
 .w1-freecustom-copN .dko__off--js{display:none}
+.w1-freecustom-copN .dko__sheet--js-shot{width:60rem;padding:1.6rem 2rem;border-radius:0;box-shadow:none}
+.w1-freecustom-copN .dko__sheet--js-shot .dko__hero{flex-wrap:wrap}
+.w1-freecustom-copN .dko__sheet--js-shot .dko__hero-pic{width:15rem;min-width:15rem;margin:0 1.4rem 0 0}
+.w1-freecustom-copN .dko__sheet--js-shot .dko__hero-info{width:calc(100% - 16.4rem)}
+.w1-freecustom-copN .dko__sheet--js-shot .dko__hero-info:first-child{width:100%}
+.w1-freecustom-copN .dko__sheet--js-shot .dko__name{font-size:2.4rem;line-height:1.25}
+.w1-freecustom-copN .dko__sheet--js-shot .dko__place{margin-top:.2rem;font-size:1.6rem;line-height:1.35}
+.w1-freecustom-copN .dko__sheet--js-shot .dko__big{position:relative;width:100%;margin:1rem 0 0;padding:.9rem 1.8rem;text-align:left}
+.w1-freecustom-copN .dko__sheet--js-shot .dko__big-key{font-size:1.8rem;line-height:1.3}
+.w1-freecustom-copN .dko__sheet--js-shot .dko__big-val{position:absolute;top:.8rem;right:1.8rem;font-size:4.4rem;line-height:5.2rem}
+.w1-freecustom-copN .dko__sheet--js-shot .dko__big-sub{font-size:1.8rem;line-height:1.3}
+.w1-freecustom-copN .dko__sheet--js-shot .dko__h{margin:1rem 0 .2rem;font-size:2rem;line-height:1.3}
+.w1-freecustom-copN .dko__sheet--js-shot .dko__h--gift{margin-bottom:.6rem}
+.w1-freecustom-copN .dko__sheet--js-shot .dko__gifts{margin:0 -.4rem}
+.w1-freecustom-copN .dko__sheet--js-shot .dko__gift{position:relative;width:calc(50% - .8rem);margin:0 .4rem .7rem;padding:.7rem .8rem;line-height:1.3;text-align:left}
+.w1-freecustom-copN .dko__sheet--js-shot .dko__gift--js-pic{min-height:7.4rem;padding-left:8.8rem}
+.w1-freecustom-copN .dko__sheet--js-shot .dko__gift-pic{position:absolute;top:.6rem;left:.8rem;width:7.2rem;height:6rem;margin:0}
+.w1-freecustom-copN .dko__sheet--js-shot .dko__gift-img{max-height:6rem}
+.w1-freecustom-copN .dko__sheet--js-shot .dko__gift-name{font-size:1.7rem;line-height:1.3}
+.w1-freecustom-copN .dko__sheet--js-shot .dko__gift-desc{font-size:1.6rem;line-height:1.3}
+.w1-freecustom-copN .dko__sheet--js-shot .dko__gift--js-wide{width:calc(100% - .8rem)}
+.w1-freecustom-copN .dko__sheet--js-shot .dko__perks{display:flex;flex-wrap:wrap;margin:0}
+.w1-freecustom-copN .dko__sheet--js-shot .dko__perk{width:50%;margin:.1rem 0;padding-right:1rem;font-size:1.65rem;line-height:1.35;box-sizing:border-box}
+.w1-freecustom-copN .dko__sheet--js-shot .dko__col{width:100%}
+.w1-freecustom-copN .dko__sheet--js-shot .dko__row{padding:.45rem 0;font-size:1.75rem;line-height:1.35}
+.w1-freecustom-copN .dko__sheet--js-shot .dko__row--total{padding:.5rem 0;font-size:2.2rem}
+.w1-freecustom-copN .dko__sheet--js-shot .dko__pay{padding:.45rem 0;font-size:1.7rem;line-height:1.35}
+.w1-freecustom-copN .dko__sheet--js-shot .dko__fact{width:100%;margin-bottom:.2rem;font-size:1.6rem;line-height:1.35}
+.w1-freecustom-copN .dko__sheet--js-shot .dko__foot{margin-top:.6rem;padding:.7rem;font-size:1.7rem;line-height:1.35}
 </style>
 <div class="dko"><div class="dko__container ws1DefaultWidth">
 <h1 class="dko__title ws1Name">Đăng ký lắp mạng FPT online</h1>
@@ -690,7 +718,13 @@
           if (small) { el.classList.remove('dko__off--js'); el.style.zoom = ''; return; }
           var c = el.querySelectorAll('.dko__col'), g = el.querySelectorAll('.dko__gift');
           el.classList.add(own ? 'dko__sheet--js-own' : 'dko__sheet--js-shot');
-          if (!own) { return; }
+          if (!own) {
+            g.forEach(function (x, i) {
+              if (x.querySelector('.dko__gift-pic')) { x.classList.add('dko__gift--js-pic'); }
+              if (x.querySelector('.dko__perks') || (i === g.length - 2 && i % 2 === 0)) { x.classList.add('dko__gift--js-wide'); }
+            });
+            return;
+          }
           if (c.length === 4) { [0, 1].forEach(function (i) { while (c[i + 2].firstChild) { c[i].appendChild(c[i + 2].firstChild); } }); }
           g.forEach(function (x) { x.style.width = 'calc(' + (100 / g.length).toFixed(3) + '% - 1.2rem)'; });
           var ul = el.querySelector('.dko__facts'), l2 = ul.cloneNode(false), low = function (x) { return x.lastElementChild.getBoundingClientRect().bottom; };

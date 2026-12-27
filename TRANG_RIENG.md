@@ -79,6 +79,7 @@ Chỉ mở đúng mục của trang đang làm (tìm theo tên trang). Id, cop, 
 - Trang id 96569, module cop1175 (data-id 1215230); đã gán menu cop1155 + footer cop290. Danh sách gán cũ: localStorage `__shareBak_<adsID>_22_12`.
 - `__dang` báo live:false ở trang này là báo giả (Light gộp khoảng trắng + trình sửa lưu kèm phần JS đã vẽ), so code đã khớp.
 - ✅ 22/12 Thao gửi thử form: mail + Telegram về đủ.
+- 27/12: ảnh "Lưu thành ảnh gửi khách" (bản tính chi phí) đổi khổ 760 → 600px, chữ to hơn ~40% khi xem trên điện thoại (Thao báo chữ bé); thẻ quà xếp ngang, giữ tỉ lệ ≤ ~2,3 để mở Zalo vừa màn hình. CSS `dko__sheet--js-shot` trong `own.css`, chỉ áp dụng lúc chụp ảnh, trang không đổi.
 
 ### Link riêng từng CTV (phương án 22/12, Thao: chưa gấp, CHƯA làm)
 - `?ctv=<mã>&tinh=<slug>`; mã ghi đầu ô goicuoc ("CTV CT01 | …") nên mail/Telegram có sẵn; hiện "Mã giới thiệu" cạnh nút Gọi/Zalo; nhớ 30 ngày trên máy khách. Tên + SĐT CTV chỉ để ở Notion. `save()` hiện đã giữ nguyên tham số ctv khi đổi gói.
