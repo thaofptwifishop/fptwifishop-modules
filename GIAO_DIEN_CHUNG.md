@@ -22,10 +22,10 @@
 - Đổi form, popup, HeadCode hay Tag Manager xong: `python3 tools/thu-chuyen-doi.py` (và `--rong 1280`): gửi thử 30 form của web thật trên bản sao, không gửi gì ra ngoài, in ra chuyển đổi nào bắn. Chưa dán thì thêm `--chua-dan`.
 
 ## Đã làm 27/12: nút + form
-- 09:13 gắn thẻ `ftNut` vào HeadCode (bản trước đó: localStorage `__headcode_bak_20261227-091341`) → mọi trang và bài đổi cùng lúc. Trước đó web có ~255 kiểu nút, ~90 kiểu ô nhập.
+- 09:13 gắn thẻ `ftNut` vào HeadCode, 09:40 bản cuối (HeadCode trước khi có thẻ: localStorage `__headcode_bak_20261227-091341`) → mọi trang và bài đổi cùng lúc. Trước đó web có ~255 kiểu nút, ~90 kiểu ô nhập.
 - Chữ nút viết hoa → viết thường ở đầu trang + quy trình của 34 tỉnh, /khuyen-mai-lap-mang-fpt, và 8 trang chỉ có trên Light (`backup/va-27-12-2026.json`). Dòng "nguồn" trong mail form đổi theo: "Bấm Zalo: Nhắn Zalo".
 - Câu dưới form "Để lại số" (34 tỉnh, /lap-mang-fpt): bỏ "không chia sẻ cho bên thứ ba" vì lệch trang bảo mật → "Nhân viên FPT Telecom sẽ gọi lại… Xem chính sách bảo mật".
-- Đã gửi thử 30 form trước và sau: chuyển đổi giống hệt nhau, không phải cài lại.
+- Đã gửi thử 30 form trước và sau: chuyển đổi giống hệt nhau, không phải cài lại. Dò lại đủ 401 trang và bài trên web thật: trang nào cũng có thẻ, 0 lỗi bố cục mới, ~1.100 lỗi cũ (chữ mờ, nút nhỏ) hết.
 
 ## Thao đã chốt 26/12, đừng đề xuất lại
 - GIỮ các dòng chữ dưới chân trang (tên khối tính năng: popup, GA4…): bỏ đi thì không bật, cập nhật được tính năng phụ.
@@ -45,7 +45,7 @@
 
 ## Chờ Thao trả lời
 - Chuyển đổi nâng cao trong Tag Manager (có từ trước, không do đợt này): biến đọc số khách chỉ nhận ô tên `phone` (popup Gọi, popup Zalo, Bé AI, form cũ), chưa nhận ô `dienthoai` của các form còn lại; Google tự lấy email ở chân trang gắn vào mọi chuyển đổi. Sửa: thêm `dienthoai` vào biến, tắt tự nhận email.
-- Xoá hẳn 4 ảnh gốc còn thông tin cá nhân trong kho Light? Ảnh thứ 2 ở /lap-dat-fpt-play ("FPT An Tâm từ 195K")? SpeedX2 PRO, SpeedX10 PRO ở /bang-gia-fpt?
+- Xoá hẳn 4 ảnh gốc còn thông tin cá nhân trong kho Light? Ảnh thứ 2 ở /lap-dat-fpt-play ("FPT An Tâm từ 195K")? Ảnh form ở bài /huong-dan-chon-goi-cuoc-wifi-phu-hop-cho-gia-dinh ghi "tặng 01, 02 tháng cước, miễn phí lắp đặt"? SpeedX2 PRO, SpeedX10 PRO ở /bang-gia-fpt?
 
 ## Còn lại
 - Trang so sánh gói, đánh giá khách thật, trang 404 riêng (Light phải mở), cỡ chữ điện thoại (Light thu nhỏ mọi trang còn 88%, trừ trang chủ).
