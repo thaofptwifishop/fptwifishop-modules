@@ -36,7 +36,7 @@ Không muốn thấy kiểu quảng cáo này, bạn tắt ở một trong hai n
 Fptwifishop.vn không bán, không cho thuê thông tin của bạn. Thông tin chỉ được chuyển cho:
 - FPT Telecom, để làm hợp đồng, lắp đặt và chăm sóc khách hàng.
 - Bên cung cấp các công cụ đo lường ở trên, trong phạm vi công cụ đó tự ghi lại.
-- Google, khi dùng danh sách khách hàng để chọn người xem quảng cáo. Số điện thoại, email được mã hoá trước khi gửi và chỉ dùng để đối chiếu.
+- Google, khi đo lượt đăng ký từ quảng cáo và dùng danh sách khách hàng để chọn người xem quảng cáo. Số điện thoại, email được mã hoá trước khi gửi và chỉ dùng để đối chiếu.
 - Cơ quan nhà nước, khi có yêu cầu đúng quy định pháp luật.
 ## Lưu giữ và bảo vệ thông tin
 - Thông tin được giữ trong thời gian tư vấn và sử dụng dịch vụ, lâu hơn nếu pháp luật yêu cầu.
