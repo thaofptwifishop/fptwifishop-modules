@@ -19,7 +19,13 @@
 
 ## Chuyển đổi: đổi nút, form thì giữ nguyên các tên này
 - Tag Manager bắt theo: trang `/thank-you` (link của nút gửi), sự kiện `call_popup_submit`, `zalo_popup_submit`, `bai_submit`, class `ws1GeneralFormSendBtn`, ô `data-formname="phone"`. Không bắt theo chữ hay màu của nút.
-- Đổi form, popup, HeadCode hay Tag Manager xong: `python3 tools/thu-chuyen-doi.py` (và `--rong 1280`): gửi thử 29 form của web thật trên bản sao, không gửi gì ra ngoài, in ra chuyển đổi nào bắn. Chưa dán thì thêm `--chua-dan`.
+- Đổi form, popup, HeadCode hay Tag Manager xong: `python3 tools/thu-chuyen-doi.py` (và `--rong 1280`): gửi thử 30 form của web thật trên bản sao, không gửi gì ra ngoài, in ra chuyển đổi nào bắn. Chưa dán thì thêm `--chua-dan`.
+
+## Đã làm 27/12: nút + form
+- 09:13 gắn thẻ `ftNut` vào HeadCode (bản trước đó: localStorage `__headcode_bak_20261227-091341`) → mọi trang và bài đổi cùng lúc. Trước đó web có ~255 kiểu nút, ~90 kiểu ô nhập.
+- Chữ nút viết hoa → viết thường ở đầu trang + quy trình của 34 tỉnh, /khuyen-mai-lap-mang-fpt, và 8 trang chỉ có trên Light (`backup/va-27-12-2026.json`). Dòng "nguồn" trong mail form đổi theo: "Bấm Zalo: Nhắn Zalo".
+- Câu dưới form "Để lại số" (34 tỉnh, /lap-mang-fpt): bỏ "không chia sẻ cho bên thứ ba" vì lệch trang bảo mật → "Nhân viên FPT Telecom sẽ gọi lại… Xem chính sách bảo mật".
+- Đã gửi thử 30 form trước và sau: chuyển đổi giống hệt nhau, không phải cài lại.
 
 ## Thao đã chốt 26/12, đừng đề xuất lại
 - GIỮ các dòng chữ dưới chân trang (tên khối tính năng: popup, GA4…): bỏ đi thì không bật, cập nhật được tính năng phụ.
@@ -37,7 +43,8 @@
 - Dán xong 56 trang (34 tỉnh, 19 chân trang…), dò lại 384 trang trong sitemap: đủ menu, chân trang, phông mới, 0 lỗi (trừ /fcitizen dùng menu riêng).
 - 301 thêm 22 dòng: link chết trong bài cũ, /search + /all → /tim-kiem, trang bảo mật cũ → /chinh-sach-bao-mat.
 
-## Chờ Thao trả lời (26/12)
+## Chờ Thao trả lời
+- Chuyển đổi nâng cao trong Tag Manager (có từ trước, không do đợt này): biến đọc số khách chỉ nhận ô tên `phone` (popup Gọi, popup Zalo, Bé AI, form cũ), chưa nhận ô `dienthoai` của các form còn lại; Google tự lấy email ở chân trang gắn vào mọi chuyển đổi. Sửa: thêm `dienthoai` vào biến, tắt tự nhận email.
 - Xoá hẳn 4 ảnh gốc còn thông tin cá nhân trong kho Light? Ảnh thứ 2 ở /lap-dat-fpt-play ("FPT An Tâm từ 195K")? SpeedX2 PRO, SpeedX10 PRO ở /bang-gia-fpt?
 
 ## Còn lại

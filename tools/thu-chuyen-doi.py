@@ -47,6 +47,7 @@ T = [
     ('khuyen mai, form', 'khuyen-mai-lap-mang-fpt', '', '.tch-form__card', 'FORM', {}),
     ('goi ca nhan, form trong trang', 'internet-wifi-ca-nhan', '', '.w76-ctaregister-2', 'FORM', {}),
     ('goi ca nhan, popup bang gia', 'internet-wifi-ca-nhan', '.lmt__btn-reg', '.lmt__pbox', 'FORM', {}),
+    ('bai tin, form mau cu', 'huong-dan-chon-goi-cuoc-wifi-phu-hop-cho-gia-dinh', '', '.w31-ctaregister-1', 'FORM', {'input[placeholder="Họ và tên"]': 'Nguyen Van A'}),
     ('cong tac vien (khong tinh chuyen doi)', 'cong-tac-vien', '', '.ctv-form', '', {'.ctv-form-name': 'Nguyen Van A'}),
 ]
 TRA = {'InsertIntoFormDataJS': '"Ok"', 'ValidateDesktopMouseMoveDis': '"d"', 'ValidateDesktopMouseMove': '"m"', 'GetCheckLoginJS': '"Failed"', 'GetConVersionSetJS': '{"id":0,"conversionSet":"tel;zalo","bot":3,"accessNoRead":2,"timeRead":17,"timeCount":1,"type":"GoogleAds"}'}
@@ -90,7 +91,7 @@ def mot(p, rong, t, them, nhan):
             return route.abort()
         if q.resource_type == 'document' and them:
             x = route.fetch()
-            return route.fulfill(response=x, body=re.sub(r'(<style id="ftPhong">.*?</style>)', lambda m: m.group(1) + them, x.text(), count=1, flags=re.S))
+            return route.fulfill(response=x, body=re.sub(r'(<style id="ftPhong">.*?</style>)', lambda m: m.group(1) + them, re.sub(r'<style id="ftNut">[^<]*</style>', '', x.text()), count=1, flags=re.S))
         return route.continue_()
     c.route('**/*', tuyen)
     g = c.new_page()

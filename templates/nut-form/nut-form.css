@@ -58,6 +58,14 @@
 .w76-ctaregister-2 .ws1PopupClose i { font-size: 2.2rem; color: #475467 }
 .light-main:has(.ws1PopUpApply) .cop0-float { display: none }
 
+/* form mẫu cũ của Light trên nền cam: 1 bài tin (w31), /lap-wifi-binh-duong (w60) */
+.w31-ctaregister-1__items__contact__form__input__text, .w31-ctaregister-1__items__contact__form__item__dropdown__label { @vien; background: #fff; color: #1f2a44; font-family: Poppins, Arial, sans-serif; font-size: 1.6rem }
+input.w31-ctaregister-1__items__contact__form__input__text { height: 4.8rem }
+.w31-ctaregister-1__items__contact__form__input__text::placeholder { color: #667085; opacity: 1 }
+.w31-ctaregister-1__items__contact__form__input__icon { color: #c2410c }
+.w31-ctaregister-1__items__contact__form__item__dropdown__label__name, .w31-ctaregister-1__items__contact__form__item__dropdown__label__icon { color: #1f2a44; font-size: 1.6rem; line-height: 2rem }
+.w60-ctaregister-4__main__first__items__item__input { border-radius: .8rem }
+
 /* ---- 3. chọn nơi ở, thẻ chọn, link nhảy ---- */
 %chon% { border: .1rem solid #cfd5e3; background: #fff; color: #1f2a44 }
 %chon_bat% { border-color: #c2410c; background: #c2410c; color: #fff }
