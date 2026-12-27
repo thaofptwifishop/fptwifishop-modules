@@ -250,7 +250,7 @@ __CHUNG__
     show(q(root, '.dko__tabs'), false); show(q(root, '.dko__main'), false); show(q(root, '.dko__desc'), false); show(box, true);
     q(root, '.dko__title').textContent = own ? 'Thông tin gói cước đã đăng ký' : m.title;
     document.title = own ? 'Thông tin gói cước ' + m.name : 'Chi tiết chi phí ' + m.name + ' FPT';
-    html(box, '<div class="dko__acts' + (own ? ' dko__acts--own' : '') + '" data-html2canvas-ignore><button type="button" class="dko__act dko__act--save">Lưu thành ảnh gửi khách</button>' + (own ? '<button type="button" class="dko__act dko__act--mini">Lưu ảnh rút gọn</button><button type="button" class="dko__act dko-own-copy">Copy tin nhắn</button><button type="button" class="dko__act dko-own-edit">Sửa thông tin</button>' : '') + '<a class="dko__act" href="' + esc(link(root, st, false)) + '">' + (own ? 'Làm khách khác' : 'Đăng ký hoặc đổi gói') + '</a></div><p class="dko__msg" role="status" data-html2canvas-ignore></p>'
+    html(box, '<div class="dko__acts' + (own ? ' dko__acts--own' : '') + '" data-html2canvas-ignore><button type="button" class="dko__act dko__act--save">Lưu thành ảnh gửi khách</button>' + (own ? '<button type="button" class="dko__act dko__act--two">Lưu 2 ảnh dễ đọc</button><button type="button" class="dko__act dko__act--mini">Lưu ảnh rút gọn</button><button type="button" class="dko__act dko-own-copy">Copy tin nhắn</button><button type="button" class="dko__act dko-own-edit">Sửa thông tin</button>' : '') + '<a class="dko__act" href="' + esc(link(root, st, false)) + '">' + (own ? 'Làm khách khác' : 'Đăng ký hoặc đổi gói') + '</a></div><p class="dko__msg" role="status" data-html2canvas-ignore></p>'
       + '<div class="dko__sheet">' + (own ? refer() : '') + '<div class="dko__hero">' + (m.img ? '<figure class="dko__hero-pic"><img class="dko__hero-img" src="' + m.img + '" alt="' + esc(m.name) + ' FPT"></figure>' : '')
       + '<div class="dko__hero-info"><h2 class="dko__name">' + esc(m.name) + '</h2>' + m.lines.map(function (t) { return '<p class="dko__place">' + esc(t) + '</p>'; }).join('') + '</div>'
       + (m.pays ? '<div class="dko__big"><span class="dko__big-key">' + (own ? m.own[0] : 'Đóng khi lắp xong') + '</span><span class="dko__big-val">' + (own ? m.own[1] : fmt(m.total)) + '</span><span class="dko__big-sub">' + (own ? m.own[2] : m.sub) + '</span></div>' : '') + '</div>'
@@ -354,20 +354,45 @@ __CHUNG__
       document.head.appendChild(s);
     }).then(function () { return window.html2canvas; }, function () { return loadShot(i + 1); });
   }
-  function shot(root, own, small) {
+  function split(el, part, cam) {
+    var all = function (s) { return [].slice.call(el.querySelectorAll(s)); }, cut = function (l) { l.forEach(function (x) { x.remove(); }); }, perk = function (x) { return !!x.querySelector('.dko__perks'); }, sale = function (x) { return x.textContent.indexOf('✓Ưu đãi giảm') === 0; };
+    var cols = all('.dko__cols'), facts = all('.dko__fact'), foot = el.querySelector('.dko__foot'), hs = cols[1].querySelectorAll('.dko__h');
+    if (part === 1) {
+      cut(all('.dko__refer, .dko__h--gift, .dko__gifts'));
+      facts = facts.filter(sale);
+      if (facts.length) { var ul = el.querySelector('.dko__facts').cloneNode(false); facts.forEach(function (x) { ul.appendChild(x); }); el.insertBefore(ul, foot); }
+      cols[1].remove();
+      return;
+    }
+    el.querySelector('.dko__name').textContent = 'Bảo trì, bảo hành thiết bị';
+    cut(all('.dko__hero-pic, .dko__big, .dko__place')); cut(all('.dko__who-item').slice(2)); cut(all('.dko__gift').filter(perk)); cut(facts.filter(sale));
+    cols[0].remove();
+    el.querySelector('.dko__h--gift').textContent = 'Thiết bị của anh/chị';
+    hs[1].textContent = 'Bảo hành và lưu ý';
+    var list = el.querySelector('.dko__facts'), add = function (s) { var li = list.lastElementChild.cloneNode(true); li.querySelector('.dko__fact-text').textContent = s; list.insertBefore(li, list.firstChild); };
+    all('.dko__fact').forEach(function (x) { if (/^✓(Thiết bị Wi-Fi do FPT|Camera bảo hành|Chuyển nhà)/.test(x.textContent)) { x.remove(); } });
+    if (/Camera/.test(el.querySelector('.dko__gifts').textContent)) { add('Camera lỗi phần cứng được đổi 1 đổi 1 trong 24 tháng, khi còn duy trì Gói An Tâm.'); }
+    if (!cam) { add('Bảo trì tại nhà không thu phí. Thiết bị Wi-Fi do FPT cho mượn, lỗi được đổi miễn phí, trả lại khi ngừng dùng.'); }
+    el.insertBefore(cols[1], el.querySelector('.dko__h--gift'));
+    el.insertBefore(cols[1].querySelectorAll('.dko__col')[1], foot);
+    el.insertBefore(el.querySelector('.dko__refer'), foot);
+  }
+  function shot(root, own, small, part, cam) {
     var sheet = q(root, small ? '.dko__mini' : '.dko__sheet');
     return loadShot(0).then(function (h2c) {
       return h2c(sheet, {
-        scale: 2, backgroundColor: '#ffffff', logging: false, useCORS: true, windowWidth: own ? 1200 : 800, scrollX: 0, scrollY: 0,
+        scale: 2, backgroundColor: '#ffffff', logging: false, useCORS: true, windowWidth: own && !part ? 1200 : 800, scrollX: 0, scrollY: 0,
         ignoreElements: function (e) { return e.tagName === 'IFRAME' || e.tagName === 'VIDEO' || (e.tagName === 'SECTION' && !e.contains(sheet)); },
         onclone: function (doc, el) {
           if (small) { el.classList.remove('dko__off--js'); el.style.zoom = ''; return; }
-          var c = el.querySelectorAll('.dko__col'), g = el.querySelectorAll('.dko__gift');
-          el.classList.add(own ? 'dko__sheet--js-own' : 'dko__sheet--js-shot');
-          if (!own) {
+          if (part) { split(el, part, cam); el.classList.add('dko__sheet--js-two'); }
+          var c = el.querySelectorAll('.dko__col'), g = el.querySelectorAll('.dko__gift'), nar = !own || part;
+          el.classList.add(nar ? 'dko__sheet--js-shot' : 'dko__sheet--js-own');
+          if (nar) {
+            var last = g.length - (g.length && g[g.length - 1].querySelector('.dko__perks') ? 2 : 1);
             g.forEach(function (x, i) {
               if (x.querySelector('.dko__gift-pic')) { x.classList.add('dko__gift--js-pic'); }
-              if (x.querySelector('.dko__perks') || (i === g.length - 2 && i % 2 === 0)) { x.classList.add('dko__gift--js-wide'); }
+              if (x.querySelector('.dko__perks') || (i === last && i % 2 === 0)) { x.classList.add('dko__gift--js-wide'); }
             });
             return;
           }
@@ -380,36 +405,38 @@ __CHUNG__
       });
     }).then(function (c) { return new Promise(function (ok, no) { c.toBlob(function (b) { if (b) { ok(b); } else { no(new Error('blob')); } }, 'image/jpeg', 0.93); }); });
   }
-  function shareShot(f, b, say) {
-    return navigator.share({ files: [f] }).then(function () { say('Đã xong.'); }, function (e) {
+  function shareShot(l, b, say) {
+    return navigator.share({ files: l }).then(function () { say('Đã xong.'); }, function (e) {
       if (e && e.name === 'AbortError') { say(''); return; }
       b.textContent = 'Bấm lần nữa để lưu ảnh'; say('Ảnh đã sẵn sàng, anh/chị bấm lại nút để lưu hoặc gửi.');
     });
   }
   function saveShot(root, st, b) {
-    var say = function (t) { q(root, '.dko__msg').textContent = t; }, small = b.classList.contains('dko__act--mini'), name = small && !st.kc ? 'Lưu ảnh rút gọn' : 'Lưu thành ảnh gửi khách', ua = navigator.userAgent;
-    var ios = /iPhone|iPad|iPod/i.test(ua) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1), had = ready.get(b);
+    var say = function (t) { q(root, '.dko__msg').textContent = t; }, small = b.classList.contains('dko__act--mini'), two = b.classList.contains('dko__act--two'), name = two ? 'Lưu 2 ảnh dễ đọc' : small && !st.kc ? 'Lưu ảnh rút gọn' : 'Lưu thành ảnh gửi khách', ua = navigator.userAgent;
+    var ios = /iPhone|iPad|iPod/i.test(ua) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1), had = ready.get(b), cam = st.d === 'cam';
     b.textContent = name;
     if (had) { shareShot(had, b, say); return; }
     b.disabled = true; b.textContent = 'Đang tạo ảnh...'; say('');
-    shot(root, !!st.own, small).then(function (blob) {
-      var full = st.kc ? 'khach-cu-' + slug(st.kc.code) + '.jpg' : st.own ? 'goi-cuoc-' + slug(st.own.code) + (small ? '-rut-gon' : '') + '.jpg' : 'chi-phi-' + (st.d === 'cam' ? 'camera' : slug(st.ma)) + '-' + (st.ws || prov(st)[0]) + '.jpg', f = null, u;
+    var one = function (p) { return shot(root, !!st.own, small, p, cam); };
+    (two ? one(1).then(function (x) { return one(2).then(function (y) { return [x, y]; }); }) : one(0).then(function (x) { return [x]; })).then(function (l) {
+      var base = st.kc ? 'khach-cu-' + slug(st.kc.code) : st.own ? 'goi-cuoc-' + slug(st.own.code) + (small ? '-rut-gon' : '') : 'chi-phi-' + (cam ? 'camera' : slug(st.ma)) + '-' + (st.ws || prov(st)[0]), f = null, urls;
+      var names = two ? [base + '-1-cuoc.jpg', base + '-2-bao-tri.jpg'] : [base + '.jpg'];
       b.textContent = name;
       if (ios) {
-        try { f = new File([blob], full, { type: blob.type }); if (!navigator.canShare || !navigator.canShare({ files: [f] })) { f = null; } } catch (e) { f = null; }
+        try { f = l.map(function (x, i) { return new File([x], names[i], { type: x.type }); }); if (!navigator.canShare || !navigator.canShare({ files: f })) { f = null; } } catch (e) { f = null; }
         if (f) { ready.set(b, f); return shareShot(f, b, say); }
       }
-      u = URL.createObjectURL(blob);
+      urls = l.map(function (x) { return URL.createObjectURL(x); });
       if (ios || /Zalo|FBAN|FBAV|FB_IAB|Instagram/i.test(ua)) {
-        var i = document.createElement('img'), m = q(root, '.dko__msg');
-        i.className = 'dko__shot'; i.alt = 'Ảnh chi tiết chi phí'; i.src = u;
-        say('Nhấn giữ vào ảnh bên dưới để lưu.'); m.appendChild(i);
+        say('Nhấn giữ vào ' + (two ? 'từng ảnh' : 'ảnh') + ' bên dưới để lưu.');
+        urls.forEach(function (u) { var i = document.createElement('img'); i.className = 'dko__shot'; i.alt = 'Ảnh chi tiết gói cước'; i.src = u; q(root, '.dko__msg').appendChild(i); });
         return null;
       }
-      var a = document.createElement('a');
-      a.href = u; a.download = full; document.body.appendChild(a); a.click(); a.remove();
-      setTimeout(function () { URL.revokeObjectURL(u); }, 60000);
-      say('Đã lưu ảnh ' + full + ' vào mục Tải về.');
+      urls.forEach(function (u, i) {
+        setTimeout(function () { var a = document.createElement('a'); a.href = u; a.download = names[i]; document.body.appendChild(a); a.click(); a.remove(); }, i * 600);
+        setTimeout(function () { URL.revokeObjectURL(u); }, 60000);
+      });
+      say('Đã lưu ' + (two ? '2 ảnh ' : 'ảnh ') + names.join(' và ') + ' vào mục Tải về.');
       return null;
     }).catch(function () { b.textContent = name; say('Chưa tạo được ảnh. Anh/chị kiểm tra mạng rồi bấm lại.'); }).then(function () { b.disabled = false; });
   }
@@ -562,7 +589,7 @@ __CHUNG__
     dt.value = st.date;
     var click = function (e) {
       var t = e.target, b = t.closest('button'), w = t.closest('.dko__ward');
-      if (b && (b.classList.contains('dko__act--save') || b.classList.contains('dko__act--mini'))) { saveShot(root, st, b); return; }
+      if (b && (b.classList.contains('dko__act--save') || b.classList.contains('dko__act--mini') || b.classList.contains('dko__act--two'))) { saveShot(root, st, b); return; }
       if (t.closest('.dko__own-btn, .dko-own-edit')) { if (!isEdit(root)) { popOpen(root, st, !!t.closest('.dko-old-btn') || (!!st.kc && !!t.closest('.dko-own-edit'))); } return; }
       if (t.closest('.dko-old-new')) { ['.dko-own-name', '.dko-own-code', '.dko-own-phone', '.dko-old-fee'].forEach(function (c) { q(root, c).value = ''; }); q(root, '.dko-old-due').value = 'Trước ngày 12 hằng tháng'; popOpen(root, st, true); return; }
       if (t.classList.contains('dko__pop') || t.closest('.dko__pop-close')) { popShut(root); return; }

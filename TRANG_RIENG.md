@@ -80,6 +80,7 @@ Chỉ mở đúng mục của trang đang làm (tìm theo tên trang). Id, cop, 
 - `__dang` báo live:false ở trang này là báo giả (Light gộp khoảng trắng + trình sửa lưu kèm phần JS đã vẽ), so code đã khớp.
 - ✅ 22/12 Thao gửi thử form: mail + Telegram về đủ.
 - 27/12: ảnh "Lưu thành ảnh gửi khách" (bản tính chi phí) đổi khổ 760 → 600px, chữ to hơn ~40% khi xem trên điện thoại (Thao báo chữ bé); thẻ quà xếp ngang, giữ tỉ lệ ≤ ~2,3 để mở Zalo vừa màn hình. CSS `dko__sheet--js-shot` trong `own.css`, chỉ áp dụng lúc chụp ảnh, trang không đổi.
+- 27/12: bản "Đã đăng ký kéo xong" thêm nút "Lưu 2 ảnh dễ đọc" (Thao): ảnh 1 gói cước + lịch đóng tiền, ảnh 2 bảo trì, bảo hành, thiết bị, quà giới thiệu; giữ nguyên ảnh đầy đủ + rút gọn. Code: `split` (chia lúc chụp, trong `onclone`), CSS `dko__sheet--js-two`; iPhone chia sẻ cả 2 ảnh 1 lần.
 
 ### Link riêng từng CTV (phương án 22/12, Thao: chưa gấp, CHƯA làm)
 - `?ctv=<mã>&tinh=<slug>`; mã ghi đầu ô goicuoc ("CTV CT01 | …") nên mail/Telegram có sẵn; hiện "Mã giới thiệu" cạnh nút Gọi/Zalo; nhớ 30 ngày trên máy khách. Tên + SĐT CTV chỉ để ở Notion. `save()` hiện đã giữ nguyên tham số ctv khi đổi gói.
