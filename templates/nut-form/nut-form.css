@@ -19,7 +19,7 @@
 %gui% { @khung; @co; background: #c2410c; border: .1rem solid #c2410c; color: #fff }
 %gui%, .zlp__send { text-transform: uppercase }
 @media (hover: hover) {
-  a[class*="__btn"]:hover, button[class*="__btn"]:hover, a[class*="__send"]:hover, a[class*="__zalo"]:hover, a[class*="__more"]:hover, a[class*="__link"]:hover { filter: brightness(.93) }
+  a[class*="__btn"]:hover, button[class*="__btn"]:hover, a[class*="__send"]:hover, a[class*="__zalo"]:hover, a[class*="__more"]:hover, .lmt__calc-link:hover, .tgoi__link:hover, .dko__link:hover, .bgo__link:hover { filter: brightness(.93) }
 }
 /* nút gửi khi chưa đủ số điện thoại: vẫn đọc được chữ, bấm vào thì form tự báo thiếu */
 .tch-form__send--js-off, .fcp-form__send--js-off, .dnp-form__send--js-off, .lfp-form__send--js-off, .ctv-form__send--js-off, .tgoi__send--js-off, .dko__send--js-off, .lmt__send--js-off, .cam-price__send--js-off, .tri-price__send--js-off, .wf7__send--js-off, .bai__send--js-off, .clp__send--js-off, .form-cop7__submit--js-off { background: #f3d9cc; border-color: #f3d9cc; color: #7a2a0a; opacity: 1 }
