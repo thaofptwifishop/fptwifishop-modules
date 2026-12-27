@@ -23,7 +23,7 @@ Mở chat mới: gắn đúng thư mục ở cột "Gắn", dán câu mở chat.
 
 ## ⏰ VIỆC CHỜ – Claude NHẮC Thao khi mở chat mới (cập nhật 26/12/2026)
 **FTEL30**: chỉ giảm cước tháng 11, 12, 1 (luật ở `data/chung.json` → `thang_duoc_giam`), hết 31/01/2027. ✅ 23/12 đã sửa hết trên web, dò 491 trang không còn "3 tháng đầu". Câu Thao duyệt: "Giảm 30% cước tháng 12/2026 và tháng 1/2027 cho khách đăng ký mới gói Combo. Đăng ký tháng 1 được giảm cước tháng 1."
-- [ ] Google Ads: kiểm mẫu quảng cáo + tài sản khuyến mãi còn "3 tháng đầu" không (chưa mở xem)
+- [ ] Google Ads: 27/12 đã kiểm, một số mẫu đang chạy còn "3 tháng đầu" → sửa ở chat Ads (chi tiết: Mac `Google Ads/TOM_TAT.md` mục 4A.7)
 - ✅ 26/12 tự ẩn sau 31/01/2027 ở mọi trang: chữ thay vào nằm ở `data/het-han.json`, chạy trong menu cop1155 (banner 30K FGold /lap-mang-fpt + 34 tỉnh, /khuyen-mai-lap-mang-fpt, 4 bài, thẻ ở /tin-tuc). Gia hạn: đổi `den` trong `data/chung.json` → sinh lại, dán lại menu + bảng giá.
 - [ ] Khoảng 01/02/2027 (không gấp): sửa hẳn title + mô tả trong Light của /khuyen-mai-lap-mang-fpt, /khuyen-mai-fpt-giam-30-…, /goi-cuoc-fpt-uu-dai-… (bản gốc còn chữ cũ, link gửi Zalo/Facebook đọc bản gốc); Thao sẽ gửi banner mới gần tới ngày (26/12) → cuối tháng 1 nhắc, thay ở /lap-mang-fpt (máy tính 1920x717, điện thoại 750x471) + 34 tỉnh (1920x717)
 - [ ] Trả sau không áp dụng F1, F2, F3 (Thao 23/12): 2 trang tính đã đúng; các trang khác còn cho trả sau → rà, sửa
