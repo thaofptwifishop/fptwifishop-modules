@@ -25,7 +25,7 @@
 - 09:13 gắn thẻ `ftNut` vào HeadCode, 09:40 bản cuối (HeadCode trước khi có thẻ: localStorage `__headcode_bak_20261227-091341`) → mọi trang và bài đổi cùng lúc. Trước đó web có ~255 kiểu nút, ~90 kiểu ô nhập.
 - Chữ nút viết hoa → viết thường ở đầu trang + quy trình của 34 tỉnh, /khuyen-mai-lap-mang-fpt, và 8 trang chỉ có trên Light (`backup/va-27-12-2026.json`). Dòng "nguồn" trong mail form đổi theo: "Bấm Zalo: Nhắn Zalo".
 - Câu dưới form "Để lại số" (34 tỉnh, /lap-mang-fpt): bỏ "không chia sẻ cho bên thứ ba" vì lệch trang bảo mật → "Nhân viên FPT Telecom sẽ gọi lại… Xem chính sách bảo mật".
-- Đã gửi thử 30 form trước và sau: chuyển đổi giống hệt nhau, không phải cài lại. Dò lại đủ 401 trang và bài trên web thật: trang nào cũng có thẻ, 0 lỗi bố cục mới.
+- Gửi thử 29 form trước và sau (điện thoại + máy tính): chuyển đổi giống hệt nhau, không phải cài lại. Web thật sau khi đổi: điện thoại 30/30, máy tính 29/29 form bắn đúng. Dò lại đủ 401 trang và bài trên web thật: trang nào cũng có thẻ, 0 lỗi bố cục mới.
 
 ## Thao đã chốt 26/12, đừng đề xuất lại
 - GIỮ các dòng chữ dưới chân trang (tên khối tính năng: popup, GA4…): bỏ đi thì không bật, cập nhật được tính năng phụ.
