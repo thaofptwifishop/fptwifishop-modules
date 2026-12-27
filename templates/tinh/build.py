@@ -1,4 +1,4 @@
-import json, html, sys, os
+import json, html, re, sys, os
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))), "tools"))
 import km
 from urllib.parse import quote
@@ -18,6 +18,11 @@ def items(lst, cls, fn):
     return ''.join('<li class="%s ws1adsitem%s"%s>%s</li>' % ((cls, ' ws1NoDelete' if i == 0 else '') + fn(x)) for i, x in enumerate(lst))
 
 
+def km_the(cards, ma):
+    # F1, F2, F3 have no "tra sau": drop that line (Thao 23/12)
+    return [x for x in cards['km'] if not (re.search(r'\bF[1-3]\b', ma) and isinstance(x, str) and 'trả sau' in x)]
+
+
 def card(i, c, green):
     if c['ma'] in D.get('goi_bao_gia', []):
         prices = [('all', 0)]
@@ -32,7 +37,7 @@ def card(i, c, green):
         shown = dict(prices).get(DEF)
     feats = []
     for f in c['dt']:
-        feats += C['km'] if f == 'KM' else [f]
+        feats += km_the(C, c['ma']) if f == 'KM' else [f]
     def feat(f):
         if isinstance(f, list) and isinstance(f[0], list):
             segs = ''.join('<a class="lmt__feat-link ws1Link" href="%s">%s</a>' % (E(h), E(t)) if h else E(t) for t, h in f)
