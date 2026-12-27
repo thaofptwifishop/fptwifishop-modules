@@ -485,7 +485,7 @@
   }
   function deal(st, max) {
     var vc = st.gk === 'voucher', on = !!st.gk && !!(st.gv || st.gt), v = on ? (vc ? Math.min(st.gv, max) : st.gv) : 0;
-    var name = (vc ? 'Voucher FPT' : 'Ưu đãi riêng') + (st.gt ? ': ' + st.gt : ''), gift = on && !v ? row(esc(name), 'Tặng', 'good') : '', o = { max: max, due: vc ? max - v : max, cut: vc ? v : 0, back: vc ? 0 : v, over: on && vc && st.gv > max, row: '', after: '', step: '', fact: '', sum: '' };
+    var nd = st.gt.replace(vc ? /^voucher(\s+fpt)?[\s:-]*/i : /^ưu đãi riêng[\s:-]*/i, ''), name = (vc ? 'Voucher FPT' : 'Ưu đãi riêng') + (nd ? ': ' + nd : ''), gift = on && !v ? row(esc(name), 'Tặng', 'good') : '', o = { max: max, due: vc ? max - v : max, cut: vc ? v : 0, back: vc ? 0 : v, over: on && vc && st.gv > max, row: '', after: '', step: '', fact: '', sum: '' };
     if (!on) { return o; }
     if (vc) {
       o.row = v ? row(esc(name), '-' + fmt(v), 'good') : gift;
