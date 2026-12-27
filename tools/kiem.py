@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 # Check the whole repo before a push (GitHub Actions runs it too): python3 tools/kiem.py [nhanh]
 #   syntax of every tool, JSON files, lint of modules/head, tests of the compact article syntax, every article and ladypage builds,
-#   same payment rule everywhere, guides name only files that exist,
+#   same payment rule everywhere, every button has a role in templates/nut-form, guides name only files that exist,
 #   every page rebuilt in a throwaway copy = the files in modules/ and head/ (skipped with "nhanh").
 # Prints only what is wrong. Nothing in the repo is changed.
 import ast
@@ -129,6 +129,12 @@ def tai_lieu():
     return ra
 
 
+def nut_form():
+    """head/_nut-form.html is built from templates/nut-form, and every button / field class of modules/ has a role there"""
+    c, o = run('python3', 'templates/nut-form/build.py', '--kiem')
+    return [l for l in o.split('\n') if l.strip()] if c else []
+
+
 def luat_tra():
     """ways to pay per package: the rule stands in 3 scripts and in lp_khoi.luat -> must say the same"""
     L = importlib.import_module('lp_khoi')
@@ -187,6 +193,7 @@ def main():
     bao('ladypage', ladypage())
     bao('het khuyen mai', het_han())
     bao('luat tra truoc/tra sau', luat_tra())
+    bao('nut + form chung', nut_form())
     bao('tai lieu', tai_lieu())
     if 'nhanh' not in sys.argv:
         bao('sinh lai moi trang', sinh_lai())

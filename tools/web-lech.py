@@ -130,8 +130,9 @@ def mot(slug, t):
     for f in rieng:
         if f not in thay and not re.search(r'cop\d+_copN|cot-bai-viet', f):
             ra.append(('THIEU', f, '', 'khong thay khoi nay tren trang'))
-    hf = 'head/%s.html' % slug
-    if os.path.exists(hf):
+    for hf in ['head/%s.html' % slug] if slug else sorted(glob.glob('head/_*.html')):  # head/_*: site-wide head code, read on the homepage
+        if not os.path.exists(hf):
+            continue
         co = nen(t)
         for i, (h, d, s, c) in enumerate(ban(hf)):
             if nen(c) in co:
@@ -141,7 +142,7 @@ def mot(slug, t):
                     ra.append(('OK', hf, '', ''))
                 break
         else:
-            ra.append(('LA', hf, '', 'schema tren trang khac moi ban trong repo'))
+            ra.append(('LA', hf, '', 'ma head tren trang khac moi ban trong repo'))
     return ra
 
 
@@ -218,7 +219,7 @@ def main():
     elif chi_bai:
         ds = []
     else:
-        ds = sorted({SLUG.get(d, d) for d in os.listdir('modules') if os.path.isdir('modules/' + d)} | {f[5:-5] for f in glob.glob('head/*.html')})
+        ds = sorted({SLUG.get(d, d) for d in os.listdir('modules') if os.path.isdir('modules/' + d)} | {f[5:-5] for f in glob.glob('head/[!_]*.html')})
         ds = [d for d in ds if d not in BO and (not thu or os.path.exists('%s/%s.html' % (thu, d)))]
 
     def tai(s):
@@ -229,7 +230,7 @@ def main():
     with cf.ThreadPoolExecutor(6) as ex:
         cac = list(dict.fromkeys(ds + [x['url'].strip('/') for x in bai]))
         web = dict(zip(cac, ex.map(tai, cac)))
-    dem, dan, dau = {}, [], []
+    dem, dan, dau, chung = {}, [], [], []
     for s in ds:
         if web[s].startswith('LOI '):
             print('/%s: khong mo duoc (%s)' % (s, web[s][4:]))
@@ -240,7 +241,8 @@ def main():
             if k in ('CU', 'LA', 'THIEU', 'GIU') or (k == 'code' and len(ds) < 4):
                 print('/%-28s %-5s %s%s  %s' % (s, k, f, ' ' + cop if cop else '', note))
         dan.append([s, [[f, cop] for k, f, cop, n in kq if k == 'CU' and cop]])
-        dau += [[s, f] for k, f, cop, n in kq if k == 'CU' and not cop]
+        dau += [[s, f] for k, f, cop, n in kq if k == 'CU' and not cop and s]
+        chung += [f for k, f, cop, n in kq if k != 'OK' and '/_' in f]
     # a shared module stands on several pages with the same cop: paste it once, on its own page
     chu_nha = {}
     for s, p in dan:
@@ -251,11 +253,13 @@ def main():
     dan = [[s, p] for s, p in dan if p]
     if ds:
         print('%d trang: %s' % (len(ds), ', '.join('%s %d' % x for x in sorted(dem.items()))))
-    if dan or dau:
+    if dan or dau or chung:
         sha = DB.git('rev-parse', 'HEAD').stdout.strip()
         if DB.git('status', '--porcelain', '--', 'modules', 'head').stdout.strip():
             print('(repo con file chua day len -> commit + push truoc khi dan)')
         DB.lenh(dan, dau, sha)
+        for f in chung:
+            print("MA CHUNG TOAN TRANG (tab thu-repo, nap them tools/head-chung.js): await __headChung('%s','%s')" % (f, sha))
     if bai:
         if thu:
             bai = [x for x in bai if not web[x['url'].strip('/')].startswith('LOI ')]

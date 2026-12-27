@@ -1,0 +1,32 @@
+{
+ "_": "Moi nut cua web nam trong dung 1 nhom. Trang moi co nut moi: them class vao nhom hop vai tro roi chay build.py. Thu tu nhom = thu tu trong CSS (nhom sau de nhom truoc).",
+ "phu": [
+  "tch-hero__btn-price tch-internet__more tch-biz__more tch-combo__more tch-cam__more fcd-hero__btn-call fcd-related__all fcp-hero__btn-call dnp-hero__btn-call dnp-table__quotelink mapx-hero__btn-call mapx-prods__popcall mapd-hero__btn-call mapd-rel__qbtn lfp-step__btn-form",
+  "lmt__calc-link gsky__btn--line tgoi__link dko__link dko__more bgo__link bgo__act cop0-fcireg__call lhe__btn gth__btn tts__btn tbs__btn cop0-gcrb__zalo"
+ ],
+ "phu_nho": "gskc__btn mapx-prods__more",
+ "chinh": [
+  "tch-hero__btn-call tch-step__btn-call tch-faq__ctabtn tch-internet__btn-reg tch-biz__btn-reg tch-combo__btn tch-cam__btn",
+  "cop41-hero__btn-main cop42-price__btn cop42-price__call cop47-price__btn-reg cop48-biz__btn-reg cam-price__btn cam-price__call tri-price__btn wf7__btn lmt__btn-reg cop0-strip__btn--call",
+  "cop17-hero__btn-main cop19-price__btn cop19-price__call cop20-choose__cta-btn cop20-choose__mesh-btn cop20-choose__call cop22-tro__btn cop22-tro__call cop23-why__btn cop23-why__call cop25-faq__btn cop25-faq__call cop31-hero__btn-main cop31-kg__btn cop34-choose__cta-btn cop34-choose__call cop36-faq__btn cop36-faq__call",
+  "cop0-gcrb__btn cop0-gcr__btn cop0-gcrbar__call gsky__btn:not(.gsky__btn--line) gskh__btn dko__ask-btn dko__pop-go bgo__act--view chs__act--main camon__btn lhe__btn--solid gth__btn--solid tts__btn--solid tbs__btn--solid tks__act--call",
+  "fcd-hero__btn-quote fcp-hero__btn-quote fcp-compare__btn dnp-hero__btn-quote dnp-plans__btn mapx-hero__btn-quote mapx-prods__popreg mapd-hero__btn-quote lfp-hero__btn-call lfp-price__btn-reg lfp-app__btn-reg lfp-step__btn-call steps__btn cop0-fcipack__btn"
+ ],
+ "chinh_nho": "fcp-cloud__btn fcp-indoor__btn fcp-outdoor__btn mapd-rel__btn",
+ "zalo": "tch-internet__btn-zalo tch-biz__btn-zalo tch-cam__zalo lmt__btn-zalo cop47-price__btn-detail cop48-biz__btn-detail cam-price__zalo tri-price__zalo wf7__zalo lfp-price__btn-zalo lfp-app__btn-zalo tgoi__link--zalo dko__link--zalo bgo__link--zalo cop0-fcireg__zalo ctv-form__zalo gskh__btn--line chs__act[href*=zalo] camon__btn--zalo lhe__btn--zalo[href*=zalo] gth__btn--zalo tts__btn--zalo tbs__btn--zalo tks__act[href*=zalo]",
+ "zalo_dam": "tch-hero__btn-zalo tch-step__btn-zalo cop41-hero__btn-zalo cop17-hero__btn-zalo cop31-hero__btn-zalo cop31-kg__zalo cop0-gcr__zalo cop0-gcrb__zalo[href*=zalo] cop0-gcrbar__zalo lfp-hero__btn-zalo lfp-step__btn-zalo cop-ict-ctv__button cop0-strip__btn--zalo cop0-offer__zalo cop46-why__btn--zalo bsm__btnzalo zlp__send",
+ "nen_cam": "cop43-steps__btn cop43-steps__call cop24-steps__btn cop24-steps__call cop35-steps__btn cop35-steps__call cop26-cta__btn-zalo cop37-cta__btn-zalo cop46-why__btn--call cop0-offer__call bsm__btn",
+ "nen_cam_phu": "cop26-cta__btn-call cop37-cta__btn-call cop46-why__btn--form",
+ "gui": "tch-form__send fcp-form__send dnp-form__send lfp-form__send ctv-form__send tgoi__send dko__send lmt__send cam-price__send tri-price__send wf7__send bai__send clp__send form-cop7__submit cop0-fcireg__submit w76-ctaregister-2__items__contact__button",
+ "cu": "w67-pricingplan-1__items__item__bottom__button w67-pricingplan-3__mains__items__item__bottom__button w54-ctaregister-3__form__button w60-service-3__main__first__button w69-introducer-1__first__bottom__btn",
+ "o": "tch-form__input fcp-form__input dnp-form__input lfp-form__input ctv-form__input tgoi__input dko__input dko__date bgo__input lmt__input cam-price__input tri-price__input wf7__input zlp__input clp__input bai__input cop0-fcireg__input",
+ "o_tim": "lmt__search form-cop7__search tct__input bgf__wsearch lmfgeo__search",
+ "chon": "lmt__region cam-price__region tri-price__region form-cop7__region tgoi__opt dko__opt bgo__opt",
+ "chon_bat": "lmt__region--js-on cam-price__region--js-on tri-price__region--js-on form-cop7__region--js-on tgoi__opt--js-on dko__opt--js-on bgo__opt--js-on",
+ "hop": "lmt__picker-head lmfgeo__head tgoi__head dko__head bgo__head",
+ "tab": "lmt__tab-link qjump__link fcp-jump__link mapx-filter__link",
+ "dong": "tch-form__close fcp-form__close dnp-form__close lfp-form__close lmt__close cam-price__close tri-price__close wf7__close zlp__close clp__close",
+ "khung": "tch-form__box fcp-form__box dnp-form__box lfp-form__box lmt__pbox cam-price__pbox tri-price__pbox wf7__pbox zlp__box clp__box",
+ "goi_duoi": "lmt__pcall cam-price__pcall tri-price__pcall wf7__pcall lfp-form__pcall dnp-form__pcall zlp__call clp__call",
+ "bo_qua": "mnt__burger mnt__sbtn mnt__call mnt__input tks__btn tks__input ttl__btn smseo__btn dko__own-btn dko__step-btn dko__search bgo__search tgoi__search form-cop7__input"
+}

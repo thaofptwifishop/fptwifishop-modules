@@ -1,7 +1,8 @@
-# GIAO DIỆN CHUNG – phông chữ, chân trang, thanh gọi, tìm kiếm, chính sách (26/12/2026)
+# GIAO DIỆN CHUNG – nút + form, phông chữ, chân trang, thanh gọi, tìm kiếm, chính sách (27/12/2026)
 
 | Phần | Sửa ở | Lên web |
 |---|---|---|
+| **Nút bấm + form** (màu, cỡ, bo góc, ô nhập, popup) của mọi trang và bài | `templates/nut-form/`: `nhom.json` = class nào giữ vai trò nào, `nut-form.css` = hình dáng từng vai trò → `python3 templates/nut-form/build.py` → `head/_nut-form.html` | HeadCode, thẻ `ftNut` ngay sau phông chữ. Đẩy repo rồi mở tab `EditViewLight?url=thu-repo`, nạp `tools/light-tools.js` + `tools/head-chung.js` → `await __headChung('head/_nut-form.html',SHA)`: tự lưu bản cũ, đọc lại, sai thì tự trả bản cũ. Gỡ hẳn: thêm `{bo:1}` |
 | Phông chữ: chỉ Poppins, 2 file nén 22 KB trong `anh/phong/` (đọc từ jsDelivr) | `head/_phong-chu.html` | `/Light1Domain/ManageClientCode`, ô HeadCode, đoạn đầu tiên (id `ftPhong`). Bản cũ: localStorage `__headcode_bak_26_12`. Chữ trong khối tự code luôn ép về Poppins, trừ thẻ `<i>` và class `fa-` (icon) |
 | Chân trang 4 cột link | `templates/chan-trang/` → `python3 templates/chan-trang/build.py` | Lệnh in ra khi chạy: 19 chỗ dán (cop290 trang chủ = 365 trang, cop14 = 7 trang, còn lại footer riêng) |
 | Thanh Gọi / Zalo / Đăng ký trên điện thoại | `templates/menu/thanh.js` (nằm trong menu cop1155) | Dán menu ở trang chủ. Trang đã có thanh riêng (`-mbar`, `cop0-gcrbar`) thì thanh này tự ẩn; trang không hiện: mảng OFF |
@@ -9,10 +10,20 @@
 | 3 trang chính sách | Chữ: `chinh-sach/<slug>.txt` → `python3 templates/chinh-sach/build.py` (số tiền lấy từ data/chung.json) | cop1201 /chinh-sach-thanh-toan, cop1202 /chinh-sach-lap-dat-bao-hanh, cop1203 /chinh-sach-bao-mat |
 | Sửa vài chữ, vài dòng CSS trong khối chỉ có trên Light | `tools/va.js` (`__va`, tự kiểm lại trang thật) | Danh sách đã làm 26/12: `backup/va-26-12-2026.json` (20 trang) |
 
+## Quy ước nút + form (27/12)
+- Mọi nút: cao 5rem, bo .8rem, chữ 1.6rem đậm. Chỉ nút GỬI trong form viết HOA, nút khác viết thường ("Đăng ký ngay").
+- Màu theo việc: chính (đăng ký, gọi) cam đậm `#c2410c` chữ trắng · phụ nền trắng viền cam · Zalo trong thẻ, form: xanh nhạt; Zalo ở đầu trang, popup: xanh đậm · trên dải nền cam: nút trắng, nút thứ hai xanh than.
+- Ô nhập cao 4.8rem, bo .8rem, bấm vào thì viền cam. Chưa đủ số thì nút gửi cam nhạt, bấm vào form báo thiếu.
+- Khối mới: đặt class như cũ (`xxx__btn`, `xxx__send`, `xxx__input`…), CSS trong khối chỉ lo vị trí + ẩn hiện; thêm class vào `nhom.json` rồi build. Quên thì `tools/kiem.py` nhắc. `tools/xem-thu.py` đã gắn sẵn kiểu chung.
+- Nút trong bài tin cũ (mỗi bài một kiểu): đổi màu chung ở mục 7 của `nut-form.css`, không mở từng bài.
+
+## Chuyển đổi: đổi nút, form thì giữ nguyên các tên này
+- Tag Manager bắt theo: trang `/thank-you` (link của nút gửi), sự kiện `call_popup_submit`, `zalo_popup_submit`, `bai_submit`, class `ws1GeneralFormSendBtn`, ô `data-formname="phone"`. Không bắt theo chữ hay màu của nút.
+- Đổi form, popup, HeadCode hay Tag Manager xong: `python3 tools/thu-chuyen-doi.py` (và `--rong 1280`): gửi thử 29 form của web thật trên bản sao, không gửi gì ra ngoài, in ra chuyển đổi nào bắn. Chưa dán thì thêm `--chua-dan`.
+
 ## Thao đã chốt 26/12, đừng đề xuất lại
 - GIỮ các dòng chữ dưới chân trang (tên khối tính năng: popup, GA4…): bỏ đi thì không bật, cập nhật được tính năng phụ.
 - GIỮ các nút nội bộ ở /dang-ky-online: Thao dùng.
-- Nút bấm và form (màu, cỡ, bo góc mỗi nơi một kiểu): sửa riêng, để sau.
 - Bỏ "10.000+ khách hàng" ở mọi nơi.
 - WiFi 7 không còn tặng Box: đã bỏ SpeedX2 PRO ở /fpt-doanh-nghiep (cop225–cop228 gồm form chọn gói, schema). /bang-gia-fpt (bảng gốc) còn SpeedX2 PRO, SpeedX10 PRO ghi tặng Box → chờ Thao.
 - /ngoai-hang-anh là trang cũ → 301 về /lap-dat-fpt-play.
@@ -28,7 +39,6 @@
 
 ## Chờ Thao trả lời (26/12)
 - Xoá hẳn 4 ảnh gốc còn thông tin cá nhân trong kho Light? Ảnh thứ 2 ở /lap-dat-fpt-play ("FPT An Tâm từ 195K")? SpeedX2 PRO, SpeedX10 PRO ở /bang-gia-fpt?
-- Câu dưới form "không chia sẻ cho bên thứ ba" lệch với trang bảo mật (có nêu FPT Telecom, Google) → sửa cùng đợt nút + form.
 
 ## Còn lại
-- Nút + form (đợt sau). Trang so sánh gói, đánh giá khách thật, trang 404 riêng (Light phải mở), cỡ chữ điện thoại (Light thu nhỏ mọi trang còn 88%, trừ trang chủ).
+- Trang so sánh gói, đánh giá khách thật, trang 404 riêng (Light phải mở), cỡ chữ điện thoại (Light thu nhỏ mọi trang còn 88%, trừ trang chủ).

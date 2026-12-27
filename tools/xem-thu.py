@@ -35,8 +35,8 @@ def trang(files, slug, chung=False):
     if chung:
         s = [sec(os.path.join(R, 'modules/menu/menu_copN.html'), 90, ' xt-chung')] + s + [sec(os.path.join(R, 'modules/chan-trang/chan-trang_copN.html'), 91, ' xt-chung')]
     h = os.path.join(R, 'head', slug + '.html')
-    return ('<!DOCTYPE html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>%s</title><style>%s</style>%s</head>'
-            '<body style="font-family: Poppins"><div id="lightmain"><div class="light-main main" data-pageid="landing-0">%s</div></div></body></html>') % (slug, rd(os.path.join(R, 'templates/xem-thu/light.css')), rd(h) if os.path.exists(h) else '', ''.join(s))
+    return ('<!DOCTYPE html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>%s</title><style>%s</style>%s%s</head>'
+            '<body style="font-family: Poppins"><div id="lightmain"><div class="light-main main" data-pageid="landing-0">%s</div></div></body></html>') % (slug, rd(os.path.join(R, 'templates/xem-thu/light.css')), rd(os.path.join(R, 'head/_nut-form.html')), rd(h) if os.path.exists(h) else '', ''.join(s))
 
 
 def kiem(slug, files, anh=None, ngay=None, ra=None, chung=False):

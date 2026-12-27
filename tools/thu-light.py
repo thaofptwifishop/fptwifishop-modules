@@ -36,6 +36,7 @@ class May:
     def __init__(s):
         s.trang, s.gan, s.sm, s.ghi, s.hong, s.dem, s.chuyen = {}, {MENU: '', FOOT: ''}, {811: ',', 863: ','}, [], {}, 500, {}
         s.file, s.khong_anh = {}, set()
+        s.hc, s.hc_hong = {}, None  # site-wide head code; hc_hong(value) = what a misbehaving Light stores instead
         for i in range(60):
             s.sm[811] += 'blog-%d,' % i
             s.sm[863] += 'blog-%d,' % i
@@ -58,7 +59,7 @@ class May:
                 o.append((pos, '<section class="w1-shared" data-id="%s" data-position="%d">%s</section>' % (k, pos, ten)))
         js = '<script>document.addEventListener("click",function(e){var s=e.target.closest("section.w1-freecustom");if(s)parent.postMessage(s.className.match(/cop\\d+/)[0],"*")})</script>' if sua else ''
         return ('<!DOCTYPE html><html><head><title>%s</title><meta name="description" content="%s"><meta name="robots" content="%s"><link rel="canonical" href="%s"><meta property="og:image" content="%s/%s">%s</head>'
-                '<body><div class="light-main" data-pageid="landing-%s">%s</div>%s</body></html>') % (t['title'], t['des'], t['robots'], t['canonical'], G, t['img'], t['head'], t['id'], ''.join(x for _, x in sorted(o, key=lambda z: z[0])), js)
+                '<body><div class="light-main" data-pageid="landing-%s">%s</div>%s</body></html>') % (t['title'], t['des'], t['robots'], t['canonical'], G, t['img'], s.hc.get('HeadCode', '') + t['head'], t['id'], ''.join(x for _, x in sorted(o, key=lambda z: z[0])), js)
 
     def ql(s):
         rows = ''.join('<tr data-id="%s" data-slug="%s"><td><a href="/%s">%s</a></td><td><span class="mn1UpdateCategoryBtn">Sửa</span></td></tr>' % (t['id'], k, k, t['ten']) for k, t in s.trang.items())
@@ -128,6 +129,14 @@ document.querySelector('.mn1LabelCreateNew').onclick=function(){mo(null)};
             return ok('1')
         if p in ('/Light1Ads/ClearCacheByUrlJS', '/Light1NoSession/ClearCacheJS'):
             return ok('1')
+        if p == '/Light1Domain/ManageClientCode':
+            if q.method == 'POST':
+                v = {k: x.replace('\r\n', '\n') for k, x in up.parse_qsl(body, keep_blank_values=True)}
+                if s.hc_hong:
+                    v['HeadCode'] = s.hc_hong(v['HeadCode'])
+                s.hc = v
+            e = lambda x: x.replace('&', '&amp;').replace('<', '&lt;')
+            return ok('<!DOCTYPE html><body><form class="mn1Form" method="post">%s</form><button class="mn1SubmitClientCode">Lưu</button><script>document.querySelector(".mn1SubmitClientCode").onclick=function(){if(confirm("Bạn chắc chắn không?"))document.querySelector(".mn1Form").submit()}</script></body>' % ''.join('<textarea name="%s">\n%s</textarea>' % (k, e(x)) for k, x in s.hc.items()))
         if p == '/Light1Category/ManageCategory':
             return ok(s.ql())
         if p == '/__trang':
@@ -210,6 +219,35 @@ def thu_va(m):
     r = va([['trang-a', [['cop21', [['khong co chu nay', 'x']]]]], ['trang-a', [['cop22', [['mới', 'x']]]]]])
     dung('va: khong thay chu hoac nhieu cho thi dung, khong ghi gi', not r.get('xong') and len(m.ghi) == g0 and m.html('trang-a') == h, (r, m.ghi[g0:]))
 
+
+
+def thu_head_chung(m):
+    f = 'head/_nut-form.html'
+    dau = rd('head/_phong-chu.html').strip()
+    sau = "\n<!-- Google Tag Manager -->\n<script>j.src='https://www.googletagmanager.com/gtm.js?id='+i</script>\n<script>/* a && b < c */ var x='<b>&amp;</b>';</script>\n"
+    m.moi('')
+    m.moi('trang-a')
+    m.hc = goc = {'HeadCode': dau + sau, 'BodyCode': '<b>than</b>', 'FooterCode': '', 'MetaTag': ''}
+    the = rd(f).strip()
+    lam = lambda js: chay(m, '/EditViewLight?url=', "window.__trangThu=['','trang-a'];" + js % SHA, them=['head-chung'])
+    r = lam("return await __headChung('%s','%%s',{xem:1})" % f)
+    dung('headChung xem: khong ghi gi', r.get('viec') == 'them the ftNut' and m.hc == goc and not [x for x in m.ghi if 'ClientCode' in x[0]], r)
+    r = lam("return await __headChung('%s','%%s')" % f)
+    dung('headChung them: dung sau khoi phong chu, phan con lai giu nguyen', r.get('xong') and m.hc == dict(goc, HeadCode=dau + '\n' + the + sau), r)
+    r = lam("return await __headChung('%s','%%s')" % f)
+    dung('headChung chay lai: khong ghi lai', r.get('xong') and len([x for x in m.ghi if 'ClientCode' in x[0]]) == 1, r)
+    m.file[f] = '<style id="ftNut">.a{color:$1}</style>\n'
+    r = lam("return await __headChung('%s','%%s')" % f)
+    dung('headChung ban moi: chi thay the cu', r.get('xong') and m.hc['HeadCode'] == dau + '\n' + m.file[f].strip() + sau, r)
+    giu, m.hc_hong = dict(m.hc), lambda v: v.replace(':is(', '(')
+    del m.file[f]
+    r = lam("return await __headChung('%s','%%s')" % f)
+    dung('headChung: Light luu sai thi tu tra ban cu', not r.get('xong') and 'tra lai ban cu: duoc' in r.get('err', '') and m.hc == giu, r)
+    m.hc_hong = None
+    r = lam("return await __headChung('%s','%%s',{bo:1})" % f)
+    dung('headChung bo: ve dung ban dau', r.get('xong') and m.hc == goc, r)
+    r = lam("const L=await __headChungLui();return [L,await __headChungLui(L[1]),'%s']")
+    dung('headChungLui: tra ban da chon', len(r[0]) == 4 and r[1].get('xong') and m.hc['HeadCode'] == dau + '\n' + the + sau, r)
 
 
 def thu_301(m):
