@@ -1,6 +1,10 @@
 .w1-freecustom-copN .dko--js-pop{z-index:3}
 .w1-freecustom-copN .dko__own{margin-top:1.6rem;text-align:right}
 .w1-freecustom-copN .dko__own-btn{padding:.6rem 1rem;border:0;background:transparent;color:#5b6475;font-family:inherit;font-size:1.2rem;line-height:1.4;cursor:pointer}
+.w1-freecustom-copN .dko__day{line-height:4.2rem}
+.w1-freecustom-copN .dko__deal{display:flex;margin:0 -.4rem .6rem}
+.w1-freecustom-copN .dko__deal-text{width:calc(58% - .8rem);margin:0 .4rem}
+.w1-freecustom-copN .dko__deal-money{width:calc(42% - .8rem);margin:0 .4rem;font-weight:700;text-align:right}
 .w1-freecustom-copN .dko__pop{display:none;position:fixed;z-index:4;top:0;left:0;width:100%;height:100%;padding:1.6rem;background:rgba(15,23,42,.6);overflow-y:auto;box-sizing:border-box}
 .w1-freecustom-copN .dko__pop--js-open{display:flex}
 .w1-freecustom-copN .dko__pop-box{position:relative;width:100%;max-width:44rem;margin:auto;padding:2.4rem 2rem;border-radius:1.6rem;background:#fff;box-sizing:border-box}

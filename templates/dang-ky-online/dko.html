@@ -16,6 +16,7 @@
 <p class="dko__label allowedit">Phiên bản thiết bị WiFi</p><div class="dko__opts dko-ver-list"></div>
 <p class="dko__label allowedit">Hình thức thanh toán</p><div class="dko__opts dko-pay-list"></div>
 <p class="dko__sub allowedit">Gói cá nhân trả trước được 3, 6 hoặc 12 tháng. Gói F1, F2, F3 không áp dụng trả sau. Chung cư thường cần trả trước 6 tháng.</p>
+<div class="dko-online dko__off--js"><p class="dko__label allowedit">Thanh toán online khi lắp xong</p><div class="dko__opts dko-online-list"></div></div>
 <div class="dko-km dko__off--js"><p class="dko__label allowedit">Khuyến mãi</p><div class="dko__opts dko-km-list"></div></div>
 <div class="dko-cam dko__off--js"><p class="dko__label allowedit">Quà tặng khi trả trước 12 tháng</p><div class="dko__opts dko-cam-list"></div></div>
 </div>
@@ -28,7 +29,8 @@
 <p class="dko__sub dko-wire-note"></p>
 <p class="dko__label allowedit">Gói Cloud lưu video</p><div class="dko__opts dko-cloud-list"></div>
 </div>
-<p class="dko__label allowedit">Ngày dự kiến lắp xong</p><input type="date" class="dko__date" aria-label="Ngày dự kiến lắp xong">
+<div class="dko-deal dko__off--js"><p class="dko__label allowedit">Ưu đãi riêng cho khách</p><div class="dko__deal"><input type="text" class="dko__input dko__deal-text dko-deal-text" placeholder="Nội dung ưu đãi" aria-label="Nội dung ưu đãi riêng" autocomplete="off" maxlength="60"><input type="text" class="dko__input dko__deal-money dko-deal-money" inputmode="numeric" placeholder="Số tiền" aria-label="Số tiền giảm riêng" autocomplete="off" maxlength="11"></div><p class="dko__sub dko-deal-note"></p></div>
+<p class="dko__label allowedit">Ngày dự kiến lắp xong</p><input type="date" class="dko__date dko__day dko-day" aria-label="Ngày dự kiến lắp xong">
 <p class="dko__sub allowedit">Dùng để tính cước tháng đầu và ngày đóng tiền.</p>
 </div>
 <div class="dko__card dko__card--sum">
@@ -53,7 +55,7 @@
 </div>
 </div>
 <div class="dko__detail dko__off--js"></div>
-<div class="dko__own"><button type="button" class="dko__own-btn">Đã đăng ký kéo xong</button><button type="button" class="dko__own-btn dko-old-btn">Khách cũ</button></div>
+<div class="dko__own"><button type="button" class="dko__own-btn">Đã đăng ký kéo xong</button><button type="button" class="dko__own-btn dko-old-btn">Khách cũ</button><button type="button" class="dko__own-btn dko-deal-btn">Nhân viên nhập ưu đãi</button></div>
 </div>
 <div class="dko__pop"><div class="dko__pop-box" role="dialog" aria-modal="true" aria-label="Khách đã kéo xong">
 <button type="button" class="dko__pop-close" aria-label="Đóng">×</button>
@@ -64,7 +66,7 @@
 <div class="dko__field"><input class="dko__input dko-own-phone" type="tel" inputmode="tel" placeholder="Số điện thoại *" aria-label="Số điện thoại khách" autocomplete="off" maxlength="16"><p class="dko__err allowedit">Số điện thoại chưa đúng (10 số, bắt đầu bằng 0).</p></div>
 <div class="dko__field dko-f-old"><input class="dko__input dko-old-fee" type="text" inputmode="numeric" placeholder="Tiền cước hằng tháng, ví dụ 239.000" aria-label="Tiền cước hằng tháng" autocomplete="off" maxlength="14"><p class="dko__err allowedit">Tiền cước chưa đúng.</p></div>
 <div class="dko__field dko-f-old"><p class="dko__pop-label allowedit">Ngày thanh toán (sửa được, ví dụ: Đã trả trước đến 23/03/2027)</p><input class="dko__input dko-old-due" type="text" value="Trước ngày 12 hằng tháng" aria-label="Ngày thanh toán" autocomplete="off" maxlength="50"></div>
-<div class="dko__field dko-f-new"><p class="dko__pop-label allowedit">Ngày lắp xong</p><input class="dko__input dko-own-date" type="date" aria-label="Ngày lắp xong"><p class="dko__err allowedit">Ngày lắp xong chưa đúng.</p></div>
+<div class="dko__field dko-f-new"><p class="dko__pop-label allowedit">Ngày lắp xong</p><input class="dko__input dko__day dko-own-date" type="date" aria-label="Ngày lắp xong"><p class="dko__err allowedit">Ngày lắp xong chưa đúng.</p></div>
 <button type="button" class="dko__pop-go">Tiếp tục</button>
 <p class="dko__sub allowedit">Thông tin chỉ hiện trên máy này, không gửi đi và không lưu lại.</p>
 </div></div>
