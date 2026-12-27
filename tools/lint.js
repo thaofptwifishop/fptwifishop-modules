@@ -58,6 +58,12 @@ function lintModule(file, src, folderIds, E, W) {
   if (!manh && !/copN/.test(src)) E.push(rel + ': no copN (needed by __ghPut)');
   const hard = src.replace(/href="\/?#[^"]*"/g, '').match(/w1-freecustom-cop\d+/g);
   if (hard) E.push(rel + ': hardcoded ' + [...new Set(hard)].join(', ') + ' (use copN)');
+  // Light joins every script into one line when it saves: a "//" comment kills all code after it
+  for (const [, thuoc, ma] of src.matchAll(/<script\b([^>]*)>([\s\S]*?)<\/script>/gi)) {
+    if (/json|\bsrc=/i.test(thuoc)) continue;
+    if (/^\s*\/\//m.test(ma)) { E.push(rel + ': "//" comment in <script>, Light joins lines so the code after it is lost -> use /* */'); continue; }
+    try { new Function(ma.replace(/\s+/g, ' ')); } catch (e) { E.push(rel + ': script does not run once its lines are joined (Light does that): ' + e.message); }
+  }
 
   src.replace(/<img\b[^>]*>/gi, tag => {
     const a = attrs(tag);
