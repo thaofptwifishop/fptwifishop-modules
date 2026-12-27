@@ -108,7 +108,7 @@ __CHUNG__
     var v = Math.min(st.gv || 0, max), on = !!(v || st.gt), t = 'Ưu đãi riêng' + (st.gt ? ': ' + st.gt : '');
     return { v: v, max: max, over: (st.gv || 0) > max, on: on, row: on ? row(esc(t), v ? '-' + fmt(v) : 'Tặng', 'good') : '', sum: on ? ' | ' + t + (v ? ' -' + fmt(v) : '') : '' };
   }
-  // quote() is shared with the package pages; what only this page has (paid online, gift typed by staff) is taken off here
+  /* quote() is shared with the package pages; what only this page has (paid online, gift typed by staff) is taken off here */
   function bill(st, g, v) {
     var o = quote(st, g, v);
     if (!o.pays) { return o; }
