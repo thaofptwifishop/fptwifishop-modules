@@ -18,8 +18,9 @@
 - Nút trong bài tin cũ (mỗi bài một kiểu): đổi màu chung ở mục 7 của `nut-form.css`, không mở từng bài.
 
 ## Chuyển đổi: đổi nút, form thì giữ nguyên các tên này
-- Tag Manager bắt theo: trang `/thank-you` (link của nút gửi), sự kiện `call_popup_submit`, `zalo_popup_submit`, `bai_submit`, class `ws1GeneralFormSendBtn`, ô `data-formname="phone"`. Không bắt theo chữ hay màu của nút.
-- Đổi form, popup, HeadCode hay Tag Manager xong: `python3 tools/thu-chuyen-doi.py` (và `--rong 1280`): gửi thử 30 form của web thật trên bản sao, không gửi gì ra ngoài, in ra chuyển đổi nào bắn. Chưa dán thì thêm `--chua-dan`.
+- Tag Manager bắt theo: trang `/thank-you` (link của nút gửi), sự kiện `call_popup_submit`, `zalo_popup_submit`, `bai_submit`, class `ws1GeneralFormSendBtn`, ô số điện thoại `data-formname="phone"` hoặc `"dienthoai"` (trừ form cộng tác viên). Không bắt theo chữ hay màu của nút.
+- Tag Manager bản 14 (27/12 10:26): mọi form khách gửi kèm số điện thoại đã mã hoá; đã tắt tự lấy email, vì trước đó Google gắn email ở chân trang vào mọi chuyển đổi. Trả lại: xuất bản lại bản 13. Form mới có ô email thì đọc lại chỗ này.
+- Đổi form, popup, HeadCode hay Tag Manager xong: `python3 tools/thu-chuyen-doi.py` (và `--rong 1280`): gửi thử 30 form của web thật trên bản sao, không gửi gì ra ngoài, in ra chuyển đổi nào bắn, có kèm số khách không, có dính email của web không. Chưa dán thì thêm `--chua-dan`.
 
 ## Đã làm 27/12: nút + form
 - 09:13 gắn thẻ `ftNut` vào HeadCode, 09:40 bản cuối (HeadCode trước khi có thẻ: localStorage `__headcode_bak_20261227-091341`) → mọi trang và bài đổi cùng lúc. Trước đó web có ~255 kiểu nút, ~90 kiểu ô nhập.
@@ -44,7 +45,6 @@
 - 301 thêm 22 dòng: link chết trong bài cũ, /search + /all → /tim-kiem, trang bảo mật cũ → /chinh-sach-bao-mat.
 
 ## Chờ Thao trả lời
-- Chuyển đổi nâng cao trong Tag Manager (có từ trước, không do đợt này): biến đọc số khách chỉ nhận ô tên `phone` (popup Gọi, popup Zalo, Bé AI, form cũ), chưa nhận ô `dienthoai` của các form còn lại; Google tự lấy email ở chân trang gắn vào mọi chuyển đổi. Sửa: thêm `dienthoai` vào biến, tắt tự nhận email.
 - Xoá hẳn 4 ảnh gốc còn thông tin cá nhân trong kho Light? Ảnh thứ 2 ở /lap-dat-fpt-play ("FPT An Tâm từ 195K")? Ảnh form ở bài /huong-dan-chon-goi-cuoc-wifi-phu-hop-cho-gia-dinh ghi "tặng 01, 02 tháng cước, miễn phí lắp đặt"? SpeedX2 PRO, SpeedX10 PRO ở /bang-gia-fpt?
 
 ## Còn lại

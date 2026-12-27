@@ -2,7 +2,10 @@
 # Does every form still count as a conversion? Fills and sends each form of the LIVE pages like a customer, on a private copy: every POST and every Google hit is caught here, nothing leaves (no fake lead, no fake conversion).
 #   python3 tools/thu-chuyen-doi.py [words of the form names ...]   e.g. "dong nai"     run after any change of forms, popups, Tag Manager, site-wide head code
 #   --rong 1280   desktop (default 390 = phone)       --chua-dan   put the repo's head/_nut-form.html on the copy first (test before it is live)
-# Prints per form: conversions fired by the real Tag Manager code, whether the hashed phone number went with them, page reached. SAI = differs from the MONG column below.
+# Prints per form: conversions fired by the real Tag Manager code, whether the customer's hashed phone number went with them, page reached.
+# SAI = differs from the MONG column below, phone number missing, or an e-mail printed on the page (footer) sent as if it were the customer's.
+import base64
+import hashlib
 import json
 import os
 import re
@@ -125,12 +128,15 @@ def mot(p, rong, t, them, nhan):
         bam(o)
         g.keyboard.type('0912345678', delay=40)
         g.wait_for_timeout(400)
+        mail = {x.rstrip('.') for x in re.findall(r'[\w.+-]+@[\w-]+\.[\w.]+', g.content())}
         bam(thay(form + ' .ws1GeneralFormSendBtn'))
         g.wait_for_timeout(5000)
         cd = {n for h in hit for l, n in nhan.items() if l in h}
-        sdt = any('form-data' in h and re.search(r'\bpn\.', h) for h in hit)
-        ok = len(gui) == 1 and '0912345678' in gui[0] and cd - {'XEM-TRANG'} == ({mong} if mong else set())
-        print('%s %-40s chuyen doi: %-16s sdt ma hoa: %-6s toi: %s%s' % ('OK ' if ok else 'SAI', ten, '+'.join(sorted(cd)) or 'khong', 'co' if sdt else 'khong', di[-1] if di else '?', '' if ok else '   mong %s, form gui %d lan %s' % (mong or 'khong', len(gui), js[:2])), flush=True)
+        bam_ = lambda x: base64.urlsafe_b64encode(hashlib.sha256(x.lower().encode()).digest()).decode().rstrip('=')
+        sdt = any(bam_('+84912345678') in h for h in hit)
+        la = sorted(x for x in mail if any(bam_(x) in h for h in hit))
+        ok = len(gui) == 1 and '0912345678' in gui[0] and cd - {'XEM-TRANG'} == ({mong} if mong else set()) and sdt == bool(mong) and not la
+        print('%s %-40s chuyen doi: %-16s sdt ma hoa: %-6s toi: %s%s' % ('OK ' if ok else 'SAI', ten, '+'.join(sorted(cd)) or 'khong', 'co' if sdt else 'khong', di[-1] if di else '?', '' if ok else '   mong %s, form gui %d lan %s%s' % (mong or 'khong', len(gui), js[:2], ', gui kem email cua web: ' + la[0] if la else '')), flush=True)
         return ok
     except Exception as e:
         print('SAI %-40s %s' % (ten, str(e).split('\n')[0][:200]), flush=True)
