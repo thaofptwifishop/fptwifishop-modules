@@ -248,6 +248,16 @@ def thu_head_chung(m):
     dung('headChung bo: ve dung ban dau', r.get('xong') and m.hc == goc, r)
     r = lam("const L=await __headChungLui();return [L,await __headChungLui(L[1]),'%s']")
     dung('headChungLui: tra ban da chon', len(r[0]) == 4 and r[1].get('xong') and m.hc['HeadCode'] == dau + '\n' + the + sau, r)
+    f2 = 'head/_ket-qua-popup.html'
+    the2 = rd(f2).strip()
+    r = lam("return await __headChung('%s','%%s')" % f2)
+    dung('headChung the script: them ngay sau phong chu, the style va phan con lai giu nguyen', r.get('xong') and m.hc['HeadCode'] == dau + '\n' + the2 + '\n' + the + sau, r)
+    m.file[f2] = the2.replace('go_so:2', 'go_so:9') + '\n'
+    r = lam("return await __headChung('%s','%%s')" % f2)
+    dung('headChung the script ban moi: chi thay the do', r.get('xong') and m.hc['HeadCode'] == dau + '\n' + m.file[f2].strip() + '\n' + the + sau, r)
+    del m.file[f2]
+    r = lam("return await __headChung('%s','%%s',{bo:1})" % f2)
+    dung('headChung bo the script: the style con nguyen', r.get('xong') and m.hc['HeadCode'] == dau + '\n' + the + sau, r)
 
 
 def thu_301(m):

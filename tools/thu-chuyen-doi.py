@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 # Does every form still count as a conversion? Fills and sends each form of the LIVE pages like a customer, on a private copy: every POST and every Google hit is caught here, nothing leaves (no fake lead, no fake conversion).
 #   python3 tools/thu-chuyen-doi.py [words of the form names ...]   e.g. "dong nai"     run after any change of forms, popups, Tag Manager, site-wide head code
-#   --rong 1280   desktop (default 390 = phone)       --chua-dan   put the repo's head/_nut-form.html on the copy first (test before it is live)
+#   --rong 1280   desktop (default 390 = phone)       --chua-dan   put the repo's head/_nut-form.html + head/_ket-qua-popup.html on the copy first (test before they are live)
 # Prints per form: conversions fired by the real Tag Manager code, whether the customer's hashed phone number went with them, page reached.
 # SAI = differs from the MONG column below, phone number missing, or an e-mail printed on the page (footer) sent as if it were the customer's.
 import base64
@@ -53,7 +53,7 @@ T = [
     ('bai tin, form mau cu', 'huong-dan-chon-goi-cuoc-wifi-phu-hop-cho-gia-dinh', '', '.w31-ctaregister-1', 'FORM', {'input[placeholder="Họ và tên"]': 'Nguyen Van A'}),
     ('cong tac vien (khong tinh chuyen doi)', 'cong-tac-vien', '', '.ctv-form', '', {'.ctv-form-name': 'Nguyen Van A'}),
 ]
-TRA = {'InsertIntoFormDataJS': '"Ok"', 'ValidateDesktopMouseMoveDis': '"d"', 'ValidateDesktopMouseMove': '"m"', 'GetCheckLoginJS': '"Failed"', 'GetConVersionSetJS': '{"id":0,"conversionSet":"tel;zalo","bot":3,"accessNoRead":2,"timeRead":17,"timeCount":1,"type":"GoogleAds"}'}
+TRA = {'InsertIntoFormDataJS': '"Ok"', 'ValidateDesktopMouseMoveDis': '"d"', 'ValidateDesktopMouseMove': '"m"', 'GetCheckLoginJS': '"Failed"', 'GetConVersionSetJS': '{"id":0,"conversionSet":"tel;zalo;goi_mo;goi_dong;goi_go_so;goi_thang;goi_gui_so;zalo_mo;zalo_dong;zalo_go_so;zalo_thang;zalo_gui_so","bot":3,"accessNoRead":2,"timeRead":17,"timeCount":1,"type":"GoogleAds"}'}
 
 
 def nhan_ads(ma):
@@ -94,7 +94,7 @@ def mot(p, rong, t, them, nhan):
             return route.abort()
         if q.resource_type == 'document' and them:
             x = route.fetch()
-            return route.fulfill(response=x, body=re.sub(r'(<style id="ftPhong">.*?</style>)', lambda m: m.group(1) + them, re.sub(r'<style id="ftNut">[^<]*</style>', '', x.text()), count=1, flags=re.S))
+            return route.fulfill(response=x, body=re.sub(r'(<style id="ftPhong">.*?</style>)', lambda m: m.group(1) + them, re.sub(r'<style id="ftNut">[^<]*</style>|<script id="ftKetQua">[^<]*</script>', '', x.text()), count=1, flags=re.S))
         return route.continue_()
     c.route('**/*', tuyen)
     g = c.new_page()
@@ -148,7 +148,7 @@ def mot(p, rong, t, them, nhan):
 def main():
     a = sys.argv[1:]
     rong = int(a.pop(a.index('--rong') + 1)) if '--rong' in a else 390
-    them = open(os.path.join(R, 'head/_nut-form.html'), encoding='utf-8').read().strip() if '--chua-dan' in a else ''
+    them = '\n'.join(open(os.path.join(R, f), encoding='utf-8').read().strip() for f in ('head/_ket-qua-popup.html', 'head/_nut-form.html')) if '--chua-dan' in a else ''
     loc = [x.lower() for x in a if not x.startswith('--')]
     with sync_playwright() as p:
         nhan = nhan_ads(re.search(r'GTM-\w+', urllib.request.urlopen(urllib.request.Request(G, headers={'User-Agent': UA}), timeout=30).read().decode('utf-8', 'replace')).group(0))

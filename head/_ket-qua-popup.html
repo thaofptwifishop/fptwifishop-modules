@@ -1,0 +1,16 @@
+<script id="ftKetQua">(function(){if(window.__ftKetQua||window.top!==window||/EditViewLight|\/Light1/i.test(location.href)){return}window.__ftKetQua=1;
+var H={mo:1,dong:1,go_so:2,thang:3,gui_so:4},L='a[href^="tel:"],a[href*="zalo.me"]',nho="",hang=0,a=null;
+function ghi(k,v){if(H[v]>=hang){hang=H[v];nho=k+"_"+v}}
+function gan(e,s){var t=e.target;return t&&t.closest?t.closest(s):null}
+function kenh(p){return p.classList.contains("zlp")?"zalo":"goi"}
+function so(p){var o=p.querySelector('input[data-formname="phone"]');return o?o.value.replace(/\D/g,"").length:0}
+function mo(){var p=document.querySelector(".clp--js-popup-open,.zlp--js-popup-open");if(p){ghi(kenh(p),"mo")}}
+function cuoi(e){window.removeEventListener("click",cuoi);try{var x=gan(e,L),h=x&&!e.defaultPrevented?x.getAttribute("href"):"";if(/^tel:/i.test(h)){if(/933000870$/.test(h.replace(/\D/g,""))){ghi("goi","thang")}}else if(h){ghi("zalo","thang")}}catch(z){}}
+function bam(e){try{if(e.target===a){return}var p=gan(e,".clp,.zlp");
+if(p&&gan(e,".clp__close,.zlp__close,.clp__overlay,.zlp__overlay")){if(e.isTrusted){ghi(kenh(p),so(p)>2?"go_so":"dong")}}
+else if(p&&gan(e,".ws1GeneralFormSendBtn")&&!gan(e,'[class*="--js-off"]')&&so(p)>8){ghi(kenh(p),"gui_so")}
+if(gan(e,L)){window.removeEventListener("click",cuoi);window.addEventListener("click",cuoi);setTimeout(mo,0)}}catch(z){}}
+function go(e){try{var p=gan(e,".clp,.zlp");if(p&&so(p)>2){ghi(kenh(p),"go_so")}}catch(z){}}
+function day(){try{if(!nho||!document.body){return}if(!a){a=document.createElement("a");a.style.display="none";a.addEventListener("click",function(e){e.preventDefault()})}a.setAttribute("href","/"+nho);document.body.appendChild(a);a.click();a.remove()}catch(z){}}
+window.addEventListener("click",bam,true);window.addEventListener("input",go,true);
+document.addEventListener("visibilitychange",function(){if(document.visibilityState==="hidden"){day()}},true);window.addEventListener("pagehide",day,true);window.addEventListener("beforeunload",day,true)})();</script>
