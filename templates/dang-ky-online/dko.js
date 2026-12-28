@@ -431,27 +431,30 @@ __CHUNG__
   }
   function splitNew(el, part, cam) {
     var all = function (s) { return [].slice.call(el.querySelectorAll(s)); }, cut = function (l) { l.forEach(function (x) { x.remove(); }); }, list = el.querySelector('.dko__facts'), head = list.previousElementSibling;
-    var money = function (x) { return /^✓(Ưu đãi giảm|Ưu đãi riêng|Voucher FPT|Phí hoà mạng|Giá |Mỗi camera)/.test(x.textContent); }, add = function (s) { var li = list.lastElementChild.cloneNode(true); li.querySelector('.dko__fact-text').textContent = s; list.insertBefore(li, list.firstChild); };
+    var sale = function (x) { return /^✓(Ưu đãi giảm|Ưu đãi riêng|Voucher FPT)/.test(x.textContent); }, add = function (s) { var li = list.lastElementChild.cloneNode(true); li.querySelector('.dko__fact-text').textContent = s; list.insertBefore(li, list.firstChild); };
+    el.classList.add('dko__sheet--js-wide');
     if (part === 1) {
-      cut(all('.dko__h--gift, .dko__gifts')); cut(all('.dko__fact').filter(function (x) { return !money(x); }));
+      var g = all('.dko__gift'), n = g.length > 5 ? Math.ceil(g.length / 2) : g.length;
+      g.forEach(function (x) { x.style.width = 'calc(' + (100 / n).toFixed(3) + '% - 1.2rem)'; });
+      head.remove(); cut(all('.dko__fact').filter(function (x) { return !sale(x); }));
       return;
     }
     var name = el.querySelector('.dko__name'), plan = el.querySelector('.dko__place');
-    plan.textContent = name.textContent + ' · ' + plan.textContent; name.textContent = 'Thiết bị, quyền lợi và bảo hành';
-    cut(all('.dko__hero-pic, .dko__big, .dko__cols')); cut(all('.dko__fact').filter(function (x) { return money(x) || /^✓Thiết bị Wi-Fi do FPT/.test(x.textContent); }));
-    head.textContent = 'Bảo hành và lưu ý';
+    plan.textContent = name.textContent + ' · ' + plan.textContent; name.textContent = 'Bảo hành và điều cần biết';
     if (/Camera/.test(el.querySelector('.dko__gifts').textContent)) { add('Camera lỗi phần cứng được đổi 1 đổi 1 trong 24 tháng, khi còn duy trì Gói An Tâm.'); }
     if (!cam) { add('Bảo trì tại nhà không thu phí. Thiết bị Wi-Fi do FPT cho mượn, lỗi được đổi miễn phí, trả lại khi ngừng dùng.'); }
+    head.remove(); cut(all('.dko__hero-pic, .dko__big, .dko__cols, .dko__h--gift, .dko__gifts')); cut(all('.dko__fact').filter(function (x) { return sale(x) || /^✓Thiết bị Wi-Fi do FPT/.test(x.textContent); }));
   }
   function shot(root, own, small, part, cam) {
     var sheet = q(root, small ? '.dko__mini' : '.dko__sheet');
     return loadShot(0).then(function (h2c) {
       return h2c(sheet, {
-        scale: 2, backgroundColor: '#ffffff', logging: false, useCORS: true, windowWidth: own && !part ? 1200 : 800, scrollX: 0, scrollY: 0,
+        scale: 2, backgroundColor: '#ffffff', logging: false, useCORS: true, windowWidth: !own === !part ? 800 : 1200, scrollX: 0, scrollY: 0,
         ignoreElements: function (e) { return e.tagName === 'IFRAME' || e.tagName === 'VIDEO' || (e.tagName === 'SECTION' && !e.contains(sheet)); },
         onclone: function (doc, el) {
           if (small) { el.classList.remove('dko__off--js'); el.style.zoom = ''; return; }
-          if (part) { (own ? split : splitNew)(el, part, cam); el.classList.add('dko__sheet--js-two'); }
+          if (part && !own) { splitNew(el, part, cam); return; }
+          if (part) { split(el, part, cam); el.classList.add('dko__sheet--js-two'); }
           var c = el.querySelectorAll('.dko__col'), g = el.querySelectorAll('.dko__gift'), nar = !own || part;
           el.classList.add(nar ? 'dko__sheet--js-shot' : 'dko__sheet--js-own');
           if (nar) {
@@ -486,7 +489,7 @@ __CHUNG__
     var one = function (p) { return shot(root, !!st.own, small, p, cam); };
     (two ? one(1).then(function (x) { return one(2).then(function (y) { return [x, y]; }); }) : one(0).then(function (x) { return [x]; })).then(function (l) {
       var base = st.kc ? 'khach-cu-' + slug(st.kc.code) : st.own ? 'goi-cuoc-' + slug(st.own.code) + (small ? '-rut-gon' : '') : 'chi-phi-' + (cam ? 'camera' : slug(st.ma)) + '-' + (st.ws || prov(st)[0]), f = null, urls;
-      var names = two ? [base + '-1-cuoc.jpg', base + (st.own ? '-2-bao-tri.jpg' : '-2-thiet-bi.jpg')] : [base + '.jpg'];
+      var names = two ? (st.own ? [base + '-1-cuoc.jpg', base + '-2-bao-tri.jpg'] : [base + '-1-chi-phi.jpg', base + '-2-luu-y.jpg']) : [base + '.jpg'];
       b.textContent = name;
       if (ios) {
         try { f = l.map(function (x, i) { return new File([x], names[i], { type: x.type }); }); if (!navigator.canShare || !navigator.canShare({ files: f })) { f = null; } } catch (e) { f = null; }

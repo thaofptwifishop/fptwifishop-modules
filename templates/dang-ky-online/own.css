@@ -133,3 +133,26 @@
 .w1-freecustom-copN .dko__sheet--js-two .dko__refer{margin:1rem 0 0;padding:1rem 1.2rem;font-size:1.6rem;line-height:1.4}
 .w1-freecustom-copN .dko__sheet--js-two .dko__refer-main{font-size:2rem;line-height:1.3}
 .w1-freecustom-copN .dko__sheet--js-two .dko__refer-note{font-size:1.4rem}
+.w1-freecustom-copN .dko__sheet--js-wide{width:120rem;padding:2rem 2.8rem 1.8rem;border-radius:0;box-shadow:none}
+.w1-freecustom-copN .dko__sheet--js-wide .dko__name{font-size:3rem}
+.w1-freecustom-copN .dko__sheet--js-wide .dko__place{font-size:1.9rem;line-height:1.4}
+.w1-freecustom-copN .dko__sheet--js-wide .dko__big{min-width:30rem}
+.w1-freecustom-copN .dko__sheet--js-wide .dko__big-key{font-size:1.9rem}
+.w1-freecustom-copN .dko__sheet--js-wide .dko__big-val{font-size:4rem;line-height:1.25}
+.w1-freecustom-copN .dko__sheet--js-wide .dko__big-sub{font-size:1.9rem}
+.w1-freecustom-copN .dko__sheet--js-wide .dko__h{margin:1rem 0 .2rem;font-size:2.3rem}
+.w1-freecustom-copN .dko__sheet--js-wide .dko__h--gift{margin-bottom:1rem;font-size:2.5rem}
+.w1-freecustom-copN .dko__sheet--js-wide .dko__gift{margin-bottom:.6rem;font-size:1.7rem;line-height:1.35}
+.w1-freecustom-copN .dko__sheet--js-wide .dko__gift-name{font-size:2rem;line-height:1.3}
+.w1-freecustom-copN .dko__sheet--js-wide .dko__perks{margin-top:.4rem}
+.w1-freecustom-copN .dko__sheet--js-wide .dko__perk{margin-bottom:.4rem;font-size:1.75rem;line-height:1.35}
+.w1-freecustom-copN .dko__sheet--js-wide .dko__col{width:calc(50% - 1.4rem)}
+.w1-freecustom-copN .dko__sheet--js-wide .dko__row{padding:.65rem 0;font-size:1.9rem;line-height:1.4}
+.w1-freecustom-copN .dko__sheet--js-wide .dko__row--total{padding:.8rem 0;font-size:2.4rem}
+.w1-freecustom-copN .dko__sheet--js-wide .dko__pay{padding:.65rem 0;font-size:1.9rem;line-height:1.4}
+.w1-freecustom-copN .dko__sheet--js-wide .dko__facts{margin-top:1.4rem}
+.w1-freecustom-copN .dko__sheet--js-wide .dko__fact{width:100%;margin-bottom:1.2rem;font-size:2.4rem;line-height:1.45}
+.w1-freecustom-copN .dko__sheet--js-wide .dko__tick{min-width:3.2rem}
+.w1-freecustom-copN .dko__sheet--js-wide .dko__foot{font-size:2rem}
+.w1-freecustom-copN .dko__sheet--js-wide .dko__gift{padding:1rem}
+.w1-freecustom-copN .dko__sheet--js-wide .dko__cols + .dko__facts .dko__fact{margin-bottom:0;font-size:1.9rem}
