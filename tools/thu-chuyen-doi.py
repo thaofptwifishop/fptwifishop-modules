@@ -53,7 +53,7 @@ T = [
     ('bai tin, form mau cu', 'huong-dan-chon-goi-cuoc-wifi-phu-hop-cho-gia-dinh', '', '.w31-ctaregister-1', 'FORM', {'input[placeholder="Họ và tên"]': 'Nguyen Van A'}),
     ('cong tac vien (khong tinh chuyen doi)', 'cong-tac-vien', '', '.ctv-form', '', {'.ctv-form-name': 'Nguyen Van A'}),
 ]
-TRA = {'InsertIntoFormDataJS': '"Ok"', 'ValidateDesktopMouseMoveDis': '"d"', 'ValidateDesktopMouseMove': '"m"', 'GetCheckLoginJS': '"Failed"', 'GetConVersionSetJS': '{"id":0,"conversionSet":"tel;zalo;goi_mo;goi_dong;goi_go_so;goi_thang;goi_gui_so;zalo_mo;zalo_dong;zalo_go_so;zalo_thang;zalo_gui_so","bot":3,"accessNoRead":2,"timeRead":17,"timeCount":1,"type":"GoogleAds"}'}
+TRA = {'InsertIntoFormDataJS': '"Ok"', 'ValidateDesktopMouseMoveDis': '"d"', 'ValidateDesktopMouseMove': '"m"', 'GetCheckLoginJS': '"Failed"', 'GetConVersionSetJS': '{"id":0,"conversionSet":"tel;zalo;goi_mo;goi_dong;goi_go_so;goi_hotline;goi_thang;goi_hotline_thang;goi_gui_so;zalo_mo;zalo_dong;zalo_go_so;zalo_hotline;zalo_thang;zalo_hotline_thang;zalo_gui_so","bot":3,"accessNoRead":2,"timeRead":17,"timeCount":1,"type":"GoogleAds"}'}
 
 
 def nhan_ads(ma):
