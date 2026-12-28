@@ -59,7 +59,7 @@ class May:
                 o.append((pos, '<section class="w1-shared" data-id="%s" data-position="%d">%s</section>' % (k, pos, ten)))
         js = '<script>document.addEventListener("click",function(e){var s=e.target.closest("section.w1-freecustom");if(s)parent.postMessage(s.className.match(/cop\\d+/)[0],"*")})</script>' if sua else ''
         return ('<!DOCTYPE html><html><head><title>%s</title><meta name="description" content="%s"><meta name="robots" content="%s"><link rel="canonical" href="%s"><meta property="og:image" content="%s/%s">%s</head>'
-                '<body><div class="light-main" data-pageid="landing-%s">%s</div>%s</body></html>') % (t['title'], t['des'], t['robots'], t['canonical'], G, t['img'], s.hc.get('HeadCode', '') + t['head'], t['id'], ''.join(x for _, x in sorted(o, key=lambda z: z[0])), js)
+                '<body><div class="light-main" data-pageid="landing-%s">%s</div>%s</body></html>') % (t['title'], t['des'], t['robots'], t['canonical'], G, t['img'], s.hc.get('HeadCode', '').replace('\n', '\r\n') + t['head'], t['id'], ''.join(x for _, x in sorted(o, key=lambda z: z[0])), js)
 
     def ql(s):
         rows = ''.join('<tr data-id="%s" data-slug="%s"><td><a href="/%s">%s</a></td><td><span class="mn1UpdateCategoryBtn">Sửa</span></td></tr>' % (t['id'], k, k, t['ten']) for k, t in s.trang.items())
