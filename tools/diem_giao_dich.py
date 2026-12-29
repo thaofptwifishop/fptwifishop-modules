@@ -22,16 +22,21 @@ def na(i):
     return ' ws1adsitem' + ('' if i else ' ws1NoDelete')
 
 
-BD = json.load(open(os.path.join(R, 'data/ban-do-diem.json'), encoding='utf-8'))
+def vi_tri():
+    """written address -> "lat,lng" of the pin in our own Google My Maps map (data/ban-do-diem-giao-dich.kml = the file imported there)"""
+    k = open(os.path.join(R, 'data/ban-do-diem-giao-dich.kml'), encoding='utf-8').read()
+    return {html.unescape(d): '%s,%s' % (lat, lng) for d, lng, lat in re.findall(r'<Data name="Địa chỉ"><value>(.*?)</value>.*?<coordinates>([\d.]+),([\d.]+),0<', k)}
 
-# off since 29/12/2026: Google's embed by name/address opens the listing of other FPT salespeople (their name, phone). DIEM_GIAO_DICH.md
-HIEN_BAN_DO = False
+
+# never embed Google Maps by name or address: it opens the listing (name, phone) of other FPT salespeople. DIEM_GIAO_DICH.md
+BAN_DO = '1EACQ79VEk5WJrNXU56hkpn7plXKNKJ0'
+VT = vi_tri()
 
 
 def the(x, i, tinh, h='h4'):
-    """map button only where tools/ban-do-diem.py saw Google find the right place"""
+    """map button only for the offices that have a pin"""
     e = html.escape
-    q = HIEN_BAN_DO and BD.get('%s|%s' % (x['dia_chi'], tinh))
+    q = VT.get('%s, %s' % (re.sub(r'\s*\([^)]*\)', '', x['dia_chi']), tinh))
     return ('<li class="gspd__card%s"><%s class="gspd__name ws1Name">FPT Telecom %s</%s><p class="gspd__addr allowedit">%s</p><p class="gspd__time allowedit">%s</p>%s</li>') % (
         na(i), h, e(x['ten']), h, e(x['dia_chi']), e(x['gio']),
         '<button type="button" class="gspd__map" data-value="%s" aria-label="Xem bản đồ FPT Telecom %s">Xem bản đồ</button>' % (e(q), e(x['ten'])) if q else '')

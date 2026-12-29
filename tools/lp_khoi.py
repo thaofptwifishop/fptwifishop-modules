@@ -15,6 +15,7 @@ sys.dont_write_bytecode = True
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import gon  # noqa: E402
 import ngay  # noqa: E402
+from diem_giao_dich import BAN_DO  # noqa: E402
 
 R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 S = 'https://fptwifishop.vn'
@@ -133,7 +134,7 @@ class Trang:
         c = '\n'.join(re.sub(r'^\.', '.w1-freecustom-copN .', rd('templates/goi/%s.css' % x).rstrip('\n'), flags=re.M) for x in css.split())
         out = '<input type="hidden" class="display-none preventedit" data-ws1light1class="w1-freecustom-copN">\n<style>\n%s\n</style>\n%s\n' % (c, than)
         if js:
-            out += '<script>\n' + rd('templates/goi/%s.js' % js).replace('__TU__', KM['tu']).replace('__DEN__', KM['den']).replace('/*DONG*/', "\n    pick(t, 'dong', b.getAttribute('data-line'));" if s.nhieu_dong() else '') + '</script>\n'
+            out += '<script>\n' + rd('templates/goi/%s.js' % js).replace('__TU__', KM['tu']).replace('__DEN__', KM['den']).replace('__BAN_DO__', BAN_DO).replace('/*DONG*/', "\n    pick(t, 'dong', b.getAttribute('data-line'));" if s.nhieu_dong() else '') + '</script>\n'
         s.ra[f] = out
 
     def dung(s):

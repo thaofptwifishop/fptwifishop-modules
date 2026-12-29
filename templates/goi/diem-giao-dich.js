@@ -32,7 +32,7 @@
     m.title = 'B\u1ea3n \u0111\u1ed3 ' + ten;
     m.setAttribute('allowfullscreen', '');
     m.setAttribute('referrerpolicy', 'no-referrer-when-downgrade');
-    m.src = 'https://www.google.com/maps?q=' + encodeURIComponent(q) + '&hl=vi&z=16&output=embed';
+    m.src = 'https://www.google.com/maps/d/embed?mid=__BAN_DO__&hl=vi&ll=' + q + '&z=17';
     h.appendChild(tao('p', 'gspd__fname', ten));
     var x2 = tao('button', 'gspd__fclose', '\u0110\u00f3ng');
     x2.type = 'button';
