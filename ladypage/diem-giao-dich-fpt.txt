@@ -6,7 +6,7 @@ dich-vu: Điểm giao dịch FPT
 img: /Files/224/phu-nu-xem-ban-do-dinh-vi.jpg 1536x1024 | Tìm điểm giao dịch FPT gần nhất trên bản đồ điện thoại
 ---
 # Điểm giao dịch FPT gần bạn: địa chỉ và giờ làm việc
-FPT Telecom có 303 điểm giao dịch tại 34 tỉnh thành. Bạn gõ tên phường, quận hoặc chọn tỉnh để xem địa chỉ, giờ mở cửa.
+FPT Telecom có 303 điểm giao dịch tại 34 tỉnh thành. Bạn gõ tên phường, quận hoặc chọn tỉnh để xem địa chỉ, giờ mở cửa và bản đồ.
 nut: Tìm điểm gần bạn -> #danh-sach
 - Hầu hết các điểm mở cửa thứ Bảy
 - Hơn 70 điểm mở cả Chủ Nhật
@@ -48,7 +48,7 @@ Bạn ở nhà vẫn đăng ký được, xem trước [giá lắp mạng FPT](/
 == hoi-dap
 ## Hỏi đáp về điểm giao dịch FPT
 ### FPT Telecom gần đây nhất ở đâu?
-Bạn gõ tên phường, quận hoặc tên đường vào ô tìm kiếm ở trên, các điểm phù hợp sẽ hiện ra. Mỗi điểm có ghi địa chỉ và giờ làm việc.
+Bạn gõ tên phường, quận hoặc tên đường vào ô tìm kiếm ở trên, các điểm phù hợp sẽ hiện ra. Bấm "Xem bản đồ" để xem vị trí ngay trên trang.
 ### Điểm giao dịch FPT mở cửa mấy giờ?
 Các điểm mở từ 7h30 hoặc 8h sáng, đóng cửa lúc 17h30 hoặc 18h. Nhiều nơi nghỉ trưa đến 13h30. Giờ từng điểm có ghi trong danh sách.
 ### Chi nhánh FPT Telecom có làm việc Chủ Nhật không?
