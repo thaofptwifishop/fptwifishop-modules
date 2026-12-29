@@ -5,7 +5,7 @@ kết nối repo, đọc DIEM_GIAO_DICH.md, làm module điểm giao dịch mẫ
 ---- HẾT ----
 
 ## ⚠️ BẢN ĐỒ ĐANG TẮT (29/12, Thao phát hiện)
-Nhúng Google Maps theo tên/địa chỉ (`maps?q=<chữ>&output=embed`) hiện trang doanh nghiệp + SĐT của sale FPT khác (vd "Lắp Đặt Wifi FPT Vĩnh Long"). KHÔNG dùng lại cách này, cả ở trang tỉnh. Hướng: nhúng My Maps của Thao (ghim, nội dung của mình; nền ít nhãn). Dự phòng: `maps?q=<lat>,<lng>&output=embed` chỉ hiện ghim, không hiện thẻ. Bật lại: `HIEN_BAN_DO` trong `tools/diem_giao_dich.py`.
+Nhúng Google Maps theo tên/địa chỉ (`maps?q=<chữ>&output=embed`) hiện trang doanh nghiệp + SĐT của sale FPT khác (vd "Lắp Đặt Wifi FPT Vĩnh Long"). KHÔNG dùng lại cách này, cả ở trang tỉnh. Hướng: nhúng My Maps "Điểm giao dịch FPT Telecom toàn quốc" (tài khoản web u/2, mid 1EACQ79VEk5WJrNXU56hkpn7plXKNKJ0; 282 ghim cam, chỉ địa chỉ + giờ; nền "Tập bản đồ đơn giản": có tên đường, không có tên cửa hàng – đừng đổi nền). 29/12: ĐANG RIÊNG TƯ vì chia sẻ công khai sẽ hiện tên thật của tài khoản → chờ Thao chọn cách xử lý tên. Mở được rồi: khung `https://www.google.com/maps/d/embed?mid=<mid>&ll=<lat>,<lng>&z=17`, vị trí từng điểm ở `data/ban-do-diem-giao-dich.kml` (Google tìm theo địa chỉ, đã đối chiếu; nhập lại bằng file KML này, CSV thì không giấu được cột tọa độ). Dự phòng: `maps?q=<lat>,<lng>&output=embed` chỉ hiện ghim, không hiện thẻ. Bật lại: `HIEN_BAN_DO` trong `tools/diem_giao_dich.py`.
 
 ## Đang có
 - 1 nguồn: `data/phong-giao-dich.json` (303 điểm: 302 của fpt.vn + Bàu Bàng). Mọi nơi lấy từ đây: /diem-giao-dich-fpt (landing 97872, cop1206), bài /danh-sach-diem-giao-dich-tai-binh-duong (blog 163576).
