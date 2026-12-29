@@ -38,6 +38,9 @@
     x2.type = 'button';
     h.appendChild(x2);
     f.appendChild(h);
+    if (/iPhone|iPad|iPod/.test(navigator.userAgent) && !/CriOS|EdgiOS/.test(navigator.userAgent)) {
+      f.appendChild(tao('p', 'gspd__fnote', 'Safari tr\u00ean iPhone c\u00f3 th\u1ec3 kh\u00f4ng hi\u1ec7n b\u1ea3n \u0111\u1ed3. Anh/ch\u1ecb d\u00f9ng Chrome ho\u1eb7c tr\u00ecnh duy\u1ec7t kh\u00e1c \u0111\u1ec3 xem \u1ea1.'));
+    }
     f.appendChild(m);
     sau.parentNode.insertBefore(f, sau.nextSibling);
     var r = f.getBoundingClientRect();

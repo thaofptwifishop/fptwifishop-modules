@@ -33,6 +33,7 @@
 .w1-freecustom-copN .gspd__fhead{display:flex;align-items:center;justify-content:space-between;padding:.6rem .6rem .6rem 1.6rem}
 .w1-freecustom-copN .gspd__fname{margin:0;color:#1d1d1d;font-size:1.6rem;font-weight:700;line-height:1.4}
 .w1-freecustom-copN .gspd__fclose{min-width:4.4rem;height:4.4rem;padding:0 1.2rem;border:0;border-radius:.8rem;background:#fff1e6;color:#c2410c;font-family:inherit;font-size:1.5rem;font-weight:700;cursor:pointer}
+.w1-freecustom-copN .gspd__fnote{margin:0;padding:0 1.6rem 1rem;color:#5b6475;font-size:1.4rem;line-height:1.5}
 .w1-freecustom-copN .gspd__fmap{display:block;width:100%;height:40rem;border:0;background:#e5e7eb}
 .w1-freecustom-copN .gspd__note{margin:0 0 1rem;padding:1.6rem 2rem;border-radius:1.2rem;background:#fff1e6;color:#374151;font-size:1.5rem;line-height:1.6}
 .w1-freecustom-copN .gspd__tel{color:#c2410c;font-weight:700;text-decoration:underline}
@@ -384,6 +385,9 @@
     x2.type = 'button';
     h.appendChild(x2);
     f.appendChild(h);
+    if (/iPhone|iPad|iPod/.test(navigator.userAgent) && !/CriOS|EdgiOS/.test(navigator.userAgent)) {
+      f.appendChild(tao('p', 'gspd__fnote', 'Safari tr\u00ean iPhone c\u00f3 th\u1ec3 kh\u00f4ng hi\u1ec7n b\u1ea3n \u0111\u1ed3. Anh/ch\u1ecb d\u00f9ng Chrome ho\u1eb7c tr\u00ecnh duy\u1ec7t kh\u00e1c \u0111\u1ec3 xem \u1ea1.'));
+    }
     f.appendChild(m);
     sau.parentNode.insertBefore(f, sau.nextSibling);
     var r = f.getBoundingClientRect();
