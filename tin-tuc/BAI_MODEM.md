@@ -20,10 +20,12 @@ Thao 29/12: được chụp giao diện từ trang giả lập đào tạo FPT, 
 - Nhiều ảnh trong 1 mục: KHÔNG chèn H3 giữa các ảnh, số bước sẽ đánh lại từ 1.
 - Trang nào lưu bằng nút Add (AC1000C mở port) thì ghi đúng Add, `buoc.txt` hay ghi nhầm Apply.
 
+- BE6500C giao diện Actiontec (menu bung khi rê chuột): dùng `python3 tools/chup-be6500c.py`, thêm cảnh ở `main()`.
+- Sự thật máy: tự tra fpt.vn + ảnh tem trước, chỉ hỏi Thao câu nào không tra được (Thao 29/12 không muốn hỏi nhiều).
+
 ## Hàng đợi (lượt tìm/tháng 12/2026)
 | Máy | Lệnh | Lượt tìm | Chụp thử 29/12 |
 |---|---|---|---|
 | AX3000GZ V2, V3 (gộp 1 bài) | AX3000GZ_V2, AX3000GZV3 | 70 + 170 | đủ; V3 bỏ qua 4 dòng mở mục, không ảnh hưởng |
-| BE6500C (ONT + AP) | ONT_BE6500C, BE6500C | 70 | THIẾU menu con → sửa công cụ trước |
 | BE12000Z | BE12000 | 40 | thiếu phần đổi WiFi MLO |
 Không làm: AC1000F (hướng khách đổi modem WiFi 6), BE15000Z (không có hướng dẫn). AX3000S bản AP: chưa so khác biệt với bản ONT.
