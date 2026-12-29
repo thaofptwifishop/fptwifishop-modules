@@ -169,6 +169,7 @@
 ["/huong-dan-su-dung-access-point-ax8000c","Hướng Dẫn Sử Dụng Access Point AX8000C Chi Tiết","Hướng dẫn sử dụng Access Point AX8000C (WF-810) qua app FPT 360 WiFi: cài đặt, Mesh Pod, Adapt, Guard, Control…","b",""],
 ["/huong-dan-su-dung-ax1800gz-3000gz","Hướng Dẫn Sử Dụng AX1800GZ & AX3000GZ Chi Tiết Từ A–Z","Hướng dẫn cấu hình modem FPT AX1800GZ và AX3000GZ: đăng nhập WebGUI 192.168.1.1, đổi mật khẩu WiFi, tách sóng…","b",""],
 ["/huong-dan-su-dung-hi-fpt-moi-nhat","Hi FPT là gì? Cách tải, đăng nhập và sử dụng Hi FPT","Ứng dụng Hi FPT là gì, dùng để làm gì? Cách tải và đăng nhập, đổi mật khẩu WiFi, chặn máy lạ, khởi động lại modem…","b",""],
+["/huong-dan-su-dung-modem-ax3000s","AX3000S: đổi mật khẩu WiFi, cài PPPoE, mở port modem FPT","Hướng dẫn modem FPT AX3000S có ảnh từng bước: đăng nhập 192.168.1.1, đổi tên và mật khẩu WiFi, tạo WiFi 2.4GHz cho…","b",""],
 ["/huong-dan-su-dung-ont-ac1000hi","Hướng Dẫn Sử Dụng ONT AC1000HI (AX3000HI) Chi Tiết Từ A–Z","Hướng dẫn cấu hình ONT FPT AC1000HI (AX3000HI): đăng nhập 192.168.1.1, WAN PPPoE, WiFi 2.4/5GHz, Band-steering, Port…","b",""],
 ["/huong-dan-su-dung-ont-ac1000z","Hướng Dẫn Sử Dụng ONT AC1000Z Chi Tiết Từ A–Z","Hướng dẫn cấu hình ONT FPT AC1000Z (ZTE ZXHN F671Y): đăng nhập 192.168.1.1, WAN PPPoE, WiFi, Mesh với AC1200Z, IGMP…","b",""],
 ["/huong-dan-su-dung-router-draytek-vigor-2927","Hướng Dẫn Sử Dụng Router Draytek Vigor 2927 Chi Tiết","Hướng dẫn sử dụng Draytek Vigor 2927 chi tiết: cấu hình PPPoE, IPTV, NAT Port Redirection, Open Ports, DMZ cho doanh…","b",""],
