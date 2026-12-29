@@ -31,3 +31,4 @@ Nhúng Google Maps theo tên/địa chỉ (`maps?q=<chữ>&output=embed`) hiện
 - ✅ 29/12: 33 tỉnh còn lại lên web, cop1212 (An Giang) đến cop1244 (Vĩnh Long) theo thứ tự chữ cái không dấu của slug, bỏ TP.HCM; vị trí 12, trên footer cop290. Ô `diem_giao_dich` đã bật ở cả 34 tỉnh → `tools/tinh.py` tự sinh, `bai.sh lech` tự kiểm.
 - Khớp phường: `build_diem.py` tự đổi phường/xã cũ trong địa chỉ sang phường mới (`ten_cu`); 5 văn phòng khai tay ở `TAY` (Ea Kar, Cư Jút, Văn Yên, Châu Cầu, Quảng Lợi). Kỳ Anh (Hà Tĩnh) cố ý để trống: địa chỉ không ghi phường, ghim không nằm ở Xã Kỳ Anh. Văn phòng mới mà lệnh in "chua ro phuong" → thêm vào `TAY`.
 - Sửa sau này: sinh lại → đẩy → `__dangNhieu([['lap-mang-fpt-<tinh>',['m7-diem-giao-dich']]],SHA)`. KHÔNG `__add` lần nữa.
+- 29/12 đã sửa: JS của khối phải kiểm `window.top` (trình sửa nạp trang trong iframe), thiếu thì HTML lưu dính trạng thái chạy ("Xem thêm -2 điểm"). Dán lại đủ 34 trang.

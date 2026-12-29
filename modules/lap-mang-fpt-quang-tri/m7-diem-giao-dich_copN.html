@@ -170,7 +170,11 @@
   if (window.gspdTinh && window.gspdTinh.destroy) { window.gspdTinh.destroy(); }
   var goc0 = new WeakMap(), phuong = '', cu = '', mat = null, nho = window.matchMedia('(max-width:767px)');
   var each = function (g, s, f) { Array.prototype.forEach.call(g.querySelectorAll(s), f); };
-  var ed = function (el) { return /EditViewLight/i.test(location.href) || !!el.closest('.divWs1LightMainFrame'); };
+  var ed = function (el) {
+    if (/EditViewLight/i.test(location.href)) { return true; }
+    try { if (window.top !== window && /EditViewLight/i.test(window.top.location.href)) { return true; } } catch (err) { }
+    return !!el.closest('.divWs1LightMainFrame');
+  };
   var tinh = function (f) { each(document, '.gspd--tinh', function (g) { if (!ed(g)) { f(g); } }); };
   var dong = function (g) { each(g, '.gspd__frame', function (f) { f.parentNode.removeChild(f); }); };
   var diem = function (c) {
