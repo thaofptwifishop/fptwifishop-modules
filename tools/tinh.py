@@ -56,12 +56,14 @@ else:
     print('(khong co seo trong data: giu m3-seo viet tay)')
 run('python3', 'templates/tinh/build_khung.py', dp)
 run('python3', 'templates/tinh/build_hero.py', dp)
+if TT.get('diem_giao_dich'):  # FPT offices above the footer: only provinces Thao has approved (DIEM_GIAO_DICH.md)
+    run('python3', 'templates/tinh/build_diem.py', dp)
 run('node', 'tools/lint.js', '--loi', 'modules/lap-mang-fpt-%s' % slug, 'head/lap-mang-fpt-%s.html' % slug)
 run('node', 'tools/check-chung.js', 'modules/lap-mang-fpt-%s' % slug, 'head/lap-mang-fpt-%s.html' % slug)
 
 m = 'modules/lap-mang-fpt-%s/' % slug
 print('\nXong. File de dan (theo thu tu tren trang):')
-for f in ['m0-hero', 'm1-bang-gia', 'm5-wifi7', 'm2-an-tam', 'm6-triple', 'quy-trinh', 'm3-seo', 'm4-de-lai-so', 'vi-sao-chon']:
+for f in ['m0-hero', 'm1-bang-gia', 'm5-wifi7', 'm2-an-tam', 'm6-triple', 'quy-trinh', 'm3-seo', 'm4-de-lai-so', 'vi-sao-chon', 'm7-diem-giao-dich']:
     p = m + f + '_copN.html'
     if os.path.exists(p):
         print('  ' + p)

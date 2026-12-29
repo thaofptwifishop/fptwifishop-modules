@@ -1,7 +1,7 @@
 # ĐIỂM GIAO DỊCH FPT (văn phòng) – 29/12/2026
 
 ---- COPY VÀO CHAT MỚI ----
-kết nối repo, đọc DIEM_GIAO_DICH.md, làm module điểm giao dịch mẫu cho trang TP.HCM
+kết nối repo, đọc DIEM_GIAO_DICH.md, làm tiếp module điểm giao dịch trang tỉnh (mẫu TP.HCM đã có)
 ---- HẾT ----
 
 ## ⚠️ BẢN ĐỒ: CHỈ DÙNG MY MAPS (29/12, Thao phát hiện lỗi)
@@ -19,11 +19,12 @@ Nhúng Google Maps theo tên/địa chỉ (`maps?q=<chữ>&output=embed`) hiện
 1. Lấy mảng `offices` trong HTML trang fpt.vn/vi/khach-hang-ca-nhan/ho-tro/lien-he-24-7/diem-giao-dich (firecrawl rawHtml, maxAge 0) → raw.json; báo Thao điểm khác.
 2. `python3 tools/phong-giao-dich.py raw.json <dd/mm/yyyy>`. Đổi tổng số → sửa số 303 trong `ladypage/diem-giao-dich-fpt.txt`.
 3. Điểm mới/đổi địa chỉ: `tools/ban-do-diem.py` (3 bước ở đầu file).
-4. `python3 tools/lp.py xong diem-giao-dich-fpt`, `python3 tools/bai.py xong --nho danh-sach-diem-giao-dich-tai-binh-duong` (nếu Bình Dương đổi), sinh lại module trang tỉnh có thay đổi (khi đã làm).
+4. `python3 tools/lp.py xong diem-giao-dich-fpt`, `python3 tools/bai.py xong --nho danh-sach-diem-giao-dich-tai-binh-duong` (nếu Bình Dương đổi), `python3 tools/tinh.py <tinh>` cho tỉnh có thay đổi rồi dán lại m7.
 
 ## VIỆC CHỜ: module cho 34 trang tỉnh (Thao đã chốt 29/12)
 - Vị trí: ngay trên chân trang, dưới khối "Thiết bị & camera" (vị trí < 13). Ghi thẳng địa chỉ vào trang, chỉ điểm của tỉnh đó.
 - Thẻ: tên, địa chỉ, giờ, nút "Xem bản đồ" (khung trong trang, KHÔNG rời trang). KHÔNG ghi 1900 6600. Màu, thẻ đồng nhất với web.
 - Hiện 6 điểm đầu + "Xem thêm"; tỉnh sáp nhập có nút chọn tỉnh cũ.
 - Ghi chú: "Đây là văn phòng của FPT Telecom, hỗ trợ đóng cước và hợp đồng. Đăng ký lắp mới gọi 0933 000 870." + link "Xem tất cả điểm giao dịch" → /diem-giao-dich-fpt#<tinh>.
-- Làm mẫu TP.HCM → Thao duyệt → 33 tỉnh. Nối vào `bai.sh lech` và lệnh đồng bộ.
+- 29/12: mẫu TP.HCM đã sinh, CHƯA dán lên web, chờ Thao duyệt: `modules/lap-mang-fpt-ho-chi-minh/m7-diem-giao-dich_copN.html` (mặc định mở Bình Dương như bảng giá). Sinh bằng `python3 templates/tinh/build_diem.py data/tinh-<tinh>.json` (thêm CSS/JS: `templates/tinh/diem-giao-dich.css|js`); đã chạy thử đủ 34 tỉnh không lỗi.
+- Duyệt xong: thêm module vào trang (vị trí < 13, ngay trên chân trang) → 33 tỉnh: ghi `"diem_giao_dich": true` vào `thong_tin` trong `data/tinh-<tinh>.json`, từ đó `tools/tinh.py` tự sinh kèm và `bai.sh lech` tự kiểm.

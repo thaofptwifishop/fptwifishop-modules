@@ -16,7 +16,7 @@ import sys
 
 R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 G = 'https://fptwifishop.vn'
-KHOI = ['m0-hero', 'm1-bang-gia', 'm5-wifi7', 'm2-an-tam', 'm6-triple', 'quy-trinh', 'm3-seo', 'm4-de-lai-so', 'vi-sao-chon', 'dau-trang', 'tinh-gia', 'so-sanh', 'ai-chon', 'hoi-dap']
+KHOI = ['m0-hero', 'm1-bang-gia', 'm5-wifi7', 'm2-an-tam', 'm6-triple', 'quy-trinh', 'm3-seo', 'm4-de-lai-so', 'vi-sao-chon', 'm7-diem-giao-dich', 'dau-trang', 'tinh-gia', 'so-sanh', 'ai-chon', 'hoi-dap']
 rd = lambda p: open(p, encoding='utf-8').read()
 
 

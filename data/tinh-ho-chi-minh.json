@@ -1565,6 +1565,7 @@
  "dong_bo_gia": "/bang-gia-fpt 26/12/2026 10:08",
  "thong_tin": {
   "lap": "trong_ngay",
-  "vung_chu": "TP.HCM, Bình Dương, Vũng Tàu cũ"
+  "vung_chu": "TP.HCM, Bình Dương, Vũng Tàu cũ",
+  "diem_giao_dich": true
  }
 }
