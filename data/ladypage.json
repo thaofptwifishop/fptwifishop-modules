@@ -29,7 +29,7 @@
    "khoi": [
     {"file": "modules/dang-ky-online/tinh-chi-phi_copN.html", "cop": "cop1175", "id": "1215230", "vi_tri": 1}
    ]},
-  "diem-giao-dich-fpt": {"id": "97872", "robots": "index,follow", "ngay": "2026-12-29", "con": ["xin lập chỉ mục"], "tieu_de": ["Điểm giao dịch FPT gần bạn: 303 địa chỉ, giờ làm việc", "Tìm điểm giao dịch FPT Telecom gần nhất trong 303 địa chỉ tại 34 tỉnh thành. Xem địa chỉ, giờ làm việc cả thứ Bảy, Chủ Nhật và bản đồ từng điểm."], "cho_dan": ["head/diem-giao-dich-fpt.html"],
+  "diem-giao-dich-fpt": {"id": "97872", "robots": "index,follow", "ngay": "2026-12-29", "con": ["xin lập chỉ mục"], "tieu_de": ["Điểm giao dịch FPT gần bạn: 303 địa chỉ, giờ làm việc", "Tìm điểm giao dịch FPT Telecom gần nhất trong 303 địa chỉ tại 34 tỉnh thành. Xem địa chỉ, giờ làm việc cả thứ Bảy, Chủ Nhật của từng văn phòng."],
    "khoi": [
     {"file": "modules/diem-giao-dich-fpt/dau-trang_copN.html", "cop": "cop1205", "id": "1230872", "vi_tri": 5},
     {"file": "modules/diem-giao-dich-fpt/diem-giao-dich_copN.html", "cop": "cop1206", "id": "1230873", "vi_tri": 6},
