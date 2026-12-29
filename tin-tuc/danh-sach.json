@@ -606,5 +606,15 @@
     "url": "/huong-dan-su-dung-modem-ax3000s",
     "status": "Đã đăng 29/12/2026 (id 459939). Bài mới: hướng dẫn modem AX3000S",
     "img": "/Files/224/bia-huong-dan-modem-fpt-ax3000s-ke-go.jpg"
+  },
+  {
+    "file": "huong-dan-su-dung-modem-ac1000c-v2.html",
+    "title": "Internet Hub AC1000C V2 FPT: cách cài đặt có ảnh từng bước",
+    "desc": "Internet Hub AC1000C V2 của FPT: đăng nhập 192.168.1.1, đổi mật khẩu WiFi 2.4GHz và 5GHz, tạo WiFi cho camera, cài PPPoE, DNS, mở port, có ảnh đánh số.",
+    "keyword": "ac1000c v2",
+    "url": "/huong-dan-su-dung-modem-ac1000c-v2",
+    "status": "Claude viết, chưa đăng",
+    "nhap": "viết 2026-12-29, chưa đăng",
+    "img": "/Files/224/bia-huong-dan-modem-ac1000c-v2.jpg"
   }
 ]
