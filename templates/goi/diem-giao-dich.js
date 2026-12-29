@@ -41,7 +41,7 @@
     f.appendChild(m);
     sau.parentNode.insertBefore(f, sau.nextSibling);
     var r = f.getBoundingClientRect();
-    if (r.bottom > window.innerHeight || r.top < 0) { window.scrollTo({ top: r.top + window.pageYOffset - 90, behavior: 'smooth' }); }
+    if (r.bottom > window.innerHeight - 80 || r.top < 0) { window.scrollTo({ top: r.top + window.pageYOffset - 90, behavior: 'smooth' }); }
   };
   var bam = function (e) {
     var t = e.target;
