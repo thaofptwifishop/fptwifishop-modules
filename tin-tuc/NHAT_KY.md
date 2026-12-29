@@ -127,3 +127,4 @@ Tách từ TOM_TAT.md ngày 24/12/2026, giữ nguyên văn. Việc mới xong: t
 - 27/12 bỏ dòng "Hoặc giảm 50K khi thanh toán trả sau" ở thẻ F1, F2, F3 (Sky, Meta) trong 11 bài có thẻ giá (dán lại, chữ khác giữ nguyên).
 - 29/12 Bài modem AX3000S (9 ảnh giao diện chụp từ trang giả lập, bìa Light); công cụ chup-modem.py, up-anh.js, quy trình BAI_MODEM.md
 - 29/12 Bài mới AC1000C V2 (Internet Hub): 10 ảnh từng màn hình, id 460414
+- 29/12 AC1000C V2: thay ảnh máy sai (hộp trắng AC1000C) bằng ảnh đúng 3 mặt từ wifi.fpt.net, bìa mới, bỏ thông số 300/867/100Mbps của máy kia
