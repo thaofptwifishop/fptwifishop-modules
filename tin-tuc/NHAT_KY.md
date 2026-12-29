@@ -129,3 +129,4 @@ Tách từ TOM_TAT.md ngày 24/12/2026, giữ nguyên văn. Việc mới xong: t
 - 29/12 Bài mới AC1000C V2 (Internet Hub): 10 ảnh từng màn hình, id 460414
 - 29/12 AC1000C V2: thay ảnh máy sai (hộp trắng AC1000C) bằng ảnh đúng 3 mặt từ wifi.fpt.net, bìa mới, bỏ thông số 300/867/100Mbps của máy kia
 - 29/12 Bài mới modem WiFi 7 BE6500C (Internet Hub + Mesh Router): 7 ảnh từng màn hình, id 460715
+- 29/12 Bài mới modem WiFi 7 BE12000Z: 9 ảnh từng màn hình (có bật 6GHz, MLO), id 460732
