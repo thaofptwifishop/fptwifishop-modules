@@ -23,6 +23,8 @@ Thao 29/12: được chụp giao diện từ trang giả lập đào tạo FPT, 
 - BE6500C giao diện Actiontec (menu bung khi rê chuột): dùng `python3 tools/chup-be6500c.py`, thêm cảnh ở `main()`.
 - Sự thật máy: tự tra fpt.vn + ảnh tem trước, chỉ hỏi Thao câu nào không tra được (Thao 29/12 không muốn hỏi nhiều).
 
+- Ảnh màn hình có logo hãng khác FPT (Actiontec, ZTE…) → XOÁ logo trước khi đăng (Thao 29/12). Bài BE6500C đã đăng thì giữ nguyên ảnh.
+
 ## Hàng đợi (lượt tìm/tháng 12/2026)
 | Máy | Lệnh | Lượt tìm | Chụp thử 29/12 |
 |---|---|---|---|

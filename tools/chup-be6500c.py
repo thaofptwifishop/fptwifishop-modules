@@ -60,6 +60,7 @@ def canh(br, trang, k, ten, buoc, cao=900, truoc=None, hover=True):
         except Exception as x:
             print('??', ten, n, str(x).split('\n')[0][:100])
     pg.evaluate("()=>document.activeElement&&document.activeElement.blur()")
+    pg.evaluate("()=>document.querySelectorAll('img,svg').forEach(e=>{const r=e.getBoundingClientRect();if(r.left>900&&r.top<60)e.style.visibility='hidden'})")  # maker logo (Actiontec), Thao 29/12
     if hover:
         for x in (600, 40, 20):
             pg.mouse.move(x, 200)
