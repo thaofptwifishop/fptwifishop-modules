@@ -18,6 +18,16 @@ BO = re.compile('Nộp bài|Lease Time')  # exam-only steps, not for customers
 CAM = (242, 111, 33)
 TEN = [('pppoe', 'pppoe'), ('iot', 'wifi-iot'), ('mlo', 'wifi-mlo'), ('wi-?fi', 'doi-wifi'), ('dns', 'dns'), ('dhcp', 'dhcp'), ('port', 'mo-port')]
 
+# simulator mistakes: device -> (lesson, step text, new selector or None, new value or None)
+SUA = {'AC1000CV2': [
+    ('PPPoE', 'Username', None, 'sgfdl-xxxxxx-xxx'),
+    ('IoT', 'Chọn SSID 2', None, 'SSID 2'),
+    ('DNS|DHCP', 'Chọn mục LAN', '#sub_menu #lan a', None),
+    ('DHCP', 'Đổi IP Address', None, '192.168.2.1'),
+    ('DHCP', 'Đổi Start IP', None, '192.168.2.2'),
+    ('DHCP', 'Đổi End IP', None, '192.168.2.254'),
+]}
+
 
 def curl(u):
     return subprocess.run(['curl', '-sf', '-m', '90', u], capture_output=True, check=True).stdout
@@ -33,7 +43,7 @@ def font(n):
 def tim(pg, sel, ms=5000):
     for _ in range(max(1, ms // 250)):
         for f in pg.frames:
-            for s in [sel] + re.split(r',(?![^\[(]*[\])])', sel):
+            for s in re.split(r',(?![^\[(]*[\])])', sel):  # one by one, in order: a joined selector picks the first in the page (wrong Apply)
                 try:
                     L = f.locator(s.strip())
                     for i in range(min(L.count(), 6)):
@@ -157,6 +167,10 @@ def bai(pg, ma, l, i, out, goc):
             log.append('  [ANH %s %dx%d]' % (os.path.basename(p), *s))
 
     st, lai, cho, da = l.get('guidePopups') or [], 0, [], []
+    for s in st:
+        for b, t, q, v in SUA.get(ma, []):
+            if re.search(b, l['title']) and re.search(t, s['text']):
+                s['selector'], s['expected'] = q or s['selector'], v or s.get('expected')
     for k, s in enumerate(st):
         chu = re.sub(r'^Bước [^:]*:\s*', '', s['text'])
         if BO.search(chu):

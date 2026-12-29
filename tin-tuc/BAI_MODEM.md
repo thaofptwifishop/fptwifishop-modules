@@ -4,7 +4,7 @@ Thao 29/12: được chụp giao diện từ trang giả lập đào tạo FPT, 
 ## Các bước (1 chat = 1 máy)
 1. `python3 tools/bai.py y "<mã>"` + MCP `gsc_gom` 1 lượt.
 2. `python3 tools/chup-modem.py <MA>` (~2 phút; `ds` = liệt kê mã, thêm số để chụp lại riêng bài đó). Ra `/tmp/modem/<ma>/`: ảnh đánh số, `buoc.txt` (các bước trùng số trên ảnh), `xem.jpg` (mọi ảnh trên 1 tờ → chỉ mở đúng file này). Dòng `??` = bước không chụp được.
-3. Sai số, ô trống, khung lệch → chụp lại bài đó. Chép ảnh vào `anh/tin-tuc/`.
+3. Soi kỹ: số có nằm đúng nút lưu (Apply, không phải Add), ô chọn có đúng giá trị ví dụ (SSID 2)? Giả lập sai thì thêm vào `SUA` trong công cụ. Sai số, ô trống, khung lệch → chụp lại bài đó. Chép ảnh vào `anh/tin-tuc/`.
 4. Hỏi Thao 1 tin: địa chỉ đăng nhập, tem ở đâu, máy còn lắp mới không, ảnh máy thật. Ảnh máy có sẵn: `/Files/224/Modemaccesspoint/modem-fpt-<mã>.webp`.
 5. `python3 tools/bai.py xem huong-dan-su-dung-modem-ax3000s` làm khung → `bai.py viet`. Mục: máy là gì + cổng cắm · đăng nhập · đổi WiFi · WiFi 2.4GHz cho camera · PPPoE · nâng cao (DNS, dải IP, mở port) · FAQ · kết luận. Đổi câu chữ, không chép (soat báo giống >60%). Số bước chạy tiếp qua 2 ảnh.
 6. Ảnh bìa: `bai.py anh`, prompt ở `anh-cho.json` (lần gần nhất), đổi mã máy + `mau:`.
@@ -20,7 +20,7 @@ Thao 29/12: được chụp giao diện từ trang giả lập đào tạo FPT, 
 ## Hàng đợi (lượt tìm/tháng 12/2026)
 | Máy | Lệnh | Lượt tìm | Chụp thử 29/12 |
 |---|---|---|---|
-| AC1000C V2 | AC1000CV2 | 320 + 260 | đủ |
+| AC1000C V2 | AC1000CV2 | 320 + 260 | XONG ẢNH, đã ở `anh/tin-tuc/modem-ac1000cv2-*` (10 ảnh, đừng chụp lại); còn chờ Thao trả lời rồi viết |
 | AX3000GZ V2, V3 (gộp 1 bài) | AX3000GZ_V2, AX3000GZV3 | 70 + 170 | đủ; V3 bỏ qua 4 dòng mở mục, không ảnh hưởng |
 | BE6500C (ONT + AP) | ONT_BE6500C, BE6500C | 70 | THIẾU menu con → sửa công cụ trước |
 | BE12000Z | BE12000 | 40 | thiếu phần đổi WiFi MLO |
