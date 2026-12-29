@@ -27,7 +27,7 @@ Gắn thư mục Mac: "viet bai tin tuc". Không đọc lại chat cũ, không �
 - Sau 12/01: xét gộp /vi-sao-speedtest-sai-… vào bài đo speedtest
 - Dự bị viết lại: /wifi-manh-nhung-tiktoknetflix-van-lag-…
 - Bài hướng dẫn modem/AP (/huong-dan-su-dung-…): để SAU; khi sửa GIỮ TOÀN BỘ nội dung, các bước, ảnh (Thao 22/12)
-- Bài mới còn trống: modem G97RG3 (590), DNS FPT (170–320), AC1000C
+- Bài mới còn trống: modem G97RG3 (590), DNS FPT (170–320)
 - Từ truy vấn Ads 23/12 (chưa kiểm trùng): chặn kết nối WiFi FPT · DNS FPT miền Nam · thiết lập WiFi FPT · app quản lý internet FPT · nâng cấp WiFi FPT
 - FTEL30 hết 31/01/2027 → check-bai/check-chung tự cảnh báo bài còn nhắc
 - Không thêm `baseSalary` vào JobPosting bài CTV (không có lương cơ bản)
@@ -47,3 +47,4 @@ Gắn thư mục Mac: "viet bai tin tuc". Không đọc lại chat cũ, không �
 9. Ảnh màn hình Remote Web của AX3000CV2 (Home → System → Management → Remote Web, che thông tin) → chèn vào mục "SSH và Remote Web"
 10. /goi-fpt-wifi-6: Thao gửi sau ảnh thật (tem mã modem hoặc màn hình liên quan, che thông tin khách) → chèn mục Nâng cấp, đổi modem
 11. Bài mở port: duyệt câu link về từ AX3000HV2 và bài đăng nhập modem; thêm câu cảnh báo đổi mật khẩu vào /huong-dan-su-dung-ax1800gz-3000gz?
+12. Bài AC1000C V2: ảnh thật mặt sau máy (cổng cắm, che tem) nếu Thao có dịp chụp → chèn dưới bảng thông số; duyệt câu link về từ bài đăng nhập modem, mở port

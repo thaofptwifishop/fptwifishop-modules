@@ -17,10 +17,12 @@ Thao 29/12: được chụp giao diện từ trang giả lập đào tạo FPT, 
 - FPT chặn sẵn port 80, 443, 25. "Lease Time 2 minute" chỉ là đề thi, công cụ đã bỏ.
 - Khung xanh "trả lời nhanh" (`>>`): không dùng `địa chỉ` kiểu mã, chữ trắng nền trắng.
 
+- Nhiều ảnh trong 1 mục: KHÔNG chèn H3 giữa các ảnh, số bước sẽ đánh lại từ 1.
+- Trang nào lưu bằng nút Add (AC1000C mở port) thì ghi đúng Add, `buoc.txt` hay ghi nhầm Apply.
+
 ## Hàng đợi (lượt tìm/tháng 12/2026)
 | Máy | Lệnh | Lượt tìm | Chụp thử 29/12 |
 |---|---|---|---|
-| AC1000C V2 | AC1000CV2 | 320 + 260 | XONG ẢNH, đã ở `anh/tin-tuc/modem-ac1000cv2-*` (10 ảnh, đừng chụp lại); còn chờ Thao trả lời rồi viết |
 | AX3000GZ V2, V3 (gộp 1 bài) | AX3000GZ_V2, AX3000GZV3 | 70 + 170 | đủ; V3 bỏ qua 4 dòng mở mục, không ảnh hưởng |
 | BE6500C (ONT + AP) | ONT_BE6500C, BE6500C | 70 | THIẾU menu con → sửa công cụ trước |
 | BE12000Z | BE12000 | 40 | thiếu phần đổi WiFi MLO |
