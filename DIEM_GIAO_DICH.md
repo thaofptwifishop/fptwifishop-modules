@@ -1,7 +1,7 @@
 # ĐIỂM GIAO DỊCH FPT (văn phòng) – 29/12/2026
 
 ---- COPY VÀO CHAT MỚI ----
-kết nối repo, đọc DIEM_GIAO_DICH.md, làm module điểm giao dịch cho 33 trang tỉnh còn lại
+kết nối repo, đọc DIEM_GIAO_DICH.md, đồng bộ văn phòng
 ---- HẾT ----
 
 ## ⚠️ BẢN ĐỒ: CHỈ DÙNG MY MAPS (29/12, Thao phát hiện lỗi)
@@ -21,11 +21,13 @@ Nhúng Google Maps theo tên/địa chỉ (`maps?q=<chữ>&output=embed`) hiện
 3. Điểm mới/đổi địa chỉ: `tools/ban-do-diem.py` (3 bước ở đầu file).
 4. `python3 tools/lp.py xong diem-giao-dich-fpt`, `python3 tools/bai.py xong --nho danh-sach-diem-giao-dich-tai-binh-duong` (nếu Bình Dương đổi), `python3 tools/tinh.py <tinh>` cho tỉnh có thay đổi rồi dán lại m7.
 
-## VIỆC CHỜ: module cho 34 trang tỉnh (Thao đã chốt 29/12)
+## Module trên 34 trang tỉnh (✅ 29/12 đã lên đủ 34 trang)
 - Vị trí: ngay trên chân trang, dưới khối "Thiết bị & camera" (vị trí < 13). Ghi thẳng địa chỉ vào trang, chỉ điểm của tỉnh đó.
 - Thẻ: tên, địa chỉ, giờ, nút "Xem bản đồ" (khung trong trang, KHÔNG rời trang). KHÔNG ghi 1900 6600. Màu, thẻ đồng nhất với web.
 - Hiện 6 điểm đầu + "Xem thêm"; tỉnh sáp nhập có nút chọn tỉnh cũ.
 - Ghi chú: "Đây là văn phòng của FPT Telecom, hỗ trợ đóng cước và hợp đồng. Đăng ký lắp mới gọi 0933 000 870." + link "Xem tất cả điểm giao dịch" → /diem-giao-dich-fpt#<tinh>.
 - ✅ 29/12 (Thao duyệt) TP.HCM đã lên web: cop1211, data-id 1231084, vị trí 12, ngay trên footer cop290: `modules/lap-mang-fpt-ho-chi-minh/m7-diem-giao-dich_copN.html` (mặc định mở Bình Dương như bảng giá). Sinh bằng `python3 templates/tinh/build_diem.py data/tinh-<tinh>.json` (thêm CSS/JS: `templates/tinh/diem-giao-dich.css|js`); đã chạy thử đủ 34 tỉnh không lỗi.
-- Theo bảng giá (Thao 29/12): khách chọn khu vực / phường ở bảng giá thì khối này đổi theo. Điện thoại: phường đó có văn phòng → chỉ hiện văn phòng đó; không có → 3 điểm, điểm cùng quận/huyện cũ lên đầu (`ten_cu`), còn lại sau "Xem thêm". Máy tính: vẫn 6 điểm, cùng cách xếp. Khoảng 14 văn phòng tỉnh khác chưa khớp được phường (lệnh sinh in "chua ro phuong") → sửa địa chỉ hoặc chấp nhận trước khi dán tỉnh đó.
-- Còn 33 tỉnh. Mỗi trang (EditViewLight, light-tools): `__add()` → `__move('<cop mới>','cop290')` → `__dang([[file,cop]],SHA)`. Trước đó ghi `"diem_giao_dich": true` vào `thong_tin` trong `data/tinh-<tinh>.json`, từ đó `tools/tinh.py` tự sinh kèm và `bai.sh lech` tự kiểm.
+- Theo bảng giá (Thao 29/12): khách chọn khu vực / phường ở bảng giá thì khối này đổi theo. Điện thoại: phường đó có văn phòng → chỉ hiện văn phòng đó; không có → 3 điểm, điểm cùng quận/huyện cũ lên đầu (`ten_cu`), còn lại sau "Xem thêm". Máy tính: vẫn 6 điểm, cùng cách xếp.
+- ✅ 29/12: 33 tỉnh còn lại lên web, cop1212 (An Giang) đến cop1244 (Vĩnh Long) theo thứ tự chữ cái không dấu của slug, bỏ TP.HCM; vị trí 12, trên footer cop290. Ô `diem_giao_dich` đã bật ở cả 34 tỉnh → `tools/tinh.py` tự sinh, `bai.sh lech` tự kiểm.
+- Khớp phường: `build_diem.py` tự đổi phường/xã cũ trong địa chỉ sang phường mới (`ten_cu`); 5 văn phòng khai tay ở `TAY` (Ea Kar, Cư Jút, Văn Yên, Châu Cầu, Quảng Lợi). Kỳ Anh (Hà Tĩnh) cố ý để trống: địa chỉ không ghi phường, ghim không nằm ở Xã Kỳ Anh. Văn phòng mới mà lệnh in "chua ro phuong" → thêm vào `TAY`.
+- Sửa sau này: sinh lại → đẩy → `__dangNhieu([['lap-mang-fpt-<tinh>',['m7-diem-giao-dich']]],SHA)`. KHÔNG `__add` lần nữa.
