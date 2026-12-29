@@ -1,12 +1,12 @@
 url: /diem-giao-dich-fpt
 title: Điểm giao dịch FPT gần bạn: 303 địa chỉ, giờ làm việc
-desc: Tìm điểm giao dịch FPT Telecom gần nhất trong 303 địa chỉ tại 34 tỉnh thành. Xem địa chỉ, giờ làm việc cả thứ Bảy, Chủ Nhật và bản đồ từng điểm.
+desc: Tìm điểm giao dịch FPT Telecom gần nhất trong 303 địa chỉ tại 34 tỉnh thành. Xem địa chỉ, giờ làm việc cả thứ Bảy, Chủ Nhật của từng điểm.
 kw: điểm giao dịch FPT
 dich-vu: Điểm giao dịch FPT
 img: /Files/224/phu-nu-xem-ban-do-dinh-vi.jpg 1536x1024 | Tìm điểm giao dịch FPT gần nhất trên bản đồ điện thoại
 ---
 # Điểm giao dịch FPT gần bạn: địa chỉ và giờ làm việc
-FPT Telecom có 303 điểm giao dịch tại 34 tỉnh thành. Bạn gõ tên phường, quận hoặc chọn tỉnh để xem địa chỉ, giờ mở cửa và bản đồ.
+FPT Telecom có 303 điểm giao dịch tại 34 tỉnh thành. Bạn gõ tên phường, quận hoặc chọn tỉnh để xem địa chỉ, giờ mở cửa.
 nut: Tìm điểm gần bạn -> #danh-sach
 - Hầu hết các điểm mở cửa thứ Bảy
 - Hơn 70 điểm mở cả Chủ Nhật
@@ -48,13 +48,13 @@ Bạn ở nhà vẫn đăng ký được, xem trước [giá lắp mạng FPT](/
 == hoi-dap
 ## Hỏi đáp về điểm giao dịch FPT
 ### FPT Telecom gần đây nhất ở đâu?
-Bạn gõ tên phường, quận hoặc tên đường vào ô tìm kiếm ở trên, các điểm phù hợp sẽ hiện ra. Bấm "Xem bản đồ" để xem vị trí ngay trên trang.
+Bạn gõ tên phường, quận hoặc tên đường vào ô tìm kiếm ở trên, các điểm phù hợp sẽ hiện ra. Mỗi điểm có ghi địa chỉ và giờ làm việc.
 ### Điểm giao dịch FPT mở cửa mấy giờ?
 Các điểm mở từ 7h30 hoặc 8h sáng, đóng cửa lúc 17h30 hoặc 18h. Nhiều nơi nghỉ trưa đến 13h30. Giờ từng điểm có ghi trong danh sách.
 ### Chi nhánh FPT Telecom có làm việc Chủ Nhật không?
 Có, nhưng không phải nơi nào cũng mở. Hơn 70 điểm làm việc Chủ Nhật, bạn tìm chữ CN trong phần giờ làm việc.
-### Điểm giao dịch chưa có bản đồ thì làm sao?
-Một số nơi còn ghi tên phường, huyện cũ nên bản đồ tìm chưa đúng. Bạn gọi 1900 6600 để được chỉ đường.
+### Không tìm được đường tới điểm giao dịch thì làm sao?
+Một số nơi còn ghi tên phường, huyện cũ. Bạn tìm theo số nhà và tên đường, hoặc gọi 1900 6600 để được chỉ đường.
 ### Đổi modem FPT có phải mang ra quầy không?
 Không bắt buộc. Bạn báo hỏng qua 1900 6600 hoặc ứng dụng Hi FPT, kỹ thuật viên có thể đến nhà kiểm tra. Thiết bị FPT bị lỗi được đổi miễn phí.
 ### Hủy hợp đồng FPT có cần đến phòng giao dịch không?

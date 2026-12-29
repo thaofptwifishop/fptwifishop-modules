@@ -24,11 +24,14 @@ def na(i):
 
 BD = json.load(open(os.path.join(R, 'data/ban-do-diem.json'), encoding='utf-8'))
 
+# off since 29/12/2026: Google's embed by name/address opens the listing of other FPT salespeople (their name, phone). DIEM_GIAO_DICH.md
+HIEN_BAN_DO = False
+
 
 def the(x, i, tinh, h='h4'):
     """map button only where tools/ban-do-diem.py saw Google find the right place"""
     e = html.escape
-    q = BD.get('%s|%s' % (x['dia_chi'], tinh))
+    q = HIEN_BAN_DO and BD.get('%s|%s' % (x['dia_chi'], tinh))
     return ('<li class="gspd__card%s"><%s class="gspd__name ws1Name">FPT Telecom %s</%s><p class="gspd__addr allowedit">%s</p><p class="gspd__time allowedit">%s</p>%s</li>') % (
         na(i), h, e(x['ten']), h, e(x['dia_chi']), e(x['gio']),
         '<button type="button" class="gspd__map" data-value="%s" aria-label="Xem bản đồ FPT Telecom %s">Xem bản đồ</button>' % (e(q), e(x['ten'])) if q else '')
