@@ -48,14 +48,27 @@ def khoa(s):
 
 PX = {khoa(p): p for g in D['nhom'].values() for p in g['phuong_xa']}
 CU = D.get('ten_cu') or {}  # new ward -> {old district: [old wards]}
+# offices whose address on fpt.vn does not say the ward the way the price table does (29/12: checked with the pins in the KML)
+TAY = {('dak-lak', 'Ea Kar'): 'Xã Ea Kar', ('lam-dong', 'Cư Jút'): 'Xã Cư Jút', ('lao-cai', 'Văn Yên'): 'Xã Mậu A',
+       ('ninh-binh', 'Châu Cầu'): 'Phường Phủ Lý', ('thanh-hoa', 'Quảng Lợi'): 'Xã Tiên Trang',
+       ('ha-tinh', 'Kỳ Anh'): ''}  # '' = the address names no ward and the pin is not in Xã Kỳ Anh
 gon = lambda q: re.sub(r'^(Thành phố|Thị xã|Quận|Huyện) (?!\d)', '', q)
 
 
 def gan(x):
     """-> (ward of the office as written in the price table, other wards of the same old district)"""
-    c = x['dia_chi'].split(',')[-1].strip()
-    p = next((PX[khoa(q)] for q in ([c] if re.match('Phường|Xã|Đặc khu', c) else [k + x['ten'] for k in ('Phường ', 'Xã ')]) if khoa(q) in PX), '')
-    if not p:
+    doan = [q.strip() for q in re.sub(r'\(.*?\)', '', x['dia_chi']).split(',')]
+    c = next((q for q in reversed(doan) if re.match('Phường|Xã|Thị trấn|Đặc khu', q)), '')
+    # ward of before the merger -> ten_cu; when several districts have that ward, the district named like the office wins
+    m = [(gon(q) == x['ten'], k) for k, v in CU.items() for q, w in v.items() if khoa(c) in map(khoa, w)] if c else []
+    m = {k for t0, k in m if t0} or {k for _, k in m}
+    cu1 = m.pop() if len(m) == 1 else ''
+    moi = PX.get(khoa(c), '')
+    tay = TAY.get((D['slug'], x['ten']))
+    p = tay or (cu1 or moi if any(re.match('Huyện|Thị xã|Thành phố|TP', q) for q in doan) else moi or cu1)
+    if not p and tay is None and (not c or c.startswith('Thị trấn')):
+        p = next((PX[khoa(k + x['ten'])] for k in ('Phường ', 'Xã ') if khoa(k + x['ten']) in PX), '')
+    if not p and tay is None:
         print('   chua ro phuong cua van phong %s: %s' % (x['ten'], x['dia_chi']))
     ten = re.sub(r' [A-Z]$', '', x['ten'])
     quan = [q for q in {q: 1 for v in CU.values() for q in v} if gon(q) == ten] or list(CU.get(p, {}))[:1]

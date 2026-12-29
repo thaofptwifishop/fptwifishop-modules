@@ -227,6 +227,7 @@
  ],
  "wifi7_bao_gia": true,
  "thong_tin": {
+  "diem_giao_dich": true,
   "lap": "hen_lich",
   "vung_chu": "Đà Nẵng và Quảng Nam cũ",
   "an_tam_7": "Gọi báo giá",

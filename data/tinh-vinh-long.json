@@ -243,6 +243,7 @@
  ],
  "wifi7_bao_gia": true,
  "thong_tin": {
+  "diem_giao_dich": true,
   "lap": "24h",
   "vung_chu": "Vĩnh Long, Bến Tre cũ và Trà Vinh cũ",
   "an_tam_7": "Gọi báo giá",

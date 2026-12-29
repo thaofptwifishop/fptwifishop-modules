@@ -229,6 +229,7 @@
  ],
  "wifi7_bao_gia": true,
  "thong_tin": {
+  "diem_giao_dich": true,
   "lap": "24h",
   "vung_chu": "Tây Ninh và Long An cũ",
   "vung": "2 vùng theo tỉnh cũ, mặc định Tây Ninh cũ",

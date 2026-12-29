@@ -222,6 +222,7 @@
  ],
  "wifi7_bao_gia": true,
  "thong_tin": {
+  "diem_giao_dich": true,
   "lap": "24h",
   "vung_chu": "Cần Thơ, Sóc Trăng cũ và Hậu Giang cũ",
   "an_tam_7": "Gọi báo giá",

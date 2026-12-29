@@ -1162,6 +1162,7 @@
  ],
  "wifi7_bao_gia": true,
  "thong_tin": {
+  "diem_giao_dich": true,
   "lap_trong_ngay": false,
   "an_tam_7": "Gọi báo giá",
   "wifi7": "giữ module, Gọi báo giá",
