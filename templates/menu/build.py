@@ -34,6 +34,7 @@ MENU = [
     ('Khuyến mãi', '/khuyen-mai-lap-mang-fpt', 'fa-gift', None),
     ('Hỗ trợ', '/lien-he', 'fa-headset', [
         ('Tin tức', '/tin-tuc', 'fa-newspaper'),
+        ('Điểm giao dịch FPT', '/diem-giao-dich-fpt', 'fa-map-marked-alt'),
         ('Liên hệ', '/lien-he', 'fa-comment-alt-dots'),
         ('Cộng tác viên', '/cong-tac-vien', 'fa-users')]),
 ]

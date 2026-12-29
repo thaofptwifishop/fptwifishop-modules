@@ -28,6 +28,7 @@ LINKS = [
         ('Đo tốc độ mạng', '/Kiem-tra-mang-Fpt'),
         ('Đổi mật khẩu WiFi', '/doi-mat-khau-wifi-fpt'),
         ('Báo hỏng 1900 6600', '/tong-dai-fpt-lam-viec-may-gio'),
+        ('Điểm giao dịch FPT', '/diem-giao-dich-fpt'),
         ('Tin tức, hướng dẫn', '/tin-tuc')]),
     ('Thông tin', [
         ('Giới thiệu', '/gioi-thieu'),
