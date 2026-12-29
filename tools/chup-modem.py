@@ -47,8 +47,13 @@ def tim(pg, sel, ms=5000):
 
 
 def hop(e):
+    # box of a target still on screen; None when gone or covered by a dialog
     try:
-        return e.bounding_box(timeout=500) if e.is_visible() else None
+        if not e.is_visible() or not e.evaluate("""e=>{const r=e.getBoundingClientRect(),d=e.ownerDocument,h=d.defaultView.innerHeight;
+            const P=[[.5,.5],[.2,.5],[.5,.25]].map(([a,b])=>[r.left+r.width*a,r.top+Math.min(r.height,40)*b]).filter(q=>q[1]<h);
+            return !P.length||P.some(q=>{const t=d.elementFromPoint(q[0],q[1]);return t&&(e.contains(t)||t.contains(e)&&!t.matches('body,html,[class*=overlay],[class*=modal]')||t.closest('label')&&t.closest('label')==e.closest('label'))})}"""):
+            return None
+        return e.bounding_box(timeout=500)
     except Exception:
         return None
 
@@ -88,9 +93,10 @@ def ve(pg, marks, ra):
     bb = [(n, b) for n, b in bb if b and b['y'] < H]
     if not bb:
         return None
-    pg.screenshot(path='/tmp/_m.png')
-    im = Image.open('/tmp/_m.png').convert('RGB')
-    d, f = ImageDraw.Draw(im), font(17)
+    pg.screenshot(path=ra + '.png')
+    im = Image.open(ra + '.png').convert('RGB')
+    os.remove(ra + '.png')
+    d, f = ImageDraw.Draw(im), font(20)
     for n, b in bb:
         x, y, x2, y2 = b['x'] - 4, b['y'] - 4, b['x'] + b['width'] + 4, b['y'] + b['height'] + 4
         if x < 60 and x2 - x < 330 and y2 - y > 75:
@@ -100,39 +106,51 @@ def ve(pg, marks, ra):
             cx, cy = (x + x2) / 2, y - 14
         elif y < 200 and y2 - y < 60:
             cx, cy = x2 - 6, y - 4
+        elif x2 - x > 420:
+            cx, cy = x + 320, (y + y2) / 2
         else:
-            cx, cy = (x - 15 if x > 250 else x2 + 2), (y + y2) / 2
+            cx, cy = (x - 18 if x > 250 else x2 + 2), (y + y2) / 2
         cx, cy = min(max(cx, 16), W - 16), min(max(cy, 16), H - 16)
-        d.ellipse([cx - 14, cy - 14, cx + 14, cy + 14], fill=CAM, outline='white', width=2)
+        d.ellipse([cx - 16, cy - 16, cx + 16, cy + 16], fill=CAM, outline='white', width=2)
         d.text((cx, cy), str(n), fill='white', font=f, anchor='mm')
-    im = im.crop((0, 0, W, int(min(H, max(320, max(b['y'] + b['height'] for _, b in bb) + 70)))))
+    phai = int(min(W, max(800, max(min(b['x'] + b['width'], b['x'] + 420) for _, b in bb) + 50)))  # drop the empty right side: bigger text on phones
+    im = im.crop((0, 0, phai, int(min(H, max(320, max(b['y'] + b['height'] for _, b in bb) + 70)))))
     im.save(ra, quality=84, optimize=True)
     return im.size
 
 
-def bai(pg, ma, l, i, out):
-    ten = next((b for a, b in TEN if re.search(a, l['title'], re.I)), 'bai-%d' % i)
-    u = l.get('practiceUrl') or ''
-    pg.goto(B + u.split('#')[0], wait_until='load', timeout=90000)
-    pg.wait_for_timeout(2500)
-    pw = tim(pg, 'input[type=password]', 500)
-    if pw and re.search(r'login|luci/?$', pg.url):
+def vao(pg, u):
+    # simulator login (admin/admin) once, returns the page to start every lesson from
+    pg.goto(B + u, wait_until='load', timeout=90000)
+    pw = tim(pg, 'input[type=password]', 6000)
+    if pw:
         us = tim(pg, 'input[type=text]', 500)
         if us:
             us.fill('admin')
         pw.fill('admin')
-        pw.press('Enter')
-        pg.wait_for_timeout(3000)
+        nut = tim(pg, '#login-button, #LoginId, #loadBtn, button[type=submit], input[type=submit], button', 1000)
+        nut.click() if nut else pw.press('Enter')
+        pg.wait_for_timeout(5000)
+    return pg.url
+
+
+def bai(pg, ma, l, i, out, goc):
+    ten = next((b for a, b in TEN if re.search(a, l['title'], re.I)), 'bai-%d' % i)
+    u = l.get('practiceUrl') or ''
+    pg.goto(goc, wait_until='load', timeout=90000)
+    pg.wait_for_timeout(2500)
     log, shots, marks, n = ['## %s' % re.sub(r'^Bài \d+ - ', '', l['title'])], [], [], 0
 
     def chup():
-        for e, v in da:  # pages reload their own data late and wipe what was typed
+        if da:
+            pg.wait_for_timeout(2500)
+        for e, v in da * 2:  # pages reload their own data late and wipe what was typed
             try:
                 if e.evaluate("e=>e.tagName=='SELECT'?e.options[e.selectedIndex]?.text+'|'+e.value:/^(text|password|number|tel|)$/.test(e.type||'')?e.value:'='+0") not in ('=0', v) and hop(e):
                     dien(e, v)
             except Exception:
                 pass
-        p = '%s/%s-%s%s.jpg' % (out, ma.lower().replace('_', '-'), ten, '-%d' % (len(shots) + 1) if shots else '')
+        p = '%s/modem-%s-%s%s.jpg' % (out, ma.lower().replace('_', '-'), ten, '-%d' % (len(shots) + 1) if shots else '')
         s = ve(pg, marks, p)
         if s:
             shots.append(p)
@@ -151,7 +169,7 @@ def bai(pg, ma, l, i, out):
                 except Exception:
                     pass
             e = tim(pg, s['selector'], 1000)
-        if not e and '#' in u and not lai:
+        if not e and u and not lai and not pg.url.endswith(u.split('sim_')[-1]):
             lai = 1  # menu link dead in the simulator: open the page itself
             pg.goto('about:blank')
             pg.goto(B + u, wait_until='load', timeout=90000)
@@ -162,6 +180,10 @@ def bai(pg, ma, l, i, out):
         if not e:
             log.append('  ?? khong thay: %s' % chu)
             continue
+        if not s.get('expected') and re.match('Nhập|Điền|Đặt', chu):  # some devices keep the sample value only in the text
+            v = re.search(r':\s*([^:()]+?)\s*\)?$', chu)
+            if v and e.evaluate("e=>/^(INPUT|TEXTAREA)$/.test(e.tagName)&&!/^(button|submit|checkbox|radio)$/.test(e.type)"):
+                s['expected'] = v.group(1)
         n += 1
         marks.append((n, e))
         cho.append((n, s['selector']))
@@ -184,7 +206,7 @@ def bai(pg, ma, l, i, out):
             pg.wait_for_timeout(1200)
             mat = [m for m in truoc if not hop(m[1])]
             if mat and size:
-                p = '%s/%s-%s%s.jpg' % (out, ma.lower().replace('_', '-'), ten, '-%d' % (len(shots) + 1) if shots else '')
+                p = '%s/modem-%s-%s%s.jpg' % (out, ma.lower().replace('_', '-'), ten, '-%d' % (len(shots) + 1) if shots else '')
                 os.replace(tam, p)
                 shots.append(p)
                 log.append('  [ANH %s %dx%d]' % (os.path.basename(p), *size))
@@ -211,22 +233,24 @@ def main(a):
         L = json.loads(pg.evaluate('()=>JSON.stringify(DEVICE_%s_LESSONS)' % ma))
         out = '/tmp/modem/' + ma.lower()
         os.makedirs(out, exist_ok=True)
+        for x in os.listdir(out) if not a[1:] else []:
+            os.remove(os.path.join(out, x))
         log, shots = [], []
+        c = br.new_context(viewport={'width': W, 'height': H})
+        q = c.new_page()
+        q.on('dialog', lambda d: d.accept())
+        goc = vao(q, pg.evaluate('()=>DEVICE_%s.loginUrl' % ma))
         for i, l in enumerate(L, 1):
             if a[1:] and str(i) not in a[1:]:
                 continue
-            c = br.new_context(viewport={'width': W, 'height': H})
-            q = c.new_page()
-            q.on('dialog', lambda d: d.accept())
-            x, s = bai(q, ma, l, i, out)
+            x, s = bai(q, ma, l, i, out, goc)
             log += x
+            print('\n'.join(x), flush=True)
             shots += s
-            c.close()
         br.close()
     if os.path.exists(out + '/_t.jpg'):
         os.remove(out + '/_t.jpg')
     open(out + '/buoc.txt', 'w').write('\n'.join(log) + '\n')
-    print('\n'.join(log))
     T = [Image.open(s) for s in shots]
     cot = [[], []]
     for t in T:
