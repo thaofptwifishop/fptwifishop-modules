@@ -12,6 +12,7 @@ Mở chat mới: gắn đúng thư mục ở cột "Gắn", dán câu mở chat.
 | Web có khớp repo không, còn trang, bài nào chưa dán | Mac: `bash bai.sh lech` (~30 giây) | repo + "viet bai tin tuc" | kết nối repo, chạy bai.sh lech |
 | Bảng giá /bang-gia-fpt | repo `bang-gia/TOM_TAT.md` | repo + "viet bai tin tuc" | khối COPY trong file |
 | Giá tỉnh /lap-mang-fpt-<tinh> | repo `templates/tinh/TOM_TAT.md` | repo + "viet bai tin tuc" | khối COPY trong file |
+| **Điểm giao dịch FPT** (/diem-giao-dich-fpt, module trang tỉnh, đồng bộ văn phòng) | repo `DIEM_GIAO_DICH.md` | repo + "viet bai tin tuc" | khối COPY trong file |
 | Menu đầu trang | repo `templates/menu/TOM_TAT.md` | repo | kết nối repo, làm tiếp menu đầu trang |
 | Nút bấm + form (màu, cỡ), phông chữ, chân trang, thanh gọi/Zalo, trang tìm kiếm, trang chính sách; kiểm chuyển đổi của form | repo `GIAO_DIEN_CHUNG.md` | repo | kết nối repo, đọc GIAO_DIEN_CHUNG.md, sửa <phần> |
 | Trang còn giá cũ | repo `KE_HOACH_TRANG_GIA_CU.md` | repo + "viet bai tin tuc" | kết nối repo, đọc KE_HOACH_TRANG_GIA_CU.md |

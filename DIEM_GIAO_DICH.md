@@ -1,0 +1,25 @@
+# ĐIỂM GIAO DỊCH FPT (văn phòng) – 29/12/2026
+
+---- COPY VÀO CHAT MỚI ----
+kết nối repo, đọc DIEM_GIAO_DICH.md, làm module điểm giao dịch mẫu cho trang TP.HCM
+---- HẾT ----
+
+## Đang có
+- 1 nguồn: `data/phong-giao-dich.json` (303 điểm: 302 của fpt.vn + Bàu Bàng). Mọi nơi lấy từ đây: /diem-giao-dich-fpt (landing 97872, cop1206), bài /danh-sach-diem-giao-dich-tai-binh-duong (blog 163576).
+- `data/ban-do-diem.json`: câu tìm Google Maps đã kiểm cho từng điểm (282 có bản đồ). Tìm "FPT Telecom + địa chỉ" cho mọi điểm thì ~90 điểm ra SAI chỗ → không tự ghép câu tìm, điểm chưa kiểm thì không hiện nút. Không đưa tọa độ fpt.vn lên repo/web.
+- 21 điểm chưa có bản đồ: Bàu Bàng, Đông Anh, Chí Linh, Vĩnh Yên, Phúc Yên, Kiên Lương, Sông Cầu, Ý Yên, Văn Giang, Phù Ninh, Việt Yên, Tân Hiệp, Nam Từ Liêm, Tiên Lãng, Hoàng Mai (Nghệ An), Lai Châu, Ân Thi, Bắc Kạn, An Biên, Lạc Thủy, Phụng Hiệp.
+- Code thẻ: `tools/diem_giao_dich.py` (`nhom(t)` = thẻ của 1 tỉnh), `templates/goi/diem-giao-dich.css|js` (tìm kiếm + khung bản đồ mở dưới hàng thẻ, 1 khung/trang).
+- 29/12: bài toàn quốc cũ 301 → /diem-giao-dich-fpt (NHAT_KY). Khoảng 19/01/2027 so Search Console.
+
+## "Đồng bộ văn phòng" (Thao nói câu này khi FPT thêm/bớt điểm)
+1. Lấy mảng `offices` trong HTML trang fpt.vn/vi/khach-hang-ca-nhan/ho-tro/lien-he-24-7/diem-giao-dich (firecrawl rawHtml, maxAge 0) → raw.json; báo Thao điểm khác.
+2. `python3 tools/phong-giao-dich.py raw.json <dd/mm/yyyy>`. Đổi tổng số → sửa số 303 trong `ladypage/diem-giao-dich-fpt.txt`.
+3. Điểm mới/đổi địa chỉ: `tools/ban-do-diem.py` (3 bước ở đầu file).
+4. `python3 tools/lp.py xong diem-giao-dich-fpt`, `python3 tools/bai.py xong --nho danh-sach-diem-giao-dich-tai-binh-duong` (nếu Bình Dương đổi), sinh lại module trang tỉnh có thay đổi (khi đã làm).
+
+## VIỆC CHỜ: module cho 34 trang tỉnh (Thao đã chốt 29/12)
+- Vị trí: ngay trên chân trang, dưới khối "Thiết bị & camera" (vị trí < 13). Ghi thẳng địa chỉ vào trang, chỉ điểm của tỉnh đó.
+- Thẻ: tên, địa chỉ, giờ, nút "Xem bản đồ" (khung trong trang, KHÔNG rời trang). KHÔNG ghi 1900 6600. Màu, thẻ đồng nhất với web.
+- Hiện 6 điểm đầu + "Xem thêm"; tỉnh sáp nhập có nút chọn tỉnh cũ.
+- Ghi chú: "Đây là văn phòng của FPT Telecom, hỗ trợ đóng cước và hợp đồng. Đăng ký lắp mới gọi 0933 000 870." + link "Xem tất cả điểm giao dịch" → /diem-giao-dich-fpt#<tinh>.
+- Làm mẫu TP.HCM → Thao duyệt → 33 tỉnh. Nối vào `bai.sh lech` và lệnh đồng bộ.
