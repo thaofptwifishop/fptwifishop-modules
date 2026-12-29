@@ -1,0 +1,16 @@
+<!doctype html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Thử bản đồ</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.css">
+<style>body{font:18px/1.5 system-ui,sans-serif;margin:0;padding:16px;background:#fff;color:#111}h2{font-size:22px;margin:28px 0 8px}iframe,#d{display:block;width:100%;height:240px;border:0;background:#e5e7eb}</style></head><body>
+<p>Chờ 10 giây, rồi nhắn số nào <b>hiện bản đồ</b>, số nào trống.</p>
+<h2>Số 1</h2><div id="a"></div>
+<h2>Số 2</h2><iframe src="https://www.google.com/maps/d/embed?mid=1EACQ79VEk5WJrNXU56hkpn7plXKNKJ0&amp;hl=vi&amp;ll=10.8672,106.6496&amp;z=17"></iframe>
+<h2>Số 3</h2><iframe src="https://maps.google.com/maps?q=10.8672,106.6496&amp;z=17&amp;hl=vi&amp;output=embed"></iframe>
+<h2>Số 4</h2><div id="d"></div>
+<script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.js"></script>
+<script>
+var m=document.createElement('iframe');m.setAttribute('allowfullscreen','');m.setAttribute('referrerpolicy','no-referrer-when-downgrade');
+m.src='https://www.google.com/maps/d/embed?mid=1EACQ79VEk5WJrNXU56hkpn7plXKNKJ0&hl=vi&ll=10.8672,106.6496&z=17&ehbc=C2410C&noprof=1';document.getElementById('a').appendChild(m);
+var b=L.map('d',{scrollWheelZoom:false}).setView([10.8672,106.6496],17);
+L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,attribution:'© OpenStreetMap'}).addTo(b);
+L.marker([10.8672,106.6496]).addTo(b);
+</script></body></html>
