@@ -33,4 +33,4 @@ Nhúng Google Maps theo tên/địa chỉ (`maps?q=<chữ>&output=embed`) hiện
 - Sửa sau này: sinh lại → đẩy → `__dangNhieu([['lap-mang-fpt-<tinh>',['m7-diem-giao-dich']]],SHA)`. KHÔNG `__add` lần nữa.
 - 29/12 đã sửa: JS của khối phải kiểm `window.top` (trình sửa nạp trang trong iframe), thiếu thì HTML lưu dính trạng thái chạy ("Xem thêm -2 điểm"). Dán lại đủ 34 trang.
 - ✅ 29/12 (Thao duyệt) link tới /diem-giao-dich-fpt: menu Hỗ trợ (cop1155) + chân trang chung cop290, cột Hỗ trợ, dưới "Báo hỏng 1900 6600" (360/384 trang). 24 trang còn lại dùng chân trang riêng (gồm /lap-mang-fpt, camera, modem) CHƯA dán bản mới, `bai.sh lech` sẽ báo LA → không phải lỗi; Thao chốt 29/12: để nguyên, chưa dán (lệnh dán có sẵn trong `templates/chan-trang/build.py`).
-- Để sau (Thao 29/12): có thể thêm module văn phòng giao dịch vào cuối /lap-mang-fpt, chỉ làm khi Thao yêu cầu.
+- Thao chốt 29/12: KHÔNG thêm module điểm giao dịch vào /lap-mang-fpt (trang chạy quảng cáo). Đừng đề xuất lại.
