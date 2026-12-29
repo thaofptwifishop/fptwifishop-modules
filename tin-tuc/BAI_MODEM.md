@@ -5,7 +5,7 @@ Thao 29/12: được chụp giao diện từ trang giả lập đào tạo FPT, 
 1. `python3 tools/bai.py y "<mã>"` + MCP `gsc_gom` 1 lượt.
 2. `python3 tools/chup-modem.py <MA>` (~2 phút; `ds` = liệt kê mã, thêm số để chụp lại riêng bài đó). Ra `/tmp/modem/<ma>/`: ảnh đánh số, `buoc.txt` (các bước trùng số trên ảnh), `xem.jpg` (mọi ảnh trên 1 tờ → chỉ mở đúng file này). Dòng `??` = bước không chụp được.
 3. Soi kỹ: số có nằm đúng nút lưu (Apply, không phải Add), ô chọn có đúng giá trị ví dụ (SSID 2)? Giả lập sai thì thêm vào `SUA` trong công cụ. Sai số, ô trống, khung lệch → chụp lại bài đó. Chép ảnh vào `anh/tin-tuc/`.
-4. Hỏi Thao 1 tin: địa chỉ đăng nhập, tem ở đâu, máy còn lắp mới không, ảnh máy thật. Ảnh máy có sẵn: `/Files/224/Modemaccesspoint/modem-fpt-<mã>.webp`.
+4. Hỏi Thao 1 tin: địa chỉ đăng nhập, tem ở đâu, máy còn lắp mới không, ảnh máy thật. TỰ TÌM ảnh máy trên mạng trước (firecrawl_search sources images, ưu tiên fpt.vn, wifi.fpt.net), so với tem có ghi đúng mã + V2/V3 rồi mới dùng; tên gần giống có thể là máy khác hẳn (AC1000C ≠ AC1000C V2). Ảnh máy có sẵn: `/Files/224/Modemaccesspoint/modem-fpt-<mã>.webp`.
 5. `python3 tools/bai.py xem huong-dan-su-dung-modem-ax3000s` làm khung → `bai.py viet`. Mục: máy là gì + cổng cắm · đăng nhập · đổi WiFi · WiFi 2.4GHz cho camera · PPPoE · nâng cao (DNS, dải IP, mở port) · FAQ · kết luận. Đổi câu chữ, không chép (soat báo giống >60%). Số bước chạy tiếp qua 2 ảnh.
 6. Ảnh bìa: `bai.py anh`, prompt ở `anh-cho.json` (lần gần nhất), đổi mã máy + `mau:`.
 7. `git push` → tab ManageProduct?type=blog: nạp `tools/up-anh.js`, `await __upAnh('<sha>', ['anh/tin-tuc/…'])` tải 1 lần hết ảnh lên `/Files/224/`.

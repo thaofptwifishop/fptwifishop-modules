@@ -47,4 +47,4 @@ Gắn thư mục Mac: "viet bai tin tuc". Không đọc lại chat cũ, không �
 9. Ảnh màn hình Remote Web của AX3000CV2 (Home → System → Management → Remote Web, che thông tin) → chèn vào mục "SSH và Remote Web"
 10. /goi-fpt-wifi-6: Thao gửi sau ảnh thật (tem mã modem hoặc màn hình liên quan, che thông tin khách) → chèn mục Nâng cấp, đổi modem
 11. Bài mở port: duyệt câu link về từ AX3000HV2 và bài đăng nhập modem; thêm câu cảnh báo đổi mật khẩu vào /huong-dan-su-dung-ax1800gz-3000gz?
-12. Bài AC1000C V2: ảnh thật mặt sau máy (cổng cắm, che tem) nếu Thao có dịp chụp → chèn dưới bảng thông số; duyệt câu link về từ bài đăng nhập modem, mở port
+12. Trang /modem-access-point-fpt: ảnh máy AC1000C (hộp trắng nhỏ) lấy từ file tên 1000HI-5 → Thao xem có phải ảnh AC1000HI không. Bài AC1000C V2: chờ duyệt câu link về từ bài đăng nhập modem, mở port
