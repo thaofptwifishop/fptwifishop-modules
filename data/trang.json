@@ -4833,5 +4833,21 @@
    "tu_khoa_chinh"
   ],
   "tu_khoa_chinh": "tìm kiếm"
+ },
+ {
+  "url": "/diem-giao-dich-fpt",
+  "loai": "landing",
+  "tinh": null,
+  "ads": false,
+  "sitemap": false,
+  "sua_tay": [
+   "title",
+   "loai",
+   "tinh",
+   "tu_khoa_chinh"
+  ],
+  "title": "Điểm giao dịch FPT gần bạn: 303 địa chỉ, giờ làm việc",
+  "tu_khoa_chinh": "điểm giao dịch FPT",
+  "robots": "noindex,follow"
  }
 ]

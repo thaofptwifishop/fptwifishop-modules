@@ -29,9 +29,14 @@
    "khoi": [
     {"file": "modules/dang-ky-online/tinh-chi-phi_copN.html", "cop": "cop1175", "id": "1215230", "vi_tri": 1}
    ]},
-  "diem-giao-dich-fpt": {"id": "", "robots": "chua tao", "tao": {"url": "diem-giao-dich-fpt", "ten": "Điểm giao dịch FPT", "title": "Điểm giao dịch FPT gần bạn: 303 địa chỉ, giờ làm việc", "desc": "Tìm điểm giao dịch FPT Telecom gần nhất trong 303 địa chỉ tại 34 tỉnh thành. Xem địa chỉ, giờ làm việc cả thứ Bảy, Chủ Nhật và bấm chỉ đường.", "img": "Files/224/phu-nu-xem-ban-do-dinh-vi.jpg", "head": "head/diem-giao-dich-fpt.html", "khoi": ["modules/diem-giao-dich-fpt/dau-trang_copN.html", "modules/diem-giao-dich-fpt/diem-giao-dich_copN.html", "modules/diem-giao-dich-fpt/the_copN.html", "modules/diem-giao-dich-fpt/chu_copN.html", "modules/diem-giao-dich-fpt/buoc_copN.html", "modules/diem-giao-dich-fpt/hoi-dap_copN.html"]},
+  "diem-giao-dich-fpt": {"id": "97872", "robots": "noindex,follow", "ngay": "2026-12-29", "con": ["Thao xem trang + gửi thử form", "mở index: lp.py mo diem-giao-dich-fpt"], "tieu_de": ["Điểm giao dịch FPT gần bạn: 303 địa chỉ, giờ làm việc", "Tìm điểm giao dịch FPT Telecom gần nhất trong 303 địa chỉ tại 34 tỉnh thành. Xem địa chỉ, giờ làm việc cả thứ Bảy, Chủ Nhật và bấm chỉ đường."],
    "khoi": [
-
+    {"file": "modules/diem-giao-dich-fpt/dau-trang_copN.html", "cop": "cop1205", "id": "1230872", "vi_tri": 5},
+    {"file": "modules/diem-giao-dich-fpt/diem-giao-dich_copN.html", "cop": "cop1206", "id": "1230873", "vi_tri": 6},
+    {"file": "modules/diem-giao-dich-fpt/the_copN.html", "cop": "cop1207", "id": "1230874", "vi_tri": 7},
+    {"file": "modules/diem-giao-dich-fpt/chu_copN.html", "cop": "cop1208", "id": "1230875", "vi_tri": 8},
+    {"file": "modules/diem-giao-dich-fpt/buoc_copN.html", "cop": "cop1209", "id": "1230876", "vi_tri": 9},
+    {"file": "modules/diem-giao-dich-fpt/hoi-dap_copN.html", "cop": "cop1210", "id": "1230877", "vi_tri": 10}
    ]},
   "f-game-fpt": {"id": "97420", "robots": "index,follow", "ngay": "2026-12-24", "tieu_de": ["Gói F-Game FPT: giá theo khu vực, Internet cho game thủ", "Gói F-Game FPT tải xuống tới 1 Gbps, có sẵn Ultra Fast hỗ trợ hơn 50 game, giá từ 225.000đ/tháng. So với Sky, Meta và tính giá theo phường của bạn."],
    "khoi": [
