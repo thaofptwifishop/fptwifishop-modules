@@ -23,13 +23,12 @@ def na(i):
 
 
 def vi_tri():
-    """written address -> "lat,lng" of the pin in our own Google My Maps map (data/ban-do-diem-giao-dich.kml = the file imported there)"""
+    """written address -> "lat,lng" of the office pin (data/ban-do-diem-giao-dich.kml)"""
     k = open(os.path.join(R, 'data/ban-do-diem-giao-dich.kml'), encoding='utf-8').read()
     return {html.unescape(d): '%s,%s' % (lat, lng) for d, lng, lat in re.findall(r'<Data name="Địa chỉ"><value>(.*?)</value>.*?<coordinates>([\d.]+),([\d.]+),0<', k)}
 
 
 # never embed Google Maps by name or address: it opens the listing (name, phone) of other FPT salespeople. DIEM_GIAO_DICH.md
-BAN_DO = '1EACQ79VEk5WJrNXU56hkpn7plXKNKJ0'
 VT = vi_tri()
 
 
