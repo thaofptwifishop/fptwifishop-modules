@@ -28,5 +28,5 @@
  "dong": "tch-form__close fcp-form__close dnp-form__close lfp-form__close lmt__close cam-price__close tri-price__close wf7__close zlp__close clp__close",
  "khung": "tch-form__box fcp-form__box dnp-form__box lfp-form__box lmt__pbox cam-price__pbox tri-price__pbox wf7__pbox zlp__box clp__box",
  "goi_duoi": "lmt__pcall cam-price__pcall tri-price__pcall wf7__pcall lfp-form__pcall dnp-form__pcall zlp__call clp__call",
- "bo_qua": "mnt__burger mnt__sbtn mnt__call mnt__input tks__btn tks__input ttl__btn smseo__btn dko__own-btn dko__step-btn dko__search bgo__search tgoi__search form-cop7__input"
+ "bo_qua": "mnt__burger mnt__sbtn mnt__call mnt__input tks__btn tks__input ttl__btn smseo__btn dko__own-btn dko__step-btn dko__search bgo__search tgoi__search form-cop7__input gspd__input"
 }

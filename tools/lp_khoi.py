@@ -27,7 +27,7 @@ G = [(os.path.basename(f)[5:-5], g, n['gia']) for f in sorted(glob.glob(os.path.
 HL, PHI, ON = C['hotline'], C['phi_hoa_mang'], C['gia_chung']['Giảm thanh toán online']
 KM = next(k for k in C['dot_khuyen_mai'] if k['ma'] == 'FTEL30')
 KM_CHU = '<strong>Giảm 30% cước tháng 12/2026 và tháng 1/2027</strong> cho khách đăng ký mới gói Combo đến hết ' + '/'.join(KM['den'].split('-')[::-1]) + '. Đăng ký tháng 1 được giảm cước tháng 1.'
-LOAI = ('tinh-gia', 'so-sanh', 'ai-chon', 'dong-tien', 'buoc', 'the', 'chu', 'hoi-dap', 'tep')
+LOAI = ('tinh-gia', 'so-sanh', 'ai-chon', 'dong-tien', 'buoc', 'the', 'chu', 'hoi-dap', 'tep', 'diem-giao-dich')
 DAU_BAI = ('url', 'title', 'desc', 'kw', 'img', 'dich-vu', 'ads')
 d = lambda v: format(v, ',').replace(',', '.') + 'đ'
 na = lambda i: ' ws1adsitem' + ('' if i else ' ws1NoDelete')
@@ -66,7 +66,7 @@ def doc(txt):
             hong.append('thieu dong %s:' % k)
     for _, _, L in K['khoi']:
         for i, l in L:
-            for e in gon.soi([re.sub(r'\{(?:MIN|MAX|PHI):[^}]+\}|\{(?:PHI|BOX|KM)\}', 'x', re.sub(r'^(#{1,3}) ', '## ', l))]):
+            for e in gon.soi([re.sub(r'\{(?:MIN|MAX|PHI):[^}]+\}|\{(?:PHI|BOX|KM|SO|NGAY)\}', 'x', re.sub(r'^(#{1,3}) ', '## ', l))]):
                 hong.append('dong %d: %s' % (i, e))
     if hong:
         raise Loi('\n'.join(hong))
@@ -149,7 +149,7 @@ class Trang:
             elif loai == 'dong-tien':
                 s.ai_chon(None, ks[i])
             else:
-                {'dau-trang': s.dau_trang, 'tinh-gia': s.tinh_gia, 'so-sanh': s.so_sanh, 'ai-chon': s.ai_chon_, 'buoc': s.buoc, 'the': s.the, 'chu': s.chu, 'hoi-dap': s.hoi_dap, 'tep': s.tep}[loai](ts, L)
+                {'dau-trang': s.dau_trang, 'tinh-gia': s.tinh_gia, 'so-sanh': s.so_sanh, 'ai-chon': s.ai_chon_, 'buoc': s.buoc, 'the': s.the, 'chu': s.chu, 'hoi-dap': s.hoi_dap, 'tep': s.tep, 'diem-giao-dich': s.diem_giao_dich}[loai](ts, L)
             i += 1
         s.head()
         if s.ghi:
@@ -168,7 +168,7 @@ class Trang:
             raise Loi('dau trang: toi da 4 gach dau dong')
         co_tinh = any(k[0] == 'tinh-gia' for k in s.K['khoi'])
         chu, _, dich = (nut[0] if nut else 'Tính giá & đăng ký -> #tinh-gia' if co_tinh else 'Đăng ký online -> /dang-ky-online').partition(' -> ')
-        if dich.startswith('#') and not co_tinh:
+        if dich.startswith('#') and not co_tinh and not (dich == '#danh-sach' and any(k[0] == 'diem-giao-dich' for k in s.K['khoi'])):
             raise Loi('nut "%s" tro toi %s ma trang khong co khoi tinh-gia' % (chu, dich))
         g = ''
         if gia:
@@ -178,7 +178,7 @@ class Trang:
             g = '<p class="gsky__price"><span class="gsky__num allowedit">%s%s</span>/tháng%s</p>\n' % (tu, d(s.mm(ma)[0]), ', ' + duoi if duoi else '')
         a = s.anh
         lst = ''.join('<li class="gsky__item%s"><span class="gsky__text allowedit">%s</span></li>\n' % (na(i), s.t(x)) for i, x in enumerate(y))
-        go = ' gsky-go' if dich.startswith('#') else ''
+        go = ' gsky-go' if dich == '#tinh-gia' else ''
         s.wr('dau-trang', 'dau-trang', '''<div class="gsky" role="main"><div class="gsky__container ws1DefaultWidth"><div class="gsky__main">
 <div class="gsky__content">
 <h1 class="gsky__title ws1Name">%s</h1>
@@ -371,6 +371,21 @@ class Trang:
         if 'copN' not in h:
             raise Loi(p + ': thieu copN')
         s.ra[ts] = h
+
+    def diem_giao_dich(s, ts, L):
+        """all FPT offices by province, with a search box; data/phong-giao-dich.json. {SO} = how many, {NGAY} = date of the list; last line "chu: " = note under the list"""
+        import diem_giao_dich as P
+        (h2, X), = s.cat(L)
+        ds, n, ngay_ = P.tat_ca()
+        dien = lambda x: x.replace('{SO}', str(n)).replace('{NGAY}', ngay_)
+        chu = [l[4:].strip() for _, l in X if l.startswith('chu:')]
+        mo = [l for _, l in X if not l.startswith('chu:')]
+        s.wr('diem-giao-dich', 'diem-giao-dich', '''<div class="gspd"><div class="gspd__container ws1DefaultWidth" id="danh-sach">
+<h2 class="gspd__title ws1Name">%s</h2>
+<p class="gspd__desc ws1Des">%s</p>
+<div class="gspd__find"><input type="text" class="gspd__input" placeholder="Gõ tỉnh, quận, phường hoặc tên đường" aria-label="Tìm điểm giao dịch FPT theo tỉnh, quận, phường hoặc tên đường"></div>
+<p class="gspd__result" aria-live="polite"></p>
+%s%s</div></div>''' % (s.t(dien(h2)), s.t(dien(' '.join(mo))), ds, ''.join('<p class="gspd__note allowedit">%s</p>\n' % s.t(dien(x), 'gspd__tel') for x in chu)), 'diem-giao-dich')
 
     def hoi_dap(s, ts, L):
         (h2, X), = s.cat(L)

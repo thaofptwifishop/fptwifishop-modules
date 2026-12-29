@@ -49,6 +49,7 @@ Trong chữ: `**đậm**` · `[chữ](/link)` · `§` = 0933 000 870 bấm gọi
 | `== the` | `## H2`, mô tả, 2–6 thẻ `### Tên thẻ` + đoạn văn hoặc gạch đầu dòng |
 | `== chu` (`== chu nen` = nền cam nhạt) | Đoạn văn, danh sách, bảng, ảnh, `!` Lưu ý, `?` Mẹo: cú pháp như bài tin tức |
 | `== hoi-dap` | `## H2`, 4–8 cặp `### Câu hỏi?` + trả lời 20–60 chữ, dòng cuối `hoi: Câu mời gọi?`. Schema tự sinh |
+| `== diem-giao-dich` | Mọi điểm giao dịch FPT theo tỉnh + ô tìm kiếm, lấy từ `data/phong-giao-dich.json`. `## H2`, mô tả; `{SO}` số điểm, `{NGAY}` ngày cập nhật; dòng `chu:` = ghi chú dưới danh sách. Mẫu: `ladypage/diem-giao-dich-fpt.txt` |
 | `== tep <tên>` | Khối tự viết code: file `ladypage/<slug>.<tên>.html` theo luật Light (copN), dùng khi 8 khối trên không đủ. Thao duyệt mẫu trước |
 
 Thứ tự hay dùng: đầu trang → tinh-gia → so-sanh → ai-chon → dong-tien → buoc → hoi-dap.

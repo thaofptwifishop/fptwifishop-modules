@@ -1,6 +1,6 @@
 {
  "_nguon": "fpt.vn trang phong giao dich",
- "ngay": "23/12/2026",
+ "ngay": "29/12/2026",
  "tinh": [
   {
    "tinh": "TP. Hồ Chí Minh",
@@ -129,7 +129,7 @@
     {
      "ten": "Bàu Bàng",
      "dia_chi": "Số 6, Lô B1, Đường DH516, KDC Huỳnh Gia Phát, Lai Uyên, Bàu Bàng",
-     "gio": "Theo giờ làm việc chung của FPT Telecom, đi cuối tuần nên gọi 1900 6600 hỏi trước",
+     "gio": "Theo giờ làm việc chung của FPT Telecom",
      "tinh_cu": "Bình Dương"
     },
     {
@@ -1232,8 +1232,8 @@
     },
     {
      "ten": "Hoàng Mai",
-     "dia_chi": "959 - 961 Giải Phóng, Phường Hoàng Mai",
-     "gio": "T2–T7: 8h–12h, 13h30–18h",
+     "dia_chi": "118 Hồ Đền Lừ, Phường Tương Mai",
+     "gio": "T2–T7: 8h–12h, 13h30–17h30",
      "tinh_cu": "Hà Nội"
     },
     {
@@ -2019,7 +2019,7 @@
     {
      "ten": "Lai Châu",
      "dia_chi": "Số 030 đường Nguyễn Chí Thanh, Tổ 1, Phường Đoàn Kết",
-     "gio": "",
+     "gio": "Giờ hành chính",
      "tinh_cu": "Lai Châu"
     }
    ]

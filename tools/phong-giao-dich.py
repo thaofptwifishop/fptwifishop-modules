@@ -37,11 +37,11 @@ TEN = {'4633': 'Thạch Thất', '50': 'Quảng Bình', '592': 'Sông Cầu', '4
 DC = {'4433': 'Số 0539, Quốc lộ 80, Khu phố Tri Tôn, Xã Hòn Đất', '4443': 'Tổ 4, Khu phố 2, Xã An Biên', '4583': 'Ấp Khu 1, Xã Nhu Gia',
       '2323': 'Số 466 đường Trần Phú, Tiểu khu 6, Xã Lương Sơn', '4543': 'Thôn Bắc Tiến, Xã Thọ Xuân'}
 # label and schedule on fpt.vn disagree: follow the label
-LICH = {'13': 'T2–T7: 8h–12h, 13h30–17h30', '422': 'T2–T7: 8h–12h, 13h30–17h30', '4603': '8h–17h30', '4133': ''}
+LICH = {'13': 'T2–T7: 8h–12h, 13h30–17h30', '422': 'T2–T7: 8h–12h, 13h30–17h30', '4603': '8h–17h30', '4133': 'Giờ hành chính'}
 
 # offices confirmed by Thao but missing from the fpt.vn list: added after the other offices of the same old province
 BO_SUNG = [{'ten': 'Bàu Bàng', 'dia_chi': 'Số 6, Lô B1, Đường DH516, KDC Huỳnh Gia Phát, Lai Uyên, Bàu Bàng',
-            'gio': 'Theo giờ làm việc chung của FPT Telecom, đi cuối tuần nên gọi 1900 6600 hỏi trước', 'tinh_cu': 'Bình Dương'}]
+            'gio': 'Theo giờ làm việc chung của FPT Telecom', 'tinh_cu': 'Bình Dương'}]
 
 
 def gio(m):
