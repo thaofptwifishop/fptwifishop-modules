@@ -11,8 +11,47 @@
     return luu.get(el);
   };
   var each = function (g, s, f) { Array.prototype.forEach.call(g.querySelectorAll(s), f); };
+  var dong = function () { each(document, '.gspd__frame', function (f) { f.parentNode.removeChild(f); }); };
+  var tao = function (ten, lop, chu_) {
+    var el = document.createElement(ten);
+    el.className = lop;
+    if (chu_) { el.textContent = chu_; }
+    return el;
+  };
+  var hien = function (b) {
+    var the = b.closest('.gspd__card'), q = b.getAttribute('data-value'), cu = document.querySelector('.gspd__frame'), sau = the, x = the;
+    var trung = cu && cu.getAttribute('data-value') === q;
+    dong();
+    if (trung) { return; }
+    while (x) {
+      if (x.offsetParent && x.offsetTop === the.offsetTop) { sau = x; }
+      x = x.nextElementSibling;
+    }
+    var ten = the.querySelector('.gspd__name').textContent, f = tao('li', 'gspd__frame'), h = tao('div', 'gspd__fhead'), m = tao('iframe', 'gspd__fmap');
+    f.setAttribute('data-value', q);
+    m.title = 'B\u1ea3n \u0111\u1ed3 ' + ten;
+    m.setAttribute('allowfullscreen', '');
+    m.setAttribute('referrerpolicy', 'no-referrer-when-downgrade');
+    m.src = 'https://www.google.com/maps?q=' + encodeURIComponent(q) + '&hl=vi&z=16&output=embed';
+    h.appendChild(tao('p', 'gspd__fname', ten));
+    var x2 = tao('button', 'gspd__fclose', '\u0110\u00f3ng');
+    x2.type = 'button';
+    h.appendChild(x2);
+    f.appendChild(h);
+    f.appendChild(m);
+    sau.parentNode.insertBefore(f, sau.nextSibling);
+    var r = f.getBoundingClientRect();
+    if (r.bottom > window.innerHeight || r.top < 0) { window.scrollTo({ top: r.top + window.pageYOffset - 90, behavior: 'smooth' }); }
+  };
+  var bam = function (e) {
+    var t = e.target;
+    if (!t.closest || ed(t)) { return; }
+    if (t.closest('.gspd__fclose')) { dong(); return; }
+    if (t.closest('.gspd__map')) { hien(t.closest('.gspd__map')); }
+  };
   var loc = function (goc, q) {
     var n = 0;
+    dong();
     q = gon(q);
     if (/\d$/.test(q)) { q += ' '; }
     var co = function (el) { return !!el && chu(el).indexOf(' ' + q) > -1; };
@@ -52,7 +91,8 @@
     });
   };
   document.addEventListener('input', go);
+  document.addEventListener('click', bam);
   window.addEventListener('hashchange', mo);
   mo();
-  window.gspdTim = { init: mo, destroy: function () { document.removeEventListener('input', go); window.removeEventListener('hashchange', mo); } };
+  window.gspdTim = { init: mo, destroy: function () { dong(); document.removeEventListener('click', bam); document.removeEventListener('input', go); window.removeEventListener('hashchange', mo); } };
 })();

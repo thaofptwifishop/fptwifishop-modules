@@ -22,17 +22,16 @@ def na(i):
     return ' ws1adsitem' + ('' if i else ' ws1NoDelete')
 
 
-def ban_do(x, tinh):
-    """Google Maps search by the written address: no map, picture or coordinates taken from any other site"""
-    q = 'FPT Telecom, %s, %s' % (re.sub(r'\s*\([^)]*\)', '', x['dia_chi']), tinh)
-    return 'https://www.google.com/maps/search/?api=1&amp;query=' + re.sub(r'\s+', '+', re.sub(r'[&#+%"<>]', ' ', q).strip())
+BD = json.load(open(os.path.join(R, 'data/ban-do-diem.json'), encoding='utf-8'))
 
 
 def the(x, i, tinh, h='h4'):
+    """map button only where tools/ban-do-diem.py saw Google find the right place"""
     e = html.escape
-    return ('<li class="gspd__card%s"><%s class="gspd__name ws1Name">FPT Telecom %s</%s><p class="gspd__addr allowedit">%s</p><p class="gspd__time allowedit">%s</p>'
-            '<a class="gspd__map ws1Link" href="%s" target="_blank" rel="nofollow noopener" aria-label="Chỉ đường tới FPT Telecom %s">Chỉ đường</a></li>') % (
-        na(i), h, e(x['ten']), h, e(x['dia_chi']), e(x['gio']), ban_do(x, tinh), e(x['ten']))
+    q = BD.get('%s|%s' % (x['dia_chi'], tinh))
+    return ('<li class="gspd__card%s"><%s class="gspd__name ws1Name">FPT Telecom %s</%s><p class="gspd__addr allowedit">%s</p><p class="gspd__time allowedit">%s</p>%s</li>') % (
+        na(i), h, e(x['ten']), h, e(x['dia_chi']), e(x['gio']),
+        '<button type="button" class="gspd__map" data-value="%s" aria-label="Xem bản đồ FPT Telecom %s">Xem bản đồ</button>' % (e(q), e(x['ten'])) if q else '')
 
 
 def nhom(t, h='h4'):
