@@ -64,7 +64,7 @@
     {"file": "modules/gia-chung/bang-gia_copN.html", "cop": "cop59", "id": "1091341", "vi_tri": 4},
     {"file": "modules/goi-cuoc-fpt-gia-re/noi-dung_copN.html", "cop": "cop75", "id": "1101228", "vi_tri": 5}
    ]},
-  "goi-da-phien-fpt": {"id": "98150", "robots": "noindex,follow", "ngay": "2026-12-30", "con": ["Thao xem trang + gửi thử form", "mở index: lp.py mo goi-da-phien-fpt"], "tieu_de": ["Gói đa phiên FPT 4, 16, 32 IP public: bảng giá 3 gói Multi", "Gói đa phiên FPT cấp 4, 16 hoặc 32 IP public trên một đường cáp quang, giá từ 300.000đ/tháng. FPT cấu hình sẵn, hợp livestream, MMO, văn phòng, máy chủ."],
+  "goi-da-phien-fpt": {"id": "98150", "robots": "noindex,follow", "ngay": "2026-12-30", "con": ["Thao xem trang + gửi thử form", "mở index: lp.py mo goi-da-phien-fpt"], "tieu_de": ["Gói đa phiên FPT 4, 16, 32 IP public: bảng giá 3 gói Multi", "Gói đa phiên FPT cấp 4, 16 hoặc 32 IP public trên một đường cáp quang, giá từ 300.000đ/tháng. FPT cấu hình sẵn, hợp livestream, MMO, văn phòng, máy chủ."], "cho_dan": ["modules/goi-da-phien-fpt/dau-noi_copN.html", "modules/goi-da-phien-fpt/dau-trang_copN.html", "modules/goi-da-phien-fpt/the-gia_copN.html", "head/goi-da-phien-fpt.html"],
    "khoi": [
     {"cop": "cop1245", "file": "modules/goi-da-phien-fpt/dau-trang_copN.html", "id": "1231854", "vi_tri": 4},
     {"cop": "cop1246", "file": "modules/goi-da-phien-fpt/the-gia_copN.html", "id": "1231855", "vi_tri": 5},

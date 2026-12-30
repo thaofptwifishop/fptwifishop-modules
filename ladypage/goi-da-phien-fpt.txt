@@ -3,7 +3,7 @@ title: Gói đa phiên FPT 4, 16, 32 IP public: bảng giá 3 gói Multi
 desc: Gói đa phiên FPT cấp 4, 16 hoặc 32 IP public trên một đường cáp quang, giá từ {MIN:Giga Multi}/tháng. FPT cấu hình sẵn, hợp livestream, MMO, văn phòng, máy chủ.
 kw: gói đa phiên FPT
 dich-vu: Gói đa phiên FPT
-img: /Files/224/ky-su-mang-xem-so-do-nut.jpg 1536x1024 | Kỹ sư xem sơ đồ mạng nhiều phiên kết nối khi dùng gói đa phiên FPT | Một đường cáp quang, nhiều phiên kết nối chạy cùng lúc.
+img: /Files/224/goi-da-phien-fpt.webp 1200x800 | Kỹ sư xem sơ đồ mạng nhiều phiên kết nối khi dùng gói đa phiên FPT | Một đường cáp quang, nhiều phiên kết nối chạy cùng lúc.
 ---
 # Gói đa phiên FPT: 4, 16, 32 IP public trên một đường truyền
 Gói đa phiên (còn gọi là gói đa kênh) cho phép quay nhiều phiên PPPoE cùng lúc trên một đường cáp quang. Mỗi phiên là một kết nối riêng, có IP public riêng.

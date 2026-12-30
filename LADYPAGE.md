@@ -59,6 +59,7 @@ Giao diện khối ở `templates/goi/<khối>.css|js`; sửa ở đó là đổ
 - Thanh dưới điện thoại hiện "Xem giá" và đưa khách sang /lap-mang-fpt: trang không có khối tinh-gia. Gắn thêm class `tch-form` cho khung form của trang → nút đổi thành "Đăng ký".
 - "đang chuyển hướng": địa chỉ có dòng 301 cũ → xoá ở `/Light1Redirect/ManageRedirect`, rồi xoá đệm (CONG_CU_LIGHT.md, "Xoá 1 dòng 301").
 - "đã có trang …": địa chỉ đang là bài/trang khác → hỏi Thao đổi địa chỉ bài cũ hay chọn địa chỉ khác.
-- Ảnh: Light vẽ (`tin-tuc/ANH_LIGHT.md`, khung 3:2) hoặc ảnh thật; máy cụ thể phải là ảnh thật.
+- Ảnh: Light vẽ (`tin-tuc/ANH_LIGHT.md`, khung 3:2) hoặc ảnh thật; máy cụ thể phải là ảnh thật. Ảnh Light vẽ 140–200 KB: tải về, lưu WebP rộng 1000–1200px (~45 KB) vào `anh/trang/<tên có từ khoá>.webp`, đẩy repo rồi `__upAnh` (tools/up-anh.js).
+- Light xoá khoảng trắng giữa 2 thẻ: đặt dấu cách vào TRONG thẻ (`<strong>Chữ: </strong><span>`).
 - http 5xx: Light quá tải, chờ ~4 phút chạy lại.
 - Sửa công cụ chạy trên trình duyệt (light-tools.js, lp.js, seo/trang.js): chạy `python3 tools/thu-light.py` (máy chủ Light giả) trước khi đẩy.
