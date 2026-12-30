@@ -8,7 +8,7 @@ Mở chat mới: gắn đúng thư mục ở cột "Gắn", dán câu mở chat.
 | Sửa code bot chặn click | Mac `bot canh bao 247/TOM_TAT.md` | "bot canh bao 247" | đọc TOM_TAT.md |
 | **Viết / sửa tin tức** | repo `tin-tuc/QUY_TAC.md`; việc chờ ở `tin-tuc/TOM_TAT.md` | repo + "viet bai tin tuc" | kết nối repo, đọc tin-tuc/QUY_TAC.md, viết bài: <từ khoá> |
 | **Bài hướng dẫn modem** (AC1000C V2, AX3000GZ V2/V3, BE6500C…) | repo `tin-tuc/BAI_MODEM.md` | repo + "viet bai tin tuc" | kết nối repo, đọc tin-tuc/BAI_MODEM.md, làm bài modem: <mã máy> |
-| **Làm / sửa ladypage** (gồm 4 trang gói Sky, Meta, F-Game, Giga) | repo `LADYPAGE.md` | repo + "viet bai tin tuc" | kết nối repo, đọc LADYPAGE.md, làm ladypage: <chủ đề> |
+| **Làm / sửa ladypage** (gồm trang gói Sky, Meta, F-Game, Giga, đa phiên) | repo `LADYPAGE.md` | repo + "viet bai tin tuc" | kết nối repo, đọc LADYPAGE.md, làm ladypage: <chủ đề> |
 | **Đổi giá xong, đưa ra mọi trang** | repo `bang-gia/QUY_TRINH_GIA.md` mục đầu | repo + "viet bai tin tuc" | kết nối repo, đồng bộ giá |
 | Web có khớp repo không, còn trang, bài nào chưa dán | Mac: `bash bai.sh lech` (~30 giây) | repo + "viet bai tin tuc" | kết nối repo, chạy bai.sh lech |
 | Bảng giá /bang-gia-fpt | repo `bang-gia/TOM_TAT.md` | repo + "viet bai tin tuc" | khối COPY trong file |
