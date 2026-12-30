@@ -4838,5 +4838,21 @@
   "title": "Điểm giao dịch FPT gần bạn: 303 địa chỉ, giờ làm việc",
   "tu_khoa_chinh": "điểm giao dịch FPT",
   "robots": "index,follow"
+ },
+ {
+  "url": "/goi-da-phien-fpt",
+  "loai": "landing",
+  "tinh": null,
+  "ads": false,
+  "sitemap": false,
+  "sua_tay": [
+   "title",
+   "loai",
+   "tinh",
+   "tu_khoa_chinh"
+  ],
+  "title": "Gói đa phiên FPT: Giga Multi, Lux 500, Lux 800 Multi",
+  "tu_khoa_chinh": "gói đa phiên FPT",
+  "robots": "noindex,follow"
  }
 ]
