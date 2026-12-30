@@ -1,14 +1,15 @@
 <input type="hidden" class="display-none preventedit" data-ws1light1class="w1-freecustom-copN">
 <style>
 .w1-freecustom-copN .gdp{width:100%;box-sizing:border-box;padding:4.4rem 0;background:#fff;color:#1f2a44;scroll-margin-top:7rem}
+.w1-freecustom-copN .gdp--js-popup-open{position:relative;z-index:3}
 .w1-freecustom-copN .gdp__container{max-width:120rem;margin:0 auto;padding-left:1.6rem;padding-right:1.6rem;box-sizing:border-box}
 .w1-freecustom-copN .gdp__title{margin:0 0 1rem;color:#1d1d1d;font-size:2.8rem;font-weight:700;line-height:1.3}
 .w1-freecustom-copN .gdp__desc{margin:0 0 2.4rem;max-width:84rem;color:#4b5563;font-size:1.6rem;line-height:1.6}
 .w1-freecustom-copN .gdp__list{display:flex;flex-wrap:wrap;justify-content:space-between;margin:0;padding:0;list-style:none}
 .w1-freecustom-copN .gdp__card{display:flex;flex-direction:column;width:calc(33.333% - 1.4rem);border:.1rem solid #f0dccd;border-radius:1.4rem;background:#fff;overflow:hidden;box-sizing:border-box;list-style:none}
-.w1-freecustom-copN .gdp__pic{width:100%;margin:0;aspect-ratio:3/2;overflow:hidden;background-size:cover;background-position:center}
-.w1-freecustom-copN .gdp__img{display:block;width:100%;height:100%;object-fit:cover;opacity:1}
-.w1-freecustom-copN .gdp__body{display:flex;flex-direction:column;flex:1;padding:2rem}
+.w1-freecustom-copN .gdp__pic{position:relative;width:100%;margin:0;aspect-ratio:3/2;overflow:hidden;background-size:cover;background-position:center}
+.w1-freecustom-copN .gdp__img{position:absolute;left:0;top:0;display:block;width:100%;height:100%;object-fit:cover;opacity:1}
+.w1-freecustom-copN .gdp__body{display:flex;flex-direction:column;flex:1;min-width:0;padding:2rem;box-sizing:border-box}
 .w1-freecustom-copN .gdp__name{margin:0;color:#1d1d1d;font-size:2.2rem;font-weight:700;line-height:1.3}
 .w1-freecustom-copN .gdp__fit{margin:.4rem 0 1.2rem;color:#4b5563;font-size:1.5rem;line-height:1.5}
 .w1-freecustom-copN .gdp__price{margin:0 0 1.4rem;color:#4b5563;font-size:1.5rem;line-height:1.3}
@@ -17,65 +18,79 @@
 .w1-freecustom-copN .gdp__spec{display:flex;justify-content:space-between;padding:.9rem 0;border-top:.1rem solid #eceff4;font-size:1.5rem;line-height:1.4;list-style:none}
 .w1-freecustom-copN .gdp__key{padding-right:1rem;color:#4b5563}
 .w1-freecustom-copN .gdp__val{color:#1d1d1d;font-weight:700;text-align:right}
+.w1-freecustom-copN .gdp__pick{text-decoration:none}
 .w1-freecustom-copN .gdp__reg{max-width:84rem;margin:3.2rem auto 0;padding:2.4rem;border:.1rem solid #f0dccd;border-radius:1.4rem;background:#fff;box-sizing:border-box;scroll-margin-top:8rem}
 .w1-freecustom-copN .gdp__sub{margin:0 0 1.4rem;color:#1d1d1d;font-size:2.2rem;font-weight:700;line-height:1.3}
 .w1-freecustom-copN .gdp__label{margin:0 0 .8rem;color:#1d1d1d;font-size:1.5rem;font-weight:700;line-height:1.4}
 .w1-freecustom-copN .gdp__opts{display:flex;flex-wrap:wrap;margin:0 0 .8rem}
-.w1-freecustom-copN .tgoi__opt{min-height:4.4rem;margin:0 .8rem .8rem 0;padding:.8rem 1.4rem;border:.15rem solid #cfd5e3;border-radius:.8rem;background:#fff;color:#1d1d1d;font-family:inherit;font-size:1.5rem;font-weight:600;line-height:1.3;cursor:pointer}
-.w1-freecustom-copN .tgoi__opt--js-on{border-color:#c2410c;background:#fff1e6;color:#9a3412}
+.w1-freecustom-copN .tgoi__opt{min-height:4.4rem;margin:0 .8rem .8rem 0;padding:.8rem 1.4rem;border:.1rem solid #cfd5e3;border-radius:.8rem;background:#fff;color:#1f2a44;font-family:inherit;font-size:1.5rem;font-weight:600;line-height:1.3;cursor:pointer}
+.w1-freecustom-copN .tgoi__opt--js-on{border-color:#c2410c;background:#c2410c;color:#fff}
 .w1-freecustom-copN .gdp__sum{margin:0 0 1.6rem;padding:1.2rem 1.4rem;border-radius:.8rem;background:#fff7f0;color:#1f2a44;font-size:1.6rem;line-height:1.6}
+.w1-freecustom-copN .gdp__form{position:relative}
 .w1-freecustom-copN .gdp__fields{display:flex;flex-wrap:wrap;justify-content:space-between}
 .w1-freecustom-copN .tgoi__field{width:calc(50% - .6rem);margin:0 0 1.2rem}
 .w1-freecustom-copN .gdp__wide{width:100%;margin:0 0 1.2rem}
 .w1-freecustom-copN .tgoi__input{display:block;width:100%;font-family:inherit;box-sizing:border-box}
 .w1-freecustom-copN .tgoi__hidden{position:absolute;left:0;top:0;width:.1rem;height:.1rem;padding:0;border:0;opacity:0;pointer-events:none}
-.w1-freecustom-copN .gdp__form{position:relative}
 .w1-freecustom-copN .tgoi__err{display:none;margin:.4rem 0 0;color:#b91c1c;font-size:1.35rem;line-height:1.4}
 .w1-freecustom-copN .tgoi__err--js-show{display:block}
 .w1-freecustom-copN .tgoi__sendbox{cursor:pointer}
 .w1-freecustom-copN .tgoi__send{display:flex;align-items:center;justify-content:center;text-decoration:none;box-sizing:border-box}
 .w1-freecustom-copN .tgoi__send--js-off{pointer-events:none}
 .w1-freecustom-copN .gdp__note{margin:1.2rem 0 0;color:#4b5563;font-size:1.4rem;line-height:1.6}
-@media only screen and (max-width:991px){
-.w1-freecustom-copN .gdp__card{width:100%;margin-bottom:1.6rem}
+.w1-freecustom-copN .gdp__popup{display:none;position:fixed;left:0;top:0;z-index:3;align-items:center;justify-content:center;width:100%;height:100%}
+.w1-freecustom-copN .gdp__popup--js-open{display:flex}
+.w1-freecustom-copN .gdp__overlay{position:absolute;left:0;top:0;z-index:0;width:100%;height:100%;background:rgba(15,20,35,.55)}
+.w1-freecustom-copN .lmt__pbox{position:relative;z-index:1;width:46rem;max-width:calc(100% - 3.2rem);max-height:calc(100% - 3.2rem);padding:2.8rem 2.4rem 2.2rem;background:#fff;box-sizing:border-box;overflow-y:auto;overscroll-behavior:contain}
+.w1-freecustom-copN .lmt__close{position:absolute;z-index:2;display:flex;align-items:center;justify-content:center;padding:0;border:0;font-family:Arial,sans-serif;font-size:2.4rem;line-height:1;cursor:pointer}
+.w1-freecustom-copN .gdp__ptitle{margin:0 4rem .6rem 0;color:#1d1d1d;font-size:2.2rem;font-weight:700;line-height:1.3}
+.w1-freecustom-copN .gdp__pplan{margin:0 0 1.4rem;color:#4b5563;font-size:1.5rem;line-height:1.5}
+.w1-freecustom-copN .lmt__pcall{display:block;padding:1.2rem 0 .4rem;text-align:center;text-decoration:none}
+@media only screen and (min-width:768px) and (max-width:991px){
+.w1-freecustom-copN .gdp__card{flex-direction:row;width:100%;margin-bottom:1.6rem}
+.w1-freecustom-copN .gdp__pic{width:42%;aspect-ratio:auto}
 }
 @media only screen and (max-width:767px){
 .w1-freecustom-copN .gdp{padding:2.8rem 0}
 .w1-freecustom-copN .gdp__title{font-size:2.2rem}
 .w1-freecustom-copN .gdp__desc{font-size:1.5rem}
+.w1-freecustom-copN .gdp__card{width:100%;margin-bottom:1.6rem}
+.w1-freecustom-copN .gdp__pic{aspect-ratio:16/9}
 .w1-freecustom-copN .gdp__reg{margin-top:1.2rem;padding:1.8rem 1.6rem}
 .w1-freecustom-copN .tgoi__field{width:100%}
+.w1-freecustom-copN .lmt__pbox{padding:2.4rem 1.6rem 1.8rem}
+.w1-freecustom-copN .gdp__ptitle{font-size:2rem}
 }
 </style>
 <div class="gdp" id="bang-gia-da-phien"><div class="gdp__container ws1DefaultWidth">
 <h2 class="gdp__title ws1Name">Bảng giá gói đa phiên FPT</h2>
-<p class="gdp__desc ws1Des">Ba gói khác nhau ở số phiên chạy cùng lúc và băng thông. Giá mỗi tháng đã gồm VAT, áp dụng trên toàn quốc.</p>
+<p class="gdp__desc ws1Des">Ba gói khác nhau ở số phiên, số IP public và băng thông. Giá mỗi tháng đã gồm VAT, áp dụng trên toàn quốc.</p>
 <ul class="gdp__list">
 <li class="gdp__card ws1adsitem ws1NoDelete" data-offer="Giga Multi"><figure class="gdp__pic ws1Img" data-name="img" style="background-image:url('/Files/224/phu-nu-livestream-ban-quan-ao.jpg')"><img class="gdp__img" src="/Files/224/phu-nu-livestream-ban-quan-ao.jpg" alt="Livestream bán hàng tại nhà bằng 4 điện thoại với gói Giga Multi" width="1536" height="1024" loading="lazy"></figure><div class="gdp__body">
 <h3 class="gdp__name ws1Name">Giga Multi</h3><p class="gdp__fit ws1Des">Cá nhân, livestream tại nhà</p>
 <p class="gdp__price"><span class="gdp__num allowedit">{MIN:Giga Multi}</span>/tháng</p>
-<ul class="gdp__specs"><li class="gdp__spec ws1adsitem ws1NoDelete"><span class="gdp__key allowedit">Chạy cùng lúc</span><span class="gdp__val allowedit">4 phiên</span></li><li class="gdp__spec ws1adsitem"><span class="gdp__key allowedit">Mỗi phiên tối đa</span><span class="gdp__val allowedit">150 Mbps</span></li><li class="gdp__spec ws1adsitem"><span class="gdp__key allowedit">Tổng tối đa</span><span class="gdp__val allowedit">600 Mbps</span></li><li class="gdp__spec ws1adsitem"><span class="gdp__key allowedit">Phí hoà mạng</span><span class="gdp__val allowedit">{PHI}</span></li><li class="gdp__spec ws1adsitem"><span class="gdp__key allowedit">Đăng ký</span><span class="gdp__val allowedit">Khách cá nhân</span></li></ul>
+<ul class="gdp__specs"><li class="gdp__spec ws1adsitem ws1NoDelete"><span class="gdp__key allowedit">Phiên chạy cùng lúc</span><span class="gdp__val allowedit">4 phiên</span></li><li class="gdp__spec ws1adsitem"><span class="gdp__key allowedit">IP public riêng</span><span class="gdp__val allowedit">4 IP</span></li><li class="gdp__spec ws1adsitem"><span class="gdp__key allowedit">Mỗi phiên tối đa</span><span class="gdp__val allowedit">150 Mbps</span></li><li class="gdp__spec ws1adsitem"><span class="gdp__key allowedit">Tổng tối đa</span><span class="gdp__val allowedit">600 Mbps</span></li><li class="gdp__spec ws1adsitem"><span class="gdp__key allowedit">Phí hoà mạng</span><span class="gdp__val allowedit">{PHI}</span></li><li class="gdp__spec ws1adsitem"><span class="gdp__key allowedit">Dành cho</span><span class="gdp__val allowedit">Khách cá nhân</span></li></ul>
 <a class="gskh__btn gdp__pick ws1Link" href="#dang-ky-da-phien" data-value="Giga Multi">Đăng ký Giga Multi</a></div></li>
 <li class="gdp__card ws1adsitem" data-offer="Lux 500 Multi"><figure class="gdp__pic ws1Img" data-name="img" style="background-image:url('/Files/224/van-phong-ban-hang-online.jpg')"><img class="gdp__img" src="/Files/224/van-phong-ban-hang-online.jpg" alt="Văn phòng bán hàng online nhiều máy tính dùng gói Lux 500 Multi" width="1536" height="1024" loading="lazy"></figure><div class="gdp__body">
 <h3 class="gdp__name ws1Name">Lux 500 Multi</h3><p class="gdp__fit ws1Des">Văn phòng, đội bán hàng online</p>
 <p class="gdp__price"><span class="gdp__num allowedit">{MIN:Lux 500 Multi}</span>/tháng</p>
-<ul class="gdp__specs"><li class="gdp__spec ws1adsitem ws1NoDelete"><span class="gdp__key allowedit">Chạy cùng lúc</span><span class="gdp__val allowedit">16 phiên</span></li><li class="gdp__spec ws1adsitem"><span class="gdp__key allowedit">Mỗi phiên tối đa</span><span class="gdp__val allowedit">500 Mbps</span></li><li class="gdp__spec ws1adsitem"><span class="gdp__key allowedit">Tổng tối đa</span><span class="gdp__val allowedit">1 Gbps</span></li><li class="gdp__spec ws1adsitem"><span class="gdp__key allowedit">Phí hoà mạng</span><span class="gdp__val allowedit">{GIA:Phí hoà mạng Lux Multi@chung}</span></li><li class="gdp__spec ws1adsitem"><span class="gdp__key allowedit">Đăng ký</span><span class="gdp__val allowedit">Cá nhân, doanh nghiệp</span></li></ul>
+<ul class="gdp__specs"><li class="gdp__spec ws1adsitem ws1NoDelete"><span class="gdp__key allowedit">Phiên chạy cùng lúc</span><span class="gdp__val allowedit">16 phiên</span></li><li class="gdp__spec ws1adsitem"><span class="gdp__key allowedit">IP public riêng</span><span class="gdp__val allowedit">16 IP</span></li><li class="gdp__spec ws1adsitem"><span class="gdp__key allowedit">Mỗi phiên tối đa</span><span class="gdp__val allowedit">500 Mbps</span></li><li class="gdp__spec ws1adsitem"><span class="gdp__key allowedit">Tổng tối đa</span><span class="gdp__val allowedit">1 Gbps</span></li><li class="gdp__spec ws1adsitem"><span class="gdp__key allowedit">Phí hoà mạng</span><span class="gdp__val allowedit">{GIA:Phí hoà mạng Lux Multi@chung}</span></li><li class="gdp__spec ws1adsitem"><span class="gdp__key allowedit">Dành cho</span><span class="gdp__val allowedit">Cá nhân, doanh nghiệp</span></li></ul>
 <a class="gskh__btn gdp__pick ws1Link" href="#dang-ky-da-phien" data-value="Lux 500 Multi">Đăng ký Lux 500 Multi</a></div></li>
 <li class="gdp__card ws1adsitem" data-offer="Lux 800 Multi"><figure class="gdp__pic ws1Img" data-name="img" style="background-image:url('/Files/224/nhan-vien-phong-van-hanh.jpg')"><img class="gdp__img" src="/Files/224/nhan-vien-phong-van-hanh.jpg" alt="Phòng vận hành hệ thống mạng dùng gói Lux 800 Multi" width="1536" height="1024" loading="lazy"></figure><div class="gdp__body">
 <h3 class="gdp__name ws1Name">Lux 800 Multi</h3><p class="gdp__fit ws1Des">Hệ thống lớn, nhiều máy chủ</p>
 <p class="gdp__price"><span class="gdp__num allowedit">{MIN:Lux 800 Multi}</span>/tháng</p>
-<ul class="gdp__specs"><li class="gdp__spec ws1adsitem ws1NoDelete"><span class="gdp__key allowedit">Chạy cùng lúc</span><span class="gdp__val allowedit">32 phiên</span></li><li class="gdp__spec ws1adsitem"><span class="gdp__key allowedit">Mỗi phiên tối đa</span><span class="gdp__val allowedit">800 Mbps</span></li><li class="gdp__spec ws1adsitem"><span class="gdp__key allowedit">Tổng tối đa</span><span class="gdp__val allowedit">1 Gbps</span></li><li class="gdp__spec ws1adsitem"><span class="gdp__key allowedit">Phí hoà mạng</span><span class="gdp__val allowedit">{GIA:Phí hoà mạng Lux Multi@chung}</span></li><li class="gdp__spec ws1adsitem"><span class="gdp__key allowedit">Đăng ký</span><span class="gdp__val allowedit">Cá nhân, doanh nghiệp</span></li></ul>
+<ul class="gdp__specs"><li class="gdp__spec ws1adsitem ws1NoDelete"><span class="gdp__key allowedit">Phiên chạy cùng lúc</span><span class="gdp__val allowedit">32 phiên</span></li><li class="gdp__spec ws1adsitem"><span class="gdp__key allowedit">IP public riêng</span><span class="gdp__val allowedit">32 IP</span></li><li class="gdp__spec ws1adsitem"><span class="gdp__key allowedit">Mỗi phiên tối đa</span><span class="gdp__val allowedit">800 Mbps</span></li><li class="gdp__spec ws1adsitem"><span class="gdp__key allowedit">Tổng tối đa</span><span class="gdp__val allowedit">1 Gbps</span></li><li class="gdp__spec ws1adsitem"><span class="gdp__key allowedit">Phí hoà mạng</span><span class="gdp__val allowedit">{GIA:Phí hoà mạng Lux Multi@chung}</span></li><li class="gdp__spec ws1adsitem"><span class="gdp__key allowedit">Dành cho</span><span class="gdp__val allowedit">Cá nhân, doanh nghiệp</span></li></ul>
 <a class="gskh__btn gdp__pick ws1Link" href="#dang-ky-da-phien" data-value="Lux 800 Multi">Đăng ký Lux 800 Multi</a></div></li>
 </ul>
-<div class="gdp__reg" id="dang-ky-da-phien">
-<h3 class="gdp__sub ws1Name">Đăng ký gói đa phiên</h3>
+<div class="gdp__reg tch-form" id="dang-ky-da-phien">
+<h3 class="gdp__sub ws1Name">Tính tiền và đăng ký gói đa phiên</h3>
 <p class="gdp__label allowedit">Chọn gói</p>
 <div class="gdp__opts"><button type="button" class="tgoi__opt tgoi__opt--js-on" data-goi="Giga Multi" data-gia="{MIN:Giga Multi}" data-phi="{PHI}">Giga Multi</button><button type="button" class="tgoi__opt" data-goi="Lux 500 Multi" data-gia="{MIN:Lux 500 Multi}" data-phi="{GIA:Phí hoà mạng Lux Multi@chung}">Lux 500 Multi</button><button type="button" class="tgoi__opt" data-goi="Lux 800 Multi" data-gia="{MIN:Lux 800 Multi}" data-phi="{GIA:Phí hoà mạng Lux Multi@chung}">Lux 800 Multi</button></div>
 <p class="gdp__label allowedit">Cách trả cước</p>
 <div class="gdp__opts"><button type="button" class="tgoi__opt tgoi__opt--js-on" data-tra="1">Từng tháng</button><button type="button" class="tgoi__opt" data-tra="6">Trước 6 tháng</button><button type="button" class="tgoi__opt" data-tra="12">Trước 12 tháng, dùng 13</button></div>
 <p class="gdp__sum" aria-live="polite">Giga Multi: cước {MIN:Giga Multi}/tháng, phí hoà mạng {PHI} đóng 1 lần.</p>
 <div class="gdp__form ws1GeneralForm">
-<input type="text" class="tgoi__hidden gdp__goi ws1GeneralFormInput" data-formname="goicuoc" value="Trang gói đa phiên FPT | Giga Multi | Từng tháng" tabindex="-1" autocomplete="off" aria-hidden="true">
+<input type="text" class="tgoi__hidden gdp__goi ws1GeneralFormInput" data-formname="goicuoc" value="Trang gói đa phiên FPT" tabindex="-1" autocomplete="off" aria-hidden="true">
 <div class="gdp__fields">
 <div class="tgoi__field ws1adsitem ws1NoDelete"><input class="tgoi__input gdp__ten ws1GeneralFormInput" type="text" data-formname="hoten" placeholder="Họ và tên *" aria-label="Họ và tên" autocomplete="name" maxlength="60"><p class="tgoi__err allowedit">Vui lòng nhập họ và tên.</p></div>
 <div class="tgoi__field ws1adsitem"><input class="tgoi__input gdp__sdt ws1GeneralFormInput" type="tel" inputmode="tel" data-formname="dienthoai" placeholder="Số điện thoại *" aria-label="Số điện thoại" autocomplete="tel" maxlength="16"><p class="tgoi__err allowedit">Số điện thoại chưa đúng (10 số, bắt đầu bằng 0).</p></div>
@@ -83,14 +98,30 @@
 </div>
 <div class="tgoi__sendbox"><a class="tgoi__send ws1GeneralFormSendBtn ws1Link" href="/thank-you">Đăng ký gói này</a></div>
 </div>
-<p class="gdp__note allowedit">Nhân viên FPT gọi lại xác nhận giá, router và hạ tầng tại địa chỉ của bạn trước khi lắp.</p>
+<p class="gdp__note allowedit">Nhân viên FPT gọi lại xác nhận giá, router và hạ tầng trước khi lắp. Hợp đồng ký trực tiếp với FPT Telecom.</p>
 </div>
+</div>
+<div class="gdp__popup" role="dialog" aria-modal="true" aria-label="Đăng ký gói đa phiên FPT"><div class="gdp__overlay"></div><div class="lmt__pbox">
+<button type="button" class="lmt__close" aria-label="Đóng">×</button>
+<div class="gdp__ptitle allowedit">Đăng ký gói đa phiên FPT</div>
+<div class="gdp__pplan">Cước {MIN:Giga Multi}/tháng, đã gồm VAT. Phí hoà mạng {PHI} đóng 1 lần.</div>
+<div class="gdp__opts"><button type="button" class="tgoi__opt tgoi__opt--js-on" data-goi="Giga Multi" data-gia="{MIN:Giga Multi}" data-phi="{PHI}">Giga Multi</button><button type="button" class="tgoi__opt" data-goi="Lux 500 Multi" data-gia="{MIN:Lux 500 Multi}" data-phi="{GIA:Phí hoà mạng Lux Multi@chung}">Lux 500 Multi</button><button type="button" class="tgoi__opt" data-goi="Lux 800 Multi" data-gia="{MIN:Lux 800 Multi}" data-phi="{GIA:Phí hoà mạng Lux Multi@chung}">Lux 800 Multi</button></div>
+<div class="gdp__form ws1GeneralForm">
+<input type="text" class="tgoi__hidden gdp__goi ws1GeneralFormInput" data-formname="goicuoc" value="Trang gói đa phiên FPT" tabindex="-1" autocomplete="off" aria-hidden="true">
+<div class="gdp__wide ws1adsitem ws1NoDelete"><input class="tgoi__input gdp__ten ws1GeneralFormInput" type="text" data-formname="hoten" placeholder="Họ và tên" aria-label="Họ và tên" autocomplete="name" maxlength="60"></div>
+<div class="gdp__wide ws1adsitem"><input class="tgoi__input gdp__sdt ws1GeneralFormInput" type="tel" inputmode="tel" data-formname="dienthoai" placeholder="Số điện thoại *" aria-label="Số điện thoại" autocomplete="tel" maxlength="16"><p class="tgoi__err allowedit">Số điện thoại chưa đúng (10 số, bắt đầu bằng 0).</p></div>
+<div class="gdp__wide ws1adsitem"><input class="tgoi__input ws1GeneralFormInput" type="text" data-formname="tinhthanh" placeholder="Địa chỉ lắp: phường, xã, tỉnh" aria-label="Địa chỉ lắp" maxlength="120"></div>
+<div class="tgoi__sendbox"><a class="tgoi__send ws1GeneralFormSendBtn ws1Link" href="/thank-you">Gửi đăng ký</a></div>
+</div>
+<a class="lmt__pcall ws1Link" href="tel:0933000870">Hoặc gọi ngay 0933 000 870</a>
 </div></div>
+</div>
 <script>
 (function () {
   if (window.gdpDaPhien && window.gdpDaPhien.destroy) { window.gdpDaPhien.destroy(); }
-  var S = new WeakMap();
+  var S = new WeakMap(), H = new WeakMap();
   function q(r, s) { return r.querySelector(s); }
+  function each(r, s, f) { Array.prototype.forEach.call(r.querySelectorAll(s), f); }
   function isEdit(root) {
     if (/EditViewLight/i.test(location.href)) { return true; }
     try { if (window.top !== window && /EditViewLight/i.test(window.top.location.href)) { return true; } } catch (err) { }
@@ -100,58 +131,86 @@
   function fmt(v) { return String(v).replace(/\B(?=(\d{3})+(?!\d))/g, '.') + 'đ'; }
   function cleanPhone(v) { v = (v || '').replace(/[^\d+]/g, ''); var plus = v.charAt(0) === '+'; v = v.replace(/\+/g, ''); return (plus ? '+' : '') + v; }
   function isPhone(v) { var d = (v || '').replace(/\D/g, ''); if (d.length === 11 && d.indexOf('84') === 0) { d = '0' + d.slice(2); } return /^0[35789]\d{8}$/.test(d) || /^02\d{9}$/.test(d); }
-  function form(root, st) {
-    var n = q(root, '.gdp__ten'), t = q(root, '.gdp__sdt'), ed = isEdit(root), a = n.value.trim().length > 1, b = isPhone(t.value);
-    q(root, '.tgoi__send').classList.toggle('tgoi__send--js-off', !ed && !(a && b));
-    q(n.parentNode, '.tgoi__err').classList.toggle('tgoi__err--js-show', !ed && !a && !!st.tn);
-    q(t.parentNode, '.tgoi__err').classList.toggle('tgoi__err--js-show', !ed && !b && !!st.tt);
+  function check(root, box) {
+    var n = q(box, '.gdp__ten'), t = q(box, '.gdp__sdt'), en = q(n.parentNode, '.tgoi__err'), et = q(t.parentNode, '.tgoi__err');
+    var ed = isEdit(root), a = !en || n.value.trim().length > 1, b = isPhone(t.value), h = H.get(box) || {};
+    q(box, '.tgoi__send').classList.toggle('tgoi__send--js-off', !ed && !(a && b));
+    if (en) { en.classList.toggle('tgoi__err--js-show', !ed && !a && !!h.n); }
+    et.classList.toggle('tgoi__err--js-show', !ed && !b && !!h.t);
+    return !a ? n : !b ? t : null;
   }
+  function touch(box, k) { var h = H.get(box) || {}; k.split('').forEach(function (x) { h[x] = 1; }); H.set(box, h); }
   function render(root, st) {
-    root.querySelectorAll('.tgoi__opt').forEach(function (x) {
+    each(root, '.tgoi__opt', function (x) {
       var on = x.getAttribute('data-goi') === st.goi || x.getAttribute('data-tra') === st.tra;
       x.classList.toggle('tgoi__opt--js-on', on);
       x.setAttribute('aria-pressed', on ? 'true' : 'false');
     });
-    var b = root.querySelector('.tgoi__opt[data-goi="' + st.goi + '"]'), g = num(b.getAttribute('data-gia')), p = num(b.getAttribute('data-phi')), k = +st.tra;
+    var b = q(root, '.tgoi__opt[data-goi="' + st.goi + '"]'), g = num(b.getAttribute('data-gia')), p = num(b.getAttribute('data-phi')), k = +st.tra;
+    var gia = st.goi + ' ' + fmt(g) + '/tháng', tra = k === 1 ? 'Từng tháng' : 'Trả trước ' + k + ' tháng';
     q(root, '.gdp__sum').textContent = k === 1 ? st.goi + ': cước ' + fmt(g) + '/tháng, phí hoà mạng ' + fmt(p) + ' đóng 1 lần.'
       : st.goi + ': ' + k + ' tháng cước ' + fmt(g * k) + ' + phí hoà mạng ' + fmt(p) + ' = ' + fmt(g * k + p) + (k === 12 ? '. Được dùng 13 tháng.' : '.');
-    q(root, '.gdp__goi').value = 'Trang gói đa phiên FPT | ' + st.goi + ' ' + fmt(g) + '/tháng | ' + (k === 1 ? 'Từng tháng' : 'Trả trước ' + k + ' tháng');
-    form(root, st);
+    q(root, '.gdp__pplan').textContent = 'Cước ' + fmt(g) + '/tháng, đã gồm VAT. Phí hoà mạng ' + fmt(p) + ' đóng 1 lần.';
+    each(root, '.gdp__goi', function (x) { x.value = 'Trang gói đa phiên FPT | ' + gia + (x.closest('.gdp__popup') ? (k === 1 ? '' : ' | ' + tra) + ' | Popup' : ' | ' + tra); });
+    each(root, '.ws1GeneralForm', function (f) { check(root, f); });
+  }
+  function open(root, st, goi, nut) {
+    if (goi && q(root, '.tgoi__opt[data-goi="' + goi + '"]')) { st.goi = goi; }
+    st.nut = nut;
+    render(root, st);
+    q(root, '.gdp__popup').classList.add('gdp__popup--js-open');
+    root.classList.add('gdp--js-popup-open');
+    if (window.matchMedia && window.matchMedia('(hover: hover)').matches) { q(root, '.gdp__popup .gdp__ten').focus({ preventScroll: true }); }
+  }
+  function close(root, st) {
+    var p = q(root, '.gdp__popup'), mo = p.classList.contains('gdp__popup--js-open');
+    p.classList.remove('gdp__popup--js-open');
+    root.classList.remove('gdp--js-popup-open');
+    if (mo && st && st.nut && st.nut.focus) { st.nut.focus({ preventScroll: true }); }
   }
   function start(root) {
     if (S.has(root)) { return; }
-    var st = { goi: q(root, '.tgoi__opt[data-goi]').getAttribute('data-goi'), tra: '1' };
+    var st = { goi: q(root, '.tgoi__opt[data-goi]').getAttribute('data-goi'), tra: '1', nut: null };
     var click = function (e) {
-      var o = e.target.closest('.tgoi__opt'), c = e.target.closest('.gdp__pick');
+      var o = e.target.closest('.tgoi__opt'), s = e.target.closest('.tgoi__sendbox');
       if (o) { if (o.hasAttribute('data-goi')) { st.goi = o.getAttribute('data-goi'); } else { st.tra = o.getAttribute('data-tra'); } render(root, st); return; }
-      if (c && !isEdit(root)) {
-        e.preventDefault(); st.goi = c.getAttribute('data-value'); render(root, st);
-        q(root, '.gdp__reg').scrollIntoView({ behavior: 'smooth', block: 'start' });
-        q(root, '.gdp__ten').focus({ preventScroll: true });
-        return;
-      }
-      if (e.target.closest('.tgoi__sendbox') && !isEdit(root)) {
-        st.tn = st.tt = 1; form(root, st);
-        if (q(root, '.tgoi__send').classList.contains('tgoi__send--js-off')) { q(root, q(root, '.gdp__ten').value.trim().length > 1 ? '.gdp__sdt' : '.gdp__ten').focus(); }
-      }
+      if (e.target.closest('.lmt__close, .gdp__overlay')) { close(root, st); return; }
+      if (s && !isEdit(root)) { var f = s.closest('.ws1GeneralForm'); touch(f, 'nt'); var thieu = check(root, f); if (thieu) { thieu.focus(); } }
     };
     var input = function (e) {
-      var t = e.target;
+      var t = e.target, f = t.closest('.ws1GeneralForm');
+      if (!f) { return; }
       if (t.classList.contains('gdp__sdt')) { var v = cleanPhone(t.value); if (v !== t.value) { t.value = v; } }
-      form(root, st);
+      check(root, f);
     };
     var blur = function (e) {
-      if (!e.target.value) { return; }
-      if (e.target.classList.contains('gdp__ten')) { st.tn = 1; form(root, st); }
-      if (e.target.classList.contains('gdp__sdt')) { st.tt = 1; form(root, st); }
+      var t = e.target, f = t.value && t.closest('.ws1GeneralForm');
+      if (!f) { return; }
+      if (t.classList.contains('gdp__ten')) { touch(f, 'n'); } else if (t.classList.contains('gdp__sdt')) { touch(f, 't'); }
+      check(root, f);
     };
-    var on = [['click', click], ['input', input], ['focusout', blur]];
-    on.forEach(function (x) { root.addEventListener(x[0], x[1]); });
-    S.set(root, function () { on.forEach(function (x) { root.removeEventListener(x[0], x[1]); }); });
+    var doc = function (e) {
+      var a = e.target.closest && e.target.closest('a[href="#dang-ky-da-phien"], .mnt__bar a[href="#dang-ky"]');
+      if (!a || isEdit(root)) { return; }
+      e.preventDefault();
+      if (a.closest('.mnt__bar')) { e.stopPropagation(); }
+      open(root, st, a.getAttribute('data-value'), a);
+    };
+    var key = function (e) {
+      if (!root.classList.contains('gdp--js-popup-open')) { return; }
+      if (e.key === 'Escape') { close(root, st); return; }
+      if (e.key !== 'Tab') { return; }
+      var ds = Array.prototype.filter.call(q(root, '.lmt__pbox').querySelectorAll('button, a, input'), function (x) { return x.tabIndex >= 0; }), dau = ds[0], cuoi = ds[ds.length - 1], o = document.activeElement;
+      if (e.shiftKey && o === dau) { e.preventDefault(); cuoi.focus(); } else if (!e.shiftKey && (o === cuoi || ds.indexOf(o) < 0)) { e.preventDefault(); dau.focus(); }
+    };
+    var on = [[root, 'click', click], [root, 'input', input], [root, 'focusout', blur], [document, 'click', doc, true], [document, 'keydown', key]];
+    on.forEach(function (x) { x[0].addEventListener(x[1], x[2], !!x[3]); });
+    S.set(root, function () { on.forEach(function (x) { x[0].removeEventListener(x[1], x[2], !!x[3]); }); });
+    close(root);
     render(root, st);
   }
-  function init() { document.querySelectorAll('.gdp').forEach(start); }
-  function destroy() { document.querySelectorAll('.gdp').forEach(function (r) { if (S.has(r)) { S.get(r)(); S.delete(r); } }); }
+  function init() { each(document, '.gdp', start); }
+  function destroy() { each(document, '.gdp', function (r) { if (S.has(r)) { S.get(r)(); S.delete(r); } }); }
   window.gdpDaPhien = { init: init, destroy: destroy };
   if (document.readyState === 'loading') { document.addEventListener('DOMContentLoaded', init); } else { init(); }
 })();

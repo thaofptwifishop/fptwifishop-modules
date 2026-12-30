@@ -208,6 +208,11 @@ def ban_kep(T):
             'khoi': ['modules/%s/%s_copN.html' % (T.slug, k) for k in T.ra]}
 
 
+def doi_ten(slug, t, T):
+    if t.get('tieu_de') not in (None, [T.K['title'], T.desc]):
+        print('DOI TITLE/MO TA (sau khi nap tools/seo/trang.js): await __trang.sua([%s])' % json.dumps({'slug': slug, 'title': T.K['title'], 'des': T.desc}, ensure_ascii=False))
+
+
 def xong(slug):
     T = dung(slug)
     if not cham(T) or xem(slug):
@@ -235,6 +240,9 @@ def xong(slug):
         return
     if them or len(co) != len(fs):
         print('THEM/BOT KHOI: %s -> LIGHT:\n  %sawait __lp.tao(%s,%s)   (trang da co: chi them khoi thieu, sap lai thu tu, dan khoi doi)' % (', '.join(them) or 'bot khoi', NAP % (REPO, sha), json.dumps(slug), json.dumps(sha)))
+        if dau:
+            print('XONG KHOI thi dan SCHEMA HEAD: await __headNhieu(%s,%s)' % (json.dumps([[slug, hd]]), json.dumps(sha)))
+        doi_ten(slug, t, T)
         return
     import importlib
     DB = importlib.import_module('dong-bo-trang')
@@ -242,8 +250,7 @@ def xong(slug):
         print('KHONG CO GI DOI, khong can dan.')
         return
     DB.lenh([[slug, [[f, co[f]['cop']] for f in fs if f in ra]]] if ra else [], [[slug, hd]] if dau else [], sha)
-    if t.get('tieu_de') not in (None, [T.K['title'], T.desc]):
-        print('DOI TITLE/MO TA: await __trang.sua([%s])' % json.dumps({'slug': slug, 'title': T.K['title'], 'des': T.desc}, ensure_ascii=False))
+    doi_ten(slug, t, T)
     print('Dan xong: python3 tools/lp.py ghi %s ok' % slug)
 
 

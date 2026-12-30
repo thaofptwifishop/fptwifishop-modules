@@ -50,12 +50,13 @@ Trong chữ: `**đậm**` · `[chữ](/link)` · `§` = 0933 000 870 bấm gọi
 | `== chu` (`== chu nen` = nền cam nhạt) | Đoạn văn, danh sách, bảng, ảnh, `!` Lưu ý, `?` Mẹo: cú pháp như bài tin tức |
 | `== hoi-dap` | `## H2`, 4–8 cặp `### Câu hỏi?` + trả lời 20–60 chữ, dòng cuối `hoi: Câu mời gọi?`. Schema tự sinh |
 | `== diem-giao-dich` | Mọi điểm giao dịch FPT theo tỉnh + ô tìm kiếm, lấy từ `data/phong-giao-dich.json`. `## H2`, mô tả; `{SO}` số điểm, `{NGAY}` ngày cập nhật; dòng `chu:` = ghi chú dưới danh sách. Mẫu: `ladypage/diem-giao-dich-fpt.txt` |
-| `== tep <tên>` | Khối tự viết code: file `ladypage/<slug>.<tên>.html` theo luật Light (copN), dùng khi 8 khối trên không đủ. Thao duyệt mẫu trước. Thẻ gói có `data-offer="<mã>"` thì giá vào schema; nút đầu trang trỏ `#id` trong khối được. Mẫu: thẻ giá có ảnh + form chọn gói `goi-da-phien-fpt.the-gia.html` |
+| `== tep <tên>` | Khối tự viết code: file `ladypage/<slug>.<tên>.html` theo luật Light (copN), dùng khi 8 khối trên không đủ. Thao duyệt mẫu trước. Thẻ gói có `data-offer="<mã>"` thì giá vào schema; nút đầu trang trỏ `#id` trong khối được. Mẫu ở /goi-da-phien-fpt: thẻ giá có ảnh + form tính tiền + popup đăng ký `.the-gia.html` (nút nào trỏ `#dang-ky-da-phien` cũng mở popup), sơ đồ đấu nối + thẻ thiết bị `.dau-noi.html` |
 
 Thứ tự hay dùng: đầu trang → tinh-gia → so-sanh → ai-chon → dong-tien → buoc → hoi-dap.
 Giao diện khối ở `templates/goi/<khối>.css|js`; sửa ở đó là đổi MỌI trang (`lp.py sinh` + `lech` để biết phải dán đâu). Khối mới thêm 26/12, Thao chưa xem trên web thật: buoc, the, chu, bảng tính nhiều dòng gói.
 
 ## Lỗi hay gặp
+- Thanh dưới điện thoại hiện "Xem giá" và đưa khách sang /lap-mang-fpt: trang không có khối tinh-gia. Gắn thêm class `tch-form` cho khung form của trang → nút đổi thành "Đăng ký".
 - "đang chuyển hướng": địa chỉ có dòng 301 cũ → xoá ở `/Light1Redirect/ManageRedirect`, rồi xoá đệm (CONG_CU_LIGHT.md, "Xoá 1 dòng 301").
 - "đã có trang …": địa chỉ đang là bài/trang khác → hỏi Thao đổi địa chỉ bài cũ hay chọn địa chỉ khác.
 - Ảnh: Light vẽ (`tin-tuc/ANH_LIGHT.md`, khung 3:2) hoặc ảnh thật; máy cụ thể phải là ảnh thật.

@@ -46,6 +46,8 @@ T = [
     ('doanh nghiep, popup', 'fpt-doanh-nghiep', '.dnp-plans__btn', '.dnp-form__box', 'FORM', {'.dnp-form-addr': '12 Le Loi, Thu Dau Mot'}),
     ('FPT Play, popup', 'lap-dat-fpt-play', '.lfp-price__btn-reg', '.lfp-form__box', 'FORM', {}),
     ('goi Sky, tinh gia', 'goi-sky-fpt', '', '.tgoi__form', 'FORM', {'.tgoi-name': 'Nguyen Van A'}),
+    ('goi da phien, form', 'goi-da-phien-fpt', '', '.gdp__reg', 'FORM', {'.gdp__ten': 'Nguyen Van A'}),
+    ('goi da phien, popup', 'goi-da-phien-fpt', '.gdp__pick', '.gdp__popup', 'FORM', {}),
     ('dang ky online', 'dang-ky-online', '', '.dko__form', 'FORM', {'.dko-name': 'Nguyen Van A'}),
     ('khuyen mai, form', 'khuyen-mai-lap-mang-fpt', '', '.tch-form__card', 'FORM', {}),
     ('goi ca nhan, form trong trang', 'internet-wifi-ca-nhan', '', '.w76-ctaregister-2', 'FORM', {}),

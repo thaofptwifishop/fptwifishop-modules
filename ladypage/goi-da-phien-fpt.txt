@@ -1,28 +1,50 @@
 url: /goi-da-phien-fpt
-title: Gói đa phiên FPT: Giga Multi, Lux 500, Lux 800 Multi
-desc: Gói đa phiên FPT chạy 4, 16 hoặc 32 phiên PPPoE trên một đường cáp quang, giá từ {MIN:Giga Multi}/tháng. Xem giá, tốc độ, thiết bị cần có và cách chọn gói.
+title: Gói đa phiên FPT 4, 16, 32 IP public: bảng giá 3 gói Multi
+desc: Gói đa phiên FPT cấp 4, 16 hoặc 32 IP public trên một đường cáp quang, giá từ {MIN:Giga Multi}/tháng. FPT cấu hình sẵn, hợp livestream, MMO, văn phòng, máy chủ.
 kw: gói đa phiên FPT
 dich-vu: Gói đa phiên FPT
 img: /Files/224/ky-su-mang-xem-so-do-nut.jpg 1536x1024 | Kỹ sư xem sơ đồ mạng nhiều phiên kết nối khi dùng gói đa phiên FPT | Một đường cáp quang, nhiều phiên kết nối chạy cùng lúc.
 ---
-# Gói đa phiên FPT: 4, 16 hoặc 32 phiên trên một đường truyền
-Gói đa phiên (còn gọi là gói đa kênh) cho phép quay nhiều phiên PPPoE cùng lúc trên một đường cáp quang. Mỗi phiên là một kết nối riêng, có địa chỉ IP riêng.
+# Gói đa phiên FPT: 4, 16, 32 IP public trên một đường truyền
+Gói đa phiên (còn gọi là gói đa kênh) cho phép quay nhiều phiên PPPoE cùng lúc trên một đường cáp quang. Mỗi phiên là một kết nối riêng, có IP public riêng.
 gia: Giga Multi | giá như nhau trên toàn quốc
 nut: Xem giá 3 gói -> #bang-gia-da-phien
 - Giga Multi 4 phiên, Lux 500 Multi 16 phiên, Lux 800 Multi 32 phiên
-- Trả trước 12 tháng được dùng 13 tháng
-- Giá đã gồm VAT
+- FPT cấu hình cho bạn, hoặc cấp tài khoản để bạn tự quay số
+- Trả trước 12 tháng được dùng 13 tháng, giá đã gồm VAT
 
 == tep the-gia
 
+== the
+## Gói đa phiên là gì, dùng để làm gì?
+Gói đa phiên là gói Internet cáp quang quay được nhiều phiên PPPoE cùng lúc. Gói thường có một phiên, cả nhà chung một IP. Gói đa phiên cho mỗi máy, mỗi nhóm máy một phiên và một IP public riêng.
+### Livestream, bán hàng online
+Mỗi điện thoại phát trực tiếp đi một phiên riêng. Máy này tải nặng ít ảnh hưởng máy khác.
+### Làm MMO, chạy quảng cáo
+Mỗi máy, mỗi dự án ra mạng bằng một IP public khác nhau. Chỉ cần một đường truyền, không phải kéo nhiều đường cáp.
+### Văn phòng, cửa hàng
+Chia mạng nhân viên, mạng khách, camera và máy tính tiền thành các phiên riêng. Router chia tải qua nhiều phiên khi đông người dùng.
+### Lập trình, máy chủ, camera
+Nhiều IP public để kiểm thử ứng dụng, truy cập máy chủ và camera từ xa. FPT chặn sẵn một số port như 80, 443, 25, xem [cách mở port](/mo-port-modem-fpt).
+
+== chu
+## Gói đa phiên khác gói thường và gói IP tĩnh thế nào?
+| So sánh | Gói thường (Sky) | Gói đa phiên (Multi) | Gói doanh nghiệp có IP tĩnh |
+| **Phiên PPPoE** | 1 phiên | 4, 16 hoặc 32 phiên | 1 phiên |
+| **Địa chỉ IP** | 1 IP động | 4, 16 hoặc 32 IP public, là IP động | IP tĩnh, không đổi |
+| **Thiết bị** | Modem WiFi 6 | SFU của FPT, router mua thêm hoặc tự có | Router Mikrotik, bộ phát WiFi |
+| **Cước từ** | {MIN:SKY}/tháng | {MIN:Giga Multi}/tháng | {MIN:Super 300 BIZ Plus}/tháng |
+| **Hợp với** | Gia đình, cá nhân | Cần nhiều IP, tách nhiều kết nối | Máy chủ, VPN cần IP cố định |
+IP động có thể đổi sau mỗi lần router quay số lại. Dịch vụ nào bắt buộc địa chỉ cố định thì chọn [gói doanh nghiệp FPT](/fpt-doanh-nghiep) có IP tĩnh.
+
 == ai-chon
-## Khi nào cần gói đa phiên FPT?
+## Khi nào nên lắp gói đa phiên FPT?
 ### Nên lắp gói đa phiên nếu
-- Livestream nhiều máy, muốn mỗi máy chạy một kết nối riêng.
-- Muốn tách mạng cho nhân viên, camera, máy tính tiền, máy chủ.
-- Quản trị mạng cần chia tải, đặt đường dự phòng theo từng phiên.
-- Lập trình, kiểm thử phần mềm cần nhiều địa chỉ IP.
-### Gói thường là đủ nếu
+- Cần từ 2 IP public trở lên trên một đường truyền.
+- Muốn từng máy, từng nhóm máy chạy kết nối riêng.
+- Dùng được IP động, không bắt buộc IP tĩnh.
+- Đã có router quay được nhiều phiên PPPoE, hoặc sẵn sàng mua thêm.
+### Gói khác hợp hơn nếu
 - Nhà xem phim, học online, lướt mạng: [gói Sky](/goi-sky-fpt), cước nhẹ hơn.
 - Livestream một, hai máy cần tải lên nhanh: [gói Meta](/meta-fpt).
 - Chơi game: [gói F-Game](/f-game-fpt), tối ưu đường truyền cho game.
@@ -37,41 +59,35 @@ Mỗi phiên có tốc độ tối đa riêng, nhưng mọi phiên cộng lại 
 | Lux 800 Multi | 32 | 800 Mbps | 1 Gbps |
 Ví dụ Lux 800 Multi chạy đủ 32 phiên và phiên nào cũng tải nặng, trung bình mỗi phiên còn khoảng 31 Mbps. Vì vậy hãy chọn gói theo cả số phiên lẫn tổng băng thông bạn cần.
 ## Trả từng tháng, 6 tháng hay 12 tháng?
-| Gói | Phí hoà mạng (1 lần) | Cước 1 tháng | Trả trước 6 tháng | Trả trước 12 tháng, dùng 13 tháng |
+| Gói | Phí hoà mạng | Cước 1 tháng | Trước 6 tháng | Trước 12 tháng, dùng 13 |
 | Giga Multi | {PHI} | {MIN:Giga Multi} | {GIA:Giga Multi x6@chung} | {GIA:Giga Multi x12@chung} |
 | Lux 500 Multi | {GIA:Phí hoà mạng Lux Multi@chung} | {MIN:Lux 500 Multi} | {GIA:Lux 500 Multi x6@chung} | {GIA:Lux 500 Multi x12@chung} |
 | Lux 800 Multi | {GIA:Phí hoà mạng Lux Multi@chung} | {MIN:Lux 800 Multi} | {GIA:Lux 800 Multi x6@chung} | {GIA:Lux 800 Multi x12@chung} |
-Giá đã gồm VAT, chưa gồm router nếu bạn cần mua thêm. Hợp đồng cam kết sử dụng 24 tháng, hủy sớm phải trả lại thiết bị và bồi thường theo quy định.
+Giá đã gồm VAT, chưa gồm router nếu bạn cần mua thêm. Phí hoà mạng đóng 1 lần. Hợp đồng cam kết sử dụng 24 tháng, hủy sớm phải trả lại thiết bị và bồi thường theo quy định.
 
-== the
-## Cần thiết bị gì để chạy đa phiên?
-FPT trang bị sẵn thiết bị đầu cuối quang (SFU). Muốn quay nhiều phiên, bạn cần thêm một router hỗ trợ nhiều phiên PPPoE.
-### Thiết bị FPT trang bị
-Một bộ SFU nhận tín hiệu cáp quang. Thiết bị là tài sản của FPT cho bạn dùng trong thời gian hợp đồng, được bảo hành. Dây LAN miễn phí tối đa 10m cho mỗi thiết bị.
-### Đã có router riêng
-Bạn dùng lại được nếu router hỗ trợ nhiều phiên PPPoE. Gửi tên máy qua Zalo § để kiểm tra tương thích trước khi đăng ký.
-### Chưa có router phù hợp
-FPT có bán thêm router Mikrotik RB760iGS. Bạn gọi § để được báo giá tại thời điểm đăng ký.
+== tep dau-noi
 
 == buoc
 ## Đăng ký gói đa phiên FPT
 1. Gọi hoặc gửi form :: Cho biết số phiên cần dùng, router đang có và địa chỉ lắp.
-2. Kiểm tra :: Nhân viên kiểm tra hạ tầng tại địa chỉ và độ tương thích của router.
-3. Gửi giấy tờ :: Cá nhân dùng CCCD, công ty dùng giấy đăng ký kinh doanh.
-4. Kéo cáp, ký hợp đồng :: Kỹ thuật viên kéo cáp, bàn giao thiết bị rồi bạn ký hợp đồng.
+2. Kiểm tra hạ tầng :: Nhân viên kiểm tra tại địa chỉ của bạn và độ tương thích của router.
+3. Kéo cáp, cấu hình :: Kỹ thuật viên kéo cáp, lắp SFU. FPT cấu hình đa phiên hoặc cấp tài khoản để bạn tự quay số.
+4. Ký hợp đồng :: Cá nhân dùng CCCD, công ty dùng giấy đăng ký kinh doanh. Thanh toán qua Hi FPT hoặc mã QR của FPT Telecom.
 
 == hoi-dap
 ## Hỏi đáp về gói đa phiên FPT
-### Gói đa phiên FPT là gì?
-Là gói Internet cáp quang cho phép quay nhiều phiên PPPoE cùng lúc trên một đường truyền. Gói thường chỉ chạy một phiên, gói đa phiên chạy 4, 16 hoặc 32 phiên.
 ### Gói đa phiên FPT giá bao nhiêu?
 Giga Multi {MIN:Giga Multi}/tháng, Lux 500 Multi {MIN:Lux 500 Multi}/tháng, Lux 800 Multi {MIN:Lux 800 Multi}/tháng. Giá đã gồm VAT, áp dụng toàn quốc, chưa gồm phí hoà mạng.
-### Mỗi phiên có IP riêng không?
-Có, mỗi phiên nhận một địa chỉ IP riêng. Đây không phải IP tĩnh. Nếu cần IP public để mở port hay xem camera từ xa, bạn báo trước để nhân viên kiểm tra.
+### Mỗi phiên có IP public riêng không?
+Có, mỗi phiên nhận một IP public riêng. Đây là IP động, có thể đổi khi router quay số lại. Cần IP không đổi thì chọn gói doanh nghiệp có IP tĩnh.
+### FPT có cấu hình đa phiên cho khách không?
+Có, FPT cấu hình cho khách. Nếu bạn rành về mạng, FPT cấp tài khoản PPPoE để bạn chủ động quay số và tự cấu hình trên router của mình.
+### Không có router riêng thì dùng gói đa phiên được không?
+Bạn cần router quay được nhiều phiên PPPoE thì mới chạy đủ số phiên của gói. Nếu chưa có, bạn mua thêm Mikrotik RB760iGS giá {GIA:Router Mikrotik RB760iGS@chung} hoặc tự trang bị máy tương thích.
 ### Công ty có đăng ký gói Giga Multi được không?
 Không, Giga Multi chỉ dành cho khách hàng cá nhân. Công ty đăng ký Lux 500 Multi hoặc Lux 800 Multi, hai gói này nhận cả khách cá nhân.
-### Không có router riêng thì dùng gói đa phiên được không?
-Bạn cần router hỗ trợ nhiều phiên PPPoE thì mới chạy đủ số phiên của gói. Nếu chưa có, bạn mua thêm Mikrotik RB760iGS từ FPT hoặc tự trang bị máy tương thích.
+### Gói đa phiên có thay được đường truyền dự phòng không?
+Không hẳn. Một phiên lỗi thì các phiên khác vẫn chạy, nhưng đứt cáp thì mọi phiên cùng mất mạng. Nơi không được phép mất mạng nên lắp thêm một đường truyền riêng.
 ### Dùng nhiều IP thì tài khoản mạng xã hội có chắc không bị khoá?
 Không. Facebook, TikTok xét nhiều yếu tố chứ không riêng địa chỉ IP. Gói đa phiên chỉ cung cấp đường truyền, bạn vẫn cần tuân thủ quy định của từng nền tảng.
 ### Gói đa phiên cam kết bao lâu?
