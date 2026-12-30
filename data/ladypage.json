@@ -107,7 +107,7 @@
    "khoi": [
     {"file": "modules/lien-he/lien-he_copN.html", "cop": "cop1164", "id": "1204793", "vi_tri": 9}
    ]},
-  "meta-fpt": {"id": "97419", "robots": "index,follow", "ngay": "2026-12-24", "con": ["Thao gửi thử form"], "tieu_de": ["Gói Meta FPT: giá Meta, Meta F1 và Combo, tải lên 1 Gbps", "Gói Meta FPT là gói Internet tải xuống và tải lên cùng tới 1 Gbps, hợp livestream, gửi file nặng. Tính giá Meta, Meta F1, Combo Meta theo phường của bạn."],
+  "meta-fpt": {"id": "97419", "robots": "index,follow", "ngay": "2026-12-24", "con": ["Thao gửi thử form"], "tieu_de": ["Gói Meta FPT: giá Meta, Meta F1 và Combo, tải lên 1 Gbps", "Gói Meta FPT là gói Internet tải xuống và tải lên cùng tới 1 Gbps, hợp livestream, gửi file nặng. Tính giá Meta, Meta F1, Combo Meta theo phường của bạn."], "cho_dan": ["modules/meta-fpt/ai-chon_copN.html"],
    "khoi": [
     {"file": "modules/meta-fpt/dau-trang_copN.html", "cop": "cop1185", "id": "1226815", "vi_tri": 5},
     {"file": "modules/meta-fpt/tinh-gia_copN.html", "cop": "cop1186", "id": "1226816", "vi_tri": 6},
