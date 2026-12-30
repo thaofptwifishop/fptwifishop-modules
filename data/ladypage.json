@@ -64,15 +64,17 @@
     {"file": "modules/gia-chung/bang-gia_copN.html", "cop": "cop59", "id": "1091341", "vi_tri": 4},
     {"file": "modules/goi-cuoc-fpt-gia-re/noi-dung_copN.html", "cop": "cop75", "id": "1101228", "vi_tri": 5}
    ]},
-  "goi-da-phien-fpt": {"id": "98150", "robots": "noindex,follow", "ngay": "2026-12-30", "con": ["Thao xem trang + gửi thử form", "mở index: lp.py mo goi-da-phien-fpt"], "tieu_de": ["Gói đa phiên FPT: Giga Multi, Lux 500, Lux 800 Multi", "Gói đa phiên FPT chạy 4, 16 hoặc 32 phiên PPPoE trên một đường cáp quang, giá từ 300.000đ/tháng. Xem giá, tốc độ, thiết bị cần có và cách chọn gói."], "tao": {"url": "goi-da-phien-fpt", "ten": "Gói đa phiên FPT", "title": "Gói đa phiên FPT 4, 16, 32 IP public: bảng giá 3 gói Multi", "desc": "Gói đa phiên FPT cấp 4, 16 hoặc 32 IP public trên một đường cáp quang, giá từ 300.000đ/tháng. FPT cấu hình sẵn, hợp livestream, MMO, văn phòng, máy chủ.", "img": "Files/224/ky-su-mang-xem-so-do-nut.jpg", "head": "head/goi-da-phien-fpt.html", "khoi": ["modules/goi-da-phien-fpt/dau-trang_copN.html", "modules/goi-da-phien-fpt/the-gia_copN.html", "modules/goi-da-phien-fpt/the_copN.html", "modules/goi-da-phien-fpt/chu_copN.html", "modules/goi-da-phien-fpt/ai-chon_copN.html", "modules/goi-da-phien-fpt/chu-2_copN.html", "modules/goi-da-phien-fpt/dau-noi_copN.html", "modules/goi-da-phien-fpt/buoc_copN.html", "modules/goi-da-phien-fpt/hoi-dap_copN.html"]}, "cho_dan": ["modules/goi-da-phien-fpt/ai-chon_copN.html", "modules/goi-da-phien-fpt/buoc_copN.html", "modules/goi-da-phien-fpt/chu-2_copN.html", "modules/goi-da-phien-fpt/chu_copN.html", "modules/goi-da-phien-fpt/dau-noi_copN.html", "modules/goi-da-phien-fpt/dau-trang_copN.html", "modules/goi-da-phien-fpt/hoi-dap_copN.html", "modules/goi-da-phien-fpt/the-gia_copN.html", "modules/goi-da-phien-fpt/the_copN.html", "head/goi-da-phien-fpt.html"],
+  "goi-da-phien-fpt": {"id": "98150", "robots": "noindex,follow", "ngay": "2026-12-30", "con": ["Thao xem trang + gửi thử form", "mở index: lp.py mo goi-da-phien-fpt"], "tieu_de": ["Gói đa phiên FPT 4, 16, 32 IP public: bảng giá 3 gói Multi", "Gói đa phiên FPT cấp 4, 16 hoặc 32 IP public trên một đường cáp quang, giá từ 300.000đ/tháng. FPT cấu hình sẵn, hợp livestream, MMO, văn phòng, máy chủ."],
    "khoi": [
-    {"cop": "cop1245", "file": "modules/goi-da-phien-fpt/dau-trang_copN.html", "id": "1231854", "vi_tri": 5},
-    {"cop": "cop1246", "file": "modules/goi-da-phien-fpt/the-gia_copN.html", "id": "1231855", "vi_tri": 6},
-    {"cop": "cop1247", "file": "modules/goi-da-phien-fpt/ai-chon_copN.html", "id": "1231856", "vi_tri": 7},
-    {"cop": "cop1248", "file": "modules/goi-da-phien-fpt/chu_copN.html", "id": "1231857", "vi_tri": 8},
-    {"cop": "cop1249", "file": "modules/goi-da-phien-fpt/the_copN.html", "id": "1231858", "vi_tri": 9},
-    {"cop": "cop1250", "file": "modules/goi-da-phien-fpt/buoc_copN.html", "id": "1231859", "vi_tri": 10},
-    {"cop": "cop1251", "file": "modules/goi-da-phien-fpt/hoi-dap_copN.html", "id": "1231860", "vi_tri": 11}
+    {"cop": "cop1245", "file": "modules/goi-da-phien-fpt/dau-trang_copN.html", "id": "1231854", "vi_tri": 4},
+    {"cop": "cop1246", "file": "modules/goi-da-phien-fpt/the-gia_copN.html", "id": "1231855", "vi_tri": 5},
+    {"cop": "cop1249", "file": "modules/goi-da-phien-fpt/the_copN.html", "id": "1231858", "vi_tri": 6},
+    {"cop": "cop1248", "file": "modules/goi-da-phien-fpt/chu_copN.html", "id": "1231857", "vi_tri": 7},
+    {"cop": "cop1247", "file": "modules/goi-da-phien-fpt/ai-chon_copN.html", "id": "1231856", "vi_tri": 8},
+    {"cop": "cop1252", "file": "modules/goi-da-phien-fpt/chu-2_copN.html", "id": "1231861", "vi_tri": 9},
+    {"cop": "cop1253", "file": "modules/goi-da-phien-fpt/dau-noi_copN.html", "id": "1231862", "vi_tri": 10},
+    {"cop": "cop1250", "file": "modules/goi-da-phien-fpt/buoc_copN.html", "id": "1231859", "vi_tri": 11},
+    {"cop": "cop1251", "file": "modules/goi-da-phien-fpt/hoi-dap_copN.html", "id": "1231860", "vi_tri": 12}
    ]},
   "goi-sky-fpt": {"id": "97415", "robots": "index,follow", "ngay": "2026-12-24", "tieu_de": ["Gói Sky FPT 1 Gbps: giá Sky, F1, F2, F3 và Combo", "Gói Sky FPT từ 195.000đ/tháng, tải xuống tới 1 Gbps, kèm modem WiFi 6. Tính giá theo phường, so sánh Sky, F1, F2, F3 và Combo Sky có FPT Play."],
    "khoi": [
