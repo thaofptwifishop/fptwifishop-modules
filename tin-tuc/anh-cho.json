@@ -1,11 +1,26 @@
 [
  {
-  "mota": "Ảnh bìa bài viết khung ngang. Bên trái, chiếm một nửa khung, trên nền trắng: dòng tiêu đề chữ xanh đậm, không nghiêng, rất to \"Modem WiFi 7 BE12000Z\", bên dưới dòng nhỏ hơn màu cam \"Đổi WiFi, bật 6GHz, mở port\". Bên phải: ảnh chụp thật đúng chiếc modem trắng dạng trụ đứng trong ảnh đính kèm, giữ nguyên hình dáng, tỉ lệ, nắp trên có khe thoáng, chữ FPT, vòng tròn eco và 3 chấm đèn xanh lá nhỏ ở mặt trước; không ăng-ten, không vẽ thêm hay sửa chi tiết nào của modem; chỉ 1 chiếc, đặt trên bàn làm việc gỗ sáng màu trong phòng làm việc tại nhà ở Việt Nam, góc chụp giống ảnh gốc, rõ nét, nằm trọn trong khung. Hậu cảnh mờ: kệ sách, chậu cây xanh, cửa sổ ánh sáng ban ngày, bóng đổ nhẹ tự nhiên. Mọi chữ cách mép ảnh ít nhất 10%. Ngoài chữ có sẵn trên máy, chỉ có đúng 2 dòng chữ trên, không số điện thoại, không thêm logo, không dây cắm, không biểu tượng sóng WiFi trong không khí.",
+  "mota": "Ảnh chụp thật, góc chụp từ sau vai chếch bên trái, ánh sáng ban ngày dịu. Một kỹ sư mạng nam người Việt khoảng 30 tuổi, áo sơ mi xanh nhạt trơn, ngồi ở bàn làm việc gỗ sáng trong văn phòng gọn gàng, đang nhìn màn hình máy tính lớn đặt giữa khung hình, chiếm khoảng một nửa khung. Màn hình quay về phía người xem, hiện đúng một sơ đồ mạng đơn giản nền trắng: một vòng tròn cam ở giữa nối bằng đường mảnh tới tám vòng tròn xanh dương xung quanh. Hậu cảnh mờ là kệ sách và chậu cây xanh. Không chữ trong ảnh, không số, không logo, không nhân vật hoạt hình, không người nổi tiếng.",
   "exp": {
-   "khung": "16:9",
-   "mau": [
-    "/Files/224/modem-fpt-be12000z-mat-truoc.jpg"
-   ]
+   "khung": "3:2"
+  }
+ },
+ {
+  "mota": "Ảnh chụp thật, góc chính diện hơi chếch, ánh sáng ấm trong nhà. Một phụ nữ Việt Nam khoảng 30 tuổi, tóc đen dài ngang vai, áo sơ mi màu kem kín đáo, đang livestream bán quần áo ngay tại phòng khách, tay cầm một chiếc áo thun trắng trơn, mặt nhìn vào hàng điện thoại. Trước mặt cô là đúng 4 chiếc điện thoại gắn trên 4 chân đế xếp thành một hàng, cả 4 điện thoại quay mặt lưng trơn về phía người xem, không thấy màn hình. Phía sau là giá treo quần áo nhiều màu và một đèn vòng. Không chữ trong ảnh, không logo, không nhân vật hoạt hình, không người nổi tiếng.",
+  "exp": {
+   "khung": "3:2"
+  }
+ },
+ {
+  "mota": "Ảnh chụp thật, góc rộng nhìn từ cuối phòng, ánh sáng ban ngày. Một văn phòng bán hàng online người Việt cỡ vừa, hai dãy bàn trắng, khoảng 8 nhân viên trẻ nam nữ mặc áo sơ mi trơn nhiều màu đang ngồi làm việc với máy tính để bàn, tai đeo tai nghe. Các màn hình phía gần quay lưng về người xem, mặt lưng trơn màu đen. Góc phòng có vài thùng giấy các-tông trơn xếp gọn. Không chữ trong ảnh, không logo, không nhân vật hoạt hình, không người nổi tiếng.",
+  "exp": {
+   "khung": "3:2"
+  }
+ },
+ {
+  "mota": "Ảnh chụp thật, góc chụp từ sau vai chếch bên phải, ánh sáng xanh dịu kết hợp đèn trần ấm. Một phòng vận hành hệ thống hiện đại, hai nhân viên người Việt một nam một nữ mặc áo sơ mi trơn đứng trước tường gồm 6 màn hình lớn xếp 2 hàng 3 cột. Mỗi màn hình hiện đúng một biểu đồ đường đơn giản màu cam và xanh dương trên nền tối. Bên phải là một tủ mạng màu đen cửa kính mờ, bên trong chỉ thấy các chấm đèn xanh lá nhỏ, không thấy rõ dây hay cổng cắm. Không chữ trong ảnh, không số, không logo, không nhân vật hoạt hình, không người nổi tiếng.",
+  "exp": {
+   "khung": "3:2"
   }
  }
 ]
