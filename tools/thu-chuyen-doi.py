@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
 # Does every form still count as a conversion? Fills and sends each form of the LIVE pages like a customer, on a private copy: every POST and every Google hit is caught here, nothing leaves (no fake lead, no fake conversion).
 #   python3 tools/thu-chuyen-doi.py [words of the form names ...]   e.g. "dong nai"     run after any change of forms, popups, Tag Manager, site-wide head code
-#   --rong 1280   desktop (default 390 = phone)       --chua-dan   put the repo's head/_nut-form.html + head/_ket-qua-popup.html on the copy first (test before they are live)
+#   --rong 1280   desktop (default 390 = phone)       --chua-dan   put the repo's head/_nut-form.html + _ket-qua-popup.html + _so-du-phong.html on the copy first (test before they are live)
 # Prints per form: conversions fired by the real Tag Manager code, whether the customer's hashed phone number went with them, page reached.
+# du phong = the copy sent to the bot (head/_so-du-phong.html): must go once, with the same fields as the one sent to Light.
 # SAI = differs from the MONG column below, phone number missing, or an e-mail printed on the page (footer) sent as if it were the customer's.
 import base64
 import hashlib
@@ -77,7 +78,7 @@ def nhan_ads(ma):
 
 def mot(p, rong, t, them, nhan):
     ten, slug, mo, form, mong, khac = t
-    hit, gui, di, js = [], [], [], []
+    hit, gui, di, js, dp = [], [], [], [], {}
     b = p.chromium.launch(executable_path='/usr/bin/google-chrome' if os.path.exists('/usr/bin/google-chrome') else None, args=['--no-sandbox'], proxy={'server': os.environ['HTTPS_PROXY']} if os.environ.get('HTTPS_PROXY') else None)
     dt = rong < 800
     c = b.new_context(viewport={'width': rong, 'height': 844}, is_mobile=dt, has_touch=dt, locale='vi-VN', timezone_id='Asia/Ho_Chi_Minh', ignore_https_errors=True, **({'user_agent': UA} if dt else {}))
@@ -91,12 +92,15 @@ def mot(p, rong, t, them, nhan):
         if q.method != 'GET':
             if 'InsertIntoFormDataJS' in u:
                 gui.append(q.post_data or '')
+            if 'script.google.com/macros' in u:  # backup copy of the lead sent straight to the bot (head/_so-du-phong.html)
+                d = json.loads(q.post_data or '{}')
+                dp.setdefault(d.get('k'), {}).update({'l': d['l']} if 'l' in d else {'f': d.get('f')})
             return route.fulfill(content_type='application/json', body=next((v for k, v in TRA.items() if k in u), '""'))
         if q.resource_type == 'image' or not re.match(r'https://(fptwifishop\.vn|www\.googletagmanager\.com/(gtm|gtag)|cdn\.jsdelivr\.net/gh/thaofptwifishop)', u):
             return route.abort()
         if q.resource_type == 'document' and them:
             x = route.fetch()
-            return route.fulfill(response=x, body=re.sub(r'(<style id="ftPhong">.*?</style>)', lambda m: m.group(1) + them, re.sub(r'<style id="ftNut">[^<]*</style>|<script id="ftKetQua">[^<]*</script>', '', x.text()), count=1, flags=re.S))
+            return route.fulfill(response=x, body=re.sub(r'(<style id="ftPhong">.*?</style>)', lambda m: m.group(1) + them, re.sub(r'<style id="ftNut">[^<]*</style>|<script id="(?:ftKetQua|ftSoDuPhong)">[^<]*</script>', '', x.text()), count=1, flags=re.S))
         return route.continue_()
     c.route('**/*', tuyen)
     g = c.new_page()
@@ -137,8 +141,13 @@ def mot(p, rong, t, them, nhan):
         bam_ = lambda x: base64.urlsafe_b64encode(hashlib.sha256(x.lower().encode()).digest()).decode().rstrip('=')
         sdt = any(bam_('+84912345678') in h for h in hit)
         la = sorted(x for x in mail if any(bam_(x) in h for h in hit))
-        ok = len(gui) == 1 and '0912345678' in gui[0] and cd - {'XEM-TRANG'} == ({mong} if mong else set()) and sdt == bool(mong) and not la
-        print('%s %-40s chuyen doi: %-16s sdt ma hoa: %-6s toi: %s%s' % ('OK ' if ok else 'SAI', ten, '+'.join(sorted(cd)) or 'khong', 'co' if sdt else 'khong', di[-1] if di else '?', '' if ok else '   mong %s, form gui %d lan %s%s' % (mong or 'khong', len(gui), js[:2], ', gui kem email cua web: ' + la[0] if la else '')), flush=True)
+        lg = json.loads(re.search(r'name="data"\r\n\r\n(.*?)\r\n--', gui[0], re.S).group(1)) if gui else {}
+        o_ = {k: v for k, v in lg.items() if k not in ('url', 'time', 'data', 'device', 'userAgent')}
+        co = 'id="ftSoDuPhong"' in g.content()
+        dpx = list(dp.values())
+        sai_dp = '' if not co else 'gui %d lan' % len(dpx) if len(dpx) != 1 else 'khac o cua Light: %s / %s' % (dpx[0].get('f'), o_) if dpx[0].get('f') != o_ else '' if '200' in str(dpx[0].get('l')) or 'bai_submit' in ' '.join(hit) else 'khong thay cau tra loi cua Light'
+        ok = not sai_dp and len(gui) == 1 and '0912345678' in gui[0] and cd - {'XEM-TRANG'} == ({mong} if mong else set()) and sdt == bool(mong) and not la
+        print('%s %-40s chuyen doi: %-16s sdt ma hoa: %-6s du phong: %-6s toi: %s%s' % ('OK ' if ok else 'SAI', ten, '+'.join(sorted(cd)) or 'khong', 'co' if sdt else 'khong', 'SAI ' + sai_dp if sai_dp else 'co' if co else '-', di[-1] if di else '?', '' if ok else '   mong %s, form gui %d lan %s%s' % (mong or 'khong', len(gui), js[:2], ', gui kem email cua web: ' + la[0] if la else '')), flush=True)
         return ok
     except Exception as e:
         print('SAI %-40s %s' % (ten, str(e).split('\n')[0][:200]), flush=True)
@@ -150,7 +159,7 @@ def mot(p, rong, t, them, nhan):
 def main():
     a = sys.argv[1:]
     rong = int(a.pop(a.index('--rong') + 1)) if '--rong' in a else 390
-    them = '\n'.join(open(os.path.join(R, f), encoding='utf-8').read().strip() for f in ('head/_ket-qua-popup.html', 'head/_nut-form.html')) if '--chua-dan' in a else ''
+    them = '\n'.join(open(os.path.join(R, f), encoding='utf-8').read().strip() for f in ('head/_ket-qua-popup.html', 'head/_so-du-phong.html', 'head/_nut-form.html')) if '--chua-dan' in a else ''
     loc = [x.lower() for x in a if not x.startswith('--')]
     with sync_playwright() as p:
         nhan = nhan_ads(re.search(r'GTM-\w+', urllib.request.urlopen(urllib.request.Request(G, headers={'User-Agent': UA}), timeout=30).read().decode('utf-8', 'replace')).group(0))
