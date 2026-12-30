@@ -41,6 +41,7 @@ Smart TV từ năm 2018 xem được bằng ứng dụng FPT Play. Tivi đời c
 - Chỉ xem phim, lướt mạng, học online: [gói Sky](/goi-sky-fpt), cước nhẹ hơn.
 - Chơi game, ít tải lên: [gói F-Game](/f-game-fpt), tối ưu đường truyền cho game.
 - Công ty cần IP tĩnh: [gói doanh nghiệp](/fpt-doanh-nghiep), cho nhiều nhân viên dùng chung.
+- Livestream nhiều máy, mỗi máy cần một IP riêng: [gói đa phiên](/goi-da-phien-fpt), 4 đến 32 IP public.
 
 == dong-tien META=330000 | Meta
 ## Lắp gói Meta đóng bao nhiêu tiền?
