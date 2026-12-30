@@ -130,3 +130,4 @@ Tách từ TOM_TAT.md ngày 24/12/2026, giữ nguyên văn. Việc mới xong: t
 - 29/12 AC1000C V2: thay ảnh máy sai (hộp trắng AC1000C) bằng ảnh đúng 3 mặt từ wifi.fpt.net, bìa mới, bỏ thông số 300/867/100Mbps của máy kia
 - 29/12 Bài mới modem WiFi 7 BE6500C (Internet Hub + Mesh Router): 7 ảnh từng màn hình, id 460715
 - 29/12 Bài mới modem WiFi 7 BE12000Z: 9 ảnh từng màn hình (có bật 6GHz, MLO), id 460732
+- 30/12 (Thao duyệt câu) /huong-dan-su-dung-router-mikrotik-rb760igs (id 318301): thêm 1 câu link về /goi-da-phien-fpt cuối mục 4.3. Lùi: `__dc.lui('318301')`; bản lưu cũ hơn: localStorage `__soBak_318301_truoc_30_12`
