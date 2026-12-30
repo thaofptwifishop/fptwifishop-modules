@@ -114,9 +114,10 @@
    "dung_so": [
     300000,
     400000,
+    500000,
     750000
    ],
-   "dung": "300.000đ (doanh nghiệp: 400.000đ, Wi-Fi 7: 750.000đ)"
+   "dung": "300.000đ (doanh nghiệp: 400.000đ, Lux Multi: 500.000đ, Wi-Fi 7: 750.000đ)"
   },
   {
    "ten": "Phí hoà mạng",
@@ -124,9 +125,10 @@
    "dung_so": [
     300000,
     400000,
+    500000,
     750000
    ],
-   "dung": "300.000đ (doanh nghiệp: 400.000đ, Wi-Fi 7: 750.000đ)"
+   "dung": "300.000đ (doanh nghiệp: 400.000đ, Lux Multi: 500.000đ, Wi-Fi 7: 750.000đ)"
   },
   {
    "ten": "Ưu đãi tặng camera",
@@ -149,6 +151,7 @@
  "nang_goi": "không đóng lại phí hoà mạng (Thao 17/12/2026)",
  "chuyen_khac_tinh": "Thao 17/12/2026: lên hợp đồng mới, thanh lý hợp đồng cũ, đóng phí hoà mạng 300.000đ; không phải bồi thường hợp đồng cũ dù còn cam kết",
  "cach_tinh_tinh": "FPT vẫn tính theo TỈNH CŨ trước sáp nhập (giá, khu vực, chuyển địa điểm): Bình Dương sang TP.HCM là khác tỉnh (Thao 17/12/2026)",
+ "goi_da_phien": "Thao 30/12/2026 (gói Giga Multi, Lux 500 Multi, Lux 800 Multi, còn gọi gói đa kênh): 4 / 16 / 32 phiên cùng lúc; mỗi phiên 150 / 500 / 800 Mbps, tổng tối đa 600 Mbps / 1 Gbps / 1 Gbps; thiết bị mặc định 01 SFU (đầu cuối quang), khách chưa có router phù hợp thì mua thêm Mikrotik RB760iGS, khách tự có router phải kiểm tra tương thích; cam kết 24 tháng, hủy sớm trả thiết bị và bồi thường (không ghi số tiền); Giga Multi chỉ cho khách cá nhân, Lux Multi cho cả cá nhân và doanh nghiệp; miễn phí tối đa 10m dây LAN mỗi thiết bị. CHƯA rõ: IP public hay NAT, giá router, kỹ thuật có cấu hình đa phiên không",
  "huy_hop_dong": "Thao 24/12/2026: hủy trong 24 tháng có bồi thường, bài viết KHÔNG ghi số tiền, dẫn gọi 1900 6600; hết 24 tháng hợp đồng tự gia hạn nhưng không ràng buộc thời gian hủy nữa; gọi 1900 6600 bấm phím 2 hoặc 0 đều được; tạm ngưng: thời gian, phí hỏi 1900 6600",
  "chuyen_trong_nha": "đổi vị trí modem trong cùng nhà không mất phí (Thao 17/12/2026)",
  "chuyen_dia_diem": "Thao 17/12/2026: phí 220.000đ – 260.000đ tuỳ khu vực, khách tự mang modem sang nhà mới, xong trong 24–48 giờ, không có chính sách miễn phí; có thể giảm theo thời gian khách đã dùng FPT, liên hệ để biết chính xác",
@@ -179,6 +182,11 @@
   "Bộ 3 camera": 1000000,
   "Camera thứ 4": 400000,
   "_nguon_max": "fptwifishop.vn/fpt-camera, lấy 17/12/2026: gói Max theo tháng cho mọi camera cùng địa chỉ, cùng đường Internet; bộ 3 camera khi lắp kèm hoặc đang dùng Internet FPT, từ camera thứ 4 tính mỗi camera",
+  "Giga Multi": 300000,
+  "Lux 500 Multi": 1040000,
+  "Lux 800 Multi": 1760000,
+  "Phí hoà mạng Lux Multi": 500000,
+  "_nguon_multi": "Thao gửi chính sách gói đa kênh 30/12/2026: toàn quốc, đã gồm VAT, trả 12 tháng dùng 13 tháng, trả 6 tháng không tặng; phí hoà mạng Giga Multi = phi_hoa_mang. Dùng {GIA:Giga Multi x6@chung} để ra tiền 6 tháng, {MIN:Giga Multi}",
   "Modem AX3000CV2": 880000,
   "Modem AX3000HV2": 1400000,
   "_nguon_modem": "data/modem-fpt-ax3000cv2.json, modem-fpt-ax3000hv2.json (giá mua lẻ trang sản phẩm)"

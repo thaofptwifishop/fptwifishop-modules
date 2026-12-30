@@ -88,7 +88,7 @@ class Trang:
 
     # prices and inline text ------------------------------------------------
     def mm(s, ma):
-        v = [g[ma] for _, _, g in G if g.get(ma)] or [CO_DINH[ma]] * (ma in CO_DINH)
+        v = [g[ma] for _, _, g in G if g.get(ma)] or [x[ma] for x in (CO_DINH, C['gia_chung']) if isinstance(x.get(ma), int)][:1]
         if not v:
             raise Loi('khong co gia nao cho ma goi "%s"' % ma)
         return max(min(v), C['gia_san'].get(ma, 0)), max(v)
@@ -97,7 +97,8 @@ class Trang:
         ma, _, noi = a.partition('@')
         t, _, g = noi.partition('/')
         if t == 'chung':
-            return d(C['gia_chung'][ma])
+            m = re.fullmatch(r'(.+?) x(\d+)', ma)  # {GIA:Giga Multi x6@chung} = 6 months
+            return d(C['gia_chung'][m[1]] * int(m[2]) if m else C['gia_chung'][ma])
         D = json.loads(rd('data/tinh-%s.json' % t))
         v = D['nhom'][g or D['mac_dinh']]['gia'].get(ma)
         if not v:
@@ -169,7 +170,7 @@ class Trang:
             raise Loi('dau trang: toi da 4 gach dau dong')
         co_tinh = any(k[0] == 'tinh-gia' for k in s.K['khoi'])
         chu, _, dich = (nut[0] if nut else 'Tính giá & đăng ký -> #tinh-gia' if co_tinh else 'Đăng ký online -> /dang-ky-online').partition(' -> ')
-        if dich.startswith('#') and not co_tinh and not (dich == '#danh-sach' and any(k[0] == 'diem-giao-dich' for k in s.K['khoi'])):
+        if dich.startswith('#') and not co_tinh and not (dich == '#danh-sach' and any(k[0] == 'diem-giao-dich' for k in s.K['khoi'])) and not s.neo_tep(dich):
             raise Loi('nut "%s" tro toi %s ma trang khong co khoi tinh-gia' % (chu, dich))
         g = ''
         if gia:
@@ -363,6 +364,11 @@ class Trang:
         h = re.sub(r'<table class="gskt__table">(.*?)</table>', r'<div class="gskt__wrap"><table class="gskt__table">\1</table></div>', h, flags=re.S).replace('<a href="', '<a class="gskt__link ws1Link" href="')
         s.wr('chu', 'chu', '<div class="gskt%s"><div class="gskt__container ws1DefaultWidth"><div class="gskt__inner">\n%s\n</div></div></div>' % (' gskt--tint' if 'nen' in ts.split() else '', h.strip()))
 
+    def neo_tep(s, neo):
+        """is this #anchor in a hand-written block of the page"""
+        ps = [os.path.join(R, 'ladypage/%s.%s.html' % (s.slug, k[1])) for k in s.K['khoi'] if k[0] == 'tep']
+        return any('id="%s"' % neo.lstrip('#') in open(p, encoding='utf-8').read() for p in ps if os.path.exists(p))
+
     def tep(s, ts, L):
         """a block written by hand: ladypage/<slug>.<name>.html (copN); {MIN:} {MAX:} {GIA:} {PHI} still work"""
         p = 'ladypage/%s.%s.html' % (s.slug, ts)
@@ -371,6 +377,8 @@ class Trang:
         h = s.so(rd(p))
         if 'copN' not in h:
             raise Loi(p + ': thieu copN')
+        for ma in re.findall(r'data-offer="([^"]+)"', h):  # package cards: price goes into the schema
+            s.goi.setdefault(ma, ma)
         s.ra[ts] = h
 
     def diem_giao_dich(s, ts, L):

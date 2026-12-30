@@ -50,7 +50,7 @@ Trong chữ: `**đậm**` · `[chữ](/link)` · `§` = 0933 000 870 bấm gọi
 | `== chu` (`== chu nen` = nền cam nhạt) | Đoạn văn, danh sách, bảng, ảnh, `!` Lưu ý, `?` Mẹo: cú pháp như bài tin tức |
 | `== hoi-dap` | `## H2`, 4–8 cặp `### Câu hỏi?` + trả lời 20–60 chữ, dòng cuối `hoi: Câu mời gọi?`. Schema tự sinh |
 | `== diem-giao-dich` | Mọi điểm giao dịch FPT theo tỉnh + ô tìm kiếm, lấy từ `data/phong-giao-dich.json`. `## H2`, mô tả; `{SO}` số điểm, `{NGAY}` ngày cập nhật; dòng `chu:` = ghi chú dưới danh sách. Mẫu: `ladypage/diem-giao-dich-fpt.txt` |
-| `== tep <tên>` | Khối tự viết code: file `ladypage/<slug>.<tên>.html` theo luật Light (copN), dùng khi 8 khối trên không đủ. Thao duyệt mẫu trước |
+| `== tep <tên>` | Khối tự viết code: file `ladypage/<slug>.<tên>.html` theo luật Light (copN), dùng khi 8 khối trên không đủ. Thao duyệt mẫu trước. Thẻ gói có `data-offer="<mã>"` thì giá vào schema; nút đầu trang trỏ `#id` trong khối được. Mẫu: thẻ giá có ảnh + form chọn gói `goi-da-phien-fpt.the-gia.html` |
 
 Thứ tự hay dùng: đầu trang → tinh-gia → so-sanh → ai-chon → dong-tien → buoc → hoi-dap.
 Giao diện khối ở `templates/goi/<khối>.css|js`; sửa ở đó là đổi MỌI trang (`lp.py sinh` + `lech` để biết phải dán đâu). Khối mới thêm 26/12, Thao chưa xem trên web thật: buoc, the, chu, bảng tính nhiều dòng gói.
