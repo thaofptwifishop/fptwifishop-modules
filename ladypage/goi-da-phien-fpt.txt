@@ -83,7 +83,7 @@ Có, mỗi phiên nhận một IP public riêng. Đây là IP động, có thể
 ### FPT có cấu hình đa phiên cho khách không?
 Có, FPT cấu hình cho khách. Nếu bạn rành về mạng, FPT cấp tài khoản PPPoE để bạn chủ động quay số và tự cấu hình trên router của mình.
 ### Không có router riêng thì dùng gói đa phiên được không?
-Bạn cần router quay được nhiều phiên PPPoE thì mới chạy đủ số phiên của gói. Nếu chưa có, bạn mua thêm Mikrotik RB760iGS giá {GIA:Router Mikrotik RB760iGS@chung} hoặc tự trang bị máy tương thích.
+Bạn cần router quay được nhiều phiên PPPoE thì mới chạy đủ số phiên của gói. Nếu chưa có, bạn tự trang bị máy tương thích hoặc mua thêm Mikrotik RB760iGS, giá tham khảo {GIA:Router Mikrotik RB760iGS@chung}. Giá chính xác nhân viên báo khi đăng ký.
 ### Công ty có đăng ký gói Giga Multi được không?
 Không, Giga Multi chỉ dành cho khách hàng cá nhân. Công ty đăng ký Lux 500 Multi hoặc Lux 800 Multi, hai gói này nhận cả khách cá nhân.
 ### Gói đa phiên có thay được đường truyền dự phòng không?
