@@ -7,6 +7,7 @@ kết nối repo. Đọc bang-gia/TOM_TAT.md mục FTEL30. Mình đã chạy xon
 Gắn thư mục Mac: "viet bai tin tuc" (báo cáo quét ở `quet-gia/ket-qua-gia/`, file tải tạm ở `tam/`).
 
 ## VIỆC KẾ TIẾP
+- CHỜ THAO (02/01/2027, "check sau", chưa sửa gì): (1) SKY AN TAM 7 2CAM hết giá trên fpt.vn ở N41, N44–N50 → ngưng bán thì để "-"; (2) N17–N21 (miền Tây) fpt.vn hiện giá ×70% ở Combo V.VIP + Sky An Tâm 7 → tạm giữ giá gốc, chưa rõ gói camera có được giảm không.
 - Đợt quét 13/12 đã xử lý xong (xem KE_HOACH 13/12 15:40). Báo cáo làm lại: giá thường + Triple 34/34 khớp.
 - Lần sau: Thao chạy `quet-gia.js` / `quet-triple.js` trên Mac → Claude đọc BAO-CAO*.txt.
 - An Tâm (Thao 26/12): chỉ Internet + camera, 230.000đ là gói Triple → web giữ 205.000đ (Bình Dương cũ; ô trên /bang-gia-fpt cũng đã sửa 26/12), nơi khác gọi báo giá; máy không kéo ô An Tâm từ /bang-gia-fpt nữa (`data/dong-bo-giu.json` mục `tinh`). m2-an-tam lệch repo chỉ code JS không chạy trên trang tỉnh → không cần dán riêng.
