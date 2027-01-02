@@ -101,10 +101,7 @@
     "TRIPLE META AN TAM 7": 349000
    },
    "phuong_xa": [
-    "Phường Ba Đồn",
-    "Phường Bắc Gianh",
     "Phường Đồng Hới",
-    "Phường Đồng Sơn",
     "Phường Đồng Thuận",
     "Xã Cam Hồng",
     "Xã Dân Hoá",
@@ -113,7 +110,6 @@
     "Xã Kim Điền",
     "Xã Lệ Ninh",
     "Xã Minh Hoá",
-    "Xã Phong Nha",
     "Xã Sen Ngư",
     "Xã Thượng Trạch",
     "Xã Trường Sơn",
@@ -184,6 +180,9 @@
     "TRIPLE META AN TAM 7": 339000
    },
    "phuong_xa": [
+    "Phường Ba Đồn",
+    "Phường Bắc Gianh",
+    "Phường Đồng Sơn",
     "Xã Bắc Trạch",
     "Xã Bố Trạch",
     "Xã Hoà Trạch",
@@ -193,6 +192,7 @@
     "Xã Nam Gianh",
     "Xã Nam Trạch",
     "Xã Ninh Châu",
+    "Xã Phong Nha",
     "Xã Phú Trạch",
     "Xã Quảng Ninh",
     "Xã Quảng Trạch",
@@ -414,21 +414,6 @@
   "Đặc khu Cồn Cỏ": {
    "Huyện Cồn Cỏ": []
   },
-  "Phường Ba Đồn": {
-   "Thị xã Ba Đồn": [
-    "Phường Ba Đồn",
-    "Phường Quảng Long",
-    "Phường Quảng Phong",
-    "Xã Quảng Hải"
-   ]
-  },
-  "Phường Bắc Gianh": {
-   "Thị xã Ba Đồn": [
-    "Phường Quảng Thọ",
-    "Phường Quảng Thuận",
-    "Phường Quảng Phúc"
-   ]
-  },
   "Phường Đồng Hới": {
    "Thành Phố Đồng Hới": [
     "Phường Hải Thành",
@@ -439,14 +424,6 @@
     "Phường Đức Ninh Đông",
     "Xã Bảo Ninh",
     "Xã Đức Ninh"
-   ]
-  },
-  "Phường Đồng Sơn": {
-   "Thành Phố Đồng Hới": [
-    "Phường Đồng Sơn",
-    "Phường Bắc Nghĩa",
-    "Xã Nghĩa Ninh",
-    "Xã Thuận Đức"
    ]
   },
   "Phường Đồng Thuận": {
@@ -504,14 +481,6 @@
     "Xã Hồng Hóa",
     "Xã Xuân Hóa",
     "Xã Yên Hóa"
-   ]
-  },
-  "Xã Phong Nha": {
-   "Huyện Bố Trạch": [
-    "Xã Xuân Trạch",
-    "Xã Lâm Trạch",
-    "Xã Phúc Trạch",
-    "Thị trấn Phong Nha"
    ]
   },
   "Xã Sen Ngư": {
@@ -676,6 +645,29 @@
     "Xã Triệu Giang"
    ]
   },
+  "Phường Ba Đồn": {
+   "Thị xã Ba Đồn": [
+    "Phường Ba Đồn",
+    "Phường Quảng Long",
+    "Phường Quảng Phong",
+    "Xã Quảng Hải"
+   ]
+  },
+  "Phường Bắc Gianh": {
+   "Thị xã Ba Đồn": [
+    "Phường Quảng Thọ",
+    "Phường Quảng Thuận",
+    "Phường Quảng Phúc"
+   ]
+  },
+  "Phường Đồng Sơn": {
+   "Thành Phố Đồng Hới": [
+    "Phường Đồng Sơn",
+    "Phường Bắc Nghĩa",
+    "Xã Nghĩa Ninh",
+    "Xã Thuận Đức"
+   ]
+  },
   "Xã Bắc Trạch": {
    "Huyện Bố Trạch": [
     "Xã Hạ Mỹ",
@@ -748,6 +740,14 @@
     "Xã Duy Ninh",
     "Xã Gia Ninh",
     "Xã Tân Ninh"
+   ]
+  },
+  "Xã Phong Nha": {
+   "Huyện Bố Trạch": [
+    "Xã Xuân Trạch",
+    "Xã Lâm Trạch",
+    "Xã Phúc Trạch",
+    "Thị trấn Phong Nha"
    ]
   },
   "Xã Phú Trạch": {
@@ -827,5 +827,6 @@
    ]
   }
  },
- "nguon_ten_cu": "vietnamadminunits (sapnhap.bando.com.vn + danhmuchanhchinh.gso.gov.vn), NQ 1685/NQ-UBTVQH15"
+ "nguon_ten_cu": "vietnamadminunits (sapnhap.bando.com.vn + danhmuchanhchinh.gso.gov.vn), NQ 1685/NQ-UBTVQH15",
+ "dong_bo_gia": "/bang-gia-fpt 02/01/2027 15:35"
 }

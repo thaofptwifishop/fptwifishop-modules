@@ -47,10 +47,10 @@
     "META F1": 325000,
     "SpeedX1": 350000,
     "SpeedX1 F1": 380000,
-    "TRIPLE GIGA AN TAM 7": 220000,
-    "TRIPLE SKY AN TAM 7": 239000,
-    "TRIPLE GIGA F1 AN TAM 7": 250000,
-    "TRIPLE META AN TAM 7": 339000
+    "TRIPLE GIGA AN TAM 7": 230000,
+    "TRIPLE SKY AN TAM 7": 249000,
+    "TRIPLE GIGA F1 AN TAM 7": 260000,
+    "TRIPLE META AN TAM 7": 349000
    },
    "phuong_xa": [
     "Phường Bình Đức",
@@ -126,10 +126,10 @@
     "META F1": 325000,
     "SpeedX1": 350000,
     "SpeedX1 F1": 380000,
-    "TRIPLE GIGA AN TAM 7": 220000,
-    "TRIPLE SKY AN TAM 7": 239000,
-    "TRIPLE GIGA F1 AN TAM 7": 250000,
-    "TRIPLE META AN TAM 7": 339000
+    "TRIPLE GIGA AN TAM 7": 230000,
+    "TRIPLE SKY AN TAM 7": 249000,
+    "TRIPLE GIGA F1 AN TAM 7": 260000,
+    "TRIPLE META AN TAM 7": 349000
    },
    "phuong_xa": [
     "Phường Hà Tiên",
@@ -943,5 +943,6 @@
    ]
   }
  },
- "nguon_ten_cu": "vietnamadminunits (sapnhap.bando.com.vn + danhmuchanhchinh.gso.gov.vn), NQ 1685/NQ-UBTVQH15"
+ "nguon_ten_cu": "vietnamadminunits (sapnhap.bando.com.vn + danhmuchanhchinh.gso.gov.vn), NQ 1685/NQ-UBTVQH15",
+ "dong_bo_gia": "/bang-gia-fpt 02/01/2027 15:35"
 }

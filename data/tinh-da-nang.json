@@ -151,8 +151,6 @@
     "Xã Sông Vàng",
     "Xã Sơn Cẩm Hà",
     "Xã Tam Hải",
-    "Xã Thăng Phú",
-    "Xã Thăng Điền",
     "Xã Thượng Đức",
     "Xã Thạnh Bình",
     "Xã Thạnh Mỹ",
@@ -171,7 +169,6 @@
     "Xã Việt An",
     "Xã Đông Giang",
     "Xã Đắc Pring",
-    "Xã Đồng Dương",
     "Xã Đức Phú"
    ]
   },
@@ -213,12 +210,15 @@
     "Xã Thu Bồn",
     "Xã Thăng An",
     "Xã Thăng Bình",
+    "Xã Thăng Phú",
     "Xã Thăng Trường",
+    "Xã Thăng Điền",
     "Xã Tây Hồ",
     "Xã Vu Gia",
     "Xã Xuân Phú",
     "Xã Điện Bàn Tây",
-    "Xã Đại Lộc"
+    "Xã Đại Lộc",
+    "Xã Đồng Dương"
    ]
   }
  },
@@ -623,19 +623,6 @@
     "Xã Tam Hải"
    ]
   },
-  "Xã Thăng Phú": {
-   "Huyện Thăng Bình": [
-    "Xã Bình Phú",
-    "Xã Bình Quế"
-   ]
-  },
-  "Xã Thăng Điền": {
-   "Huyện Thăng Bình": [
-    "Xã Bình Tú",
-    "Xã Bình An",
-    "Xã Bình Trung"
-   ]
-  },
   "Xã Thượng Đức": {
    "Huyện Đại Lộc": [
     "Xã Đại Sơn",
@@ -754,13 +741,6 @@
    "Huyện Nam Giang": [
     "Xã Đắc Pre",
     "Xã Đắc Pring"
-   ]
-  },
-  "Xã Đồng Dương": {
-   "Huyện Thăng Bình": [
-    "Xã Bình Lãnh",
-    "Xã Bình Trị",
-    "Xã Bình Định"
    ]
   },
   "Xã Đức Phú": {
@@ -889,11 +869,24 @@
     "Xã Bình Quý"
    ]
   },
+  "Xã Thăng Phú": {
+   "Huyện Thăng Bình": [
+    "Xã Bình Phú",
+    "Xã Bình Quế"
+   ]
+  },
   "Xã Thăng Trường": {
    "Huyện Thăng Bình": [
     "Xã Bình Sa",
     "Xã Bình Hải",
     "Xã Bình Nam"
+   ]
+  },
+  "Xã Thăng Điền": {
+   "Huyện Thăng Bình": [
+    "Xã Bình Tú",
+    "Xã Bình An",
+    "Xã Bình Trung"
    ]
   },
   "Xã Tây Hồ": {
@@ -934,7 +927,15 @@
     "Xã Đại An",
     "Xã Đại Hòa"
    ]
+  },
+  "Xã Đồng Dương": {
+   "Huyện Thăng Bình": [
+    "Xã Bình Lãnh",
+    "Xã Bình Trị",
+    "Xã Bình Định"
+   ]
   }
  },
- "nguon_ten_cu": "vietnamadminunits (sapnhap.bando.com.vn + danhmuchanhchinh.gso.gov.vn), NQ 1685/NQ-UBTVQH15"
+ "nguon_ten_cu": "vietnamadminunits (sapnhap.bando.com.vn + danhmuchanhchinh.gso.gov.vn), NQ 1685/NQ-UBTVQH15",
+ "dong_bo_gia": "/bang-gia-fpt 02/01/2027 15:35"
 }
